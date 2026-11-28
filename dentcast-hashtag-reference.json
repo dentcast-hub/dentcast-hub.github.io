@@ -607,6 +607,77 @@
    ]
   },
   {
+   "key": "ویزیت",
+   "tag": "#ویزیت",
+   "domain": "brand",
+   "words": 1,
+   "definition": "نام بخش ویزیت (پیش‌تر Chairside / چیرساید) — روایت کوتاه یک کیس واقعی و تصمیمی که کنار یونیت گرفته شد.",
+   "use_when": "روی هر مدخل ویزیت (پوشهٔ chairside/)، و هیچ‌جای دیگر — نه برای تکنیک مستقیمِ «چیرساید».",
+   "aliases": [],
+   "variants": [
+    "#چیرساید"
+   ],
+   "co_tags": [],
+   "count": 55,
+   "content_ids": [
+    "chairside/chairside-1",
+    "chairside/chairside-2",
+    "chairside/chairside-3",
+    "chairside/chairside-4",
+    "chairside/chairside-5",
+    "chairside/chairside-6",
+    "chairside/chairside-7",
+    "chairside/chairside-8",
+    "chairside/chairside-9",
+    "chairside/chairside-10",
+    "chairside/chairside-11",
+    "chairside/chairside-12",
+    "chairside/chairside-13",
+    "chairside/chairside-14",
+    "chairside/chairside-15",
+    "chairside/chairside-16",
+    "chairside/chairside-17",
+    "chairside/chairside-18",
+    "chairside/chairside-19",
+    "chairside/chairside-20",
+    "chairside/chairside-21",
+    "chairside/chairside-22",
+    "chairside/chairside-23",
+    "chairside/chairside-24",
+    "chairside/chairside-25",
+    "chairside/chairside-26",
+    "chairside/chairside-27",
+    "chairside/chairside-28",
+    "chairside/chairside-29",
+    "chairside/chairside-30",
+    "chairside/chairside-31",
+    "chairside/chairside-32",
+    "chairside/chairside-33",
+    "chairside/chairside-34",
+    "chairside/chairside-35",
+    "chairside/chairside-36",
+    "chairside/chairside-37",
+    "chairside/chairside-38",
+    "chairside/chairside-39",
+    "chairside/chairside-40",
+    "chairside/chairside-41",
+    "chairside/chairside-42",
+    "chairside/chairside-44",
+    "chairside/chairside-45",
+    "chairside/chairside-46",
+    "chairside/chairside-47",
+    "chairside/chairside-48",
+    "chairside/chairside-50",
+    "chairside/chairside-51",
+    "chairside/chairside-53",
+    "chairside/chairside-54",
+    "chairside/chairside-55",
+    "chairside/chairside-56",
+    "chairside/chairside-57",
+    "chairside/chairside-59"
+   ]
+  },
+  {
    "key": "اکلوژن",
    "tag": "#اکلوژن",
    "domain": "clinical",
@@ -761,76 +832,6 @@
     "metanotes/meta-14",
     "metanotes/meta-21",
     "sharehub/share-51"
-   ]
-  },
-  {
-   "key": "ویزیت",
-   "tag": "#ویزیت",
-   "domain": "brand",
-   "words": 1,
-   "definition": "نام بخش ویزیت (پیش‌تر Chairside / چیرساید) — روایت کوتاه یک کیس واقعی و تصمیمی که کنار یونیت گرفته شد.",
-   "use_when": "روی هر مدخل ویزیت (پوشهٔ chairside/)، و هیچ‌جای دیگر — نه برای تکنیک مستقیمِ «چیرساید».",
-   "aliases": [],
-   "variants": [
-    "#چیرساید"
-   ],
-   "co_tags": [],
-   "count": 54,
-   "content_ids": [
-    "chairside/chairside-1",
-    "chairside/chairside-2",
-    "chairside/chairside-3",
-    "chairside/chairside-4",
-    "chairside/chairside-5",
-    "chairside/chairside-6",
-    "chairside/chairside-7",
-    "chairside/chairside-8",
-    "chairside/chairside-9",
-    "chairside/chairside-10",
-    "chairside/chairside-11",
-    "chairside/chairside-12",
-    "chairside/chairside-13",
-    "chairside/chairside-14",
-    "chairside/chairside-15",
-    "chairside/chairside-16",
-    "chairside/chairside-17",
-    "chairside/chairside-18",
-    "chairside/chairside-19",
-    "chairside/chairside-20",
-    "chairside/chairside-21",
-    "chairside/chairside-22",
-    "chairside/chairside-23",
-    "chairside/chairside-24",
-    "chairside/chairside-25",
-    "chairside/chairside-26",
-    "chairside/chairside-27",
-    "chairside/chairside-28",
-    "chairside/chairside-29",
-    "chairside/chairside-30",
-    "chairside/chairside-31",
-    "chairside/chairside-32",
-    "chairside/chairside-33",
-    "chairside/chairside-34",
-    "chairside/chairside-35",
-    "chairside/chairside-36",
-    "chairside/chairside-37",
-    "chairside/chairside-38",
-    "chairside/chairside-39",
-    "chairside/chairside-40",
-    "chairside/chairside-41",
-    "chairside/chairside-42",
-    "chairside/chairside-44",
-    "chairside/chairside-45",
-    "chairside/chairside-46",
-    "chairside/chairside-47",
-    "chairside/chairside-48",
-    "chairside/chairside-50",
-    "chairside/chairside-51",
-    "chairside/chairside-53",
-    "chairside/chairside-54",
-    "chairside/chairside-55",
-    "chairside/chairside-56",
-    "chairside/chairside-57"
    ]
   },
   {
@@ -1675,6 +1676,60 @@
    ]
   },
   {
+   "key": "تصمیم_درمانی",
+   "tag": "#تصمیم_درمانی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "انتخاب بین مسیرهای درمانی در یک شرایط بالینی مشخص.",
+   "use_when": "مقاله خودِ تصمیم را موضوع کند، نه اجرای آن.",
+   "aliases": [
+    "تصمیم گیری درمانی",
+    "تصمیم بالینی",
+    "تصمیم گیری بالینی",
+    "تصمیم پروتزی",
+    "decision making",
+    "clinical decision making",
+    "treatment decision"
+   ],
+   "variants": [
+    "#تصمیم_بالینی",
+    "#تصمیم_گیری_درمان"
+   ],
+   "co_tags": [],
+   "count": 29,
+   "content_ids": [
+    "insight/insight-13",
+    "insight/insight-14",
+    "metanotes/meta-1",
+    "metanotes/meta-2",
+    "metanotes/meta-3",
+    "metanotes/meta-4",
+    "metanotes/meta-5",
+    "metanotes/meta-6",
+    "litecast/lite-CAST11",
+    "insight/insight-20",
+    "metanotes/meta-8",
+    "chairside/chairside-1",
+    "chairside/chairside-2",
+    "chairside/chairside-3",
+    "chairside/chairside-4",
+    "metanotes/meta-9",
+    "chairside/chairside-5",
+    "chairside/chairside-9",
+    "chairside/chairside-13",
+    "chairside/chairside-14",
+    "insight/insight-39",
+    "chairside/chairside-16",
+    "chairside/chairside-17",
+    "metanotes/meta-13",
+    "chairside/chairside-21",
+    "insight/insight-89",
+    "chairside/chairside-54",
+    "chairside/chairside-56",
+    "chairside/chairside-59"
+   ]
+  },
+  {
    "key": "دنتوپدیا",
    "tag": "#دنتوپدیا",
    "domain": "brand",
@@ -1817,59 +1872,6 @@
     "insight/insight-49",
     "insight/insight-54",
     "dentai/dentai-29"
-   ]
-  },
-  {
-   "key": "تصمیم_درمانی",
-   "tag": "#تصمیم_درمانی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "انتخاب بین مسیرهای درمانی در یک شرایط بالینی مشخص.",
-   "use_when": "مقاله خودِ تصمیم را موضوع کند، نه اجرای آن.",
-   "aliases": [
-    "تصمیم گیری درمانی",
-    "تصمیم بالینی",
-    "تصمیم گیری بالینی",
-    "تصمیم پروتزی",
-    "decision making",
-    "clinical decision making",
-    "treatment decision"
-   ],
-   "variants": [
-    "#تصمیم_بالینی",
-    "#تصمیم_گیری_درمان"
-   ],
-   "co_tags": [],
-   "count": 28,
-   "content_ids": [
-    "insight/insight-13",
-    "insight/insight-14",
-    "metanotes/meta-1",
-    "metanotes/meta-2",
-    "metanotes/meta-3",
-    "metanotes/meta-4",
-    "metanotes/meta-5",
-    "metanotes/meta-6",
-    "litecast/lite-CAST11",
-    "insight/insight-20",
-    "metanotes/meta-8",
-    "chairside/chairside-1",
-    "chairside/chairside-2",
-    "chairside/chairside-3",
-    "chairside/chairside-4",
-    "metanotes/meta-9",
-    "chairside/chairside-5",
-    "chairside/chairside-9",
-    "chairside/chairside-13",
-    "chairside/chairside-14",
-    "insight/insight-39",
-    "chairside/chairside-16",
-    "chairside/chairside-17",
-    "metanotes/meta-13",
-    "chairside/chairside-21",
-    "insight/insight-89",
-    "chairside/chairside-54",
-    "chairside/chairside-56"
    ]
   },
   {
@@ -7349,6 +7351,33 @@
    ]
   },
   {
+   "key": "ارجاع_تخصصی",
+   "tag": "#ارجاع_تخصصی",
+   "domain": null,
+   "words": 2,
+   "definition": "فرستادنِ کیس به تخصصِ دیگر به‌جای ادامه دادن.",
+   "use_when": "مقاله ارجاع را تصمیمِ درست بداند.",
+   "aliases": [
+    "ریفرال",
+    "referral",
+    "ارجاع بیمار",
+    "ارجاع به متخصص",
+    "ریفر کردن",
+    "ریفر بیمار",
+    "ارجاع کیس"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "chairside/chairside-22",
+    "sharehub/share-12",
+    "chairside/chairside-29",
+    "chairside/chairside-57",
+    "chairside/chairside-59"
+   ]
+  },
+  {
    "key": "استئواینتگریشن",
    "tag": "#استئواینتگریشن",
    "domain": null,
@@ -8639,32 +8668,6 @@
    ]
   },
   {
-   "key": "ارجاع_تخصصی",
-   "tag": "#ارجاع_تخصصی",
-   "domain": null,
-   "words": 2,
-   "definition": "فرستادنِ کیس به تخصصِ دیگر به‌جای ادامه دادن.",
-   "use_when": "مقاله ارجاع را تصمیمِ درست بداند.",
-   "aliases": [
-    "ریفرال",
-    "referral",
-    "ارجاع بیمار",
-    "ارجاع به متخصص",
-    "ریفر کردن",
-    "ریفر بیمار",
-    "ارجاع کیس"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "chairside/chairside-22",
-    "sharehub/share-12",
-    "chairside/chairside-29",
-    "chairside/chairside-57"
-   ]
-  },
-  {
    "key": "از_دست_رفتن_کانتکت",
    "tag": "#از_دست_رفتن_کانتکت",
    "domain": "clinical",
@@ -9880,6 +9883,35 @@
     "plak-sefr/plak1-2",
     "plak-sefr/plak1-3",
     "plak-sefr/plak1-6"
+   ]
+  },
+  {
+   "key": "مسئولیت_حرفه_ای",
+   "tag": "#مسئولیت_حرفه_ای",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "مرزِ مسئولیتِ دندان‌پزشک وقتی کارِ تازه‌ی همکارِ دیگری باید باز شود.",
+   "use_when": "مقاله جنبه‌ی قانونی یا اخلاقیِ تصمیم را مسئله بداند.",
+   "aliases": [
+    "medico legal",
+    "مدیکو لگال",
+    "مسئولیت حقوقی",
+    "مسئولیت پزشکی",
+    "جنبه قانونی",
+    "professional liability",
+    "professional responsibility",
+    "مسئولیت قانونی",
+    "مسولیت حرفه ای",
+    "مسوولیت حرفه ای"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "insight/insight-11",
+    "dentai/promptologist/prompt7-1",
+    "dentai/promptologist/prompt7-2",
+    "chairside/chairside-59"
    ]
   },
   {
@@ -11935,34 +11967,6 @@
    ]
   },
   {
-   "key": "مسئولیت_حرفه_ای",
-   "tag": "#مسئولیت_حرفه_ای",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "مرزِ مسئولیتِ دندان‌پزشک وقتی کارِ تازه‌ی همکارِ دیگری باید باز شود.",
-   "use_when": "مقاله جنبه‌ی قانونی یا اخلاقیِ تصمیم را مسئله بداند.",
-   "aliases": [
-    "medico legal",
-    "مدیکو لگال",
-    "مسئولیت حقوقی",
-    "مسئولیت پزشکی",
-    "جنبه قانونی",
-    "professional liability",
-    "professional responsibility",
-    "مسئولیت قانونی",
-    "مسولیت حرفه ای",
-    "مسوولیت حرفه ای"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "insight/insight-11",
-    "dentai/promptologist/prompt7-1",
-    "dentai/promptologist/prompt7-2"
-   ]
-  },
-  {
    "key": "معاینه_بیمار",
    "tag": "#معاینه_بیمار",
    "domain": "clinical",
@@ -12744,6 +12748,31 @@
    "content_ids": [
     "dentai/dentai-2",
     "photocast/episode-3"
+   ]
+  },
+  {
+   "key": "mronj",
+   "tag": "#MRONJ",
+   "domain": null,
+   "words": 1,
+   "definition": "استئونکروز فکِ مرتبط با دارو.",
+   "use_when": "مقاله ریسک یا مدیریتِ MRONJ را بررسی کند.",
+   "aliases": [
+    "استئونکروز فک",
+    "osteonecrosis",
+    "نکروز استخوان فک",
+    "medication related osteonecrosis of the jaw",
+    "BRONJ",
+    "ONJ",
+    "ام رونج",
+    "استئونکروز دارویی"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "chairside/chairside-20",
+    "chairside/chairside-59"
    ]
   },
   {
@@ -16283,30 +16312,6 @@
    "count": 1,
    "content_ids": [
     "dentai/promptologist/prompt4-4"
-   ]
-  },
-  {
-   "key": "mronj",
-   "tag": "#MRONJ",
-   "domain": null,
-   "words": 1,
-   "definition": "استئونکروز فکِ مرتبط با دارو.",
-   "use_when": "مقاله ریسک یا مدیریتِ MRONJ را بررسی کند.",
-   "aliases": [
-    "استئونکروز فک",
-    "osteonecrosis",
-    "نکروز استخوان فک",
-    "medication related osteonecrosis of the jaw",
-    "BRONJ",
-    "ONJ",
-    "ام رونج",
-    "استئونکروز دارویی"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "chairside/chairside-20"
    ]
   },
   {
