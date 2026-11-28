@@ -92,6 +92,12 @@ def brain_entry(root, content_id):
     for e in json.loads((root / "dentcast-brain.json").read_text(encoding="utf-8")):
         if (e.get("url") or e.get("page_url")) == url:
             return e
+    # LiteCast keeps its entries in its own source of truth, not the brain (Hard Rule 10).
+    if content_id.startswith("litecast/"):
+        lite = json.loads((root / "litecast/lite-glossary.json").read_text(encoding="utf-8"))
+        for e in lite.get("LightGlossary", []):
+            if "/" + e.get("page_url", "").lstrip("/") == url:
+                return e
     raise h.Blocked("CLOSE_NEEDS_THE_BRAIN_ENTRY: no dentcast-brain.json entry with url " + url + " (step 5)")
 
 
