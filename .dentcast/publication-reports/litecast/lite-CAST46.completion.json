@@ -1,0 +1,717 @@
+{
+  "schema": "publish-completion-v1",
+  "state": {
+    "publication": {
+      "blocker": null,
+      "category": "litecast",
+      "content_id": "litecast/lite-CAST46",
+      "context": {
+        "approvals": [
+          {
+            "decision": "\u06a9\u0634\u06cc\u062f\u0646 \u062f\u0646\u062f\u0627\u0646 \u0642\u0628\u0644 \u0627\u0632 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a\u061b \u0686\u0631\u0627 \u0628\u0627\u06cc\u062f \u06a9\u0627\u0631 \u062f\u06a9\u062a\u0631 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0634\u0645\u0627 \u0628\u0627\u0634\u062f\u061f",
+            "evidence": [
+              "founder-supplied, copied verbatim (Hard Rule 16)"
+            ],
+            "scope": "title",
+            "status": "confirmed"
+          },
+          {
+            "decision": "\u0627\u06af\u0631 \u0642\u0631\u0627\u0631 \u0627\u0633\u062a \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0628\u06af\u0630\u0627\u0631\u06cc\u062f\u060c \u0627\u06cc\u0646\u06a9\u0647 \u062f\u0646\u062f\u0627\u0646 \u0631\u0627 \u0686\u0647 \u06a9\u0633\u06cc \u0628\u06a9\u0634\u062f \u0645\u0647\u0645 \u0627\u0633\u062a. \u06a9\u0634\u06cc\u062f\u0646 \u0628\u06cc\u200c\u062f\u0642\u062a \u0645\u06cc\u200c\u062a\u0648\u0627\u0646\u062f \u0628\u0647 \u0627\u0633\u062a\u062e\u0648\u0627\u0646 \u0648 \u0644\u062b\u0647 \u0622\u0633\u06cc\u0628 \u0628\u0632\u0646\u062f \u0648 \u062f\u0631\u0645\u0627\u0646 \u0631\u0627 \u06af\u0631\u0627\u0646\u200c\u062a\u0631 \u06a9\u0646\u062f.",
+            "evidence": [
+              "founder-supplied, copied verbatim (Hard Rule 16)"
+            ],
+            "scope": "caption",
+            "status": "confirmed"
+          }
+        ],
+        "decisions": [
+          {
+            "attached_paper": "no",
+            "challenge": "no",
+            "kind": "intake_facts_v1"
+          },
+          {
+            "kind": "ledger_order_v2"
+          },
+          {
+            "kind": "fixed_three_deliveries_v1"
+          },
+          {
+            "kind": "fixed_three_deliveries_v2"
+          },
+          {
+            "inputs": [
+              {
+                "ref": "artifact:6X9auYaWxvwCo1qhmVecV6#rev3",
+                "sha256": "87b6cea7d8bfc4ca73de3a209226725b7bf879ef782a5344743c81429d5d69f0"
+              },
+              {
+                "ref": "upload:121371.jpg",
+                "sha256": "76df27f7b8efe380b3090ca04e79cf01bc52246e2c7222afb6763650cb55663f"
+              }
+            ],
+            "kind": "intake_input_binding_v1"
+          },
+          {
+            "evidence": [
+              "first paragraph of litecast/lite-CAST46.html"
+            ],
+            "kind": "first_cut_lead_provenance_v1",
+            "origin": "author_original",
+            "source_ref": "the founder's own first paragraph (intake text)"
+          },
+          {
+            "english": {
+              "evidence": [
+                "no English page (Hard Rule 12)"
+              ],
+              "path": null,
+              "status": "exempt"
+            },
+            "evidence": [
+              "built by `close` from the ledger evidence of the steps through C.5.6-b"
+            ],
+            "kind": "second_cut_editorial_lock_v1",
+            "scopes": [
+              {
+                "evidence": [
+                  "C.4.13 skipped: LiteCast \u2014 outside the specialist DES ecosystem (Hard Rule 10, module 08)"
+                ],
+                "scope": "scientific",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "C.4.14 skipped: ordinary post, not a Challenge (Question 4.9)"
+                ],
+                "scope": "challenge",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "C.2.4 skipped: LiteCast exception: no pillar/subtopic (module 03 0.4, module 04 2.4)"
+                ],
+                "scope": "taxonomy",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "C.4.7 skipped: LiteCast isolation (module 03 0.2): no glossary back-links",
+                  "C.4.8 skipped: LiteCast: counterpart 0.5 (C.0.5) applied instead",
+                  "C.4.9 skipped: LiteCast: counterpart 0.6 (C.0.6) applied instead"
+                ],
+                "scope": "links",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "C.5.0: 5.0 hashtags (reuse only, no mint): questions \u2014 \u00ab\u0642\u0628\u0644 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u062f\u0646\u062f\u0648\u0646 \u0631\u0648 \u06a9\u062c\u0627 \u0628\u06a9\u0634\u0645\u061f\u00bb, \u00ab\u06a9\u0634\u06cc\u062f\u0646 \u062f\u0646\u062f\u0648\u0646 \u0631\u0648 \u0627\u0633\u062a\u062e\u0648\u0627\u0646 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0627\u062b\u0631 \u062f\u0627\u0631\u0647\u061f\u00bb, \u00ab\u0686\u0631\u0627 \u0644\u062b\u0647 \u062f\u0648\u0631 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u062c\u0644\u0648 \u0631\u0641\u062a\u0647 \u0639\u0642\u0628\u061f\u00bb, \u00ab\u06a9\u0634\u06cc\u062f\u0646 \u062f\u0646\u062f\u0627\u0646 \u067e\u06cc\u0634 \u062f\u06a9\u062a\u0631 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u06af\u0631\u0648\u0646\u200c\u062a\u0631\u0647\u061f\u00bb. Tags: #\u06a9\u0634\u06cc\u062f\u0646_\u062f\u0646\u062f\u0627\u0646 (decision; \u00ab\u0648\u0642\u062a\u06cc \u0642\u0631\u0627\u0631 \u0627\u0633\u062a \u0628\u0639\u062f \u0627\u0632 \u06a9\u0634\u06cc\u062f\u0646\u060c \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u06af\u0630\u0627\u0634\u062a\u0647 \u0634\u0648\u062f\u060c \u0634\u06cc\u0648\u0647\u200c\u06cc \u06a9\u0634\u06cc\u062f\u0646 \u062f\u0646\u062f\u0627\u0646 \u0631\u0648\u06cc \u0646\u062a\u06cc\u062c\u0647\u200c\u06cc \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0627\u062b\u0631 \u0645\u0633\u062a\u0642\u06cc\u0645 \u062f\u0627\u0631\u062f\u00bb), #\u062a\u062d\u0644\u06cc\u0644_\u0627\u0633\u062a\u062e\u0648\u0627\u0646 (\u00ab\u0627\u06af\u0631 \u062f\u0646\u062f\u0627\u0646 \u0628\u0627 \u0641\u0634\u0627\u0631 \u0632\u06cc\u0627\u062f \u06cc\u0627 \u062a\u06a9\u0627\u0646\u200c\u0647\u0627\u06cc \u0634\u062f\u06cc\u062f \u06a9\u0634\u06cc\u062f\u0647 \u0634\u0648\u062f\u060c \u0627\u06cc\u0646 \u062f\u06cc\u0648\u0627\u0631\u0647 \u0645\u0645\u06a9\u0646 \u0627\u0633\u062a \u0628\u0634\u06a9\u0646\u062f \u06cc\u0627 \u0627\u0632 \u0628\u06cc\u0646 \u0628\u0631\u0648\u062f\u00bb), #\u0632\u06cc\u0628\u0627\u06cc\u06cc_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a (specific, 1 page; \u00ab...\u0631\u0648\u06cc \u0632\u06cc\u0628\u0627\u06cc\u06cc \u0627\u062b\u0631 \u062c\u062f\u06cc \u062f\u0627\u0631\u062f\u00bb), #\u0627\u06cc\u0645\u067e\u0644\u0646\u062a (umbrella), #\u0622\u06af\u0627\u0647\u06cc_\u062f\u0631\u0645\u0627\u0646\u06cc (LiteCast series-style tag, precedent). Skipped: #\u062d\u0641\u0638_\u0631\u06cc\u062c (defined as root submergence, not this), #\u06a9\u0627\u0634\u062a_\u0641\u0648\u0631\u06cc_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a (mentioned only). --reach REACHABLE (#\u0632\u06cc\u0628\u0627\u06cc\u06cc_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a #2, #\u0622\u06af\u0627\u0647\u06cc_\u062f\u0631\u0645\u0627\u0646\u06cc #1); --sync no reference change; --check OK; build_cabinet_papers --check OK"
+                ],
+                "scope": "hashtags",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5: brain step replaced by LiteCast 0.1 (lite-glossary.json entry litecast-46); hashtags = 5.0 list"
+                ],
+                "scope": "content_record",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.6 skipped: LiteCast: patient-facing, documented skip (module 10 5.6); no exam questions (4.12-\u0628 not drafted for LiteCast)",
+                  "C.5.6-b skipped: LiteCast: no full-pathway placement, no bundle candidates"
+                ],
+                "scope": "pathways",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "LiteCast follows its own Pulse convention"
+                ],
+                "scope": "pulse",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "no English page (Hard Rule 12)"
+                ],
+                "scope": "english",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "pending_questions empty; founder answers recorded as decisions"
+                ],
+                "scope": "author_approvals",
+                "status": "resolved"
+              }
+            ]
+          }
+        ],
+        "delivery": [
+          {
+            "evidence": [
+              "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/46171639984"
+            ],
+            "scope": "GitHub Actions post-Push-2 mechanical continuation"
+          }
+        ],
+        "inputs": [],
+        "pending_questions": [],
+        "unrelated_changes": [],
+        "validation": [
+          {
+            "content_id": "litecast/lite-CAST46",
+            "exit_code": 0,
+            "expected_caption": "\u0627\u06af\u0631 \u0642\u0631\u0627\u0631 \u0627\u0633\u062a \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0628\u06af\u0630\u0627\u0631\u06cc\u062f\u060c \u0627\u06cc\u0646\u06a9\u0647 \u062f\u0646\u062f\u0627\u0646 \u0631\u0627 \u0686\u0647 \u06a9\u0633\u06cc \u0628\u06a9\u0634\u062f \u0645\u0647\u0645 \u0627\u0633\u062a. \u06a9\u0634\u06cc\u062f\u0646 \u0628\u06cc\u200c\u062f\u0642\u062a \u0645\u06cc\u200c\u062a\u0648\u0627\u0646\u062f \u0628\u0647 \u0627\u0633\u062a\u062e\u0648\u0627\u0646 \u0648 \u0644\u062b\u0647 \u0622\u0633\u06cc\u0628 \u0628\u0632\u0646\u062f \u0648 \u062f\u0631\u0645\u0627\u0646 \u0631\u0627 \u06af\u0631\u0627\u0646\u200c\u062a\u0631 \u06a9\u0646\u062f.",
+            "expected_title": "\u06a9\u0634\u06cc\u062f\u0646 \u062f\u0646\u062f\u0627\u0646 \u0642\u0628\u0644 \u0627\u0632 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a\u061b \u0686\u0631\u0627 \u0628\u0627\u06cc\u062f \u06a9\u0627\u0631 \u062f\u06a9\u062a\u0631 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0634\u0645\u0627 \u0628\u0627\u0634\u062f\u061f",
+            "kind": "phase_f",
+            "output_sha256": "9a140e06dedd8f4e02b037d2391e02ff70fc3be3d40f018270987ee02e60ce30",
+            "recorded_at": "2026-11-28T17:40:33+00:00",
+            "summary": "40 passed, 0 warned, 0 failed  \u2014 publish is COMPLETE"
+          }
+        ]
+      },
+      "external_actions": [],
+      "status": "in_progress",
+      "steps": [
+        {
+          "evidence": [
+            "pack.txt read fully; manifest 3082e9da6b450660"
+          ],
+          "id": "rules",
+          "module": "01-hard-rules.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Phase 0: text yes (artifact doc), paper file no \u2192 normal publish, no paper branch"
+          ],
+          "id": "0",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Phase A: LiteCast source of truth litecast/lite-glossary.json (45 entries, last litecast-45 keys type,id,title,caption,hashtags,keywords,page_url); template litecast/lite-CAST45.html; hero precedent litecast/lite-CAST43.html"
+          ],
+          "id": "A",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "type litecast (founder: \u00ab\u0628\u0647 \u0639\u0646\u0648\u0627\u0646 \u0644\u0627\u06cc\u062a \u06a9\u0633\u062a \u0645\u0646\u062a\u0634\u0631\u0634 \u06a9\u0646\u00bb)"
+          ],
+          "id": "B.1",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "number litecast-46 = max 45 + 1, page litecast/lite-CAST46.html"
+          ],
+          "id": "B.2",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "text: founder artifact doc 6X9auYaWxvwCo1qhmVecV6 rev 3 (private input, digest-bound, not in repo)"
+          ],
+          "id": "B.3",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Q3.5: \u0645\u062a\u0646 \u0637\u0628\u06cc\u0639\u06cc \u0628\u0647 \u0646\u0638\u0631 \u0645\u06cc\u200c\u0631\u0633\u0647\u060c \u062a\u063a\u06cc\u06cc\u0631\u06cc \u0644\u0627\u0632\u0645 \u0646\u06cc\u0633\u062a (no AI tells; plain patient-facing prose, founder register kept byte-identical)"
+          ],
+          "id": "B.3.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "media: hero image supplied by founder (upload 121371.jpg) \u2192 converted to litecast/tooth-extraction-before-implant.webp 1600x893 with dentcast.ir watermark at founder request"
+          ],
+          "id": "B.4",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Q4.7: no paper file attached \u2192 step 4.10 documented skip"
+          ],
+          "id": "B.4.7",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Q4.8: not asked \u2014 LiteCast canonical skip (module 08); founder's own unsourced patient explainer"
+          ],
+          "id": "B.4.8",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Q4.9: \u0645\u0637\u0644\u0628 \u0645\u0639\u0645\u0648\u0644\u06cc (plain article)"
+          ],
+          "id": "B.4.9",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Pulse: LiteCast convention \u2014 no Pulse line (precedent lite-CAST43/44 completion reports), documented skip; Q6 exam questions/M2: not drafted for LiteCast (module 07 \u00a74.12-\u0628)"
+          ],
+          "id": "B.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "LiteCast branch active (Hard Rule 10): isolated track, .ir-only"
+          ],
+          "id": "C.0",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "litecast/lite-glossary.json: litecast-46 appended to LightGlossary with json_append; keys identical to litecast-45; git diff +20/-0; JSON valid; no brain entry"
+          ],
+          "id": "C.0.1",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "isolation: no specialist capsules, no 4.7/4.8/4.9 links, no brain entry; only LiteCast-to-LiteCast links"
+          ],
+          "id": "C.0.2",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "clone of litecast/lite-CAST45.html (structure, LiteCast internal linking scheme); hero figure markup per lite-CAST43 precedent (figure.hero CSS already in template)"
+          ],
+          "id": "C.0.3",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "runs: steps 1-4 against lite-CAST45, 5.0 against library; 2.4 skipped; Pulse LiteCast convention (none)"
+          ],
+          "id": "C.0.4",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "template lock: litecast/lite-CAST45.html; git diff --quiet clean"
+          ],
+          "id": "C.1",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "page litecast/lite-CAST46.html cloned from lite-CAST45 + count-asserted patch: body = founder text verbatim (title/caption byte-equal to doc export), FAQ questions as h3, hero figure after intro paragraph (webp 1600x893, alt/title/figcaption from founder), og:image+dims+alt, twitter summary_large_image+image, MedicalWebPage primaryImageOfPage + ImageObject (creditText/copyrightNotice DentCast), .ir canonical kept, no hreflang, no lang-btn in template (nothing to replace), GA+preconnect via clone, opening <p> before list; presentation_lint clean; JSON-LD parses; CRLF preserved"
+          ],
+          "id": "C.2",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "0.5 in-body LiteCast links applied: \u00ab\u0627\u06cc\u0645\u067e\u0644\u0646\u062a\u00bb (first para of \u00ab\u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0628\u0647 \u0627\u0633\u062a\u062e\u0648\u0627\u0646 \u0646\u06cc\u0627\u0632 \u062f\u0627\u0631\u062f\u00bb) -> lite-CAST12 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0686\u06cc\u0633\u062a\u061f; \u00ab\u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0631\u0627 \u062f\u0631 \u0647\u0645\u0627\u0646 \u062c\u0644\u0633\u0647 \u0628\u06af\u0630\u0627\u0631\u062f\u00bb -> lite-CAST15 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0641\u0648\u0631\u06cc. Skipped borderline: \u0647\u0632\u06cc\u0646\u0647 -> CAST29, \u0686\u0646\u062f \u0645\u0627\u0647 \u0627\u0646\u062a\u0638\u0627\u0631 -> CAST8 (kept for 0.6)"
+          ],
+          "id": "C.0.5",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "0.6 \u06a9\u0627\u0648\u0634 \u0628\u06cc\u0634\u062a\u0631 replaced with 4 LiteCast capsules: CAST38 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u06cc\u06a9 \u0631\u0648\u0632\u0647/\u0641\u0648\u0631\u06cc, CAST3 \u062c\u0627\u06cc\u06af\u0632\u06cc\u0646 \u0646\u06a9\u0631\u062f\u0646 \u062f\u0646\u062f\u0627\u0646 (bone loss), CAST8 \u0645\u0631\u0627\u062d\u0644 \u0648 \u0645\u062f\u062a \u0627\u06cc\u0645\u067e\u0644\u0646\u062a, CAST29 \u0647\u0632\u06cc\u0646\u0647 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a; cap 5 respected; section holds only LiteCast links"
+          ],
+          "id": "C.0.6",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.2.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "LiteCast exception: no pillar/subtopic (module 03 0.4, module 04 2.4)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.2.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "LiteCast: no specialist capsules; section filled by 0.6",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "litecast/index.html hand-maintained: one <li> added at top (newest first) matching siblings' markup, label = title; git diff +1/-0"
+          ],
+          "id": "C.2.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "dates: datePublished/dateModified/lastReviewed and visible trustline dates = 2026-11-28 (7 replacements, 0 stale 2026-11-24 left)"
+          ],
+          "id": "C.3",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "git diff --quiet -- litecast/lite-CAST45.html: clean"
+          ],
+          "id": "C.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "NoteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.5-b",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "NoteCast-only credit step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "Promptologist-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.1",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.2",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.3",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.13",
+          "module": "08-des-fidelity.md",
+          "reason": "LiteCast \u2014 outside the specialist DES ecosystem (Hard Rule 10, module 08)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.7",
+          "module": "05-semantic-linking.md",
+          "reason": "LiteCast isolation (module 03 0.2): no glossary back-links",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.7-b",
+          "module": "05-semantic-linking.md",
+          "reason": "4.7-\u0628: skipped \u2014 not a glossary publish",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.8",
+          "module": "05-semantic-linking.md",
+          "reason": "LiteCast: counterpart 0.5 (C.0.5) applied instead",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.9",
+          "module": "05-semantic-linking.md",
+          "reason": "LiteCast: counterpart 0.6 (C.0.6) applied instead",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.11",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": "LiteCast category exception (module 07 4.11)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.12",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": "LiteCast sole category exception (module 07 4.12)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.14",
+          "module": "09-challenge.md",
+          "reason": "ordinary post, not a Challenge (Question 4.9)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "5.0 hashtags (reuse only, no mint): questions \u2014 \u00ab\u0642\u0628\u0644 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u062f\u0646\u062f\u0648\u0646 \u0631\u0648 \u06a9\u062c\u0627 \u0628\u06a9\u0634\u0645\u061f\u00bb, \u00ab\u06a9\u0634\u06cc\u062f\u0646 \u062f\u0646\u062f\u0648\u0646 \u0631\u0648 \u0627\u0633\u062a\u062e\u0648\u0627\u0646 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0627\u062b\u0631 \u062f\u0627\u0631\u0647\u061f\u00bb, \u00ab\u0686\u0631\u0627 \u0644\u062b\u0647 \u062f\u0648\u0631 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u062c\u0644\u0648 \u0631\u0641\u062a\u0647 \u0639\u0642\u0628\u061f\u00bb, \u00ab\u06a9\u0634\u06cc\u062f\u0646 \u062f\u0646\u062f\u0627\u0646 \u067e\u06cc\u0634 \u062f\u06a9\u062a\u0631 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u06af\u0631\u0648\u0646\u200c\u062a\u0631\u0647\u061f\u00bb. Tags: #\u06a9\u0634\u06cc\u062f\u0646_\u062f\u0646\u062f\u0627\u0646 (decision; \u00ab\u0648\u0642\u062a\u06cc \u0642\u0631\u0627\u0631 \u0627\u0633\u062a \u0628\u0639\u062f \u0627\u0632 \u06a9\u0634\u06cc\u062f\u0646\u060c \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u06af\u0630\u0627\u0634\u062a\u0647 \u0634\u0648\u062f\u060c \u0634\u06cc\u0648\u0647\u200c\u06cc \u06a9\u0634\u06cc\u062f\u0646 \u062f\u0646\u062f\u0627\u0646 \u0631\u0648\u06cc \u0646\u062a\u06cc\u062c\u0647\u200c\u06cc \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0627\u062b\u0631 \u0645\u0633\u062a\u0642\u06cc\u0645 \u062f\u0627\u0631\u062f\u00bb), #\u062a\u062d\u0644\u06cc\u0644_\u0627\u0633\u062a\u062e\u0648\u0627\u0646 (\u00ab\u0627\u06af\u0631 \u062f\u0646\u062f\u0627\u0646 \u0628\u0627 \u0641\u0634\u0627\u0631 \u0632\u06cc\u0627\u062f \u06cc\u0627 \u062a\u06a9\u0627\u0646\u200c\u0647\u0627\u06cc \u0634\u062f\u06cc\u062f \u06a9\u0634\u06cc\u062f\u0647 \u0634\u0648\u062f\u060c \u0627\u06cc\u0646 \u062f\u06cc\u0648\u0627\u0631\u0647 \u0645\u0645\u06a9\u0646 \u0627\u0633\u062a \u0628\u0634\u06a9\u0646\u062f \u06cc\u0627 \u0627\u0632 \u0628\u06cc\u0646 \u0628\u0631\u0648\u062f\u00bb), #\u0632\u06cc\u0628\u0627\u06cc\u06cc_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a (specific, 1 page; \u00ab...\u0631\u0648\u06cc \u0632\u06cc\u0628\u0627\u06cc\u06cc \u0627\u062b\u0631 \u062c\u062f\u06cc \u062f\u0627\u0631\u062f\u00bb), #\u0627\u06cc\u0645\u067e\u0644\u0646\u062a (umbrella), #\u0622\u06af\u0627\u0647\u06cc_\u062f\u0631\u0645\u0627\u0646\u06cc (LiteCast series-style tag, precedent). Skipped: #\u062d\u0641\u0638_\u0631\u06cc\u062c (defined as root submergence, not this), #\u06a9\u0627\u0634\u062a_\u0641\u0648\u0631\u06cc_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a (mentioned only). --reach REACHABLE (#\u0632\u06cc\u0628\u0627\u06cc\u06cc_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a #2, #\u0622\u06af\u0627\u0647\u06cc_\u062f\u0631\u0645\u0627\u0646\u06cc #1); --sync no reference change; --check OK; build_cabinet_papers --check OK"
+          ],
+          "id": "C.5.0",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "brain step replaced by LiteCast 0.1 (lite-glossary.json entry litecast-46); hashtags = 5.0 list"
+          ],
+          "id": "C.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.5.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": "LiteCast: no pillar/subtopic recorded (step 2.4 skipped)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.5.6",
+          "module": "10-brain-and-pathways.md",
+          "reason": "LiteCast: patient-facing, documented skip (module 10 5.6); no exam questions (4.12-\u0628 not drafted for LiteCast)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.5.6-b",
+          "module": "10-brain-and-pathways.md",
+          "reason": "LiteCast: no full-pathway placement, no bundle candidates",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "C.6: Pulse line and the ten-scope lock (built by close)"
+          ],
+          "id": "C.6",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "All applicable canonical C.8 builders passed; logs are in the recovery artifact."
+          ],
+          "id": "C.8",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "tools/stamp-version.py passed after C.8"
+          ],
+          "id": "C.7",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "D",
+          "module": "12-english-notify-verify.md",
+          "reason": "Canonical Phase D exemption: LiteCast",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "E",
+          "module": "12-english-notify-verify.md",
+          "reason": "Canonical Phase E exemption: litecast",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "phase_f:9a140e06dedd8f4e02b037d2391e02ff70fc3be3d40f018270987ee02e60ce30"
+          ],
+          "id": "F",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/46171639984"
+          ],
+          "id": "G",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        }
+      ],
+      "target_paths": [
+        "dentcast-hashtag-reference.json",
+        "index.html",
+        "litecast/index.html",
+        "litecast/lite-CAST46.html",
+        "litecast/lite-glossary.json",
+        "litecast/tooth-extraction-before-implant.webp",
+        "player.html",
+        "plus/content-index.json",
+        "service-worker.js",
+        "tools/dentcast_publish_shortcuts.py"
+      ]
+    },
+    "snapshot": {
+      "files": {
+        "dentcast-hashtag-reference.json": {
+          "kind": "file",
+          "sha256": "c682c1ead90819379e998fc41fd9e4220c116fb29d98f8590b7f9cbc4fd7c2d1",
+          "executable": false
+        },
+        "index.html": {
+          "kind": "file",
+          "sha256": "4b10454826cf2cf0076c1727d8d3077d973ff3ab7e3c55640e462a288a7cde70",
+          "executable": false
+        },
+        "litecast/index.html": {
+          "kind": "file",
+          "sha256": "93ae01ed6d20dbee5611e26762523fd971a949657a01d5514af351410d03577a",
+          "executable": false
+        },
+        "litecast/lite-CAST46.html": {
+          "kind": "file",
+          "sha256": "f50ff14fddab9e292fa009f92dbd9423c488a289124615f956002ce1ab1aeee8",
+          "executable": false
+        },
+        "litecast/lite-glossary.json": {
+          "kind": "file",
+          "sha256": "933bb355400d4472a9c42778cc8d45a25f4fb3f1464bb39f4c446ff443630429",
+          "executable": false
+        },
+        "litecast/tooth-extraction-before-implant.webp": {
+          "kind": "file",
+          "sha256": "22f34107503db0f0f3a0db106c9ce8c47fa2405a16aa1337a19bff26d0359ac3",
+          "executable": false
+        },
+        "player.html": {
+          "kind": "file",
+          "sha256": "65e4e2b1533a0b418bd8fd794f24f0b787ba5121414230320f0789f8200969f1",
+          "executable": false
+        },
+        "plus/content-index.json": {
+          "kind": "file",
+          "sha256": "d34fd11b9ea5d34f41df72a09eb48576fdc76f9e2627915e8fec597b7622b0f2",
+          "executable": false
+        },
+        "service-worker.js": {
+          "kind": "file",
+          "sha256": "c56b3934679f346dfc6d389d97f256e77cf2572e3155287283bccaa7303ca017",
+          "executable": false
+        },
+        "tools/dentcast_publish_shortcuts.py": {
+          "kind": "file",
+          "sha256": "180e28f1765cc0df6c8735fc3e055a7e750ee4bd0c35b782e92f92d0f5ea2c17",
+          "executable": false
+        }
+      },
+      "workflow": {
+        ".dentcast/workflows/README.md": "e4a9d863a084af936efc46e245393499ad8228a1569f19190287ccb220697d5f",
+        ".dentcast/workflows/agent-parity.md": "dd8285fca396cdda7848f62239d401742562e22010ba4accdd933c1abb55c715",
+        ".dentcast/workflows/publish-handoff.md": "3a273987d72105de9d1c7e8a3f8584294383f57c35a77c5f70c27df08ae4ac65",
+        ".dentcast/workflows/routing-details.md": "fcb2f0ad29f7e7f08821e5e56c6f4ff722ef845cdd2a754f8aba47be05d38dfd",
+        ".dentcast/workflows/global/README.md": "aef11a104eb3694f9ca4152bbe5008fd34156ee8d64e6aa91bf6b0a5a8a0f85f",
+        ".dentcast/workflows/global/LOAD-MAP.json": "b7d1ef2010200d7e1be6b90e8a6d541e25c1ae299aa425570933fe377f51aedf",
+        "tools/dentcast_global_rules.py": "519ddf44d30c323474e2176b03df7bd3eb2c21da57a1ea5b8872426022b95265",
+        ".dentcast/workflows/global/repo-conventions.md": "89afa9b633d19b723435618abc547ea9576f5caf998256755c6b998e53a0211b",
+        ".dentcast/workflows/global/plus-premium.md": "6276b6043b359801180511c1898ba9113811c56f79f9e96a1c5fa813cc194562",
+        ".dentcast/workflows/global/site-invariants.md": "55d4fcd8c566d55011a01eb395d04260e7ca867d78be4b1401acf36a23886feb",
+        "tools/dentcast_publish_handoff.py": "32502736bbd288c4c585413d3c06e937294f6fb705e879f01b8472423365e900",
+        "tools/dentcast_publish_lifecycle.py": "b9962a9de361936a76760c620599384f4a41085308550505feaf4987eb67f6a5",
+        "tools/verify_publish.py": "c83bba6d005f534861f6da145fc1fd8b4013e2729f9573c4077f817c71c57563",
+        "tools/dentcast_text_io.py": "225c0a696e8ebc5e175b5dd9739210d4624938358af96baeb777f8c4a07726d8",
+        "tools/text_io.mjs": "c6f9208e26983c8eade43d8cf3effe865e6479df903d2cee661cd0a928565536",
+        "tools/dentcast_post_cut2_runner.py": "5cbec2063e313a011804e088c385c50f5072bfbbdafbce2360644daaf2045767",
+        ".github/workflows/post-cut2-mechanical.yml": "cf2d5430e5930988c9c3a338f9b52fbdb6b1c3059969f3bd651ef2903be8429c",
+        ".dentcast/workflows/publish-checkpoints.md": "d0436f2fdd25748d026c0c79f103b89aef3aca6e60c15785ef63f52efa101264",
+        ".dentcast/workflows/publish-after-push2.md": "a98ce097a8f7ab17a7084cfb739dedd40e74ab20218b2f06cd16079cb97e6d10",
+        ".dentcast/workflows/modules/01-hard-rules.md": "47c07f9d2acd4c2b2d40daebe47d65bf013a56b577c68dbe71e6b8f002c60797",
+        ".dentcast/workflows/modules/02-routing-intake.md": "637b08abcf991860c77aa199baf4c8b04f31c548a907db0ce8de6b9b2d44f67a",
+        ".dentcast/workflows/modules/03-litecast-and-page.md": "37900ac3423bdbf54594ec039a97fe69f2c52f9528a98dd6bc942e3151665758",
+        ".dentcast/workflows/modules/04-taxonomy-and-navigation.md": "8f2cfe5cf231c8a71858546fceb00614433186ceaad21d75f5f8d010aa7e6e7a",
+        ".dentcast/workflows/modules/05-semantic-linking.md": "28f6382dbbcdd6d1b26038a5220fd0a0fb9f7592f811b449a2d5e89e24ae004a",
+        ".dentcast/workflows/modules/06-paper-ingestion.md": "b03c934d614f0277705a87e95fe24d949bbcefe203edcb2074b5fccead2ba712",
+        ".dentcast/workflows/modules/07-flashcards-and-quiz.md": "bf510df5f48d11ffb6b3f9dc13ad6a0fa0f66505bffc7e55481bfe5064815850",
+        ".dentcast/workflows/modules/08-des-fidelity.md": "a3e3089522d47bb48fecf3743a955355bceaacf16c124b37aaff6da1b6547d24",
+        ".dentcast/workflows/modules/09-challenge.md": "298729a41f656516113c3ae1ab371ea22a3b04fd3a22620fa6305bdea2b60276",
+        ".dentcast/workflows/modules/10-brain-and-pathways.md": "ab2bcb50f86e3c86e2034486a4df830ebee603a42ee5f3c9d8f92524cc4833a3",
+        ".dentcast/workflows/modules/11-build-and-version.md": "f2b9728a5c256d6fb81d90eb6637136c8592c36a4b27ee58a2d1af53f252327f",
+        ".dentcast/workflows/modules/12-english-notify-verify.md": "2de620120bec4982e7be770b82703136769cc27314d5ee48b64620782bbbd6a4"
+      }
+    }
+  },
+  "second_delivery_commit": "4d4ddb5604b41f8c2a6e6143ddf7765bd92fe5ea",
+  "verification": {
+    "kind": "phase_f",
+    "content_id": "litecast/lite-CAST46",
+    "expected_title": "\u06a9\u0634\u06cc\u062f\u0646 \u062f\u0646\u062f\u0627\u0646 \u0642\u0628\u0644 \u0627\u0632 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a\u061b \u0686\u0631\u0627 \u0628\u0627\u06cc\u062f \u06a9\u0627\u0631 \u062f\u06a9\u062a\u0631 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0634\u0645\u0627 \u0628\u0627\u0634\u062f\u061f",
+    "expected_caption": "\u0627\u06af\u0631 \u0642\u0631\u0627\u0631 \u0627\u0633\u062a \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0628\u06af\u0630\u0627\u0631\u06cc\u062f\u060c \u0627\u06cc\u0646\u06a9\u0647 \u062f\u0646\u062f\u0627\u0646 \u0631\u0627 \u0686\u0647 \u06a9\u0633\u06cc \u0628\u06a9\u0634\u062f \u0645\u0647\u0645 \u0627\u0633\u062a. \u06a9\u0634\u06cc\u062f\u0646 \u0628\u06cc\u200c\u062f\u0642\u062a \u0645\u06cc\u200c\u062a\u0648\u0627\u0646\u062f \u0628\u0647 \u0627\u0633\u062a\u062e\u0648\u0627\u0646 \u0648 \u0644\u062b\u0647 \u0622\u0633\u06cc\u0628 \u0628\u0632\u0646\u062f \u0648 \u062f\u0631\u0645\u0627\u0646 \u0631\u0627 \u06af\u0631\u0627\u0646\u200c\u062a\u0631 \u06a9\u0646\u062f.",
+    "exit_code": 0,
+    "output_sha256": "9a140e06dedd8f4e02b037d2391e02ff70fc3be3d40f018270987ee02e60ce30",
+    "summary": "40 passed, 0 warned, 0 failed  \u2014 publish is COMPLETE"
+  }
+}
