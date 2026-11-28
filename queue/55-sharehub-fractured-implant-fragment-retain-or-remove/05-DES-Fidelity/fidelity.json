@@ -3,33 +3,60 @@
   "des_version": "3.7",
   "mode": "FIDELITY",
   "scope": "SOURCE",
-  "text_basis": "ABSTRACT_ONLY",
+  "text_basis": "FULL_TEXT",
   "claims": [
    {
     "id": "u7",
     "claim_quote": "نگه داشتن قطعه و دفن کامل آن زیر بافت نرم (Submergence) در منابع علمی به‌عنوان یکی از گزینه‌های ممکن ذکر شده است [1].",
-    "verdict": "NOT_ASSESSABLE",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Rearranging the implant’s remnant to allow tissues to cover it or, if the implant was broken at a suitably low level, to allow tissues to repair over it may be prudent if the implant is adjacent to a critical structure, such as a neurovascular bundle or sinus cavity.",
+    "source_ref": null,
+    "note": "the claim presents submergence as one possible option, which keeps the source's own hedge («may be prudent»). The later sentence «may be recontoured ... and permitted to stay submerged» states the same option. It is quoted second because it comes later in the source."
+   },
+   {
+    "id": "u11",
+    "claim_quote": "این استدلال برای قطعه‌ای معنی دارد که کاملاً زیر بافت نرم قرار بگیرد؛ یعنی محل شکستگی در سطح کرست استخوان یا پایین‌تر باشد، عفونتی وجود نداشته باشد و لثه به‌طور کامل روی قطعه بسته شود.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Rearranging the implant’s remnant to allow tissues to cover it or, if the implant was broken at a suitably low level, to allow tissues to repair over it may be prudent if the implant is adjacent to a critical structure, such as a neurovascular bundle or sinus cavity.",
+    "source_ref": null,
+    "note": "F1 inference after «یعنی»: judged on the conclusion, the conditions it lists. The low fracture level and the tissue repairing over the fragment are stated by the quoted sentence. «سطح کرست یا پایین‌تر» is a level the source does not specify («suitably low level»). It gives no different magnitude, so this is silence, not alteration. The no-infection condition is not addressed as a condition for leaving the fragment, so that half is silent and is noted, not scored. The source also warns that infection may result from retaining a fractured implant. That sentence does not contradict a condition requiring no infection."
+   },
+   {
+    "id": "u23",
+    "claim_quote": "پس اگر قطعه بدون پاک‌سازی مناسب زیر لثه دفن شود، این باکتری‌ها هم زیر بافت نرم محبوس می‌شوند.",
+    "verdict": "NOT_IN_SOURCE",
     "change_kind": null,
     "source_quote": "",
     "source_ref": null,
-    "note": "The claim is attributed to the source through «در منابع علمی … [1]» and carries no opinion marker. The abstract was read in full: background on implant survival, complications, biological healing and risk factors, then the aim sentence. It never mentions submergence, burying a retained fragment under soft tissue, or any specific management option for a failed or fractured implant. It says only that the article will «discuss frequent complications of implant failure and its management», which is a topic sentence and not a statement of what that content is (F2 item 1). Under ABSTRACT_ONLY this silence is NOT_ASSESSABLE."
+    "note": "Inference after «پس», judged on its conclusion: bacteria are trapped under soft tissue when the fragment is buried without cleaning. I read the Management of Implant Fractures section and the peri-implantitis sections. The nearest sentence is «Infection from lingering germs ... may result from failure to accomplish this». It concerns failing to remove the components and the infection that may follow. It does not mention cleaning before burying or bacteria trapped under soft tissue."
+   },
+   {
+    "id": "u33",
+    "claim_quote": "نگه داشتن قطعه وقتی قابل بررسی است که خارج کردن فیکسچر خطر جراحی قابل‌توجهی داشته باشد، مثلاً به دلیل نزدیکی به ساختارهای آناتومیک حساس.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Rearranging the implant’s remnant to allow tissues to cover it or, if the implant was broken at a suitably low level, to allow tissues to repair over it may be prudent if the implant is adjacent to a critical structure, such as a neurovascular bundle or sinus cavity.",
+    "source_ref": null,
+    "note": "«قابل بررسی است» matches the hedge level of «may be prudent». The condition (proximity to a critical structure) is the source's own condition."
    }
   ],
   "counts": {
-   "matches": 0,
+   "matches": 3,
    "altered": 0,
    "reversed": 0,
-   "not_in_source": 0,
-   "not_assessable": 1,
+   "not_in_source": 1,
+   "not_assessable": 0,
    "author_view": 0,
    "not_a_claim": 0
   },
-  "assessable": 0,
-  "fidelity_score": null,
-  "level": "INSUFFICIENT_CLAIMS",
-  "provisional": true,
-  "source_conclusion": "The aim of this article is to discuss frequent complications of implant failure and its management and help clinicians in placing and restoring implants less painfully and vicariously receive some valuable experience.",
-  "fact_fa": "از ۰ ادعایی که منبع به آن پرداخته‌اند، ۰ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق ادعای کافی ندارد.",
+  "assessable": 3,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": false,
+  "source_conclusion": "Unfortunately, it is all too true that the final examination frequently comes first, followed by the lesson, which is the problem with utilizing experience as a guide.",
+  "fact_fa": "از ۳ ادعایی که منبع به آن پرداخته‌اند، ۳ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
   "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
  },
  {
@@ -40,29 +67,29 @@
   "claims": [
    {
     "id": "u8",
-    "claim_quote": "دلیل اصلی آن این است که خارج کردن فیکسچر شکسته ممکن است با از دست رفتن قابل‌توجه استخوان همراه باشد [2].",
-    "verdict": "NOT_ASSESSABLE",
+    "claim_quote": "یکی از دلایل آن این است که خارج کردن فیکسچر شکسته ممکن است با از دست رفتن قابل‌توجه استخوان همراه باشد [2].",
+    "verdict": "MATCHES",
     "change_kind": null,
-    "source_quote": "",
+    "source_quote": "In addition, complete removal of the implant could have resulted in significant bone loss at the site.",
     "source_ref": null,
-    "note": "The unit's predicate is a ranking: bone loss is called «دلیل اصلی», the main reason. Under F2 item 3 and F3 (v2.9) a ranking is one claim and is stated only by a source sentence that ranks the same reasons. The abstract gives two reasons for retaining the fixture: no infection and adequate remaining length, then bone loss introduced by «In addition». No sentence ranks them, so the ranking is silence under ABSTRACT_ONLY. Noted, not scored: the premise, that removal could cause significant bone loss, appears in «In addition, complete removal of the implant could have resulted in significant bone loss at the site.» Its hedge («could») corresponds to «ممکن است»."
+    "note": "both hedged («could» / «ممکن است»); same proposition, direction and scope"
    }
   ],
   "counts": {
-   "matches": 0,
+   "matches": 1,
    "altered": 0,
    "reversed": 0,
    "not_in_source": 0,
-   "not_assessable": 1,
+   "not_assessable": 0,
    "author_view": 0,
    "not_a_claim": 0
   },
-  "assessable": 0,
-  "fidelity_score": null,
-  "level": "INSUFFICIENT_CLAIMS",
+  "assessable": 1,
+  "fidelity_score": 100,
+  "level": "HIGH",
   "provisional": true,
   "source_conclusion": "In addition, complete removal of the implant could have resulted in significant bone loss at the site.",
-  "fact_fa": "از ۰ ادعایی که منبع به آن پرداخته‌اند، ۰ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق ادعای کافی ندارد.",
+  "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
   "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
  },
  {
@@ -78,7 +105,7 @@
     "change_kind": null,
     "source_quote": "However, sleeping implants lost on average 0.16 mm only.",
     "source_ref": null,
-    "note": "The claim is a hedged generalization («می‌توانند») of a finding the source states: submerged (sleeping) implants that never retained the overdenture lost on average 0.16 mm of marginal bone over 10 years. That makes it MATCHES under F2-ii item 1. The quoted sentence carries the preservation through «only». The earlier sentence «None of the non-sleeping or sleeping implants lost… more than 1.6 and 0.7 mm» gives an upper bound and does not by itself state that bone was kept. «مطالعات» names the studies cited; the predicate is the finding, not a relation between sources."
+    "note": "The abstract reports that submerged (sleeping) implants lost on average only 0.16 mm of bone over 10 years. The unit's «می‌توانند» makes it a hedged generalization from that stated finding, so it is MATCHES under F2-ii item 1. «مطالعات» is a plural attribution, not a relation between sources, so F2 item 4 does not apply. The sentence «None of the non-sleeping or sleeping implants lost … more than 1.6 and 0.7 mm» reports per-implant maxima for both groups together and does not state that bone was preserved, so it is not the quoted sentence."
    }
   ],
   "counts": {
@@ -111,7 +138,7 @@
     "change_kind": null,
     "source_quote": "At each observation, compared with abutment connection, the submerged non-loaded implants showed less bone loss (P-values: 1st year 0.007, 3 years 0.000, 5 years 0.002, 8 years 0.007, 12 years 0.000) than their neighbouring functional implants.",
     "source_ref": null,
-    "note": "Hedged generalization of a stated finding (F2-ii item 1): «می‌توانند» states a possibility that the source's long-term result (up to 12 years) shows. The source reports less bone loss than in loaded neighbours, not zero bone loss. The plural «مطالعات» names a finding, not a relation between sources, so the unit is judged on what this source says (F6)."
+    "note": "The claim is a hedged generalization of the source's finding (F2-ii item 1). Up to 12 years of follow-up, the submerged non-loaded implants lost less bone, 0.1 mm against 0.8 mm in the first year. The plural «مطالعات» attributes one finding to the cited studies and states no relation between them, so it is judged on what this source says."
    }
   ],
   "counts": {
@@ -142,9 +169,9 @@
     "claim_quote": "حفظ ریج زیر پونتیک با باقی گذاشتن ریشه‌ی دندان و پوشاندن آن با بافت نرم نیز در منابع گزارش شده است [5].",
     "verdict": "MATCHES",
     "change_kind": null,
-    "source_quote": "RESULTS: The submerged roots at the pontic sites preserved the surrounding periodontium without any periapical pathology.",
+    "source_quote": "The submerged roots at the pontic sites preserved the surrounding periodontium without any periapical pathology.",
     "source_ref": null,
-    "note": "The source reports the method (decoronation at crestal bone, soft tissue closure, pontic over the submerged root) and states plainly that the periodontium at the pontic site was preserved. The claim gives the same direction with no hedge."
+    "note": "the PURPOSE sentence only names the topic (\"discusses the effect\"), so it does not state the finding; the RESULTS sentence states preservation at the pontic site plainly, and the METHODS sentences describe the decoronation and soft tissue closure the claim names"
    }
   ],
   "counts": {
@@ -171,22 +198,13 @@
   "text_basis": "ABSTRACT_ONLY",
   "claims": [
    {
-    "id": "u3",
-    "claim_quote": "درباره‌ی بخش اپیکالی که در استخوان ثابت مانده، انتخاب روتین خارج کردن آن همراه با پیوند فوری استخوان است.",
-    "verdict": "NOT_ASSESSABLE",
-    "change_kind": null,
-    "source_quote": "",
-    "source_ref": null,
-    "note": "The unit's predicate is that removal with immediate grafting is the routine choice. The abstract never says what is routine or standard practice. It only describes this procedure in eight patients and calls it 'a viable treatment option'. That shares the subject but has a different predicate, so it is a neighbouring proposition (F2 item 2) and counts as silence under ABSTRACT_ONLY."
-   },
-   {
     "id": "u16",
     "claim_quote": "اما حجم استخوان را می‌توان با خارج کردن قطعه و پیوند فوری هم بازسازی کرد [6].",
     "verdict": "MATCHES",
     "change_kind": null,
     "source_quote": "In conclusion, immediate reconstruction of the hard tissue after removal of a fractured dental implant is a viable treatment option.",
     "source_ref": null,
-    "note": "«می‌توان» states a capability, not a hedge (F2-ii, like «can»), and the source shows that capability. The source also says sufficient bone was present after 4 months of healing. The claim names no site, while the source tested the posterior mandible. A 'can' statement that this finding demonstrates is not a scope change (F2-ii item 1)."
+    "note": "«می‌توان» reports a capability and is not a hedge (F2-ii). The source states the same proposition plainly. The Results sentence on sufficient bone after 4 months supports it but does not name the removal and the immediate grafting, so the conclusion sentence is the one that states the claim whole."
    }
   ],
   "counts": {
@@ -194,7 +212,7 @@
    "altered": 0,
    "reversed": 0,
    "not_in_source": 0,
-   "not_assessable": 1,
+   "not_assessable": 0,
    "author_view": 0,
    "not_a_claim": 0
   },
@@ -206,7 +224,39 @@
   "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
   "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
  },
- null,
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "FULL_TEXT",
+  "claims": [
+   {
+    "id": "u18",
+    "claim_quote": "اما این رویکرد در منابع علمی به‌ندرت گزارش شده است [7].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "It is not common to report in the literature about\ncomplications during intraoral dental implant removal and\nits immediate approach during implant surgery.",
+    "source_ref": null,
+    "note": "The source itself makes this statement about the literature, so it is compared normally (F2 item 4). The pointing phrase «این رویکرد» refers to the immediate approach after implant removal. «به‌ندرت» is equivalent to «not common», with the same direction and the same hedge level."
+   }
+  ],
+  "counts": {
+   "matches": 1,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 1,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": false,
+  "source_conclusion": "As observed in this case report, the osseointegration of the immediate implant placed in the presence of an implant remnant left after its partial explantation did not show any functional or aesthetic alteration that affected the result of the treatment.",
+  "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
  {
   "des_version": "3.7",
   "mode": "FIDELITY",
@@ -220,7 +270,7 @@
     "change_kind": null,
     "source_quote": "",
     "source_ref": null,
-    "note": "The unit asserts two things: if bone around the retained fragment has resorbed, its outer surface is contaminated, and new bone will not attach to it even after debridement. The abstract reports bone resorption around the fixture in this case only as a radiographic finding ('The radiographs show alveolar bone resorption around the fixture'). It says nothing about contamination of the implant surface, debridement, or re-osseointegration. The 'if' clause is a condition, not an assertion, so the asserted halves are silent in the abstract. The unit's own markers [8] and [9] point to other references."
+    "note": "The opening clause («if bone has resorbed around the fragment») is only the condition of the unit. The abstract reports bone resorption around this fixture, but it says nothing about it as a condition for the claim. The claim itself has two halves: (1) the outer surface of the fragment is contaminated, and (2) new bone does not attach to it even after debridement. The abstract is silent on both. Read: the whole abstract. It covers causative factors, the case, the radiographs, the metallurgical analysis, the galvanic mechanism, and treatment planning. It contains no wording on surface contamination, debridement or re-osseointegration. The citations [8] and [9] suggest other sources."
    }
   ],
   "counts": {
@@ -253,7 +303,7 @@
     "change_kind": null,
     "source_quote": "It was demonstrated that re-osseointegration failed to occur to implant surfaces (standard) exposed to bacterial contamination, but did consistently occur at sites where a pristine implant component was placed in the bone defect following surgical debridement.",
     "source_ref": null,
-    "note": "Same direction, no hedge on either side: the Results sentence states the failure plainly. The hedged Conclusion is about surface quality in general and does not govern. The source tested an exposed, contaminated, debrided implant surface after peri-implantitis bone loss, which is the claim's own condition. The unit names no species, so nothing is widened."
+    "note": "the outcome half (no new bone on a contaminated surface after debridement) is stated plainly in Results. The premise half (bone loss implies a contaminated outer surface) is addressed only through the peri-implantitis design and the phrase 'exposed to bacterial contamination'. The verdict follows the stated outcome half."
    }
   ],
   "counts": {
@@ -281,12 +331,12 @@
   "claims": [
    {
     "id": "u21",
-    "claim_quote": "باکتری‌ها از طریق ریزفاصله‌ی اتصال فیکسچر و اباتمنت وارد فضای داخلی ایمپلنت می‌شوند و در آنجا یک مخزن باکتریایی تشکیل می‌دهند [10].",
+    "claim_quote": "باکتری‌ها به فضای داخلی ایمپلنت نفوذ می‌کنند و در آنجا یک مخزن باکتریایی تشکیل می‌دهند [10].",
     "verdict": "MATCHES",
     "change_kind": null,
     "source_quote": "Microbial penetration inside the implants internal cavity produces a bacterial reservoir that is associated with an area of inflamed connective tissue facing the fixture-abutment junction.",
     "source_ref": null,
-    "note": "F3 precedence: the half on penetration into the internal cavity and formation of a bacterial reservoir is stated in this sentence; the half naming the entry route (the fixture-abutment microgap) is not addressed by the abstract (NOT_ASSESSABLE) and does not decide the verdict."
+    "note": ""
    },
    {
     "id": "u39",
@@ -295,7 +345,7 @@
     "change_kind": null,
     "source_quote": "From baseline to the 3-month examination, the total bacterial counts underwent a significant reduction only in the TG.",
     "source_ref": null,
-    "note": "The Results sentence states the reduction plainly and comes before the hedged conclusion («appears to be an effective method»), so the unhedged past-tense claim matches it (F2-ii). The plural «در مطالعات» is read as attribution to the cited work. No relation between several sources is asserted."
+    "note": "The results sentence states the reduction plainly, so the hedged conclusion ('appears to be an effective method') does not make the claim HEDGE_REMOVED (F2-ii). The TG is the chlorhexidine-gel group. The plural 'مطالعات' cites one source [10] and states this source's finding, not a relation across studies."
    }
   ],
   "counts": {
@@ -315,7 +365,39 @@
   "fact_fa": "از ۲ ادعایی که منبع به آن پرداخته‌اند، ۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
   "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
  },
- null,
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "FULL_TEXT",
+  "claims": [
+   {
+    "id": "u26",
+    "claim_quote": "پوشیده شدن قطعه با لثه هم لزوماً به معنی سالم ماندن استخوان اطراف آن نیست [11].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Clinical and radiographic examinations revealed that soft tissue had completely covered the coronal threads of the fractured fixture, with a circumferential osseous trough surrounding the coronal aspect of the remaining fragment that extended 2 mm apically.",
+    "source_ref": null,
+    "note": "The claim generalises the reported case with a hedge (لزوماً … نیست): soft tissue fully covered the fragment while a circumferential osseous trough surrounded it. A possibility shown by the finding counts as a hedged generalization (F2-ii item 1), not HEDGE_ADDED."
+   }
+  ],
+  "counts": {
+   "matches": 1,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 1,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": false,
+  "source_conclusion": "The periodic monitoring for signs of occlusal overload is also essential.",
+  "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
  {
   "des_version": "3.7",
   "mode": "FIDELITY",
@@ -324,12 +406,12 @@
   "claims": [
    {
     "id": "u40",
-    "claim_quote": "همچنین مطالعات آزمایشگاهی نشان داده‌اند مواد ضدعفونی‌کننده می‌توانند آلودگی میکروبی را کاهش دهند، اما قادر به حذف کامل آن نیستند [12].",
-    "verdict": "MATCHES",
-    "change_kind": null,
+    "claim_quote": "همچنین در یک مطالعه‌ی آزمایشگاهی، ژل کلرهگزیدین و مواد سیلنت داخل ایمپلنت توانستند ورود باکتری را کاهش دهند، اما نتوانستند به‌طور کامل از آن جلوگیری کنند [12].",
+    "verdict": "ALTERED",
+    "change_kind": "HEDGE_REMOVED",
     "source_quote": "No pretreatment could hinder bacterial leakage in all cases, but all applied agents could reduce bacterial burden significantly (P < .05).",
     "source_ref": null,
-    "note": "Both halves are stated in one Results sentence. The reduction half keeps the source's modal: «could» is on F2-ii's hedge list and «می‌توانند» repeats it. The incomplete-elimination half matches «No pretreatment could hinder bacterial leakage in all cases». Limiting the finding to the disinfectant is a narrowing to a subset the source tested: the source names chlorhexidine gel as its disinfectant agent, alongside two sealants. Narrowing is not a change (F2-i)."
+    "note": "Two halves. Reduction half: the conclusion states it plainly ('can help reduce bacterial load'; 'can' is not a hedge), so MATCHES. Incomplete-prevention half: stated only in the results sentence with 'could', which F2-ii counts as a hedge in every sentence. The claim's past-tense «نتوانستند» is not on the Persian hedge list and no unhedged sentence states it, so HEDGE_REMOVED. F3 precedence: ALTERED > MATCHES. Direction, population (in vitro, internal cavity) and agents agree with the source."
    },
    {
     "id": "u41",
@@ -338,12 +420,12 @@
     "change_kind": null,
     "source_quote": "",
     "source_ref": null,
-    "note": "This is a claim about the literature as a whole: that the effect on broken fragments left submerged has not been studied. It cannot be decided from one source (F2 item 4). The abstract also does not mention fractured or submerged implant parts; it addresses intact implant-abutment assemblies only. Silence under ABSTRACT_ONLY."
+    "note": "The unit claims that the literature has not directly studied broken fragments left submerged. That is a relation across sources (F2 item 4), so it is silent in a one-source call. The abstract also never mentions broken fragments or submerged retention. Under ABSTRACT_ONLY, silence is NOT_ASSESSABLE."
    }
   ],
   "counts": {
-   "matches": 1,
-   "altered": 0,
+   "matches": 0,
+   "altered": 1,
    "reversed": 0,
    "not_in_source": 0,
    "not_assessable": 1,
@@ -351,11 +433,11 @@
    "not_a_claim": 0
   },
   "assessable": 1,
-  "fidelity_score": 100,
-  "level": "HIGH",
+  "fidelity_score": 50,
+  "level": "LOW",
   "provisional": true,
   "source_conclusion": "CONCLUSION: The application of products to reduce bacterial invasion can help reduce bacterial load to a minimum and therefore can be helpful in minimizing the cofactors that contribute to the development of peri-implantitis.",
-  "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
-  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۰ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق پایین.",
+  "interpretation_fa": "موارد تغییریافته یا برعکس: «همچنین در یک مطالعه‌ی آزمایشگاهی، ژل کلرهگزیدین و …» (قاطع‌تر از منبع)."
  }
 ]

@@ -570,7 +570,97 @@
   },
   {
    "des_version": "3.7",
-   "error": "INSUFFICIENT_TEXT"
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "Immediate implant replacement after partial explantation of malpositioned dental implant: Case report and follow-up",
+    "authors": "Espinoza Espinoza DAK, Guerrero ME, Cáceres La Torre OA",
+    "year": 2019,
+    "journal": "Journal of Osseointegration",
+    "doi": "10.23805/JO.2019.11.03.13"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 30,
+    "anchor": "single-patient case report (THERAPY case series / case report row, 30)",
+    "evidence_quote": "Case report In this case, an immediate implant was placed in the"
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "absent: single-arm, single-patient report with no comparator, adjustment, matching or restriction; Introduction, Case report, Treatment planning, Surgical procedure, Follow-up, Discussion and Conclusion read; no confounding/adjustment/control wording anywhere. The Conclusion's claim that the approach 'reduces the duration of the treatment and the number of surgical procedures' is a comparative claim drawn from a single arm, which is also a critical flaw (no control group)"
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "absent: no eligibility criteria and no account of how this patient was chosen for reporting; the Case report section only describes one referred patient, which is a description of the case, not a selection safeguard; Introduction, Case report and Discussion read"
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "low",
+      "evidence_quote": "dental implant (Alvim CM -Neodent™, Brasil), inserted at",
+      "note": "the intervention (partial explantation by osteotomy and counter torque ratchet, immediate placement of a named implant, GBR) is fully specified in the Surgical procedure section"
+     },
+     {
+      "domain": "missing data",
+      "rating": "some_concerns",
+      "evidence_quote": "maintenance therapy every six months. However, she did",
+      "note": "the text states the patient missed the scheduled maintenance visits and returned only at 2 years; the intermediate follow-up data between year 1 and year 2 are missing"
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "some_concerns",
+      "evidence_quote": "scan was taken after six months post rehabilitation",
+      "note": "outcomes measured by CBCT, periapical radiography, clinical examination and oral hygiene index; no examiner calibration, blinding or measurement protocol described"
+     }
+    ],
+    "multiplier": 0.3
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "The authors declare that they have no conflict of",
+     "note": "conflict-of-interest statement present"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 2,
+     "evidence_quote": "A 53 year-old caucasian female patient was referred by",
+     "note": "single patient, no justification of sample; not assessed by ROBINS-I; scaled 5 × 30 ÷ 100 = 1.5 → 2"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 1,
+     "evidence_quote": "affected the outcome of the treatment after 2 years of follow-up.",
+     "note": "implant success claim resting on 2 years of follow-up (<3y); scaled 3 × 30 ÷ 100 = 0.9 → 1"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 6,
+   "band": "E",
+   "provisional": false,
+   "fact_fa": "امتیاز DES این مقاله ۶ و در band E (سطح background / opinion) برای پرسش THERAPY است.",
+   "interpretation_fa": "این یک case report تک‌بیمار بدون گروه کنترل است، پس نتیجه‌ی آن فقط نشان می‌دهد که گذاشتن implant فوری کنار باقی‌مانده‌ی تیتانیوم در یک بیمار تا دو سال مشکل عملکردی نداشته است. ادعای کوتاه‌تر شدن درمان مقایسه‌ای است و از یک بیمار قابل نتیجه‌گیری نیست. ارزش آن در حد نشان دادن امکان‌پذیری یک راه‌حل intraoperative است."
   },
   {
    "des_version": "3.7",
@@ -855,7 +945,97 @@
   },
   {
    "des_version": "3.7",
-   "error": "INSUFFICIENT_TEXT"
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "Removal and Replacement of a Fractured Dental Implant: Case Report",
+    "authors": "Muroff FI",
+    "year": 2003,
+    "journal": "Implant Dentistry",
+    "doi": "10.1097/01.ID.0000084168.57434.F1"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 30,
+    "anchor": "single-patient case report (THERAPY case series / case report row, 30)",
+    "evidence_quote": "Replacement of a Fractured Implant: Case Report"
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "absence: no statement of any confounder, comparison or control of alternative explanations in the introduction, case description or summary. Read for confounding, adjustment, control or comparison wording; none found. Causes of the fracture are discussed only as the author's attribution, which is not a confounding safeguard."
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "absence: no eligibility criteria and no account of how or why this patient was selected for report. The case description only describes the patient («A 49-year-old male, in good health...»), which is a design or description statement, not a selection safeguard (3b-ii)."
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "low",
+      "evidence_quote": "The fractured fixture was removed with a trephine which created a 4.3 mm osteotomy.",
+      "note": "the intervention is described in full: trephine removal, modified Summers osteotome sinus elevation with Bio-Oss, and insertion of a 5 × 10 mm Mark III fixture."
+     },
+     {
+      "domain": "missing data",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "absence: read the case description, figure legends and summary for any statement on follow-up completeness, losses or data handling. None was found. The report covers one patient to restoration about 6 to 8 months after placement, and it gives no account of later follow-up or of missing outcome data."
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "absence: no outcome criteria, assessor, calibration or blinding is described in the case description or summary. Outcomes appear only as results («A radiograph revealed the altered level...», «satisfied both functional and esthetic requirements»). Under 3b-ii, a result does not address the measurement safeguard."
+     }
+    ],
+    "multiplier": 0.3
+   },
+   "penalties": [
+    {
+     "item": "conflict-of-interest statement",
+     "base_points": 8,
+     "points": 2,
+     "evidence_quote": "",
+     "note": "read the author block, the correspondence block and the end of the text. No conflict-of-interest or funding declaration appears anywhere, although named commercial products (Nobel Biocare, Bio-Oss, Summers Osteotome Kit) are used."
+    },
+    {
+     "item": "prospective trial registration",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "applies to RCTs only; this paper is a case report."
+    },
+    {
+     "item": "sample size justification / power analysis",
+     "base_points": 5,
+     "points": 2,
+     "evidence_quote": "",
+     "note": "this is a primary clinical report with one patient, and the text gives no justification for that sample. The rule is applied as written, not as a judgement on the case-report format."
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 1,
+     "evidence_quote": "Photograph 2 months after the insertion of the final ceramic fused to preciousmetal restoration.",
+     "note": "the paper claims «successfully managed» for the replacement implant, but the last documented follow-up is 2 months after crown insertion (about 8 months after placement). That is well under 3 years for an implant-success claim."
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 4,
+   "band": "E",
+   "provisional": false,
+   "fact_fa": "این مقاله امتیاز DES برابر ۴ از ۱۰۰ و band E (سطح پس‌زمینه یا نظر) را در نوع پرسش THERAPY گرفته است.",
+   "interpretation_fa": "این مقاله گزارش یک بیمار است. در آن یک ایمپلنت شکسته با trephine خارج شده، کف سینوس با osteotome و Bio-Oss بالا رفته و در همان جلسه یک fixture پهن‌تر گذاشته شده است. هیچ گروه مقایسه‌ای در کار نیست و پیگیری ثبت‌شده به یک سال هم نمی‌رسد. ارزشش در نشان دادن گام‌به‌گام یک تکنیک ممکن است. دلیلی بر موفقیت یا برتری این روش نیست."
   },
   {
    "des_version": "3.7",
