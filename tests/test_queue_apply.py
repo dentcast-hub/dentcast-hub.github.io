@@ -499,11 +499,14 @@ class LinkerAndTemplateTests(unittest.TestCase):
              "keywords": ["کلیدواژه"], "credit": {"mode": "none"}, "images": [], "links_48": [],
              "pillar": {"primary": "treatment-planning", "subtopic": None, "secondary": []}, "explore_49": []}
         for lang in ("fa", "en"):
-            page, _, _ = qa.build_chairside_page(prev + 1, prev, m, "2026-11-27", item, lang)
+            # Hard Rule 12: the newest page may be Persian-only, so the English
+            # page is cloned from the newest English page, as queue_apply does.
+            tpl = prev if lang == "fa" else qa.english_template_number("chairside", prev + 1)
+            page, _, _ = qa.build_chairside_page(prev + 1, tpl, m, "2026-11-27", item, lang)
             page = page.replace("\r\n", "\n")
             self.assertTrue(re.search(r'(?s)<a class="lang-btn".*?\n  </a>\n\n<p>', page), lang)
             self.assertTrue('\n\n  <p class="dc-disclaimer">' in page, lang)
-            self.assertFalse(f"chairside-{prev}.html" in page, lang)
+            self.assertFalse(f"chairside-{tpl}.html" in page, lang)
 
 
 class SwapTextTests(unittest.TestCase):
