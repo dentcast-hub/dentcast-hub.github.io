@@ -68376,5 +68376,64 @@
     "fidelity": [
       null
     ]
+  },
+  "chairside/chairside-59": {
+    "scored_at": "2026-11-28",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "COMMENTARY",
+        "question_type": null,
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "درخواست کوتاه کردن تاج، بدون هدف مشخص",
+          "authors": "دکتر فواد شهابیان",
+          "year": 2026,
+          "journal": "",
+          "doi": ""
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": null,
+        "q_method": null,
+        "penalties": null,
+        "commentary_checklist": [
+          {
+            "item": "reasoning chain is explicit",
+            "points": 4,
+            "evidence_quote": "اگر منظور فقط برداشتن تاج است، این کار غیرعادی است، چون ریشه‌ای که محل عفونت است بدون درمان در استخوان می‌ماند.",
+            "note": ""
+          },
+          {
+            "item": "relationship to published evidence is stated",
+            "points": 0,
+            "evidence_quote": "",
+            "note": "متن هیچ ارجاع یا موضع‌گیری‌ای نسبت به شواهد منتشرشده ندارد و نبودِ شواهد را هم اعلام نمی‌کند؛ نقل قولی برای این مورد پیدا نشد."
+          },
+          {
+            "item": "scope of the claim is bounded",
+            "points": 3,
+            "evidence_quote": "اما شرطش این است که ریشه‌ای که در استخوان می‌ماند، خودش منبع عفونت نباشد.",
+            "note": ""
+          },
+          {
+            "item": "explicitly labeled as experience/opinion, not evidence",
+            "points": 3,
+            "evidence_quote": "Chairside متن‌های آموزشی یا کیس‌ریپورت نیستند؛ ثبت لحظه‌های واقعی و مسیر فکر بالینی‌اند.",
+            "note": "اعلانِ سطحِ بخش، از chairside/index.html؛ متن خودِ صفحه برچسب تجربه ندارد."
+          }
+        ],
+        "des_score": 15,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "این نوشته‌ی Chairside از نوع COMMENTARY است و امتیاز DES آن ۱۵ در باند E است.",
+        "interpretation_fa": "این متن یک موقعیت بالینی واقعی را با زنجیره‌ی استدلال روشن ثبت می‌کند و شرط کرونکتومی در بیمار با ریسک MRONJ را صریح بیان می‌کند. نسبتش با شواهد منتشرشده گفته نشده، پس جایگاهش تجربه‌ی بالینی است. ارزش عملی آن در نشان دادن این است که مسئولیت درمان با دستور ارجاع منتقل نمی‌شود و روشن شدن هدف یک ارجاع مبهم پیش از اقدام، بخشی از مراقبت از بیمار است."
+      }
+    ],
+    "fidelity": [
+      null
+    ]
   }
 }
