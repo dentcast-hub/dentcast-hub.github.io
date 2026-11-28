@@ -1042,6 +1042,38 @@ def article_section(pillar):
     return seen.most_common(1)[0][0]
 
 
+def insight_social_image(doc, imgs, img_url):
+    """An image is optional on an Insight page. The template's own social image
+    (JSON-LD `image`, og:image with its size, twitter:image) comes out whatever it
+    was; an item with images gets its first figure there, as insight-120/122 carry
+    it, and an item without images carries none, as insight-121 does."""
+    doc = re.sub(r'\n[ \t]*"image": "https://dentcast\.org/insight/[^"]*",(?=\n)', "", doc)
+    doc = re.sub(r'\n[ \t]*<meta property="og:image(?::width|:height)?" content="[^"]*">(?=\n)', "", doc)
+    doc = re.sub(r'\n[ \t]*<meta name="twitter:image" content="[^"]*">(?=\n)', "", doc)
+    if not imgs:
+        return doc
+    first = sorted(imgs)[0]
+    url = SITE + img_url(first)
+    w_, h_ = imgs[first]["w"], imgs[first]["h"]
+    def after(doc, pat, add, what):
+        mm = list(re.finditer(pat, doc))
+        if len(mm) != 1:
+            refuse("TEMPLATE_REGION", f"template region «{what}» found {len(mm)} times, expected once")
+        ind = mm[0].group(1)
+        return doc[:mm[0].end()] + "".join("\n" + ind + x for x in add) + doc[mm[0].end():]
+    mm = list(re.finditer(r'\n([ \t]*)"mainEntityOfPage": \{', doc))
+    if len(mm) != 1:
+        refuse("TEMPLATE_REGION", f"template region «JSON-LD mainEntityOfPage» found {len(mm)} times, expected once")
+    doc = doc[:mm[0].start()] + "\n" + mm[0].group(1) + '"image": ' + json.dumps(url) + "," + doc[mm[0].start():]
+    doc = after(doc, r'(?m)^([ \t]*)<meta property="og:url" content="[^"]*">', [
+        f'<meta property="og:image" content="{attr(url)}">',
+        f'<meta property="og:image:width" content="{w_}">',
+        f'<meta property="og:image:height" content="{h_}">'], "og:url")
+    doc = after(doc, r'(?m)^([ \t]*)<meta name="twitter:card" content="[^"]*">',
+                [f'<meta name="twitter:image" content="{attr(url)}">'], "twitter:card")
+    return doc
+
+
 def build_insight_page(n, prev, m, date, item, lang="fa"):
     c = CATEGORIES["insight"]
     sub = "en/" if lang == "en" else ""
@@ -1081,6 +1113,7 @@ def build_insight_page(n, prev, m, date, item, lang="fa"):
         w_, h_ = webp_size((item / img["file"]).read_bytes())
         imgs[img["n"]] = {**img, "w": w_, "h": h_}
     img_url = lambda k: "/insight/" + c["image"].format(n=n, k=int(k))
+    doc = insight_social_image(doc, imgs, img_url)
     src = (item / "01-متن.md").read_text(encoding="utf-8") if lang == "fa" else m["body_en"]
     body_md, tail = split_tail(src)
     linker = Linker(m["links_48"]) if lang == "fa" else None
