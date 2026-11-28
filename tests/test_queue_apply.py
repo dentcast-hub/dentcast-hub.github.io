@@ -509,6 +509,46 @@ class LinkerAndTemplateTests(unittest.TestCase):
             self.assertFalse(f"chairside-{tpl}.html" in page, lang)
 
 
+class InsightSocialImageTests(unittest.TestCase):
+    """An image is optional on an Insight item: a template with a social image
+    (insight-122) or without one (insight-121) builds an item with or without
+    images, and no template image is left behind (TEMPLATE_RESIDUE)."""
+
+    def build(self, prev, with_img, lang="fa"):
+        item = Path(tempfile.mkdtemp()) / "90-insight-test"
+        item.mkdir()
+        fig = "[[تصویر:01]]\n\n" if with_img else ""
+        (item / "01-متن.md").write_text("پاراگراف آغازین.\n\n" + fig + "پاراگراف دوم.\n", encoding="utf-8")
+        images = []
+        if with_img:
+            (item / "03-تصاویر").mkdir()
+            (item / "03-تصاویر" / "01.webp").write_bytes((qa.ROOT / "chairside" / "cs59-2.webp").read_bytes())
+            images = [{"n": "01", "file": "03-تصاویر/01.webp", "alt_fa": "الت", "alt_en": "alt",
+                       "caption_fa": "زیرنویس", "caption_en": "caption"}]
+        m = {"category": "insight", "title_fa": "عنوان آزمایشی", "caption_fa": "کپشن آزمایشی",
+             "title_en": "Test title", "caption_en": "Test caption", "body_en": "First.\n\n" + fig + "Second.",
+             "keywords": ["کلیدواژه"], "credit": {"mode": "none"}, "images": images, "links_48": [],
+             "pillar": {"primary": "treatment-planning", "subtopic": None, "secondary": []}, "explore_49": []}
+        page, files, _ = qa.build_insight_page(123, prev, m, "2026-11-28", item, lang)
+        return page, files
+
+    def test_image_is_optional_whatever_the_template(self):
+        url = "https://dentcast.org/insight/insight123-1.webp"
+        for prev in (121, 122):
+            page, files = self.build(prev, True)
+            self.assertEqual(page.count(f'"image": "{url}"'), 1, prev)
+            self.assertEqual(page.count(f'<meta property="og:image" content="{url}">'), 1, prev)
+            self.assertEqual(page.count(f'<meta name="twitter:image" content="{url}">'), 1, prev)
+            self.assertEqual(list(files), ["insight/insight123-1.webp"], prev)
+            page, files = self.build(prev, False)
+            self.assertNotIn("og:image", page, prev)
+            self.assertNotIn("twitter:image", page, prev)
+            self.assertNotRegex(page, r"insight\d+-\d+\.webp", prev)
+            self.assertEqual(files, {}, prev)
+            for s in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S):
+                json.loads(s)
+
+
 class SwapTextTests(unittest.TestCase):
     """Title/caption swap is context-aware: JSON-LD gets JSON escaping, markup
     gets HTML escaping (insight/insight-104 shipped a raw newline in JSON-LD)."""
