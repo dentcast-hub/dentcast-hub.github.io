@@ -46254,64 +46254,64 @@
           ]
         }
       ]
+    },
+    "chairside/chairside-59": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/chairside/chairside-59.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا در بیمار با ریسک MRONJ می‌توان روی دندانی که ریشه‌اش منبع عفونت است کرونکتومی انجام داد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. در کرونکتومی تاج برداشته می‌شود و ریشه داخل استخوان می‌ماند، و شرط این کار این است که ریشه‌ای که در استخوان می‌ماند خودش منبع عفونت نباشد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا مسئولیت درمانی که به دستور همکار ارجاع‌دهنده انجام می‌شود به ارجاع‌دهنده منتقل می‌شود؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. اگر کاری که دندانپزشک انجام می‌دهد به بیمار آسیب بزند، خودش مسئول است و نمی‌تواند به دستور ارجاع‌دهنده استناد کند."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا انجام یک کار بدون هدف مشخص روی دندان بیمار مشکوک به MRONJ می‌تواند به او آسیب بزند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله. بیمار ممکن است فکر کند درمانی برایش انجام شده و پیگیری درمان اصلی را کنار بگذارد، و در بیمار با احتمال MRONJ این تأخیر می‌تواند به ضررش تمام شود."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/chairside/chairside-59.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-59.html#flashcards-c1",
+              "name": "کرونکتومی (Coronectomy)",
+              "description": "برداشتن تاج دندان و باقی گذاشتن ریشه داخل استخوان، که در بیمار با ریسک MRONJ به‌جای کشیدن دندان مطرح می‌شود تا ساکت باز نشود.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-59.html#flashcards-c2",
+              "name": "دو حالت ممکن برای درخواست برداشتن تاج دندانی با ریشه‌ی عفونی",
+              "description": "اگر برداشتن تاج همراه درمان ریشه باشد، متخصص ریشه خودش آن را انجام می‌دهد؛ اگر فقط برداشتن تاج منظور باشد، ریشه‌ی عفونی بدون درمان در استخوان می‌ماند و درخواست غیرعادی است.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
-  },
-  "chairside/chairside-59": {
-    "faqPages": [
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "@id": "https://dentcast.org/chairside/chairside-59.html#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "آیا در بیمار با ریسک MRONJ می‌توان روی دندانی که ریشه‌اش منبع عفونت است کرونکتومی انجام داد؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "خیر. در کرونکتومی تاج برداشته می‌شود و ریشه داخل استخوان می‌ماند، و شرط این کار این است که ریشه‌ای که در استخوان می‌ماند خودش منبع عفونت نباشد."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "آیا مسئولیت درمانی که به دستور همکار ارجاع‌دهنده انجام می‌شود به ارجاع‌دهنده منتقل می‌شود؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "خیر. اگر کاری که دندانپزشک انجام می‌دهد به بیمار آسیب بزند، خودش مسئول است و نمی‌تواند به دستور ارجاع‌دهنده استناد کند."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "آیا انجام یک کار بدون هدف مشخص روی دندان بیمار مشکوک به MRONJ می‌تواند به او آسیب بزند؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "بله. بیمار ممکن است فکر کند درمانی برایش انجام شده و پیگیری درمان اصلی را کنار بگذارد، و در بیمار با احتمال MRONJ این تأخیر می‌تواند به ضررش تمام شود."
-            }
-          }
-        ]
-      }
-    ],
-    "definedTermSets": [
-      {
-        "@context": "https://schema.org",
-        "@type": "DefinedTermSet",
-        "@id": "https://dentcast.org/chairside/chairside-59.html#flashcards",
-        "hasDefinedTerm": [
-          {
-            "@type": "DefinedTerm",
-            "@id": "https://dentcast.org/chairside/chairside-59.html#flashcards-c1",
-            "name": "کرونکتومی (Coronectomy)",
-            "description": "برداشتن تاج دندان و باقی گذاشتن ریشه داخل استخوان، که در بیمار با ریسک MRONJ به‌جای کشیدن دندان مطرح می‌شود تا ساکت باز نشود.",
-            "source": "authored"
-          },
-          {
-            "@type": "DefinedTerm",
-            "@id": "https://dentcast.org/chairside/chairside-59.html#flashcards-c2",
-            "name": "دو حالت ممکن برای درخواست برداشتن تاج دندانی با ریشه‌ی عفونی",
-            "description": "اگر برداشتن تاج همراه درمان ریشه باشد، متخصص ریشه خودش آن را انجام می‌دهد؛ اگر فقط برداشتن تاج منظور باشد، ریشه‌ی عفونی بدون درمان در استخوان می‌ماند و درخواست غیرعادی است.",
-            "source": "authored"
-          }
-        ]
-      }
-    ]
   }
 }

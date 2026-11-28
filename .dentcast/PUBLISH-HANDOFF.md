@@ -62,6 +62,157 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
           ]
         },
         {
+          "from_step": "C.4.11",
+          "kind": "dependency_invalidation_v1",
+          "reason": "Runner Phase F (run 46164350626) failed: FAQ/flashcard entry was appended at the top level of plus/faq-corpus.json instead of under byContent; reproduced locally (4.11 cards, 4.12 quiz, 8 flashcards FAIL). Fix: move the entry under byContent.",
+          "superseded": {
+            "approvals": [
+              {
+                "decision": "\u062f\u0631\u062e\u0648\u0627\u0633\u062a \u06a9\u0648\u062a\u0627\u0647 \u06a9\u0631\u062f\u0646 \u062a\u0627\u062c\u060c \u0628\u062f\u0648\u0646 \u0647\u062f\u0641 \u0645\u0634\u062e\u0635",
+                "evidence": [
+                  "founder-supplied, copied verbatim (Hard Rule 16)"
+                ],
+                "scope": "title",
+                "status": "confirmed"
+              },
+              {
+                "decision": "\u0628\u06cc\u0645\u0627\u0631 \u0628\u0627 \u0627\u062d\u062a\u0645\u0627\u0644 MRONJ \u0648 \u0628\u062f\u0648\u0646 \u0646\u0627\u0645\u0647 \u0628\u0631\u0627\u06cc \u06a9\u0648\u062a\u0627\u0647 \u06a9\u0631\u062f\u0646 \u062a\u0627\u062c \u062f\u0646\u062f\u0627\u0646 \u06f6 \u0627\u0631\u062c\u0627\u0639 \u0634\u062f\u0647 \u0628\u0648\u062f. \u062c\u0631\u0627\u062d \u0627\u0645\u06a9\u0627\u0646 \u06a9\u0631\u0648\u0646\u06a9\u062a\u0648\u0645\u06cc \u0631\u0627 \u0645\u0637\u0631\u062d \u06a9\u0631\u062f\u0647 \u0628\u0648\u062f\u060c \u0627\u0645\u0627 \u0631\u06cc\u0634\u0647\u200c\u06cc \u0647\u0645\u06cc\u0646 \u062f\u0646\u062f\u0627\u0646 \u0644\u0648\u0633\u0646\u0633\u06cc \u062f\u0627\u0634\u062a \u0648 \u062f\u0631\u0645\u0627\u0646\u06cc \u0631\u0648\u06cc\u0634 \u0627\u0646\u062c\u0627\u0645 \u0646\u0634\u062f\u0647 \u0628\u0648\u062f. \u0642\u0628\u0644 \u0627\u0632 \u06cc\u06a9 \u06a9\u0627\u0631 \u0628\u0631\u06af\u0634\u062a\u200c\u0646\u0627\u067e\u0630\u06cc\u0631\u060c \u0647\u062f\u0641\u0634 \u0628\u0627\u06cc\u062f \u0631\u0648\u0634\u0646 \u0634\u0648\u062f.",
+                "evidence": [
+                  "agent proposal under standing acceptance (Hard Rule 14)"
+                ],
+                "scope": "caption",
+                "status": "confirmed"
+              }
+            ],
+            "delivery": [],
+            "inputs": [],
+            "steps": [
+              {
+                "evidence": [
+                  "4.11: 2 authored DefinedTerms in plus/faq-corpus.json (#flashcards-c1 \u06a9\u0631\u0648\u0646\u06a9\u062a\u0648\u0645\u06cc, #flashcards-c2 two cases of crown-removal request); FAQ pairs are decision-shaped, none converted"
+                ],
+                "id": "C.4.11",
+                "module": "07-flashcards-and-quiz.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [
+                  "4.12: FAQPage with 3 standalone yes/no questions (verdicts \u062e\u06cc\u0631/\u062e\u06cc\u0631/\u0628\u0644\u0647), no deixis, answers grounded in body; 3 binary questions for the quiz bank. 4.12-\u0628: written at 5.6"
+                ],
+                "id": "C.4.12",
+                "module": "07-flashcards-and-quiz.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [],
+                "id": "C.4.14",
+                "module": "09-challenge.md",
+                "reason": "ordinary post, not a Challenge (Question 4.9)",
+                "status": "skipped"
+              },
+              {
+                "evidence": [
+                  "5.0: questions: \u00ab\u062c\u0631\u0627\u062d \u06af\u0641\u062a\u0647 \u06a9\u0631\u0648\u0646\u06a9\u062a\u0648\u0645\u06cc \u06a9\u0646\u0645 \u0628\u0631\u0627\u06cc \u0628\u06cc\u0645\u0627\u0631 MRONJ \u0648\u0644\u06cc \u0631\u06cc\u0634\u0647 \u0639\u0641\u0648\u0646\u062a \u062f\u0627\u0631\u0647\u00bb\u060c \u00ab\u0627\u0631\u062c\u0627\u0639 \u0628\u062f\u0648\u0646 \u0647\u062f\u0641 \u0645\u0634\u062e\u0635 \u0627\u0632 \u0647\u0645\u06a9\u0627\u0631 \u0631\u0648 \u0627\u0646\u062c\u0627\u0645 \u0628\u062f\u0645\u061f\u00bb\u060c \u00ab\u0645\u0633\u0626\u0648\u0644\u06cc\u062a \u06a9\u0627\u0631\u06cc \u06a9\u0647 \u0628\u0647 \u062f\u0633\u062a\u0648\u0631 \u0627\u0631\u062c\u0627\u0639\u200c\u062f\u0647\u0646\u062f\u0647 \u0627\u0646\u062c\u0627\u0645 \u0645\u06cc\u062f\u0645 \u0628\u0627 \u06a9\u06cc\u0647\u061f\u00bb. Reused canonical: #\u0648\u06cc\u0632\u06cc\u062a (series), #MRONJ (1 page; resolving: \u00ab\u062f\u0631 \u0628\u06cc\u0645\u0627\u0631\u06cc \u06a9\u0647 \u0631\u06cc\u0633\u06a9 MRONJ \u062f\u0627\u0631\u062f\u060c \u0627\u06cc\u0646 \u06a9\u0627\u0631 \u0628\u0647\u200c\u062c\u0627\u06cc \u06a9\u0634\u06cc\u062f\u0646 \u062f\u0646\u062f\u0627\u0646 \u0645\u0637\u0631\u062d \u0645\u06cc\u200c\u0634\u0648\u062f\u2026 \u0627\u0645\u0627 \u0634\u0631\u0637\u0634 \u0627\u06cc\u0646 \u0627\u0633\u062a \u06a9\u0647 \u0631\u06cc\u0634\u0647\u2026 \u0645\u0646\u0628\u0639 \u0639\u0641\u0648\u0646\u062a \u0646\u0628\u0627\u0634\u062f\u00bb), #\u0627\u0631\u062c\u0627\u0639_\u062a\u062e\u0635\u0635\u06cc (4; \u00ab\u0627\u0648\u0644 \u0628\u0627\u06cc\u062f \u0631\u0648\u0634\u0646 \u0645\u06cc\u200c\u0634\u062f \u0645\u0646\u0638\u0648\u0631 \u062f\u0642\u06cc\u0642\u0627\u064b \u0686\u06cc\u0633\u062a\u00bb), #\u0645\u0633\u0626\u0648\u0644\u06cc\u062a_\u062d\u0631\u0641\u0647_\u0627\u06cc (3; \u00ab\u0645\u0633\u0626\u0648\u0644\u06cc\u062a \u062f\u0631\u0645\u0627\u0646 \u0628\u0627 \u062f\u0633\u062a\u0648\u0631 \u0627\u0631\u062c\u0627\u0639\u200c\u062f\u0647\u0646\u062f\u0647 \u0645\u0646\u062a\u0642\u0644 \u0646\u0645\u06cc\u200c\u0634\u0648\u062f\u00bb), #\u062a\u0635\u0645\u06cc\u0645_\u062f\u0631\u0645\u0627\u0646\u06cc (umbrella; \u00ab\u06a9\u0627\u0631 \u0631\u0627 \u0646\u0647 \u0627\u0646\u062c\u0627\u0645 \u062f\u0627\u062f\u0645 \u0648 \u0646\u0647 \u0631\u062f \u06a9\u0631\u062f\u0645. \u0622\u0646 \u0631\u0627 \u0639\u0642\u0628 \u0627\u0646\u062f\u0627\u062e\u062a\u0645 \u062a\u0627 \u0647\u062f\u0641\u0634 \u0631\u0648\u0634\u0646 \u0634\u0648\u062f\u00bb). Coronectomy: no concept, no second page resolves it -> keywords, no mint. Dropped as mentions: #\u0631\u06cc\u062a\u0631\u06cc\u062a\u0645\u0646\u062a, #\u06a9\u0634\u06cc\u062f\u0646_\u062f\u0646\u062f\u0627\u0646, #\u0641\u0648\u0631\u06a9\u0627. Composition gate passed. --reach: REACHABLE (#MRONJ #2, #\u0645\u0633\u0626\u0648\u0644\u06cc\u062a_\u062d\u0631\u0641\u0647_\u0627\u06cc #4)."
+                ],
+                "id": "C.5.0",
+                "module": "10-brain-and-pathways.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [
+                  "brain entry chairside-59 appended at end of array (+27 lines), keys identical to chairside-58; hashtags = 5.0 list; pillar treatment-planning/extraction-vs-preservation. hashtag_ref --sync (counts/attribution rebuild), --check OK, build_cabinet_papers --check OK"
+                ],
+                "id": "C.5",
+                "module": "10-brain-and-pathways.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [
+                  "pillar verified: treatment-planning in PILLARS, subtopic extraction-vs-preservation exists, no new subtopic; capsule /pillar/treatment-planning/ matches"
+                ],
+                "id": "C.5.5",
+                "module": "10-brain-and-pathways.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [
+                  "5.6: pathway_place STRONG treatment-planning -> inserted after chairside/chairside-3 (index 84, no milestone); other candidates ASK (fixed-pros 66, implant-prosthetic 31, ...) not placed (borderline). Coverage: in 1 full pathway; full pathways 1.53 per item (baseline 1.38). 4.12-\u0628: 1 MCQ approved by founder in M2 written to plus/exam-questions.json as r-d30ca12d (correct=2); validate_exam_questions 0 errors (warnings pre-existing, none for this page); drawn by treatment-planning"
+                ],
+                "id": "C.5.6",
+                "module": "10-brain-and-pathways.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [
+                  "5.6-\u0628: candidate bundles continuing treatment-planning -> GATE \u06f1 NO (chairside/ folder is excluded by construction); \u0628\u0627\u0646\u062f\u0644: \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1)"
+                ],
+                "id": "C.5.6-b",
+                "module": "10-brain-and-pathways.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [
+                  "C.6: Pulse line and the ten-scope lock (built by close)"
+                ],
+                "id": "C.6",
+                "module": "11-build-and-version.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [],
+                "id": "C.8",
+                "module": "11-build-and-version.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "C.7",
+                "module": "11-build-and-version.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "D",
+                "module": "12-english-notify-verify.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "E",
+                "module": "12-english-notify-verify.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "F",
+                "module": "12-english-notify-verify.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "G",
+                "module": "12-english-notify-verify.md",
+                "reason": null,
+                "status": "pending"
+              }
+            ],
+            "validation": []
+          }
+        },
+        {
           "evidence": [
             "first paragraph of chairside/chairside-59.html"
           ],
@@ -114,22 +265,22 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
             },
             {
               "evidence": [
-                "C.5.0: 5.0: questions: \u00ab\u062c\u0631\u0627\u062d \u06af\u0641\u062a\u0647 \u06a9\u0631\u0648\u0646\u06a9\u062a\u0648\u0645\u06cc \u06a9\u0646\u0645 \u0628\u0631\u0627\u06cc \u0628\u06cc\u0645\u0627\u0631 MRONJ \u0648\u0644\u06cc \u0631\u06cc\u0634\u0647 \u0639\u0641\u0648\u0646\u062a \u062f\u0627\u0631\u0647\u00bb\u060c \u00ab\u0627\u0631\u062c\u0627\u0639 \u0628\u062f\u0648\u0646 \u0647\u062f\u0641 \u0645\u0634\u062e\u0635 \u0627\u0632 \u0647\u0645\u06a9\u0627\u0631 \u0631\u0648 \u0627\u0646\u062c\u0627\u0645 \u0628\u062f\u0645\u061f\u00bb\u060c \u00ab\u0645\u0633\u0626\u0648\u0644\u06cc\u062a \u06a9\u0627\u0631\u06cc \u06a9\u0647 \u0628\u0647 \u062f\u0633\u062a\u0648\u0631 \u0627\u0631\u062c\u0627\u0639\u200c\u062f\u0647\u0646\u062f\u0647 \u0627\u0646\u062c\u0627\u0645 \u0645\u06cc\u062f\u0645 \u0628\u0627 \u06a9\u06cc\u0647\u061f\u00bb. Reused canonical: #\u0648\u06cc\u0632\u06cc\u062a (series), #MRONJ (1 page; resolving: \u00ab\u062f\u0631 \u0628\u06cc\u0645\u0627\u0631\u06cc \u06a9\u0647 \u0631\u06cc\u0633\u06a9 MRONJ \u062f\u0627\u0631\u062f\u060c \u0627\u06cc\u0646 \u06a9\u0627\u0631 \u0628\u0647\u200c\u062c\u0627\u06cc \u06a9\u0634\u06cc\u062f\u0646 \u062f\u0646\u062f\u0627\u0646 \u0645\u0637\u0631\u062d \u0645\u06cc\u200c\u0634\u0648\u062f\u2026 \u0627\u0645\u0627 \u0634\u0631\u0637\u0634 \u0627\u06cc\u0646 \u0627\u0633\u062a \u06a9\u0647 \u0631\u06cc\u0634\u0647\u2026 \u0645\u0646\u0628\u0639 \u0639\u0641\u0648\u0646\u062a \u0646\u0628\u0627\u0634\u062f\u00bb), #\u0627\u0631\u062c\u0627\u0639_\u062a\u062e\u0635\u0635\u06cc (4; \u00ab\u0627\u0648\u0644 \u0628\u0627\u06cc\u062f \u0631\u0648\u0634\u0646 \u0645\u06cc\u200c\u0634\u062f \u0645\u0646\u0638\u0648\u0631 \u062f\u0642\u06cc\u0642\u0627\u064b \u0686\u06cc\u0633\u062a\u00bb), #\u0645\u0633\u0626\u0648\u0644\u06cc\u062a_\u062d\u0631\u0641\u0647_\u0627\u06cc (3; \u00ab\u0645\u0633\u0626\u0648\u0644\u06cc\u062a \u062f\u0631\u0645\u0627\u0646 \u0628\u0627 \u062f\u0633\u062a\u0648\u0631 \u0627\u0631\u062c\u0627\u0639\u200c\u062f\u0647\u0646\u062f\u0647 \u0645\u0646\u062a\u0642\u0644 \u0646\u0645\u06cc\u200c\u0634\u0648\u062f\u00bb), #\u062a\u0635\u0645\u06cc\u0645_\u062f\u0631\u0645\u0627\u0646\u06cc (umbrella; \u00ab\u06a9\u0627\u0631 \u0631\u0627 \u0646\u0647 \u0627\u0646\u062c\u0627\u0645 \u062f\u0627\u062f\u0645 \u0648 \u0646\u0647 \u0631\u062f \u06a9\u0631\u062f\u0645. \u0622\u0646 \u0631\u0627 \u0639\u0642\u0628 \u0627\u0646\u062f\u0627\u062e\u062a\u0645 \u062a\u0627 \u0647\u062f\u0641\u0634 \u0631\u0648\u0634\u0646 \u0634\u0648\u062f\u00bb). Coronectomy: no concept, no second page resolves it -> keywords, no mint. Dropped as mentions: #\u0631\u06cc\u062a\u0631\u06cc\u062a\u0645\u0646\u062a, #\u06a9\u0634\u06cc\u062f\u0646_\u062f\u0646\u062f\u0627\u0646, #\u0641\u0648\u0631\u06a9\u0627. Composition gate passed. --reach: REACHABLE (#MRONJ #2, #\u0645\u0633\u0626\u0648\u0644\u06cc\u062a_\u062d\u0631\u0641\u0647_\u0627\u06cc #4)."
+                "C.5.0: 5.0 re-verified (unchanged): #\u0648\u06cc\u0632\u06cc\u062a #MRONJ #\u0627\u0631\u062c\u0627\u0639_\u062a\u062e\u0635\u0635\u06cc #\u0645\u0633\u0626\u0648\u0644\u06cc\u062a_\u062d\u0631\u0641\u0647_\u0627\u06cc #\u062a\u0635\u0645\u06cc\u0645_\u062f\u0631\u0645\u0627\u0646\u06cc; --check OK; --reach REACHABLE"
               ],
               "scope": "hashtags",
               "status": "resolved"
             },
             {
               "evidence": [
-                "C.5: brain entry chairside-59 appended at end of array (+27 lines), keys identical to chairside-58; hashtags = 5.0 list; pillar treatment-planning/extraction-vs-preservation. hashtag_ref --sync (counts/attribution rebuild), --check OK, build_cabinet_papers --check OK"
+                "C.5: brain entry chairside-59 unchanged since Push 2, re-verified (keys = chairside-58, JSON valid)"
               ],
               "scope": "content_record",
               "status": "resolved"
             },
             {
               "evidence": [
-                "C.5.6: 5.6: pathway_place STRONG treatment-planning -> inserted after chairside/chairside-3 (index 84, no milestone); other candidates ASK (fixed-pros 66, implant-prosthetic 31, ...) not placed (borderline). Coverage: in 1 full pathway; full pathways 1.53 per item (baseline 1.38). 4.12-\u0628: 1 MCQ approved by founder in M2 written to plus/exam-questions.json as r-d30ca12d (correct=2); validate_exam_questions 0 errors (warnings pre-existing, none for this page); drawn by treatment-planning",
-                "C.5.6-b: 5.6-\u0628: candidate bundles continuing treatment-planning -> GATE \u06f1 NO (chairside/ folder is excluded by construction); \u0628\u0627\u0646\u062f\u0644: \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1)"
+                "C.5.6: pathway placement unchanged (treatment-planning after chairside/chairside-3); exam row r-d30ca12d unchanged; validate_exam_questions 0 errors",
+                "C.5.6-b: bundle: \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1, chairside)"
               ],
               "scope": "pathways",
               "status": "resolved"
@@ -474,7 +625,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       },
       {
         "evidence": [
-          "4.11: 2 authored DefinedTerms in plus/faq-corpus.json (#flashcards-c1 \u06a9\u0631\u0648\u0646\u06a9\u062a\u0648\u0645\u06cc, #flashcards-c2 two cases of crown-removal request); FAQ pairs are decision-shaped, none converted"
+          "4.11 (redo): entry moved under byContent[\"chairside/chairside-59\"] in plus/faq-corpus.json; same 2 authored DefinedTerms (#flashcards-c1, -c2); diff vs save point +58 lines"
         ],
         "id": "C.4.11",
         "module": "07-flashcards-and-quiz.md",
@@ -483,7 +634,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       },
       {
         "evidence": [
-          "4.12: FAQPage with 3 standalone yes/no questions (verdicts \u062e\u06cc\u0631/\u062e\u06cc\u0631/\u0628\u0644\u0647), no deixis, answers grounded in body; 3 binary questions for the quiz bank. 4.12-\u0628: written at 5.6"
+          "4.12 (redo): FAQPage under byContent, 3 standalone yes/no questions (\u062e\u06cc\u0631/\u062e\u06cc\u0631/\u0628\u0644\u0647), no deixis. 4.12-\u0628 written at 5.6"
         ],
         "id": "C.4.12",
         "module": "07-flashcards-and-quiz.md",
@@ -499,7 +650,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       },
       {
         "evidence": [
-          "5.0: questions: \u00ab\u062c\u0631\u0627\u062d \u06af\u0641\u062a\u0647 \u06a9\u0631\u0648\u0646\u06a9\u062a\u0648\u0645\u06cc \u06a9\u0646\u0645 \u0628\u0631\u0627\u06cc \u0628\u06cc\u0645\u0627\u0631 MRONJ \u0648\u0644\u06cc \u0631\u06cc\u0634\u0647 \u0639\u0641\u0648\u0646\u062a \u062f\u0627\u0631\u0647\u00bb\u060c \u00ab\u0627\u0631\u062c\u0627\u0639 \u0628\u062f\u0648\u0646 \u0647\u062f\u0641 \u0645\u0634\u062e\u0635 \u0627\u0632 \u0647\u0645\u06a9\u0627\u0631 \u0631\u0648 \u0627\u0646\u062c\u0627\u0645 \u0628\u062f\u0645\u061f\u00bb\u060c \u00ab\u0645\u0633\u0626\u0648\u0644\u06cc\u062a \u06a9\u0627\u0631\u06cc \u06a9\u0647 \u0628\u0647 \u062f\u0633\u062a\u0648\u0631 \u0627\u0631\u062c\u0627\u0639\u200c\u062f\u0647\u0646\u062f\u0647 \u0627\u0646\u062c\u0627\u0645 \u0645\u06cc\u062f\u0645 \u0628\u0627 \u06a9\u06cc\u0647\u061f\u00bb. Reused canonical: #\u0648\u06cc\u0632\u06cc\u062a (series), #MRONJ (1 page; resolving: \u00ab\u062f\u0631 \u0628\u06cc\u0645\u0627\u0631\u06cc \u06a9\u0647 \u0631\u06cc\u0633\u06a9 MRONJ \u062f\u0627\u0631\u062f\u060c \u0627\u06cc\u0646 \u06a9\u0627\u0631 \u0628\u0647\u200c\u062c\u0627\u06cc \u06a9\u0634\u06cc\u062f\u0646 \u062f\u0646\u062f\u0627\u0646 \u0645\u0637\u0631\u062d \u0645\u06cc\u200c\u0634\u0648\u062f\u2026 \u0627\u0645\u0627 \u0634\u0631\u0637\u0634 \u0627\u06cc\u0646 \u0627\u0633\u062a \u06a9\u0647 \u0631\u06cc\u0634\u0647\u2026 \u0645\u0646\u0628\u0639 \u0639\u0641\u0648\u0646\u062a \u0646\u0628\u0627\u0634\u062f\u00bb), #\u0627\u0631\u062c\u0627\u0639_\u062a\u062e\u0635\u0635\u06cc (4; \u00ab\u0627\u0648\u0644 \u0628\u0627\u06cc\u062f \u0631\u0648\u0634\u0646 \u0645\u06cc\u200c\u0634\u062f \u0645\u0646\u0638\u0648\u0631 \u062f\u0642\u06cc\u0642\u0627\u064b \u0686\u06cc\u0633\u062a\u00bb), #\u0645\u0633\u0626\u0648\u0644\u06cc\u062a_\u062d\u0631\u0641\u0647_\u0627\u06cc (3; \u00ab\u0645\u0633\u0626\u0648\u0644\u06cc\u062a \u062f\u0631\u0645\u0627\u0646 \u0628\u0627 \u062f\u0633\u062a\u0648\u0631 \u0627\u0631\u062c\u0627\u0639\u200c\u062f\u0647\u0646\u062f\u0647 \u0645\u0646\u062a\u0642\u0644 \u0646\u0645\u06cc\u200c\u0634\u0648\u062f\u00bb), #\u062a\u0635\u0645\u06cc\u0645_\u062f\u0631\u0645\u0627\u0646\u06cc (umbrella; \u00ab\u06a9\u0627\u0631 \u0631\u0627 \u0646\u0647 \u0627\u0646\u062c\u0627\u0645 \u062f\u0627\u062f\u0645 \u0648 \u0646\u0647 \u0631\u062f \u06a9\u0631\u062f\u0645. \u0622\u0646 \u0631\u0627 \u0639\u0642\u0628 \u0627\u0646\u062f\u0627\u062e\u062a\u0645 \u062a\u0627 \u0647\u062f\u0641\u0634 \u0631\u0648\u0634\u0646 \u0634\u0648\u062f\u00bb). Coronectomy: no concept, no second page resolves it -> keywords, no mint. Dropped as mentions: #\u0631\u06cc\u062a\u0631\u06cc\u062a\u0645\u0646\u062a, #\u06a9\u0634\u06cc\u062f\u0646_\u062f\u0646\u062f\u0627\u0646, #\u0641\u0648\u0631\u06a9\u0627. Composition gate passed. --reach: REACHABLE (#MRONJ #2, #\u0645\u0633\u0626\u0648\u0644\u06cc\u062a_\u062d\u0631\u0641\u0647_\u0627\u06cc #4)."
+          "5.0 re-verified (unchanged): #\u0648\u06cc\u0632\u06cc\u062a #MRONJ #\u0627\u0631\u062c\u0627\u0639_\u062a\u062e\u0635\u0635\u06cc #\u0645\u0633\u0626\u0648\u0644\u06cc\u062a_\u062d\u0631\u0641\u0647_\u0627\u06cc #\u062a\u0635\u0645\u06cc\u0645_\u062f\u0631\u0645\u0627\u0646\u06cc; --check OK; --reach REACHABLE"
         ],
         "id": "C.5.0",
         "module": "10-brain-and-pathways.md",
@@ -508,7 +659,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       },
       {
         "evidence": [
-          "brain entry chairside-59 appended at end of array (+27 lines), keys identical to chairside-58; hashtags = 5.0 list; pillar treatment-planning/extraction-vs-preservation. hashtag_ref --sync (counts/attribution rebuild), --check OK, build_cabinet_papers --check OK"
+          "brain entry chairside-59 unchanged since Push 2, re-verified (keys = chairside-58, JSON valid)"
         ],
         "id": "C.5",
         "module": "10-brain-and-pathways.md",
@@ -517,7 +668,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       },
       {
         "evidence": [
-          "pillar verified: treatment-planning in PILLARS, subtopic extraction-vs-preservation exists, no new subtopic; capsule /pillar/treatment-planning/ matches"
+          "pillar treatment-planning/extraction-vs-preservation re-verified against PILLARS"
         ],
         "id": "C.5.5",
         "module": "10-brain-and-pathways.md",
@@ -526,7 +677,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       },
       {
         "evidence": [
-          "5.6: pathway_place STRONG treatment-planning -> inserted after chairside/chairside-3 (index 84, no milestone); other candidates ASK (fixed-pros 66, implant-prosthetic 31, ...) not placed (borderline). Coverage: in 1 full pathway; full pathways 1.53 per item (baseline 1.38). 4.12-\u0628: 1 MCQ approved by founder in M2 written to plus/exam-questions.json as r-d30ca12d (correct=2); validate_exam_questions 0 errors (warnings pre-existing, none for this page); drawn by treatment-planning"
+          "pathway placement unchanged (treatment-planning after chairside/chairside-3); exam row r-d30ca12d unchanged; validate_exam_questions 0 errors"
         ],
         "id": "C.5.6",
         "module": "10-brain-and-pathways.md",
@@ -535,7 +686,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       },
       {
         "evidence": [
-          "5.6-\u0628: candidate bundles continuing treatment-planning -> GATE \u06f1 NO (chairside/ folder is excluded by construction); \u0628\u0627\u0646\u062f\u0644: \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1)"
+          "bundle: \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1, chairside)"
         ],
         "id": "C.5.6-b",
         "module": "10-brain-and-pathways.md",
