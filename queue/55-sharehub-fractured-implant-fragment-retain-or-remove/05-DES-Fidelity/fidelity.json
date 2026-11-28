@@ -406,12 +406,12 @@
   "claims": [
    {
     "id": "u40",
-    "claim_quote": "همچنین در یک مطالعه‌ی آزمایشگاهی، ژل کلرهگزیدین و مواد سیلنت داخل ایمپلنت توانستند ورود باکتری را کاهش دهند، اما نتوانستند به‌طور کامل از آن جلوگیری کنند [12].",
-    "verdict": "ALTERED",
-    "change_kind": "HEDGE_REMOVED",
+    "claim_quote": "همچنین در یک مطالعه‌ی آزمایشگاهی، ژل کلرهگزیدین و مواد سیلنت داخل ایمپلنت توانستند ورود باکتری را کاهش دهند، اما در همه‌ی موارد نتوانستند از آن جلوگیری کنند [12].",
+    "verdict": "MATCHES",
+    "change_kind": null,
     "source_quote": "No pretreatment could hinder bacterial leakage in all cases, but all applied agents could reduce bacterial burden significantly (P < .05).",
     "source_ref": null,
-    "note": "Two halves. Reduction half: the conclusion states it plainly ('can help reduce bacterial load'; 'can' is not a hedge), so MATCHES. Incomplete-prevention half: stated only in the results sentence with 'could', which F2-ii counts as a hedge in every sentence. The claim's past-tense «نتوانستند» is not on the Persian hedge list and no unhedged sentence states it, so HEDGE_REMOVED. F3 precedence: ALTERED > MATCHES. Direction, population (in vitro, internal cavity) and agents agree with the source."
+    "note": "Two halves. Prevention half: «در همه‌ی موارد نتوانستند جلوگیری کنند» restates «No pretreatment could hinder bacterial leakage in all cases»; the source uses «in all cases» itself, so this is not an added absolute. Reduction half: «could reduce» in Results is a listed hedge, but the Conclusion states the same proposition without one («The application of products to reduce bacterial invasion can help reduce bacterial load to a minimum…»; «can» is not a hedge). Under F2-ii that makes the unhedged claim MATCHES. «مطالعه‌ی آزمایشگاهی» matches «in vitro study», and «ژل کلرهگزیدین و مواد سیلنت» narrows the tested agents (chlorhexidine gel, silicone, sealing grease) without widening them."
    },
    {
     "id": "u41",
@@ -424,8 +424,8 @@
    }
   ],
   "counts": {
-   "matches": 0,
-   "altered": 1,
+   "matches": 1,
+   "altered": 0,
    "reversed": 0,
    "not_in_source": 0,
    "not_assessable": 1,
@@ -433,11 +433,11 @@
    "not_a_claim": 0
   },
   "assessable": 1,
-  "fidelity_score": 50,
-  "level": "LOW",
+  "fidelity_score": 100,
+  "level": "HIGH",
   "provisional": true,
   "source_conclusion": "CONCLUSION: The application of products to reduce bacterial invasion can help reduce bacterial load to a minimum and therefore can be helpful in minimizing the cofactors that contribute to the development of peri-implantitis.",
-  "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۰ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق پایین.",
-  "interpretation_fa": "موارد تغییریافته یا برعکس: «همچنین در یک مطالعه‌ی آزمایشگاهی، ژل کلرهگزیدین و …» (قاطع‌تر از منبع)."
+  "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
  }
 ]
