@@ -46399,6 +46399,86 @@
           ]
         }
       ]
+    },
+    "sharehub/share-64": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/sharehub/share-64.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا در مطالعات آزمایشگاهی، ادامهٔ تراش با فرز نوار قرمز پس از فرز خشن، عدم تطابق مارجینال روکش سرامیکی CAD-CAM را کاهش داده است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله. وقتی تراش فقط با فرز خشن (نوار مشکی یا سبز) تمام شده بود عدم تطابق مارجینال بیشتر بود و ادامهٔ تراش با فرز نوار قرمز آن را کاهش داد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا همهٔ مطالعات آزمایشگاهی روی روکش فلزی، تفاوت نشست مارجینال بین فرز الماسی خشن و ظریف را تأیید کرده‌اند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. در یک مطالعه روی روکش‌های فلزی، استفاده از فرز الماسی خشن یا ظریف تفاوت معناداری در نشست مارجینال ایجاد نکرد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا شواهد آزمایشگاهی برای نتیجه‌گیری قطعی دربارهٔ اثر فینیشینگ سطح تراش بر گیر روکش کافی است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. در روکش‌های ریختگی سمان‌شده با زینک فسفات کمترین گیر پس از فرز فینیشینگ گزارش شد، اما در مطالعهٔ دیگری ادامهٔ تراش تا فرز نوار زرد تفاوتی در گیر ایجاد نکرد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا در مطالعات آزمایشگاهی، فینیشینگ سطح تراش با فرز ظریف دقت ثبت مارجین در اسکن داخل‌دهانی را روی عاج خشک بهبود داده است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله. دقت ثبت مارجین در عاج خشک بهتر شد، اما در سطوح مینایی تفاوتی دیده نشد."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/sharehub/share-64.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-64.html#flashcards-c1",
+              "name": "فینیشینگ تراش",
+              "description": "صاف‌کردن سطح تراش با فرزهای ظریف‌تر پس از تراش با فرزهای خشن.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-64.html#flashcards-c2",
+              "name": "رنگ نوار فرز الماسی",
+              "description": "نشانگر درجهٔ خشونت فرز الماسی؛ در برخی مطالعات اندازهٔ ذرات نوار مشکی 181 میکرون، نوار سبز 151 میکرون، نوار قرمز 40 تا 46 میکرون و نوار زرد 20 تا 30 میکرون بوده است.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-64.html#flashcards-c3",
+              "name": "سطح صاف‌تر تراش در روکش فلزی",
+              "description": "در مطالعات آزمایشگاهی با ضخامت کمتر لایهٔ سمان و ریزنشت کمتر همراه بوده است.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-64.html#flashcards-c4",
+              "name": "پالیش نهایی تراش با مولت لاستیکی",
+              "description": "مرحله‌ای پس از فرز نوار زرد که در یک مطالعهٔ آزمایشگاهی روی دندان تایپودانت کمترین عدم تطابق مارجینال روکش سرامیکی CAD-CAM را داشت.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }

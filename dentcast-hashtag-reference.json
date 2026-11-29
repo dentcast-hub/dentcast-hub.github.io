@@ -607,6 +607,82 @@
    ]
   },
   {
+   "key": "مرور_منابع",
+   "tag": "#مرور_منابع",
+   "domain": "brand",
+   "words": 2,
+   "definition": "نام بخش مرور منابع (پیش‌تر Share Hub / شیرهاب) — خوانش دنت‌کست از یک یا چند مقاله، همیشه با ذکر منبع.",
+   "use_when": "روی هر مدخل مرور منابع (پوشهٔ sharehub/)، و هیچ‌جای دیگر.",
+   "aliases": [
+    "share hub",
+    "share_hub",
+    "شیرهاب",
+    "شر هاب"
+   ],
+   "variants": [
+    "#Share_Hub"
+   ],
+   "co_tags": [],
+   "count": 55,
+   "content_ids": [
+    "sharehub/share-1",
+    "sharehub/share-2",
+    "sharehub/share-3",
+    "sharehub/share-4",
+    "sharehub/share-5",
+    "sharehub/share-6",
+    "sharehub/share-7",
+    "sharehub/share-8",
+    "sharehub/share-9",
+    "sharehub/share-10",
+    "sharehub/share-11",
+    "sharehub/share-12",
+    "sharehub/share-13",
+    "sharehub/share-14",
+    "sharehub/share-15",
+    "sharehub/share-16",
+    "sharehub/share-17",
+    "sharehub/share-18",
+    "sharehub/share-19",
+    "sharehub/share-20",
+    "sharehub/share-21",
+    "sharehub/share-22",
+    "sharehub/share-23",
+    "sharehub/share-24",
+    "sharehub/share-25",
+    "sharehub/share-26",
+    "sharehub/share-27",
+    "sharehub/share-28",
+    "sharehub/share-29",
+    "sharehub/share-30",
+    "sharehub/share-31",
+    "sharehub/share-32",
+    "sharehub/share-33",
+    "sharehub/share-34",
+    "sharehub/share-35",
+    "sharehub/share-36",
+    "sharehub/share-38",
+    "sharehub/share-39",
+    "sharehub/share-40",
+    "sharehub/share-41",
+    "sharehub/share-42",
+    "sharehub/share-43",
+    "sharehub/share-44",
+    "sharehub/share-45",
+    "sharehub/share-46",
+    "sharehub/share-47",
+    "sharehub/share-51",
+    "sharehub/share-52",
+    "sharehub/share-55",
+    "sharehub/share-58",
+    "sharehub/share-59",
+    "sharehub/share-60",
+    "sharehub/share-62",
+    "sharehub/share-63",
+    "sharehub/share-64"
+   ]
+  },
+  {
    "key": "ویزیت",
    "tag": "#ویزیت",
    "domain": "brand",
@@ -832,81 +908,6 @@
     "metanotes/meta-14",
     "metanotes/meta-21",
     "sharehub/share-51"
-   ]
-  },
-  {
-   "key": "مرور_منابع",
-   "tag": "#مرور_منابع",
-   "domain": "brand",
-   "words": 2,
-   "definition": "نام بخش مرور منابع (پیش‌تر Share Hub / شیرهاب) — خوانش دنت‌کست از یک یا چند مقاله، همیشه با ذکر منبع.",
-   "use_when": "روی هر مدخل مرور منابع (پوشهٔ sharehub/)، و هیچ‌جای دیگر.",
-   "aliases": [
-    "share hub",
-    "share_hub",
-    "شیرهاب",
-    "شر هاب"
-   ],
-   "variants": [
-    "#Share_Hub"
-   ],
-   "co_tags": [],
-   "count": 54,
-   "content_ids": [
-    "sharehub/share-1",
-    "sharehub/share-2",
-    "sharehub/share-3",
-    "sharehub/share-4",
-    "sharehub/share-5",
-    "sharehub/share-6",
-    "sharehub/share-7",
-    "sharehub/share-8",
-    "sharehub/share-9",
-    "sharehub/share-10",
-    "sharehub/share-11",
-    "sharehub/share-12",
-    "sharehub/share-13",
-    "sharehub/share-14",
-    "sharehub/share-15",
-    "sharehub/share-16",
-    "sharehub/share-17",
-    "sharehub/share-18",
-    "sharehub/share-19",
-    "sharehub/share-20",
-    "sharehub/share-21",
-    "sharehub/share-22",
-    "sharehub/share-23",
-    "sharehub/share-24",
-    "sharehub/share-25",
-    "sharehub/share-26",
-    "sharehub/share-27",
-    "sharehub/share-28",
-    "sharehub/share-29",
-    "sharehub/share-30",
-    "sharehub/share-31",
-    "sharehub/share-32",
-    "sharehub/share-33",
-    "sharehub/share-34",
-    "sharehub/share-35",
-    "sharehub/share-36",
-    "sharehub/share-38",
-    "sharehub/share-39",
-    "sharehub/share-40",
-    "sharehub/share-41",
-    "sharehub/share-42",
-    "sharehub/share-43",
-    "sharehub/share-44",
-    "sharehub/share-45",
-    "sharehub/share-46",
-    "sharehub/share-47",
-    "sharehub/share-51",
-    "sharehub/share-52",
-    "sharehub/share-55",
-    "sharehub/share-58",
-    "sharehub/share-59",
-    "sharehub/share-60",
-    "sharehub/share-62",
-    "sharehub/share-63"
    ]
   },
   {
@@ -2456,6 +2457,46 @@
    ]
   },
   {
+   "key": "دقت_اسکن",
+   "tag": "#دقت_اسکن",
+   "domain": null,
+   "words": 2,
+   "definition": "دقتِ نهاییِ اسکن و آنچه آن را خراب می‌کند.",
+   "use_when": "مقاله دقت را بسنجد یا بهبود دهد.",
+   "aliases": [
+    "scanning accuracy",
+    "trueness",
+    "صحت اسکن",
+    "scan accuracy",
+    "دقت اسکنر"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 20,
+   "content_ids": [
+    "episodes/episode-122-2",
+    "episodes/episode-128-1",
+    "episodes/episode-133",
+    "episodes/episode-144-2",
+    "sharehub/share-2",
+    "insight/insight-33",
+    "insight/insight-40",
+    "dentai/dentai-21",
+    "insight/insight-51",
+    "metanotes/meta-16",
+    "sharehub/share-15",
+    "dentai/dentai-29",
+    "dentai/dentai-32",
+    "insight/insight-74",
+    "sharehub/share-54",
+    "sharehub/share-56",
+    "sharehub/share-57",
+    "insight/insight-119",
+    "sharehub/share-61",
+    "sharehub/share-64"
+   ]
+  },
+  {
    "key": "پروگنوز_دندان",
    "tag": "#پروگنوز_دندان",
    "domain": null,
@@ -2538,45 +2579,6 @@
     "dentai/dentai-29",
     "insight/insight-84",
     "sharehub/share-32"
-   ]
-  },
-  {
-   "key": "دقت_اسکن",
-   "tag": "#دقت_اسکن",
-   "domain": null,
-   "words": 2,
-   "definition": "دقتِ نهاییِ اسکن و آنچه آن را خراب می‌کند.",
-   "use_when": "مقاله دقت را بسنجد یا بهبود دهد.",
-   "aliases": [
-    "scanning accuracy",
-    "trueness",
-    "صحت اسکن",
-    "scan accuracy",
-    "دقت اسکنر"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 19,
-   "content_ids": [
-    "episodes/episode-122-2",
-    "episodes/episode-128-1",
-    "episodes/episode-133",
-    "episodes/episode-144-2",
-    "sharehub/share-2",
-    "insight/insight-33",
-    "insight/insight-40",
-    "dentai/dentai-21",
-    "insight/insight-51",
-    "metanotes/meta-16",
-    "sharehub/share-15",
-    "dentai/dentai-29",
-    "dentai/dentai-32",
-    "insight/insight-74",
-    "sharehub/share-54",
-    "sharehub/share-56",
-    "sharehub/share-57",
-    "insight/insight-119",
-    "sharehub/share-61"
    ]
   },
   {
@@ -4947,6 +4949,35 @@
    ]
   },
   {
+   "key": "تراش_روکش",
+   "tag": "#تراش_روکش",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "آماده‌سازی دندان برای روکش کامل.",
+   "use_when": "مقاله مشخصاً درباره‌ی تراشِ روکش باشد، نه لمینیت یا اینله.",
+   "aliases": [
+    "تراش برای روکش",
+    "پرپ روکش",
+    "آماده سازی روکش",
+    "crown prep",
+    "تراش کراون"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 9,
+   "content_ids": [
+    "episodes/episode-114",
+    "dentcast-plus/video-1",
+    "insight/insight-18",
+    "insight/insight-41",
+    "insight/insight-49",
+    "insight/insight-54",
+    "sharehub/share-10",
+    "chairside/chairside-49",
+    "sharehub/share-64"
+   ]
+  },
+  {
    "key": "درمان_ریشه",
    "tag": "#درمان_ریشه",
    "domain": "clinical",
@@ -5440,34 +5471,6 @@
     "sharehub/share-18",
     "insight/insight-81",
     "insight/insight-99"
-   ]
-  },
-  {
-   "key": "تراش_روکش",
-   "tag": "#تراش_روکش",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "آماده‌سازی دندان برای روکش کامل.",
-   "use_when": "مقاله مشخصاً درباره‌ی تراشِ روکش باشد، نه لمینیت یا اینله.",
-   "aliases": [
-    "تراش برای روکش",
-    "پرپ روکش",
-    "آماده سازی روکش",
-    "crown prep",
-    "تراش کراون"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 8,
-   "content_ids": [
-    "episodes/episode-114",
-    "dentcast-plus/video-1",
-    "insight/insight-18",
-    "insight/insight-41",
-    "insight/insight-49",
-    "insight/insight-54",
-    "sharehub/share-10",
-    "chairside/chairside-49"
    ]
   },
   {
@@ -9179,6 +9182,48 @@
    ]
   },
   {
+   "key": "تطابق_مارجینال",
+   "tag": "#تطابق_مارجینال",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "دقتِ نشستِ لبه‌ی روکش روی خطِ ختم — فاصله‌ی مارجینال (Marginal Gap/Discrepancy).",
+   "use_when": "مقاله تطابق/گپِ مارجینال را معیارِ کیفیت قرار دهد.",
+   "aliases": [
+    "marginal fit",
+    "marginal gap",
+    "marginal discrepancy",
+    "گپ مارجینال",
+    "دقت لبه ای",
+    "تطابق لبه ای",
+    "انطباق لبه",
+    "marginal adaptation",
+    "مارجینال ادپتیشن",
+    "ادپتیشن مارجینال",
+    "مارجینال فیت",
+    "فیت مارجینال",
+    "مارجینال گپ",
+    "گپ مارژینال",
+    "marginal accuracy",
+    "marginal opening",
+    "marginal misfit",
+    "انطباق مارجینال",
+    "دقت مارجین",
+    "فاصله مارجینال",
+    "گپ لبه ای"
+   ],
+   "variants": [
+    "#تطابق_مارژینال"
+   ],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "episodes/episode-123-1",
+    "metanotes/meta-9",
+    "insight/insight-102",
+    "sharehub/share-64"
+   ]
+  },
+  {
    "key": "تفکیک_منشأ_خطا",
    "tag": "#تفکیک_منشأ_خطا",
    "domain": "clinical",
@@ -11149,47 +11194,6 @@
     "insight/insight-11",
     "insight/insight-45",
     "sharehub/share-12"
-   ]
-  },
-  {
-   "key": "تطابق_مارجینال",
-   "tag": "#تطابق_مارجینال",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "دقتِ نشستِ لبه‌ی روکش روی خطِ ختم — فاصله‌ی مارجینال (Marginal Gap/Discrepancy).",
-   "use_when": "مقاله تطابق/گپِ مارجینال را معیارِ کیفیت قرار دهد.",
-   "aliases": [
-    "marginal fit",
-    "marginal gap",
-    "marginal discrepancy",
-    "گپ مارجینال",
-    "دقت لبه ای",
-    "تطابق لبه ای",
-    "انطباق لبه",
-    "marginal adaptation",
-    "مارجینال ادپتیشن",
-    "ادپتیشن مارجینال",
-    "مارجینال فیت",
-    "فیت مارجینال",
-    "مارجینال گپ",
-    "گپ مارژینال",
-    "marginal accuracy",
-    "marginal opening",
-    "marginal misfit",
-    "انطباق مارجینال",
-    "دقت مارجین",
-    "فاصله مارجینال",
-    "گپ لبه ای"
-   ],
-   "variants": [
-    "#تطابق_مارژینال"
-   ],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "episodes/episode-123-1",
-    "metanotes/meta-9",
-    "insight/insight-102"
    ]
   },
   {
@@ -14682,6 +14686,31 @@
    ]
   },
   {
+   "key": "فرز_الماسه",
+   "tag": "#فرز_الماسه",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "فرزِ الماسه و کاراییِ برشِ آن بر حسبِ گریت و ماده‌ی هدف.",
+   "use_when": "مقاله انتخاب یا کاراییِ فرز را موضوع داشته باشد.",
+   "aliases": [
+    "diamond bur",
+    "فرز الماسی",
+    "گریت فرز",
+    "فرز دیاموند",
+    "فرز دایموند",
+    "فرز الماس",
+    "diamond rotary instrument",
+    "الماسه"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "episodes/episode-122-5",
+    "sharehub/share-64"
+   ]
+  },
+  {
    "key": "فرسایش_دندان",
    "tag": "#فرسایش_دندان",
    "domain": null,
@@ -15762,6 +15791,29 @@
    "content_ids": [
     "insight/insight-28",
     "sharehub/share-30"
+   ]
+  },
+  {
+   "key": "کیفیت_تراش",
+   "tag": "#کیفیت_تراش",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "قابل‌پیش‌بینی بودن و تمیزیِ نتیجه‌ی تراش — نه اصولِ کتابی، بلکه آنچه در عمل تراش را بهتر می‌کند.",
+   "use_when": "مقاله به «تراشم خوب درنمی‌آید، چه کار کنم» جواب بدهد. برای مقاله‌ای که فقط تراش را انجام می‌دهد به کار نرود.",
+   "aliases": [
+    "preparation quality",
+    "کیفیت پرپ",
+    "تمیزی تراش",
+    "prep quality",
+    "quality of preparation",
+    "کیفیت پرپریشن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "dentcast-plus/video-1",
+    "sharehub/share-64"
    ]
   },
   {
@@ -21060,30 +21112,6 @@
    ]
   },
   {
-   "key": "فرز_الماسه",
-   "tag": "#فرز_الماسه",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "فرزِ الماسه و کاراییِ برشِ آن بر حسبِ گریت و ماده‌ی هدف.",
-   "use_when": "مقاله انتخاب یا کاراییِ فرز را موضوع داشته باشد.",
-   "aliases": [
-    "diamond bur",
-    "فرز الماسی",
-    "گریت فرز",
-    "فرز دیاموند",
-    "فرز دایموند",
-    "فرز الماس",
-    "diamond rotary instrument",
-    "الماسه"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "episodes/episode-122-5"
-   ]
-  },
-  {
    "key": "فرسایش_مهارت",
    "tag": "#فرسایش_مهارت",
    "domain": "ai",
@@ -23647,28 +23675,6 @@
    "count": 1,
    "content_ids": [
     "dentcast-plus/video-7"
-   ]
-  },
-  {
-   "key": "کیفیت_تراش",
-   "tag": "#کیفیت_تراش",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "قابل‌پیش‌بینی بودن و تمیزیِ نتیجه‌ی تراش — نه اصولِ کتابی، بلکه آنچه در عمل تراش را بهتر می‌کند.",
-   "use_when": "مقاله به «تراشم خوب درنمی‌آید، چه کار کنم» جواب بدهد. برای مقاله‌ای که فقط تراش را انجام می‌دهد به کار نرود.",
-   "aliases": [
-    "preparation quality",
-    "کیفیت پرپ",
-    "تمیزی تراش",
-    "prep quality",
-    "quality of preparation",
-    "کیفیت پرپریشن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "dentcast-plus/video-1"
    ]
   },
   {
