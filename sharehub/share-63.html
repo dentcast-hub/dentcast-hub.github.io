@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <!-- Open the API connection while the HTML is still parsing: /me gates the
+       ad card, and on a first visit the TLS handshake was in front of it. -->
+  <link rel="preconnect" href="https://api.dentcast.ir" crossorigin>
+  <link rel="preconnect" href="https://api.dentcast.org" crossorigin>
+  <!-- Google Analytics (deferred: loads only after the page is fully rendered) -->
+  <script>
+    window.addEventListener('load', function () {
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', 'G-GMM0WC8X3M');
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-GMM0WC8X3M';
+      document.head.appendChild(ga);
+    });
+  </script>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="dc-notify" content="true">
+
+<title>دنچر کامل دیجیتال؛ میلینگ یا پرینت سه‌بعدی؟ | مرور منابع – دنت‌کست</title>
+
+<meta name="description" content="وقتی قالب‌گیری و ثبت روابط فکی را انجام داده‌ایم، انتخاب روش ساخت چه چیزی را برای بیمار تغییر می‌دهد؟ در قسمت چهارم مجموعهٔ پروتز متحرک، دو مطالعه را از زاویهٔ ریتنشن، تجربهٔ بیمار و تعداد جلسات مرور می‌کنیم.">
+
+<link rel="canonical" href="https://dentcast.org/sharehub/share-63.html">
+<link rel="alternate" hreflang="fa-IR" href="https://dentcast.ir/sharehub/share-63.html">
+<link rel="alternate" hreflang="fa" href="https://dentcast.org/sharehub/share-63.html">
+<link rel="alternate" hreflang="x-default" href="https://dentcast.org/sharehub/share-63.html">
+
+  <!-- Shared article layer (body/headings/lists/boxes/byline) — page-specific rules below -->
+  <link rel="stylesheet" href="/dc-article.css?v=6">
+  <style>
+    :root {
+      --blue:#0b5fff;
+      --lightblue:rgba(11,95,255,0.15);
+      --bg1:#eaf1ff;
+      --bg2:#f5f8ff;
+      --text:#111;
+      --muted:#444;
+      --radius:18px;
+      --shadow:0 18px 50px rgba(0,0,0,.2);
+    }
+
+    p { margin: 0.875rem 0; }
+
+
+    ul {
+      list-style: none;
+      padding-right: 0;
+      margin: 0.875rem 0;
+    }
+
+    ul li::before {
+      content: "✦ ";
+      color: var(--blue);
+      font-weight: bold;
+    }
+
+    /* summary tables — same pattern as .text-box table elsewhere on the site */
+    .glass-box table{
+      width:100%;
+      border-collapse:collapse;
+      margin:1.25rem 0 1.5rem;
+      font-size:.98rem;
+      line-height:1.7;
+    }
+    .glass-box table th,
+    .glass-box table td{
+      border:1px solid rgba(0,0,0,0.12);
+      padding:0.6rem 0.8rem;
+      text-align:right;
+      vertical-align:top;
+    }
+    .glass-box table thead th{
+      background:rgba(11,95,255,0.08);
+      color:#0a1638;
+      font-weight:700;
+    }
+    .glass-box table tbody tr:nth-child(even){
+      background:rgba(11,95,255,0.03);
+    }
+    @media (max-width:768px){
+      .glass-box table{font-size:.9rem;}
+      .glass-box table th,.glass-box table td{padding:0.45rem 0.5rem;}
+    }
+
+    /* images with a visible caption */
+    .glass-box figure { max-width: 30rem; margin: 1.25rem auto; }
+    .glass-box figcaption {
+      text-align: center;
+      font-size: .85rem;
+      opacity: .75;
+      margin-top: 0.5rem;
+      line-height: 1.8;
+    }
+
+    .author {
+      text-align: center;
+      margin-top: 3.125rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* section kicker above the title */
+    .sh-kicker {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.375rem;
+      direction: ltr;
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: .02em;
+      margin: 0 0 0.5rem;
+    }
+
+    /* references list */
+    .sh-refs { margin-top: 0.5rem; }
+    .sh-refs li { font-size: 0.95rem; line-height: 1.9; }
+    .sh-refs a { color: var(--blue); text-decoration: none; font-weight: 600; }
+    .sh-refs a:hover { text-decoration: underline; }
+
+    /* figure pairs and wide tables */
+    .glass-box .sh-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin: 1.25rem 0; }
+    .glass-box .sh-pair figure { margin: 0; }
+    .glass-box .sh-pair img { width: 100%; height: auto; }
+    /* Keep the supplied clinical crops at their native size; shrink only on narrow screens. */
+    .glass-box figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+    .sh-scroll { overflow-x: auto; }
+    .sh-scroll img { min-width: 32rem; }
+    @media (max-width:420px){ .glass-box .sh-pair { grid-template-columns: 1fr; } }
+
+
+    /* permission chips (مجاز / با محدودیت / استفاده نکن) */
+    .chip { display: inline-block; font-size: .78rem; font-weight: 700; padding: .05rem .55rem; border-radius: 999px; line-height: 1.7; white-space: nowrap; margin-inline-start: .25rem; }
+    .chip.ok { color: #1f7a3a; background: rgba(47,122,60,.14); }
+    .chip.warn { color: #9a6200; background: rgba(214,150,20,.16); }
+    .chip.no { color: #b3342b; background: rgba(179,52,43,.13); }
+    [data-theme="dark"] .chip.ok { color: #7fcf8a; }
+    [data-theme="dark"] .chip.warn { color: #f0bb5b; }
+    [data-theme="dark"] .chip.no { color: #f08a80; }
+
+    /* English-version toggle button */
+    .lang-btn{
+      display: flex;
+      width: fit-content;
+      max-width: 100%;
+      align-items: center;
+      gap: 0.375rem;
+      margin: 0 auto 1.125rem 0;
+      background: rgba(255,255,255,0.92);
+      border: 1px solid rgba(0,0,0,0.1);
+      border-radius: 0.75rem;
+      padding: 0.375rem 0.75rem;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      color: #0b5fff;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      cursor: pointer;
+      transition: transform .18s ease, background .18s ease;
+    }
+    .lang-btn:hover{
+      background:#fff;
+      transform: scale(1.03);
+    }
+
+    @media (max-width:768px){
+      .glass-box { padding: 1.25rem 1.375rem;}
+      p { line-height: 1.9;}
+    }
+  </style>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#0b5fff">
+
+  <!-- Share Hub Article Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://dentcast.org/sharehub/share-63.html",
+      "url": "https://dentcast.org/sharehub/share-63.html",
+      "name": "دنچر کامل دیجیتال؛ میلینگ یا پرینت سه‌بعدی؟",
+      "inLanguage": "fa",
+      "isPartOf": {
+        "@id": "https://dentcast.org/#website"
+      },
+      "about": {
+        "@id": "https://dentcast.org/sharehub/share-63.html#creativework"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://dentcast.org/sharehub/share-63.html#creativework",
+      "name": "دنچر کامل دیجیتال؛ میلینگ یا پرینت سه‌بعدی؟",
+      "headline": "دنچر کامل دیجیتال؛ میلینگ یا پرینت سه‌بعدی؟",
+      "description": "وقتی قالب‌گیری و ثبت روابط فکی را انجام داده‌ایم، انتخاب روش ساخت چه چیزی را برای بیمار تغییر می‌دهد؟ در قسمت چهارم مجموعهٔ پروتز متحرک، دو مطالعه را از زاویهٔ ریتنشن، تجربهٔ بیمار و تعداد جلسات مرور می‌کنیم.",
+      "inLanguage": "fa",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "دکتر فواد شهابیان"
+        }
+      ],
+      "creator": [
+        {
+          "@type": "Person",
+          "name": "دکتر فواد شهابیان"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://dentcast.org/#org-dentcast",
+        "name": "DentCast",
+        "url": "https://dentcast.org/",
+        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+      },
+      "mainEntityOfPage": {
+        "@id": "https://dentcast.org/sharehub/share-63.html"
+      },
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "genre": "Dental Education",
+      "keywords": [
+        "digital complete dentures",
+        "conventional complete dentures",
+        "milled complete dentures",
+        "3D-printed complete dentures",
+        "denture retention",
+        "denture stability",
+        "patient satisfaction",
+        "oral health-related quality of life",
+        "OHIP-G49",
+        "denture fabrication appointments",
+        "post-insertion adjustments"
+      ]
+    }
+  ]
+}
+</script>
+
+    <link rel="stylesheet" href="/dc-theme.css?v=28">
+<link rel="stylesheet" href="/dc-nav.css?v=18">
+  <link rel="stylesheet" href="/global-search.css?v=5">
+  <script>(function(){var s=localStorage.getItem('dc-theme');var d=window.matchMedia('(prefers-color-scheme:dark)').matches;if(s==='dark'||(s===null&&d))document.documentElement.setAttribute('data-theme','dark');})()</script>
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="DentCast">
+  <meta property="og:title" content="دنچر کامل دیجیتال؛ میلینگ یا پرینت سه‌بعدی؟ | مرور منابع – دنت‌کست">
+  <meta property="og:description" content="وقتی قالب‌گیری و ثبت روابط فکی را انجام داده‌ایم، انتخاب روش ساخت چه چیزی را برای بیمار تغییر می‌دهد؟ در قسمت چهارم مجموعهٔ پروتز متحرک، دو مطالعه را از زاویهٔ ریتنشن، تجربهٔ بیمار و تعداد جلسات مرور می‌کنیم.">
+  <meta property="og:url" content="https://dentcast.org/sharehub/share-63.html">
+  <meta property="og:image" content="https://dentcast.org/dentcast-cover.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="دنچر کامل دیجیتال؛ میلینگ یا پرینت سه‌بعدی؟ | مرور منابع – دنت‌کست">
+  <meta name="twitter:description" content="وقتی قالب‌گیری و ثبت روابط فکی را انجام داده‌ایم، انتخاب روش ساخت چه چیزی را برای بیمار تغییر می‌دهد؟ در قسمت چهارم مجموعهٔ پروتز متحرک، دو مطالعه را از زاویهٔ ریتنشن، تجربهٔ بیمار و تعداد جلسات مرور می‌کنیم.">
+  <meta name="twitter:image" content="https://dentcast.org/dentcast-cover.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "DentCast",
+      "item": "https://dentcast.org/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "مرور منابع",
+      "item": "https://dentcast.org/sharehub/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "دنچر کامل دیجیتال؛ میلینگ یا پرینت سه‌بعدی؟ | مرور منابع – دنت‌کست",
+      "item": "https://dentcast.org/sharehub/share-63.html"
+    }
+  ]
+}
+</script>
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <script>/* PWA: park beforeinstallprompt for the deferred /dc-nav.js (window.__dcBip) */addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__dcBip=e;});</script>
+</head>
+
+<body>
+<!-- DC NAV: TOP BAR -->
+<header class="dc-topbar">
+  <div class="dc-topbar-actions">
+    <a href="/" aria-label="صفحه اصلی دنت‌کست" style="display:flex;align-items:center;margin-left:0.5rem;flex-shrink:0;"><img src="/logo-v2.png" alt="DentCast" width="38" height="38" style="display:block;object-fit:contain;"></a>
+    <button class="dc-topbar-btn" id="btn-toolbar-toggle" aria-label="ابزارها" aria-expanded="false"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
+    <button class="dc-topbar-btn" id="btn-radar-topbar" aria-label="رادار"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 7-7"/><path d="M12 12h.01"/></svg></button>
+    <button class="dc-topbar-btn dcOpenSearch" aria-label="جستجو"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+  </div>
+  <div class="dc-topbar-brand">
+    <div class="dc-topbar-brand-name">DentCast</div>
+    <a href="/about.html" class="dc-topbar-brand-sub">دکتر فواد شهابیان</a>
+  </div>
+</header>
+<div id="dcToolbarDrawer" class="dc-toolbar-drawer" aria-hidden="true">
+  <div class="dc-toolbar-drawer-inner">
+    <span class="dc-toolbar-drawer-label">ابزارها</span>
+    <button class="dc-drawer-tool-seg" type="button" id="tool-pwa"><span class="dc-drawer-tool-ico"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 18h4"/><path d="M12 7v6"/><path d="m9.5 10.5 2.5 2.5 2.5-2.5"/></svg></span><span class="dc-drawer-tool-txt">نصب</span></button>
+    <button class="dc-drawer-tool-seg" type="button" id="tool-consult"><span class="dc-drawer-tool-ico"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span class="dc-drawer-tool-txt">مشاوره</span></button>
+    <button class="dc-drawer-tool-seg" type="button" id="tool-about"><span class="dc-drawer-tool-ico"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></svg></span><span class="dc-drawer-tool-txt">درباره</span></button>
+  </div>
+</div>
+<div id="dcRadarOverlay" class="radar-overlay" aria-hidden="true">
+  <div class="radar-overlay-header">
+    <button id="dcCloseRadarOverlay" class="radar-close-btn">&times;</button>
+    <div class="radar-header-title">رادار دنت‌کست (جایگزین گوگل)</div>
+  </div>
+  <div class="radar-overlay-body">
+    <div class="radar-search-box">
+      <input type="text" id="dcRadarInput" placeholder="نام سایت، زمینه فعالیت یا کلمه کلیدی..." autocomplete="off">
+    </div>
+    <div id="dcRadarResults" class="radar-results">
+      <div class="radar-initial-msg">برای جستجو در بین سایت‌های دندانپزشکی، تایپ کنید...</div>
+    </div>
+  </div>
+</div>
+
+
+<main class="article-content-wrap">
+<div class="sh-kicker"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> مرور منابع</div>
+<h1>دنچر کامل دیجیتال؛ میلینگ یا پرینت سه‌بعدی؟</h1>
+<div class="glass-box">
+<a class="lang-btn" href="en/share-63.html" rel="noopener">English</a>
+<div class="sh-dialogue">
+<p>فرض کنیم بیماری برای ساخت دنچر کامل مراجعه کرده است. می‌توانیم پروتز او را به روش سنتی بسازیم، از یک بلوک رزین میل کنیم یا با پرینتر سه‌بعدی تولید کنیم. اما کدام روش را باید انتخاب کنیم؟</p>
+<p>بیمار معمولاً کاری به روش ساخت ندارد. می‌خواهد دنچر هنگام صحبت‌کردن جابه‌جا نشود، بتواند با آن غذا بخورد، ظاهر طبیعی داشته باشد و استفاده از آن راحت باشد.</p>
+<p>بنابراین سؤال اصلی این نیست که کدام فناوری پیشرفته‌تر است، بلکه می‌خواهیم ببینیم تفاوت روش ساخت واقعاً به تفاوتی در عملکرد پروتز و تجربهٔ بیمار منجر می‌شود یا نه.</p>
+<p>برای پاسخ، دو مقاله را بررسی می‌کنیم. یکی مرور سیستماتیک و متاآنالیزی است که دنچرهای میل‌شده و پرینت‌شده را مقایسه کرده و دیگری مطالعه‌ای بالینی است که دنچر میل‌شده را در برابر دنچر سنتی ارزیابی کرده است.</p>
+<p>ابتدا باید روشن کنیم که دنچر دیجیتال لزوماً به معنای دیجیتال‌بودن تمام مراحل درمان نیست. ممکن است قالب‌گیری و ثبت روابط فکی همچنان به روش متداول انجام شوند و فقط طراحی و ساخت پروتز دیجیتال باشند.</p>
+<p>در روش سنتی، پلیمریزاسیون رزین آکریلی می‌تواند با تغییرات ابعادی همراه باشد و بر انطباق بیس تأثیر بگذارد.</p>
+<p>در میلینگ (Milling)، پروتز از بلوک رزین پیش‌پلیمریزه تراشیده می‌شود. این روش تغییرات ابعادی ناشی از پلیمریزاسیون هنگام ساخت را کاهش می‌دهد، اما محدودیت‌هایی در ساخت بعضی سطوح پیچیده دارد.</p>
+<p>در مقابل، پرینت سه‌بعدی (3D Printing)، پروتز را لایه‌به‌لایه تولید می‌کند و انعطاف بیشتری در ساخت هندسه‌های پیچیده دارد. البته دقت نهایی آن ممکن است به تنظیمات پرینتر و مراحل پس‌پردازش وابسته باشد.</p>
+<p><span class="dc-key">اما تفاوت فناوری ساخت الزاماً به معنای تفاوت عملکرد در دهان نیست.</span></p>
+<p>یکی از معیارهای مهم ارزیابی دنچر، ریتنشن (Retention) است؛ یعنی مقاومت پروتز در برابر نیروهایی که تمایل دارند آن را از محل خود جدا کنند.</p>
+<p>ریتنشن فقط به تطابق سطح داخلی بیس وابسته نیست. امتداد لبه‌ها، سیل محیطی، بزاق و طراحی پروتز هم نقش دارند. از طرف دیگر، ریتنشن با استبیلیتی (Stability) متفاوت است. ممکن است دنچر ریتنشن مناسبی داشته باشد، اما هنگام واردشدن نیروهای جانبی جابه‌جا شود.</p>
+<p>خراسانی و همکاران در سال ۲۰۲۵، در یک مرور سیستماتیک و متاآنالیز، دنچرهای کامل میل‌شده و پرینت‌شده را از نظر ریتنشن و رضایت بیمار مقایسه کردند.</p>
+<p>برای مقایسهٔ دنچر میل‌شده و پرینت‌شده، دادهٔ زیادی نداریم. سه مطالعه ریتنشن را بررسی کردند و دو مطالعه رضایت بیمار را. پس برای انتخاب روش ساخت، باید هر نتیجه را با توجه به تعداد کم مطالعاتش در نظر بگیریم.</p>
+<p>میانگین ریتنشن کمی به نفع دنچرهای پرینت‌شده بود، اما تفاوت از نظر آماری معنی‌دار نبود.</p>
+<figure><img src="/sharehub/share63-fig1.webp" alt="ریتنشن دنچرهای پرینت‌شده و میل‌شده در متاآنالیز." width="1600" height="685" loading="lazy" decoding="async"><figcaption>تصویر 1. مقایسهٔ ریتنشن دنچرهای پرینت‌شده و میل‌شده. منبع: خراسانی و همکاران 2025، شکل 2، CC BY-NC-ND 4.0.</figcaption></figure>
+<p>این یافته جالب است، چون ممکن است انتظار داشته باشیم دنچر میل‌شده به دلیل استفاده از رزین پیش‌پلیمریزه، ریتنشن بیشتری داشته باشد. اما شواهد بالینی چنین برتری‌ای را نشان ندادند.</p>
+<p>نویسندگان یکی از توضیحات احتمالی را توانایی پرینت سه‌بعدی در بازتولید سطوح پیچیدهٔ بیس می‌دانند؛ البته این علت مستقیماً اثبات نشده است.</p>
+<p>از طرف دیگر، ناهمگنی مطالعات زیاد بود و روش اندازه‌گیری ریتنشن و جزئیات ساخت پروتزها تفاوت داشت.</p>
+<p>بنابراین شواهد موجود برتری مشخصی برای هیچ‌کدام از دو روش در ریتنشن نشان نمی‌دهند. البته نبود تفاوت معنی‌دار هم به معنای اثبات هم‌ارزی دو روش نیست.</p>
+<p>اما بخش جالب‌تر، رضایت بیماران بود.</p>
+<p>درحالی‌که میانگین ریتنشن کمی به نفع پرینت سه‌بعدی بود، میانگین رضایت بیمار به سمت دنچرهای میل‌شده تمایل داشت. این تفاوت هم معنی‌دار نبود و ناهمگنی مطالعات حتی بیشتر بود.</p>
+<figure><img src="/sharehub/share63-fig2.webp" alt="رضایت بیماران از دنچرهای پرینت‌شده و میل‌شده در متاآنالیز." width="1600" height="548" loading="lazy" decoding="async"><figcaption>تصویر 2. مقایسهٔ رضایت بیماران از دنچرهای پرینت‌شده و میل‌شده. منبع: خراسانی و همکاران 2025، شکل 4، CC BY-NC-ND 4.0.</figcaption></figure>
+<p>این نتایج یادآوری می‌کنند که ریتنشن بیشتر الزاماً به معنای رضایت بیشتر نیست.</p>
+<p>ممکن است بیمار از ریتنشن دنچر راضی باشد، اما هنگام صحبت‌کردن مشکل داشته باشد یا از چیدمان دندان‌ها، ساپورت لب و وضعیت اکلوژن رضایت نداشته باشد.</p>
+<p>به همین دلیل، نویسندگان پیشنهاد می‌کنند در مطالعات آینده رضایت بیمار به بخش‌های مشخص‌تری مثل راحتی، ثبات، فونتیک، زیبایی و اکلوژن تفکیک شود.</p>
+<p>محدودیت مهم دیگر این مرور، تمرکز عمدهٔ مطالعات بر دنچر فک بالا بود. با توجه به تفاوت سطح اتکا و کنترل عضلانی در فک پایین، نمی‌توانیم نتایج را به‌راحتی به دنچرهای مندیبل تعمیم دهیم.</p>
+<p>پس در مقایسهٔ مستقیم میلینگ و پرینت سه‌بعدی، هنوز شواهد کافی برای اثبات برتری کلینیکی یکی بر دیگری نداریم.</p>
+<p>اما آیا دنچر دیجیتال نسبت به دنچر سنتی بهتر است؟</p>
+<p>Rechlin و همکاران در سال ۲۰۲۶، در یک مطالعهٔ بالینی تصادفی با طراحی کراس‌اور (Crossover)، پانزده بیمار بی‌دندان را بررسی کردند. هر بیمار هم دنچر کامل سنتی دریافت کرد و هم دنچر میل‌شده. هر دست دنچر برای سه ماه استفاده شد.</p>
+<p>نکتهٔ مهم این بود که در روش دیجیتال، قالب‌گیری و ثبت اولیهٔ روابط فکی همچنان به روش متداول انجام می‌شد و ترای-این (Try-in) نیز حذف نشده بود.</p>
+<p>بنابراین دیجیتال‌شدن به معنای حذف اصول کلینیکی پروتز کامل نبود. تفاوت اصلی در طراحی و فرایند ساخت قرار داشت.</p>
+<figure><img src="/sharehub/share63-fig3.webp" alt="نمونهٔ دنچر کامل سنتی." width="537" height="555" loading="lazy" decoding="async"><figcaption>تصویر 3. نمونهٔ دنچر کامل سنتی در مطالعه. منبع: Rechlin و همکاران 2026، شکل 8، CC BY 4.0.</figcaption></figure>
+<figure><img src="/sharehub/share63-fig4.webp" alt="نمونهٔ دنچر کامل میل‌شده." width="783" height="758" loading="lazy" decoding="async"><figcaption>تصویر 4. نمونهٔ دنچر کامل میل‌شده در مطالعه. منبع: Rechlin و همکاران 2026، شکل 12، CC BY 4.0.</figcaption></figure>
+<p>بااین‌حال، تعداد جلسات از شش جلسه در روش سنتی به چهار جلسه در روش دیجیتال کاهش پیدا کرد؛ مزیتی که برای بیماران با محدودیت رفت‌وآمد یا تحمل کم جلسات درمان می‌تواند ارزشمند باشد.</p>
+<p>البته این تعداد جلسات مربوط به پروتکل همین مطالعه است و نمی‌توان آن را به همهٔ سیستم‌های دیجیتال تعمیم داد.</p>
+<p>نتایج ارزیابی تجربهٔ بیماران نشان داد هر دو روش نسبت به وضعیت اولیه، کیفیت زندگی مرتبط با سلامت دهان را بهبود داده بودند.</p>
+<p>در پرسشنامه، میانهٔ امتیاز برای دنچر میل‌شده ۱۶ و برای دنچر سنتی ۱۹ بود. امتیاز کمتر یعنی مشکلات کمتری که بیمار گزارش کرده. این اختلاف از نظر آماری معنی‌دار نبود و هنوز معلوم نیست سه امتیاز اختلاف در زندگی روزمره برای بیمار محسوس باشد.</p>
+<figure><img src="/sharehub/share63-fig5.webp" alt="توزیع امتیازهای OHIP-G49 در شکل ۱۳ مطالعه." width="836" height="560" loading="lazy" decoding="async"><figcaption>تصویر 5. امتیازهای OHIP-G49 طبق برچسب‌های شکل مقاله. ترتیب دریافت پروتزها در مطالعه تصادفی بود. منبع: Rechlin و همکاران 2026، شکل 13، CC BY 4.0.</figcaption></figure>
+<p>این نکته مهم است؛ بهترشدن یک عدد در پرسشنامه الزاماً به معنای تغییری نیست که بیمار واقعاً در زندگی روزمره احساس کند.</p>
+<p>پژوهشگران خود پروتزها را هم از نظر ریتنشن، ثبات، انطباق بیس، امتداد لبه‌ها، اکلوژن، زیبایی و فونتیک بررسی کردند.</p>
+<p>در ارزیابی کلی، هر دو روش نتایج قابل‌قبولی داشتند و اختلاف معنی‌داری مشاهده نشد.</p>
+<figure><img src="/sharehub/share63-fig6.webp" alt="نمودار زوجی ارزیابی کلینیکی دنچرهای سنتی و میل‌شده." width="759" height="508" loading="lazy" decoding="async"><figcaption>تصویر 6. ارزیابی کلینیکی دنچرهای سنتی و میل‌شده. امتیاز کمتر نشان‌دهندهٔ ارزیابی بهتر است. منبع: Rechlin و همکاران 2026، شکل 15، CC BY 4.0.</figcaption></figure>
+<p>یک بیمار نتوانست دنچر سنتی را تحمل کند، درحالی‌که از دنچر دیجیتال رضایت بالایی داشت. این تجربه برای همان بیمار مهم است، اما نمی‌توانیم بر اساس یک مورد نتیجه بگیریم که دنچر دیجیتال به‌طور کلی تحمل‌پذیری بیشتری دارد.</p>
+<p>از نظر اصلاحات پس از تحویل نیز هر دو گروه به تنظیم اکلوژن و اصلاح نقاط فشار نیاز داشتند و میزان اصلاحات مشابه بود.</p>
+<p>پس دیجیتال‌شدن ساخت، نیاز به بررسی امتداد لبه‌ها، فشار بر بافت و تماس‌های اکلوژنی را از بین نمی‌برد.</p>
+<p>البته این مطالعه محدودیت‌هایی داشت. تعداد بیماران کم بود، دورهٔ استفاده از هر پروتز فقط سه ماه بود و مطالعه به‌صورت پایلوت طراحی شده بود. همچنین ارزیاب کلینیکی از نوع دنچر اطلاع داشت و داده‌های پرسشنامه در تمام مراحل کامل نبود.</p>
+<p>بنابراین نمی‌توانیم دربارهٔ دوام طولانی‌مدت یا مشابهت قطعی دو روش نتیجه بگیریم.</p>
+<p>حالا این دو مقاله برای تصمیم‌گیری کلینیکی چه پیامی دارند؟</p>
+<p>اول اینکه میلینگ و پرینت سه‌بعدی از نظر فرایند تولید تفاوت‌های واقعی دارند، اما شواهد فعلی برتری قطعی یکی را در ریتنشن یا رضایت بیمار تأیید نمی‌کنند.</p>
+<p>دوم اینکه دنچر میل‌شده می‌تواند از نظر عملکرد کوتاه‌مدت نتیجه‌ای قابل‌مقایسه با دنچر سنتی داشته باشد. کاهش تعداد جلسات در مطالعهٔ Rechlin مزیت عملی روش دیجیتال بود، اما برتری معنی‌داری در کیفیت زندگی بیمار یا ارزیابی کلی پروتز مشاهده نشد.</p>
+<p>سوم اینکه ریتنشن، ثبات و رضایت بیمار را نباید یک مفهوم در نظر بگیریم. پروتزی که نیروی بیشتری برای جداشدنش لازم است، الزاماً برای بیمار راحت‌تر نیست.</p>
+<div role="note" class="dc-box dc-box-tip"><p class="dc-box-label" data-dc-presentation><strong>نکته‌ی بالینی</strong></p>
+<p>برای بیماری که رفت‌وآمد دشواری دارد، یک ورکفلوی دیجیتال معتبر با جلسات کمتر می‌تواند انتخاب منطقی باشد. اما در بیماری با ریج بسیار تحلیل‌رفته، شرایط بافتی پیچیده یا مشکلات کنترل عضلانی، شواهد این دو مقاله اجازه نمی‌دهند ادعا کنیم میلینگ یا پرینت حتماً نتیجهٔ بهتری ایجاد می‌کند.</p></div>
+<p>نگهداری فایل دیجیتال و امکان بازتولید دنچر در آینده هم مزیت بالقوه‌ای است، اما تأثیر بالینی این قابلیت در مطالعات موردبحث ارزیابی نشده است. از نظر اقتصادی هم کاهش تعداد جلسات لزوماً به معنی کاهش هزینهٔ نهایی درمان نیست.</p>
+<p><span class="dc-key">در نهایت، انتخاب بین دنچر سنتی، میل‌شده و پرینت‌شده باید از شرایط بیمار و امکانات یک گردش کار قابل‌اعتماد شروع شود، نه از نام دستگاه.</span></p>
+<p>کیفیت قالب‌گیری، ثبت روابط فکی، طراحی بیس، موقعیت دندان‌ها و تنظیم اکلوژن همچنان تعیین‌کننده‌اند؛ مستقل از اینکه پروتز به چه روشی ساخته شود.</p>
+<p>تکنولوژی می‌تواند فرایند ساخت را تغییر دهد، اما شواهدی که بررسی کردیم هنوز نشان نمی‌دهند صرفاً با تغییر روش ساخت، نتیجهٔ بالینی الزاماً بهتر می‌شود.</p>
+<div role="note" class="dc-box dc-box-bottom"><p class="dc-box-label" data-dc-presentation><strong>نتیجه</strong></p>
+<p>پس برای انتخاب روش جدید، سؤال مهم این است: <strong>این فناوری برای بیمار من چه مزیتی ایجاد می‌کند که با روش قبلی به دست نمی‌آوردم؟</strong></p></div>
+<h3>∆ منابع</h3>
+<ul class="sh-refs">
+  <li><a href="https://doi.org/10.1016/j.identj.2024.11.007" target="_blank" rel="noopener noreferrer">مرور سیستماتیک مقایسهٔ دنچر کامل پرینت‌شده و میل‌شده (خراسانی و همکاران، ۲۰۲۵)</a></li>
+  <li><a href="https://doi.org/10.3390/dj14040221" target="_blank" rel="noopener noreferrer">پایلوت تصادفی مقایسهٔ دنچر کامل میل‌شده و سنتی (Rechlin و همکاران، ۲۰۲۶)</a></li>
+</ul>
+</div>
+<div class="author-note">نویسنده: <a href="https://dentcast.org/#person-foad">دکتر فواد شهابیان</a></div>
+</div>
+
+
+
+<div class="dc-related-section">
+<h2 class="dc-related-label">کاوش بیشتر</h2>
+<div class="dc-related-capsules">
+<a href="/glossary/" class="dc-related-capsule">دانشنامه</a>
+<a href="/pillar/removable-pros/" class="dc-related-capsule">فهرست موضوعی</a>
+<a href="/sharehub/share-54.html" class="dc-related-capsule">آیا می‌توان دهان بی‌دندان را واقعاً دیجیتال ثبت کرد؟</a>
+<a href="/sharehub/share-57.html" class="dc-related-capsule">فریم‌ورک RPD؛ آیا پرینت سه‌بعدی فلز واقعاً بهتر از ریخته‌گری است؟</a>
+<a href="/sharehub/share-55.html" class="dc-related-capsule">طراحی دیجیتال پروتز پارسیل متحرک</a>
+</div>
+</div>
+  <footer class="dc-site-footer">
+  <div style="margin-bottom:1.375rem;">
+    <a href="/sharehub/"
+       style="
+         display:inline-block;
+         background:rgba(11,95,255,0.18);
+         color:var(--link);
+         border:1.8px solid rgba(var(--link-rgb),0.45);
+         border-radius:0.75rem;
+         padding:0.75rem 2.625rem;
+         font-weight:700;
+         text-decoration:none;
+         font-size:1rem;
+         box-shadow:0 0 14px rgba(11,95,255,0.15);
+         transition:all .25s ease;">
+      <svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> برگشت به صفحه‌ی قبل
+    </a>
+  </div>
+
+  <div style="margin-top:0.375rem;">
+    © 2025 DentCast
+  </div>
+</footer>
+
+</main>
+<div class="dc-global-filter-box" id="dcGlobalBox">
+  <button class="dc-close-results"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <h3 class="dc-global-filter-title">جستجوی سراسری دنت‌کست</h3>
+  <input id="dcSearch" class="dc-search-input" placeholder="جستجو در همهٔ بخش‌های دنت‌کست…">
+  <div class="dc-filter-list">
+    <button class="dc-filter-btn active" data-type="dentcast">دنت‌کست</button>
+    <button class="dc-filter-btn active" data-type="notecast">نوت‌کست</button>
+    <button class="dc-filter-btn active" data-type="clinical">نکات کلینیکی</button>
+    <button class="dc-filter-btn active" data-type="dentcast_plus">ویدیوها</button>
+    <button class="dc-filter-btn active" data-type="dentai">مقالات</button>
+    <button class="dc-filter-btn active" data-type="promptologist">پرامپتولوژیست</button>
+    <button class="dc-filter-btn active" data-type="meta">metanote</button>
+    <button class="dc-filter-btn active" data-type="chairside">chairside</button>
+    <button class="dc-filter-btn active" data-type="sharehub">Share Hub</button>
+  </div>
+  <div class="dc-results-box" id="dcResults"></div>
+</div>
+<script src="/global-search.js?v=30" defer></script>
+<script src="/dc-nav.js?v=369" defer></script>
+</body>
+</html>

@@ -46312,6 +46312,93 @@
           ]
         }
       ]
+    },
+    "sharehub/share-63": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/sharehub/share-63.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا ریتنشن بیشتر دنچر کامل الزاماً به معنای رضایت بیشتر بیمار است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. رضایت بیمار علاوه بر ریتنشن، ممکن است به عواملی مانند راحتی، صحبت‌کردن، چیدمان دندان‌ها و اکلوژن هم وابسته باشد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا نبود تفاوت معنی‌دار در ریتنشن دنچر کامل، هم‌ارزی میلینگ و پرینت سه‌بعدی را ثابت می‌کند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. نبود تفاوت معنی‌دار برای اثبات هم‌ارزی کافی نیست."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا ساخت دیجیتال دنچر کامل می‌تواند با قالب‌گیری متداول همراه باشد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله. ممکن است قالب‌گیری و ثبت روابط فکی متداول باشند و فقط طراحی و ساخت پروتز دیجیتال انجام شوند."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا ساخت دیجیتال دنچر کامل نیاز به بررسی فشار بر بافت و تماس‌های اکلوژنی را از بین می‌برد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. پس از ساخت دیجیتال نیز بررسی فشار بر بافت و تماس‌های اکلوژنی لازم است."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/sharehub/share-63.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-63.html#flashcards-c1",
+              "name": "ریتنشن دنچر کامل",
+              "description": "مقاومت دنچر کامل در برابر نیروهایی که آن را از بستر جدا می‌کنند.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-63.html#flashcards-c2",
+              "name": "استبیلیتی دنچر کامل",
+              "description": "مقاومت دنچر کامل در برابر جابه‌جایی هنگام اعمال نیروهای جانبی.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-63.html#flashcards-c3",
+              "name": "میلینگ دنچر کامل",
+              "description": "تراش پروتز از بلوک رزین پیش‌پلیمریزه.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-63.html#flashcards-c4",
+              "name": "پرینت سه‌بعدی دنچر کامل",
+              "description": "ساخت لایه‌به‌لایهٔ پروتز.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-63.html#flashcards-c5",
+              "name": "گردش کار دیجیتال دنچر کامل",
+              "description": "گردش کاری که می‌تواند قالب‌گیری و ثبت روابط فکی متداول را با طراحی و ساخت دیجیتال ترکیب کند.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }

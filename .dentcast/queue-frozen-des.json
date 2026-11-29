@@ -721,5 +721,55 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "sharehub/share-63": {
+    "queue_ref": "queue/32-sharehub-digital-complete-dentures",
+    "record_sha256": "0862306bea7147eea71b98c6efa8d97b45c9853836481a90c67b567c30a1d29d",
+    "installed_at": "2026-11-29",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [
+        "u1",
+        "u2",
+        "u3",
+        "u4",
+        "u5",
+        "u6",
+        "u7",
+        "u8",
+        "u9",
+        "u11",
+        "u12",
+        "u18",
+        "u19",
+        "u22",
+        "u23",
+        "u31",
+        "u36",
+        "u37",
+        "u48",
+        "u53",
+        "u54",
+        "u60",
+        "u75",
+        "u77",
+        "u78",
+        "u82",
+        "u86",
+        "u89",
+        "u93",
+        "u94",
+        "u95"
+      ],
+      "dropped": []
+    }
   }
 }
