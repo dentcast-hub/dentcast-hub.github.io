@@ -520,6 +520,22 @@ def note_p(x, txt, boxed=False):
     return f'<p>{txt(x)}</p>' if boxed else f'<p style="margin:0;">{txt(x)}</p>'
 
 
+LIST_LINE = re.compile(r"^[-*]\s+")
+
+
+def note_block(x, txt, boxed=False):
+    """One paragraph of a callout box: a run of `- ` lines inside a presentation
+    box is the author's list and renders as one <ul> (module 03: a box may wrap
+    a whole list), the way a list outside a box renders; anything else is
+    note_p. queue_install_des.body_lines() reads the same lines without the
+    marker, so the page and the text check agree."""
+    if boxed and not x.startswith(PRES):
+        items = [l.strip() for l in x.split(" \n")]
+        if items and all(LIST_LINE.match(l) for l in items):
+            return "<ul>" + "".join(f"<li>{txt(LIST_LINE.sub('', l))}</li>" for l in items) + "</ul>"
+    return note_p(x, txt, boxed)
+
+
 def note_paragraphs(lines):
     """render_body's grouping of a box: consecutive `>` lines are one
     paragraph, an empty `>` separates; a label line stands alone."""
@@ -551,7 +567,13 @@ def note_lines(lines, txt):
     and drops the empty `>`: the page text then reads across the box exactly
     as it read across the paragraphs it wraps."""
     if is_pres_box(lines):
-        return "\n".join(x for x in (note_p(l, txt, True) for l in lines if l) if x)
+        groups = []  # consecutive `- ` lines are one list (note_block)
+        for l in (l for l in lines if l):
+            if groups and LIST_LINE.match(l) and LIST_LINE.match(groups[-1].split(" \n")[-1]):
+                groups[-1] += " \n" + l
+            else:
+                groups.append(l)
+        return "\n".join(x for x in (note_block(g, txt, True) for g in groups) if x)
     return "".join(note_p(x, txt) for x in lines)
 
 
@@ -633,7 +655,7 @@ def render_body(md, images, img_url, linker, lang="fa", style="compact", link_cl
         elif b[0] == "note":
             sep = "\n" if any(x.startswith(PRES) for x in b[1]) else ""
             boxed = is_pres_box(b[1])
-            inner = sep.join(x for x in (note_p(p, lambda t: linker.apply(t) if linker else inline(t), boxed)
+            inner = sep.join(x for x in (note_block(p, lambda t: linker.apply(t) if linker else inline(t), boxed)
                                          for p in note_paragraphs(b[1])) if x)
             out.append(note_open(b[1]) + inner + "</div>")
         elif b[0] == "img":
