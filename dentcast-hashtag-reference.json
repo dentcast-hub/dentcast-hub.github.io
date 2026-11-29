@@ -607,6 +607,78 @@
    ]
   },
   {
+   "key": "ویزیت",
+   "tag": "#ویزیت",
+   "domain": "brand",
+   "words": 1,
+   "definition": "نام بخش ویزیت (پیش‌تر Chairside / چیرساید) — روایت کوتاه یک کیس واقعی و تصمیمی که کنار یونیت گرفته شد.",
+   "use_when": "روی هر مدخل ویزیت (پوشهٔ chairside/)، و هیچ‌جای دیگر — نه برای تکنیک مستقیمِ «چیرساید».",
+   "aliases": [],
+   "variants": [
+    "#چیرساید"
+   ],
+   "co_tags": [],
+   "count": 56,
+   "content_ids": [
+    "chairside/chairside-1",
+    "chairside/chairside-2",
+    "chairside/chairside-3",
+    "chairside/chairside-4",
+    "chairside/chairside-5",
+    "chairside/chairside-6",
+    "chairside/chairside-7",
+    "chairside/chairside-8",
+    "chairside/chairside-9",
+    "chairside/chairside-10",
+    "chairside/chairside-11",
+    "chairside/chairside-12",
+    "chairside/chairside-13",
+    "chairside/chairside-14",
+    "chairside/chairside-15",
+    "chairside/chairside-16",
+    "chairside/chairside-17",
+    "chairside/chairside-18",
+    "chairside/chairside-19",
+    "chairside/chairside-20",
+    "chairside/chairside-21",
+    "chairside/chairside-22",
+    "chairside/chairside-23",
+    "chairside/chairside-24",
+    "chairside/chairside-25",
+    "chairside/chairside-26",
+    "chairside/chairside-27",
+    "chairside/chairside-28",
+    "chairside/chairside-29",
+    "chairside/chairside-30",
+    "chairside/chairside-31",
+    "chairside/chairside-32",
+    "chairside/chairside-33",
+    "chairside/chairside-34",
+    "chairside/chairside-35",
+    "chairside/chairside-36",
+    "chairside/chairside-37",
+    "chairside/chairside-38",
+    "chairside/chairside-39",
+    "chairside/chairside-40",
+    "chairside/chairside-41",
+    "chairside/chairside-42",
+    "chairside/chairside-44",
+    "chairside/chairside-45",
+    "chairside/chairside-46",
+    "chairside/chairside-47",
+    "chairside/chairside-48",
+    "chairside/chairside-50",
+    "chairside/chairside-51",
+    "chairside/chairside-53",
+    "chairside/chairside-54",
+    "chairside/chairside-55",
+    "chairside/chairside-56",
+    "chairside/chairside-57",
+    "chairside/chairside-59",
+    "chairside/chairside-60"
+   ]
+  },
+  {
    "key": "مرور_منابع",
    "tag": "#مرور_منابع",
    "domain": "brand",
@@ -680,77 +752,6 @@
     "sharehub/share-62",
     "sharehub/share-63",
     "sharehub/share-64"
-   ]
-  },
-  {
-   "key": "ویزیت",
-   "tag": "#ویزیت",
-   "domain": "brand",
-   "words": 1,
-   "definition": "نام بخش ویزیت (پیش‌تر Chairside / چیرساید) — روایت کوتاه یک کیس واقعی و تصمیمی که کنار یونیت گرفته شد.",
-   "use_when": "روی هر مدخل ویزیت (پوشهٔ chairside/)، و هیچ‌جای دیگر — نه برای تکنیک مستقیمِ «چیرساید».",
-   "aliases": [],
-   "variants": [
-    "#چیرساید"
-   ],
-   "co_tags": [],
-   "count": 55,
-   "content_ids": [
-    "chairside/chairside-1",
-    "chairside/chairside-2",
-    "chairside/chairside-3",
-    "chairside/chairside-4",
-    "chairside/chairside-5",
-    "chairside/chairside-6",
-    "chairside/chairside-7",
-    "chairside/chairside-8",
-    "chairside/chairside-9",
-    "chairside/chairside-10",
-    "chairside/chairside-11",
-    "chairside/chairside-12",
-    "chairside/chairside-13",
-    "chairside/chairside-14",
-    "chairside/chairside-15",
-    "chairside/chairside-16",
-    "chairside/chairside-17",
-    "chairside/chairside-18",
-    "chairside/chairside-19",
-    "chairside/chairside-20",
-    "chairside/chairside-21",
-    "chairside/chairside-22",
-    "chairside/chairside-23",
-    "chairside/chairside-24",
-    "chairside/chairside-25",
-    "chairside/chairside-26",
-    "chairside/chairside-27",
-    "chairside/chairside-28",
-    "chairside/chairside-29",
-    "chairside/chairside-30",
-    "chairside/chairside-31",
-    "chairside/chairside-32",
-    "chairside/chairside-33",
-    "chairside/chairside-34",
-    "chairside/chairside-35",
-    "chairside/chairside-36",
-    "chairside/chairside-37",
-    "chairside/chairside-38",
-    "chairside/chairside-39",
-    "chairside/chairside-40",
-    "chairside/chairside-41",
-    "chairside/chairside-42",
-    "chairside/chairside-44",
-    "chairside/chairside-45",
-    "chairside/chairside-46",
-    "chairside/chairside-47",
-    "chairside/chairside-48",
-    "chairside/chairside-50",
-    "chairside/chairside-51",
-    "chairside/chairside-53",
-    "chairside/chairside-54",
-    "chairside/chairside-55",
-    "chairside/chairside-56",
-    "chairside/chairside-57",
-    "chairside/chairside-59"
    ]
   },
   {
@@ -3225,6 +3226,49 @@
    ]
   },
   {
+   "key": "فینیش_لاین",
+   "tag": "#فینیش_لاین",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "خط ختم تراش — مرزی که مارجین رستوریشن روی آن می‌نشیند.",
+   "use_when": "مقاله شکل، موقعیت، یا کیفیت خط ختم را تعیین کند.",
+   "aliases": [
+    "فینیشینگ لاین",
+    "فینیش‌لاین",
+    "خط ختم",
+    "finish line",
+    "finishing line",
+    "خط خاتمه",
+    "شولدر",
+    "شمفر",
+    "shoulder",
+    "chamfer",
+    "چمفر"
+   ],
+   "variants": [
+    "#فینیشینگ_لاین"
+   ],
+   "co_tags": [],
+   "count": 15,
+   "content_ids": [
+    "episodes/episode-95",
+    "episodes/episode-114",
+    "dentcast-plus/video-1",
+    "notecast/episode-20",
+    "notecast/episode-21",
+    "insight/insight-18",
+    "chairside/chairside-12",
+    "insight/insight-40",
+    "notecast/episode-37",
+    "insight/insight-67",
+    "dentcast-plus/video-11",
+    "insight/insight-73",
+    "insight/insight-85",
+    "insight/insight-119",
+    "chairside/chairside-60"
+   ]
+  },
+  {
    "key": "کامپوزیت",
    "tag": "#کامپوزیت",
    "domain": "clinical",
@@ -3437,48 +3481,6 @@
     "insight/insight-27",
     "dentai/dentai-25",
     "episodes/episode-159-1"
-   ]
-  },
-  {
-   "key": "فینیش_لاین",
-   "tag": "#فینیش_لاین",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "خط ختم تراش — مرزی که مارجین رستوریشن روی آن می‌نشیند.",
-   "use_when": "مقاله شکل، موقعیت، یا کیفیت خط ختم را تعیین کند.",
-   "aliases": [
-    "فینیشینگ لاین",
-    "فینیش‌لاین",
-    "خط ختم",
-    "finish line",
-    "finishing line",
-    "خط خاتمه",
-    "شولدر",
-    "شمفر",
-    "shoulder",
-    "chamfer",
-    "چمفر"
-   ],
-   "variants": [
-    "#فینیشینگ_لاین"
-   ],
-   "co_tags": [],
-   "count": 14,
-   "content_ids": [
-    "episodes/episode-95",
-    "episodes/episode-114",
-    "dentcast-plus/video-1",
-    "notecast/episode-20",
-    "notecast/episode-21",
-    "insight/insight-18",
-    "chairside/chairside-12",
-    "insight/insight-40",
-    "notecast/episode-37",
-    "insight/insight-67",
-    "dentcast-plus/video-11",
-    "insight/insight-73",
-    "insight/insight-85",
-    "insight/insight-119"
    ]
   },
   {
@@ -4949,6 +4951,36 @@
    ]
   },
   {
+   "key": "تحویل_روکش",
+   "tag": "#تحویل_روکش",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "جلسه‌ی امتحان و تحویل روکش — از پروو تا سمان و کنترل نهایی.",
+   "use_when": "مقاله مرحله‌ای از همین جلسه را تعیین تکلیف کند.",
+   "aliases": [
+    "crown delivery",
+    "دلیوری روکش",
+    "جلسه تحویل روکش",
+    "تحویل کار",
+    "دلیوری کراون",
+    "تحویل کراون"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 9,
+   "content_ids": [
+    "dentcast-plus/video-2",
+    "dentcast-plus/video-3",
+    "metanotes/meta-12",
+    "insight/insight-44",
+    "insight/insight-52",
+    "insight/insight-69",
+    "chairside/chairside-37",
+    "insight/insight-115",
+    "chairside/chairside-60"
+   ]
+  },
+  {
    "key": "تراش_روکش",
    "tag": "#تراش_روکش",
    "domain": "clinical",
@@ -5074,6 +5106,43 @@
     "notecast/episode-28",
     "insight/insight-72",
     "insight/insight-108"
+   ]
+  },
+  {
+   "key": "مارجین_روکش",
+   "tag": "#مارجین_روکش",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "لبه‌ی رستوریشن و انطباقش با خط ختم.",
+   "use_when": "مقاله دقت یا موقعیتِ مارجین را مسئله بداند.",
+   "aliases": [
+    "مرجین",
+    "مارژین",
+    "مرجین سرامیکی",
+    "مارژین دقیق",
+    "margin",
+    "لبه روکش",
+    "restoration margin",
+    "مارجین رستوریشن",
+    "مارجین ترمیم",
+    "margin placement",
+    "موقعیت مارجین",
+    "لبه رستوریشن",
+    "مارجین کراون"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 9,
+   "content_ids": [
+    "insight/insight-32",
+    "chairside/chairside-12",
+    "chairside/chairside-18",
+    "insight/insight-50",
+    "insight/insight-63",
+    "chairside/chairside-34",
+    "sharehub/share-31",
+    "insight/insight-106",
+    "chairside/chairside-60"
    ]
   },
   {
@@ -5419,35 +5488,6 @@
    ]
   },
   {
-   "key": "تحویل_روکش",
-   "tag": "#تحویل_روکش",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "جلسه‌ی امتحان و تحویل روکش — از پروو تا سمان و کنترل نهایی.",
-   "use_when": "مقاله مرحله‌ای از همین جلسه را تعیین تکلیف کند.",
-   "aliases": [
-    "crown delivery",
-    "دلیوری روکش",
-    "جلسه تحویل روکش",
-    "تحویل کار",
-    "دلیوری کراون",
-    "تحویل کراون"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 8,
-   "content_ids": [
-    "dentcast-plus/video-2",
-    "dentcast-plus/video-3",
-    "metanotes/meta-12",
-    "insight/insight-44",
-    "insight/insight-52",
-    "insight/insight-69",
-    "chairside/chairside-37",
-    "insight/insight-115"
-   ]
-  },
-  {
    "key": "تراش_دندان",
    "tag": "#تراش_دندان",
    "domain": "clinical",
@@ -5559,42 +5599,6 @@
     "taraz/taraz1-7",
     "taraz/taraz1-8",
     "taraz/taraz1-9"
-   ]
-  },
-  {
-   "key": "مارجین_روکش",
-   "tag": "#مارجین_روکش",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "لبه‌ی رستوریشن و انطباقش با خط ختم.",
-   "use_when": "مقاله دقت یا موقعیتِ مارجین را مسئله بداند.",
-   "aliases": [
-    "مرجین",
-    "مارژین",
-    "مرجین سرامیکی",
-    "مارژین دقیق",
-    "margin",
-    "لبه روکش",
-    "restoration margin",
-    "مارجین رستوریشن",
-    "مارجین ترمیم",
-    "margin placement",
-    "موقعیت مارجین",
-    "لبه رستوریشن",
-    "مارجین کراون"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 8,
-   "content_ids": [
-    "insight/insight-32",
-    "chairside/chairside-12",
-    "chairside/chairside-18",
-    "insight/insight-50",
-    "insight/insight-63",
-    "chairside/chairside-34",
-    "sharehub/share-31",
-    "insight/insight-106"
    ]
   },
   {
@@ -5993,6 +5997,33 @@
     "insight/insight-40",
     "sharehub/share-22",
     "sharehub/share-23"
+   ]
+  },
+  {
+   "key": "تعویض_روکش",
+   "tag": "#تعویض_روکش",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "برداشتن و ساختِ دوباره‌ی روکشِ موجود.",
+   "use_when": "مقاله ضرورتِ تعویض را در برابر نگه داشتن بسنجد.",
+   "aliases": [
+    "تعویض روکش",
+    "crown replacement",
+    "تعویض پروتز",
+    "عوض کردن روکش",
+    "تعویض کراون"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "insight/insight-58",
+    "chairside/chairside-34",
+    "insight/insight-73",
+    "chairside/chairside-39",
+    "chairside/chairside-41",
+    "chairside/chairside-53",
+    "chairside/chairside-60"
    ]
   },
   {
@@ -6411,6 +6442,33 @@
    ]
   },
   {
+   "key": "نشست_ناقص",
+   "tag": "#نشست_ناقص",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "ننشستنِ کاملِ کار روی تکیه‌گاه، به هر علت.",
+   "use_when": "مقاله علتِ عدم نشست را دنبال کند.",
+   "aliases": [
+    "عدم نشست",
+    "incomplete seating",
+    "ننشستن",
+    "نشست ناکامل",
+    "سیت نشدن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "insight/insight-26",
+    "insight/insight-30",
+    "insight/insight-52",
+    "chairside/chairside-37",
+    "dentcast-plus/video-14",
+    "insight/insight-113",
+    "chairside/chairside-60"
+   ]
+  },
+  {
    "key": "کتاب_لینکویچیوس",
    "tag": "#کتاب_لینکویچیوس",
    "domain": "clinical",
@@ -6651,32 +6709,6 @@
     "sharehub/share-35",
     "sharehub/share-54",
     "sharehub/share-63"
-   ]
-  },
-  {
-   "key": "تعویض_روکش",
-   "tag": "#تعویض_روکش",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "برداشتن و ساختِ دوباره‌ی روکشِ موجود.",
-   "use_when": "مقاله ضرورتِ تعویض را در برابر نگه داشتن بسنجد.",
-   "aliases": [
-    "تعویض روکش",
-    "crown replacement",
-    "تعویض پروتز",
-    "عوض کردن روکش",
-    "تعویض کراون"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "insight/insight-58",
-    "chairside/chairside-34",
-    "insight/insight-73",
-    "chairside/chairside-39",
-    "chairside/chairside-41",
-    "chairside/chairside-53"
    ]
   },
   {
@@ -7133,32 +7165,6 @@
     "episodes/episode-141",
     "episodes/episode-146",
     "sharehub/share-46"
-   ]
-  },
-  {
-   "key": "نشست_ناقص",
-   "tag": "#نشست_ناقص",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "ننشستنِ کاملِ کار روی تکیه‌گاه، به هر علت.",
-   "use_when": "مقاله علتِ عدم نشست را دنبال کند.",
-   "aliases": [
-    "عدم نشست",
-    "incomplete seating",
-    "ننشستن",
-    "نشست ناکامل",
-    "سیت نشدن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "insight/insight-26",
-    "insight/insight-30",
-    "insight/insight-52",
-    "chairside/chairside-37",
-    "dentcast-plus/video-14",
-    "insight/insight-113"
    ]
   },
   {
@@ -7722,6 +7728,49 @@
     "episodes/episode-123",
     "episodes/episode-124",
     "episodes/episode-147-3"
+   ]
+  },
+  {
+   "key": "تطابق_مارجینال",
+   "tag": "#تطابق_مارجینال",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "دقتِ نشستِ لبه‌ی روکش روی خطِ ختم — فاصله‌ی مارجینال (Marginal Gap/Discrepancy).",
+   "use_when": "مقاله تطابق/گپِ مارجینال را معیارِ کیفیت قرار دهد.",
+   "aliases": [
+    "marginal fit",
+    "marginal gap",
+    "marginal discrepancy",
+    "گپ مارجینال",
+    "دقت لبه ای",
+    "تطابق لبه ای",
+    "انطباق لبه",
+    "marginal adaptation",
+    "مارجینال ادپتیشن",
+    "ادپتیشن مارجینال",
+    "مارجینال فیت",
+    "فیت مارجینال",
+    "مارجینال گپ",
+    "گپ مارژینال",
+    "marginal accuracy",
+    "marginal opening",
+    "marginal misfit",
+    "انطباق مارجینال",
+    "دقت مارجین",
+    "فاصله مارجینال",
+    "گپ لبه ای"
+   ],
+   "variants": [
+    "#تطابق_مارژینال"
+   ],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "episodes/episode-123-1",
+    "metanotes/meta-9",
+    "insight/insight-102",
+    "sharehub/share-64",
+    "chairside/chairside-60"
    ]
   },
   {
@@ -9179,48 +9228,6 @@
     "dentai/promptologist/prompt1-1",
     "dentai/promptologist/prompt1-2",
     "insight/insight-118"
-   ]
-  },
-  {
-   "key": "تطابق_مارجینال",
-   "tag": "#تطابق_مارجینال",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "دقتِ نشستِ لبه‌ی روکش روی خطِ ختم — فاصله‌ی مارجینال (Marginal Gap/Discrepancy).",
-   "use_when": "مقاله تطابق/گپِ مارجینال را معیارِ کیفیت قرار دهد.",
-   "aliases": [
-    "marginal fit",
-    "marginal gap",
-    "marginal discrepancy",
-    "گپ مارجینال",
-    "دقت لبه ای",
-    "تطابق لبه ای",
-    "انطباق لبه",
-    "marginal adaptation",
-    "مارجینال ادپتیشن",
-    "ادپتیشن مارجینال",
-    "مارجینال فیت",
-    "فیت مارجینال",
-    "مارجینال گپ",
-    "گپ مارژینال",
-    "marginal accuracy",
-    "marginal opening",
-    "marginal misfit",
-    "انطباق مارجینال",
-    "دقت مارجین",
-    "فاصله مارجینال",
-    "گپ لبه ای"
-   ],
-   "variants": [
-    "#تطابق_مارژینال"
-   ],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "episodes/episode-123-1",
-    "metanotes/meta-9",
-    "insight/insight-102",
-    "sharehub/share-64"
    ]
   },
   {
