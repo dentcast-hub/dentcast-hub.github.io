@@ -70126,12 +70126,12 @@
         },
         {
           "id": "u19",
-          "claim_quote": "فینیشینگ سطح تراش با فرز ظریف دقت ثبت مارجین را در عاج خشک بهبود داد؛ اما در سطوح مینایی تفاوتی مشاهده نشد [6].",
-          "verdict": "ALTERED",
-          "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+          "claim_quote": "فینیشینگ سطح تراش با فرز ظریف دقت ثبت مارجین را در عاج خشک بهبود داد؛ اما در سطوح مینایی خشک تفاوتی مشاهده نشد [6].",
+          "verdict": "MATCHES",
+          "change_kind": null,
           "source_quote": "The use of fine grit diamond rotary instruments improved precision and trueness for dry dentin (DC/DCDF P=.017; DC/DCCF P=.005; DCDF/DCCF P>.999), while no difference was detected for dry enamel (DC/DCDF P=.966; DC/DCCF P=.822; DCDF/DCCF P=.519).",
           "source_ref": "S6",
-          "note": "dry dentin half matches; enamel half drops the condition dry that the source attaches to the no-difference finding (wet enamel finishing is not reported)"
+          "note": "both halves (improvement on dry dentin, no difference on dry enamel) stated in the same sentence with the same direction and no hedge; naming only the fine diamond and not the tungsten carbide sequence narrows the finding to a subset the source tested, which is not a change"
         },
         {
           "id": "u20",
@@ -70242,8 +70242,8 @@
         }
       ],
       "counts": {
-        "matches": 9,
-        "altered": 1,
+        "matches": 10,
+        "altered": 0,
         "reversed": 0,
         "not_in_source": 0,
         "not_assessable": 12,
@@ -70251,12 +70251,12 @@
         "not_a_claim": 9
       },
       "assessable": 10,
-      "fidelity_score": 95,
+      "fidelity_score": 100,
       "level": "HIGH",
       "provisional": true,
       "source_conclusion": "[S1] The internal gap values of all groups were also in the range of clinically acceptable values, important for mechanical properties.\n[S2] This technique could lead to better clinical outcomes in patients treated with such restorations.\n[S3] The grit size of the diamond rotary cutting instruments does not affect the removal force between the complete coverage crown and the prepared tooth.\n[S4] Tooth preparations refined with finishing burs may favor the placement of restorations with the smallest marginal discrepancies, regardless of the type of cement used.\n[S5] Differences in axial surface roughness had no effect on the marginal seating of the complete metal crowns.\n[S6] CONCLUSIONS: Surface roughness, tooth substrate, and scanning environment (or humidity conditions) were found to influence the accuracy of intraoral scans.\n[S7] For diamond rotary instruments, zinc phosphate cement was significantly different from glass ionomer and Panavia-EX cements.",
-      "fact_fa": "از ۱۰ ادعایی که منابع به آن پرداخته‌اند، ۹ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
-      "interpretation_fa": "موارد تغییریافته یا برعکس: «فینیشینگ سطح تراش با فرز ظریف دقت ثبت مارجین را در…» (دامنه گسترده‌تر از منبع)."
+      "fact_fa": "از ۱۰ ادعایی که منابع به آن پرداخته‌اند، ۱۰ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+      "interpretation_fa": "هر ادعای قابل‌بررسی با دست‌کم یکی از منابع مطابق است."
     }
   }
 }
