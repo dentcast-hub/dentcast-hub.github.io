@@ -69989,7 +69989,7 @@
           "change_kind": null,
           "source_quote": "",
           "source_ref": null,
-          "note": "question with no answer in it; announces the topic"
+          "note": "question with no answer in it, announces the topic"
         },
         {
           "id": "u4",
@@ -70034,7 +70034,7 @@
           "change_kind": null,
           "source_quote": "For group 1, a neutral band chamfer bur (107 µm) was used, while for group 2, a black band bur (181 µm) was used.",
           "source_ref": "S2",
-          "note": "the source also gives green 151 µm and red 46 µm, which fall within the unit's stated values and range across the cited studies; the yellow band (20 to 30 µm) is not addressed by this source"
+          "note": "black 181 µm, green 151 µm and red 46 µm are stated by this source; the red range 40-46 spans the cited studies and includes this source's 46 µm; the yellow band is not addressed by this source"
         },
         {
           "id": "u9",
@@ -70052,7 +70052,7 @@
           "change_kind": null,
           "source_quote": "The highest gap values in all sections were observed in the finishing with extra-coarse (181 μm) diamond rotary instruments group.",
           "source_ref": "S1",
-          "note": "extra-coarse group had the highest gaps, so the fine-grit group was lower; colour labels are not in the abstract and are a modifier, not a separate assertion; other sources: S2: MATCHES"
+          "note": "coarse-only half matches; the red-band half rests on a colour mapping the abstract does not state (silent); other sources: S2: MATCHES"
         },
         {
           "id": "u11",
@@ -70060,7 +70060,8 @@
           "verdict": "MATCHES",
           "change_kind": null,
           "source_quote": "The lowest gap value in the marginal point was observed in the P group (P<.05).",
-          "source_ref": "S1"
+          "source_ref": "S1",
+          "note": "P group is the sequence ending with polishing rubber points; band colour itself not named in the abstract"
         },
         {
           "id": "u12",
@@ -70076,9 +70077,9 @@
           "claim_quote": "سطح صاف‌تر تراش با ضخامت کمتر لایه سمان و ریزنشت کمتر همراه بود [3] و عدم تطابق مارجینال پس از استفاده از فرز فینیشینگ کمتر از فرزهای خشن‌تر بود [4].",
           "verdict": "MATCHES",
           "change_kind": null,
-          "source_quote": "The teeth prepared with the coarsest diamond rotary cutting instruments showed the highest mean surface roughness (SD) (4.8 (0.4) μm), and those prepared with the finest diamond rotary instruments had the lowest mean cement thickness (0.5 (1.2) μm; P<.001 when compared to teeth in the coarse group).",
-          "source_ref": "S3",
-          "note": "first half (thinner cement, less microleakage) stated; microleakage also in «The finer surfaces showed less microleakage (P =.03).»; second half on marginal discrepancy [4] is NOT_ASSESSABLE here and does not decide the verdict (F3); other sources: S4: MATCHES, S5: REVERSED"
+          "source_quote": "The highest gap values in all sections were observed in the finishing with extra-coarse (181 μm) diamond rotary instruments group.",
+          "source_ref": "S1",
+          "note": "F3: the cement-thickness and microleakage half is silent (NOT_ASSESSABLE); the marginal-misfit half, judged on its own words with no crown type named, matches; other sources: S3: MATCHES, S4: MATCHES, S5: REVERSED"
         },
         {
           "id": "u14",
@@ -70130,8 +70131,7 @@
           "verdict": "MATCHES",
           "change_kind": null,
           "source_quote": "The use of fine grit diamond rotary instruments improved precision and trueness for dry dentin (DC/DCDF P=.017; DC/DCCF P=.005; DCDF/DCCF P>.999), while no difference was detected for dry enamel (DC/DCDF P=.966; DC/DCCF P=.822; DCDF/DCCF P=.519).",
-          "source_ref": "S6",
-          "note": "both halves (improvement on dry dentin, no difference on dry enamel) stated in the same sentence with the same direction and no hedge; naming only the fine diamond and not the tungsten carbide sequence narrows the finding to a subset the source tested, which is not a change"
+          "source_ref": "S6"
         },
         {
           "id": "u20",
@@ -70158,7 +70158,7 @@
           "change_kind": null,
           "source_quote": "",
           "source_ref": null,
-          "note": "sentence about how the profession talks about the topic (a concern), not a finding"
+          "note": "announces the topic (a concern), states no finding"
         },
         {
           "id": "u23",
@@ -70167,7 +70167,7 @@
           "change_kind": null,
           "source_quote": "However, the least retention value (201.6 N) was for tooth preparations completed with finishing burs and luted with zinc phosphate cement.",
           "source_ref": "S7",
-          "note": "other sources: S3: REVERSED"
+          "note": "claim narrows the overall lowest value to the zinc phosphate group, a subset the source studied; other sources: S3: REVERSED"
         },
         {
           "id": "u24",
@@ -70176,7 +70176,7 @@
           "change_kind": null,
           "source_quote": "However, no significant differences in retention were found (P=.19) across the groups.",
           "source_ref": "S3",
-          "note": "the colour «yellow» is the page's label for the extra fine (20 to 30 μm) grit; the abstract names the grit, not the colour; other sources: S5: REVERSED"
+          "note": "the abstract names the finest group by grit (20 to 30 μm), not by band color"
         },
         {
           "id": "u25",
@@ -70215,6 +70215,14 @@
         },
         {
           "id": "u29",
+          "claim_quote": "در همین مطالعه، فاصلهٔ داخلی روکش در همهٔ گروه‌ها، حتی گروهی که تراش فقط با فرز خشن تمام شده بود، در محدودهٔ قابل‌قبول بالینی گزارش شد [1].",
+          "verdict": "MATCHES",
+          "change_kind": null,
+          "source_quote": "The internal gap values of all groups were also in the range of clinically acceptable values, important for mechanical properties.",
+          "source_ref": "S1"
+        },
+        {
+          "id": "u30",
           "claim_quote": "جمع‌بندی بالینی",
           "verdict": "NOT_A_CLAIM",
           "change_kind": null,
@@ -70223,7 +70231,7 @@
           "note": "heading only"
         },
         {
-          "id": "u30",
+          "id": "u31",
           "claim_quote": "شواهد آزمایشگاهی عمدتاً از فینیشینگ تراش با فرزهای ظریف‌تر حمایت می‌کنند و این کار در بیشتر مطالعات با بهبود تطابق مارجینال همراه بوده است.",
           "verdict": "NOT_ASSESSABLE",
           "change_kind": null,
@@ -70232,8 +70240,17 @@
           "note": "no source addresses it: S1: NOT_ASSESSABLE, S2: NOT_ASSESSABLE, S3: NOT_ASSESSABLE, S4: NOT_ASSESSABLE, S5: NOT_ASSESSABLE, S6: NOT_ASSESSABLE, S7: NOT_ASSESSABLE"
         },
         {
-          "id": "u31",
+          "id": "u32",
           "claim_quote": "بااین‌حال، هنوز مشخص نیست که این تفاوت‌های آزمایشگاهی تا چه اندازه در عملکرد بالینی رستوریشن و طول عمر آن اهمیت دارند.",
+          "verdict": "NOT_ASSESSABLE",
+          "change_kind": null,
+          "source_quote": "",
+          "source_ref": null,
+          "note": "no source addresses it: S1: NOT_ASSESSABLE, S2: NOT_ASSESSABLE, S3: NOT_ASSESSABLE, S4: NOT_ASSESSABLE, S5: NOT_ASSESSABLE, S6: NOT_ASSESSABLE, S7: NOT_ASSESSABLE"
+        },
+        {
+          "id": "u33",
+          "claim_quote": "پاسخ به این سؤال به مطالعات بالینی نیاز دارد.",
           "verdict": "NOT_ASSESSABLE",
           "change_kind": null,
           "source_quote": "",
@@ -70242,20 +70259,20 @@
         }
       ],
       "counts": {
-        "matches": 10,
+        "matches": 11,
         "altered": 0,
         "reversed": 0,
         "not_in_source": 0,
-        "not_assessable": 12,
+        "not_assessable": 13,
         "author_view": 0,
         "not_a_claim": 9
       },
-      "assessable": 10,
+      "assessable": 11,
       "fidelity_score": 100,
       "level": "HIGH",
       "provisional": true,
       "source_conclusion": "[S1] The internal gap values of all groups were also in the range of clinically acceptable values, important for mechanical properties.\n[S2] This technique could lead to better clinical outcomes in patients treated with such restorations.\n[S3] The grit size of the diamond rotary cutting instruments does not affect the removal force between the complete coverage crown and the prepared tooth.\n[S4] Tooth preparations refined with finishing burs may favor the placement of restorations with the smallest marginal discrepancies, regardless of the type of cement used.\n[S5] Differences in axial surface roughness had no effect on the marginal seating of the complete metal crowns.\n[S6] CONCLUSIONS: Surface roughness, tooth substrate, and scanning environment (or humidity conditions) were found to influence the accuracy of intraoral scans.\n[S7] For diamond rotary instruments, zinc phosphate cement was significantly different from glass ionomer and Panavia-EX cements.",
-      "fact_fa": "از ۱۰ ادعایی که منابع به آن پرداخته‌اند، ۱۰ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+      "fact_fa": "از ۱۱ ادعایی که منابع به آن پرداخته‌اند، ۱۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
       "interpretation_fa": "هر ادعای قابل‌بررسی با دست‌کم یکی از منابع مطابق است."
     }
   }
