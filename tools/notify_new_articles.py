@@ -103,8 +103,12 @@ def load_brain_titles():
     arr = brain if isinstance(brain, list) else next(
         (v for v in brain.values() if isinstance(v, list)), [])
     for e in arr:
-        if isinstance(e, dict) and e.get("page_url"):
-            path = to_path(e["page_url"])
+        # Most types store the page as `page_url`; sharehub and most notecast
+        # entries store it as `url`. Read both, or those pages fall back to
+        # their content id as the announced title.
+        page = (e.get("page_url") or e.get("url")) if isinstance(e, dict) else None
+        if page:
+            path = to_path(page)
             if e.get("title"):
                 titles[path] = e["title"]
             if e.get("caption"):
