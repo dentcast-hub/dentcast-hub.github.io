@@ -19792,5 +19792,41 @@
       "secondary": [],
       "subtopic": "extraction-vs-preservation"
     }
+  },
+  {
+    "type": "sharehub",
+    "id": "63",
+    "title": "دنچر کامل دیجیتال؛ میلینگ یا پرینت سه‌بعدی؟",
+    "caption": "وقتی قالب‌گیری و ثبت روابط فکی را انجام داده‌ایم، انتخاب روش ساخت چه چیزی را برای بیمار تغییر می‌دهد؟ در قسمت چهارم مجموعهٔ پروتز متحرک، دو مطالعه را از زاویهٔ ریتنشن، تجربهٔ بیمار و تعداد جلسات مرور می‌کنیم.",
+    "author": "دکتر فواد شهابیان",
+    "source": "https://dentcast.org",
+    "hashtags": [
+      "#مرور_منابع",
+      "#Curated_Content",
+      "#پرینت_سه_بعدی",
+      "#بیمار_بی_دندان",
+      "#پروتز_متحرک",
+      "#CAD_CAM",
+      "#تصمیم_درمانی"
+    ],
+    "keywords": [
+      "digital complete dentures",
+      "conventional complete dentures",
+      "milled complete dentures",
+      "3D-printed complete dentures",
+      "denture retention",
+      "denture stability",
+      "patient satisfaction",
+      "oral health-related quality of life",
+      "OHIP-G49",
+      "denture fabrication appointments",
+      "post-insertion adjustments"
+    ],
+    "url": "/sharehub/share-63.html",
+    "pillar": {
+      "primary": "removable-pros",
+      "secondary": [],
+      "subtopic": "digital-removable"
+    }
   }
 ]
