@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <!-- Open the API connection while the HTML is still parsing: /me gates the
+       ad card, and on a first visit the TLS handshake was in front of it. -->
+  <link rel="preconnect" href="https://api.dentcast.ir" crossorigin>
+  <link rel="preconnect" href="https://api.dentcast.org" crossorigin>
+  <!-- Google Analytics (deferred: loads only after the page is fully rendered) -->
+  <script>
+    window.addEventListener('load', function () {
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', 'G-GMM0WC8X3M');
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-GMM0WC8X3M';
+      document.head.appendChild(ga);
+    });
+  </script>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="dc-notify" content="true">
+
+<title>فینیشینگ تراش؛ آیا سطح صاف‌تر به تطابق بهتر رستوریشن کمک می‌کند؟ | مرور منابع – دنت‌کست</title>
+
+<meta name="description" content="صاف‌کردن سطح تراش با فرزهای ظریف‌تر چه اثری بر تطابق مارجینال روکش، تطابق لمینت و گیر روکش دارد؟ مروری بر مطالعات آزمایشگاهی دربارهٔ فینیشینگ تراش.">
+
+<link rel="canonical" href="https://dentcast.org/sharehub/share-64.html">
+<link rel="alternate" hreflang="fa-IR" href="https://dentcast.ir/sharehub/share-64.html">
+<link rel="alternate" hreflang="fa" href="https://dentcast.org/sharehub/share-64.html">
+<link rel="alternate" hreflang="x-default" href="https://dentcast.org/sharehub/share-64.html">
+
+  <!-- Shared article layer (body/headings/lists/boxes/byline) — page-specific rules below -->
+  <link rel="stylesheet" href="/dc-article.css?v=6">
+  <style>
+    :root {
+      --blue:#0b5fff;
+      --lightblue:rgba(11,95,255,0.15);
+      --bg1:#eaf1ff;
+      --bg2:#f5f8ff;
+      --text:#111;
+      --muted:#444;
+      --radius:18px;
+      --shadow:0 18px 50px rgba(0,0,0,.2);
+    }
+
+    p { margin: 0.875rem 0; }
+
+
+    ul {
+      list-style: none;
+      padding-right: 0;
+      margin: 0.875rem 0;
+    }
+
+    ul li::before {
+      content: "✦ ";
+      color: var(--blue);
+      font-weight: bold;
+    }
+
+    /* summary tables — same pattern as .text-box table elsewhere on the site */
+    .glass-box table{
+      width:100%;
+      border-collapse:collapse;
+      margin:1.25rem 0 1.5rem;
+      font-size:.98rem;
+      line-height:1.7;
+    }
+    .glass-box table th,
+    .glass-box table td{
+      border:1px solid rgba(0,0,0,0.12);
+      padding:0.6rem 0.8rem;
+      text-align:right;
+      vertical-align:top;
+    }
+    .glass-box table thead th{
+      background:rgba(11,95,255,0.08);
+      color:#0a1638;
+      font-weight:700;
+    }
+    .glass-box table tbody tr:nth-child(even){
+      background:rgba(11,95,255,0.03);
+    }
+    @media (max-width:768px){
+      .glass-box table{font-size:.9rem;}
+      .glass-box table th,.glass-box table td{padding:0.45rem 0.5rem;}
+    }
+
+    /* images with a visible caption */
+    .glass-box figure { max-width: 30rem; margin: 1.25rem auto; }
+    .glass-box figcaption {
+      text-align: center;
+      font-size: .85rem;
+      opacity: .75;
+      margin-top: 0.5rem;
+      line-height: 1.8;
+    }
+
+    .author {
+      text-align: center;
+      margin-top: 3.125rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* section kicker above the title */
+    .sh-kicker {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.375rem;
+      direction: ltr;
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: .02em;
+      margin: 0 0 0.5rem;
+    }
+
+    /* references list */
+    .sh-refs { margin-top: 0.5rem; }
+    .sh-refs li { font-size: 0.95rem; line-height: 1.9; }
+    .sh-refs a { color: var(--blue); text-decoration: none; font-weight: 600; }
+    .sh-refs a:hover { text-decoration: underline; }
+
+    /* figure pairs and wide tables */
+    .glass-box .sh-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin: 1.25rem 0; }
+    .glass-box .sh-pair figure { margin: 0; }
+    .glass-box .sh-pair img { width: 100%; height: auto; }
+    /* Keep the supplied clinical crops at their native size; shrink only on narrow screens. */
+    .glass-box figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+    .sh-scroll { overflow-x: auto; }
+    .sh-scroll img { min-width: 32rem; }
+    @media (max-width:420px){ .glass-box .sh-pair { grid-template-columns: 1fr; } }
+
+
+    /* permission chips (مجاز / با محدودیت / استفاده نکن) */
+    .chip { display: inline-block; font-size: .78rem; font-weight: 700; padding: .05rem .55rem; border-radius: 999px; line-height: 1.7; white-space: nowrap; margin-inline-start: .25rem; }
+    .chip.ok { color: #1f7a3a; background: rgba(47,122,60,.14); }
+    .chip.warn { color: #9a6200; background: rgba(214,150,20,.16); }
+    .chip.no { color: #b3342b; background: rgba(179,52,43,.13); }
+    [data-theme="dark"] .chip.ok { color: #7fcf8a; }
+    [data-theme="dark"] .chip.warn { color: #f0bb5b; }
+    [data-theme="dark"] .chip.no { color: #f08a80; }
+
+    /* English-version toggle button */
+    .lang-btn{
+      display: flex;
+      width: fit-content;
+      max-width: 100%;
+      align-items: center;
+      gap: 0.375rem;
+      margin: 0 auto 1.125rem 0;
+      background: rgba(255,255,255,0.92);
+      border: 1px solid rgba(0,0,0,0.1);
+      border-radius: 0.75rem;
+      padding: 0.375rem 0.75rem;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      color: #0b5fff;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      cursor: pointer;
+      transition: transform .18s ease, background .18s ease;
+    }
+    .lang-btn:hover{
+      background:#fff;
+      transform: scale(1.03);
+    }
+
+    @media (max-width:768px){
+      .glass-box { padding: 1.25rem 1.375rem;}
+      p { line-height: 1.9;}
+    }
+  </style>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#0b5fff">
+
+  <!-- Share Hub Article Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://dentcast.org/sharehub/share-64.html",
+      "url": "https://dentcast.org/sharehub/share-64.html",
+      "name": "فینیشینگ تراش؛ آیا سطح صاف‌تر به تطابق بهتر رستوریشن کمک می‌کند؟",
+      "inLanguage": "fa",
+      "isPartOf": {
+        "@id": "https://dentcast.org/#website"
+      },
+      "about": {
+        "@id": "https://dentcast.org/sharehub/share-64.html#creativework"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://dentcast.org/sharehub/share-64.html#creativework",
+      "name": "فینیشینگ تراش؛ آیا سطح صاف‌تر به تطابق بهتر رستوریشن کمک می‌کند؟",
+      "headline": "فینیشینگ تراش؛ آیا سطح صاف‌تر به تطابق بهتر رستوریشن کمک می‌کند؟",
+      "description": "صاف‌کردن سطح تراش با فرزهای ظریف‌تر چه اثری بر تطابق مارجینال روکش، تطابق لمینت و گیر روکش دارد؟ مروری بر مطالعات آزمایشگاهی دربارهٔ فینیشینگ تراش.",
+      "inLanguage": "fa",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "دکتر فواد شهابیان"
+        }
+      ],
+      "creator": [
+        {
+          "@type": "Person",
+          "name": "دکتر فواد شهابیان"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://dentcast.org/#org-dentcast",
+        "name": "DentCast",
+        "url": "https://dentcast.org/",
+        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+      },
+      "mainEntityOfPage": {
+        "@id": "https://dentcast.org/sharehub/share-64.html"
+      },
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "genre": "Dental Education",
+      "keywords": [
+        "preparation finishing",
+        "diamond bur grit size",
+        "marginal discrepancy",
+        "marginal adaptation",
+        "CAD-CAM ceramic crown",
+        "cement film thickness",
+        "microleakage",
+        "crown retention",
+        "intraoral scan margin accuracy",
+        "laminate veneer preparation"
+      ]
+    }
+  ]
+}
+</script>
+
+    <link rel="stylesheet" href="/dc-theme.css?v=28">
+<link rel="stylesheet" href="/dc-nav.css?v=18">
+  <link rel="stylesheet" href="/global-search.css?v=5">
+  <script>(function(){var s=localStorage.getItem('dc-theme');var d=window.matchMedia('(prefers-color-scheme:dark)').matches;if(s==='dark'||(s===null&&d))document.documentElement.setAttribute('data-theme','dark');})()</script>
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="DentCast">
+  <meta property="og:title" content="فینیشینگ تراش؛ آیا سطح صاف‌تر به تطابق بهتر رستوریشن کمک می‌کند؟ | مرور منابع – دنت‌کست">
+  <meta property="og:description" content="صاف‌کردن سطح تراش با فرزهای ظریف‌تر چه اثری بر تطابق مارجینال روکش، تطابق لمینت و گیر روکش دارد؟ مروری بر مطالعات آزمایشگاهی دربارهٔ فینیشینگ تراش.">
+  <meta property="og:url" content="https://dentcast.org/sharehub/share-64.html">
+  <meta property="og:image" content="https://dentcast.org/dentcast-cover.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="فینیشینگ تراش؛ آیا سطح صاف‌تر به تطابق بهتر رستوریشن کمک می‌کند؟ | مرور منابع – دنت‌کست">
+  <meta name="twitter:description" content="صاف‌کردن سطح تراش با فرزهای ظریف‌تر چه اثری بر تطابق مارجینال روکش، تطابق لمینت و گیر روکش دارد؟ مروری بر مطالعات آزمایشگاهی دربارهٔ فینیشینگ تراش.">
+  <meta name="twitter:image" content="https://dentcast.org/dentcast-cover.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "DentCast",
+      "item": "https://dentcast.org/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "مرور منابع",
+      "item": "https://dentcast.org/sharehub/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "فینیشینگ تراش؛ آیا سطح صاف‌تر به تطابق بهتر رستوریشن کمک می‌کند؟ | مرور منابع – دنت‌کست",
+      "item": "https://dentcast.org/sharehub/share-64.html"
+    }
+  ]
+}
+</script>
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <script>/* PWA: park beforeinstallprompt for the deferred /dc-nav.js (window.__dcBip) */addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__dcBip=e;});</script>
+</head>
+
+<body>
+<!-- DC NAV: TOP BAR -->
+<header class="dc-topbar">
+  <div class="dc-topbar-actions">
+    <a href="/" aria-label="صفحه اصلی دنت‌کست" style="display:flex;align-items:center;margin-left:0.5rem;flex-shrink:0;"><img src="/logo-v2.png" alt="DentCast" width="38" height="38" style="display:block;object-fit:contain;"></a>
+    <button class="dc-topbar-btn" id="btn-toolbar-toggle" aria-label="ابزارها" aria-expanded="false"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
+    <button class="dc-topbar-btn" id="btn-radar-topbar" aria-label="رادار"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 7-7"/><path d="M12 12h.01"/></svg></button>
+    <button class="dc-topbar-btn dcOpenSearch" aria-label="جستجو"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+  </div>
+  <div class="dc-topbar-brand">
+    <div class="dc-topbar-brand-name">DentCast</div>
+    <a href="/about.html" class="dc-topbar-brand-sub">دکتر فواد شهابیان</a>
+  </div>
+</header>
+<div id="dcToolbarDrawer" class="dc-toolbar-drawer" aria-hidden="true">
+  <div class="dc-toolbar-drawer-inner">
+    <span class="dc-toolbar-drawer-label">ابزارها</span>
+    <button class="dc-drawer-tool-seg" type="button" id="tool-pwa"><span class="dc-drawer-tool-ico"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 18h4"/><path d="M12 7v6"/><path d="m9.5 10.5 2.5 2.5 2.5-2.5"/></svg></span><span class="dc-drawer-tool-txt">نصب</span></button>
+    <button class="dc-drawer-tool-seg" type="button" id="tool-consult"><span class="dc-drawer-tool-ico"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span class="dc-drawer-tool-txt">مشاوره</span></button>
+    <button class="dc-drawer-tool-seg" type="button" id="tool-about"><span class="dc-drawer-tool-ico"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></svg></span><span class="dc-drawer-tool-txt">درباره</span></button>
+  </div>
+</div>
+<div id="dcRadarOverlay" class="radar-overlay" aria-hidden="true">
+  <div class="radar-overlay-header">
+    <button id="dcCloseRadarOverlay" class="radar-close-btn">&times;</button>
+    <div class="radar-header-title">رادار دنت‌کست (جایگزین گوگل)</div>
+  </div>
+  <div class="radar-overlay-body">
+    <div class="radar-search-box">
+      <input type="text" id="dcRadarInput" placeholder="نام سایت، زمینه فعالیت یا کلمه کلیدی..." autocomplete="off">
+    </div>
+    <div id="dcRadarResults" class="radar-results">
+      <div class="radar-initial-msg">برای جستجو در بین سایت‌های دندانپزشکی، تایپ کنید...</div>
+    </div>
+  </div>
+</div>
+
+
+<main class="article-content-wrap">
+<div class="sh-kicker"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> مرور منابع</div>
+<h1>فینیشینگ تراش؛ آیا سطح صاف‌تر به تطابق بهتر رستوریشن کمک می‌کند؟</h1>
+<div class="glass-box">
+<!-- dc-lang-toggle:off -->
+<div class="sh-dialogue">
+<p>بعد از تراش دندان با فرزهای خشن، سطح تراش زبر باقی می‌ماند. این سؤال مطرح است که آیا صاف‌کردن این سطح با فرزهای ظریف‌تر می‌تواند به نشست بهتر رستوریشن و تطابق مارجینال کمک کند؟</p>
+<p>مطالعاتی که این موضوع را بررسی کرده‌اند عمدتاً آزمایشگاهی هستند. بیشتر آن‌ها نشان می‌دهند که فینیشینگ تراش می‌تواند تطابق مارجینال را بهبود دهد؛ هرچند نتایج در همه مطالعات یکسان نبوده است.</p>
+<figure><img src="/sharehub/share64-fig1.webp" alt="نمای نزدیک سطح تراش و خط خاتمهٔ دندان" width="1200" height="1207" loading="lazy" decoding="async"></figure>
+<h2><span data-dc-presentation>۱. </span>منظور از فرز خشن و ظریف چیست؟</h2>
+<p>درجه خشونت فرزهای الماسی با رنگ نوار آن‌ها مشخص می‌شود. در مطالعاتی که در این متن به آن‌ها استناد شده، اندازه ذرات فرز نوار مشکی 181 میکرون، نوار سبز 151 میکرون، نوار قرمز 40 تا 46 میکرون و نوار زرد 20 تا 30 میکرون بوده است [1-3].</p>
+<figure><img src="/sharehub/share64-fig2.webp" alt="جدول رنگ‌بندی نوار فرزهای الماسی" width="1200" height="1508" loading="lazy" decoding="async"></figure>
+<h2><span data-dc-presentation>۲. </span>روکش</h2>
+<p>در روکش‌های سرامیکی CAD-CAM، وقتی تراش فقط با فرز خشن (نوار مشکی یا سبز) تمام شده بود، عدم تطابق مارجینال بیشتر بود و ادامه تراش با فرز نوار قرمز این عدم تطابق را کاهش داد [1,2]. کمترین میزان عدم تطابق مارجینال زمانی دیده شد که تراش تا فرز نوار زرد ادامه پیدا کرد و در نهایت با مولت لاستیکی پالیش شد [1].</p>
+<p>در روکش‌های فلزی هم نتایج مشابهی گزارش شده است. سطح صاف‌تر تراش با ضخامت کمتر لایه سمان و <a href="/glossary/microleakage.html">ریزنشت</a> کمتر همراه بود [3] و عدم تطابق مارجینال پس از استفاده از فرز فینیشینگ کمتر از فرزهای خشن‌تر بود [4].</p>
+<p>البته همه مطالعات چنین تفاوتی را تأیید نکرده‌اند. در یک مطالعه روی روکش‌های فلزی، استفاده از فرز الماسی خشن یا ظریف تفاوت معناداری در نشست مارجینال ایجاد نکرد [5].</p>
+<h2><span data-dc-presentation>۳. </span>لمینت</h2>
+<p>در جستجوی PubMed، مطالعه‌ای که به‌طور مستقیم تأثیر فینیشینگ تراش لمینت را بر تطابق رستوریشن بررسی کرده باشد پیدا نشد.</p>
+<p>تنها شواهد غیرمستقیم موجود به دقت <a href="/glossary/intraoral-scanner.html">اسکن داخل‌دهانی</a> مربوط است. فینیشینگ سطح تراش با فرز ظریف دقت ثبت مارجین را در عاج خشک بهبود داد؛ اما در سطوح مینایی تفاوتی مشاهده نشد [6]. بنابراین نمی‌توان از این نتیجه مستقیماً درباره تطابق نهایی لمینت قضاوت کرد.</p>
+<h2><span data-dc-presentation>۴. </span>آیا صاف‌تر شدن سطح، گیر روکش را کاهش می‌دهد؟</h2>
+<p>یکی از نگرانی‌ها این است که با صاف‌شدن سطح تراش، <a href="/glossary/retention.html">گیر</a> روکش کاهش پیدا کند. در روکش‌های ریختگی سمان‌شده با زینک فسفات، کمترین میزان گیر پس از استفاده از فرز فینیشینگ گزارش شد [7]. بااین‌حال، در مطالعه دیگری ادامه تراش تا فرز نوار زرد تفاوتی در گیر روکش ایجاد نکرد [3].</p>
+<p>در نتیجه، شواهد موجود برای نتیجه‌گیری قطعی درباره تأثیر فینیشینگ بر گیر رستوریشن کافی نیست.</p>
+<h2><span data-dc-presentation>۵. </span>محدودیت شواهد</h2>
+<p>تمام این مطالعات آزمایشگاهی هستند و هیچ‌کدام پیامد بالینی این تفاوت‌ها را بررسی نکرده‌اند. همچنین مطالعه‌ای که تأثیر پالیش نهایی با مولت لاستیکی را بررسی کرده، روی دندان تایپودانت (Typodont) انجام شده است، نه دندان طبیعی [1].</p>
+<h2><span data-dc-presentation>۶. </span>جمع‌بندی بالینی</h2>
+<div role="note" class="dc-box dc-box-bottom">
+<p>شواهد آزمایشگاهی عمدتاً از فینیشینگ تراش با فرزهای ظریف‌تر حمایت می‌کنند و این کار در بیشتر مطالعات با بهبود تطابق مارجینال همراه بوده است. بااین‌حال، هنوز مشخص نیست که این تفاوت‌های آزمایشگاهی تا چه اندازه در عملکرد بالینی رستوریشن و طول عمر آن اهمیت دارند.</p></div>
+<h3>∆ منابع</h3>
+<ol class="sh-refs">
+  <li>Tamam E, et al. J Prosthet Dent. 2023;130(4):605-610. (ابسترکت) <a href="https://pubmed.ncbi.nlm.nih.gov/34974905/" target="_blank" rel="noopener noreferrer">PubMed</a> · <a href="https://doi.org/10.1016/j.prosdent.2021.10.029" target="_blank" rel="noopener noreferrer">DOI</a></li>
+  <li>Sümbül B, et al. J Prosthodont. 2026. (ابسترکت) <a href="https://pubmed.ncbi.nlm.nih.gov/41645020/" target="_blank" rel="noopener noreferrer">PubMed</a> · <a href="https://doi.org/10.1111/jopr.70100" target="_blank" rel="noopener noreferrer">DOI</a></li>
+  <li>Li YQ, et al. J Prosthet Dent. 2012;107(2):86-93. (ابسترکت) <a href="https://pubmed.ncbi.nlm.nih.gov/22304742/" target="_blank" rel="noopener noreferrer">PubMed</a> · <a href="https://doi.org/10.1016/S0022-3913(12)60029-8" target="_blank" rel="noopener noreferrer">DOI</a></li>
+  <li>Ayad MF. J Prosthodont. 2009;18(2):145-51. (ابسترکت) <a href="https://pubmed.ncbi.nlm.nih.gov/19054303/" target="_blank" rel="noopener noreferrer">PubMed</a> · <a href="https://doi.org/10.1111/j.1532-849X.2008.00398.x" target="_blank" rel="noopener noreferrer">DOI</a></li>
+  <li>Tuntiprawon M. J Prosthet Dent. 1999;81(2):142-7. (ابسترکت) <a href="https://pubmed.ncbi.nlm.nih.gov/9922426/" target="_blank" rel="noopener noreferrer">PubMed</a> · <a href="https://doi.org/10.1016/s0022-3913(99)70241-6" target="_blank" rel="noopener noreferrer">DOI</a></li>
+  <li>Moura GF, et al. J Prosthet Dent. 2026;135(2):404.e1-404.e9. (ابسترکت) <a href="https://pubmed.ncbi.nlm.nih.gov/41162313/" target="_blank" rel="noopener noreferrer">PubMed</a> · <a href="https://doi.org/10.1016/j.prosdent.2025.10.018" target="_blank" rel="noopener noreferrer">DOI</a></li>
+  <li>Ayad MF, et al. J Prosthet Dent. 1997;77(2):116-21. (ابسترکت) <a href="https://pubmed.ncbi.nlm.nih.gov/9051596/" target="_blank" rel="noopener noreferrer">PubMed</a> · <a href="https://doi.org/10.1016/s0022-3913(97)70223-3" target="_blank" rel="noopener noreferrer">DOI</a></li>
+</ol>
+</div>
+<div class="author-note">نویسنده: <a href="https://dentcast.org/#person-foad">دکتر فواد شهابیان</a></div>
+</div>
+
+
+
+<div class="dc-related-section">
+<h2 class="dc-related-label">کاوش بیشتر</h2>
+<div class="dc-related-capsules">
+<a href="/glossary/" class="dc-related-capsule">دانشنامه</a>
+<a href="/pillar/fixed-pros/" class="dc-related-capsule">فهرست موضوعی</a>
+<a href="/dentai/dentai-21.html" class="dc-related-capsule">مایع روی سطح دندان و دقت اسکنر</a>
+<a href="/episodes/episode-113.html" class="dc-related-capsule">اصول تراش دندان Goodacre</a>
+<a href="/dentcast-plus/video-1.html" class="dc-related-capsule">نکاتی برای کیفیت بهتر تراش</a>
+</div>
+</div>
+  <footer class="dc-site-footer">
+  <div style="margin-bottom:1.375rem;">
+    <a href="/sharehub/"
+       style="
+         display:inline-block;
+         background:rgba(11,95,255,0.18);
+         color:var(--link);
+         border:1.8px solid rgba(var(--link-rgb),0.45);
+         border-radius:0.75rem;
+         padding:0.75rem 2.625rem;
+         font-weight:700;
+         text-decoration:none;
+         font-size:1rem;
+         box-shadow:0 0 14px rgba(11,95,255,0.15);
+         transition:all .25s ease;">
+      <svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> برگشت به صفحه‌ی قبل
+    </a>
+  </div>
+
+  <div style="margin-top:0.375rem;">
+    © 2025 DentCast
+  </div>
+</footer>
+
+</main>
+<div class="dc-global-filter-box" id="dcGlobalBox">
+  <button class="dc-close-results"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <h3 class="dc-global-filter-title">جستجوی سراسری دنت‌کست</h3>
+  <input id="dcSearch" class="dc-search-input" placeholder="جستجو در همهٔ بخش‌های دنت‌کست…">
+  <div class="dc-filter-list">
+    <button class="dc-filter-btn active" data-type="dentcast">دنت‌کست</button>
+    <button class="dc-filter-btn active" data-type="notecast">نوت‌کست</button>
+    <button class="dc-filter-btn active" data-type="clinical">نکات کلینیکی</button>
+    <button class="dc-filter-btn active" data-type="dentcast_plus">ویدیوها</button>
+    <button class="dc-filter-btn active" data-type="dentai">مقالات</button>
+    <button class="dc-filter-btn active" data-type="promptologist">پرامپتولوژیست</button>
+    <button class="dc-filter-btn active" data-type="meta">metanote</button>
+    <button class="dc-filter-btn active" data-type="chairside">chairside</button>
+    <button class="dc-filter-btn active" data-type="sharehub">Share Hub</button>
+  </div>
+  <div class="dc-results-box" id="dcResults"></div>
+</div>
+<script src="/global-search.js?v=30" defer></script>
+<script src="/dc-nav.js?v=369" defer></script>
+</body>
+</html>
