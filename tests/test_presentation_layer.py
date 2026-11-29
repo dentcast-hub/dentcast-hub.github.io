@@ -367,6 +367,34 @@ class QueueRestampTests(unittest.TestCase):
             pd.queue_item(self.item, old_dir=self.frozen, restamp=True)
         self.assertEqual(e.exception.detail["code"], "OTHER_FILE_CHANGED")
 
+    def test_an_edited_english_body_in_12_must_take_the_layer_too(self):
+        """Queue item 32 (sharehub/share-63): 12's English body had been edited in
+        preparation, 06 got the layer, 12's copy did not; the item was restamped
+        and the English page was published without its boxes (MIRROR_PARITY)."""
+        edited = "Lead sentence. Second sentence.\n\nThe bottom line. Do not wait."
+        for d in (self.item, self.frozen):
+            mf = d / qm.MANIFEST_FILE
+            mf.write_text(mf.read_text(encoding="utf-8").replace("Do not delay.", "Do not wait."), encoding="utf-8")
+            rows = (d / "SHA256SUMS").read_text(encoding="utf-8").splitlines()
+            (d / "SHA256SUMS").write_text("".join(
+                (f"{hashlib.sha256(mf.read_bytes()).hexdigest()}  {qm.MANIFEST_FILE}" if r.endswith(qm.MANIFEST_FILE) else r) + "\n"
+                for r in rows), encoding="utf-8")
+        self.retrofit()
+        with self.assertRaises(pd.Refusal) as e:
+            pd.queue_item(self.item, old_dir=self.frozen, restamp=True)
+        self.assertEqual(e.exception.detail["code"], "ENGLISH_LAYER_NOT_IN_MANIFEST")
+        mf = self.item / qm.MANIFEST_FILE
+        m = json.loads(mf.read_text(encoding="utf-8"))
+        self.assertEqual(m["body_en"]["value"], edited)
+        m["body_en"]["value"] = edited.replace(
+            "The bottom line. Do not wait.",
+            "[[+]] ### ∆ 1. Conclusion\n\n> [[+]] **Bottom line**\n>\n> The bottom line. Do not wait.")
+        mf.write_text(pd.tio.json_replace_scalar(mf.read_text(encoding="utf-8"), ["body_en", "value"],
+                                                 m["body_en"]["value"]), encoding="utf-8")
+        r = pd.queue_item(self.item, old_dir=self.frozen, restamp=True)
+        self.assertEqual(r["status"], "restamped")
+        self.assertIn("> [[+]] **Bottom line**", json.loads(mf.read_text(encoding="utf-8"))["body_en"]["value"])
+
     def test_english_outside_the_body_and_an_item_in_preparation_are_refused(self):
         self.retrofit()
         q = self.item / "06-انگلیسی.md"

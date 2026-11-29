@@ -294,6 +294,11 @@ def git_show(cwd, ref, rel):
     return r.stdout if r.returncode == 0 else None
 
 
+def layer_tokens(md):
+    """The presentation-layer markers of a queue text, in order (publish-queue.md «لایهٔ نمایش»)."""
+    return re.findall(r"\[\[\+[^\]]*\]\]", md or "")
+
+
 def english_body(item_name, text01, text06):
     """{value, from} of the English body of a 06 text, by queue_manifest's own
     rule (the body ends where 01's `## ` sections end)."""
@@ -388,6 +393,7 @@ def queue_item(item, old_ref=None, old_dir=None, restamp=False):
         report["01-متن.md"] = compare_md(frozen["01-متن.md"], now["01-متن.md"], category, "fa", sources)
     mf = qm.MANIFEST_FILE
     manifest_new = frozen.get(mf)  # what 12 must be after this change
+    hand_edit = None  # 12 as the agent leaves it: the frozen file with only body_en.value edited
     if "06-انگلیسی.md" in changed:
         b_old = english_body(item.name, frozen.get("01-متن.md"), frozen["06-انگلیسی.md"])
         b_new = english_body(item.name, now.get("01-متن.md"), now["06-انگلیسی.md"])
@@ -412,7 +418,15 @@ def queue_item(item, old_ref=None, old_dir=None, restamp=False):
                 # edits 12's copy by hand and it is checked here against the frozen copy
                 eff_new = json.loads(now[mf])["body_en"]["value"]
                 report[mf + ":body_en"] = compare_md(eff_old, eff_new, category, "en", sources)
+                if layer_tokens(eff_new) != layer_tokens(b_new["value"]):
+                    # queue item 32 (sharehub/share-63): 06 got the layer, 12's copy did not, the item
+                    # stayed «آماده» and the English page was published without its boxes (MIRROR_PARITY)
+                    raise Refusal("ENGLISH_LAYER_NOT_IN_MANIFEST", f"{mf}'s English body was edited in preparation, so "
+                                  "it is not 06's body: the presentation layer added to 06-انگلیسی.md must be added "
+                                  f"to {mf} body_en.value too (06: {layer_tokens(b_new['value'])}, "
+                                  f"{mf}: {layer_tokens(eff_new)})")
             text = tio.json_replace_scalar(frozen[mf], ["body_en", "value"], eff_new)
+            hand_edit = text  # the tool moves the line references itself (below)
             for path, origin in origins(m_old):
                 new_origin = b_new["from"] if list(path) == ["body_en", "from"] else relocate(origin, "06-انگلیسی.md", lo, ln)
                 if new_origin != origin:
@@ -424,7 +438,7 @@ def queue_item(item, old_ref=None, old_dir=None, restamp=False):
             new_origin = relocate(origin, "01-متن.md", lo, ln)
             if new_origin != origin:
                 manifest_new = tio.json_replace_scalar(manifest_new, list(path), new_origin)
-    if mf in frozen and now[mf] not in (frozen[mf], manifest_new):
+    if mf in frozen and now[mf] not in (frozen[mf], manifest_new, hand_edit):
         raise Refusal("MANIFEST_CHANGED", f"{mf} differs from the frozen one by more than the English body and the "
                       "line references into the changed files")
     pending = mf in frozen and now[mf] != manifest_new

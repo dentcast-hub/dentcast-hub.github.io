@@ -1038,3 +1038,24 @@ class QueueRefManifestTests(unittest.TestCase):
         links = qm.draft_links(d)["value"]
         self.assertEqual([x["href"] for x in links], ["queue:12", "/glossary/x.html"])
         self.assertEqual(qm.draft_explore(d)["value"][0]["href"], "queue:12")
+
+
+class ListInsideBoxTests(unittest.TestCase):
+    """Queue item 55: a presentation box that wraps a whole list rendered the
+    `- ` markers as text in a <p>, and the publish-day text check (which reads
+    01-متن.md without the markers) refused the page as TEXT_MOVED."""
+
+    def test_compact_box_renders_its_list_as_ul(self):
+        md = ("پاراگراف.\n\n> [[+]] **نکته‌ی بالینی**\n>\n> - یک.\n> - دو.\n\nپاراگراف بعد.\n")
+        html = qa.render_body(md, {}, None, None)
+        self.assertIn("<ul><li>یک.</li><li>دو.</li></ul></div>", html)
+        self.assertNotIn("<p>- ", html)
+
+    def test_line_per_paragraph_box_renders_its_list_as_ul(self):
+        html = qa.note_lines([qa.PRES + " **نکته‌ی بالینی**", "", "- الف", "- ب", "", "متن"], qa.inline)
+        self.assertIn("<ul><li>الف</li><li>ب</li></ul>", html)
+        self.assertIn("<p>متن</p>", html)
+
+    def test_author_note_box_is_unchanged(self):
+        self.assertEqual(qa.note_lines(["- x", "y"], qa.inline),
+                         '<p style="margin:0;">- x</p><p style="margin:0;">y</p>')
