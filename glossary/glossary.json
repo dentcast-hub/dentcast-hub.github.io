@@ -2093,6 +2093,29 @@
         "secondary": [],
         "subtopic": "caries-management"
       }
+    },
+    {
+      "slug": "laminate-veneer",
+      "title": "Ceramic Laminate Veneer",
+      "fa_title": "لمینیت سرامیکی",
+      "synonyms": [
+        "لمینیت سرامیکی",
+        "لمینیت",
+        "لمینت",
+        "ونیر سرامیکی",
+        "Ceramic Laminate Veneer",
+        "Laminate Veneer",
+        "Porcelain Veneer",
+        "ceramic laminate veneer",
+        "laminate veneer",
+        "porcelain veneer"
+      ],
+      "url": "/glossary/laminate-veneer.html",
+      "pillar": {
+        "primary": "esthetic",
+        "secondary": [],
+        "subtopic": "veneers-laminates"
+      }
     }
   ]
 }

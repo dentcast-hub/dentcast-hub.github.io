@@ -1,0 +1,937 @@
+{
+  "schema": "publish-completion-v1",
+  "state": {
+    "publication": {
+      "blocker": null,
+      "category": "glossary",
+      "content_id": "glossary/laminate-veneer",
+      "context": {
+        "approvals": [
+          {
+            "decision": "\u0644\u0645\u06cc\u0646\u06cc\u062a \u0633\u0631\u0627\u0645\u06cc\u06a9\u06cc",
+            "evidence": [
+              "agent proposal under standing acceptance (Hard Rule 14)"
+            ],
+            "scope": "title",
+            "status": "confirmed"
+          },
+          {
+            "decision": "no caption: glossary.json records carry none",
+            "evidence": [
+              "glossary/glossary.json schema (slug/title/fa_title/synonyms/url/pillar)"
+            ],
+            "scope": "caption",
+            "status": "not_required"
+          }
+        ],
+        "decisions": [
+          {
+            "attached_paper": "no",
+            "challenge": "no",
+            "kind": "intake_facts_v1"
+          },
+          {
+            "kind": "ledger_order_v2"
+          },
+          {
+            "kind": "fixed_three_deliveries_v1"
+          },
+          {
+            "kind": "fixed_three_deliveries_v2"
+          },
+          {
+            "decision": "\u0628\u062f\u0648\u0646 DES\u060c \u0647\u0631 \u062f\u0648",
+            "evidence": [
+              "founder answer 2026-11-30 in this session"
+            ],
+            "kind": "founder_des_decision_v1",
+            "scope": "glossary/laminate-veneer and glossary/accuracy published without DES"
+          },
+          {
+            "from_step": "C.6",
+            "kind": "dependency_invalidation_v1",
+            "reason": "close froze glossary.json English title; Phase F compares fa_title (verify_publish normalization); tool aligned, C.6 rerun",
+            "superseded": {
+              "approvals": [
+                {
+                  "decision": "Ceramic Laminate Veneer",
+                  "evidence": [
+                    "agent proposal under standing acceptance (Hard Rule 14)"
+                  ],
+                  "scope": "title",
+                  "status": "confirmed"
+                },
+                {
+                  "decision": "no caption: glossary.json records carry none",
+                  "evidence": [
+                    "glossary/glossary.json schema (slug/title/fa_title/synonyms/url/pillar)"
+                  ],
+                  "scope": "caption",
+                  "status": "not_required"
+                }
+              ],
+              "delivery": [],
+              "inputs": [],
+              "steps": [
+                {
+                  "evidence": [
+                    "C.6: Pulse line and the ten-scope lock (built by close)"
+                  ],
+                  "id": "C.6",
+                  "module": "11-build-and-version.md",
+                  "reason": null,
+                  "status": "completed"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.8",
+                  "module": "11-build-and-version.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.7",
+                  "module": "11-build-and-version.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "D",
+                  "module": "12-english-notify-verify.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "E",
+                  "module": "12-english-notify-verify.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "F",
+                  "module": "12-english-notify-verify.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "G",
+                  "module": "12-english-notify-verify.md",
+                  "reason": null,
+                  "status": "pending"
+                }
+              ],
+              "validation": []
+            }
+          },
+          {
+            "evidence": [
+              "first paragraph of glossary/laminate-veneer.html"
+            ],
+            "kind": "first_cut_lead_provenance_v1",
+            "origin": "not_applicable",
+            "source_ref": "glossary term: fixed three-section schema, no lead paragraph"
+          },
+          {
+            "english": {
+              "evidence": [
+                "no English page (Hard Rule 12)"
+              ],
+              "path": null,
+              "status": "exempt"
+            },
+            "evidence": [
+              "built by `close` from the ledger evidence of the steps through C.5.6-b"
+            ],
+            "kind": "second_cut_editorial_lock_v1",
+            "scopes": [
+              {
+                "evidence": [
+                  "C.4.13 skipped: 4.13: skipped \u2014 \u06a9\u0627\u0631\u0628\u0631 \u0627\u0646\u062a\u062e\u0627\u0628 \u06a9\u0631\u062f \u0628\u062f\u0648\u0646 DES \u0645\u0646\u062a\u0634\u0631 \u0634\u0648\u062f (founder standing decision 2026-11-15: glossary terms carry no DES); page-bound founder_without_des entry written to .dentcast/des-exemptions.json at the final page bytes before C.6"
+                ],
+                "scope": "scientific",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "C.4.14 skipped: Not a \u0686\u0627\u0644\u0634 (Q4.9 = \u0645\u0637\u0644\u0628 \u0645\u0639\u0645\u0648\u0644\u06cc); no data-dc-challenge-question markup"
+                ],
+                "scope": "challenge",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "C.2.4: pillar esthetic / subtopic veneers-laminates (\u00ab\u0648\u0646\u06cc\u0631 \u0648 \u0644\u0645\u06cc\u0646\u06cc\u062a\u00bb): one clear fit; competing fixed-pros/crowns-onlays rejected (laminate is an esthetic bonded veneer, the live esthetic pillar has a dedicated veneers subtopic)"
+                ],
+                "scope": "taxonomy",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.4.7: 4.7: related_cap --glossary-room reviewed (49 with room). Linked: esthetic-resin-cements (\u00ab\u0644\u0645\u06cc\u0646\u06cc\u062a \u0633\u0631\u0627\u0645\u06cc\u06a9\u06cc\u00bb, page discusses laminate cementation 3x). Skipped borderline: light-cure-resin-cement, silica-based-ceramics, dental-ceramics, polycrystalline-ceramics, mdp (related material/cement concepts whose pages do not discuss veneers). lithium-disilicate, feldspathic-porcelain, smile-design, zirconia: at cap / not listed with room",
+                  "C.4.8: 4.8 inline links (first technical occurrence, plain <a> as glossary bodies use): \u0633\u0631\u0627\u0645\u06cc\u06a9\u200c\u0647\u0627\u06cc \u0633\u06cc\u0644\u06cc\u06a9\u0627\u200c\u0628\u06cc\u0633->silica-based-ceramics, \u0641\u0644\u062f\u0633\u067e\u0627\u062a\u06cc\u06a9->feldspathic-porcelain, \u0644\u06cc\u062a\u06cc\u0648\u0645 \u062f\u06cc\u200c\u0633\u06cc\u0644\u06cc\u06a9\u0627\u062a->lithium-disilicate, \u0633\u0627\u06cc\u0644\u0627\u0646->silane, \u0633\u0631\u0627\u0645\u06cc\u06a9 \u067e\u0644\u06cc\u200c\u06a9\u0631\u06cc\u0633\u062a\u0627\u0644\u06cc\u0646->polycrystalline-ceramics, \u0633\u0646\u062f\u0628\u0644\u0627\u0633\u062a->sandblasting, MDP->mdp, \u062d\u0644\u0642\u0647\u200c\u06cc \u0639\u0627\u062c\u06cc->ferrule-effect, \u0645\u0642\u0627\u0648\u0645\u062a->resistance, \u062f\u0646\u062f\u0627\u0646\u200c\u0642\u0631\u0648\u0686\u0647->bruxism. Skipped borderline: \u06af\u06cc\u0631->retention (generic-reading word, density), \u0632\u06cc\u0631\u06a9\u0648\u0646\u06cc\u0627->zirconia (polycrystalline link covers it), \u0641\u0627\u0632 \u06af\u0644\u0627\u0633->glass-phase, \u0645\u0627\u06a9\u200c\u0622\u067e->smile-design, \u06af\u0627\u06cc\u062f \u0642\u062f\u0627\u0645\u06cc->canine-guidance (not the same concept), brain pages (go to 4.9)",
+                  "C.4.9: 4.9: section had 1 (pillar capsule), 4 free; added insight-121 (zirconia laminate, bond vs extended prep), dentai-30 (veneer on enamel/dentin/composite), episodes/episode-38 (mock-up driven laminate prep), share-60 (laminate material and longevity). Skipped for budget: share-27, share-8, episode-37, episode-148/149, insight-37, chairside-35, dentai-10, notecast-38 (twin of ep-38); litecast/lite-CAST7 excluded (Hard Rule 10). Now 5/5"
+                ],
+                "scope": "links",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.0 skipped: Glossary publish writes no dentcast-brain.json entry (step 5.0 runs on every publish that writes a brain entry); the glossary.json schema template (latest entry icdas) has no hashtags key and the page template has no chip row, so there is no tag list to standardize (Hard Rule 5 parity)"
+                ],
+                "scope": "hashtags",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "C.5: Glossary term record: glossary/glossary.json entry laminate-veneer with exact key set of latest entry (slug,title,fa_title,synonyms,url,pillar{primary,secondary,subtopic}); no dentcast-brain.json entry for glossary"
+                ],
+                "scope": "content_record",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.6 skipped: Glossary term: reference type, writes no specialist brain entry and is not a pathway step (verify_publish 5.6 pathway skip); 4.12-\u0628 exam questions: documented skip for glossary terms (module 07), no M2",
+                  "C.5.6-b skipped: No full-pathway placement in 5.6 \u2192 \u0628\u0627\u0646\u062f\u0644: \u0628\u062f\u0648\u0646 \u06a9\u0627\u0646\u062f\u06cc\u062f"
+                ],
+                "scope": "pathways",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "glossary terms are not announced in Pulse"
+                ],
+                "scope": "pulse",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "no English page (Hard Rule 12)"
+                ],
+                "scope": "english",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "pending_questions empty; founder answers recorded as decisions"
+                ],
+                "scope": "author_approvals",
+                "status": "resolved"
+              }
+            ]
+          }
+        ],
+        "delivery": [
+          {
+            "evidence": [
+              "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/46375217328"
+            ],
+            "scope": "GitHub Actions post-Push-2 mechanical continuation"
+          }
+        ],
+        "inputs": [],
+        "pending_questions": [],
+        "unrelated_changes": [],
+        "validation": [
+          {
+            "content_id": "glossary/laminate-veneer",
+            "exit_code": 0,
+            "expected_caption": null,
+            "expected_title": "\u0644\u0645\u06cc\u0646\u06cc\u062a \u0633\u0631\u0627\u0645\u06cc\u06a9\u06cc",
+            "kind": "phase_f",
+            "output_sha256": "f741a8c6448853b8930ea399240f745fa800a074fe433b3efa20509f4a5debc3",
+            "recorded_at": "2026-11-30T07:39:08+00:00",
+            "summary": "81 passed, 1 warned, 0 failed  \u2014 publish is COMPLETE"
+          }
+        ]
+      },
+      "external_actions": [],
+      "status": "in_progress",
+      "steps": [
+        {
+          "evidence": [
+            "readpack glossary/no/no/commentary isolated-call yes; pack.json 2eb059ae3c8b0946"
+          ],
+          "id": "rules",
+          "module": "01-hard-rules.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Phase 0: text yes (founder-approved glossary body in chat), paper no -> normal publish, no paper branch"
+          ],
+          "id": "0",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "brain parsed; glossary category registered in glossary/glossary.json (latest entry icdas, keys slug/title/fa_title/synonyms/url/pillar); template glossary/icdas.html; PILLARS read live"
+          ],
+          "id": "A",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Type: glossary (founder request \u00ab\u0628\u0647 \u0639\u0646\u0648\u0627\u0646 \u06af\u0644\u0648\u0633\u0627\u0631\u06cc \u0645\u0646\u062a\u0634\u0631 \u06a9\u0646\u00bb)"
+          ],
+          "id": "B.1",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Identifier: slug laminate-veneer (glossary terms are slug-identified, no number); content_id glossary/laminate-veneer"
+          ],
+          "id": "B.2",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Text: founder-approved body from chat (English term Ceramic Laminate Veneer, fa_title \u0644\u0645\u06cc\u0646\u06cc\u062a \u0633\u0631\u0627\u0645\u06cc\u06a9\u06cc, three sections; zirconia + mechanical-retention misconception added at founder request, founder: \u00ab\u0627\u0648\u06a9\u06cc\u0647\u00bb)"
+          ],
+          "id": "B.3",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Q3.5: \u0645\u062a\u0646 \u0637\u0628\u06cc\u0639\u06cc \u0628\u0647 \u0646\u0638\u0631 \u0645\u06cc\u200c\u0631\u0633\u0647\u060c \u062a\u063a\u06cc\u06cc\u0631\u06cc \u0644\u0627\u0632\u0645 \u0646\u06cc\u0633\u062a (text already reviewed and edited by founder in chat)"
+          ],
+          "id": "B.3.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Media: latest glossary entry (icdas) populates no image/audio/video field; none asked"
+          ],
+          "id": "B.4",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "No paper attached; step 4.10 branch inactive"
+          ],
+          "id": "B.4.7",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "DES basket: founder standing decision 2026-11-15 \u00abglossary terms carry no DES\u00bb (recorded in .dentcast/des-exemptions.json for treatment-plan/implant-supported-crown/icdas) -> \u0628\u062f\u0648\u0646 DES, page-bound founder_without_des exemption at C.4.13"
+          ],
+          "id": "B.4.8",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "\u0645\u0637\u0644\u0628 \u0645\u0639\u0645\u0648\u0644\u06cc (glossary term, not a \u0686\u0627\u0644\u0634)"
+          ],
+          "id": "B.4.9",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Q5 Pulse: glossary terms not announced (documented skip). Q6 exam questions: not drafted for glossary terms (module 07 \u00a74.12-\u0628), no M2. No M1 (no open fact)."
+          ],
+          "id": "B.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Not LiteCast: locked category glossary (module 03 step 0 applies only to LiteCast)"
+          ],
+          "id": "C.0",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.1",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step; category glossary",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.2",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step; category glossary",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.3",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step; category glossary",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.4",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step; category glossary",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "Template glossary/icdas.html (latest glossary page); git diff --quiet confirmed unchanged"
+          ],
+          "id": "C.1",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Cloned icdas.html -> glossary/laminate-veneer.html via assert-count patch script; body = three founder-approved sections; meta/OG/Twitter/JSON-LD/breadcrumb adapted; .lang-btn replaced by <!-- dc-lang-toggle:off --> (Hard Rule 12); domain dentcast.org kept; presentation_lint clean"
+          ],
+          "id": "C.2",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.5",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only in-body linking; category glossary",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.6",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only \u00ab\u06a9\u0627\u0648\u0634 \u0628\u06cc\u0634\u062a\u0631\u00bb linking; category glossary",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "pillar esthetic / subtopic veneers-laminates (\u00ab\u0648\u0646\u06cc\u0631 \u0648 \u0644\u0645\u06cc\u0646\u06cc\u062a\u00bb): one clear fit; competing fixed-pros/crowns-onlays rejected (laminate is an esthetic bonded veneer, the live esthetic pillar has a dedicated veneers subtopic)"
+          ],
+          "id": "C.2.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Glossary page: only the \u0641\u0647\u0631\u0633\u062a \u0645\u0648\u0636\u0648\u0639\u06cc capsule -> /pillar/esthetic/ in \u00ab\u06a9\u0627\u0648\u0634 \u0628\u06cc\u0634\u062a\u0631\u00bb"
+          ],
+          "id": "C.2.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Registered in glossary/glossary.json (json_append, +23 lines, schema keys of icdas entry); /glossary/index.html is generated by build_pillar.py glossary in the runner C.8"
+          ],
+          "id": "C.2.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Dates: datePublished=dateModified=lastReviewed=2026-11-30, visible trustline dates 2026-11-30"
+          ],
+          "id": "C.3",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "git diff --quiet -- glossary/icdas.html passed"
+          ],
+          "id": "C.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "NoteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.5-b",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "NoteCast-only credit step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "Promptologist-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.1",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.2",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.3",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.13",
+          "module": "08-des-fidelity.md",
+          "reason": "4.13: skipped \u2014 \u06a9\u0627\u0631\u0628\u0631 \u0627\u0646\u062a\u062e\u0627\u0628 \u06a9\u0631\u062f \u0628\u062f\u0648\u0646 DES \u0645\u0646\u062a\u0634\u0631 \u0634\u0648\u062f (founder standing decision 2026-11-15: glossary terms carry no DES); page-bound founder_without_des entry written to .dentcast/des-exemptions.json at the final page bytes before C.6",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "4.7: related_cap --glossary-room reviewed (49 with room). Linked: esthetic-resin-cements (\u00ab\u0644\u0645\u06cc\u0646\u06cc\u062a \u0633\u0631\u0627\u0645\u06cc\u06a9\u06cc\u00bb, page discusses laminate cementation 3x). Skipped borderline: light-cure-resin-cement, silica-based-ceramics, dental-ceramics, polycrystalline-ceramics, mdp (related material/cement concepts whose pages do not discuss veneers). lithium-disilicate, feldspathic-porcelain, smile-design, zirconia: at cap / not listed with room"
+          ],
+          "id": "C.4.7",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.7-\u0628 cross_link_candidates --slug laminate-veneer: 20 candidates (15 AUTO, 5 ASK). Applied 15 AUTO via cross_link_apply.py (chairside-1/32/35/45, dentai-10, insight-36/79/107/120/121, meta-1, notecast episode-37/38, share-22/60); text gate OK on all 15; applier LF-normalised 10 CRLF files, CRLF restored so each diff is 1/1 line. ASK not applied (standing acceptance): glued insight-37, share-8 (only suffixed occurrences); density video-15 (53.6/1k), insight-92 (21.9/1k), share-27 (12.7/1k). Re-run: 15 moved to already-links bucket"
+          ],
+          "id": "C.4.7-b",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.8 inline links (first technical occurrence, plain <a> as glossary bodies use): \u0633\u0631\u0627\u0645\u06cc\u06a9\u200c\u0647\u0627\u06cc \u0633\u06cc\u0644\u06cc\u06a9\u0627\u200c\u0628\u06cc\u0633->silica-based-ceramics, \u0641\u0644\u062f\u0633\u067e\u0627\u062a\u06cc\u06a9->feldspathic-porcelain, \u0644\u06cc\u062a\u06cc\u0648\u0645 \u062f\u06cc\u200c\u0633\u06cc\u0644\u06cc\u06a9\u0627\u062a->lithium-disilicate, \u0633\u0627\u06cc\u0644\u0627\u0646->silane, \u0633\u0631\u0627\u0645\u06cc\u06a9 \u067e\u0644\u06cc\u200c\u06a9\u0631\u06cc\u0633\u062a\u0627\u0644\u06cc\u0646->polycrystalline-ceramics, \u0633\u0646\u062f\u0628\u0644\u0627\u0633\u062a->sandblasting, MDP->mdp, \u062d\u0644\u0642\u0647\u200c\u06cc \u0639\u0627\u062c\u06cc->ferrule-effect, \u0645\u0642\u0627\u0648\u0645\u062a->resistance, \u062f\u0646\u062f\u0627\u0646\u200c\u0642\u0631\u0648\u0686\u0647->bruxism. Skipped borderline: \u06af\u06cc\u0631->retention (generic-reading word, density), \u0632\u06cc\u0631\u06a9\u0648\u0646\u06cc\u0627->zirconia (polycrystalline link covers it), \u0641\u0627\u0632 \u06af\u0644\u0627\u0633->glass-phase, \u0645\u0627\u06a9\u200c\u0622\u067e->smile-design, \u06af\u0627\u06cc\u062f \u0642\u062f\u0627\u0645\u06cc->canine-guidance (not the same concept), brain pages (go to 4.9)"
+          ],
+          "id": "C.4.8",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.9: section had 1 (pillar capsule), 4 free; added insight-121 (zirconia laminate, bond vs extended prep), dentai-30 (veneer on enamel/dentin/composite), episodes/episode-38 (mock-up driven laminate prep), share-60 (laminate material and longevity). Skipped for budget: share-27, share-8, episode-37, episode-148/149, insight-37, chairside-35, dentai-10, notecast-38 (twin of ep-38); litecast/lite-CAST7 excluded (Hard Rule 10). Now 5/5"
+          ],
+          "id": "C.4.9",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.11: 6 DefinedTerms in plus/faq-corpus.json byContent[glossary/laminate-veneer] (#flashcards-c1..c6; c1-c2 authored, c3-c6 from FAQ 0-3, rewritten as concept cards); FAQ 4-6 not carded (4 covered by c3/c1, 5 by c2, 6 decision-shaped); verify_publish 4.11 rows ok"
+          ],
+          "id": "C.4.11",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.12: FAQPage 7 questions, self-contained; 6 binary with explicit verdict (5 \u062e\u06cc\u0631, 1 \u0628\u0644\u0647), 1 open decision question (excluded from scored bank by design); verify_publish 4.12 rows ok. 4.12-\u0628: documented skip for glossary terms"
+          ],
+          "id": "C.4.12",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.14",
+          "module": "09-challenge.md",
+          "reason": "Not a \u0686\u0627\u0644\u0634 (Q4.9 = \u0645\u0637\u0644\u0628 \u0645\u0639\u0645\u0648\u0644\u06cc); no data-dc-challenge-question markup",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.5.0",
+          "module": "10-brain-and-pathways.md",
+          "reason": "Glossary publish writes no dentcast-brain.json entry (step 5.0 runs on every publish that writes a brain entry); the glossary.json schema template (latest entry icdas) has no hashtags key and the page template has no chip row, so there is no tag list to standardize (Hard Rule 5 parity)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "Glossary term record: glossary/glossary.json entry laminate-veneer with exact key set of latest entry (slug,title,fa_title,synonyms,url,pillar{primary,secondary,subtopic}); no dentcast-brain.json entry for glossary"
+          ],
+          "id": "C.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "pillar esthetic/veneers-laminates verified against live PILLARS; C.2.5 capsule /pillar/esthetic/ matches; no new subtopic"
+          ],
+          "id": "C.5.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.5.6",
+          "module": "10-brain-and-pathways.md",
+          "reason": "Glossary term: reference type, writes no specialist brain entry and is not a pathway step (verify_publish 5.6 pathway skip); 4.12-\u0628 exam questions: documented skip for glossary terms (module 07), no M2",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.5.6-b",
+          "module": "10-brain-and-pathways.md",
+          "reason": "No full-pathway placement in 5.6 \u2192 \u0628\u0627\u0646\u062f\u0644: \u0628\u062f\u0648\u0646 \u06a9\u0627\u0646\u062f\u06cc\u062f",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "C.6: Pulse line and the ten-scope lock (built by close)"
+          ],
+          "id": "C.6",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "All applicable canonical C.8 builders passed; logs are in the recovery artifact."
+          ],
+          "id": "C.8",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "tools/stamp-version.py passed after C.8"
+          ],
+          "id": "C.7",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Technical hreflang, en-noindex, sitemap, and final version checks passed; logs are in the recovery artifact."
+          ],
+          "id": "D",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "E",
+          "module": "12-english-notify-verify.md",
+          "reason": "Canonical Phase E exemption: glossary",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "phase_f:f741a8c6448853b8930ea399240f745fa800a074fe433b3efa20509f4a5debc3"
+          ],
+          "id": "F",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/46375217328"
+          ],
+          "id": "G",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        }
+      ],
+      "target_paths": [
+        ".dentcast/des-exemptions.json",
+        "chairside/chairside-1.html",
+        "chairside/chairside-32.html",
+        "chairside/chairside-35.html",
+        "chairside/chairside-45.html",
+        "dentai/dentai-10.html",
+        "glossary/esthetic-resin-cements.html",
+        "glossary/glossary.json",
+        "glossary/index.html",
+        "glossary/laminate-veneer.html",
+        "index.html",
+        "insight/insight-107.html",
+        "insight/insight-120.html",
+        "insight/insight-121.html",
+        "insight/insight-36.html",
+        "insight/insight-79.html",
+        "metanotes/meta-1.html",
+        "notecast/episode-37.html",
+        "notecast/episode-38.html",
+        "pillar/esthetic/index.html",
+        "pillar/esthetic/structure.json",
+        "pillar/index.html",
+        "pillar/structure.json",
+        "player.html",
+        "plus/content-index.json",
+        "plus/faq-corpus.json",
+        "plus/flashcards-index.json",
+        "plus/quiz-index.json",
+        "service-worker.js",
+        "sharehub/share-22.html",
+        "sharehub/share-60.html",
+        "sitemap.xml",
+        "tools/dentcast_publish_shortcuts.py"
+      ]
+    },
+    "snapshot": {
+      "files": {
+        ".dentcast/des-exemptions.json": {
+          "kind": "file",
+          "sha256": "2f1b7c5103123e16716ce780a5a7acd5b9ee746bf1024a126438b0742aa2530c",
+          "executable": false
+        },
+        "chairside/chairside-1.html": {
+          "kind": "file",
+          "sha256": "034bb96c6148f8881802b92527f57c5e11b657e851fbc055ccd4fcd26b77d76d",
+          "executable": false
+        },
+        "chairside/chairside-32.html": {
+          "kind": "file",
+          "sha256": "4c05c63b144d7b85e2ea304f086a96258920d44c11739f5dafab23854b454c4d",
+          "executable": false
+        },
+        "chairside/chairside-35.html": {
+          "kind": "file",
+          "sha256": "25f997d9c47f9bb8de7022c65a3a94c4532d323cfa9d3dfc3669a485f1563057",
+          "executable": false
+        },
+        "chairside/chairside-45.html": {
+          "kind": "file",
+          "sha256": "819b87b7b90d34b9c34a39c600d3829d093aba6f6d03a71fb31927e9ba966a59",
+          "executable": false
+        },
+        "dentai/dentai-10.html": {
+          "kind": "file",
+          "sha256": "7c1746c68f7ff75ba6eb81aab936656bd21a1f5272cfef12844d656ad3579640",
+          "executable": false
+        },
+        "glossary/esthetic-resin-cements.html": {
+          "kind": "file",
+          "sha256": "73c1f70ccb095016bb4aa14df379f2af0db89790049ba02ecdf0981697413ad4",
+          "executable": false
+        },
+        "glossary/glossary.json": {
+          "kind": "file",
+          "sha256": "29f42baf0258f89ed123166f1fcd1316aa3c940ef362e703eba60ce184d8988c",
+          "executable": false
+        },
+        "glossary/index.html": {
+          "kind": "file",
+          "sha256": "acdca3e21f78a3a20c8ef8981a932859cc0832f1fbd03f97306eabbcac705157",
+          "executable": false
+        },
+        "glossary/laminate-veneer.html": {
+          "kind": "file",
+          "sha256": "44bb91174fd4e825a26b3fc9c54e67f16178da2064f0ea4cf9d4e29d21729fdd",
+          "executable": false
+        },
+        "index.html": {
+          "kind": "file",
+          "sha256": "9f42b47a938a6129aa7bfb0b599e2fe6e627d78aebd06dad9d2fd1ddd433c31e",
+          "executable": false
+        },
+        "insight/insight-107.html": {
+          "kind": "file",
+          "sha256": "e9156d7dd4c22ce3fdcb54bd4107a907383d24c6d758c0dd1a515fb1058ecda2",
+          "executable": false
+        },
+        "insight/insight-120.html": {
+          "kind": "file",
+          "sha256": "99dd812570188f59f6eb02a24b302c93af220a4a4e03a8ab4f51e49b932cc25d",
+          "executable": false
+        },
+        "insight/insight-121.html": {
+          "kind": "file",
+          "sha256": "9719ef7ece20e29da9eebc1c278a113430cc83cebe10a4ebffd6ec3bb4e3d977",
+          "executable": false
+        },
+        "insight/insight-36.html": {
+          "kind": "file",
+          "sha256": "b099b36f8ab46ffdf90acb5b73b9c5c1b9d78354621597f5f1d2c9634191786c",
+          "executable": false
+        },
+        "insight/insight-79.html": {
+          "kind": "file",
+          "sha256": "c43c64387106bb10ce9cb361dc6a697c46098ddfcb772259ddab0bcd025654c9",
+          "executable": false
+        },
+        "metanotes/meta-1.html": {
+          "kind": "file",
+          "sha256": "af0e5ed066d77a40619ca9f42db14ed2b69ebd864a41a34b32ee16e88352d9df",
+          "executable": false
+        },
+        "notecast/episode-37.html": {
+          "kind": "file",
+          "sha256": "df4798c29c222096689853619a37d7c01c408fb820b52a4ee18dea8df8a98fdb",
+          "executable": false
+        },
+        "notecast/episode-38.html": {
+          "kind": "file",
+          "sha256": "60cf08141b6b18f0283bd4ef2b5584db9517e1be21e97d0815b336509e2f529a",
+          "executable": false
+        },
+        "pillar/esthetic/index.html": {
+          "kind": "file",
+          "sha256": "0d566b251ccb1a9a2341f7a456ea97bfb921e0a8fcfd0f7b427ab6c5c8f38ff3",
+          "executable": false
+        },
+        "pillar/esthetic/structure.json": {
+          "kind": "file",
+          "sha256": "068709903a8852e818a68e07a9b50a4d2e16e956b0cb945b717e41bb2b471984",
+          "executable": false
+        },
+        "pillar/index.html": {
+          "kind": "file",
+          "sha256": "eb1adcd5e69d0d462f748ad04425294a158aa798f2c096a2cfffd6d54f9fc69c",
+          "executable": false
+        },
+        "pillar/structure.json": {
+          "kind": "file",
+          "sha256": "2a0db0618954dfa2a9266818b375c967ad26a21bb9d35242fc5a5dda5b21137d",
+          "executable": false
+        },
+        "player.html": {
+          "kind": "file",
+          "sha256": "ecac1089064db8445356181a5023afb686b6325ccbbe830349bab748fd5eecab",
+          "executable": false
+        },
+        "plus/content-index.json": {
+          "kind": "file",
+          "sha256": "4c68737098f5e3780d853da0c9aab2f3208a727b2b27b4f8b42eca3aa36cad71",
+          "executable": false
+        },
+        "plus/faq-corpus.json": {
+          "kind": "file",
+          "sha256": "42966fb5d5ed464595efc9df5db5aa651da4a17e8c498738e4cb8afd5ff20990",
+          "executable": false
+        },
+        "plus/flashcards-index.json": {
+          "kind": "file",
+          "sha256": "9aa6115353d5a0a89c7ac651042e1e2ba9f085848320c6a92b32de917123bd57",
+          "executable": false
+        },
+        "plus/quiz-index.json": {
+          "kind": "file",
+          "sha256": "3ba4777e4c4d8041219d9c1a07a6ac30255bf0d30a46cda486c28ba642b7d722",
+          "executable": false
+        },
+        "service-worker.js": {
+          "kind": "file",
+          "sha256": "3c52156a5e920af5b1aef4ef8b163014356f9a0ff088fc5aad9f0776bd1d8f1c",
+          "executable": false
+        },
+        "sharehub/share-22.html": {
+          "kind": "file",
+          "sha256": "c2d932532d156982a6c15f4db649843a5834d035a4f24b5ffc95482b4e72ed0c",
+          "executable": false
+        },
+        "sharehub/share-60.html": {
+          "kind": "file",
+          "sha256": "baa56959565db530f4760d67e7c4e555ea80573cf296d495c290c0fcf1db7e61",
+          "executable": false
+        },
+        "sitemap.xml": {
+          "kind": "file",
+          "sha256": "fb2c443bb8c04bfa840ec805dc40094a6749e25e9092ea775200acf00c9937d6",
+          "executable": false
+        },
+        "tools/dentcast_publish_shortcuts.py": {
+          "kind": "file",
+          "sha256": "5c9b16f9a0017c3d1cf7bca9e7e24a1d246ddd54ea7c3b690181abfddd95e40a",
+          "executable": false
+        }
+      },
+      "workflow": {
+        ".dentcast/workflows/README.md": "e4a9d863a084af936efc46e245393499ad8228a1569f19190287ccb220697d5f",
+        ".dentcast/workflows/agent-parity.md": "dd8285fca396cdda7848f62239d401742562e22010ba4accdd933c1abb55c715",
+        ".dentcast/workflows/publish-handoff.md": "3a273987d72105de9d1c7e8a3f8584294383f57c35a77c5f70c27df08ae4ac65",
+        ".dentcast/workflows/routing-details.md": "fcb2f0ad29f7e7f08821e5e56c6f4ff722ef845cdd2a754f8aba47be05d38dfd",
+        ".dentcast/workflows/global/README.md": "aef11a104eb3694f9ca4152bbe5008fd34156ee8d64e6aa91bf6b0a5a8a0f85f",
+        ".dentcast/workflows/global/LOAD-MAP.json": "b7d1ef2010200d7e1be6b90e8a6d541e25c1ae299aa425570933fe377f51aedf",
+        "tools/dentcast_global_rules.py": "519ddf44d30c323474e2176b03df7bd3eb2c21da57a1ea5b8872426022b95265",
+        ".dentcast/workflows/global/repo-conventions.md": "89afa9b633d19b723435618abc547ea9576f5caf998256755c6b998e53a0211b",
+        ".dentcast/workflows/global/plus-premium.md": "6276b6043b359801180511c1898ba9113811c56f79f9e96a1c5fa813cc194562",
+        ".dentcast/workflows/global/site-invariants.md": "55d4fcd8c566d55011a01eb395d04260e7ca867d78be4b1401acf36a23886feb",
+        "tools/dentcast_publish_handoff.py": "32502736bbd288c4c585413d3c06e937294f6fb705e879f01b8472423365e900",
+        "tools/dentcast_publish_lifecycle.py": "b9962a9de361936a76760c620599384f4a41085308550505feaf4987eb67f6a5",
+        "tools/verify_publish.py": "c83bba6d005f534861f6da145fc1fd8b4013e2729f9573c4077f817c71c57563",
+        "tools/dentcast_text_io.py": "225c0a696e8ebc5e175b5dd9739210d4624938358af96baeb777f8c4a07726d8",
+        "tools/text_io.mjs": "c6f9208e26983c8eade43d8cf3effe865e6479df903d2cee661cd0a928565536",
+        "tools/dentcast_post_cut2_runner.py": "5cbec2063e313a011804e088c385c50f5072bfbbdafbce2360644daaf2045767",
+        ".github/workflows/post-cut2-mechanical.yml": "cf2d5430e5930988c9c3a338f9b52fbdb6b1c3059969f3bd651ef2903be8429c",
+        ".dentcast/workflows/publish-checkpoints.md": "d0436f2fdd25748d026c0c79f103b89aef3aca6e60c15785ef63f52efa101264",
+        ".dentcast/workflows/publish-after-push2.md": "a98ce097a8f7ab17a7084cfb739dedd40e74ab20218b2f06cd16079cb97e6d10",
+        ".dentcast/workflows/modules/01-hard-rules.md": "47c07f9d2acd4c2b2d40daebe47d65bf013a56b577c68dbe71e6b8f002c60797",
+        ".dentcast/workflows/modules/02-routing-intake.md": "637b08abcf991860c77aa199baf4c8b04f31c548a907db0ce8de6b9b2d44f67a",
+        ".dentcast/workflows/modules/03-litecast-and-page.md": "37900ac3423bdbf54594ec039a97fe69f2c52f9528a98dd6bc942e3151665758",
+        ".dentcast/workflows/modules/04-taxonomy-and-navigation.md": "8f2cfe5cf231c8a71858546fceb00614433186ceaad21d75f5f8d010aa7e6e7a",
+        ".dentcast/workflows/modules/05-semantic-linking.md": "28f6382dbbcdd6d1b26038a5220fd0a0fb9f7592f811b449a2d5e89e24ae004a",
+        ".dentcast/workflows/modules/06-paper-ingestion.md": "b03c934d614f0277705a87e95fe24d949bbcefe203edcb2074b5fccead2ba712",
+        ".dentcast/workflows/modules/07-flashcards-and-quiz.md": "bf510df5f48d11ffb6b3f9dc13ad6a0fa0f66505bffc7e55481bfe5064815850",
+        ".dentcast/workflows/modules/08-des-fidelity.md": "a3e3089522d47bb48fecf3743a955355bceaacf16c124b37aaff6da1b6547d24",
+        ".dentcast/workflows/modules/09-challenge.md": "298729a41f656516113c3ae1ab371ea22a3b04fd3a22620fa6305bdea2b60276",
+        ".dentcast/workflows/modules/10-brain-and-pathways.md": "ab2bcb50f86e3c86e2034486a4df830ebee603a42ee5f3c9d8f92524cc4833a3",
+        ".dentcast/workflows/modules/11-build-and-version.md": "f2b9728a5c256d6fb81d90eb6637136c8592c36a4b27ee58a2d1af53f252327f",
+        ".dentcast/workflows/modules/12-english-notify-verify.md": "2de620120bec4982e7be770b82703136769cc27314d5ee48b64620782bbbd6a4"
+      }
+    }
+  },
+  "second_delivery_commit": "e0b6e81a39edf38c075a2c90a9fe85666a4aed56",
+  "verification": {
+    "kind": "phase_f",
+    "content_id": "glossary/laminate-veneer",
+    "expected_title": "\u0644\u0645\u06cc\u0646\u06cc\u062a \u0633\u0631\u0627\u0645\u06cc\u06a9\u06cc",
+    "expected_caption": null,
+    "exit_code": 0,
+    "output_sha256": "f741a8c6448853b8930ea399240f745fa800a074fe433b3efa20509f4a5debc3",
+    "summary": "81 passed, 1 warned, 0 failed  \u2014 publish is COMPLETE"
+  }
+}
