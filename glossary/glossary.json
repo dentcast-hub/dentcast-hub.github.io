@@ -2116,6 +2116,30 @@
         "secondary": [],
         "subtopic": "veneers-laminates"
       }
+    },
+    {
+      "slug": "accuracy",
+      "title": "Accuracy",
+      "fa_title": "صحت (Accuracy)",
+      "synonyms": [
+        "صحت (Accuracy)",
+        "صحت",
+        "دقت اسکن",
+        "صحت اسکن",
+        "Accuracy",
+        "Trueness",
+        "Precision",
+        "accuracy",
+        "trueness",
+        "precision",
+        "scanning accuracy"
+      ],
+      "url": "/glossary/accuracy.html",
+      "pillar": {
+        "primary": "digital",
+        "secondary": [],
+        "subtopic": "intraoral-scanning"
+      }
     }
   ]
 }

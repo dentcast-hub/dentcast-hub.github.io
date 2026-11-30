@@ -46851,6 +46851,117 @@
           ]
         }
       ]
+    },
+    "glossary/accuracy": {
+      "faqPages": [
+        {
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/glossary/accuracy.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا اسکنر داخل‌دهانی‌ای که در اسکن‌های تکراری نتایج تقریباً یکسان می‌دهد، لزوماً اسکن درستی هم می‌گیرد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ نتایج تکرارپذیر یعنی precision بالا، اما چنین اسکنری ممکن است هر بار به همان اندازه و در همان جهت از واقعیت دور باشد و trueness پایینی داشته باشد. فقط وقتی هر دو جزء خوب باشند می‌توان گفت accuracy بالاست."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا خطای سیستماتیک اسکن، یعنی trueness پایین، با تکرار اسکن برطرف می‌شود؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ خطای سیستماتیک در هر اسکن به همان شکل تکرار می‌شود و علت آن را باید در کالیبراسیون، نرم‌افزار یا محدودیت خود دستگاه پیدا کرد. تکرار اسکن و بهتر کردن تکنیک بیشتر روی خطای تصادفی، یعنی precision پایین، اثر دارد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا عددهای accuracy که مطالعات آزمایشگاهی برای اسکنرهای داخل‌دهانی گزارش می‌کنند مستقیماً به شرایط دهان بیمار قابل انتقال‌اند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ بیشتر این عددها روی مدل به دست آمده‌اند، در حالی که در دهان بیمار بزاق، حرکت، دسترسی محدود و بافت نرم شرایط را تغییر می‌دهند. در دهان بیمار مقدار واقعی هم به‌راحتی قابل اندازه‌گیری نیست، پس سنجیدن trueness در شرایط بالینی خیلی سخت‌تر از precision است."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا accuracy یک اسکنر داخل‌دهانی عددی ثابت است که برای همه‌ی انواع کار صدق می‌کند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ accuracy با طول ناحیه‌ی اسکن، روش اسکن کردن و نوع سطح تغییر می‌کند و در اسکن‌های طولانی مثل فول آرچ خطاها روی هم جمع می‌شوند. عددی که برای یک تک‌دندان گزارش شده، مبنای مناسبی برای تصمیم در کار فول آرچ نیست."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "در مطالعات اسکنر داخل‌دهانی trueness و precision چگونه سنجیده می‌شوند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "برای trueness اسکن روی یک مدل مرجع گذاشته می‌شود که با دستگاهی دقیق‌تر، مثل اسکنر صنعتی، ساخته شده است؛ برای precision چند اسکن تکراری روی هم گذاشته می‌شوند و فاصله‌ی آن‌ها از هم اندازه گرفته می‌شود. نتیجه در هر دو حالت معمولاً بر حسب میکرون گزارش می‌شود."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "تفاوت repeatability و reproducibility در سنجش precision چیست؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "repeatability نزدیکی نتایج تکراری در شرایط یکسان است، یعنی همان دستگاه، همان اپراتور و همان شرایط؛ reproducibility همین نزدیکی را وقتی شرایط فرق می‌کند می‌سنجد."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/glossary/accuracy.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/glossary/accuracy.html#flashcards-c1",
+              "name": "Accuracy (صحت) در اندازه‌گیری",
+              "description": "میزان نزدیکی نتیجه‌ی اندازه‌گیری به مقدار واقعی؛ طبق ISO 5725 از دو جزء trueness و precision ساخته می‌شود.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/glossary/accuracy.html#flashcards-c2",
+              "name": "Trueness",
+              "description": "نزدیکی میانگین چند اندازه‌گیری تکراری به مقدار واقعی؛ پایین بودن آن یعنی خطای سیستماتیک، انحرافی که همیشه به یک سمت است.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/glossary/accuracy.html#flashcards-c3",
+              "name": "Precision",
+              "description": "نزدیکی نتایج اندازه‌گیری‌های تکراری به یکدیگر، مستقل از درست بودنشان؛ پایین بودن آن یعنی خطای تصادفی و پراکندگی نتایج.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/glossary/accuracy.html#flashcards-c4",
+              "name": "رابطه‌ی precision بالا با درستی اسکن",
+              "description": "تکرارپذیری نتیجه درستی آن را تضمین نمی‌کند؛ اسکنری با پراکندگی کم می‌تواند هر بار همان انحراف را از واقعیت داشته باشد.",
+              "source": "faq",
+              "sourceFaqIndex": 0
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/glossary/accuracy.html#flashcards-c5",
+              "name": "راه کنترل خطای سیستماتیک و خطای تصادفی اسکن",
+              "description": "خطای تصادفی با تکنیک، مسیر اسکن، ایزولاسیون و تکرار اسکن کم می‌شود؛ خطای سیستماتیک با تکرار از بین نمی‌رود و به کالیبراسیون، نرم‌افزار یا محدودیت دستگاه برمی‌گردد.",
+              "source": "faq",
+              "sourceFaqIndex": 1
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/glossary/accuracy.html#flashcards-c6",
+              "name": "اثر طول ناحیه‌ی اسکن بر accuracy",
+              "description": "در اسکن طولانی مثل فول آرچ انحراف‌های کوچک در طول قوس جمع می‌شوند و می‌توانند نشستن بدون فشار فریم روی ایمپلنت‌ها را به خطر بیندازند.",
+              "source": "faq",
+              "sourceFaqIndex": 3
+            }
+          ]
+        }
+      ]
     }
   }
 }
