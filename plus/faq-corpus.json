@@ -46551,6 +46551,71 @@
           ]
         }
       ]
+    },
+    "chairside/chairside-61": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/chairside/chairside-61.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا در بیماری که فقط هنگام صحبت کردن فکش ناخودآگاه روی هم بسته می‌شود و معاینه‌ی دندانی و عضلانی او طبیعی است، تشخیص قطعی با دندانپزشک است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. در این الگو احتمالاتی مثل دیستونی اورومندیبولار یا منشأ فانکشنال و روانی مطرح است و بیمار برای ارزیابی به نورولوژیست، روانپزشک و گفتار درمان ارجاع داده می‌شود."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "در بیماری که فقط هنگام صحبت کردن فکش ناخودآگاه بسته می‌شود، آیا بهتر شدن مشکل با گذاشتن گارد، تشخیص را قطعی می‌کند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. این پاسخ با اثر سنسوری تریک هم‌خوانی دارد، اما به‌تنهایی تشخیص را قطعی نمی‌کند و جای ارزیابی تخصصی را نمی‌گیرد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا گاردی که برای بیمار با بسته شدن ناخودآگاه فک هنگام صحبت ساخته می‌شود، درمان علت مشکل است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. چنین گاردی فقط یک یادآور است که به بیمار نسبت به موقعیت فکش در دهان آگاهی می‌دهد و کمک می‌کند حین صحبت کردن آگاهانه‌تر فکش را باز کند."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/chairside/chairside-61.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-61.html#flashcards-c1",
+              "name": "سنسوری تریک (Sensory Trick) در دیستونی فک",
+              "description": "کم شدن موقت علائم دیستونی با یک ورودی حسی ساده، مثل لمس چانه یا قرار گرفتن چیزی در دهان.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-61.html#flashcards-c2",
+              "name": "الگوی بالینی دیستونی اورومندیبولار از نوع بسته شدن فک که مخصوص صحبت کردن است",
+              "description": "انقباض و بسته شدن فک فقط حین صحبت کردن رخ می‌دهد؛ باز و بسته کردن فک در حالت عادی بدون درد و محدودیت است و علائم با یک لمس ساده بهتر می‌شود.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-61.html#flashcards-c3",
+              "name": "احتمال‌های غیردندانی برای بسته شدن ناخودآگاه فک فقط هنگام صحبت",
+              "description": "اختلال حرکتی مثل دیستونی اورومندیبولار، منشأ فانکشنال یا روانی، یا الگوی یادگرفته‌شده در گفتار.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }
