@@ -70740,12 +70740,12 @@
           },
           {
             "id": "u28",
-            "claim_quote": "اما وقتی شیب میدلاین دندانی و محور دندان‌های قدامی به سمت Red Side باشد و تنش بصری قابل توجهی ایجاد کند، به گفتهٔ نویسندگان بیمار کاندید مناسبی برای درمان ارتودنسی است.",
-            "verdict": "ALTERED",
-            "change_kind": "POPULATION_OR_CONDITION_CHANGED",
-            "source_quote": "Thus, this patient\nfrom the FF point of view was a good candidate for\northodontic treatment to correct the DM angulation\nand the angulation of the lateral incisor, avoiding the\ndirection of the red side.",
+            "claim_quote": "اما در بیماری که در مقاله شیب میدلاین دندانی و محور دندان‌های قدامی‌اش به سمت Red Side بود و تنش بصری قابل توجهی ایجاد می‌کرد، به گفتهٔ نویسندگان بیمار کاندید مناسبی برای درمان ارتودنسی بود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In this\npatient (Fig. 8), in addition to the angulation of the\nDM, the tip angulation of the central incisors and the\nright lateral incisor also pointed to the red side,\ncreating considerable visual tension.",
             "source_ref": null,
-            "note": "the source states orthodontic candidacy for the one patient of Fig. 8; the unit states it as a general rule for any patient with this condition"
+            "note": "Two halves, both addressed and both MATCHES. The first is the red-side angulation that creates considerable visual tension, quoted above as the earliest sentence. The second is that the patient was a good candidate for orthodontic treatment, stated by the next sentence: «Thus, this patient from the FF point of view was a good candidate for orthodontic treatment…». «به گفتهٔ نویسندگان» attributes the claim to the source authors and is not an opinion marker of the page."
           },
           {
             "id": "u29",
@@ -70785,8 +70785,8 @@
           }
         ],
         "counts": {
-          "matches": 20,
-          "altered": 1,
+          "matches": 21,
+          "altered": 0,
           "reversed": 0,
           "not_in_source": 0,
           "not_assessable": 0,
@@ -70794,12 +70794,12 @@
           "not_a_claim": 11
         },
         "assessable": 21,
-        "fidelity_score": 98,
+        "fidelity_score": 100,
         "level": "HIGH",
         "provisional": false,
         "source_conclusion": "Just as the vertical reference lines cannot only be seen as straight lines, the horizontal component of an organic facial analysis is also important and needs further research to relate to the vertical component.",
-        "fact_fa": "از ۲۱ ادعایی که منبع به آن پرداخته‌اند، ۲۰ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
-        "interpretation_fa": "موارد تغییریافته یا برعکس: «اما وقتی شیب میدلاین دندانی و محور دندان‌های قدامی…» (دامنه گسترده‌تر از منبع)."
+        "fact_fa": "از ۲۱ ادعایی که منبع به آن پرداخته‌اند، ۲۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       }
     ]
   },
