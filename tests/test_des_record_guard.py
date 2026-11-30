@@ -152,10 +152,15 @@ class RatingRuleTests(unittest.TestCase):
         self.assertEqual(vp.DES_RATING_RULE_FROM, guard.RATING_RULE_FROM)
 
     def test_no_stored_site_record_breaks_phase_f(self):
-        """Every finding on a stored record predates the rule and is a warning, never a FAIL."""
+        """No stored record carries a finding Phase F would FAIL: a blocking code
+        (guard.BLOCKING, i.e. EMPTY_QUOTE) on a record the rule binds. ABSENCE_NOTE
+        is a warning everywhere (module 08 «Scored once» rule 2; verify_publish.py,
+        des_fidelity_units.py and queue_stamp.py read BLOCKING the same way), so a
+        newly published record that carries one must not turn this test red."""
         data = json.loads((ROOT / 'plus/des-scores.json').read_text(encoding='utf-8'))
         binding = [(cid, f['domain']) for cid, rec in data.items() for s in rec.get('sources') or []
-                   for f in guard.rating_findings(s) if guard.rating_rule_binding(s, rec.get('scored_at'))]
+                   for f in guard.rating_findings(s)
+                   if f['code'] in guard.BLOCKING and guard.rating_rule_binding(s, rec.get('scored_at'))]
         self.assertEqual(binding, [])
 
     def test_check_cli_and_des_text(self):
