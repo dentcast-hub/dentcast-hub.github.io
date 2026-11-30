@@ -70334,5 +70334,61 @@
     "fidelity": [
       null
     ]
+  },
+  "chairside/chairside-61": {
+    "scored_at": "2026-11-30",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "COMMENTARY",
+        "question_type": null,
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "بیماری که فقط موقع صحبت کردن فکش روی هم قفل می‌شد",
+          "authors": "دکتر فواد شهابیان",
+          "year": 2026,
+          "journal": "",
+          "doi": ""
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": null,
+        "q_method": null,
+        "penalties": null,
+        "commentary_checklist": [
+          {
+            "item": "reasoning chain is explicit",
+            "points": 4,
+            "evidence_quote": "وقتی انقباض فک فقط حین یک فعالیت خاص مثل صحبت کردن اتفاق می‌افتد، در حالت عادی وجود ندارد و با یک لمس ساده بهتر می‌شود، یکی از احتمالات یک اختلال حرکتی است",
+            "note": ""
+          },
+          {
+            "item": "relationship to published evidence is stated",
+            "points": 0,
+            "evidence_quote": "",
+            "note": "متن به هیچ منبع منتشرشده‌ای ارجاع نمی‌دهد و جایگاه خود را نسبت به ادبیات علمی بیان نمی‌کند؛ اشاره به sensory trick توصیف یک پدیده است، نه موضع‌گیری در برابر شواهد منتشرشده"
+          },
+          {
+            "item": "scope of the claim is bounded",
+            "points": 3,
+            "evidence_quote": "وقتی معاینه‌ی دندانی و عضلانی طبیعی است اما الگوی علائم به یک فعالیت خاص محدود می‌شود",
+            "note": ""
+          },
+          {
+            "item": "explicitly labeled as experience/opinion, not evidence",
+            "points": 3,
+            "evidence_quote": "Chairside متن‌های آموزشی یا کیس‌ریپورت نیستند؛ ثبت لحظه‌های واقعی و مسیر فکر بالینی‌اند.",
+            "note": "اعلانِ سطحِ بخش، از chairside/index.html"
+          }
+        ],
+        "des_score": 15,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "این متن یک Commentary با امتیاز DES برابر 15 و در باند E است.",
+        "interpretation_fa": "این متن یک تجربه‌ی بالینی واحد است و مسیر استدلال از الگوی علائم تا احتمال Oromandibular Dystonia و ارجاع را روشن نشان می‌دهد. چون به شواهد منتشرشده ارجاع نمی‌دهد، در سطح تجربه می‌ماند. ارزش بالینی‌اش در تشخیص یک الگوی غیردندانی و محدود دانستن نقش گارد به ابزار کمکی آگاهی است."
+      }
+    ]
   }
 }
