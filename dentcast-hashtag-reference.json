@@ -538,7 +538,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 58,
+   "count": 59,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -597,7 +597,8 @@
     "chairside/chairside-59",
     "chairside/chairside-60",
     "chairside/chairside-61",
-    "chairside/chairside-62"
+    "chairside/chairside-62",
+    "chairside/chairside-63"
    ]
   },
   {
@@ -1943,7 +1944,7 @@
    ],
    "variants": [],
    "co_tags": [],
-   "count": 26,
+   "count": 27,
    "content_ids": [
     "episodes/episode-48",
     "episodes/episode-49",
@@ -1970,7 +1971,8 @@
     "episodes/episode-161",
     "chairside/chairside-33",
     "episodes/episode-162",
-    "sharehub/share-49"
+    "sharehub/share-49",
+    "chairside/chairside-63"
    ]
   },
   {
@@ -3958,6 +3960,42 @@
    ]
   },
   {
+   "key": "بریج",
+   "tag": "#بریج",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "پروتزِ ثابتِ چندواحدی که فضای بی‌دندانی را با اتکا به دندان‌های پایه پر می‌کند (FPD).",
+   "use_when": "مقاله بریج/پروتزِ ثابتِ چندواحدی را موضوع یا گزینه‌ی درمان قرار دهد.",
+   "aliases": [
+    "bridge",
+    "FPD",
+    "بریج دندانی",
+    "fixed partial denture",
+    "پروتز ثابت چند واحدی",
+    "بریج ثابت",
+    "پل دندانی",
+    "dental bridge",
+    "پروتز پارسیل ثابت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 12,
+   "content_ids": [
+    "episodes/episode-119-1",
+    "chairside/chairside-34",
+    "sharehub/share-17",
+    "insight/insight-72",
+    "chairside/chairside-38",
+    "sharehub/share-39",
+    "sharehub/share-40",
+    "chairside/chairside-47",
+    "chairside/chairside-51",
+    "sharehub/share-48",
+    "chairside/chairside-56",
+    "chairside/chairside-63"
+   ]
+  },
+  {
    "key": "تحلیل_استخوان_کرستال",
    "tag": "#تحلیل_استخوان_کرستال",
    "domain": null,
@@ -4252,41 +4290,6 @@
     "sharehub/share-32",
     "sharehub/share-41",
     "insight/insight-115"
-   ]
-  },
-  {
-   "key": "بریج",
-   "tag": "#بریج",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "پروتزِ ثابتِ چندواحدی که فضای بی‌دندانی را با اتکا به دندان‌های پایه پر می‌کند (FPD).",
-   "use_when": "مقاله بریج/پروتزِ ثابتِ چندواحدی را موضوع یا گزینه‌ی درمان قرار دهد.",
-   "aliases": [
-    "bridge",
-    "FPD",
-    "بریج دندانی",
-    "fixed partial denture",
-    "پروتز ثابت چند واحدی",
-    "بریج ثابت",
-    "پل دندانی",
-    "dental bridge",
-    "پروتز پارسیل ثابت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 11,
-   "content_ids": [
-    "episodes/episode-119-1",
-    "chairside/chairside-34",
-    "sharehub/share-17",
-    "insight/insight-72",
-    "chairside/chairside-38",
-    "sharehub/share-39",
-    "sharehub/share-40",
-    "chairside/chairside-47",
-    "chairside/chairside-51",
-    "sharehub/share-48",
-    "chairside/chairside-56"
    ]
   },
   {
@@ -6721,6 +6724,42 @@
    ]
   },
   {
+   "key": "انتخاب_پایه",
+   "tag": "#انتخاب_پایه",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "انتخاب و ارزیابیِ دندان‌های طبیعیِ پایه برای بریج، پارسیل یا اسپلینت — طولِ ریشه و ساپورتِ استخوانی، طولِ اسپن و قانونِ Ante، هم‌سطح بودنِ پایه‌های اسپلینت‌شده، و نبودِ مجهول زیرِ روکش یا پست‌وکورِ پایه.",
+   "use_when": "مقاله تعیین کند کدام دندان می‌تواند پایه‌ی بریج/پارسیل/اسپلینت باشد یا کفایتِ یک دندانِ پایه را بسنجد. انتخابِ اباتمنتِ ایمپلنت #انتخاب_اباتمنت است.",
+   "aliases": [
+    "ارزیابی پایه",
+    "انتخاب دندان پایه",
+    "ارزیابی دندان پایه",
+    "انتخاب پایه ها",
+    "کفایت پایه",
+    "پایه کافی",
+    "کدوم دندان پایه",
+    "abutment tooth selection",
+    "abutment teeth selection",
+    "abutment evaluation",
+    "ante's law",
+    "ante law",
+    "antes law",
+    "قانون انته",
+    "قانون آنته"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "chairside/chairside-20",
+    "insight/insight-55",
+    "chairside/chairside-26",
+    "metanotes/meta-23",
+    "sharehub/share-49",
+    "chairside/chairside-63"
+   ]
+  },
+  {
    "key": "برداشت_ترمیم",
    "tag": "#برداشت_ترمیم",
    "domain": "clinical",
@@ -7600,41 +7639,6 @@
     "chairside/chairside-42",
     "chairside/chairside-43",
     "chairside/chairside-50"
-   ]
-  },
-  {
-   "key": "انتخاب_پایه",
-   "tag": "#انتخاب_پایه",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "انتخاب و ارزیابیِ دندان‌های طبیعیِ پایه برای بریج، پارسیل یا اسپلینت — طولِ ریشه و ساپورتِ استخوانی، طولِ اسپن و قانونِ Ante، هم‌سطح بودنِ پایه‌های اسپلینت‌شده، و نبودِ مجهول زیرِ روکش یا پست‌وکورِ پایه.",
-   "use_when": "مقاله تعیین کند کدام دندان می‌تواند پایه‌ی بریج/پارسیل/اسپلینت باشد یا کفایتِ یک دندانِ پایه را بسنجد. انتخابِ اباتمنتِ ایمپلنت #انتخاب_اباتمنت است.",
-   "aliases": [
-    "ارزیابی پایه",
-    "انتخاب دندان پایه",
-    "ارزیابی دندان پایه",
-    "انتخاب پایه ها",
-    "کفایت پایه",
-    "پایه کافی",
-    "کدوم دندان پایه",
-    "abutment tooth selection",
-    "abutment teeth selection",
-    "abutment evaluation",
-    "ante's law",
-    "ante law",
-    "antes law",
-    "قانون انته",
-    "قانون آنته"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "chairside/chairside-20",
-    "insight/insight-55",
-    "chairside/chairside-26",
-    "metanotes/meta-23",
-    "sharehub/share-49"
    ]
   },
   {
@@ -12499,6 +12503,27 @@
    ]
   },
   {
+   "key": "پونتیک",
+   "tag": "#پونتیک",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "واحدِ معلقِ پروتز روی فضای بی‌دندان.",
+   "use_when": "مقاله طراحی یا اندیکاسیون پونتیک را بگوید.",
+   "aliases": [
+    "pontic",
+    "پانتیک",
+    "واحد معلق بریج"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "sharehub/share-3",
+    "sharehub/share-48",
+    "chairside/chairside-63"
+   ]
+  },
+  {
    "key": "کاسپ_باکال",
    "tag": "#کاسپ_باکال",
    "domain": "clinical",
@@ -15567,26 +15592,6 @@
    "content_ids": [
     "insight/insight-49",
     "chairside/chairside-32"
-   ]
-  },
-  {
-   "key": "پونتیک",
-   "tag": "#پونتیک",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "واحدِ معلقِ پروتز روی فضای بی‌دندان.",
-   "use_when": "مقاله طراحی یا اندیکاسیون پونتیک را بگوید.",
-   "aliases": [
-    "pontic",
-    "پانتیک",
-    "واحد معلق بریج"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "sharehub/share-3",
-    "sharehub/share-48"
    ]
   },
   {
