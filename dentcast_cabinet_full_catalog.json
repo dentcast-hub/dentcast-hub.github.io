@@ -39089,7 +39089,10 @@
       "file_size": 3318396,
       "key_finding": "Clinical report with one 44-year-old patient proposing the 'facial flow' concept: a facial flow line through glabella, nose bridge, philtrum and chin defines a green side (midline cant following the flow) and red side (opposing), used instead of a strict facial midline in smile design.",
       "clinical_bottom_line": "Single clinical report of a conceptual approach, not comparative evidence; authors state conventional mathematical analysis need not be strictly followed and further research is needed.",
-      "linked_episodes": [],
+      "linked_episodes": [
+        "notecast/episode-46",
+        "episodes/episode-46"
+      ],
       "drive_link": "",
       "status": "linked",
       "drive_download": "https://drive.google.com/uc?export=download&id=1JQiUyipMIktZqlkZdajN9l2ZdldM0ijm",
