@@ -174,6 +174,19 @@ def repair(obj, text, basis, want_doi, log, unverified):
 
     if ctype == "COMMENTARY":
         for i, c in enumerate(obj.get("commentary_checklist") or []):
+            # A `note` on checklist item 4 is the record's only signal that the
+            # quote came from the section's landing page (verify_publish row
+            # «4.13 DES», spec v1.6 carve-out). A model that earns item 4 from
+            # the article's own label and adds an explanatory note anyway makes
+            # Phase F look for that sentence on the landing page and fail. When
+            # the quote is verbatim in the article itself, the note is dropped:
+            # the quote, rating and points stay exactly as the model wrote them.
+            if (c.get("item") in vp.DES_TYPE_LABEL_ITEMS and c.get("note")
+                    and c.get("evidence_quote") and hay is not None
+                    and vp.des_norm(c["evidence_quote"]) in hay):
+                c["note"] = ""
+                log.append(f"commentary_checklist[{i}]: item-4 note dropped (the quote is the "
+                           "article's own label, not a section declaration)")
             if not c.get("note"):
                 fix_quote(c, f"commentary_checklist[{i}]", True)
         calc = 5 + sum(int(c.get("points", 0)) for c in (obj.get("commentary_checklist") or []))

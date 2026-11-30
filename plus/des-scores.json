@@ -70900,5 +70900,61 @@
         "interpretation_fa": "این مقاله یک clinical report تک‌بیمار است. مفهوم facial flow را بیشتر به‌صورت نظر نویسندگان معرفی می‌کند و هیچ مقایسه یا اندازه‌گیری عینی ندارد. ارزش بالینی آن یک چارچوب فکری برای تحلیل midline و جهت چهره در smile design است. این مقاله شاهدی برای برتری این روش نسبت به تحلیل مبتنی بر خطوط مستقیم ارائه نمی‌دهد."
       }
     ]
+  },
+  "chairside/chairside-62": {
+    "scored_at": "2026-11-30",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "COMMENTARY",
+        "question_type": null,
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "گیر غذایی، جراحی افزایش طول تاج و دندانی که حالا لق شده است",
+          "authors": "دکتر فواد شهابیان",
+          "year": 2026,
+          "journal": "",
+          "doi": ""
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": null,
+        "q_method": null,
+        "penalties": null,
+        "commentary_checklist": [
+          {
+            "item": "reasoning chain is explicit",
+            "points": 4,
+            "evidence_quote": "در این حالت جای مارجین رستوریشن مشخص است و می‌شود مقدار برداشت استخوان و بافت نرم را دقیق‌تر و محافظه‌کارانه‌تر تعیین کرد.",
+            "note": ""
+          },
+          {
+            "item": "relationship to published evidence is stated",
+            "points": 0,
+            "evidence_quote": "",
+            "note": "متن هیچ‌جا خودش را نسبت به منابع منتشرشده قرار نمی‌دهد و به نبود شواهد هم اشاره نمی‌کند. «طبق اصول پروتزی» به یک اصل عمومی ارجاع می‌دهد، نه به ادبیات علمی."
+          },
+          {
+            "item": "scope of the claim is bounded",
+            "points": 3,
+            "evidence_quote": "در چنین کیسی درمان از پروتز شروع می‌شود.",
+            "note": ""
+          },
+          {
+            "item": "explicitly labeled as experience/opinion, not evidence",
+            "points": 3,
+            "evidence_quote": "به نظر من در این کیس تصمیم با یک دید تونلی و محدود به نگاه پریودنتال گرفته شده است.",
+            "note": ""
+          }
+        ],
+        "des_score": 15,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "این متن Chairside یک کامنتری است و امتیاز ۱۵ از ۱۰۰ در باند E (سطح زمینه/نظر) گرفته است.",
+        "interpretation_fa": "ارزش این متن در استدلال بالینی روشن آن است: ارزیابی پروتزی دندان باید پیش از تصمیم به جراحی افزایش طول تاج انجام شود. این یک کیس منفرد و برداشت شخصی نویسنده است و به شواهد منتشرشده ارجاع نمی‌دهد. به همین دلیل به‌عنوان یک چارچوب فکری برای ترتیب درمان مفید است، نه به‌عنوان یافته‌ای که میزان خطر را اندازه گرفته باشد."
+      }
+    ]
   }
 }

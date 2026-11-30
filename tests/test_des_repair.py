@@ -86,5 +86,41 @@ class RepairTests(unittest.TestCase):
             self.assertEqual(json.loads((d / 'o.json').read_text(encoding='utf-8')), REC)
 
 
+    def test_item4_note_dropped_when_quote_is_the_articles_own_label(self):
+        # chairside-62 (2026-11-30): the model earned item 4 from the article's own
+        # «به نظر من» sentence but added a note naming the landing page; Phase F then
+        # looked for the sentence on chairside/index.html and failed.
+        label = "Two reviewers independently screened all records."
+        com = {"des_version": "3.7", "content_type": "COMMENTARY", "question_type": None,
+               "text_basis": "FULL_TEXT", "citation": {"title": "T", "doi": ""},
+               "s_design": None, "q_method": None, "penalties": None,
+               "commentary_checklist": [
+                   {"item": "explicitly labeled as experience/opinion, not evidence", "points": 3,
+                    "evidence_quote": label, "note": "in-text label preferred over the section declaration"},
+                   {"item": "scope of the claim is bounded", "points": 3,
+                    "evidence_quote": label, "note": "kept: not item 4"}],
+               "des_score": 11, "band": "E", "provisional": False}
+        log, unverified = [], []
+        with patch.object(rep, 'known_keys', return_value=None):
+            out = rep.repair(copy.deepcopy(com), TEXT, "FULL_TEXT", "", log, unverified)
+        self.assertEqual(out["commentary_checklist"][0]["note"], "")
+        self.assertEqual(out["commentary_checklist"][0]["evidence_quote"], label)
+        self.assertEqual(out["commentary_checklist"][1]["note"], "kept: not item 4")
+        self.assertTrue(any("item-4 note dropped" in line for line in log))
+
+    def test_item4_note_kept_when_quote_is_not_in_the_article(self):
+        decl = "This section collects the author's own clinical experience."
+        com = {"des_version": "3.7", "content_type": "COMMENTARY", "question_type": None,
+               "text_basis": "FULL_TEXT", "citation": {"title": "T", "doi": ""},
+               "s_design": None, "q_method": None, "penalties": None,
+               "commentary_checklist": [
+                   {"item": "explicitly labeled as experience/opinion, not evidence", "points": 3,
+                    "evidence_quote": decl, "note": "from chairside/index.html"}],
+               "des_score": 8, "band": "E", "provisional": False}
+        log, unverified = [], []
+        with patch.object(rep, 'known_keys', return_value=None):
+            out = rep.repair(copy.deepcopy(com), TEXT, "FULL_TEXT", "", log, unverified)
+        self.assertEqual(out["commentary_checklist"][0]["note"], "from chairside/index.html")
+
 if __name__ == '__main__':
     unittest.main()
