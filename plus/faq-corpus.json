@@ -47036,6 +47036,71 @@
           ]
         }
       ]
+    },
+    "chairside/chairside-63": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/chairside/chairside-63.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا در بریجی که روی انحنای قوس قرار گرفته و پونتیک‌های قدامی آن جلوتر از خط فرضی بین دو پایه قرار دارند، نیروی ناحیه‌ی قدام به پایه‌ها و کانکتورها نیروی چرخشی وارد می‌کند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله. در این وضعیت نیروی وارد به ناحیه‌ی قدام مانند یک اهرم عمل می‌کند و پایه‌ها و کانکتورها را تحت نیروی چرخشی قرار می‌دهد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا با بلندتر شدن اسپن بریج، فشار وارد به کانکتورها زیر نیروی جویدن کمتر می‌شود؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. با افزایش طول اسپن، خمش بریج زیر نیروی جویدن بیشتر می‌شود و فشار زیادی به کانکتورها وارد می‌شود."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا سمان ضخیم و غیریکنواخت داخل ریتینرهای یک بریج خارج‌شده فقط یک توضیح دارد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. این یافته یعنی یا بریج خوب ساخته نشده و از ابتدا تطابق مناسبی با دندان‌ها نداشته است، یا اگر ساخت آن درست بوده، در زمان سمان کردن به‌درستی روی دندان‌ها جایگذاری نشده است."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/chairside/chairside-63.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-63.html#flashcards-c1",
+              "name": "اثر اهرمی پونتیک‌های قدامی در بریج روی انحنای قوس",
+              "description": "وقتی پونتیک‌ها جلوتر از خط فرضی بین دو پایه قرار می‌گیرند، نیروی جویدن در قدام مثل اهرم عمل می‌کند و به پایه‌ها و کانکتورها نیروی چرخشی می‌دهد.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-63.html#flashcards-c2",
+              "name": "رابطه‌ی طول اسپن بریج با بار روی کانکتورها",
+              "description": "هرچه اسپن بلندتر باشد، بریج زیر نیروی جویدن بیشتر خم می‌شود و کانکتورها بار بیشتری تحمل می‌کنند.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-63.html#flashcards-c3",
+              "name": "معنای سمان ضخیم و غیریکنواخت داخل ریتینرهای بریج",
+              "description": "نشانه‌ی تطابق نامناسب بریج با دندان‌هاست؛ علت آن یا ساخت نادرست بریج است یا جایگذاری ناقص آن در زمان سمان کردن.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }
