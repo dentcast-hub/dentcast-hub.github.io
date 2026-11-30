@@ -5861,7 +5861,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
           <span class="k">ساعت محتوای صوتی</span>
         </div>
         <div class="hero-stat" role="listitem">
-          <span class="v"><!-- COUNTER:CONTENT:START -->۸۱۳<!-- COUNTER:CONTENT:END --></span>
+          <span class="v"><!-- COUNTER:CONTENT:START -->۸۱۴<!-- COUNTER:CONTENT:END --></span>
           <span class="k">مطلب و مدخل آموزشی</span>
         </div>
       </div>
@@ -7150,7 +7150,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
               <span class="k">ساعت محتوای صوتی</span>
             </div>
             <div class="hero-stat" role="listitem">
-              <span class="v"><!-- COUNTER:CONTENT:START -->۸۱۳<!-- COUNTER:CONTENT:END --></span>
+              <span class="v"><!-- COUNTER:CONTENT:START -->۸۱۴<!-- COUNTER:CONTENT:END --></span>
               <span class="k">مطلب و مدخل آموزشی</span>
             </div>
           </div>
@@ -7770,7 +7770,7 @@ scrollBody.addEventListener('touchend',e=>{
     if(p) p.textContent=title;
     a.href=url;
   }
-  fetch('/dentcast-brain.json?v=83e411299f',{cache:'no-store'}).then(function(r){return r.json();}).then(function(arr){
+  fetch('/dentcast-brain.json?v=4010aa28eb',{cache:'no-store'}).then(function(r){return r.json();}).then(function(arr){
     if(!Array.isArray(arr)) return;
     var latest={}, pool=[];
     arr.forEach(function(e){
@@ -8031,7 +8031,7 @@ function handlePWAInstall(){
 <script>
 /* ── LAST 30 UPDATES ── */
 (function(){
-  const FEED_URL='/dentcast-brain.json?v=83e411299f';
+  const FEED_URL='/dentcast-brain.json?v=4010aa28eb';
   /* Two hosts, one per homepage shell — the same SLOT_IDS split
      plus/js/home-upboard.js uses for the «بالاترین» arrangement of this same
      box. This script owns «تازه‌ترین» and is the ONLY renderer of it (the
@@ -8318,7 +8318,7 @@ function handlePWAInstall(){
 
   function getBrain(){
     if(brainCache) return Promise.resolve(brainCache);
-    return fetch('/dentcast-brain.json?v=83e411299f', {cache:'no-store'})
+    return fetch('/dentcast-brain.json?v=4010aa28eb', {cache:'no-store'})
       .then(r => r.ok ? r.json() : [])
       .then(d => { brainCache = Array.isArray(d) ? d : []; return brainCache; })
       .catch(() => { brainCache = []; return []; });
