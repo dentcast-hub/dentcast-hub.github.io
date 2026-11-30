@@ -1,0 +1,145 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "chairside",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "اختلاف سطح پرمولرها و مولرها؛ پلن اکلوزال را از کدام دندان‌ها بگیریم؟",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "پرمولرها و مولرهای فک بالا در یک سطح نیستند و پلن اکلوزال بسته به دندان مرجع بالاتر یا پایین‌تر می‌افتد. طرح درمان از موقتی‌های قدامی شروع می‌شود و پلن بر اساس موقعیت نهایی دندان‌های قدامی تعیین می‌شود.",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-premolar-molar-occlusal-plane-lines.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "نمای روبه‌رو با دو خط: خط پلن پرمولرها و خط پلن مولرهای فک بالا در دو سطح متفاوت",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۱. خط پایین از نوک پرمولرها و خط بالا هم‌سطح مولرهای فک بالا رسم شده است.",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ویزیت",
+   "#کیس_بالینی",
+   "#پلان_اکلوژن",
+   "#خط_لب",
+   "#روکش_موقت",
+   "#طرح_درمان",
+   "#اکلوژن"
+  ],
+  "from": "07-ورودی‌ها.md:21"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "occlusion",
+   "subtopic": "occlusal-analysis-adjustment",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:12"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک ویزیت با عنوانِ «اختلاف سطح پرمولرها و مولرها؛ پلن اکلوزال را از کدام دندان‌ها بگیریم؟» منتشر شد",
+   "link_phrase": "اختلاف سطح پرمولرها و مولرها؛ پلن اکلوزال را از کدام دندان‌ها بگیریم؟"
+  },
+  "from": "07-ورودی‌ها.md:17"
+ },
+ "keywords": {
+  "value": [
+   "پلن اکلوزال",
+   "اختلاف سطح پرمولر و مولر",
+   "Premolar plane",
+   "Molar plane",
+   "پرمولرهای بلند فک بالا",
+   "موقتی‌های قدامی",
+   "موقعیت لب بالا",
+   "نمایش دندان‌ها هنگام صحبت",
+   "کاهش طول پرمولرها"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/dentcast-plus/video-17.html",
+    "label": "پلن اکلوژن پروتز",
+    "from": "11-لینک‌های-گلاسری.md:30"
+   },
+   {
+    "href": "/chairside/chairside-19.html",
+    "label": "رسیدن به پلن نهایی در سوپرااراپشن",
+    "from": "11-لینک‌های-گلاسری.md:31"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:26"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}

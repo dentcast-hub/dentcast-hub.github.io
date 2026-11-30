@@ -1,0 +1,56 @@
+{
+ "scored_at": "2026-11-30",
+ "sources": [
+  {
+   "des_version": "3.7",
+   "content_type": "COMMENTARY",
+   "question_type": null,
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "اختلاف سطح پرمولرها و مولرها؛ پلن اکلوزال را از کدام دندان‌ها بگیریم؟",
+    "authors": "دکتر فواد شهابیان",
+    "year": 2026,
+    "journal": "",
+    "doi": ""
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": null,
+   "q_method": null,
+   "penalties": null,
+   "commentary_checklist": [
+    {
+     "item": "reasoning chain is explicit",
+     "points": 4,
+     "evidence_quote": "سپس بر اساس موقعیت نهایی دندان‌های قدامی، پلن اکلوزال را مشخص و اصلاح می‌کنم.",
+     "note": "تعیین پلن اکلوزال به موقعیت نهایی دندان‌های قدامی و لب بالا ربط داده شده است، نه ادعای بی‌پشتوانه."
+    },
+    {
+     "item": "relationship to published evidence is stated",
+     "points": 0,
+     "evidence_quote": "",
+     "note": "متن هیچ نسبتی با شواهد منتشرشده بیان نمی‌کند و حتی نبود شواهد را هم ذکر نمی‌کند."
+    },
+    {
+     "item": "scope of the claim is bounded",
+     "points": 3,
+     "evidence_quote": "در این بیمار، پرمولرها و مولرهای فک بالا در یک سطح قرار ندارند.",
+     "note": "ادعا صریحاً به همین بیمار محدود شده و پلن به شرطِ انتخاب دندان مرجع بیان شده است."
+    },
+    {
+     "item": "explicitly labeled as experience/opinion, not evidence",
+     "points": 3,
+     "evidence_quote": "به نظر من پرمولرها کمی بلند هستند.",
+     "note": ""
+    }
+   ],
+   "des_score": 15,
+   "band": "E",
+   "provisional": false,
+   "fact_fa": "این متن Chairside از نوع Commentary است و امتیاز DES آن ۱۵ از ۱۰۰ در باند E (سطح زمینه و نظر) است.",
+   "interpretation_fa": "متن مسیر استدلال بالینی را ثبت می‌کند: اختلاف سطح پرمولر و مولر، پلن اکلوزال را بسته به دندان مرجع جابه‌جا می‌کند و نویسنده پلن را بر اساس موقعیت نهایی دندان‌های قدامی تعیین می‌کند که خود با توجه به موقعیت لب بالا تنظیم می‌شود. نسبت این رویکرد با شواهد منتشرشده بیان نشده و تصمیم بر یک بیمار و یک برداشت بالینی استوار است."
+  }
+ ]
+}
