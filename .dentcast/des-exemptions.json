@@ -58,5 +58,17 @@
         "founder answer in Claude Code session 012Gx446euBRwcVgDwHXenpa, 2026-11-30: «بدون DES، هر دو»"
       ]
     }
+  },
+  "glossary/accuracy": {
+    "content_id": "glossary/accuracy",
+    "page_sha256": "ee0f306950a267656f28fcbfe19407893f75b812b595eafce6001a549f204f29",
+    "reason": "founder_without_des",
+    "approval": {
+      "status": "confirmed",
+      "decision": "Founder decision 2026-11-30: publish the glossary terms laminate-veneer and accuracy without DES («بدون DES، هر دو»).",
+      "evidence": [
+        "founder answer in Claude Code session 012Gx446euBRwcVgDwHXenpa, 2026-11-30: «بدون DES، هر دو»"
+      ]
+    }
   }
 }
