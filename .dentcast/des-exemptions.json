@@ -46,5 +46,17 @@
         "founder chat 2026-11-18 (Claude Code session 012Gx4431ESxdU6rQZWDb8m3): answer «بدون DES» to the Q4.8 basket-3 question"
       ]
     }
+  },
+  "glossary/laminate-veneer": {
+    "content_id": "glossary/laminate-veneer",
+    "page_sha256": "977cc46dc76c5ab95ecd02398601665c34fa456690496f87322f9a63dca0b1da",
+    "reason": "founder_without_des",
+    "approval": {
+      "status": "confirmed",
+      "decision": "Founder decision 2026-11-30: publish the glossary terms laminate-veneer and accuracy without DES («بدون DES، هر دو»).",
+      "evidence": [
+        "founder answer in Claude Code session 012Gx446euBRwcVgDwHXenpa, 2026-11-30: «بدون DES، هر دو»"
+      ]
+    }
   }
 }

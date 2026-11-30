@@ -92,6 +92,14 @@ def brain_entry(root, content_id):
     for e in json.loads((root / "dentcast-brain.json").read_text(encoding="utf-8")):
         if (e.get("url") or e.get("page_url")) == url:
             return e
+    # Glossary terms are registered in glossary/glossary.json, not the brain
+    # (module 04, «Glossary note»); verify_publish reads the same record.
+    if content_id.startswith("glossary/"):
+        gloss = json.loads((root / "glossary/glossary.json").read_text(encoding="utf-8"))
+        for e in gloss.get("glossary", []):
+            if "/" + (e.get("url") or "").lstrip("/") == url:
+                # Same normalization as verify_publish: the displayed title is fa_title.
+                return dict(e, title=e.get("fa_title", e.get("title", "")))
     # LiteCast keeps its entries in its own source of truth, not the brain (Hard Rule 10).
     if content_id.startswith("litecast/"):
         lite = json.loads((root / "litecast/lite-glossary.json").read_text(encoding="utf-8"))
@@ -208,7 +216,11 @@ def close(root, expected, lead, lead_ref=None, title_from="founder", caption_fro
     keep = [x for x in c["approvals"] if x.get("scope") not in ("title", "caption")]
     c["approvals"] = keep + [
         {"scope": "title", "decision": entry.get("title", ""), "status": "confirmed", "evidence": [src[title_from]]},
-        {"scope": "caption", "decision": entry.get("caption", ""), "status": "confirmed", "evidence": [src[caption_from]]}]
+        {"scope": "caption", "decision": entry.get("caption", ""), "status": "confirmed", "evidence": [src[caption_from]]}
+        if entry.get("caption") or h.publication_category(p) != "glossary" else
+        # A glossary.json record has no caption field: nothing exact to freeze.
+        {"scope": "caption", "decision": "no caption: glossary.json records carry none", "status": "not_required",
+         "evidence": ["glossary/glossary.json schema (slug/title/fa_title/synonyms/url/pillar)"]}]
     if lead == "agent_authored" and not any(x.get("scope") == "authored-intro" for x in c["approvals"]):
         c["approvals"].append({"scope": "authored-intro", "decision": "agent-authored lead kept", "status": "confirmed",
                                "evidence": [src["agent"]]})
