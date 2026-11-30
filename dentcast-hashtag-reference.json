@@ -1148,7 +1148,7 @@
     "#نوت_کست"
    ],
    "co_tags": [],
-   "count": 44,
+   "count": 45,
    "content_ids": [
     "notecast/episode-2",
     "notecast/episode-3",
@@ -1193,7 +1193,8 @@
     "notecast/episode-42",
     "notecast/episode-43",
     "notecast/episode-44",
-    "notecast/episode-45"
+    "notecast/episode-45",
+    "notecast/episode-46"
    ]
   },
   {
@@ -1627,6 +1628,61 @@
    ]
   },
   {
+   "key": "زیبایی",
+   "tag": "#زیبایی",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "",
+   "use_when": "",
+   "aliases": [
+    "استتیک",
+    "esthetic",
+    "aesthetic",
+    "زیبایی دندان",
+    "dental esthetics",
+    "زیبایی دندانی",
+    "استتیک دندان"
+   ],
+   "variants": [
+    "#زیبایی_دندان"
+   ],
+   "co_tags": [],
+   "count": 31,
+   "content_ids": [
+    "episodes/episode-13",
+    "episodes/episode-28",
+    "episodes/episode-32",
+    "episodes/episode-33",
+    "episodes/episode-37",
+    "episodes/episode-39",
+    "episodes/episode-46",
+    "episodes/episode-61",
+    "episodes/episode-68",
+    "episodes/episode-70",
+    "episodes/episode-107",
+    "episodes/episode-116",
+    "episodes/episode-118",
+    "episodes/episode-118-1",
+    "episodes/episode-119",
+    "episodes/episode-120-1",
+    "episodes/episode-122-3",
+    "episodes/episode-141",
+    "episodes/episode-147",
+    "episodes/episode-147-4",
+    "litecast/lite-CAST7",
+    "notecast/episode-13",
+    "notecast/episode-19",
+    "notecast/episode-28",
+    "notecast/episode-32",
+    "notecast/episode-33",
+    "insight/insight-46",
+    "notecast/episode-39",
+    "sharehub/share-24",
+    "sharehub/share-26",
+    "notecast/episode-46"
+   ]
+  },
+  {
    "key": "تصمیم_درمانی",
    "tag": "#تصمیم_درمانی",
    "domain": "clinical",
@@ -1679,60 +1735,6 @@
     "chairside/chairside-56",
     "chairside/chairside-59",
     "sharehub/share-63"
-   ]
-  },
-  {
-   "key": "زیبایی",
-   "tag": "#زیبایی",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "",
-   "use_when": "",
-   "aliases": [
-    "استتیک",
-    "esthetic",
-    "aesthetic",
-    "زیبایی دندان",
-    "dental esthetics",
-    "زیبایی دندانی",
-    "استتیک دندان"
-   ],
-   "variants": [
-    "#زیبایی_دندان"
-   ],
-   "co_tags": [],
-   "count": 30,
-   "content_ids": [
-    "episodes/episode-13",
-    "episodes/episode-28",
-    "episodes/episode-32",
-    "episodes/episode-33",
-    "episodes/episode-37",
-    "episodes/episode-39",
-    "episodes/episode-46",
-    "episodes/episode-61",
-    "episodes/episode-68",
-    "episodes/episode-70",
-    "episodes/episode-107",
-    "episodes/episode-116",
-    "episodes/episode-118",
-    "episodes/episode-118-1",
-    "episodes/episode-119",
-    "episodes/episode-120-1",
-    "episodes/episode-122-3",
-    "episodes/episode-141",
-    "episodes/episode-147",
-    "episodes/episode-147-4",
-    "litecast/lite-CAST7",
-    "notecast/episode-13",
-    "notecast/episode-19",
-    "notecast/episode-28",
-    "notecast/episode-32",
-    "notecast/episode-33",
-    "insight/insight-46",
-    "notecast/episode-39",
-    "sharehub/share-24",
-    "sharehub/share-26"
    ]
   },
   {
@@ -4789,6 +4791,43 @@
    ]
   },
   {
+   "key": "طراحی_لبخند",
+   "tag": "#طراحی_لبخند",
+   "domain": null,
+   "words": 2,
+   "definition": "آنالیز و طراحیِ نسبت‌های لبخند.",
+   "use_when": "مقاله قاعده‌ای برای طراحی لبخند بدهد.",
+   "aliases": [
+    "smile design",
+    "دیزاین لبخند",
+    "آنالیز لبخند",
+    "DSD",
+    "digital smile design",
+    "دی اس دی",
+    "اسمایل دیزاین",
+    "اصلاح طرح لبخند"
+   ],
+   "variants": [
+    "#آنالیز_لبخند",
+    "#SmileDesign",
+    "#Smile_Design"
+   ],
+   "co_tags": [],
+   "count": 10,
+   "content_ids": [
+    "episodes/episode-28",
+    "episodes/episode-38",
+    "episodes/episode-46",
+    "episodes/episode-118",
+    "episodes/episode-150-1",
+    "litecast/lite-CAST7",
+    "notecast/episode-28",
+    "insight/insight-72",
+    "insight/insight-108",
+    "notecast/episode-46"
+   ]
+  },
+  {
    "key": "کانتکت_باز",
    "tag": "#کانتکت_باز",
    "domain": "clinical",
@@ -5072,42 +5111,6 @@
     "chairside/chairside-36",
     "sharehub/share-46",
     "insight/insight-116"
-   ]
-  },
-  {
-   "key": "طراحی_لبخند",
-   "tag": "#طراحی_لبخند",
-   "domain": null,
-   "words": 2,
-   "definition": "آنالیز و طراحیِ نسبت‌های لبخند.",
-   "use_when": "مقاله قاعده‌ای برای طراحی لبخند بدهد.",
-   "aliases": [
-    "smile design",
-    "دیزاین لبخند",
-    "آنالیز لبخند",
-    "DSD",
-    "digital smile design",
-    "دی اس دی",
-    "اسمایل دیزاین",
-    "اصلاح طرح لبخند"
-   ],
-   "variants": [
-    "#آنالیز_لبخند",
-    "#SmileDesign",
-    "#Smile_Design"
-   ],
-   "co_tags": [],
-   "count": 9,
-   "content_ids": [
-    "episodes/episode-28",
-    "episodes/episode-38",
-    "episodes/episode-46",
-    "episodes/episode-118",
-    "episodes/episode-150-1",
-    "litecast/lite-CAST7",
-    "notecast/episode-28",
-    "insight/insight-72",
-    "insight/insight-108"
    ]
   },
   {
@@ -12144,6 +12147,30 @@
    ]
   },
   {
+   "key": "میدلاین",
+   "tag": "#میدلاین",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "خطِ وسط و هماهنگیِ پروتزی با آن.",
+   "use_when": "مقاله میدلاین را معیارِ تصمیم بداند.",
+   "aliases": [
+    "midline",
+    "خط وسط",
+    "میدلاین پروتزی",
+    "خط میانی",
+    "انحراف میدلاین",
+    "midline deviation"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "sharehub/share-5",
+    "insight/insight-38",
+    "notecast/episode-46"
+   ]
+  },
+  {
    "key": "مینای_دندان",
    "tag": "#مینای_دندان",
    "domain": null,
@@ -14815,6 +14842,27 @@
    ]
   },
   {
+   "key": "فیشیال_فلو",
+   "tag": "#فیشیال_فلو",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "Facial Flow — هم‌راستا کردنِ طرحِ لبخند با خطوط و جریانِ صورت برای هماهنگیِ چهره و دندان.",
+   "use_when": "مقاله اصلِ Facial Flow را در طراحی لبخند به‌کار گیرد.",
+   "aliases": [
+    "facial flow",
+    "فیشیال فلو",
+    "هماهنگی صورت و لبخند",
+    "فلوی صورت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "episodes/episode-46",
+    "notecast/episode-46"
+   ]
+  },
+  {
    "key": "قالب_پیک_آپ",
    "tag": "#قالب_پیک_آپ",
    "domain": "clinical",
@@ -15107,29 +15155,6 @@
    "count": 2,
    "content_ids": [
     "insight/insight-19",
-    "insight/insight-38"
-   ]
-  },
-  {
-   "key": "میدلاین",
-   "tag": "#میدلاین",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "خطِ وسط و هماهنگیِ پروتزی با آن.",
-   "use_when": "مقاله میدلاین را معیارِ تصمیم بداند.",
-   "aliases": [
-    "midline",
-    "خط وسط",
-    "میدلاین پروتزی",
-    "خط میانی",
-    "انحراف میدلاین",
-    "midline deviation"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "sharehub/share-5",
     "insight/insight-38"
    ]
   },
@@ -21512,26 +21537,6 @@
    "count": 1,
    "content_ids": [
     "episodes/episode-111-1"
-   ]
-  },
-  {
-   "key": "فیشیال_فلو",
-   "tag": "#فیشیال_فلو",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "Facial Flow — هم‌راستا کردنِ طرحِ لبخند با خطوط و جریانِ صورت برای هماهنگیِ چهره و دندان.",
-   "use_when": "مقاله اصلِ Facial Flow را در طراحی لبخند به‌کار گیرد.",
-   "aliases": [
-    "facial flow",
-    "فیشیال فلو",
-    "هماهنگی صورت و لبخند",
-    "فلوی صورت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "episodes/episode-46"
    ]
   },
   {
