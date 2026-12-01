@@ -124,12 +124,12 @@
    },
    {
     "id": "u26",
-    "claim_quote": "در مطالعه‌ی سال ۲۰۲۶، این ترکیب هم از نظر جلوگیری از افتادن ترمیم و هم از نظر حفظ تطابق لبه‌ای نتایج خوبی داشت [1].",
-    "verdict": "ALTERED",
-    "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+    "claim_quote": "در مطالعه‌ی سال ۲۰۲۶، این ترکیب همراه با نانوکامپوزیت، هم از نظر جلوگیری از افتادن ترمیم و هم از نظر حفظ تطابق لبه‌ای نتایج خوبی داشت [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
     "source_quote": "Strategies incorporating selective enamel etching or etch-and-rinse approaches\ncombined with universal adhesives and nanocomposites demonstrated the most consistent\nclinical advantages.",
     "source_ref": null,
-    "note": "'این ترکیب' reads through to u25: selective enamel etch plus universal adhesive, with no restorative material named. The source attaches the favourable results for both outcomes to these combinations with nanocomposites only. Selective-etch with universal adhesive and other materials (for example SelE|1U|CR_FLW, SelEse|1U|ORM) is not reported as significant. The claim drops that condition."
+    "note": "«این ترکیب» points to a previous unit not supplied in this call; it is read as the source's selective-etch / etch-and-rinse + universal adhesive strategy. One predicate with two outcomes is one claim (F3). The source states both outcomes without a hedge in the abstract, so the hedged Conclusions sentence («tended to demonstrate favorable performance») does not make this HEDGE_REMOVED (F2-ii). Marginal-adaptation significance was shown for the selective-etch arms only, not for the etch-and-rinse arms."
    },
    {
     "id": "u27",
@@ -142,12 +142,12 @@
    },
    {
     "id": "u28",
-    "claim_quote": "یک نکته‌ی دیگر را هم نباید فراموش کنیم: با وجود تفاوت‌هایی که بین روش‌های باندینگ دیده شده، میزان شکست کلی این ترمیم‌ها پایین است.",
-    "verdict": "ALTERED",
-    "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+    "claim_quote": "یک نکته‌ی دیگر را هم نباید فراموش کنیم: با وجود تفاوت‌هایی که بین روش‌های باندینگ دیده شده، میزان شکست کلی این ترمیم‌ها در بسیاری از مطالعات پایین است.",
+    "verdict": "MATCHES",
+    "change_kind": null,
     "source_quote": "In many cases, the baseline failure rates reported in NCCL trials\nare relatively low, meaning that even moderate relative risk reductions may translate into\nmodest absolute differences in clinical practice.",
     "source_ref": null,
-    "note": "Source qualifies the low baseline failure rate with 'in many cases'; the unit drops that scope limit.; judge over sweeper MATCHES: The source limits this finding to 'in many cases' and calls the rates 'relatively' low. The unit states as a general fact that the overall failure rate of these restorations is low, which widens a finding reported for many trials into one about all of them. This is an unhedged generalization (F2-ii item 1), not MATCHES. Close only in that no absolute word from the closed list appears."
+    "note": "«نباید فراموش کنیم» is not an opinion marker. «در بسیاری از مطالعات» repeats the source's own statement about NCCL trials, so it is compared normally and is not a cross-source relation."
    },
    {
     "id": "u29",
@@ -169,8 +169,8 @@
    }
   ],
   "counts": {
-   "matches": 15,
-   "altered": 2,
+   "matches": 17,
+   "altered": 0,
    "reversed": 0,
    "not_in_source": 1,
    "not_assessable": 0,
@@ -178,12 +178,12 @@
    "not_a_claim": 0
   },
   "assessable": 17,
-  "fidelity_score": 94,
+  "fidelity_score": 100,
   "level": "HIGH",
   "provisional": false,
   "source_conclusion": "These conclusions should therefore be interpreted in light of the remaining uncertainty related to heterogeneity and imprecision within the available clinical evidence.",
-  "fact_fa": "از ۱۷ ادعایی که منبع به آن پرداخته‌اند، ۱۵ مورد مطابق است، ۲ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
-  "interpretation_fa": "موارد تغییریافته یا برعکس: «در مطالعه‌ی سال ۲۰۲۶، این ترکیب هم از نظر جلوگیری …» (دامنه گسترده‌تر از منبع)؛ «یک نکته‌ی دیگر را هم نباید فراموش کنیم: با وجود تف…» (دامنه گسترده‌تر از منبع)."
+  "fact_fa": "از ۱۷ ادعایی که منبع به آن پرداخته‌اند، ۱۷ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
  },
  {
   "des_version": "3.7",
@@ -229,29 +229,29 @@
    },
    {
     "id": "u32",
-    "claim_quote": "در ترمیم ضایعات سرویکال، اگر مینای قابل‌قبولی در اختیار داریم، اچ انتخابی مینا می‌تواند مزیت اسید فسفریک برای گیر ترمیم و حفظ مارجین را فراهم کند، بدون اینکه عاج را اچ کنیم؛ کاری که در روش etch-and-rinse با حساسیت بیشتر بعد از درمان همراه بوده است.",
-    "verdict": "REVERSED",
+    "claim_quote": "در ترمیم ضایعات سرویکال، اگر مینای قابل‌قبولی در اختیار داریم، اچ انتخابی مینا می‌تواند مزیت اسید فسفریک برای گیر ترمیم را فراهم کند، بدون اینکه عاج را اچ کنیم؛ کاری که در روش etch-and-rinse با حساسیت بیشتر بعد از درمان همراه بوده است.",
+    "verdict": "MATCHES",
     "change_kind": null,
-    "source_quote": "No significant differences were observed for marginal discoloration and adaptation (p > 0.05).",
+    "source_quote": "SIGNIFICANCE: Using universal adhesives in EAR or SEE mode provides more predictable retention, while SE strategy reduces the risk of POS occurrence.",
     "source_ref": null,
-    "note": "F3: the margin-preservation advantage is negated by the abstract (no difference between modes); the retention half and the higher POS with etch-and-rinse are MATCHES; the acceptable-enamel condition is NOT_ASSESSABLE"
+    "note": "Two halves, both addressed. The retention half (selective enamel etch gives the retention advantage of phosphoric acid) matches the quoted sentence. Here «می‌تواند» reads as capability, not a hedge. The condition «اگر مینای قابل‌قبولی» narrows the finding and does not change it. The POS half (etch-and-rinse associated with more postoperative sensitivity) matches «The probability of POS occurrence was less in SE than in EAR groups». The abstract's finding sentences name no lesion type, so «ضایعات سرویکال» against the review's NCCL population is noted, not scored."
    }
   ],
   "counts": {
-   "matches": 4,
+   "matches": 5,
    "altered": 0,
-   "reversed": 1,
+   "reversed": 0,
    "not_in_source": 0,
    "not_assessable": 0,
    "author_view": 0,
    "not_a_claim": 0
   },
   "assessable": 5,
-  "fidelity_score": 80,
-  "level": "MEDIUM",
+  "fidelity_score": 100,
+  "level": "HIGH",
   "provisional": true,
   "source_conclusion": "SIGNIFICANCE: Using universal adhesives in EAR or SEE mode provides more predictable retention, while SE strategy reduces the risk of POS occurrence.",
-  "fact_fa": "از ۵ ادعایی که منبع به آن پرداخته‌اند، ۴ مورد مطابق است، ۰ مورد تغییر یافته و ۱ مورد برعکس؛ سطح انطباق متوسط.",
-  "interpretation_fa": "موارد تغییریافته یا برعکس: «در ترمیم ضایعات سرویکال، اگر مینای قابل‌قبولی در ا…» (برعکس)."
+  "fact_fa": "از ۵ ادعایی که منبع به آن پرداخته‌اند، ۵ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
  }
 ]
