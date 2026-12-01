@@ -538,7 +538,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 60,
+   "count": 61,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -599,7 +599,8 @@
     "chairside/chairside-61",
     "chairside/chairside-62",
     "chairside/chairside-63",
-    "chairside/chairside-64"
+    "chairside/chairside-64",
+    "chairside/chairside-65"
    ]
   },
   {
@@ -4120,6 +4121,49 @@
    ]
   },
   {
+   "key": "جایگزینی_دندان",
+   "tag": "#جایگزینی_دندان",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "تصمیم به جایگزین کردن دندانِ از دست رفته — و اینکه گاهی جوابش «نه» است.",
+   "use_when": "مقاله ضرورت یا عدم ضرورتِ جایگزینی را بررسی کند.",
+   "aliases": [
+    "tooth replacement",
+    "جایگزین کردن دندان",
+    "ریپلیس دندان",
+    "از دست رفتن دندان",
+    "بی دندانی موضعی",
+    "فضای بی دندان",
+    "edentulous space",
+    "فقدان دندان مجاور",
+    "فضای بی دندانی",
+    "جای خالی دندان",
+    "tooth loss",
+    "missing tooth",
+    "دندان از دست رفته"
+   ],
+   "variants": [
+    "#فقدان_دندان",
+    "#فضای_بی_دندان"
+   ],
+   "co_tags": [],
+   "count": 12,
+   "content_ids": [
+    "episodes/episode-119-1",
+    "episodes/episode-126-1",
+    "dentai/dentai-7",
+    "litecast/lite-CAST12",
+    "sharehub/share-3",
+    "chairside/chairside-3",
+    "episodes/episode-160",
+    "sharehub/share-39",
+    "sharehub/share-40",
+    "sharehub/share-48",
+    "chairside/chairside-56",
+    "chairside/chairside-65"
+   ]
+  },
+  {
    "key": "سایلان",
    "tag": "#سایلان",
    "domain": null,
@@ -4361,48 +4405,6 @@
     "taraz/taraz1-9",
     "taraz/taraz1-10",
     "sharehub/share-35"
-   ]
-  },
-  {
-   "key": "جایگزینی_دندان",
-   "tag": "#جایگزینی_دندان",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "تصمیم به جایگزین کردن دندانِ از دست رفته — و اینکه گاهی جوابش «نه» است.",
-   "use_when": "مقاله ضرورت یا عدم ضرورتِ جایگزینی را بررسی کند.",
-   "aliases": [
-    "tooth replacement",
-    "جایگزین کردن دندان",
-    "ریپلیس دندان",
-    "از دست رفتن دندان",
-    "بی دندانی موضعی",
-    "فضای بی دندان",
-    "edentulous space",
-    "فقدان دندان مجاور",
-    "فضای بی دندانی",
-    "جای خالی دندان",
-    "tooth loss",
-    "missing tooth",
-    "دندان از دست رفته"
-   ],
-   "variants": [
-    "#فقدان_دندان",
-    "#فضای_بی_دندان"
-   ],
-   "co_tags": [],
-   "count": 11,
-   "content_ids": [
-    "episodes/episode-119-1",
-    "episodes/episode-126-1",
-    "dentai/dentai-7",
-    "litecast/lite-CAST12",
-    "sharehub/share-3",
-    "chairside/chairside-3",
-    "episodes/episode-160",
-    "sharehub/share-39",
-    "sharehub/share-40",
-    "sharehub/share-48",
-    "chairside/chairside-56"
    ]
   },
   {
@@ -5006,6 +5008,40 @@
    ]
   },
   {
+   "key": "ایمپلنت_قدامی",
+   "tag": "#ایمپلنت_قدامی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "ایمپلنت در ناحیه‌ی قدام، با بارِ زیباییِ بالا.",
+   "use_when": "مقاله تصمیمش مختصِ ناحیه‌ی قدام باشد.",
+   "aliases": [
+    "ایمپلنت ناحیه قدام",
+    "ایمپلنت جلو",
+    "ایمپلنت زون زیبایی",
+    "Anterior Implant",
+    "ایمپلنت قدام",
+    "ایمپلنت ناحیه زیبایی"
+   ],
+   "variants": [
+    "#Anterior_Implant"
+   ],
+   "co_tags": [
+    "#Anterior_Implant"
+   ],
+   "count": 9,
+   "content_ids": [
+    "episodes/episode-125-2",
+    "episodes/episode-150",
+    "insight/insight-10",
+    "sharehub/share-3",
+    "insight/insight-72",
+    "chairside/chairside-42",
+    "chairside/chairside-43",
+    "sharehub/share-48",
+    "chairside/chairside-65"
+   ]
+  },
+  {
    "key": "تحویل_روکش",
    "tag": "#تحویل_روکش",
    "domain": "clinical",
@@ -5500,39 +5536,6 @@
    ]
   },
   {
-   "key": "ایمپلنت_قدامی",
-   "tag": "#ایمپلنت_قدامی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "ایمپلنت در ناحیه‌ی قدام، با بارِ زیباییِ بالا.",
-   "use_when": "مقاله تصمیمش مختصِ ناحیه‌ی قدام باشد.",
-   "aliases": [
-    "ایمپلنت ناحیه قدام",
-    "ایمپلنت جلو",
-    "ایمپلنت زون زیبایی",
-    "Anterior Implant",
-    "ایمپلنت قدام",
-    "ایمپلنت ناحیه زیبایی"
-   ],
-   "variants": [
-    "#Anterior_Implant"
-   ],
-   "co_tags": [
-    "#Anterior_Implant"
-   ],
-   "count": 8,
-   "content_ids": [
-    "episodes/episode-125-2",
-    "episodes/episode-150",
-    "insight/insight-10",
-    "sharehub/share-3",
-    "insight/insight-72",
-    "chairside/chairside-42",
-    "chairside/chairside-43",
-    "sharehub/share-48"
-   ]
-  },
-  {
    "key": "براکسیسم",
    "tag": "#براکسیسم",
    "domain": "clinical",
@@ -5855,6 +5858,35 @@
     "insight/insight-47",
     "insight/insight-65",
     "insight/insight-87"
+   ]
+  },
+  {
+   "key": "ارجاع_تخصصی",
+   "tag": "#ارجاع_تخصصی",
+   "domain": null,
+   "words": 2,
+   "definition": "فرستادنِ کیس به تخصصِ دیگر به‌جای ادامه دادن.",
+   "use_when": "مقاله ارجاع را تصمیمِ درست بداند.",
+   "aliases": [
+    "ریفرال",
+    "referral",
+    "ارجاع بیمار",
+    "ارجاع به متخصص",
+    "ریفر کردن",
+    "ریفر بیمار",
+    "ارجاع کیس"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "chairside/chairside-22",
+    "sharehub/share-12",
+    "chairside/chairside-29",
+    "chairside/chairside-57",
+    "chairside/chairside-59",
+    "chairside/chairside-61",
+    "chairside/chairside-65"
    ]
   },
   {
@@ -6704,34 +6736,6 @@
    ]
   },
   {
-   "key": "ارجاع_تخصصی",
-   "tag": "#ارجاع_تخصصی",
-   "domain": null,
-   "words": 2,
-   "definition": "فرستادنِ کیس به تخصصِ دیگر به‌جای ادامه دادن.",
-   "use_when": "مقاله ارجاع را تصمیمِ درست بداند.",
-   "aliases": [
-    "ریفرال",
-    "referral",
-    "ارجاع بیمار",
-    "ارجاع به متخصص",
-    "ریفر کردن",
-    "ریفر بیمار",
-    "ارجاع کیس"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "chairside/chairside-22",
-    "sharehub/share-12",
-    "chairside/chairside-29",
-    "chairside/chairside-57",
-    "chairside/chairside-59",
-    "chairside/chairside-61"
-   ]
-  },
-  {
    "key": "اسکرو_سمنتد",
    "tag": "#اسکرو_سمنتد",
    "domain": "clinical",
@@ -7510,6 +7514,42 @@
    ]
   },
   {
+   "key": "rbfdp",
+   "tag": "#RBFDP",
+   "domain": null,
+   "words": 1,
+   "definition": "پروتز ثابتِ متکی بر باند رزینی (مریلند).",
+   "use_when": "مقاله RBFDP را ارزیابی یا طراحی کند.",
+   "aliases": [
+    "resin bonded",
+    "مریلند",
+    "maryland bridge",
+    "رزین باندد",
+    "رزین باند",
+    "RBFPD",
+    "resin-bonded bridge",
+    "resin bonded fixed partial denture",
+    "بریج باندشونده",
+    "بریج باند شونده",
+    "بریج رزین باند",
+    "بریج چسبنده",
+    "resin bonded fixed dental prosthesis",
+    "rbb",
+    "adhesive bridge",
+    "بریج ادهزیو"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "dentai/dentai-7",
+    "sharehub/share-39",
+    "sharehub/share-40",
+    "sharehub/share-48",
+    "chairside/chairside-65"
+   ]
+  },
+  {
    "key": "آماده_سازی_سرامیک",
    "tag": "#آماده_سازی_سرامیک",
    "domain": "clinical",
@@ -7798,6 +7838,29 @@
     "litecast/lite-CAST13",
     "litecast/lite-CAST15",
     "episodes/episode-157"
+   ]
+  },
+  {
+   "key": "بقای_رستوریشن",
+   "tag": "#بقای_رستوریشن",
+   "domain": null,
+   "words": 2,
+   "definition": "نرخِ ماندگاریِ ترمیم در طول زمان.",
+   "use_when": "مقاله بقا را کمّی گزارش کند.",
+   "aliases": [
+    "طول عمر ترمیم",
+    "restoration survival",
+    "ماندگاری رستوریشن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "notecast/episode-15",
+    "sharehub/share-22",
+    "dentcast-plus/video-15",
+    "sharehub/share-60",
+    "chairside/chairside-65"
    ]
   },
   {
@@ -8664,41 +8727,6 @@
    ]
   },
   {
-   "key": "rbfdp",
-   "tag": "#RBFDP",
-   "domain": null,
-   "words": 1,
-   "definition": "پروتز ثابتِ متکی بر باند رزینی (مریلند).",
-   "use_when": "مقاله RBFDP را ارزیابی یا طراحی کند.",
-   "aliases": [
-    "resin bonded",
-    "مریلند",
-    "maryland bridge",
-    "رزین باندد",
-    "رزین باند",
-    "RBFPD",
-    "resin-bonded bridge",
-    "resin bonded fixed partial denture",
-    "بریج باندشونده",
-    "بریج باند شونده",
-    "بریج رزین باند",
-    "بریج چسبنده",
-    "resin bonded fixed dental prosthesis",
-    "rbb",
-    "adhesive bridge",
-    "بریج ادهزیو"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "dentai/dentai-7",
-    "sharehub/share-39",
-    "sharehub/share-40",
-    "sharehub/share-48"
-   ]
-  },
-  {
    "key": "snap_on_smile",
    "tag": "#Snap_On_Smile",
    "domain": null,
@@ -9010,28 +9038,6 @@
     "notecast/episode-26",
     "sharehub/share-44",
     "notecast/episode-45"
-   ]
-  },
-  {
-   "key": "بقای_رستوریشن",
-   "tag": "#بقای_رستوریشن",
-   "domain": null,
-   "words": 2,
-   "definition": "نرخِ ماندگاریِ ترمیم در طول زمان.",
-   "use_when": "مقاله بقا را کمّی گزارش کند.",
-   "aliases": [
-    "طول عمر ترمیم",
-    "restoration survival",
-    "ماندگاری رستوریشن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "notecast/episode-15",
-    "sharehub/share-22",
-    "dentcast-plus/video-15",
-    "sharehub/share-60"
    ]
   },
   {
