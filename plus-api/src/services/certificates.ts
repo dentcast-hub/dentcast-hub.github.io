@@ -319,3 +319,48 @@ export async function certificateRoster(limit = 100): Promise<Array<Certificate 
   );
   return r.rows;
 }
+
+/** One person in the certificate draw: everybody counts once, however many they hold. */
+export interface CertificateDrawRow {
+  user_id: string;
+  display_name: string | null;
+  phone: string | null;
+  holder_name: string | null;
+  certificates: number;
+  pathway_titles: string[];
+  last_issued_at: string;
+}
+
+/**
+ * The pool of the founder's certificate draw (admin «قرعه‌کشی بین
+ * گواهی‌گرفته‌ها»): every reader holding at least one LIVE certificate, one
+ * row per reader so a second certificate is not a second ticket. A revoked
+ * certificate does not count. Read-only; the draw itself happens in the
+ * panel, exactly as the presence draw does.
+ */
+export async function certificateDrawPool(client: Queryable = pool): Promise<CertificateDrawRow[]> {
+  const r = await query<{
+    user_id: string; display_name: string | null; phone: string | null; holder_name: string | null;
+    certificates: number; pathway_ids: string[]; last_issued_at: Date;
+  }>(
+    `select c.user_id, p.display_name, nullif(p.phone, '') as phone,
+            (array_agg(c.holder_name order by c.issued_at desc))[1] as holder_name,
+            count(*)::int as certificates,
+            array_agg(c.pathway_id order by c.issued_at) as pathway_ids,
+            max(c.issued_at) as last_issued_at
+       from certificates c join profiles p on p.id = c.user_id
+      where c.revoked_at is null
+      group by c.user_id, p.display_name, p.phone
+      order by max(c.issued_at) desc`,
+    [], client,
+  );
+  return r.rows.map((x) => ({
+    user_id: x.user_id,
+    display_name: x.display_name,
+    phone: x.phone,
+    holder_name: x.holder_name,
+    certificates: x.certificates,
+    pathway_titles: x.pathway_ids.map((id) => getPathwayById(id)?.title_fa ?? id),
+    last_issued_at: new Date(x.last_issued_at).toISOString(),
+  }));
+}
