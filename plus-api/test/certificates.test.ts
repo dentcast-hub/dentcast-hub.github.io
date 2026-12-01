@@ -3,7 +3,7 @@ import type { FastifyInstance } from 'fastify';
 import { makeApp, resetDb, loginAs } from './helpers.js';
 import { pool } from '../src/db.js';
 import { config } from '../src/config.js';
-import { getPathways, applyRemotePathways, resetRemotePathways } from '../src/pathways.js';
+import { getPathways, applyRemotePathways, resetRemotePathways, isCertifiable } from '../src/pathways.js';
 import {
   issueCertificate, revokeCertificate, verifyCertificate, listCertificates,
 } from '../src/services/certificates.js';
@@ -312,5 +312,41 @@ describe('the admin panel routes', () => {
 
   it('is behind admin auth', async () => {
     expect((await app.inject({ method: 'GET', url: '/admin/certificates' })).statusCode).toBe(401);
+  });
+});
+
+// «قرعه‌کشی بین گواهی‌گرفته‌ها» on /admin: the pool is everybody with a LIVE
+// certificate, once each — a second certificate is not a second ticket, and a
+// revoked one is no ticket at all.
+describe('GET /admin/certificates/draw-pool', () => {
+  const OTHER_PATHWAY = getPathways().find((p) => p.id !== PATHWAY_ID && p.kind !== 'bundle' && isCertifiable(p))!.id;
+
+  it('lists each holder once, skips revoked-only holders, and needs the admin', async () => {
+    const a = await userId();
+    await issueCertificate(a, PATHWAY_ID, { holderName: 'مهسا رضایی', notify: false });
+    await issueCertificate(a, OTHER_PATHWAY, { holderName: 'مهسا رضایی', notify: false });
+    await loginAs(app, '09121200092');
+    const b = await userId('09121200092');
+    const gone = await issueCertificate(b, PATHWAY_ID, { holderName: 'سارا کریمی', notify: false });
+    await revokeCertificate(gone.certificate.id);
+    await loginAs(app, '09121200093');
+    const c = await userId('09121200093');
+    await issueCertificate(c, PATHWAY_ID, { holderName: 'نگار حسینی', notify: false });
+
+    expect((await app.inject({ method: 'GET', url: '/admin/certificates/draw-pool' })).statusCode).toBe(401);
+    const r = await adminGet('/admin/certificates/draw-pool');
+    expect(r.statusCode).toBe(200);
+    const j = r.json() as { total: number; rows: Array<{ user_id: string; phone: string; certificates: number; pathway_titles: string[] }> };
+    expect(j.total).toBe(2);
+    expect(j.rows.map((x) => x.user_id).sort()).toEqual([a, c].sort());
+    const mine = j.rows.find((x) => x.user_id === a)!;
+    expect(mine.certificates).toBe(2);
+    expect(mine.phone).toBe(phone);
+    expect(mine.pathway_titles).toContain(PATHWAY_TITLE);
+  });
+
+  it('is on the panel', async () => {
+    const page = await adminGet('/admin');
+    expect(page.body).toContain("fetch('/admin/certificates/draw-pool'");
   });
 });

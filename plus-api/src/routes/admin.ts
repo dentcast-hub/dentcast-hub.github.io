@@ -69,6 +69,7 @@ import {
 } from '../services/pathway-standings.js';
 import {
   issueCertificate, revokeCertificate, listCertificates, certificateRoster, getCertificate,
+  certificateDrawPool,
 } from '../services/certificates.js';
 import {
   assignExam, deleteAssignment, listAssignments, assignmentRoster, getAssignment, notifyAssigned,
@@ -207,6 +208,9 @@ function renderHtml(
   form.bc button{background:#0b5fff;color:#fff;border:0;border-radius:999px;padding:10px 22px;
     font:inherit;font-weight:800;cursor:pointer;align-self:flex-start}
   form.bc button:disabled{opacity:.55;cursor:default}
+  .pzMsg,.cdMsg{background:#fff;color:#0b5fff;border:1px solid #0b5fff;border-radius:999px;padding:2px 12px;
+    margin-inline-start:6px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;vertical-align:middle}
+  .pzMsg:hover,.cdMsg:hover{background:rgba(11,95,255,.08)}
   #bcOut,#bgOut,#tkOut{font-size:.85rem;color:#62779a;min-height:1.6em}
   .tabs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
   .tabs button{background:#f4f6fb;color:#4a5f85;border:1px solid rgba(2,35,96,.10);border-radius:999px;
@@ -2069,6 +2073,149 @@ ${renderQuickPublish()}
         .then(function () { ceOut.textContent = 'باطل شد.'; loadCerts(); })
         .catch(function () { b.disabled = false; ceOut.textContent = 'باطل نشد.'; });
     });
+  })();
+  </script>
+
+  <h3 style="margin-top:26px">قرعه‌کشی بین گواهی‌گرفته‌ها</h3>
+  <div class="muted">همهٔ کسانی که دست‌کم یک گواهیِ زنده دارند، هر نفر یک بار (دو گواهی یعنی دو شانس نیست؛ گواهیِ باطل‌شده حساب نمی‌شود). تیکِ هر ردیف را بردار تا از قرعه بیرون بماند (حسابِ خودت، حسابِ آزمایشی، کسی که قبلاً برده). انتخاب با مولّدِ تصادفیِ امنِ مرورگر انجام می‌شود و همه شانسِ برابر دارند؛ نتیجه جایی ذخیره نمی‌شود، پس همان لحظه یادداشتش کن.</div>
+  <form class="bc" id="cdForm" onsubmit="return false">
+    <div class="row">
+      <button id="cdGo" type="button">نمایش فهرست</button>
+    </div>
+  </form>
+  <div id="cdInfo" class="muted" style="margin-top:8px"></div>
+  <div id="cdOut" style="margin-top:8px"></div>
+  <div id="cdDraw" hidden style="margin-top:14px">
+    <form class="bc" onsubmit="return false">
+      <div class="row">
+        <div><label for="cdK">تعداد برنده</label><input id="cdK" type="text" inputmode="numeric" value="1" style="width:110px"></div>
+        <button id="cdDrawGo" type="button">قرعه‌کشی</button>
+        <span id="cdPool" class="muted"></span>
+      </div>
+    </form>
+    <div id="cdSpin" style="margin-top:10px;min-height:2.2em;font-size:1.25rem;font-weight:700"></div>
+    <ol id="cdWin" style="margin:6px 0 0;padding-inline-start:22px;line-height:2"></ol>
+  </div>
+  <script>
+  (function () {
+    var out = document.getElementById('cdOut');
+    if (!out) return;
+    var go = document.getElementById('cdGo');
+    var info = document.getElementById('cdInfo');
+    var drawBox = document.getElementById('cdDraw');
+    var drawGo = document.getElementById('cdDrawGo');
+    var poolInfo = document.getElementById('cdPool');
+    var spin = document.getElementById('cdSpin');
+    var winList = document.getElementById('cdWin');
+    var busy = false, drawing = false, last = null;
+    function esc(t) {
+      return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+      });
+    }
+    function fa(n) { return String(n).replace(/[0-9]/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'.charAt(+d); }); }
+    function num(id) {
+      return document.getElementById(id).value.trim()
+        .replace(/[۰-۹]/g, function (d) { return String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)); })
+        .replace(/[٠-٩]/g, function (d) { return String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)); });
+    }
+    function when(iso) {
+      try { return new Intl.DateTimeFormat('fa-IR', { dateStyle: 'medium' }).format(new Date(iso)); }
+      catch (e) { return ''; }
+    }
+    function render(j) {
+      last = j; spin.textContent = ''; winList.innerHTML = '';
+      drawBox.hidden = !j.rows.length;
+      if (!j.rows.length) { out.textContent = 'هنوز کسی گواهیِ زنده ندارد.'; return; }
+      var rows = j.rows.map(function (r, i) {
+        return '<tr><td><input type="checkbox" class="cdIn" checked aria-label="در قرعه"></td><td>' + fa(i + 1) + '</td>'
+          + '<td>' + esc(r.display_name || '—') + '<div class="muted">' + esc(r.phone || '') + '</div></td>'
+          + '<td>' + esc(r.holder_name || '—') + '</td>'
+          + '<td>' + r.pathway_titles.map(esc).join('<br>') + '</td>'
+          + '<td>' + when(r.last_issued_at) + '</td></tr>';
+      }).join('');
+      out.innerHTML = '<div class="tblwrap"><table><thead><tr>'
+        + '<th>در قرعه</th><th>#</th><th>کاربر</th><th>نامِ روی گواهی</th><th>گواهی‌ها</th><th>آخرین گواهی</th>'
+        + '</tr></thead><tbody>' + rows + '</tbody></table></div>';
+      poolSize();
+    }
+    function trs() { return Array.prototype.slice.call(out.querySelectorAll('tbody tr')); }
+    function pool() {
+      var p = [];
+      trs().forEach(function (tr, i) { var c = tr.querySelector('.cdIn'); if (c && c.checked) p.push(i); });
+      return p;
+    }
+    function poolSize() { poolInfo.textContent = fa(pool().length) + ' نفر در قرعه'; }
+    out.addEventListener('change', function (e) {
+      if (e.target && e.target.className === 'cdIn' && !drawing) poolSize();
+    });
+    // Uniform in [0, n) by rejection sampling (a bare modulo favours low indices).
+    function rnd(n) {
+      var a = new Uint32Array(1), lim = Math.floor(4294967296 / n) * n;
+      do { window.crypto.getRandomValues(a); } while (a[0] >= lim);
+      return a[0] % n;
+    }
+    function who(r) { return (r.display_name || '—') + (r.phone ? ' · ' + r.phone : ''); }
+    function draw() {
+      if (drawing || busy || !last) return;
+      var p = pool(), kRaw = num('cdK'), k = /^[0-9]{1,4}$/.test(kRaw) ? Number(kRaw) : 0;
+      winList.innerHTML = '';
+      trs().forEach(function (tr) { tr.style.background = ''; });
+      if (k < 1) { spin.textContent = 'تعداد برنده باید یک عدد باشد.'; return; }
+      if (k > p.length) { spin.textContent = 'فقط ' + fa(p.length) + ' نفر در قرعه‌اند؛ ' + fa(k) + ' برنده نمی‌شود.'; return; }
+      // Winners are settled here by one Fisher-Yates pass; the spin only reveals them.
+      var i, j, t;
+      for (i = p.length - 1; i > 0; i--) { j = rnd(i + 1); t = p[i]; p[i] = p[j]; p[j] = t; }
+      var winners = p.slice(0, k), rowsEl = trs();
+      drawing = true; drawGo.disabled = true; go.disabled = true;
+      function reveal(n) {
+        var ticks = n === 0 ? 20 : 12, c = 0;
+        function tick() {
+          if (c >= ticks) {
+            var w = last.rows[winners[n]], li = document.createElement('li');
+            li.textContent = who(w) + (w.holder_name ? ' — ' + w.holder_name + ' ' : ' ');
+            var pm = document.createElement('button');
+            pm.type = 'button'; pm.textContent = 'پیام بده'; pm.className = 'cdMsg';
+            pm.setAttribute('data-user', w.phone || w.user_id);
+            li.appendChild(pm);
+            winList.appendChild(li);
+            rowsEl[winners[n]].style.background = 'rgba(11,95,255,.12)';
+            if (n + 1 < k) { reveal(n + 1); return; }
+            spin.textContent = k === 1 ? 'برنده مشخص شد.' : fa(k) + ' برنده مشخص شدند.';
+            drawing = false; drawGo.disabled = false; go.disabled = false;
+            return;
+          }
+          spin.textContent = who(last.rows[p[rnd(p.length)]]);
+          c += 1;
+          setTimeout(tick, 50 + Math.round(0.6 * c * c));
+        }
+        tick();
+      }
+      reveal(0);
+    }
+    drawGo.addEventListener('click', draw);
+    winList.addEventListener('click', function (e) {
+      var b = e.target, f = document.getElementById('pmUser');
+      if (!b || b.className !== 'cdMsg' || !f) return;
+      f.value = b.getAttribute('data-user');
+      location.hash = 'notice-user';
+      setTimeout(function () { var t = document.getElementById('pmTitle'); if (t) t.focus(); }, 50);
+    });
+    function load() {
+      if (busy || drawing) return;
+      busy = true; go.disabled = true; info.textContent = '';
+      out.textContent = 'در حال خواندن...';
+      fetch('/admin/certificates/draw-pool', { credentials: 'include', cache: 'no-store' })
+        .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+        .then(function (res) {
+          busy = false; go.disabled = false;
+          if (!res.ok) { out.textContent = 'نشد: ' + (res.j.message || res.j.error || 'خطا'); return; }
+          render(res.j);
+          info.textContent = fa(res.j.total) + ' نفر گواهیِ زنده دارند.';
+        })
+        .catch(function () { busy = false; go.disabled = false; out.textContent = 'خوانده نشد.'; });
+    }
+    go.addEventListener('click', load);
   })();
   </script>
 
@@ -4069,7 +4216,8 @@ ${renderQuickPublish()}
       { id: 'learn', name: 'مسیر، آزمون، گواهی', icon: '🎓', tint: 't-learn', items: [
         ['paths', 'چه کسی نزدیک پایان است', 'مسیرها', 'pwWaiting', 0, 'مسیر پایان نزدیک'],
         ['exams', 'فرم و سؤال‌های آزمون', '#exams', '', 0, 'سوال بانک notebooklm اعلام آمادگی واگذاری'],
-        ['cert', 'صدور و ابطال گواهی', '=گواهی', '', 0, 'گواهی صادر باطل DC']
+        ['cert', 'صدور و ابطال گواهی', '=گواهی', '', 0, 'گواهی صادر باطل DC'],
+        ['cert-draw', 'قرعه‌کشی بین گواهی‌گرفته‌ها', 'قرعه‌کشی بین گواهی', '', 0, 'قرعه گواهی برنده هدیه جایزه']
       ] },
       { id: 'content', name: 'محتوا و چالش', icon: '🗂', tint: 't-content', items: [
         ['live', 'نسخهٔ زندهٔ فایل‌ها', 'محتوا', 'cnWaiting', 1, 'pathways content-index refresh محتوا'],
@@ -6731,6 +6879,13 @@ export async function adminRoutes(app: FastifyInstance): Promise<void> {
       return reply.send({ ok: true, user: who, certificates: await listCertificates(who.id) });
     }
     return reply.send({ ok: true, certificates: await certificateRoster() });
+  });
+
+  // GET /admin/certificates/draw-pool — everybody with a live certificate,
+  // once each, for the panel's certificate draw. Read-only.
+  app.get('/admin/certificates/draw-pool', async (_request, reply) => {
+    const rows = await certificateDrawPool();
+    return reply.send({ ok: true, total: rows.length, rows });
   });
 
   // POST /admin/certificates/issue — { user|phone, pathway_id,
