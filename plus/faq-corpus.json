@@ -47261,6 +47261,64 @@
           ]
         }
       ]
+    },
+    "chairside/chairside-65": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/chairside/chairside-65.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا گیر مریلند بریج به تراش دندان‌های پایه وابسته است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. مریلند بریج فقط با باند سر جایش می‌ماند و به همین دلیل به نیروهای نامناسب حساس است."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا مریلند بریجی که سال‌ها بدون افتادن در دهان مانده، درباره‌ی نیروهای همان ناحیه اطلاعاتی می‌دهد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله. چون مریلند بریج فقط با باند می‌ماند و به نیروهای نامناسب حساس است، ماندن طولانی آن بدون افتادن مثل یک دماسنج نشان می‌دهد نیروها و فانکشن ناحیه در چه وضعیتی است و رستوریشن بعدی در چه شرایطی کار خواهد کرد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "در فضای بی‌دندان قدامی فک بالا با ریج دارای ضخامت مناسب، بازسازی ناحیه جدا از دندان‌های مجاور (مثلاً با ایمپلنت) چه مزیتی ممکن است داشته باشد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "احتمالاً هم از نظر زیبایی و هم از نظر رعایت بهداشت برای بیمار راحت‌تر خواهد بود. تصمیم نهایی بعد از ارزیابی امکان ایمپلنت توسط متخصص پریو گرفته می‌شود."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/chairside/chairside-65.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-65.html#flashcards-c1",
+              "name": "منبع گیر مریلند بریج",
+              "description": "گیر این بریج تنها از باند به دندان‌های پایه تأمین می‌شود، پس در برابر نیروهای نامناسب حساس است.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-65.html#flashcards-c2",
+              "name": "مریلند بریجِ ماندگار به‌عنوان شاخص نیرو",
+              "description": "رستوریشنی که فقط با باند نگه داشته می‌شود و سال‌ها جدا نشده، شاخصی از وضعیت نیرو و فانکشن ناحیه است و شرایط کار رستوریشن بعدی را نشان می‌دهد.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }
