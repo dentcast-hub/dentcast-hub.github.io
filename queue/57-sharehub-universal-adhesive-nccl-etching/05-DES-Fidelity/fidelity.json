@@ -1,0 +1,257 @@
+[
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "FULL_TEXT",
+  "claims": [
+   {
+    "id": "u2",
+    "claim_quote": "ترمیم ضایعات سرویکال غیرپوسیدگی (NCCL) معمولاً با دو مشکل روبه‌رو می‌شود: یا ترمیم از دندان جدا می‌شود، یا به‌مرور تطابق لبه‌ای آن از بین می‌رود [1].",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "Searched Introduction, Methods (Outcome), Discussion 4.1 and 4.4, and Clinical Implications. The source names marginal adaptation and retention loss as its primary outcomes, and says marginal breakdown and restoration loss 'may compromise long-term comfort'. It nowhere states that these two are the usual problems of NCCL restorations, so the frequency claim (معمولاً) is unaddressed."
+   },
+   {
+    "id": "u3",
+    "claim_quote": "این ناحیه از نظر باندینگ شرایط چندان ایده‌آلی ندارد.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Non-carious cervical lesions (NCCLs) present restorative challenges due to substrate scle-\nrosis and marginal stress concentration, making the adhesive strategy a key determinant of\nlong-term performance.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u4",
+    "claim_quote": "عاج سرویکال اغلب اسکلروتیک است، ممکن است مینای کمی در مارجین باقی مانده باشد و از طرف دیگر، ایزوله کردن ناحیه هم همیشه ساده نیست.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Non-carious cervical lesions (NCCLs) are highly prevalent defects whose restoration\nremains clinically challenging due to substrate sclerosis, limited enamel at the cervical\nmargin, and difficulties in isolation and stress distribution at the cemento-enamel junc-\ntion [1–4].",
+    "source_ref": null,
+    "note": "The source gives no frequency for sclerosis, so اغلب is silence and not an altered magnitude."
+   },
+   {
+    "id": "u5",
+    "claim_quote": "بنابراین انتخاب روش باندینگ می‌تواند روی ماندگاری ترمیم تأثیر بگذارد [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Non-carious cervical lesions (NCCLs) present restorative challenges due to substrate scle-\nrosis and marginal stress concentration, making the adhesive strategy a key determinant of\nlong-term performance.",
+    "source_ref": null,
+    "note": "This is an inference, judged on its conclusion. Here می‌تواند reads as capability ('can'), not as a hedge."
+   },
+   {
+    "id": "u8",
+    "claim_quote": "در یک مرور سیستماتیک و متاآنالیز شبکه‌ای در سال ۲۰۲۶، عملکرد روش‌های مختلف ادهزیو در ترمیم NCCL با هم مقایسه شده است [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "This systematic review and frequentist random-effects network\nmeta-analysis, conducted in accordance with PRISMA 2020 and the PRISMA-NMA exten-\nsion and prospectively registered in PROSPERO, compared restorative strategies defined\nby etching approach, adhesive category, and restorative material, with marginal adaptation\nand retention loss as the primary outcomes.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u9",
+    "claim_quote": "نتیجه نشان داد یونیورسال ادهزیو در ترکیب با نانوکامپوزیت، وقتی به روش etch-and-rinse یا selective enamel etch استفاده شد، از گلاس آینومر رزین‌مدیفاید عملکرد بهتری در جلوگیری از افتادن ترمیم داشت.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "For retention loss, selective-etch and etch-and-rinse protocols\ncombined with universal adhesives and nanocomposites showed lower failure rates, while\nsome self-etch or non-universal adhesive strategies performed less favorably.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u10",
+    "claim_quote": "اما همین ادهزیو در روش self-etch چنین برتری‌ای نشان نداد [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "All remaining treatment comparisons yielded RRs with 95% CIs overlapping unity,\nindicating no statistically significant differences with respect to the RMGI.",
+    "source_ref": null,
+    "note": "For retention loss, the source lists only the EARd, EARm, EAR and SelEse universal-adhesive and nanocomposite strategies as significantly better than RMGI. Self-etch universal-adhesive and nanocomposite strategies (SE|1U|CR_NANO, SE|2U|CR_NANO) are not in that list, so they fall among the remaining non-significant comparisons."
+   },
+   {
+    "id": "u11",
+    "claim_quote": "در مورد تطابق لبه‌ای، فقط ترکیب یونیورسال ادهزیو با نانوکامپوزیت، در صورتی که اچ انتخابی مینا انجام شده بود، به‌طور مشخص عملکرد بهتری از گلاس آینومر نشان داد [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "In the network meta-analysis for marginal adaptation, two adhesive–\nrestorative strategies, SelE|2U|CR_NANO and SelE|1U|CR_NANO, demonstrated a\nstatistically significant reduction in the risk of marginal adaptation failure compared with\nthe resin-modified glass ionomer (RMGI), as their relative risks (RRs) and corresponding\n95% confidence intervals (CIs) were entirely below unity.",
+    "source_ref": null,
+    "note": "The source states the exclusion itself. It names exactly two strategies as significantly better, says SE|1U|CMP was worse, and says all remaining comparisons were non-significant. فقط therefore restates the source rather than adding an absolute."
+   },
+   {
+    "id": "u12",
+    "claim_quote": "به عبارت دیگر، صرف استفاده از یونیورسال ادهزیو کافی نیست؛ نحوه‌ی استفاده از آن و حتی نوع کامپوزیتی که همراهش به کار می‌رود هم اهمیت دارد [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "From a clinical standpoint, the present findings support a strategy-oriented approach\nto the restoration of non-carious cervical lesions, emphasizing the combined selection of\netching protocol, adhesive system category, and restorative material rather than reliance on\nany single component in isolation.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u18",
+    "claim_quote": "در مطالعه‌ی ۲۰۲۶ هم اچ انتخابی مینا جزو روش‌های برتر از نظر گیر بود [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Strategies incorporating selective enamel etching or etch-and-rinse approaches\ncombined with universal adhesives and nanocomposites demonstrated the most consistent\nclinical advantages.",
+    "source_ref": null,
+    "note": "The source sentence ranks selective enamel etching among the strategies with the most consistent advantages. Applying it to retention narrows it to a subset of the outcomes the source studied."
+   },
+   {
+    "id": "u19",
+    "claim_quote": "یعنی مزیت اسید فسفریک برای گیر ترمیم با اچ کردن مینا هم به دست می‌آید و لزوماً به اچ کردن عاج وابسته نیست.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "For retention loss, selective-etch and etch-and-rinse protocols\ncombined with universal adhesives and nanocomposites showed lower failure rates, while\nsome self-etch or non-universal adhesive strategies performed less favorably.",
+    "source_ref": null,
+    "note": "The first half restates the source's retention finding for selective-etch alongside etch-and-rinse. The second half (that the benefit does not necessarily depend on dentin etching) is not stated by the source; it is a silent half and does not decide the verdict."
+   },
+   {
+    "id": "u22",
+    "claim_quote": "در این روش، اسید فسفریک را فقط روی مینای باقی‌مانده می‌زنیم و عاج را برای آماده‌سازی به خود ادهزیو می‌سپاریم.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The selective-etch approach, in which etching agent was applied only to the enamel\nmargins before using a self-etch adhesive on dentin.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u25",
+    "claim_quote": "اگر در حاشیه‌ی ضایعه مینای قابل‌قبولی داریم، اچ انتخابی مینا با اسید فسفریک و سپس استفاده از یونیورسال ادهزیو روی کل سطح، انتخاب قابل‌دفاعی است.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "In routine clinical practice, selective-etch (SelE or SelEse) and etch-and-rinse ap-\nproaches (EAR, including EARd and EARm) applied with universal adhesive systems (1U\nor 2U) appear particularly suitable when predictable enamel conditioning and durable re-\ntention are desired.",
+    "source_ref": null,
+    "note": "قابل‌دفاع is a weaker predicate than the source's hedged 'appear particularly suitable' and 'may be especially relevant in cases with clearly defined enamel margins'. The claim is not firmer than the source."
+   },
+   {
+    "id": "u26",
+    "claim_quote": "در مطالعه‌ی سال ۲۰۲۶، این ترکیب هم از نظر جلوگیری از افتادن ترمیم و هم از نظر حفظ تطابق لبه‌ای نتایج خوبی داشت [1].",
+    "verdict": "ALTERED",
+    "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+    "source_quote": "Strategies incorporating selective enamel etching or etch-and-rinse approaches\ncombined with universal adhesives and nanocomposites demonstrated the most consistent\nclinical advantages.",
+    "source_ref": null,
+    "note": "'این ترکیب' reads through to u25: selective enamel etch plus universal adhesive, with no restorative material named. The source attaches the favourable results for both outcomes to these combinations with nanocomposites only. Selective-etch with universal adhesive and other materials (for example SelE|1U|CR_FLW, SelEse|1U|ORM) is not reported as significant. The claim drops that condition."
+   },
+   {
+    "id": "u27",
+    "claim_quote": "البته اگر شرایط ایزولاسیون واقعاً مناسب نیست، گلاس آینومر رزین‌مدیفاید همچنان می‌تواند گزینه‌ی مناسبی باشد؛ هرچند داده‌های مربوط به آن در این مقایسه‌ها بر تعداد کمتری کارآزمایی تکیه دارند و باید با احتیاط تفسیر شوند [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Within the analyzed networks, RMGI may remain a reasonable option\nin specific clinical scenarios where moisture control is challenging or where fluoride release\nand chemical adhesion are prioritized; however, its comparative performance should be\ninterpreted cautiously due to the limited amount of within-network evidence informing\nthese estimates.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u28",
+    "claim_quote": "یک نکته‌ی دیگر را هم نباید فراموش کنیم: با وجود تفاوت‌هایی که بین روش‌های باندینگ دیده شده، میزان شکست کلی این ترمیم‌ها پایین است.",
+    "verdict": "ALTERED",
+    "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+    "source_quote": "In many cases, the baseline failure rates reported in NCCL trials\nare relatively low, meaning that even moderate relative risk reductions may translate into\nmodest absolute differences in clinical practice.",
+    "source_ref": null,
+    "note": "Source qualifies the low baseline failure rate with 'in many cases'; the unit drops that scope limit.; judge over sweeper MATCHES: The source limits this finding to 'in many cases' and calls the rates 'relatively' low. The unit states as a general fact that the overall failure rate of these restorations is low, which widens a finding reported for many trials into one about all of them. This is an unhedged generalization (F2-ii item 1), not MATCHES. Close only in that no absolute word from the closed list appears."
+   },
+   {
+    "id": "u29",
+    "claim_quote": "بنابراین نباید اختلاف آماری بین روش‌ها را به معنای تفاوت بسیار بزرگ در نتیجه‌ی بالینی در نظر بگیریم [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Although several strategies demonstrated relative risk reductions compared with\nthe reference treatment, the absolute clinical magnitude of these differences should be\ninterpreted cautiously.",
+    "source_ref": null,
+    "note": "This is an instruction. It matches the source's own advice at the same strength."
+   },
+   {
+    "id": "u31",
+    "claim_quote": "یونیورسال ادهزیو به این معنا نیست که دیگر نیازی به اسید فسفریک نداریم.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Strategies incorporating selective enamel etching or etch-and-rinse approaches\ncombined with universal adhesives and nanocomposites demonstrated the most consistent\nclinical advantages.",
+    "source_ref": null,
+    "note": "The Discussion states the same idea with a hedge ('the cumulative evidence suggests that targeted enamel conditioning may still provide measurable clinical advantages'). The plain statement in the abstract governs."
+   }
+  ],
+  "counts": {
+   "matches": 15,
+   "altered": 2,
+   "reversed": 0,
+   "not_in_source": 1,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 17,
+  "fidelity_score": 94,
+  "level": "HIGH",
+  "provisional": false,
+  "source_conclusion": "These conclusions should therefore be interpreted in light of the remaining uncertainty related to heterogeneity and imprecision within the available clinical evidence.",
+  "fact_fa": "از ۱۷ ادعایی که منبع به آن پرداخته‌اند، ۱۵ مورد مطابق است، ۲ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+  "interpretation_fa": "موارد تغییریافته یا برعکس: «در مطالعه‌ی سال ۲۰۲۶، این ترکیب هم از نظر جلوگیری …» (دامنه گسترده‌تر از منبع)؛ «یک نکته‌ی دیگر را هم نباید فراموش کنیم: با وجود تف…» (دامنه گسترده‌تر از منبع)."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u15",
+    "claim_quote": "در متاآنالیز دیگری که در سال ۲۰۲۱ منتشر شده، ترمیم‌های NCCL با روش‌های مختلف استفاده از یونیورسال ادهزیو مقایسه شده‌اند.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "OBJECTIVE: To answer the following PICOS question: \"Is the risk of retention loss, marginal discoloration, marginal adaptation and postoperative sensitivity (POS) equal for etch-and-rinse (EAR) compared to self-etch (SE) or selective-enamel etch (SEE) mode when restoring non carious cervical lesions (NCCLs) with universal adhesives?\".",
+    "source_ref": null,
+    "note": "publication year 2021 is not addressed by the abstract (silent half, noted not scored)"
+   },
+   {
+    "id": "u16",
+    "claim_quote": "نتایج نشان داد روش self-etch در مقایسه با etch-and-rinse با ریسک بیشتری برای افتادن ترمیم همراه است، اما احتمال حساسیت بعد از درمان در آن کمتر است [2] (ابسترکت).",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "SIGNIFICANCE: Using universal adhesives in EAR or SEE mode provides more predictable retention, while SE strategy reduces the risk of POS occurrence.",
+    "source_ref": null,
+    "note": "retention-loss half also stated in Results with the 12- and 18/24-month condition; the Significance sentence states both halves without it"
+   },
+   {
+    "id": "u17",
+    "claim_quote": "در همان مطالعه، اچ انتخابی مینا هم مثل etch-and-rinse گیر قابل‌پیش‌بینی‌تری از self-etch داشت [2] (ابسترکت).",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "SIGNIFICANCE: Using universal adhesives in EAR or SEE mode provides more predictable retention, while SE strategy reduces the risk of POS occurrence.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u20",
+    "claim_quote": "پس با یک بده‌بستان روبه‌رو هستیم: اسید فسفریک به گیر بهتر ترمیم کمک می‌کند، اما وقتی عاج هم اچ شود (روش etch-and-rinse)، احتمال حساسیت بعد از درمان بیشتر است [2] (ابسترکت).",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The probability of POS occurrence was less in SE than in EAR groups (RR = 2.12, 95% CI [1.23, 3.64], moderate certainty of evidence).",
+    "source_ref": null,
+    "note": "F3: the attribution of better retention to phosphoric acid is NOT_ASSESSABLE (the abstract names modes, not the etchant); the higher POS with etch-and-rinse is stated and decides the verdict"
+   },
+   {
+    "id": "u32",
+    "claim_quote": "در ترمیم ضایعات سرویکال، اگر مینای قابل‌قبولی در اختیار داریم، اچ انتخابی مینا می‌تواند مزیت اسید فسفریک برای گیر ترمیم و حفظ مارجین را فراهم کند، بدون اینکه عاج را اچ کنیم؛ کاری که در روش etch-and-rinse با حساسیت بیشتر بعد از درمان همراه بوده است.",
+    "verdict": "REVERSED",
+    "change_kind": null,
+    "source_quote": "No significant differences were observed for marginal discoloration and adaptation (p > 0.05).",
+    "source_ref": null,
+    "note": "F3: the margin-preservation advantage is negated by the abstract (no difference between modes); the retention half and the higher POS with etch-and-rinse are MATCHES; the acceptable-enamel condition is NOT_ASSESSABLE"
+   }
+  ],
+  "counts": {
+   "matches": 4,
+   "altered": 0,
+   "reversed": 1,
+   "not_in_source": 0,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 5,
+  "fidelity_score": 80,
+  "level": "MEDIUM",
+  "provisional": true,
+  "source_conclusion": "SIGNIFICANCE: Using universal adhesives in EAR or SEE mode provides more predictable retention, while SE strategy reduces the risk of POS occurrence.",
+  "fact_fa": "از ۵ ادعایی که منبع به آن پرداخته‌اند، ۴ مورد مطابق است، ۰ مورد تغییر یافته و ۱ مورد برعکس؛ سطح انطباق متوسط.",
+  "interpretation_fa": "موارد تغییریافته یا برعکس: «در ترمیم ضایعات سرویکال، اگر مینای قابل‌قبولی در ا…» (برعکس)."
+ }
+]

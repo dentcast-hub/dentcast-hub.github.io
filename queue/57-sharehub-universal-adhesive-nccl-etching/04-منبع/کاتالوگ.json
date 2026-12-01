@@ -1,0 +1,49 @@
+[
+ {
+  "title": "Comparison of Adhesive Strategies with Different Etching Approaches on the Clinical Performance of Restorations in Non-Carious Cervical Lesions: A Systematic Review and Network Meta-Analysis",
+  "file_name": "Comparison of Adhesive Strategies with Different Etching Approaches on the Clinical Performance of Restorations in Non-Carious Cervical Lesions - A Systematic Review and Network Meta-Analysis.pdf",
+  "topic": "biomimetic",
+  "topic_path": "biomimetic/Bonding",
+  "type": "systematic review + meta-analysis",
+  "local_path": "",
+  "file_size": 1654717,
+  "key_finding": "This network meta-analysis of 74 randomized trials, using RMGI as reference, found that selective-etch with a universal adhesive and nanocomposite significantly reduced marginal adaptation failure, and that selective-etch and etch-and-rinse protocols with universal adhesives and nanocomposites showed lower retention loss. Some self-etch and non-universal adhesive strategies performed less favorably.",
+  "clinical_bottom_line": "For NCCL restorations, choose selective-etch or etch-and-rinse with a universal adhesive and nanocomposite, interpreting the evidence cautiously.",
+  "drive_link": "https://drive.google.com/file/d/1trSZJy1DTy8bbruUAvDwHzQ2R5nVK-Pi/view",
+  "status": "linked",
+  "drive_download": "https://drive.google.com/uc?export=download&id=1trSZJy1DTy8bbruUAvDwHzQ2R5nVK-Pi",
+  "drive_view": "https://drive.google.com/file/d/1trSZJy1DTy8bbruUAvDwHzQ2R5nVK-Pi/view",
+  "drive_id": "1trSZJy1DTy8bbruUAvDwHzQ2R5nVK-Pi",
+  "tags": [
+   "universal-adhesive",
+   "non-carious-cervical-lesion",
+   "etch-and-rinse-adhesive",
+   "self-etch-adhesive",
+   "marginal-adaptation",
+   "retention",
+   "glass-ionomer-cement",
+   "composite-resin",
+   "network-meta-analysis",
+   "systematic-review",
+   "bonding",
+   "topic:biomimetic",
+   "topic:bonding",
+   "adhesive-strategies-etching-approaches-nccl-network-meta-analysis"
+  ],
+  "name_bucket": "meaningful",
+  "semantic_tagged": true,
+  "real_title": "Comparison of Adhesive Strategies with Different Etching Approaches on the Clinical Performance of Restorations in Non-Carious Cervical Lesions: A Systematic Review and Network Meta-Analysis",
+  "doi": "10.3390/jfb17040160",
+  "journal": "Journal of Functional Biomaterials",
+  "crossref_year": 2026,
+  "subjects": [],
+  "abstract": "Non-carious cervical lesions (NCCLs) present restorative challenges due to substrate sclerosis and marginal stress concentration, making the adhesive strategy a key determinant of long-term performance. This systematic review and frequentist random-effects network meta-analysis, conducted in accordance with PRISMA 2020 and the PRISMA-NMA extension and prospectively registered in PROSPERO, compared restorative strategies defined by etching approach, adhesive category, and restorative material, with marginal adaptation and retention loss as the primary outcomes. PubMed, Web of Science, Cochrane Library, Embase, and Scopus were searched without restrictions (25 January 2026), supplemented by alternative retrieval methods. Randomized clinical trials in permanent teeth evaluating at least two etching-based strategies (etch-and-rinse, self-etch, selective-etch, and/or resin-modified glass ionomer cement (RMGI)) were included. Risk of bias was assessed using RoB 2 and certainty of evidence with CINeMA. Seventy-four trials were eligible. Connected networks were established for marginal adaptation (57 studies; 28 interventions; 6798 patients; 1772 events) and retention loss (61 studies; 33 interventions; 7338 patients; 584 events). Selective-etch with a universal adhesive and nanocomposite reduced marginal adaptation failure compared with RMGI, whereas certain self-etch and non-universal combinations increased risk. For retention loss, selective-etch and etch-and-rinse protocols combined with universal adhesives and nanocomposites showed lower failure rates, while some self-etch or non-universal adhesive strategies performed less favorably. Overall confidence was predominantly high, with downgrading mainly due to imprecision and heterogeneity. Strategies incorporating selective enamel etching or etch-and-rinse approaches combined with universal adhesives and nanocomposites demonstrated the most consistent clinical advantages.",
+  "display_title": "Comparison of Adhesive Strategies with Different Etching Approaches on the Clinical Performance of Restorations in Non-Carious Cervical Lesions: A Systematic Review and Network Meta-Analysis",
+  "authors": [
+   "Alain Manuel Chaple Gil",
+   "Laura Pereda Vázquez",
+   "Meylin Santiesteban Velázquez",
+   "Jorge J. Menéndez"
+  ]
+ }
+]

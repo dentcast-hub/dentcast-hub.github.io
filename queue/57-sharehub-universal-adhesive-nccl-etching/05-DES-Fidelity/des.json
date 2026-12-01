@@ -1,0 +1,199 @@
+{
+ "scored_at": "2026-12-01",
+ "sources": [
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "Comparison of Adhesive Strategies with Different Etching Approaches on the Clinical Performance of Restorations in Non-Carious Cervical Lesions: A Systematic Review and Network Meta-Analysis",
+    "authors": "Chaple Gil AM, Pereda Vázquez L, Santiesteban Velázquez M, Menéndez JJ",
+    "year": 2026,
+    "journal": "Journal of Functional Biomaterials",
+    "doi": "10.3390/jfb17040160"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR/network meta-analysis of RCTs (THERAPY SR/MA row, 100)",
+    "evidence_quote": "Only randomized clinical trials conducted in humans were"
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "low",
+      "evidence_quote": "This review was prospectively registered"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "low",
+      "evidence_quote": "Science, the Cochrane Library, Embase, and Scopus, without language or time restrictions.",
+      "note": "five bibliographic databases: PubMed, Web of Science, Cochrane Library, Embase, Scopus"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "some_concerns",
+      "evidence_quote": "Consequently, 88 full-text articles were assessed for eligibility.",
+      "note": "PRISMA flow with counts and aggregate exclusion reasons plus explicit PICO inclusion/exclusion criteria are reported; the per-study list of excluded studies is placed in Supplementary File S2, which is not part of source_text, so no excluded study is individually identified in the text scored"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "low",
+      "evidence_quote": "The assessments were conducted independently by two reviewers (MSV and LPV)."
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "low",
+      "evidence_quote": "Between-study heterogeneity was accounted for using the"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "some_concerns",
+      "evidence_quote": "no concerns in the domains of within-study bias and reporting bias, indicating that the",
+      "note": "publication/reporting bias judged only through the CINeMA reporting-bias domain; no funnel plot or small-study test described"
+     }
+    ],
+    "multiplier": 0.8
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "The authors declare no conflicts of interest.",
+     "note": "CoI statement present; no external funding"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "RCTs only; not applicable to a systematic review"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 3,
+     "evidence_quote": "Short- to mid-term follow-ups ( ≤ 12 months)",
+     "note": "retention loss and long-term performance claims rest on pooled trials in which follow-ups of 12 months or less were common"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 77,
+   "band": "B",
+   "provisional": false,
+   "fact_fa": "امتیاز DES این مقاله ۷۷ و باند آن B (شواهد متوسط) برای پرسش از نوع THERAPY است.",
+   "interpretation_fa": "این network meta-analysis از RCTها با ثبت در PROSPERO، جست‌وجوی پنج پایگاه و ارزیابی RoB 2 انجام شده است. فهرست مطالعات حذف‌شده فقط در فایل تکمیلی است و publication bias تنها از مسیر CINeMA قضاوت شده. پیگیری بسیاری از کارآزمایی‌ها ۱۲ ماه یا کمتر بوده و clustering ترمیم‌ها در هر بیمار تعدیل نشده است. برتری selective-etch و etch-and-rinse با universal adhesive و nanocomposite فقط در بخشی از مقایسه‌ها معنادار بود."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Is clinical behavior of composite restorations placed in non-carious cervical lesions influenced by the application mode of universal adhesives? A systematic review and meta-analysis.",
+    "authors": "Josic U, Maravic T, Mazzitelli C, Radovic I, Jacimovic J, Del Bianco F, Florenzano F, Breschi L, Mazzoni A",
+    "year": 2021,
+    "journal": "Dental Materials",
+    "doi": "10.1016/j.dental.2021.08.017"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR/meta-analysis of RCTs (THERAPY SR/MA row, 100)",
+    "evidence_quote": "Randomized controlled clinical trials in which resin composites and universal adhesives were used for restoration of NCCLs were considered."
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "protocol registration not mentioned in the abstract; silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "low",
+      "evidence_quote": "PubMed, Scopus, Web of Science, Cochrane Central Register of Controlled Trials, Scientific Electronic Library Online, LILACS, OpenGrey and Google Scholar™ were searched."
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no list of excluded studies and no flow diagram in an abstract; 3b-iii does not apply under ABSTRACT_ONLY"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "low",
+      "evidence_quote": "Cochrane Risk of Bias Tool was used to assess the risk of bias."
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "low",
+      "evidence_quote": "random-effects models were applied, and heterogeneity was tested using the I^2^ index"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "publication bias assessment not mentioned in the abstract; silence under ABSTRACT_ONLY is NR"
+     }
+    ],
+    "multiplier": 0.75
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "applies to RCTs only; this is a systematic review"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "At 12- and 18/24-months the risk for retention loss was higher for SE than for EAR groups",
+     "note": "retention findings are reported at their stated 12- and 18/24-month timepoints; the abstract does not affirmatively show a follow-up limitation, so under ABSTRACT_ONLY the penalty does not fire"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 75,
+   "band": "B",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۷۵ از ۱۰۰ و در باند B (شواهد متوسط) برای سؤال THERAPY است و چون فقط چکیده بررسی شده، مقدماتی است.",
+   "interpretation_fa": "این systematic review و meta-analysis از RCTها در بالاترین ردیف طراحی است و در چکیده، جستجوی چند پایگاه، ارزیابی risk of bias و مدل random-effects را گزارش می‌کند. ثبت پروتکل و بررسی publication bias در چکیده نیامده است. برای NCCL با universal adhesive، حالت EAR یا SEE گیر پیش‌بینی‌پذیرتری داشته و SE حساسیت پس از درمان کمتری."
+  }
+ ]
+}

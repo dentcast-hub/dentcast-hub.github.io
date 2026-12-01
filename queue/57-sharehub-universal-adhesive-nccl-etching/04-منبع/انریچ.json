@@ -1,0 +1,51 @@
+[
+ {
+  "doi": "10.3390/jfb17040160",
+  "ft_tags": [
+   "etching",
+   "nanofilled-composite-resin",
+   "adhesive-systems"
+  ],
+  "new_tags": [
+   "selective-etch"
+  ],
+  "doc_class": "systematic_review",
+  "off_topic": false,
+  "off_topic_reason": null,
+  "catalog_type_ok": true,
+  "suggested_type": null,
+  "text_quality": "partial",
+  "facts": {
+   "doi": "10.3390/jfb17040160",
+   "authors": [
+    "Alain Manuel Chaple Gil",
+    "Laura Pereda Vázquez",
+    "Meylin Santiesteban Velázquez",
+    "Jorge J. Menéndez"
+   ],
+   "year": 2026,
+   "journal": "Journal of Functional Biomaterials",
+   "population": "Human patients with non-carious cervical lesions in permanent teeth restored with direct composite or RMGI",
+   "intervention": "Etch-and-rinse, self-etch and selective-etch adhesive strategies with different adhesive categories and restorative materials",
+   "comparison": "Alternative etching/adhesive strategies and RMGI restorations as reference comparator",
+   "outcomes": [
+    "marginal adaptation",
+    "retention loss",
+    "fracture",
+    "anatomic form",
+    "marginal discoloration",
+    "postoperative sensitivity",
+    "secondary caries",
+    "surface texture"
+   ],
+   "main_result": "Selective-etch with universal adhesive and nanocomposite reduced marginal adaptation failure vs RMGI; selective-etch and etch-and-rinse with universal adhesives and nanocomposites showed lower retention loss, while some self-etch or non-universal strategies did worse.",
+   "sample_size": "74 trials; 6798 patients (marginal adaptation, 57 studies) and 7338 patients (retention loss, 61 studies)",
+   "follow_up": "Up to 72 months (most ≤12 to 36 months)",
+   "funding_coi": "No external funding; no conflicts of interest declared",
+   "limitations": "Statistically significant differences were limited to a subset of comparisons, with overlapping confidence intervals, imprecision and heterogeneity.",
+   "key_finding": "This network meta-analysis of 74 randomized trials found that selective enamel etching or etch-and-rinse combined with universal adhesives and nanocomposites performed best for marginal adaptation and retention in non-carious cervical lesions. Some self-etch and non-universal adhesive strategies performed less favorably.",
+   "clinical_bottom_line": "For NCCL restorations, choose selective-etch or etch-and-rinse with a universal adhesive and nanocomposite, interpreting the evidence cautiously."
+  },
+  "cites_dois": []
+ }
+]

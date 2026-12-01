@@ -1,0 +1,14 @@
+{
+ "S1": {
+  "markers": [
+   "[1]"
+  ],
+  "disambiguators": []
+ },
+ "S2": {
+  "markers": [
+   "[2]"
+  ],
+  "disambiguators": []
+ }
+}

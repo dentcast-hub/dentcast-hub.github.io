@@ -1,0 +1,218 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "sharehub",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "یونیورسال ادهزیو در ضایعات سرویکال؛ چرا نباید اسید را کنار بگذاریم؟",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "یونیورسال ادهزیو در ترمیم ضایعات سرویکال غیرپوسیدگی را به روش self-etch به کار ببریم یا اسید فسفریک را نگه داریم؟ مرور یک متاآنالیز شبکه‌ای ۲۰۲۶ و یک متاآنالیز ۲۰۲۱ درباره‌ی گیر ترمیم، تطابق لبه‌ای و حساسیت بعد از درمان، و جایگاه اچ انتخابی مینا.",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [],
+  "from": "03-تصاویر: no image files"
+ },
+ "credit": {
+  "value": {
+   "mode": "references",
+   "items": [
+    {
+     "label_fa": "Chaple Gil و همکاران، J Funct Biomater، ۲۰۲۶",
+     "label_en": null,
+     "href": "https://doi.org/10.3390/jfb17040160",
+     "from": "04-منبع/منابع.md:44"
+    },
+    {
+     "label_fa": "Josic و همکاران، Dent Mater، ۲۰۲۱ (ابسترکت)",
+     "label_en": null,
+     "href": "https://doi.org/10.1016/j.dental.2021.08.017",
+     "from": "04-منبع/منابع.md:45"
+    }
+   ]
+  },
+  "from": "04-منبع/منابع.md:40"
+ },
+ "catalog": {
+  "value": [
+   {
+    "title": "Comparison of Adhesive Strategies with Different Etching Approaches on the Clinical Performance of Restorations in Non-Carious Cervical Lesions: A Systematic Review and Network Meta-Analysis",
+    "file_name": "Comparison of Adhesive Strategies with Different Etching Approaches on the Clinical Performance of Restorations in Non-Carious Cervical Lesions - A Systematic Review and Network Meta-Analysis.pdf",
+    "topic": "biomimetic",
+    "topic_path": "biomimetic/Bonding",
+    "type": "systematic review + meta-analysis",
+    "local_path": "",
+    "file_size": 1654717,
+    "key_finding": "This network meta-analysis of 74 randomized trials found that selective enamel etching or etch-and-rinse combined with universal adhesives and nanocomposites performed best for marginal adaptation and retention in non-carious cervical lesions. Some self-etch and non-universal adhesive strategies performed less favorably.",
+    "clinical_bottom_line": "For NCCL restorations, choose selective-etch or etch-and-rinse with a universal adhesive and nanocomposite, interpreting the evidence cautiously.",
+    "drive_link": "https://drive.google.com/file/d/1trSZJy1DTy8bbruUAvDwHzQ2R5nVK-Pi/view",
+    "status": "linked",
+    "drive_download": "https://drive.google.com/uc?export=download&id=1trSZJy1DTy8bbruUAvDwHzQ2R5nVK-Pi",
+    "drive_view": "https://drive.google.com/file/d/1trSZJy1DTy8bbruUAvDwHzQ2R5nVK-Pi/view",
+    "drive_id": "1trSZJy1DTy8bbruUAvDwHzQ2R5nVK-Pi",
+    "tags": [
+     "universal-adhesive",
+     "non-carious-cervical-lesion",
+     "etch-and-rinse-adhesive",
+     "self-etch-adhesive",
+     "marginal-adaptation",
+     "retention",
+     "glass-ionomer-cement",
+     "composite-resin",
+     "network-meta-analysis",
+     "systematic-review",
+     "bonding",
+     "topic:biomimetic",
+     "topic:bonding",
+     "adhesive-strategies-etching-approaches-nccl-network-meta-analysis"
+    ],
+    "name_bucket": "meaningful",
+    "semantic_tagged": true,
+    "real_title": "Comparison of Adhesive Strategies with Different Etching Approaches on the Clinical Performance of Restorations in Non-Carious Cervical Lesions: A Systematic Review and Network Meta-Analysis",
+    "doi": "10.3390/jfb17040160",
+    "journal": "Journal of Functional Biomaterials",
+    "crossref_year": 2026,
+    "subjects": [],
+    "abstract": "Non-carious cervical lesions (NCCLs) present restorative challenges due to substrate sclerosis and marginal stress concentration, making the adhesive strategy a key determinant of long-term performance. This systematic review and frequentist random-effects network meta-analysis, conducted in accordance with PRISMA 2020 and the PRISMA-NMA extension and prospectively registered in PROSPERO, compared restorative strategies defined by etching approach, adhesive category, and restorative material, with marginal adaptation and retention loss as the primary outcomes. PubMed, Web of Science, Cochrane Library, Embase, and Scopus were searched without restrictions (25 January 2026), supplemented by alternative retrieval methods. Randomized clinical trials in permanent teeth evaluating at least two etching-based strategies (etch-and-rinse, self-etch, selective-etch, and/or resin-modified glass ionomer cement (RMGI)) were included. Risk of bias was assessed using RoB 2 and certainty of evidence with CINeMA. Seventy-four trials were eligible. Connected networks were established for marginal adaptation (57 studies; 28 interventions; 6798 patients; 1772 events) and retention loss (61 studies; 33 interventions; 7338 patients; 584 events). Selective-etch with a universal adhesive and nanocomposite reduced marginal adaptation failure compared with RMGI, whereas certain self-etch and non-universal combinations increased risk. For retention loss, selective-etch and etch-and-rinse protocols combined with universal adhesives and nanocomposites showed lower failure rates, while some self-etch or non-universal adhesive strategies performed less favorably. Overall confidence was predominantly high, with downgrading mainly due to imprecision and heterogeneity. Strategies incorporating selective enamel etching or etch-and-rinse approaches combined with universal adhesives and nanocomposites demonstrated the most consistent clinical advantages.",
+    "display_title": "Comparison of Adhesive Strategies with Different Etching Approaches on the Clinical Performance of Restorations in Non-Carious Cervical Lesions: A Systematic Review and Network Meta-Analysis",
+    "authors": [
+     "Alain Manuel Chaple Gil",
+     "Laura Pereda Vázquez",
+     "Meylin Santiesteban Velázquez",
+     "Jorge J. Menéndez"
+    ]
+   }
+  ],
+  "from": "04-منبع/کاتالوگ.json"
+ },
+ "hashtags": {
+  "value": [
+   "#مرور_منابع",
+   "#یونیورسال_باند",
+   "#NCCL",
+   "#سلف_اچ",
+   "#اچ_اند_رینس",
+   "#حساسیت_بعد_از_درمان",
+   "#گلاس_آینومر",
+   "#باندینگ"
+  ],
+  "from": "07-ورودی‌ها.md:18"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "bonding",
+   "subtopic": "strategies",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:15"
+ },
+ "pulse": {
+  "value": {
+   "text": null,
+   "link_phrase": "یونیورسال ادهزیو در ضایعات سرویکال؛ چرا نباید اسید را کنار بگذاریم؟"
+  },
+  "from": "07-ورودی‌ها.md:23"
+ },
+ "keywords": {
+  "value": [
+   "یونیورسال ادهزیو",
+   "ضایعات سرویکال غیرپوسیدگی",
+   "اچ انتخابی مینا",
+   "selective enamel etch",
+   "self-etch و etch-and-rinse",
+   "اسید فسفریک",
+   "گلاس آینومر رزین‌مدیفاید",
+   "نانوکامپوزیت",
+   "افتادن ترمیم",
+   "تطابق لبه‌ای",
+   "حساسیت بعد از درمان",
+   "متاآنالیز شبکه‌ای"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "ضایعات سرویکال غیرپوسیدگی",
+    "href": "/glossary/nccl.html",
+    "from": "11-لینک‌های-گلاسری.md:11"
+   },
+   {
+    "phrase": "یونیورسال ادهزیو",
+    "href": "/glossary/universal-adhesive.html",
+    "from": "11-لینک‌های-گلاسری.md:12"
+   },
+   {
+    "phrase": "self-etch",
+    "href": "/glossary/self-etch.html",
+    "from": "11-لینک‌های-گلاسری.md:13"
+   },
+   {
+    "phrase": "etch-and-rinse",
+    "href": "/glossary/etch-and-rinse.html",
+    "from": "11-لینک‌های-گلاسری.md:14"
+   },
+   {
+    "phrase": "selective enamel etch",
+    "href": "/glossary/selective-etch.html",
+    "from": "11-لینک‌های-گلاسری.md:15"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/episodes/episode-127.html",
+    "label": "گایدلاین درمانی ضایعات سرویکال",
+    "from": "11-لینک‌های-گلاسری.md:43"
+   },
+   {
+    "href": "/notecast/episode-5.html",
+    "label": "نکات کاربردی باندینگ یونیورسال",
+    "from": "11-لینک‌های-گلاسری.md:44"
+   },
+   {
+    "href": "/dentai/dentai-5.html",
+    "label": "Self-etch در برابر Etch & Rinse در ۱۴ سال",
+    "from": "11-لینک‌های-گلاسری.md:45"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:39"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
