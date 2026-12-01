@@ -6351,7 +6351,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
         </a>
         <a class="dc-rail-card" data-cat="chairside" href="/chairside/chairside-64.html">
           <span class="dc-type-chip t-chair">ویزیت</span>
-          <p class="dc-rail-title">شروع درمان پروتزی بعد از ارتودنسی: قدم اول چیست؟</p>
+          <p class="dc-rail-title">درمان پروتزی بعد از ارتودنسی ناموفق: قدم اول چیست؟</p>
           <span class="dc-rail-meta">تازه‌ترین مطلب</span>
         </a>
         <a class="dc-rail-card" data-cat="promptologist" href="/dentai/promptologist/prompt-append2-6.html">
@@ -6475,7 +6475,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
           </div>
         </div>
         <ul class="dc-pulse-list">
-          <li><a href="/chairside/chairside-64.html">شروع درمان پروتزی بعد از ارتودنسی: قدم اول چیست؟</a></li>
+          <li><a href="/chairside/chairside-64.html">درمان پروتزی بعد از ارتودنسی ناموفق: قدم اول چیست؟</a></li>
           <li><a href="/sharehub/share-65.html">انتخاب رنگ دندان؛ VITA Classical و 3D-MASTER چه فرقی دارند؟</a></li>
           <li><a href="/chairside/chairside-63.html">بریج بلند قدامی روی دو پایه که از کانکتور شکست</a></li>
           <li><a href="/chairside/chairside-62.html">گیر غذایی، جراحی افزایش طول تاج و دندانی که حالا لق شده است</a></li>
@@ -7770,7 +7770,7 @@ scrollBody.addEventListener('touchend',e=>{
     if(p) p.textContent=title;
     a.href=url;
   }
-  fetch('/dentcast-brain.json?v=33befdb13e',{cache:'no-store'}).then(function(r){return r.json();}).then(function(arr){
+  fetch('/dentcast-brain.json?v=1d71c2ccf4',{cache:'no-store'}).then(function(r){return r.json();}).then(function(arr){
     if(!Array.isArray(arr)) return;
     var latest={}, pool=[];
     arr.forEach(function(e){
@@ -8031,7 +8031,7 @@ function handlePWAInstall(){
 <script>
 /* ── LAST 30 UPDATES ── */
 (function(){
-  const FEED_URL='/dentcast-brain.json?v=33befdb13e';
+  const FEED_URL='/dentcast-brain.json?v=1d71c2ccf4';
   /* Two hosts, one per homepage shell — the same SLOT_IDS split
      plus/js/home-upboard.js uses for the «بالاترین» arrangement of this same
      box. This script owns «تازه‌ترین» and is the ONLY renderer of it (the
@@ -8318,7 +8318,7 @@ function handlePWAInstall(){
 
   function getBrain(){
     if(brainCache) return Promise.resolve(brainCache);
-    return fetch('/dentcast-brain.json?v=33befdb13e', {cache:'no-store'})
+    return fetch('/dentcast-brain.json?v=1d71c2ccf4', {cache:'no-store'})
       .then(r => r.ok ? r.json() : [])
       .then(d => { brainCache = Array.isArray(d) ? d : []; return brainCache; })
       .catch(() => { brainCache = []; return []; });
