@@ -771,5 +771,23 @@
       ],
       "dropped": []
     }
+  },
+  "sharehub/share-65": {
+    "queue_ref": "queue/33-sharehub-vita-classical-vs-3d-master-shade-selection",
+    "record_sha256": "951fe6e7b9add2b61e3e181987a1a66c6ea1ba0884846c7797ace85d58303197",
+    "installed_at": "2026-12-01",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }

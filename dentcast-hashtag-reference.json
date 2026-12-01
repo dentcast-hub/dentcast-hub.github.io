@@ -698,7 +698,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 55,
+   "count": 56,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -754,7 +754,80 @@
     "sharehub/share-60",
     "sharehub/share-62",
     "sharehub/share-63",
-    "sharehub/share-64"
+    "sharehub/share-64",
+    "sharehub/share-65"
+   ]
+  },
+  {
+   "key": "curated_content",
+   "tag": "#Curated_Content",
+   "domain": "brand",
+   "words": 2,
+   "definition": "نشانه‌ی اینکه محتوا گلچین‌شده از منبع دیگری است، نه تولید اصلی.",
+   "use_when": "روی مدخل‌های بازنشر.",
+   "aliases": [
+    "محتوای گلچین شده",
+    "کیوریتد",
+    "بازنشر محتوا"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 54,
+   "content_ids": [
+    "sharehub/share-1",
+    "sharehub/share-2",
+    "sharehub/share-3",
+    "sharehub/share-4",
+    "sharehub/share-5",
+    "sharehub/share-6",
+    "sharehub/share-7",
+    "sharehub/share-8",
+    "sharehub/share-9",
+    "sharehub/share-10",
+    "sharehub/share-11",
+    "sharehub/share-12",
+    "sharehub/share-13",
+    "sharehub/share-14",
+    "sharehub/share-15",
+    "sharehub/share-16",
+    "sharehub/share-17",
+    "sharehub/share-18",
+    "sharehub/share-19",
+    "sharehub/share-20",
+    "sharehub/share-21",
+    "sharehub/share-22",
+    "sharehub/share-23",
+    "sharehub/share-24",
+    "sharehub/share-25",
+    "sharehub/share-26",
+    "sharehub/share-27",
+    "sharehub/share-28",
+    "sharehub/share-29",
+    "sharehub/share-30",
+    "sharehub/share-31",
+    "sharehub/share-32",
+    "sharehub/share-33",
+    "sharehub/share-34",
+    "sharehub/share-35",
+    "sharehub/share-36",
+    "sharehub/share-38",
+    "sharehub/share-39",
+    "sharehub/share-41",
+    "sharehub/share-42",
+    "sharehub/share-43",
+    "sharehub/share-44",
+    "sharehub/share-45",
+    "sharehub/share-48",
+    "sharehub/share-49",
+    "sharehub/share-50",
+    "sharehub/share-53",
+    "sharehub/share-54",
+    "sharehub/share-55",
+    "sharehub/share-56",
+    "sharehub/share-57",
+    "sharehub/share-61",
+    "sharehub/share-63",
+    "sharehub/share-65"
    ]
   },
   {
@@ -912,77 +985,6 @@
     "metanotes/meta-14",
     "metanotes/meta-21",
     "sharehub/share-51"
-   ]
-  },
-  {
-   "key": "curated_content",
-   "tag": "#Curated_Content",
-   "domain": "brand",
-   "words": 2,
-   "definition": "نشانه‌ی اینکه محتوا گلچین‌شده از منبع دیگری است، نه تولید اصلی.",
-   "use_when": "روی مدخل‌های بازنشر.",
-   "aliases": [
-    "محتوای گلچین شده",
-    "کیوریتد",
-    "بازنشر محتوا"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 53,
-   "content_ids": [
-    "sharehub/share-1",
-    "sharehub/share-2",
-    "sharehub/share-3",
-    "sharehub/share-4",
-    "sharehub/share-5",
-    "sharehub/share-6",
-    "sharehub/share-7",
-    "sharehub/share-8",
-    "sharehub/share-9",
-    "sharehub/share-10",
-    "sharehub/share-11",
-    "sharehub/share-12",
-    "sharehub/share-13",
-    "sharehub/share-14",
-    "sharehub/share-15",
-    "sharehub/share-16",
-    "sharehub/share-17",
-    "sharehub/share-18",
-    "sharehub/share-19",
-    "sharehub/share-20",
-    "sharehub/share-21",
-    "sharehub/share-22",
-    "sharehub/share-23",
-    "sharehub/share-24",
-    "sharehub/share-25",
-    "sharehub/share-26",
-    "sharehub/share-27",
-    "sharehub/share-28",
-    "sharehub/share-29",
-    "sharehub/share-30",
-    "sharehub/share-31",
-    "sharehub/share-32",
-    "sharehub/share-33",
-    "sharehub/share-34",
-    "sharehub/share-35",
-    "sharehub/share-36",
-    "sharehub/share-38",
-    "sharehub/share-39",
-    "sharehub/share-41",
-    "sharehub/share-42",
-    "sharehub/share-43",
-    "sharehub/share-44",
-    "sharehub/share-45",
-    "sharehub/share-48",
-    "sharehub/share-49",
-    "sharehub/share-50",
-    "sharehub/share-53",
-    "sharehub/share-54",
-    "sharehub/share-55",
-    "sharehub/share-56",
-    "sharehub/share-57",
-    "sharehub/share-61",
-    "sharehub/share-63"
    ]
   },
   {
@@ -3928,6 +3930,43 @@
    ]
   },
   {
+   "key": "انتخاب_shade",
+   "tag": "#انتخاب_shade",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "انتخابِ رنگِ کار، شامل رنگِ سمان.",
+   "use_when": "مقاله رنگ را متغیرِ تصمیم بداند.",
+   "aliases": [
+    "shade selection",
+    "انتخاب رنگ",
+    "shade",
+    "شید",
+    "انتخاب شید",
+    "shade taking",
+    "رنگ گیری",
+    "تعیین رنگ",
+    "شید سلکشن",
+    "shade matching"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 12,
+   "content_ids": [
+    "episodes/episode-68",
+    "episodes/episode-147-4",
+    "insight/insight-5",
+    "insight/insight-42",
+    "sharehub/share-26",
+    "sharehub/share-29",
+    "insight/insight-91",
+    "insight/insight-92",
+    "chairside/chairside-40",
+    "insight/insight-98",
+    "insight/insight-107",
+    "sharehub/share-65"
+   ]
+  },
+  {
    "key": "برداشت_پوسیدگی",
    "tag": "#برداشت_پوسیدگی",
    "domain": "clinical",
@@ -4217,42 +4256,6 @@
     "episodes/episode-164",
     "insight/insight-122",
     "chairside/chairside-62"
-   ]
-  },
-  {
-   "key": "انتخاب_shade",
-   "tag": "#انتخاب_shade",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "انتخابِ رنگِ کار، شامل رنگِ سمان.",
-   "use_when": "مقاله رنگ را متغیرِ تصمیم بداند.",
-   "aliases": [
-    "shade selection",
-    "انتخاب رنگ",
-    "shade",
-    "شید",
-    "انتخاب شید",
-    "shade taking",
-    "رنگ گیری",
-    "تعیین رنگ",
-    "شید سلکشن",
-    "shade matching"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 11,
-   "content_ids": [
-    "episodes/episode-68",
-    "episodes/episode-147-4",
-    "insight/insight-5",
-    "insight/insight-42",
-    "sharehub/share-26",
-    "sharehub/share-29",
-    "insight/insight-91",
-    "insight/insight-92",
-    "chairside/chairside-40",
-    "insight/insight-98",
-    "insight/insight-107"
    ]
   },
   {
@@ -5256,6 +5259,37 @@
    ]
   },
   {
+   "key": "ارتباط_با_لابراتوار",
+   "tag": "#ارتباط_با_لابراتوار",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "انتقال اطلاعاتی که تکنسین برای ساخت کار لازم دارد و خودش نمی‌تواند در بیمار ببیند، مثل رنگ، شفافیت، لکه‌ها و ویژگی‌های سطح دندان، از طریق عکس، نوشته یا مرجع مشترک.",
+   "use_when": "مقاله توضیح دهد چه اطلاعاتی و چطور باید از مطب به لابراتوار برسد.",
+   "aliases": [
+    "lab communication",
+    "laboratory communication",
+    "shade communication",
+    "ارتباط با تکنسین",
+    "ارسال رنگ به لابراتوار",
+    "dentist technician communication",
+    "ارتباط دندانپزشک و لابراتوار",
+    "ارتباط با لابراتور"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 8,
+   "content_ids": [
+    "sharehub/share-26",
+    "insight/insight-101",
+    "insight/insight-103",
+    "sharehub/share-47",
+    "insight/insight-108",
+    "insight/insight-113",
+    "sharehub/share-55",
+    "sharehub/share-65"
+   ]
+  },
+  {
    "key": "استاپ_خلفی",
    "tag": "#استاپ_خلفی",
    "domain": "clinical",
@@ -5816,36 +5850,6 @@
     "insight/insight-47",
     "insight/insight-65",
     "insight/insight-87"
-   ]
-  },
-  {
-   "key": "ارتباط_با_لابراتوار",
-   "tag": "#ارتباط_با_لابراتوار",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "انتقال اطلاعاتی که تکنسین برای ساخت کار لازم دارد و خودش نمی‌تواند در بیمار ببیند، مثل رنگ، شفافیت، لکه‌ها و ویژگی‌های سطح دندان، از طریق عکس، نوشته یا مرجع مشترک.",
-   "use_when": "مقاله توضیح دهد چه اطلاعاتی و چطور باید از مطب به لابراتوار برسد.",
-   "aliases": [
-    "lab communication",
-    "laboratory communication",
-    "shade communication",
-    "ارتباط با تکنسین",
-    "ارسال رنگ به لابراتوار",
-    "dentist technician communication",
-    "ارتباط دندانپزشک و لابراتوار",
-    "ارتباط با لابراتور"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 7,
-   "content_ids": [
-    "sharehub/share-26",
-    "insight/insight-101",
-    "insight/insight-103",
-    "sharehub/share-47",
-    "insight/insight-108",
-    "insight/insight-113",
-    "sharehub/share-55"
    ]
   },
   {
@@ -10072,6 +10076,31 @@
    ]
   },
   {
+   "key": "ولیو",
+   "tag": "#ولیو",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "بُعد روشنی یا تیرگی رنگ، مستقل از hue و chroma؛ در انتخاب رنگ دندان مهم‌ترین بُعد تطابق است و چشم آن را مستقل از chroma درک نمی‌کند.",
+   "use_when": "مطلب درباره‌ی انتخاب، مقایسه، ثبت یا خطای درک value در تطابق رنگ دندان و رستوریشن باشد.",
+   "aliases": [
+    "ولیو رنگ",
+    "روشنایی رنگ",
+    "color value",
+    "tooth value",
+    "والیو",
+    "ولیوی دندان"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "sharehub/share-29",
+    "insight/insight-91",
+    "insight/insight-98",
+    "sharehub/share-65"
+   ]
+  },
+  {
    "key": "پارافانکشن",
    "tag": "#پارافانکشن",
    "domain": "clinical",
@@ -12331,30 +12360,6 @@
     "insight/insight-3",
     "episodes/episode-157",
     "insight/insight-50"
-   ]
-  },
-  {
-   "key": "ولیو",
-   "tag": "#ولیو",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "بُعد روشنی یا تیرگی رنگ، مستقل از hue و chroma؛ در انتخاب رنگ دندان مهم‌ترین بُعد تطابق است و چشم آن را مستقل از chroma درک نمی‌کند.",
-   "use_when": "مطلب درباره‌ی انتخاب، مقایسه، ثبت یا خطای درک value در تطابق رنگ دندان و رستوریشن باشد.",
-   "aliases": [
-    "ولیو رنگ",
-    "روشنایی رنگ",
-    "color value",
-    "tooth value",
-    "والیو",
-    "ولیوی دندان"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "sharehub/share-29",
-    "insight/insight-91",
-    "insight/insight-98"
    ]
   },
   {
