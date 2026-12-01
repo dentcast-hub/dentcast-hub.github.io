@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://dentcast.org/chairside/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -375,6 +375,12 @@
   <url>
     <loc>https://dentcast.org/chairside/chairside-63.html</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dentcast.org/chairside/chairside-64.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4106,7 +4112,7 @@
   </url>
   <url>
     <loc>https://dentcast.org/pillar/treatment-planning/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
