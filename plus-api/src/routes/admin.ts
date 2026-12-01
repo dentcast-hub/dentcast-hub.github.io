@@ -208,6 +208,9 @@ function renderHtml(
   form.bc button{background:#0b5fff;color:#fff;border:0;border-radius:999px;padding:10px 22px;
     font:inherit;font-weight:800;cursor:pointer;align-self:flex-start}
   form.bc button:disabled{opacity:.55;cursor:default}
+  .pzMsg,.cdMsg{background:#fff;color:#0b5fff;border:1px solid #0b5fff;border-radius:999px;padding:2px 12px;
+    margin-inline-start:6px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;vertical-align:middle}
+  .pzMsg:hover,.cdMsg:hover{background:rgba(11,95,255,.08)}
   #bcOut,#bgOut,#tkOut{font-size:.85rem;color:#62779a;min-height:1.6em}
   .tabs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
   .tabs button{background:#f4f6fb;color:#4a5f85;border:1px solid rgba(2,35,96,.10);border-radius:999px;
