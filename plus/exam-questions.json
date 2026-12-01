@@ -12279,6 +12279,23 @@
           "source": "publish"
         }
       ]
+    },
+    "sharehub/share-65": {
+      "questions": [
+        {
+          "id": "r-0fc25ab1",
+          "kind": "mcq",
+          "prompt_fa": "در روش سه‌مرحله‌ای انتخاب رنگ با VITA 3D-MASTER، ترتیب تعیین ویژگی‌های رنگ کدام است؟",
+          "options": [
+            "ابتدا Hue، سپس Value و در پایان Chroma",
+            "ابتدا Chroma، سپس Hue و در پایان Value",
+            "ابتدا Value، سپس Chroma و در پایان Hue",
+            "ابتدا Value، سپس Hue و در پایان Chroma"
+          ],
+          "correct": 2,
+          "source": "publish"
+        }
+      ]
     }
   }
 }
