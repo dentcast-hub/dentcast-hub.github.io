@@ -538,7 +538,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 59,
+   "count": 60,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -598,7 +598,8 @@
     "chairside/chairside-60",
     "chairside/chairside-61",
     "chairside/chairside-62",
-    "chairside/chairside-63"
+    "chairside/chairside-63",
+    "chairside/chairside-64"
    ]
   },
   {
@@ -3799,6 +3800,53 @@
    ]
   },
   {
+   "key": "فضای_رستوریتیو",
+   "tag": "#فضای_رستوریتیو",
+   "domain": null,
+   "words": 2,
+   "definition": "فضای عمودیِ لازم برای بازسازی.",
+   "use_when": "مقاله کمبود یا اشغالِ این فضا را مسئله بداند.",
+   "aliases": [
+    "فضای بازسازی",
+    "restorative space",
+    "فضای پروتزی",
+    "فضای بین فکی",
+    "interocclusal space",
+    "کمبود فضای عمودی",
+    "فضای عمودی کم",
+    "فضای عمودی",
+    "فضای اینتراکلوزال",
+    "فضای بین اکلوزالی",
+    "فضای اکلوزالی",
+    "کمبود فضای بازسازی",
+    "interocclusal clearance",
+    "prosthetic space",
+    "crown height space",
+    "interarch space",
+    "فضای ترمیمی"
+   ],
+   "variants": [
+    "#کمبود_فضای_عمودی"
+   ],
+   "co_tags": [],
+   "count": 13,
+   "content_ids": [
+    "insight/insight-6",
+    "insight/insight-10",
+    "insight/insight-19",
+    "insight/insight-43",
+    "notecast/episode-34",
+    "insight/insight-46",
+    "chairside/chairside-19",
+    "insight/insight-57",
+    "chairside/chairside-31",
+    "insight/insight-78",
+    "sharehub/share-53",
+    "sharehub/share-58",
+    "chairside/chairside-64"
+   ]
+  },
+  {
    "key": "پری_ایمپلنتیتیس",
    "tag": "#پری_ایمپلنتیتیس",
    "domain": "clinical",
@@ -4104,52 +4152,6 @@
    ]
   },
   {
-   "key": "فضای_رستوریتیو",
-   "tag": "#فضای_رستوریتیو",
-   "domain": null,
-   "words": 2,
-   "definition": "فضای عمودیِ لازم برای بازسازی.",
-   "use_when": "مقاله کمبود یا اشغالِ این فضا را مسئله بداند.",
-   "aliases": [
-    "فضای بازسازی",
-    "restorative space",
-    "فضای پروتزی",
-    "فضای بین فکی",
-    "interocclusal space",
-    "کمبود فضای عمودی",
-    "فضای عمودی کم",
-    "فضای عمودی",
-    "فضای اینتراکلوزال",
-    "فضای بین اکلوزالی",
-    "فضای اکلوزالی",
-    "کمبود فضای بازسازی",
-    "interocclusal clearance",
-    "prosthetic space",
-    "crown height space",
-    "interarch space",
-    "فضای ترمیمی"
-   ],
-   "variants": [
-    "#کمبود_فضای_عمودی"
-   ],
-   "co_tags": [],
-   "count": 12,
-   "content_ids": [
-    "insight/insight-6",
-    "insight/insight-10",
-    "insight/insight-19",
-    "insight/insight-43",
-    "notecast/episode-34",
-    "insight/insight-46",
-    "chairside/chairside-19",
-    "insight/insight-57",
-    "chairside/chairside-31",
-    "insight/insight-78",
-    "sharehub/share-53",
-    "sharehub/share-58"
-   ]
-  },
-  {
    "key": "فیت_پروتز",
    "tag": "#فیت_پروتز",
    "domain": "clinical",
@@ -4256,6 +4258,43 @@
     "episodes/episode-164",
     "insight/insight-122",
     "chairside/chairside-62"
+   ]
+  },
+  {
+   "key": "ارتودنسی",
+   "tag": "#ارتودنسی",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "درمان ارتودنتیک به‌عنوان بخشی از طرح درمان.",
+   "use_when": "مقاله تعاملِ ارتو و پروتز را دخیل بداند.",
+   "aliases": [
+    "ارتو",
+    "ortho",
+    "درمان ارتودنتیک",
+    "Orthodontics",
+    "orthodontic treatment",
+    "ارتدنسی",
+    "ارتودونسی"
+   ],
+   "variants": [
+    "#Orthodontics"
+   ],
+   "co_tags": [
+    "#Orthodontics"
+   ],
+   "count": 11,
+   "content_ids": [
+    "insight/insight-19",
+    "sharehub/share-5",
+    "insight/insight-38",
+    "insight/insight-42",
+    "sharehub/share-19",
+    "chairside/chairside-39",
+    "sharehub/share-24",
+    "chairside/chairside-42",
+    "chairside/chairside-43",
+    "sharehub/share-58",
+    "chairside/chairside-64"
    ]
   },
   {
@@ -4653,42 +4692,6 @@
    ]
   },
   {
-   "key": "ارتودنسی",
-   "tag": "#ارتودنسی",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "درمان ارتودنتیک به‌عنوان بخشی از طرح درمان.",
-   "use_when": "مقاله تعاملِ ارتو و پروتز را دخیل بداند.",
-   "aliases": [
-    "ارتو",
-    "ortho",
-    "درمان ارتودنتیک",
-    "Orthodontics",
-    "orthodontic treatment",
-    "ارتدنسی",
-    "ارتودونسی"
-   ],
-   "variants": [
-    "#Orthodontics"
-   ],
-   "co_tags": [
-    "#Orthodontics"
-   ],
-   "count": 10,
-   "content_ids": [
-    "insight/insight-19",
-    "sharehub/share-5",
-    "insight/insight-38",
-    "insight/insight-42",
-    "sharehub/share-19",
-    "chairside/chairside-39",
-    "sharehub/share-24",
-    "chairside/chairside-42",
-    "chairside/chairside-43",
-    "sharehub/share-58"
-   ]
-  },
-  {
    "key": "ایزولاسیون",
    "tag": "#ایزولاسیون",
    "domain": "clinical",
@@ -4714,6 +4717,43 @@
     "sharehub/share-23",
     "metanotes/meta-21",
     "dentcast-plus/video-15"
+   ]
+  },
+  {
+   "key": "بازسازی_کامل_دهان",
+   "tag": "#بازسازی_کامل_دهان",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "Full mouth rehabilitation — بازسازی همه‌ی دندان‌ها در یک طرح واحد.",
+   "use_when": "مقاله تصمیمش را در مقیاس کل دهان بگیرد، نه یک دندان.",
+   "aliases": [
+    "فول ماوس",
+    "ریهبیلیتیشن دهان",
+    "Full Mouth Rehabilitation",
+    "full mouth reconstruction",
+    "fmr",
+    "بازسازی کل دهان",
+    "بازسازی تمام دهان"
+   ],
+   "variants": [
+    "#FullMouthRehabilitation",
+    "#Full_Mouth_Rehabilitation"
+   ],
+   "co_tags": [
+    "#Full_Mouth_Rehabilitation"
+   ],
+   "count": 10,
+   "content_ids": [
+    "episodes/episode-131",
+    "insight/insight-2",
+    "insight/insight-21",
+    "episodes/episode-155",
+    "metanotes/meta-17",
+    "insight/insight-60",
+    "insight/insight-87",
+    "insight/insight-95",
+    "sharehub/share-36",
+    "chairside/chairside-64"
    ]
   },
   {
@@ -4966,42 +5006,6 @@
    ]
   },
   {
-   "key": "بازسازی_کامل_دهان",
-   "tag": "#بازسازی_کامل_دهان",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "Full mouth rehabilitation — بازسازی همه‌ی دندان‌ها در یک طرح واحد.",
-   "use_when": "مقاله تصمیمش را در مقیاس کل دهان بگیرد، نه یک دندان.",
-   "aliases": [
-    "فول ماوس",
-    "ریهبیلیتیشن دهان",
-    "Full Mouth Rehabilitation",
-    "full mouth reconstruction",
-    "fmr",
-    "بازسازی کل دهان",
-    "بازسازی تمام دهان"
-   ],
-   "variants": [
-    "#FullMouthRehabilitation",
-    "#Full_Mouth_Rehabilitation"
-   ],
-   "co_tags": [
-    "#Full_Mouth_Rehabilitation"
-   ],
-   "count": 9,
-   "content_ids": [
-    "episodes/episode-131",
-    "insight/insight-2",
-    "insight/insight-21",
-    "episodes/episode-155",
-    "metanotes/meta-17",
-    "insight/insight-60",
-    "insight/insight-87",
-    "insight/insight-95",
-    "sharehub/share-36"
-   ]
-  },
-  {
    "key": "تحویل_روکش",
    "tag": "#تحویل_روکش",
    "domain": "clinical",
@@ -5058,6 +5062,40 @@
     "sharehub/share-10",
     "chairside/chairside-49",
     "sharehub/share-64"
+   ]
+  },
+  {
+   "key": "توالی_درمان",
+   "tag": "#توالی_درمان",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "ترتیبی که مراحل درمان یک بیمار چندمشکلی در آن انجام می‌شوند؛ هر فاز شرایط فنیِ لازم برای فاز بعد را می‌سازد، پس جابه‌جا شدنشان کار فاز بعدی را باطل یا تکراری می‌کند.",
+   "use_when": "مقاله خودِ ترتیب یا زمان‌بندیِ مراحل را موضوع قرار دهد — کدام کار پیش از کدام، و اگر رعایت نشود چه از دست می‌رود — نه فقط محتوای یکی از مراحل.",
+   "aliases": [
+    "treatment sequencing",
+    "sequence of treatment",
+    "ترتیب درمان",
+    "فازبندی درمان",
+    "فازهای درمان",
+    "توالی فازها",
+    "treatment sequence",
+    "سکانس درمان",
+    "ترتیب مراحل درمان",
+    "treatment phasing"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 9,
+   "content_ids": [
+    "sharehub/share-19",
+    "insight/insight-77",
+    "chairside/chairside-39",
+    "insight/insight-95",
+    "chairside/chairside-52",
+    "chairside/chairside-56",
+    "chairside/chairside-58",
+    "chairside/chairside-62",
+    "chairside/chairside-64"
    ]
   },
   {
@@ -5592,39 +5630,6 @@
    ]
   },
   {
-   "key": "توالی_درمان",
-   "tag": "#توالی_درمان",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "ترتیبی که مراحل درمان یک بیمار چندمشکلی در آن انجام می‌شوند؛ هر فاز شرایط فنیِ لازم برای فاز بعد را می‌سازد، پس جابه‌جا شدنشان کار فاز بعدی را باطل یا تکراری می‌کند.",
-   "use_when": "مقاله خودِ ترتیب یا زمان‌بندیِ مراحل را موضوع قرار دهد — کدام کار پیش از کدام، و اگر رعایت نشود چه از دست می‌رود — نه فقط محتوای یکی از مراحل.",
-   "aliases": [
-    "treatment sequencing",
-    "sequence of treatment",
-    "ترتیب درمان",
-    "فازبندی درمان",
-    "فازهای درمان",
-    "توالی فازها",
-    "treatment sequence",
-    "سکانس درمان",
-    "ترتیب مراحل درمان",
-    "treatment phasing"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 8,
-   "content_ids": [
-    "sharehub/share-19",
-    "insight/insight-77",
-    "chairside/chairside-39",
-    "insight/insight-95",
-    "chairside/chairside-52",
-    "chairside/chairside-56",
-    "chairside/chairside-58",
-    "chairside/chairside-62"
-   ]
-  },
-  {
    "key": "سوپرااراپشن",
    "tag": "#سوپرااراپشن",
    "domain": "clinical",
@@ -5904,6 +5909,33 @@
     "episodes/episode-136",
     "notecast/episode-9",
     "notecast/episode-10"
+   ]
+  },
+  {
+   "key": "برداشت_ترمیم",
+   "tag": "#برداشت_ترمیم",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "باز کردنِ کارِ موجود، چون ارزیابیِ واقعی فقط بعد از آن ممکن است.",
+   "use_when": "مقاله برداشتنِ ترمیم را گامِ تشخیصیِ لازم بداند.",
+   "aliases": [
+    "برداشتن ترمیم",
+    "باز کردن ترمیم",
+    "restoration removal",
+    "برداشتن رستوریشن",
+    "برداشت رستوریشن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "insight/insight-14",
+    "chairside/chairside-7",
+    "insight/insight-58",
+    "insight/insight-105",
+    "chairside/chairside-58",
+    "chairside/chairside-62",
+    "chairside/chairside-64"
    ]
   },
   {
@@ -6764,32 +6796,6 @@
    ]
   },
   {
-   "key": "برداشت_ترمیم",
-   "tag": "#برداشت_ترمیم",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "باز کردنِ کارِ موجود، چون ارزیابیِ واقعی فقط بعد از آن ممکن است.",
-   "use_when": "مقاله برداشتنِ ترمیم را گامِ تشخیصیِ لازم بداند.",
-   "aliases": [
-    "برداشتن ترمیم",
-    "باز کردن ترمیم",
-    "restoration removal",
-    "برداشتن رستوریشن",
-    "برداشت رستوریشن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "insight/insight-14",
-    "chairside/chairside-7",
-    "insight/insight-58",
-    "insight/insight-105",
-    "chairside/chairside-58",
-    "chairside/chairside-62"
-   ]
-  },
-  {
    "key": "بیمار_بی_دندان",
    "tag": "#بیمار_بی_دندان",
    "domain": "clinical",
@@ -7017,6 +7023,36 @@
     "insight/insight-110",
     "insight/insight-111",
     "insight/insight-113"
+   ]
+  },
+  {
+   "key": "درمان_بین_رشته_ای",
+   "tag": "#درمان_بین_رشته_ای",
+   "domain": null,
+   "words": 4,
+   "definition": "درمانی که تصمیمش بین دو تخصص تقسیم شده.",
+   "use_when": "مقاله هماهنگی بین تخصص‌ها را مسئله بداند.",
+   "aliases": [
+    "بین رشته ای",
+    "مولتی دیسیپلینری",
+    "interdisciplinary",
+    "multidisciplinary",
+    "چند رشته ای",
+    "اینتردیسیپلینری",
+    "مالتی دیسیپلینری",
+    "درمان چند تخصصی",
+    "میان رشته ای"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "insight/insight-19",
+    "chairside/chairside-2",
+    "insight/insight-38",
+    "chairside/chairside-39",
+    "chairside/chairside-50",
+    "chairside/chairside-64"
    ]
   },
   {
@@ -7920,35 +7956,6 @@
     "dentai/dentai-2",
     "episodes/episode-159-1",
     "chairside/chairside-35"
-   ]
-  },
-  {
-   "key": "درمان_بین_رشته_ای",
-   "tag": "#درمان_بین_رشته_ای",
-   "domain": null,
-   "words": 4,
-   "definition": "درمانی که تصمیمش بین دو تخصص تقسیم شده.",
-   "use_when": "مقاله هماهنگی بین تخصص‌ها را مسئله بداند.",
-   "aliases": [
-    "بین رشته ای",
-    "مولتی دیسیپلینری",
-    "interdisciplinary",
-    "multidisciplinary",
-    "چند رشته ای",
-    "اینتردیسیپلینری",
-    "مالتی دیسیپلینری",
-    "درمان چند تخصصی",
-    "میان رشته ای"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "insight/insight-19",
-    "chairside/chairside-2",
-    "insight/insight-38",
-    "chairside/chairside-39",
-    "chairside/chairside-50"
    ]
   },
   {
@@ -10204,6 +10211,34 @@
    ]
   },
   {
+   "key": "پلان_اکلوژن",
+   "tag": "#پلان_اکلوژن",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "صفحه‌ی اکلوزال و جهت‌گیری‌اش در کل قوس.",
+   "use_when": "مقاله به‌هم‌ریختن یا اصلاحِ پلن اکلوزال را موضوع کند.",
+   "aliases": [
+    "occlusal plane",
+    "صفحه اکلوزال",
+    "پلن اکلوزال",
+    "plane of occlusion",
+    "پلن اکلوژن",
+    "پلین اکلوزال",
+    "اکلوزال پلن",
+    "صفحه اکلوژن",
+    "پلان اکلوزال"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "insight/insight-6",
+    "insight/insight-78",
+    "dentcast-plus/video-17",
+    "chairside/chairside-64"
+   ]
+  },
+  {
    "key": "پوزیشن_ایمپلنت",
    "tag": "#پوزیشن_ایمپلنت",
    "domain": "clinical",
@@ -12453,33 +12488,6 @@
     "dentcast-plus/video-12",
     "dentai/dentai-33",
     "dentcast-plus/video-13"
-   ]
-  },
-  {
-   "key": "پلان_اکلوژن",
-   "tag": "#پلان_اکلوژن",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "صفحه‌ی اکلوزال و جهت‌گیری‌اش در کل قوس.",
-   "use_when": "مقاله به‌هم‌ریختن یا اصلاحِ پلن اکلوزال را موضوع کند.",
-   "aliases": [
-    "occlusal plane",
-    "صفحه اکلوزال",
-    "پلن اکلوزال",
-    "plane of occlusion",
-    "پلن اکلوژن",
-    "پلین اکلوزال",
-    "اکلوزال پلن",
-    "صفحه اکلوژن",
-    "پلان اکلوزال"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "insight/insight-6",
-    "insight/insight-78",
-    "dentcast-plus/video-17"
    ]
   },
   {

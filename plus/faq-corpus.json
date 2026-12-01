@@ -47181,6 +47181,86 @@
           ]
         }
       ]
+    },
+    "chairside/chairside-64": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/chairside/chairside-64.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا کشیدن دندان می‌تواند کمبود فضای عمودی بین دو فک را برای ایمپلنت‌های خلفی جبران کند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. کمبود فضا برای ایمپلنت خلفی، کمبود فضای عمودی بین دو فک است و کشیدن دندان فقط فضای افقی ایجاد می‌کند."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا فضای باقی‌مانده از کشیدن دندان در درمان ارتودنسی خودبه‌خود بسته می‌شود؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. فضای کشیدن خودبه‌خود بسته نمی‌شود و بستن آن به حرکت فعال دندان‌ها نیاز دارد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "در بازسازی گسترده‌ای که از فک بالا شروع می‌شود، آیا پلن اکلوزال پیش از موقعیت دندان‌های قدامی بالا تعیین می‌شود؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. ابتدا موقعیت دندان‌های قدامی بالا و بعد پلن اکلوزال تعیین می‌شود."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "وقتی بعد از ارتودنسی هنوز فضای بازی در قوس مانده و درمان پروتزی قرار است شروع شود، نامه به متخصص ارتودنسی چه فایده‌ای دارد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "همکار ارتودنتیست می‌داند مرحله‌ی پروتز در حال شروع است و اگر نکته‌ای باقی مانده، قبل از آن اصلاح می‌شود. همچنین اگر بستن فضا به هر دلیلی ممکن نباشد، این موضوع قبل از شروع درمان پروتزی برای بیمار روشن می‌شود."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/chairside/chairside-64.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-64.html#flashcards-c1",
+              "name": "نوع فضایی که کشیدن دندان در قوس ایجاد می‌کند",
+              "description": "کشیدن دندان فضای افقی در طول قوس می‌سازد، پس برای جبران کمبود فضای عمودی بین دو فک (مثلاً برای ایمپلنت خلفی) راه‌حل نیست.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-64.html#flashcards-c2",
+              "name": "شرط بسته شدن فضای کشیدن در ارتودنسی",
+              "description": "این فضا بدون مداخله از بین نمی‌رود و تنها با جابه‌جایی فعال دندان‌ها بسته می‌شود.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-64.html#flashcards-c3",
+              "name": "ترتیب مرجع‌ها در بازسازی‌ای که از فک بالا آغاز می‌شود",
+              "description": "موقعیت دندان‌های قدامی بالا نخستین مرجع است و پلن اکلوزال پس از آن مشخص می‌شود.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-64.html#flashcards-c4",
+              "name": "نامه به ارتودنتیست پیش از فاز پروتز",
+              "description": "به ارتودنتیست خبر می‌دهد که فاز پروتز در راه است تا نکات باقی‌مانده پیش از آن اصلاح شود، و اگر هدف باقی‌مانده‌ی ارتودنسی مثل بستن فضا شدنی نباشد، بیمار پیش از شروع درمان پروتزی از آن باخبر می‌شود.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }
