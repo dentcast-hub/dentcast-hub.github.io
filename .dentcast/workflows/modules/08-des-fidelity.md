@@ -791,6 +791,16 @@ never a «بله» to the others.
   split, joined or vanished, a new unit that is neither a caption nor the
   toggle, or a recorded plan in `.dentcast/des-fidelity-plans/` that names the
   old ids — and then the full step runs again.
+- **Units that only vanished** (founder decision: «یه جمع و تفریق ساده است») — an
+  author's section number marked into the presentation layer, a sentence the founder
+  deleted: every later id shifts, and nothing a model judged changed. Do not rerun the
+  page: `python3 tools/des_fidelity_units.py <content_id> --rekey <git revision the
+  record was judged on> --texts texts.json` matches old units to new ones by exact
+  text, keeps every verdict under its new id, drops the vanished units (counts, score
+  and level recomputed), moves the recorded plan the same way, and writes the record
+  only after `--accept` passes it on the page; no model call. It refuses when any unit
+  is new or its text changed: re-key first without that edit, then re-check the edited
+  sentences (`--build --only`, `--vote --base`), or run the full step.
 - **A source text that grows** (spec v3.5 rule 14 — the founder adds pages to an
   excerpt): pass the new `texts.json` with `--vote <dir2> --base <dir1> --texts
   texts.json`. The tool compares it with `<dir1>/input-src<k>.json`; when the old
