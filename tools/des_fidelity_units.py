@@ -1015,6 +1015,128 @@ def carried_base(content_id, base, page_units, k):
     return carry_base(base, page_units, k)
 
 
+def rekey_units(old_units, new_units):
+    """Founder decision: «وقتی ۷ واحد جابجا میشه نیازی
+    نیست کلشو دوباره اجرا کنی، یه جمع و تفریق ساده است». Units that only lost
+    their place — an author's number marked into the presentation layer, a
+    sentence the founder deleted — are matched old → new by their exact text, in
+    order. Returns (mapping old id → new id, vanished old ids, problems). A unit
+    that is new or whose text changed is a problem: it needs a model (Part 3b
+    --only for an edited sentence, the full step for anything else), so nothing
+    is re-keyed when there is one."""
+    old_t = [u["text"] for u in old_units]
+    new_t = [u["text"] for u in new_units]
+    mapping, vanished, problems = {}, [], []
+    sm = difflib.SequenceMatcher(None, old_t, new_t, autojunk=False)
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal":
+            for d in range(i2 - i1):
+                mapping[old_units[i1 + d]["id"]] = new_units[j1 + d]["id"]
+        elif tag == "delete":
+            vanished += [u["id"] for u in old_units[i1:i2]]
+        else:
+            for u in new_units[j1:j2]:
+                problems.append(f"{u['id']} «{u['text'][:60]}» is new or changed on the page")
+    return mapping, vanished, problems
+
+
+def rekey_slot(slot, mapping, vanished):
+    """One stored FIDELITY object re-keyed: every claim on a unit still on the page
+    keeps its verdict under its new id; a claim on a vanished unit drops out and
+    counts, score, level and the Persian lines are recomputed (refold)."""
+    if not isinstance(slot, dict) or "claims" not in slot:
+        return slot
+    gone = set(vanished)
+    claims = []
+    for c in slot["claims"]:
+        if c["id"] in gone:
+            continue
+        if c["id"] not in mapping:
+            sys.exit(f"--rekey: claim {c['id']} is neither on the page nor among the vanished units")
+        claims.append({**c, "id": mapping[c["id"]]})
+    if len(claims) == len(slot["claims"]):
+        return {**slot, "claims": claims}
+    return refold(slot, claims)
+
+
+def rekey_plan(rec, mapping, vanished, old_ref):
+    """The recorded plan with its ids moved the same way; vanished ids dropped, the
+    origin and its receipt kept, the re-key itself recorded beside them."""
+    gone = set(vanished)
+    plan = {k: [mapping[i] for i in ids if i not in gone] for k, ids in (rec.get("plan") or {}).items()}
+    missing = [i for ids in (rec.get("plan") or {}).values() for i in ids if i not in gone and i not in mapping]
+    if missing:
+        sys.exit(f"--rekey: plan ids {missing[:8]} are not units of the old page")
+    log = list(rec.get("rekey") or []) + [{"from_ref": old_ref, "moved": sum(o != n for o, n in mapping.items()),
+                                           "vanished": vanished}]
+    return {**rec, "plan": plan, "rekey": log}
+
+
+def rekey_main(content_id, rec, sources, old_ref, texts_path):
+    """--rekey OLD_REF: move the stored FIDELITY record (and the recorded plan) onto
+    today's unit ids when units only vanished — no model call. The re-keyed
+    result is written only after accept() passes it on this page; otherwise the
+    plan file is put back and nothing changes."""
+    import subprocess  # noqa: PLC0415
+    from dentcast_text_io import read_raw, write_raw, json_replace_value  # noqa: PLC0415
+    fid = rec.get("fidelity")
+    if not fid:
+        sys.exit(f"--rekey: {content_id} has no stored FIDELITY record to move")
+    got = subprocess.run(["git", "show", f"{old_ref}:{content_id}.html"], cwd=ROOT, capture_output=True, text=True)
+    if got.returncode:
+        sys.exit(f"--rekey: cannot read {content_id}.html at {old_ref}: {got.stderr.strip()[:200]}")
+    old_doc = got.stdout
+    pairs = set(judged_quotes(fid))
+    cut = None
+    for legacy in (False, True):
+        ou = split_html(old_doc, sources, legacy)
+        if pairs <= {(u["id"], u["text"]) for u in ou}:
+            cut = legacy
+            break
+    if cut is None:
+        sys.exit(f"--rekey: the stored record was not judged on {content_id}.html at {old_ref} — "
+                 "give the revision the record was made on")
+    nu = split_html((ROOT / f"{content_id}.html").read_text(encoding="utf-8"), sources, cut)
+    mapping, vanished, problems = rekey_units(ou, nu)
+    if problems:
+        sys.exit("--rekey moves units that only lost their place; " + "; ".join(problems[:6])
+                 + (f"; and {len(problems) - 6} more" if len(problems) > 6 else "")
+                 + " — re-key first without the text change, then re-check the edited sentences "
+                   "(--build --only, --vote --base), or run the full step")
+    if not vanished and all(o == n for o, n in mapping.items()):
+        print(json.dumps({"rekey": "nothing moved", "units": len(nu)}, ensure_ascii=False))
+        return
+    new_fid = ([rekey_slot(s, mapping, vanished) for s in fid] if isinstance(fid, list)
+               else rekey_slot(fid, mapping, vanished))
+    pp = plan_path(content_id)
+    old_plan = pp.read_bytes() if pp.exists() else None
+    if old_plan is not None:
+        rec_p = json.loads(old_plan.decode("utf-8"))
+        pp.write_text(json.dumps(rekey_plan(rec_p, mapping, vanished, old_ref), ensure_ascii=False, indent=1) + "\n",
+                      encoding="utf-8")
+    try:
+        mode, plan = assign(nu, sources, content_id)
+        texts = {k.lower(): v for k, v in json.loads(Path(texts_path).read_text(encoding="utf-8")).items()}
+        rep = accept(content_id, sources, nu, mode, plan, new_fid, texts)
+    except SystemExit:
+        if old_plan is not None:
+            pp.write_bytes(old_plan)
+        raise
+    print(rep.render())
+    if rep.failures:
+        if old_plan is not None:
+            pp.write_bytes(old_plan)
+        sys.exit(f"--rekey NOT WRITTEN — {len(rep.failures)} mechanical check(s) failed on the re-keyed result; "
+                 "run the full step")
+    sp = ROOT / "plus/des-scores.json"
+    t = read_raw(sp)
+    write_raw(sp, json_replace_value(t, [content_id, "fidelity"], new_fid))
+    print(json.dumps({"rekey": "written", "from_ref": old_ref, "units": len(nu),
+                      "moved": sum(o != n for o, n in mapping.items()), "vanished": vanished,
+                      "plan": str(pp.relative_to(ROOT)) if old_plan is not None else None},
+                     ensure_ascii=False, indent=1))
+
+
 def rebase(base, runs, page_units, k):
     """Part 3b re-check: the last full voted object stands for every unit the
     founder did not edit, and the new runs cover the edited ones only. Refuse
@@ -1244,6 +1366,11 @@ def main():
                     "whose voted-src<k>.json is in OLD_DIR (founder 2026-11-07): map every old unit to its new id by "
                     "its text, list the caption units to judge now (with --texts/--build DIR: build blocks of those "
                     "only); refuses when any text other than a caption moved")
+    ap.add_argument("--rekey", metavar="OLD_REF", help="founder decision: units only vanished between the git "
+                    "revision OLD_REF (the page the stored record was judged on) and the page now — a number marked "
+                    "into the presentation layer, a sentence the founder deleted. Move the stored FIDELITY record and "
+                    "the recorded plan to today's ids by exact text, drop the vanished units, recompute; write only if "
+                    "--accept passes (needs --texts). Refuses when any unit is new or changed")
     ap.add_argument("--vote", metavar="DIR", help="majority-vote DIR/out-src<k>-<run>.json (runs 1-2 full, run 3 the "
                     "units they disagree on) into DIR/voted-src<k>.json; DIR/review.json holds the stronger-model "
                     "review of every flagged unit; DIR/adjudicate.json "
@@ -1297,6 +1424,11 @@ def main():
             sys.exit("refusing to build or vote FIDELITY for an audio episode")
         return
     sources = rec["sources"]
+    if a.rekey:
+        if not a.texts:
+            sys.exit("--rekey needs --texts: the re-keyed result is accepted on this page before it is written")
+        rekey_main(a.content_id, rec, sources, a.rekey, a.texts)
+        return
     units = split_page(a.content_id, sources)  # keeps the cut its stored record was judged on
     mode, plan = assign(units, sources, a.content_id)
     if a.pack or a.accept:
