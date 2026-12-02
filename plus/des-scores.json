@@ -72078,5 +72078,416 @@
     "fidelity": [
       null
     ]
+  },
+  "sharehub/share-66": {
+    "scored_at": "2026-12-02",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "The Classification and Selection of Adhesive Agents; an Overview for the General Dentist",
+          "authors": "Naji Ziad Arandi",
+          "year": 2023,
+          "journal": "Clinical, Cosmetic and Investigational Dentistry",
+          "doi": "10.2147/CCIDE.S425024"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 15,
+          "anchor": "narrative review with a described literature search but no systematic screening, appraisal or synthesis (THERAPY narrative review row, 15); primary stated aim is selecting the adhesive for a clinical indication, so THERAPY rather than MATERIAL, whose table has no narrative-review row",
+          "evidence_quote": "This paper reviews the published literature retrieved from PubMed, Google Scholar, and Scopus"
+        },
+        "q_method": {
+          "tool": "AMSTAR-2",
+          "domains": [
+            {
+              "domain": "protocol registered before commencement",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "absent: Materials and Method (database search → search terms → retrieval → reference-list cross-referencing → language/full-text limit), Abstract and Disclosure were read; no protocol, registration, PROSPERO or a-priori plan wording anywhere in the text"
+            },
+            {
+              "domain": "adequacy of the literature search",
+              "rating": "some_concerns",
+              "evidence_quote": "A literature search was carried out in Google Scholar, PubMed and Scopus on the classification of adhesive agents.",
+              "note": "at least 2 databases (PubMed, Scopus), keywords and reference-list screening are described, so no 3b-i threshold applies; but no full search strings are given and the English-only restriction is not justified"
+            },
+            {
+              "domain": "justification for excluding individual studies",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "3b-iii line 3: no list of excluded full-text studies; (a) is missing: there is no screening account with counts and no flow diagram, only a statement that titles and abstracts were screened; (b) is only partial: the sole criterion is English full-text articles. Read: Abstract, Materials and Method, Review, Conclusion"
+            },
+            {
+              "domain": "risk of bias assessment of included studies",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "absent: no appraisal step in Materials and Method (search → terms → retrieval → cross-referencing → limits); no quality, bias, appraisal or critical-assessment wording anywhere in the text"
+            },
+            {
+              "domain": "appropriateness of meta-analytical methods",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "absent: no synthesis method of any kind (no meta-analysis, no structured qualitative synthesis) described in Materials and Method or elsewhere; findings are narrated from cited studies"
+            },
+            {
+              "domain": "assessment of publication bias",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "absent: no publication bias, small-study effect, funnel plot or grey-literature wording in Materials and Method, Review or Conclusion"
+            }
+          ],
+          "multiplier": 0.3
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding of tested product",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "The author reports no conflicts of interest in this work.",
+            "note": "a CoI statement is present; no manufacturer funding is reported"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "applies to RCTs only; this is a review"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable to a secondary study"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "source text states no follow-up duration for any survival or durability claim it reports, so no short-follow-up flaw is quotable"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 5,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "این مقاله امتیاز ۵ از ۱۰۰ و باند E (سطح زمینه یا نظر) را در نوع سؤال THERAPY گرفته است.",
+        "interpretation_fa": "این مقاله یک narrative review است. جستجوی منابع را شرح می‌دهد، اما غربالگری شمارش‌شده، ارزیابی کیفیت مطالعات و روش سنتز ندارد. ارزش اصلی آن طبقه‌بندی ادهزیوهای ER، SE و universal و جدول‌های محصول و پروتکل کاربرد است، که جنبه‌ی MATERIAL هم دارد. برای آموزش مفاهیم پایه مفید است، نه برای اثبات برتری یک ادهزیو."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Classification review of dental adhesive systems: from the IV generation to the universal type",
+          "authors": "Eshrak Sofan, Afrah Sofan, Gaspare Palaia, Gianluca Tenore, Umberto Romeo, Guido Migliau",
+          "year": 2017,
+          "journal": "Annali di Stomatologia",
+          "doi": "10.11138/ads/2017.8.1.001"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 15,
+          "anchor": "narrative review of dental adhesive systems with no Methods section (THERAPY narrative review row, 15); primary stated aim is helping clinicians choose bonding agents for clinical outcomes, secondary MATERIAL aspect noted in interpretation",
+          "evidence_quote": "This review about adhesive dentistry describes all the"
+        },
+        "q_method": {
+          "tool": "AMSTAR-2",
+          "domains": [
+            {
+              "domain": "protocol registered before commencement",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "no Methods section; read Summary, Introduction, History and Evolution, Smear layer, Variables, C-factor, Classification (generation, clinical step, strategy), Etch and Rinse, Self-etch, Universal adhesive systems, Conclusions; no protocol, registration or PROSPERO wording anywhere"
+            },
+            {
+              "domain": "adequacy of the literature search",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "no search strategy in any section read (Summary through Conclusions); no database (MEDLINE, PubMed, Embase, Cochrane), search terms or date range named anywhere in the text"
+            },
+            {
+              "domain": "justification for excluding individual studies",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "3b-iii: neither (a) a screening account with counts nor (b) inclusion/exclusion criteria is reported; no Methods section, no flow diagram, no eligibility wording in Summary, Introduction or Conclusions"
+            },
+            {
+              "domain": "risk of bias assessment of included studies",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "no appraisal step anywhere; read all sections from Summary to Conclusions; no quality, bias, appraisal or critical-assessment wording applied to the cited studies"
+            },
+            {
+              "domain": "appropriateness of meta-analytical methods",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "no statistical synthesis described in any section; no pooling model, heterogeneity test or meta-analysis wording; the cited 'pooled data studies' are not the review's own analysis"
+            },
+            {
+              "domain": "assessment of publication bias",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "no funnel plot, small-study or publication-bias wording anywhere in the text (Summary through Conclusions)"
+            }
+          ],
+          "multiplier": 0.3
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / commercial funding",
+            "base_points": 8,
+            "points": 1,
+            "evidence_quote": "",
+            "note": "read the author block, corresponding-author block, end of Conclusions and the area before References; no conflict-of-interest, funding or disclosure statement anywhere (checked for ligature forms too); scaled max(1, round_half_up(8 x 15 / 100)) = 1"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "applies to RCTs only; this is a narrative review"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable to a secondary study"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "source text does not state a follow-up duration for its clinical durability claims, so no short follow-up is quotable"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 4,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "این مقاله امتیاز DES برابر ۴ و باند E در نوع سؤال THERAPY گرفت.",
+        "interpretation_fa": "این یک narrative review بدون بخش Methods است: جست‌وجوی منابع، معیار انتخاب و ارزیابی کیفیت مطالعات گزارش نشده و بیانیه‌ی conflict of interest ندارد. ارزشش در طبقه‌بندی نسل‌ها و استراتژی‌های adhesive (etch-and-rinse، self-etch، universal) و مرور شیمی monomerهاست. داده‌های bond strength آن بیشتر in vitro است و جنبه‌ی MATERIAL هم دارد، پس برای مقایسه‌ی بالینی ادهزیوها پشتوانه‌ی مستقیم نیست."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Principles of Adhesion & Bonding",
+          "authors": "Miller M",
+          "year": 2025,
+          "journal": "Dental Advisor",
+          "doi": ""
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 15,
+          "anchor": "narrative review by a single clinician author in a trade publication, no methods section and no reference list (THERAPY narrative review row, 15)",
+          "evidence_quote": "Author: Dr. Matthew Miller, Clinical Ambassador"
+        },
+        "q_method": {
+          "tool": "AMSTAR-2",
+          "domains": [
+            {
+              "domain": "protocol registered before commencement",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "Read the whole article: the opening narrative on total-etch, self-etch and universal adhesives, the product table, Basic Principles of Adhesion & Bonding, The Role of Surface Treatments in Bonding, Not All Primers are the Same, Advantages of Built-in Primers, Managing the Hybrid Layer, The Importance of Accurate Light Curing, and Final Thoughts. The article has no Methods section, and no protocol, registration or PROSPERO wording appears anywhere."
+            },
+            {
+              "domain": "adequacy of the literature search",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "The same sections were read. No database, search strategy or search terms are named, and the article carries no reference list. The literature is invoked only generically (\"extensive data supporting their effectiveness\") without any source."
+            },
+            {
+              "domain": "justification for excluding individual studies",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "3b-iii: (a) there is no screening account with counts and no flow diagram, and (b) there are no inclusion or exclusion criteria. Both halves are missing. The article selects no studies at all; it is narrative text."
+            },
+            {
+              "domain": "risk of bias assessment of included studies",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "No appraisal step exists, since there is no Methods section, and no quality, bias or appraisal wording appears anywhere in the article. The embedded \"Independent Test Results\" bond-strength charts are shown without specimen numbers, protocol or statistics within the article."
+            },
+            {
+              "domain": "appropriateness of meta-analytical methods",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "No synthesis method of any kind is described. There is no pooling, model or heterogeneity wording in any section of the article."
+            },
+            {
+              "domain": "assessment of publication bias",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "There is no publication-bias, funnel-plot or small-study wording anywhere in the article or its Final Thoughts."
+            }
+          ],
+          "multiplier": 0.3
+        },
+        "penalties": [
+          {
+            "item": "conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 1,
+            "evidence_quote": "",
+            "note": "The Miller article carries no conflict-of-interest or funding statement, and the word \"conflict\" appears nowhere in the text. The issue's only funding lines (\"Research supported by SciCan Ltd.\", \"Research supported by Kuraray Noritake\") belong to separate research reports, and the \"Sponsored\" labels belong to the advertorial pages. \"Independent Test Results\" is a claim of independence, not a disclosure. Scaled: max(1, round_half_up(8×15÷100)) = 1."
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "Not applicable. This row covers RCTs only."
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "Not applicable to a secondary study."
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "The source text does not address follow-up duration. Its longevity statements cite no study and no follow-up period, so no short follow-up is quotable."
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 4,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "امتیاز DES این مقاله ۴ از ۱۰۰ است و در باند E (سطح زمینه و نظر) با نوع سؤال THERAPY قرار می‌گیرد.",
+        "interpretation_fa": "این متن یک narrative review در یک نشریه‌ی تجاری است. Methods، جست‌وجوی منابع و فهرست رفرنس ندارد، و روش آزمون نمودارهای bond strength آن گزارش نشده است. ارزشش در جمع‌بندی آموزشی اصول adhesion است: isolation، آماده‌سازی سطح، primer، hybrid layer و light curing. جنبه‌ی MATERIAL آن هم بدون روش آمده است."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "MATERIAL",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Update on Adhesion – Universal Bonding Agents and Resin Cements",
+          "authors": "",
+          "year": 2014,
+          "journal": "The Dental Advisor",
+          "doi": ""
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 45,
+          "anchor": "Trade-publication update reporting the publisher's own in-house shear bond strength tests with no protocol described: no specimen preparation, specimen count, loading method or aging (MATERIAL in-vitro with incomplete protocol description row, 45)",
+          "evidence_quote": "In-vitro testing of universal bonding agents was performed by"
+        },
+        "q_method": {
+          "tool": "QUIN",
+          "domains": [
+            {
+              "domain": "clearly stated aims",
+              "rating": "some_concerns",
+              "evidence_quote": "THE DENTAL ADVISOR reviews the characteristics and properties of universal",
+              "note": "The aim is stated for the issue as a whole. No specific aim or hypothesis is stated for the bond strength testing."
+            },
+            {
+              "domain": "sample size justification",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "Read the main-topic text, Tables 1-4 and their legends, and the 'What does the Lab data show?' section. No specimen count per group, power calculation or stated reason for a specimen number appears anywhere. The searched wording included specimen, sample, n=, power and per group."
+            },
+            {
+              "domain": "randomization / allocation of specimens",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "Read the same sections. No description of how specimens or teeth were prepared or assigned to groups, and no random, allocat or assign wording, appears anywhere in the text."
+            },
+            {
+              "domain": "operator and assessor blinding",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "Read the same sections. No mention of who prepared or tested the specimens, and no blind, mask, operator or examiner wording in connection with the lab tests."
+            },
+            {
+              "domain": "appropriate statistical analysis",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "The tables report single MPa values only. There is no SD, test statistic, p value, statistical method or significance wording anywhere in the main topic or tables."
+            },
+            {
+              "domain": "conflict of interest / funding",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "Read the full issue, including the masthead/publisher block, the editor's desk, the main topic, the evaluations and the acknowledgements. There is no conflict-of-interest, disclosure, funding or sponsorship statement. The search allowed for ligature/extraction artifacts such as 'conﬂict' and split words like 'Th is'. The issue carries manufacturer product-description blocks beside its test data."
+            }
+          ],
+          "multiplier": 0.3
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "covered in Q_method"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: RCTs only"
+          },
+          {
+            "item": "no sample size justification / specimen count",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "covered in Q_method"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 1,
+            "evidence_quote": "Long-term performance studies conducted by THE DENTAL ADVISOR for self-adhesive and adhesive resin cements have shown excellent",
+            "note": "Long-term clinical performance is claimed, but Table 4 gives only 2 years of observation for G-CEM Automix and PANAVIA SA CEMENT, which is under 3y for a durability claim. Scaled: max(1, round_half_up(3×45/100)) = 1."
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 13,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "امتیاز DES این منبع ۱۳ از ۱۰۰ است و در باند E (سطح پس‌زمینه و نظر) برای پرسش از نوع MATERIAL قرار می‌گیرد.",
+        "interpretation_fa": "این شماره‌ی The Dental Advisor داده‌های shear bond strength آزمایشگاه خود را گزارش می‌کند. پروتکل، تعداد نمونه، آمار و اعلام تعارض منافع در آن نیامده است. ارزشش در معرفی دسته‌بندی universal bonding agentها و انواع resin cement است، نه در اثبات برتری یک محصول. داده‌های بالینی آن ارزیابی مشاوران است و بخشی از آن‌ها فقط یک سال پیگیری دارد."
+      }
+    ],
+    "fidelity": [
+      null,
+      null,
+      null,
+      null
+    ]
   }
 }
