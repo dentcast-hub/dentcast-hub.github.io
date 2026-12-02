@@ -72609,12 +72609,12 @@
           },
           {
             "id": "u36",
-            "claim_quote": "راه‌حل، استفاده از محصولی است که کارخانه برای همین کار ساخته، یا مخلوط کردن باندینگ با اکتیواتور همان کارخانه است [1].",
+            "claim_quote": "راه‌حل، استفاده از محصولی است که کارخانه برای همین کار ساخته، به شرط اینکه خود باندینگ جداگانه لایت کیور شود، یا مخلوط کردن باندینگ با اکتیواتور همان کارخانه است؛ اکتیواتور مایع جداگانه‌ای است که قبل از مصرف با باندینگ مخلوط می‌شود و آن را با مواد سلف‌کیور و دوال‌کیور سازگار می‌کند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
             "source_quote": "Some simplified adhesives are specially formulated for use in combination\nwith their proprietary dual or self-cure composites with separate light curing of the adhesive as a must (eg, Clearfil S3\nBond Plus/ Clearfil DC Core Plus, Kuraray Dental).",
             "source_ref": null,
-            "note": "activator option stated in the next sentence (AdheSE/AdheSE DC)"
+            "note": "Three halves, all addressed and all matching (F3). The quoted sentence states the proprietary product with separate light curing of the adhesive. The activator half is stated by the next sentence (\"Other SE bonding systems claim incompatibility with self-cured or dual-cured composites is eliminated by mixing the adhesive with a dual-cure or self-cure activator\"). It is also stated plainly for universal adhesives (\"Some manufacturers provide a dual-cure activator that should be mixed with the universal adhesive if it is to be used with an amine-containing cement or buildup material.\"). 'claim' is not on the closed hedge list."
           },
           {
             "id": "u38",
