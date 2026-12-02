@@ -72618,12 +72618,12 @@
           },
           {
             "id": "u39",
-            "claim_quote": "تفاوت اصلی این سه روش در برخورد با اسمیر لایر و نحوه‌ی آماده‌سازی سطح دندان است [1].",
-            "verdict": "ALTERED",
-            "change_kind": "GROUP_OR_COMPARATOR_CHANGED",
+            "claim_quote": "تفاوت اصلی توتال اچ و سلف اچ در برخورد با اسمیر لایر و نحوه‌ی آماده‌سازی سطح دندان است [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
             "source_quote": "Adhesive agents can be classified as etch-and-rinse, self-etch, or “multi-mode”\naccording to their approach to interacting with the smear layer, and each approach can be further classified according to the number of\nclinical steps required during application.",
             "source_ref": null,
-            "note": "the page's three methods are total etch, selective etch and self etch; the source's smear-layer classification is ER, SE and multi-mode (universal)"
+            "note": "one predicate with two objects (F3), so one claim. The source makes the approach to the smear layer the criterion that separates ER from SE, which is the same proposition as the main difference. The surface-preparation half is the same distinction: separate phosphoric acid etch and rinse for ER, against acidic monomers that etch and prime at the same time and leave the smear layer for SE."
           },
           {
             "id": "u41",
@@ -73437,8 +73437,8 @@
           }
         ],
         "counts": {
-          "matches": 98,
-          "altered": 1,
+          "matches": 99,
+          "altered": 0,
           "reversed": 0,
           "not_in_source": 4,
           "not_assessable": 0,
@@ -73446,12 +73446,12 @@
           "not_a_claim": 2
         },
         "assessable": 99,
-        "fidelity_score": 99,
+        "fidelity_score": 100,
         "level": "HIGH",
         "provisional": false,
         "source_conclusion": "Hence, the practitioner must be kept continuously updated.",
-        "fact_fa": "از ۹۹ ادعایی که منبع به آن پرداخته‌اند، ۹۸ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۴ جمله‌ی دیگر در منبع نیامده است.",
-        "interpretation_fa": "موارد تغییریافته یا برعکس: «تفاوت اصلی این سه روش در برخورد با اسمیر لایر و نح…» (گروه مقایسه متفاوت)."
+        "fact_fa": "از ۹۹ ادعایی که منبع به آن پرداخته‌اند، ۹۹ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۴ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       },
       {
         "des_version": "3.7",
