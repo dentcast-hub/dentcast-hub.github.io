@@ -538,7 +538,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 61,
+   "count": 62,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -600,7 +600,8 @@
     "chairside/chairside-62",
     "chairside/chairside-63",
     "chairside/chairside-64",
-    "chairside/chairside-65"
+    "chairside/chairside-65",
+    "chairside/chairside-66"
    ]
   },
   {
@@ -1008,7 +1009,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 50,
+   "count": 51,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -1059,7 +1060,8 @@
     "chairside/chairside-49",
     "chairside/chairside-50",
     "chairside/chairside-51",
-    "chairside/chairside-52"
+    "chairside/chairside-52",
+    "chairside/chairside-66"
    ]
   },
   {
@@ -2809,6 +2811,43 @@
    ]
   },
   {
+   "key": "حفظ_دندان",
+   "tag": "#حفظ_دندان",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "نگه داشتنِ دندانِ questionable در برابر کشیدن و جایگزینی.",
+   "use_when": "مقاله بین حفظ و کشیدن تصمیم بگیرد.",
+   "aliases": [
+    "tooth preservation",
+    "نگه داشتن دندان",
+    "tooth retention"
+   ],
+   "variants": [
+    "#نگهداری_دندان"
+   ],
+   "co_tags": [],
+   "count": 17,
+   "content_ids": [
+    "episodes/episode-150-2",
+    "episodes/episode-151",
+    "metanotes/meta-6",
+    "episodes/episode-152",
+    "episodes/episode-153",
+    "chairside/chairside-4",
+    "chairside/chairside-13",
+    "chairside/chairside-16",
+    "chairside/chairside-21",
+    "chairside/chairside-30",
+    "insight/insight-76",
+    "insight/insight-93",
+    "chairside/chairside-44",
+    "sharehub/share-43",
+    "sharehub/share-50",
+    "sharehub/share-62",
+    "chairside/chairside-66"
+   ]
+  },
+  {
    "key": "قالب_گیری_دیجیتال",
    "tag": "#قالب‌گیری_دیجیتال",
    "domain": "clinical",
@@ -2971,42 +3010,6 @@
    ]
   },
   {
-   "key": "حفظ_دندان",
-   "tag": "#حفظ_دندان",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "نگه داشتنِ دندانِ questionable در برابر کشیدن و جایگزینی.",
-   "use_when": "مقاله بین حفظ و کشیدن تصمیم بگیرد.",
-   "aliases": [
-    "tooth preservation",
-    "نگه داشتن دندان",
-    "tooth retention"
-   ],
-   "variants": [
-    "#نگهداری_دندان"
-   ],
-   "co_tags": [],
-   "count": 16,
-   "content_ids": [
-    "episodes/episode-150-2",
-    "episodes/episode-151",
-    "metanotes/meta-6",
-    "episodes/episode-152",
-    "episodes/episode-153",
-    "chairside/chairside-4",
-    "chairside/chairside-13",
-    "chairside/chairside-16",
-    "chairside/chairside-21",
-    "chairside/chairside-30",
-    "insight/insight-76",
-    "insight/insight-93",
-    "chairside/chairside-44",
-    "sharehub/share-43",
-    "sharehub/share-50",
-    "sharehub/share-62"
-   ]
-  },
-  {
    "key": "سایش_دندان",
    "tag": "#سایش_دندان",
    "domain": "clinical",
@@ -3122,6 +3125,43 @@
     "insight/insight-74",
     "insight/insight-88",
     "sharehub/share-57"
+   ]
+  },
+  {
+   "key": "اوردنچر",
+   "tag": "#اوردنچر",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "پروتزِ متحرکِ کاملِ متکی بر ایمپلنت یا ریشه با اتچمنت.",
+   "use_when": "مقاله اوردنچر را موضوع داشته باشد.",
+   "aliases": [
+    "overdenture",
+    "اوردنچور",
+    "over denture",
+    "ایمپلنت متحرک",
+    "دنچر متکی بر ایمپلنت",
+    "اووردنچر",
+    "اور دنچر"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 15,
+   "content_ids": [
+    "episodes/episode-27",
+    "episodes/episode-50",
+    "episodes/episode-51",
+    "episodes/episode-52",
+    "episodes/episode-144-1",
+    "episodes/episode-147-6",
+    "litecast/lite-CAST2",
+    "litecast/lite-CAST4",
+    "notecast/episode-27",
+    "chairside/chairside-8",
+    "chairside/chairside-11",
+    "dentai/dentai-34",
+    "chairside/chairside-38",
+    "sharehub/share-50",
+    "chairside/chairside-66"
    ]
   },
   {
@@ -3350,42 +3390,6 @@
     "notecast/episode-6",
     "dentai/dentai-8",
     "dentai/dentai-16"
-   ]
-  },
-  {
-   "key": "اوردنچر",
-   "tag": "#اوردنچر",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "پروتزِ متحرکِ کاملِ متکی بر ایمپلنت یا ریشه با اتچمنت.",
-   "use_when": "مقاله اوردنچر را موضوع داشته باشد.",
-   "aliases": [
-    "overdenture",
-    "اوردنچور",
-    "over denture",
-    "ایمپلنت متحرک",
-    "دنچر متکی بر ایمپلنت",
-    "اووردنچر",
-    "اور دنچر"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 14,
-   "content_ids": [
-    "episodes/episode-27",
-    "episodes/episode-50",
-    "episodes/episode-51",
-    "episodes/episode-52",
-    "episodes/episode-144-1",
-    "episodes/episode-147-6",
-    "litecast/lite-CAST2",
-    "litecast/lite-CAST4",
-    "notecast/episode-27",
-    "chairside/chairside-8",
-    "chairside/chairside-11",
-    "dentai/dentai-34",
-    "chairside/chairside-38",
-    "sharehub/share-50"
    ]
   },
   {
@@ -5235,6 +5239,39 @@
    ]
   },
   {
+   "key": "پروتز_پارسیل",
+   "tag": "#پروتز_پارسیل",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "پروتز پارسیل متحرک و الزاماتش روی پایه‌ها.",
+   "use_when": "مقاله طراحیِ RPD یا پایه‌هایش را موضوع کند.",
+   "aliases": [
+    "RPD",
+    "پارسیل",
+    "پروتز پارسیل متحرک",
+    "partial denture",
+    "پارسیل دفینیتیو",
+    "removable partial denture",
+    "پارسیل دنچر",
+    "پروتز متحرک پارسیل",
+    "آر پی دی"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 9,
+   "content_ids": [
+    "episodes/episode-126-1",
+    "insight/insight-58",
+    "dentai/dentai-35",
+    "insight/insight-96",
+    "insight/insight-105",
+    "metanotes/meta-23",
+    "sharehub/share-55",
+    "sharehub/share-57",
+    "chairside/chairside-66"
+   ]
+  },
+  {
    "key": "پیچ_اباتمنت",
    "tag": "#پیچ_اباتمنت",
    "domain": "clinical",
@@ -5725,38 +5762,6 @@
    ]
   },
   {
-   "key": "پروتز_پارسیل",
-   "tag": "#پروتز_پارسیل",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "پروتز پارسیل متحرک و الزاماتش روی پایه‌ها.",
-   "use_when": "مقاله طراحیِ RPD یا پایه‌هایش را موضوع کند.",
-   "aliases": [
-    "RPD",
-    "پارسیل",
-    "پروتز پارسیل متحرک",
-    "partial denture",
-    "پارسیل دفینیتیو",
-    "removable partial denture",
-    "پارسیل دنچر",
-    "پروتز متحرک پارسیل",
-    "آر پی دی"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 8,
-   "content_ids": [
-    "episodes/episode-126-1",
-    "insight/insight-58",
-    "dentai/dentai-35",
-    "insight/insight-96",
-    "insight/insight-105",
-    "metanotes/meta-23",
-    "sharehub/share-55",
-    "sharehub/share-57"
-   ]
-  },
-  {
    "key": "پوسیدگی",
    "tag": "#پوسیدگی",
    "domain": "clinical",
@@ -5914,6 +5919,43 @@
     "insight/insight-79",
     "chairside/chairside-50",
     "insight/insight-122"
+   ]
+  },
+  {
+   "key": "انتخاب_پایه",
+   "tag": "#انتخاب_پایه",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "انتخاب و ارزیابیِ دندان‌های طبیعیِ پایه برای بریج، پارسیل یا اسپلینت — طولِ ریشه و ساپورتِ استخوانی، طولِ اسپن و قانونِ Ante، هم‌سطح بودنِ پایه‌های اسپلینت‌شده، و نبودِ مجهول زیرِ روکش یا پست‌وکورِ پایه.",
+   "use_when": "مقاله تعیین کند کدام دندان می‌تواند پایه‌ی بریج/پارسیل/اسپلینت باشد یا کفایتِ یک دندانِ پایه را بسنجد. انتخابِ اباتمنتِ ایمپلنت #انتخاب_اباتمنت است.",
+   "aliases": [
+    "ارزیابی پایه",
+    "انتخاب دندان پایه",
+    "ارزیابی دندان پایه",
+    "انتخاب پایه ها",
+    "کفایت پایه",
+    "پایه کافی",
+    "کدوم دندان پایه",
+    "abutment tooth selection",
+    "abutment teeth selection",
+    "abutment evaluation",
+    "ante's law",
+    "ante law",
+    "antes law",
+    "قانون انته",
+    "قانون آنته"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "chairside/chairside-20",
+    "insight/insight-55",
+    "chairside/chairside-26",
+    "metanotes/meta-23",
+    "sharehub/share-49",
+    "chairside/chairside-63",
+    "chairside/chairside-66"
    ]
   },
   {
@@ -6761,42 +6803,6 @@
     "notecast/episode-31",
     "insight/insight-47",
     "insight/insight-86"
-   ]
-  },
-  {
-   "key": "انتخاب_پایه",
-   "tag": "#انتخاب_پایه",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "انتخاب و ارزیابیِ دندان‌های طبیعیِ پایه برای بریج، پارسیل یا اسپلینت — طولِ ریشه و ساپورتِ استخوانی، طولِ اسپن و قانونِ Ante، هم‌سطح بودنِ پایه‌های اسپلینت‌شده، و نبودِ مجهول زیرِ روکش یا پست‌وکورِ پایه.",
-   "use_when": "مقاله تعیین کند کدام دندان می‌تواند پایه‌ی بریج/پارسیل/اسپلینت باشد یا کفایتِ یک دندانِ پایه را بسنجد. انتخابِ اباتمنتِ ایمپلنت #انتخاب_اباتمنت است.",
-   "aliases": [
-    "ارزیابی پایه",
-    "انتخاب دندان پایه",
-    "ارزیابی دندان پایه",
-    "انتخاب پایه ها",
-    "کفایت پایه",
-    "پایه کافی",
-    "کدوم دندان پایه",
-    "abutment tooth selection",
-    "abutment teeth selection",
-    "abutment evaluation",
-    "ante's law",
-    "ante law",
-    "antes law",
-    "قانون انته",
-    "قانون آنته"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "chairside/chairside-20",
-    "insight/insight-55",
-    "chairside/chairside-26",
-    "metanotes/meta-23",
-    "sharehub/share-49",
-    "chairside/chairside-63"
    ]
   },
   {
@@ -8529,6 +8535,35 @@
     "episodes/episode-92",
     "episodes/episode-93",
     "episodes/episode-94"
+   ]
+  },
+  {
+   "key": "کشیدن_و_ایمپلنت",
+   "tag": "#کشیدن_و_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "کشیدنِ دندانِ غیرقابل بازسازی و جایگزینی با ایمپلنت، به‌عنوان انتخابِ استاندارد.",
+   "use_when": "مقاله این مسیر را در برابر حفظِ دندان توجیه کند.",
+   "aliases": [
+    "کشیدن و جایگزینی",
+    "extraction and implant",
+    "اکستراکشن و ایمپلنت",
+    "extract and implant",
+    "extract and replace",
+    "extraction and replacement",
+    "کشیدن و کاشت",
+    "کشیدن دندان و ایمپلنت",
+    "اکسترکشن و ایمپلنت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "episodes/episode-150-2",
+    "insight/insight-7",
+    "insight/insight-13",
+    "chairside/chairside-37",
+    "chairside/chairside-66"
    ]
   },
   {
@@ -10384,34 +10419,6 @@
     "insight/insight-29",
     "metanotes/meta-12",
     "notecast/episode-37"
-   ]
-  },
-  {
-   "key": "کشیدن_و_ایمپلنت",
-   "tag": "#کشیدن_و_ایمپلنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "کشیدنِ دندانِ غیرقابل بازسازی و جایگزینی با ایمپلنت، به‌عنوان انتخابِ استاندارد.",
-   "use_when": "مقاله این مسیر را در برابر حفظِ دندان توجیه کند.",
-   "aliases": [
-    "کشیدن و جایگزینی",
-    "extraction and implant",
-    "اکستراکشن و ایمپلنت",
-    "extract and implant",
-    "extract and replace",
-    "extraction and replacement",
-    "کشیدن و کاشت",
-    "کشیدن دندان و ایمپلنت",
-    "اکسترکشن و ایمپلنت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "episodes/episode-150-2",
-    "insight/insight-7",
-    "insight/insight-13",
-    "chairside/chairside-37"
    ]
   },
   {
