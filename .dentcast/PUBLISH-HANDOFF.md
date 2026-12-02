@@ -4,7 +4,7 @@ Semantic progress and evidence; current Git facts are read from Git.
 - Schema: publish-handoff-v3
 - Content: "sharehub/share-66"
 - Status: in_progress
-- Next canonical step: "C.4.13"
+- Next canonical step: "C.4.7"
 - Blocker: null
 
 The structured record preserves semantic decisions, approvals, scientific results, step outcomes and external actions.
@@ -51,6 +51,12 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
           "message": "M1",
           "question": "Drive connector cannot move/rename the founder uploads; founder moves 3 PDFs into biomimetic/Bonding and renames them",
           "step": "C.4.10.1"
+        },
+        {
+          "answered": false,
+          "message": "M3b",
+          "question": "3 ALTERED sentences (u4, u36, u112): \u0627\u0635\u0644\u0627\u062d \u06a9\u0646 / \u062e\u0648\u062f\u0645 \u0645\u06cc\u200c\u0646\u0648\u06cc\u0633\u0645 / \u0627\u062f\u0627\u0645\u0647 \u0628\u062f\u0647",
+          "step": "C.4.13"
         }
       ],
       "unrelated_changes": [],
@@ -328,9 +334,18 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
         "status": "completed"
       },
       {
-        "evidence": [],
+        "evidence": [
+          "DES v3.7, 4 SOURCE calls (claude -p, opus -> claude-opus-5-5, system prompt .dentcast/des-v3.7-knowledge.md sha256 709be964\u2026): Arandi 5/E, Sofan 4/E, DA2025 4/E, DA2014 13/E, all FULL_TEXT, des_repair no UNVERIFIED, guard ok, des-text ok (1 interpretation_fa sentence fixed in src4: two-year -> one-year follow-up). Fidelity: orphan sweep (4 opus calls, plan recorded), 4 sweeper runs, --vote, --accept 77/77 passed, installed; levels HIGH 99/98/100/100; ALTERED u4,u36,u112 -> M3b"
+        ],
         "id": "C.4.13",
         "module": "08-des-fidelity.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.7",
+        "module": "05-semantic-linking.md",
         "reason": null,
         "status": "started"
       }

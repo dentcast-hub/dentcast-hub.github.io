@@ -72484,10 +72484,1769 @@
       }
     ],
     "fidelity": [
-      null,
-      null,
-      null,
-      null
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u4",
+            "claim_quote": "شماره‌ی نسل فقط نشان می‌دهد آن نوع باندینگ در چه دوره‌ای ساخته شده است [1، 2]، و نسل بالاتر لزوماً به معنی باندینگ بهتر نیست [1].",
+            "verdict": "ALTERED",
+            "change_kind": "HEDGE_REMOVED",
+            "source_quote": "The concept of “generation” refers\nto “when” and in “what order” the manufacturer developed the adhesive.",
+            "source_ref": null,
+            "note": "F2-i absolute word: the unit adds «فقط» to the definition of generation, and the source states that definition without any absolute. Second half (higher generation does not mean better) MATCHES: «The other problem with referring to adhesive systems by generation is the misconception that the adhesive system will be better as we go higher in generations.» F3 emits ALTERED."
+          },
+          {
+            "id": "u5",
+            "claim_quote": "برای کار بالینی، دانستن شماره‌ی نسل به‌تنهایی کافی نیست.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Searched the Introduction, Review and Conclusion. The source calls generational classification «problematic and unclear» and proposes a smear-layer classification. It never states that knowing the generation alone is insufficient for clinical work. That is a neighbouring proposition with a different predicate."
+          },
+          {
+            "id": "u14",
+            "claim_quote": "مینا ۹۶ درصد وزنش ماده‌ی معدنی است و آب کمی دارد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Enamel is\na homogeneous substrate, by weight percentage, enamel is 96% inorganic matrix and 4% organic material, as well as\nwater, which occupies the free spaces between hydroxyapatite crystals (HA).",
+            "source_ref": null,
+            "note": "Low water content is also stated: «The hydrophobic nature of enamel (due to the low water content)…»"
+          },
+          {
+            "id": "u15",
+            "claim_quote": "برای همین، باند به مینا ساده و قابل پیش‌بینی است [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The hydrophobic nature of enamel (due to\nthe low water content) makes it an ideal and predictable substrate for micromechanical adhesion.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u16",
+            "claim_quote": "عاج ۷۰ درصد ماده‌ی معدنی، ۲۰ درصد ماده‌ی آلی (بیشتر کلاژن) و ۱۰ درصد آب دارد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "On a weight basis, dentine is made up of\n70% inorganic matrix, 20% organic matrix (mainly type 1 collagen), and 10% water.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u17",
+            "claim_quote": "آب و کلاژن زیاد، باند به عاج را سخت‌تر می‌کند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The high protein and water\n166 https://doi.org/10.2147/CCIDE.S425024 C l i n i c a l , C o s m e t i c a n d I n v e s t i g a t i o n a l Dentistry 2023:15\nDovepress Arandi\ncontent of dentin makes it a very heterogeneous and dynamic substrate, increasing the difficulty of the bonding\nprocedure.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u26",
+            "claim_quote": "پرایمر هیدروفیل (آب‌دوست) است و حلال دارد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The primer incorporates one or more hydrophilic monomers with an organic solvent\n(acetone, ethanol, and/or water).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u27",
+            "claim_quote": "کار آن این است که آب را از عاج کنار بزند و راه نفوذ به شبکه‌ی کلاژن را باز کند [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The primer removes the water in the etched dentin and makes it easier for the adhesive\nresin monomers in the primer to penetrate the acid-etched collagen network.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u28",
+            "claim_quote": "باند یک رزین هیدروفوب (آب‌گریز) و بدون حلال است که بعد از پرایمر زده می‌شود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The bonding resin (adhesive resin) is a hydrophobic solvent-free\nunfilled resin applied over the primer and then light-cured.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u32",
+            "claim_quote": "وقتی باند هیدروفوب جداگانه‌ای در کار نباشد، لایه‌ی باندینگ آب‌دوست‌تر می‌شود، آب جذب می‌کند و در طول زمان زودتر تخریب می‌شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "According to the literature, dental adhesives that include a hydrophobic bonding resin as the final step of the\nclinical procedure, that is, 3-step ER adhesives and 2-step SE adhesives, are more stable and produce more durable\nrestorations than their simplified counterparts.",
+            "source_ref": null,
+            "note": "The durability half is stated plainly here. Higher hydrophilicity is stated plainly for 1-step SE. Water passage is stated with a hedge («may function as permeable membranes»), which is a neighbouring proposition (passage, not uptake)."
+          },
+          {
+            "id": "u34",
+            "claim_quote": "بعضی باندینگ‌ها با کامپوزیت‌ها و سمان‌های سلف‌کیور و دوال‌کیور سازگار نیستند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Not all universal adhesives\nare compatible with self-cured or dual-cured resin materials.",
+            "source_ref": null,
+            "note": "The earlier sentences name only self-curing resins or composites. This is the first sentence covering both composites and cements («resin materials»)."
+          },
+          {
+            "id": "u35",
+            "claim_quote": "یعنی مونومرهای اسیدی که روی سطح باندینگ باقی می‌مانند، جلوی سفت شدن کامل این مواد را می‌گیرند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The acid deactivates the aromatic tertiary amines from the dual or self-cure\ncomposite and inhibits their polymerization.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u36",
+            "claim_quote": "این مشکل در باندینگ‌های ساده‌شده (نسل پنج و نسل هفت) دیده می‌شود و وقتی باندینگ و کامپوزیت از دو کارخانه‌ی مختلف باشند، بیشتر پیش می‌آید [1].",
+            "verdict": "ALTERED",
+            "change_kind": "HEDGE_REMOVED",
+            "source_quote": "This may become more problematic when clinician use composites\nand adhesives from different manufacturers.",
+            "source_ref": null,
+            "note": "The source hedges the different-manufacturer half with «may». The unit states it plainly, and no source sentence states it plainly. First half (simplified adhesives) MATCHES: «Moreover, the simplified adhesives are incompatible with dual or chemically activated composite resins.» The mapping to generations 5 and 7 is not stated in the text."
+          },
+          {
+            "id": "u37",
+            "claim_quote": "راه‌حل، استفاده از محصولی است که کارخانه برای همین کار ساخته، یا مخلوط کردن باندینگ با اکتیواتور همان کارخانه است [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Some simplified adhesives are specially formulated for use in combination\nwith their proprietary dual or self-cure composites with separate light curing of the adhesive as a must (eg, Clearfil S3\nBond Plus/ Clearfil DC Core Plus, Kuraray Dental).",
+            "source_ref": null,
+            "note": "The activator alternative is also stated: «Some manufacturers provide a dual-cure activator that should be mixed with the universal adhesive…»"
+          },
+          {
+            "id": "u40",
+            "claim_quote": "تفاوت اصلی این سه روش در برخورد با اسمیر لایر و نحوه‌ی آماده‌سازی سطح دندان است [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Adhesive agents can be classified as etch-and-rinse, self-etch, or “multi-mode”\naccording to their approach to interacting with the smear layer, and each approach can be further classified according to the number of\nclinical steps required during application.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u42",
+            "claim_quote": "در توتال اچ اسید روی مینا و عاج زده می‌شود، در اچ انتخابی فقط روی مینا، و در سلف اچ مرحله‌ی اسید و شستشو وجود ندارد [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "With ER adhesive systems, phosphoric acid is used to etch the enamel and dentin.",
+            "source_ref": null,
+            "note": "«فقط روی مینا» restates an exclusion the source itself makes: «the practitioner should avoid etching the dentine during the enamel bonding.» The self-etch half is also stated: «These adhesives leave the smear layer in place.»"
+          },
+          {
+            "id": "u44",
+            "claim_quote": "در این روش، ابتدا اسید فسفریک روی مینا و عاج قرار می‌گیرد و سپس با آب شسته می‌شود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "With ER adhesive systems, phosphoric acid is used to etch the enamel and dentin.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u45",
+            "claim_quote": "اسید، اسمیر لایر را از روی عاج برمی‌دارد و شبکه‌ی کلاژن را نمایان می‌کند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "On dentine, the acid removes the smear\nlayer and open dentin tubules increasing dentin permeability and demineralizing the most superficial 1–5 μm of dentin,\nleaving behind a network of collagen fibers filled with water left from rinsing the acid.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u46",
+            "claim_quote": "باندینگ باید به داخل این شبکه نفوذ کند تا لایه‌ی هیبرید تشکیل شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The loss of\ninterfibrillar spaces makes it hard for the adhesive monomers to diffuse into the etched dentine structure, resulting in poor\nhybridization and low bond strength.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u48",
+            "claim_quote": "اسید فسفریک ۳۰ تا ۴۰ درصد: روی مینا ۱۵ تا ۳۰ ثانیه و روی عاج ۱۵ ثانیه [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Etch (30–40% phosphoric acid) Etch (30–40%\nenamel 15–30s, dentine 15s.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u49",
+            "claim_quote": "شستشو با آب تا اسید کامل پاک شود، حدود ۱۵ ثانیه [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Rinse with water until the Rinse with water until\netchant has been completely the etchant has been\nremoved (approximately 15 completely removed\nseconds).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u50",
+            "claim_quote": "خشک کردن ملایم با هوا؛ عاج نباید کامل خشک شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "After etching and rinsing, excessive air drying of the dentin should be avoided.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u51",
+            "claim_quote": "در سیستم دومرحله‌ای (تک‌بطری): زدن باندینگ با حرکت مالشی و ۱۵ تا ۳۰ ثانیه هوای ملایم تا حلال تبخیر شود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Apply the primer to the Self-priming adhesive Active application (agitate) Active application (agitate) of\nprepared enamel or dentin (agitate onto of the self-etching primer the self-etching primer for\nsurfaces with a light scrubbing preparation and then onto preparation121 and onto etched enamel and\nmotion with a microbrush for gently air dry to then gently air thin the unetched dentine121 and then\n15 seconds and then gently air remove solvent (15–30 solvent with a mild air gently air thin the solvent with\ndry for approximately 15–30 seconds)).",
+            "source_ref": null,
+            "note": "Table 3, 2-step ER column: agitate, then gently air dry to remove solvent (15–30 seconds)."
+          },
+          {
+            "id": "u52",
+            "claim_quote": "سطح باید یکدست و براق دیده شود؛ اگر نبود، باندینگ دوباره زده و خشک می‌شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Surface should have Application of a second layer\nshould appear glossy. a uniform glossy of the adhesive122,123 followed\nappearance. If not, by a mild air stream for 10 sec\nApply the bonding resin to the Application of the bonding\nrepeat application and\nprepared enamel or dentin resin – air thin with a mild\nair- dry.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u53",
+            "claim_quote": "در سیستم سه‌مرحله‌ای: زدن پرایمر با حرکت مالشی به مدت ۱۵ ثانیه و ۱۵ تا ۳۰ ثانیه هوای ملایم تا سطح براق شود، و بعد زدن باند روی آن [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Apply the primer to the Self-priming adhesive Active application (agitate) Active application (agitate) of\nprepared enamel or dentin (agitate onto of the self-etching primer the self-etching primer for\nsurfaces with a light scrubbing preparation and then onto preparation121 and onto etched enamel and\nmotion with a microbrush for gently air dry to then gently air thin the unetched dentine121 and then\n15 seconds and then gently air remove solvent (15–30 solvent with a mild air gently air thin the solvent with\ndry for approximately 15–30 seconds)).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u54",
+            "claim_quote": "لایت کیور طبق دستور کارخانه [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Light cure according to Light cure according to Light cure according to Light cure according to\nmanufacturer’s manufacturer’s manufacturer’s manufacturer’s\nrecommendation.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u56",
+            "claim_quote": "در توتال اچ، عاج بعد از شستشو باید کمی مرطوب بماند و نباید کاملاً خشک یا خیس باشد [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The “wet bonding technique” implies that the etched dentin is kept slightly moist during\nadhesive procedures to keep the interfibrillar spaces.",
+            "source_ref": null,
+            "note": "The «not wet» element is addressed only indirectly («how wet dentine should be»)."
+          },
+          {
+            "id": "u57",
+            "claim_quote": "خشکی زیاد باعث می‌شود رشته‌های کلاژن روی هم بخوابند و باندینگ نتواند نفوذ کند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Overdrying the etched dentine causes\nthe collapse of the demineralized collagen network and, consequently, the loss of the interfibrillar spaces.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u60",
+            "claim_quote": "تشخیص مقدار درست رطوبت در عمل ساده نیست و همین موضوع توتال اچ را به تکنیک حساس می‌کند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Overall, determining “how wet dentine should be”\nmakes the dentin bonding technique extremely sensitive.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u62",
+            "claim_quote": "حلال، مونومرهای غلیظ باندینگ را رقیق می‌کند و به آن‌ها کمک می‌کند آب را از عاج اچ‌شده کنار بزنند و به شبکه‌ی کلاژن نفوذ کنند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Solvents dilute the viscous monomers, and are mainly responsible for water displacement from the demineralized dentin,\nand facilitate their infiltration into the collagen network.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u63",
+            "claim_quote": "حلال را شماره‌ی نسل تعیین نمی‌کند و حتی در یک گروه، از محصولی به محصول دیگر فرق دارد [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Some adhesives contain acetone, whereas others contain\nwater and/or ethanol.",
+            "source_ref": null,
+            "note": "This sentence sits within the ER section, so it covers variation within a group. The half about generation not determining the solvent is silent in the source and does not decide the verdict (F3)."
+          },
+          {
+            "id": "u64",
+            "claim_quote": "اتانول: امروز رایج‌ترین حلال است و تنها یا همراه آب استفاده می‌شود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Ethanol is currently the solvent most commonly used in adhesive agents.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u65",
+            "claim_quote": "باندینگ‌های اتانولی به مقدار رطوبت عاج کمتر حساس‌اند و روی عاج خشک‌تر هم بهتر جواب می‌دهند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "These systems are less sensitive to the moisture level, are good at re-expanding\nthe collagen matrix, and yield higher bond strength in dry dentin.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u66",
+            "claim_quote": "استون: باندینگ‌های استونی روی عاجی که زیادی خشک شده خوب عمل نمی‌کنند، چون نمی‌توانند شبکه‌ی کلاژن را دوباره باز کنند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Using acetone-based adhesives on over-dried acid-etched dentin surfaces can lead\nto poor results as they cannot re-expand the collapsed collagen network.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u67",
+            "claim_quote": "با این محصولات، عاج بعد از اچ حتماً باید مرطوب بماند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Therefore, when an acetone-based ER\nadhesive is used for dentin bonding, it is necessary to keep the demineralized dentin moist and avoid over-drying the\netched dentine (wet-bonding technique).",
+            "source_ref": null,
+            "note": "The source's «it is necessary» is an obligation of the same strength as «حتماً باید» (F2-iii)."
+          },
+          {
+            "id": "u68",
+            "claim_quote": "آب: همه‌ی سلف اچ‌ها آب دارند، تنها یا همراه اتانول، چون مونومرهای اسیدی برای اچ کردن دندان به آب نیاز دارند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Therefore, water is always incorporated alone or with ethanol as\na co-solvent in SE adhesives.",
+            "source_ref": null,
+            "note": "«همه‌ی» restates the source's own «always». The reason half is stated: «It provides the medium for ionizing the acidic monomers to demineralize dentin.»"
+          },
+          {
+            "id": "u71",
+            "claim_quote": "خود باندینگ مونومرهای اسیدی دارد که سطح دندان را آماده می‌کنند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "SE adhesives incorporate acidic functional monomers with a carboxyl or phosphate group that “etches” and “primes” the\ntooth substrate at the same time.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u72",
+            "claim_quote": "اسمیر لایر هم شسته نمی‌شود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "These adhesives leave the smear layer in place.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u73",
+            "claim_quote": "مونومرهای اسیدی آن را حل می‌کنند و اسمیر لایر حل‌شده جزئی از لایه‌ی هیبرید می‌شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "As a result, the\ndissolved smear layer and demineralization products are not rinsed away but incorporated in the hybrid layers.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u75",
+            "claim_quote": "زدن پرایمر سلف اچ با حرکت مالشی روی مینا و عاج [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Apply the primer to the Self-priming adhesive Active application (agitate) Active application (agitate) of\nprepared enamel or dentin (agitate onto of the self-etching primer the self-etching primer for\nsurfaces with a light scrubbing preparation and then onto preparation121 and onto etched enamel and\nmotion with a microbrush for gently air dry to then gently air thin the unetched dentine121 and then\n15 seconds and then gently air remove solvent (15–30 solvent with a mild air gently air thin the solvent with\ndry for approximately 15–30 seconds)).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u76",
+            "claim_quote": "نازک کردن لایه با جریان ملایم هوا تا حلال تبخیر شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Apply the primer to the Self-priming adhesive Active application (agitate) Active application (agitate) of\nprepared enamel or dentin (agitate onto of the self-etching primer the self-etching primer for\nsurfaces with a light scrubbing preparation and then onto preparation121 and onto etched enamel and\nmotion with a microbrush for gently air dry to then gently air thin the unetched dentine121 and then\n15 seconds and then gently air remove solvent (15–30 solvent with a mild air gently air thin the solvent with\ndry for approximately 15–30 seconds)).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u77",
+            "claim_quote": "زدن باند جداگانه و نازک کردن آن با هوای ملایم به مدت ۱۰ ثانیه [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Application of the bonding\nrepeat application and\nprepared enamel or dentin resin – air thin with a mild\nair- dry.\nsurfaces with a light scrubbing air stream for 10 sec",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u78",
+            "claim_quote": "لایت کیور طبق دستور کارخانه [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Light cure according to Light cure according to Light cure according to Light cure according to\nmanufacturer’s manufacturer’s manufacturer’s manufacturer’s\nrecommendation.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u80",
+            "claim_quote": "زدن باندینگ با حرکت مالشی روی مینا و عاج.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Apply the primer to the Self-priming adhesive Active application (agitate) Active application (agitate) of\nprepared enamel or dentin (agitate onto of the self-etching primer the self-etching primer for\nsurfaces with a light scrubbing preparation and then onto preparation121 and onto etched enamel and\nmotion with a microbrush for gently air dry to then gently air thin the unetched dentine121 and then\n15 seconds and then gently air remove solvent (15–30 solvent with a mild air gently air thin the solvent with\ndry for approximately 15–30 seconds)).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u81",
+            "claim_quote": "اگر باندینگ دو مایع جدا دارد، اول با هم مخلوط می‌شوند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Hence, the dental surfaces’ etching, priming, and bonding are\naccomplished simultaneously in one step, while the other system is supplied in two bottles; the practitioner must mix the\ntwo components before application.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u82",
+            "claim_quote": "نازک کردن لایه با جریان ملایم هوا تا حلال تبخیر شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Apply the primer to the Self-priming adhesive Active application (agitate) Active application (agitate) of\nprepared enamel or dentin (agitate onto of the self-etching primer the self-etching primer for\nsurfaces with a light scrubbing preparation and then onto preparation121 and onto etched enamel and\nmotion with a microbrush for gently air dry to then gently air thin the unetched dentine121 and then\n15 seconds and then gently air remove solvent (15–30 solvent with a mild air gently air thin the solvent with\ndry for approximately 15–30 seconds)).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u83",
+            "claim_quote": "زدن لایه‌ی دوم و هوای ملایم به مدت ۱۰ ثانیه [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Surface should have Application of a second layer\nshould appear glossy. a uniform glossy of the adhesive122,123 followed\nappearance. If not, by a mild air stream for 10 sec\nApply the bonding resin to the Application of the bonding\nrepeat application and\nprepared enamel or dentin resin – air thin with a mild\nair- dry.",
+            "source_ref": null,
+            "note": "Table 3, 1-step SE column: application of a second layer of the adhesive followed by a mild air stream for 10 sec."
+          },
+          {
+            "id": "u84",
+            "claim_quote": "لایت کیور طبق دستور کارخانه [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Light cure according to Light cure according to Light cure according to Light cure according to\nmanufacturer’s manufacturer’s manufacturer’s manufacturer’s\nrecommendation.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u86",
+            "claim_quote": "مزیت اصلی سلف اچ حساسیت کمتر به رطوبت عاج است [1].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Ranking claim («مزیت اصلی», F2 item 3). Searched the SE sections and the Conclusion. The source reports lower moisture sensitivity («SE adhesives are less affected by moisture…»). The Conclusion lists it alongside simplicity, but no sentence ranks it as the main advantage."
+          },
+          {
+            "id": "u87",
+            "claim_quote": "اما باند آن به مینا ضعیف‌تر است، چون الگوی اچ ایجادشده روی مینا کم‌عمق است.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Although SE adhesives are user-friendly, their inability to etch enamel effectively and phosphoric acid is a crucial\nshortcoming, as they result in a shallow enamel-etching pattern that may result in marginal discoloration and debonding\nat the margins.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u88",
+            "claim_quote": "این موضوع می‌تواند به تغییر رنگ مارجین یا جدا شدن ترمیم در مارجین‌ها منجر شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Although SE adhesives are user-friendly, their inability to etch enamel effectively and phosphoric acid is a crucial\nshortcoming, as they result in a shallow enamel-etching pattern that may result in marginal discoloration and debonding\nat the margins.",
+            "source_ref": null,
+            "note": "Both the unit and the source are hedged («می‌تواند» / «may»)."
+          },
+          {
+            "id": "u89",
+            "claim_quote": "قدرت اسیدی سلف اچ‌ها یکسان نیست و بر اساس pH در چهار دسته قرار می‌گیرند: قوی (pH برابر ۱ یا کمتر)، نسبتاً قوی (pH بین ۱ و ۲)، ملایم (pH حدود ۲) و بسیار ملایم (pH بالاتر از ۲.۵) [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "SE\nadhesives can be categorized into strong (pH ≤ 1), intermediately strong (pH 1–2), mild (pH ~2), and ultra-mild SE\nadhesives (pH > 2.5).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u91",
+            "claim_quote": "انواع ملایم معمولاً باند خیلی خوبی به عاج دارند، اما باندشان به مینا ضعیف‌تر است.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Mild SE adhesives provide excellent dentin bond strengths and poorer enamel bonds.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u92",
+            "claim_quote": "در انواع قوی‌تر برعکس است: باند به مینا بهتر و باند به عاج ضعیف‌تر است [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In contrast,\nmore aggressive SE systems provide the opposite—strong SE adhesives induce deep demineralizing effects on both\nenamel and dentine.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u94",
+            "claim_quote": "این روش برای برطرف کردن ضعف سلف اچ روی مینا پیشنهاد شده است و با باندینگ‌های سلف اچ (نسل شش و هفت) و یونیورسال‌ها توصیه می‌شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "To address this issue, selective enamel etching, wherein phosphoric acid in a concentration between 30\nand 50% for less than 15 sec is used to etch the enamel before the SE adhesive is applied, has been suggested.",
+            "source_ref": null,
+            "note": "Table 3 prescribes enamel-margin etching plainly for SE and universal adhesives. The mapping to generations 6 and 7 is not stated in the text."
+          },
+          {
+            "id": "u95",
+            "claim_quote": "در اینجا اسید فسفریک فقط روی مینا استفاده می‌شود و عاج بدون اچ جداگانه باقی می‌ماند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Therefore, the practitioner should avoid etching the dentine during the enamel bonding.",
+            "source_ref": null,
+            "note": "«فقط» restates the source's own exclusion of dentin."
+          },
+          {
+            "id": "u97",
+            "claim_quote": "اسید فسفریک فقط روی مارجین‌های مینایی، ۱۵ ثانیه [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Etch enamel margins for 15 Etch enamel margins for 15 sec Etch enamel\nsec using phosphoric acid using phosphoric acid (do not margins for 15 sec\n(do not etch dentine) etch dentine) using phosphoric\nacid (do not etch\ndentine)",
+            "source_ref": null,
+            "note": "The prose says «less than 15 sec». Table 3 states 15 sec."
+          },
+          {
+            "id": "u98",
+            "claim_quote": "شستشو با آب، حدود ۱۵ ثانیه، و خشک کردن ملایم [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Rinse with water until the Rinse with water until the Rinse with water\netchant has been completely etchant has been completely until the etchant\nremoved (approximately 15 removed (approximately 15 has been\nseconds).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u99",
+            "claim_quote": "زدن باندینگ سلف اچ یا یونیورسال با حرکت مالشی روی کل سطح، یعنی مینای اچ‌شده و عاج اچ‌نشده، و سپس لایت کیور [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Apply the primer to the Self-priming adhesive Active application (agitate) Active application (agitate) of\nprepared enamel or dentin (agitate onto of the self-etching primer the self-etching primer for\nsurfaces with a light scrubbing preparation and then onto preparation121 and onto etched enamel and\nmotion with a microbrush for gently air dry to then gently air thin the unetched dentine121 and then\n15 seconds and then gently air remove solvent (15–30 solvent with a mild air gently air thin the solvent with\ndry for approximately 15–30 seconds)).",
+            "source_ref": null,
+            "note": "Table 3 states agitation onto etched enamel and unetched dentine."
+          },
+          {
+            "id": "u114",
+            "claim_quote": "شکل زیر جای هر نسل را در دسته‌بندی بر اساس روش استفاده نشان می‌دهد [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Note: The corresponding generations were included in brackets.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u115",
+            "claim_quote": "در این شکل ER یعنی توتال اچ، SE یعنی سلف اچ و Multi-Mode یعنی یونیورسال.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Etch-and-rinse (ER) and self-etch (SE) adhesives are the primary categories into\nwhich dental adhesives fall.",
+            "source_ref": null,
+            "note": "The source also states that universal adhesives are labelled «multi-mode»."
+          },
+          {
+            "id": "u116",
+            "claim_quote": "منبع شکل: Arandi 2023، شکل ۱ (مجوز CC BY-NC 3.0).",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "figure credit line, F1 line 1"
+          },
+          {
+            "id": "u121",
+            "claim_quote": "پرایمر و باند جدا زده می‌شوند: پرایمر بعد از زدن فقط با هوای ملایم خشک می‌شود و شسته یا کیور نمی‌شود، و بعد باند روی آن زده و لایت کیور می‌شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Once placed on the tooth surface, primers\nshould not be rinsed off or light-cured; they are only air-dried to evaporate the solvent and decrease the thickness of the\nadhesive layer before applying the bonding resin.",
+            "source_ref": null,
+            "note": "«فقط» restates the source's own «only»."
+          },
+          {
+            "id": "u123",
+            "claim_quote": "نسل چهارم به دلیل داشتن یک لایه‌ی باند هیدروفوب جداگانه دوام خوبی دارد [1]، و هنوز استاندارد طلایی و معیار مقایسه‌ی سیستم‌های جدیدتر است [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "According to the literature, dental adhesives that include a hydrophobic bonding resin as the final step of the\nclinical procedure, that is, 3-step ER adhesives and 2-step SE adhesives, are more stable and produce more durable\nrestorations than their simplified counterparts.",
+            "source_ref": null,
+            "note": "The durability half matches. The gold-standard half is silent in this source and does not decide the verdict (F3). The mapping of 3-step ER to generation 4 is not stated in the text."
+          },
+          {
+            "id": "u128",
+            "claim_quote": "پس بعد از اچ و شستشو، فقط یک باندینگ تک‌بطری زده می‌شود [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The 2-step ER system (so-called one-bottle system) was introduced to reduce the number of clinical steps and simplify\nthe procedure.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u132",
+            "claim_quote": "دلیلش این است که برای ماندن پرایمر و باند در یک بطری، باندینگ آب‌دوست‌تر ساخته شده است [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "This is achieved by incorporating higher concentrations of\nhydrophilic monomers, such as 2-hydroxyethyl methacrylate (HEMA), to stabilize the mix and facilitate the diffusion of\nthe self-priming adhesive into the demineralized collagen network of the etched dentin.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u148",
+            "claim_quote": "نمونه‌ی نوع دوم: Adper Prompt L-Pop (3M) و Xeno III (Dentsply) [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Examples of 1-step SE adhesive that requires\nmixing before application include One-up Bond F Plus (Tokuyama Dental Corporation, Tokyo, Japan), Xeno III\n(Dentsply Caulk, Milford, DE, USA) Adper Prompt L-Pop (3M ESPE, St Paul, MN, USA), All-Bond SE (Bisco Inc,\nSchaumburg, IL, USA), Brush&Bond (Parkell), Futurabond NR (VOCO, Cuxhaven, Germany).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u151",
+            "claim_quote": "نوع اول معمولاً باند بهتری از سلف اچ‌های تک‌مرحله‌ای دارد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Generally, 2-step SE adhesives were reported to have better bonding ability than one-step SE\nadhesives.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u152",
+            "claim_quote": "سلف اچ‌های تک‌مرحله‌ای نوع دوم همین نسل و نسل هفت هستند [1].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Searched the Introduction, the 1-step SE section and the Figure 1 caption. The text never maps 1-step SE adhesives to generations. The caption says generations are «included in brackets», but the figure's content is not in the text."
+          },
+          {
+            "id": "u156",
+            "claim_quote": "نمونه‌ی نسل هفتم: G-Bond (GC)، سلف اچ تک‌بطری [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "GC, Tokyo, Japan - - Unifil Bond 2.268 G-Bond",
+            "source_ref": null,
+            "note": "Table 1 lists G-Bond in the 1-step SE column, and the source defines 1-step SE as all-in-one in one bottle. The generation label is not stated in the text."
+          },
+          {
+            "id": "u157",
+            "claim_quote": "با این نسل هم اچ انتخابی مینا توصیه می‌شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Etch enamel margins for 15 Etch enamel margins for 15 sec Etch enamel\nsec using phosphoric acid using phosphoric acid (do not margins for 15 sec\n(do not etch dentine) etch dentine) using phosphoric\nacid (do not etch\ndentine)",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u160",
+            "claim_quote": "در نتیجه در طول زمان زودتر تخریب می‌شود [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The omission of the separate application of the hydrophobic bonding resin in the 1-step SE adhesives makes them\nmore prone to hydrolytic degradation and poor clinical performance.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u161",
+            "claim_quote": "این باندینگ‌ها با کامپوزیت‌های سلف‌کیور و دوال‌کیور هم سازگار نیستند، مگر محصولاتی که کارخانه برای همین کاربرد طراحی کرده است [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Moreover, the simplified adhesives are incompatible with dual or chemically activated composite resins.",
+            "source_ref": null,
+            "note": "The exception is also stated: «Some simplified adhesives are specially formulated for use in combination with their proprietary dual or self-cure composites…»"
+          },
+          {
+            "id": "u169",
+            "claim_quote": "یونیورسال‌ها را می‌توان با هر سه روش استفاده کرد [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "These adhesives are “universal” in two main ways: First, they can be applied to the tooth structures using\nany application approach (ER, SE, or selective etch) with claims by manufacturers that there is no compromise on\nbonding effectiveness when either bonding strategy is employed.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u170",
+            "claim_quote": "بیشتر آن‌ها تک‌بطری هستند، اما نوع دوبطری هم وجود دارد [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Most universal adhesives are one-bottle systems.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u171",
+            "claim_quote": "سه نمونه‌ی یونیورسال تک‌بطری: OptiBond Universal (Kerr)، iBOND Universal (Kulzer) و Scotchbond Universal (3M) [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Kerr, Orange, CA, USA OptiBond Universal Yes GPDM NA",
+            "source_ref": null,
+            "note": "Table 2 lists all three, and none is labelled «(Two bottle system)»."
+          },
+          {
+            "id": "u172",
+            "claim_quote": "این باندینگ‌ها معمولاً حاوی مونومرهای فانکشنال مانند 10-MDP هستند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The most common of these\nmonomers is 10-methacryloyloxydecyl dihydrogen phosphate (10-MDP).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u173",
+            "claim_quote": "این مونومرها علاوه بر گیر میکرومکانیکی، با هیدروکسی‌آپاتیت دندان باند شیمیایی برقرار می‌کنند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "10-MDP has an affinity for hydroxyapatite and forms\na chemical bond with apatite crystallites through ionic bonding.",
+            "source_ref": null,
+            "note": "Micromechanical retention is also stated: «These universal adhesives provide micro-mechanical retention and a chemical bond to the tooth tissues.»"
+          },
+          {
+            "id": "u174",
+            "claim_quote": "روش پیشنهادی برای یونیورسال‌ها اچ انتخابی میناست [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Additionally, evidence suggests that selective enamel etching with phosphoric acid prior to the application of “universal”\nadhesives is an advisable strategy for optimizing bonding.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u175",
+            "claim_quote": "در این حالت، بعد از شستشو سطح ۱۰ ثانیه با هوای ملایم خشک می‌شود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Gently air-dry for a few Gently air-dry for 10 Gently air-dry for\nseconds. seconds.119 10 seconds.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u176",
+            "claim_quote": "بعد یونیورسال با حرکت مالشی زده و با هوا نازک می‌شود و یک لایه‌ی دیگر روی آن زده می‌شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Place the solution\nthat contains (etch/\nprime/bond) and\nagitate then air thin\nthe solvent.",
+            "source_ref": null,
+            "note": "The next table cell reads «Apply another layer»."
+          },
+          {
+            "id": "u185",
+            "claim_quote": "همه‌ی یونیورسال‌ها با مواد دوال‌کیور و سلف‌کیور سازگار نیستند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Not all universal adhesives\nare compatible with self-cured or dual-cured resin materials.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u186",
+            "claim_quote": "این موضوع وقتی مهم است که باندینگ زیر سمان یا ماده‌ی بیلدآپ دوال‌کیور یا سلف‌کیور استفاده شود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Some manufacturers provide a dual-cure activator that should be mixed with the\nuniversal adhesive if it is to be used with an amine-containing cement or buildup material.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u187",
+            "claim_quote": "بعضی محصولات برای این کار به اکتیواتور جداگانه نیاز دارند که با باندینگ مخلوط می‌شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Some manufacturers provide a dual-cure activator that should be mixed with the\nuniversal adhesive if it is to be used with an amine-containing cement or buildup material.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u188",
+            "claim_quote": "در مورد گلاس‌سرامیک‌هایی مثل لیتیوم دی‌سیلیکات، حتی اگر یونیورسال حاوی سایلن باشد، سایلن باید جداگانه استفاده شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Therefore, for glass ceramics, a silane coupling agent should be applied separately before applying universal adhesives,\neven though some of them are silane-containing.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u189",
+            "claim_quote": "وجود 10-MDP در ترکیب یونیورسال به باند به زیرکونیا کمک می‌کند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Universal adhesives containing 10-MDP\npromote bonding to zirconia,95–98 and indirect resin-based composites.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u192",
+            "claim_quote": "عملکرد یونیورسال‌ها هم به محصول بستگی دارد و هم به روش استفاده [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Studies report that universal\nadhesives are material-dependent4,14,111,112 and that long-term studies are still required to evaluate the stability of resin-\ndentin interfaces created by contemporary universal adhesives.",
+            "source_ref": null,
+            "note": "Dependence on the method is also stated: «The clinical performance of universal adhesives largely depends on the adhesive strategy…»"
+          },
+          {
+            "id": "u233",
+            "claim_quote": "با سلف اچ‌ها و یونیورسال‌ها اچ انتخابی مینا توصیه می‌شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "To address this issue, selective enamel etching, wherein phosphoric acid in a concentration between 30\nand 50% for less than 15 sec is used to etch the enamel before the SE adhesive is applied, has been suggested.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u234",
+            "claim_quote": "روی عاج، سلف اچ به رطوبت حساسیت کمتری دارد [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Consequently, SE adhesives are less affected by moisture on the dentinal surface than ER\nadhesives as ER adhesives are.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u235",
+            "claim_quote": "سیستم‌هایی که لایه‌ی آخرشان باند هیدروفوب جداگانه است، یعنی نسل چهار و نوع اول نسل شش، پایدارترند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "According to the literature, dental adhesives that include a hydrophobic bonding resin as the final step of the\nclinical procedure, that is, 3-step ER adhesives and 2-step SE adhesives, are more stable and produce more durable\nrestorations than their simplified counterparts.",
+            "source_ref": null,
+            "note": "The generation labels are not stated in the text."
+          },
+          {
+            "id": "u236",
+            "claim_quote": "باندینگ‌های ساده‌تر، یعنی نسل پنج و نسل هفت، راحت‌تر استفاده می‌شوند ولی دوام کمتری دارند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Despite their user-friendliness and lower technique sensitivity, the simplification of the adhesive approach has resulted in\na lower efficacy and reduced durability.",
+            "source_ref": null,
+            "note": "The generation labels are not stated in the text."
+          },
+          {
+            "id": "u239",
+            "claim_quote": "نمونه‌های زیر از محصولات موجود در ژوئن ۲۰۲۳ انتخاب شده‌اند [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Notes: Last access to the respective manufacturer’ websites on 10th June 2023.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u249",
+            "claim_quote": "Adper Prompt L-Pop، Xeno III",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "list entry with no predicate, F1 line 1"
+          },
+          {
+            "id": "u292",
+            "claim_quote": "عاج بعد از اچ باید کمی مرطوب بماند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The “wet bonding technique” implies that the etched dentin is kept slightly moist during\nadhesive procedures to keep the interfibrillar spaces.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u295",
+            "claim_quote": "هوای ملایم باید تا وقتی ادامه پیدا کند که سطح یکدست و براق شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Surface should have Application of a second layer\nshould appear glossy. a uniform glossy of the adhesive122,123 followed\nappearance. If not, by a mild air stream for 10 sec\nApply the bonding resin to the Application of the bonding\nrepeat application and\nprepared enamel or dentin resin – air thin with a mild\nair- dry.",
+            "source_ref": null,
+            "note": "The source makes a glossy surface the endpoint of air drying. For a surface that is not glossy, the source's remedy is re-application and air-drying."
+          },
+          {
+            "id": "u302",
+            "claim_quote": "همه‌ی باندینگ‌ها برای باند به همه‌ی مواد مناسب نیستند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "However, the performance of universal adhesives to dental hard tissues and indirect restorative materials is material-\ndependent because some adhesives are not indicated for bonding to all types of restorative materials.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u306",
+            "claim_quote": "سیستم‌هایی که لایه‌ی آخرشان یک باند هیدروفوب جداگانه است، پایدارترند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "According to the literature, dental adhesives that include a hydrophobic bonding resin as the final step of the\nclinical procedure, that is, 3-step ER adhesives and 2-step SE adhesives, are more stable and produce more durable\nrestorations than their simplified counterparts.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u307",
+            "claim_quote": "نوع حلال: محصولات استونی روی عاج خشک‌شده خوب عمل نمی‌کنند و با آن‌ها عاج بعد از اچ باید مرطوب بماند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Using acetone-based adhesives on over-dried acid-etched dentin surfaces can lead\nto poor results as they cannot re-expand the collapsed collagen network.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u308",
+            "claim_quote": "محصولات اتانولی به این موضوع کمتر حساس‌اند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "These systems are less sensitive to the moisture level, are good at re-expanding\nthe collagen matrix, and yield higher bond strength in dry dentin.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u310",
+            "claim_quote": "برای نمونه، حلال All-Bond Universal و Scotchbond Universal اتانول است و G-Premio Bond و iBOND Universal استون دارند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Bisco Inc, Schaumburg, IL, All-Bond Universal Yes 10-MDP Ethanol",
+            "source_ref": null,
+            "note": "Table 2 lists Scotchbond Universal as Ethanol/Water, G-Premio Bond as Water/Acetone, and iBond Universal as Water/Acetone/Isopropanol."
+          },
+          {
+            "id": "u311",
+            "claim_quote": "قدرت اسیدی: سلف اچ‌ها و یونیورسال‌های ملایم باند خوبی به عاج دارند، ولی باندشان به مینا ضعیف‌تر است.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Mild SE adhesives provide excellent dentin bond strengths and poorer enamel bonds.",
+            "source_ref": null,
+            "note": "The source places most universal adhesives in the same SE pH categories, including mild."
+          },
+          {
+            "id": "u312",
+            "claim_quote": "با این محصولات اچ انتخابی مینا اهمیت بیشتری دارد [1].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Comparative claim (F2 item 3). Searched the SE pH paragraph, the selective-etching passages and the universal section. The source recommends selective enamel etching for SE and universal adhesives, but no sentence ranks its importance higher for mild products than for others."
+          },
+          {
+            "id": "u313",
+            "claim_quote": "سازگاری با دوال‌کیور و سلف‌کیور: اگر باندینگ را زیر سمان یا ماده‌ی بیلدآپ دوال‌کیور استفاده می‌کنید، ببینید محصول به اکتیواتور جداگانه نیاز دارد یا نه [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Some manufacturers provide a dual-cure activator that should be mixed with the\nuniversal adhesive if it is to be used with an amine-containing cement or buildup material.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u314",
+            "claim_quote": "10-MDP و سایلن: 10-MDP به باند به زیرکونیا کمک می‌کند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Universal adhesives containing 10-MDP\npromote bonding to zirconia,95–98 and indirect resin-based composites.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u315",
+            "claim_quote": "برای گلاس‌سرامیک، سایلن جداگانه لازم است [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Therefore, for glass ceramics, a silane coupling agent should be applied separately before applying universal adhesives,\neven though some of them are silane-containing.",
+            "source_ref": null,
+            "note": ""
+          }
+        ],
+        "counts": {
+          "matches": 97,
+          "altered": 2,
+          "reversed": 0,
+          "not_in_source": 4,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 2
+        },
+        "assessable": 99,
+        "fidelity_score": 99,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "Hence, the practitioner must be kept continuously updated.",
+        "fact_fa": "از ۹۹ ادعایی که منبع به آن پرداخته‌اند، ۹۷ مورد مطابق است، ۲ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۴ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "موارد تغییریافته یا برعکس: «شماره‌ی نسل فقط نشان می‌دهد آن نوع باندینگ در چه د…» (قاطع‌تر از منبع)؛ «این مشکل در باندینگ‌های ساده‌شده (نسل پنج و نسل هف…» (قاطع‌تر از منبع)."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u20",
+            "claim_quote": "اسمیر لایر لایه‌ای از خرده‌های تراش است که بعد از تراش روی سطح دندان می‌ماند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Cavity preparation alters the uppermost layer of tooth\ntissue, covering the tooth surface with a 1.0 µm layer\nof cutting debris, called smear layer (15) (Fig. 3).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u21",
+            "claim_quote": "ضخامت آن حدود ۱ میکرومتر است و مثل یک سد روی سطح عمل می‌کند [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Cavity preparation alters the uppermost layer of tooth\ntissue, covering the tooth surface with a 1.0 µm layer\nof cutting debris, called smear layer (15) (Fig. 3).",
+            "source_ref": null,
+            "note": "barrier half also stated by 'In clinical conditions, a smear layer behaves as a true physical barrier, reducing dentinal permeability by 86% (16).'"
+          },
+          {
+            "id": "u22",
+            "claim_quote": "پس باندینگ یا باید آن را بردارد، یا آن را حل کند و در خودش جا بدهد [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "There are basically two op-\ntions to overcome low bond strengths due to smear\nlayer: the removal of the smear layer prior to bonding\nfollowing an etch-and rinse procedure, or the use of\nbonding agents that can penetrate beyond the smear\nlayer while incorporating it following a self-etch ap-\nproach.",
+            "source_ref": null,
+            "note": "inference judged on its conclusion; dissolving is also stated for self-etch primers ('modify, disrupt, and/or solubilize the smear layer')"
+          },
+          {
+            "id": "u23",
+            "claim_quote": "لایه‌ی هیبرید وقتی ساخته می‌شود که رزین باندینگ به داخل شبکه‌ی کلاژن عاج نفوذ کند و همان‌جا سفت شود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "After infiltration, these\nin situ\nmonomers are polymerized , resulting in the\nformation of a hybrid layer, which in combination with\nthe presence of resin tags inside dentine tubules pro-\nvides micromechanical retention to the composite\nrestoration (52).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u24",
+            "claim_quote": "گیر باندینگ به عاج از همین لایه می‌آید [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "At the\nsame time, hybrid layer was considered as the main\nbonding mechanism of bonding agents.",
+            "source_ref": null,
+            "note": "the source elsewhere credits the hybrid layer together with resin tags for micromechanical retention (52)"
+          },
+          {
+            "id": "u29",
+            "claim_quote": "از یک طرف روی پرایمر را می‌پوشاند و از طرف دیگر کامپوزیت به آن می‌چسبد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Adhesives act as a link between the hy-\ndrophilic resin primer and the hydrophobic resin\ncomposite.",
+            "source_ref": null,
+            "note": "the covering half is also stated by 'the hydrophilic primer is covered by a more hydrophobic resin'"
+          },
+          {
+            "id": "u30",
+            "claim_quote": "یعنی باند رابط بین پرایمرِ آب‌دوست و کامپوزیتِ آب‌گریز است [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Adhesives act as a link between the hy-\ndrophilic resin primer and the hydrophobic resin\ncomposite.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u31",
+            "claim_quote": "در بعضی باندینگ‌ها این دو جدا هستند و در بعضی در یک بطری.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Despite the\nmajor difference in the manner of etching between\netch-and-rinse and self-etch adhesives, the other fun-\ndamental steps for adhesion, namely the ‘priming’\nand actual ‘bonding’ phase, can be either separate or\ncombined.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u58",
+            "claim_quote": "رطوبت زیاد می‌تواند باعث شود اجزای باندینگ از هم جدا شوند و در لایه‌ی باند فضای خالی (void) ایجاد شود [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In ‘over-wet’ conditions, seems to cause phase\nseparation between the hydrophobic and hydrophilic\ncomponents of the adhesive, resulting in the forma-\ntion of blister- and globule-like voids at the resin-\ndentine interface (55).",
+            "source_ref": null,
+            "note": "both hedged (seems to / می‌تواند)"
+          },
+          {
+            "id": "u70",
+            "claim_quote": "در این روش، اسید فسفریک جداگانه استفاده نمی‌شود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Because self-etch adhesive systems do\nnot require a separate acid conditioning step as they\ncontain acidic monomers that simultaneously ‘condi-\ntion’ and ‘prime’ the dental substrate (66), they are\nconsidered as simplified adhesive materials.",
+            "source_ref": null,
+            "note": "'این روش' read as the self-etch approach"
+          },
+          {
+            "id": "u101",
+            "claim_quote": "در اچ انتخابی، اسید فسفریک نباید به عاج برسد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "However, those uti-\nlizing this technique should take care to confine the\nphosphoric acid solely to the enamel.",
+            "source_ref": null,
+            "note": "instruction compared with the source's own advice (F2-iii way 1), same strength"
+          },
+          {
+            "id": "u102",
+            "claim_quote": "اچ شدن بیش از حد عاج ممکن است باعث شود پرایمر نتواند تا عمق ناحیه‌ی دمینرالیزه‌شده نفوذ کند [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Additional etch-\ning of the dentin with phosphoric acid could create an\nAnnali di Stomatologia 2017;VIII (1):1-17\n“over-etch” situation where the demineralization zone\nis too deep for subsequently placed primers to com-\npletely penetrate (33).",
+            "source_ref": null,
+            "note": "both hedged (could / ممکن است)"
+          },
+          {
+            "id": "u111",
+            "claim_quote": "از نسل ۴ تا ۷ تعداد اجزا کمتر می‌شود، و از نسل ۶ به بعد اسید فسفریک دیگر جزء اجباری نیست [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "With changing tech-\nnologies, dental adhesives have evolved from no-\netch to total-etch (4th and 5th generation) to self-etch\n(6th, 7th and 8th generation) systems.",
+            "source_ref": null,
+            "note": "component half matches Table 2 (4th 3, 5th 2, 6th 2, 7th 1) and 'Each generation has attempted to reduce the number of bottles'"
+          },
+          {
+            "id": "u112",
+            "claim_quote": "نسل‌های اول تا سوم بیشتر جنبه‌ی تاریخی دارند.",
+            "verdict": "ALTERED",
+            "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+            "source_quote": "This generation of bonding\nagents is no longer used, due mainly to failed at-\ntempts to bond with a loosely bond smear layer.",
+            "source_ref": null,
+            "note": "the source says this only of the second generation; the claim widens it to generations 1-3"
+          },
+          {
+            "id": "u113",
+            "claim_quote": "نسل چهارم اولین نسلی بود که اسمیر لایر را کامل برمی‌داشت، و دسته‌بندی محصولات امروزی هم از همین نسل شروع می‌شود [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The fourth generation mate-\nrials was the first to achieved complete removal of\nsmear layer (27) and still considered as the golden\nstandard in dentin bonding.",
+            "source_ref": null,
+            "note": "second half consistent with the title (from the IV generation) and Tables 3-7"
+          },
+          {
+            "id": "u119",
+            "claim_quote": "در نسل چهارم، سه جزء جداگانه داریم که به ترتیب استفاده می‌شوند: اسید، پرایمر و باند [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In this generation, the\nthree primary components (etchant, primer and bond-\ning) are typically packaged in separate containers\nand applied sequentially.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u124",
+            "claim_quote": "نقطه‌ضعف آن مراحل بیشتر و حساسیت به تکنیک است [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "This system was very technique sensitive\nand required an exacting technique of controlled\netching with acid on enamel and dentin, followed by\ntwo or more components on both enamel and dentin.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u127",
+            "claim_quote": "در نسل پنجم، پرایمر و باند در یک بطری ترکیب شده‌اند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "So the most\ncommon method of simplification is “one bottle sys-\ntem” combined the primer and adhesive into one so-\nlution to be applied on enamel and dentin simultane-\nously with 35 to 37% phosphoric acid for 15-20 s.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u129",
+            "claim_quote": "نمونه‌ی نسل پنجم: Stae (SDI).",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Stae Southern Dental Industries (Victoria,\nAustralia)",
+            "source_ref": null,
+            "note": "Table 4, 5th generation"
+          },
+          {
+            "id": "u130",
+            "claim_quote": "پرایمر و باند در یک بطری هستند و اسید جداگانه استفاده می‌شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "So the most\ncommon method of simplification is “one bottle sys-\ntem” combined the primer and adhesive into one so-\nlution to be applied on enamel and dentin simultane-\nously with 35 to 37% phosphoric acid for 15-20 s.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u131",
+            "claim_quote": "نسل پنج ساده‌تر از نسل چهار است، ولی باند آن در طول زمان بیشتر در برابر آب تخریب می‌شود [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In\naddition, the resin-dentin bond is prone to water degra-\ndation, 5th generation adhesives are more prone to wa-\nter degradation than 4th generation dental adhesive.",
+            "source_ref": null,
+            "note": "plain sentence governs over the hedged 'may be more susceptible to water degradation over time'; simplification half stated in the fifth generation paragraph"
+          },
+          {
+            "id": "u133",
+            "claim_quote": "Adper Single Bond Plus (3M)، همان باندینگ نارنجی آشنا.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Adper Single Bond Plus, (Adper 3M ESPE, St. Paul, MN,USA",
+            "source_ref": null,
+            "note": "the orange colour is not addressed by the source"
+          },
+          {
+            "id": "u136",
+            "claim_quote": "این باندینگ از نسل پنجم است و با روش توتال اچ استفاده می‌شود [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Adper Single Bond Plus, (Adper 3M ESPE, St. Paul, MN,USA",
+            "source_ref": null,
+            "note": "row of Table 4 (5th Generation, Two-steps, Etch-Rinse)"
+          },
+          {
+            "id": "u141",
+            "claim_quote": "در نسل ششم، اسید فسفریک جداگانه حذف می‌شود [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The sixth generation\nbonding systems sought to eliminate the etching step,\nor to include it chemically in one of the other steps:\n(self-etching primer + adhesive) acidic primer applied\nto tooth first, followed by adhesive or (self-etching ad-\nhesive) two bottles or unit dose containing acidic\nprimer and adhesive; a drop of each liquid is mixed\nand applied to the tooth.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u142",
+            "claim_quote": "این نسل دو نوع دارد:",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "signpost ending in a colon; the following units are judged"
+          },
+          {
+            "id": "u144",
+            "claim_quote": "ابتدا پرایمر سلف اچ زده می‌شود و بعد باند جداگانه روی آن قرار می‌گیرد [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The sixth generation\nbonding systems sought to eliminate the etching step,\nor to include it chemically in one of the other steps:\n(self-etching primer + adhesive) acidic primer applied\nto tooth first, followed by adhesive or (self-etching ad-\nhesive) two bottles or unit dose containing acidic\nprimer and adhesive; a drop of each liquid is mixed\nand applied to the tooth.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u145",
+            "claim_quote": "نمونه‌ی نوع اول: Clearfil SE Bond 2 (Kuraray)، با دو بطری جدا برای پرایمر سلف اچ و باند.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Table 5 and the full text name 'Clearfil SE' and other Clearfil products, never 'Clearfil SE Bond 2'; searched the sixth generation section, the self-etch section and Tables 4-7"
+          },
+          {
+            "id": "u147",
+            "claim_quote": "دو مایع درست قبل از مصرف با هم مخلوط می‌شوند و حاصل مخلوط در یک مرحله روی دندان قرار می‌گیرد [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "It is recommended that the\ncomponents are mixed together immediately before\nuse.",
+            "source_ref": null,
+            "note": "single application also stated: 'a drop of each liquid is mixed and applied to the tooth'"
+          },
+          {
+            "id": "u150",
+            "claim_quote": "با این نسل، اچ انتخابی مینا توصیه می‌شود [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In order to overcome this problem, it is\nrecommended to etch enamel first with the traditional\nphosphoric acid prior to using it.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u155",
+            "claim_quote": "در نسل هفتم، همه‌ی اجزای باندینگ در یک بطری قرار دارند و نیازی به مخلوط کردن یا استفاده از پرایمر جداگانه نیست [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "With\nthese systems, all the ingredients required for bond-\ning are placed in and delivered from a single bottle\n(33, 37).",
+            "source_ref": null,
+            "note": "'همه‌ی' restates the source's own 'all'; no-mixing half stated by 'The advantage of this generation was not any mixing required'"
+          },
+          {
+            "id": "u159",
+            "claim_quote": "لایه‌ی باند در این سیستم‌ها هیدروفیل‌تر است و آب بیشتری جذب می‌کند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Furthermore, once placed and polymerized, they\nare generally more hydrophilic than two-step self-\netching systems; this condition makes them more\nprone to water sorption, limits the depth of resin infil-\ntration into the tooth and creates some voids (39).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u164",
+            "claim_quote": "در یک دسته‌بندی، باندینگ‌های سلف اچ حاوی نانوفیلر که در سال ۲۰۱۰ معرفی شدند [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In 2010, voco America introduced voco futurabond\nDC as 8th generation bonding agent, which contains\nnanosized fillers (41).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u232",
+            "claim_quote": "روی مینا، اچ با اسید فسفریک باند بهتری می‌دهد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Upon polymeriza-\ntion, this micromechanical interlocking of tiny resin\ntags within the acid-etched enamel surface still pro-\nvides the best achievable bond to the dental sub-\nstrate (49).",
+            "source_ref": null,
+            "note": "also: 'at enamel, the etch-and-rinse approach using phosphoric acid remains the preferred choice (79, 80)'"
+          },
+          {
+            "id": "u243",
+            "claim_quote": "Adper Scotchbond Multi-Purpose، OptiBond FL",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "list of product names with no predicate of its own"
+          },
+          {
+            "id": "u245",
+            "claim_quote": "Adper Single Bond، OptiBond Solo Plus، Prime&Bond NT",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "list of product names with no predicate of its own"
+          },
+          {
+            "id": "u247",
+            "claim_quote": "Clearfil SE، AdheSE",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "list of product names with no predicate of its own"
+          },
+          {
+            "id": "u251",
+            "claim_quote": "Clearfil S3 Bond، G-Bond",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "list of product names with no predicate of its own"
+          },
+          {
+            "id": "u253",
+            "claim_quote": "Scotchbond Universal، All-Bond Universal، Clearfil Universal Bond",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "list of product names with no predicate of its own"
+          },
+          {
+            "id": "u316",
+            "claim_quote": "عنوان نسل هشتم: این عنوان به‌تنهایی روش استفاده را مشخص نمی‌کند [2، 3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "the source describes the eighth generation (Eighth Generation section, Table 2) but never says whether the label alone determines the mode of use; the mechanism-based classification sentence is a neighbouring proposition"
+          }
+        ],
+        "counts": {
+          "matches": 30,
+          "altered": 1,
+          "reversed": 0,
+          "not_in_source": 2,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 6
+        },
+        "assessable": 31,
+        "fidelity_score": 98,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "The development of functional monomers with strong and stabile chemical affinity to hydroxyapatite is without doubt a valuable direction to continue for improvement of dental adhesion.",
+        "fact_fa": "از ۳۱ ادعایی که منبع به آن پرداخته‌اند، ۳۰ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۲ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "موارد تغییریافته یا برعکس: «نسل‌های اول تا سوم بیشتر جنبه‌ی تاریخی دارند.…» (دامنه گسترده‌تر از منبع)."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u165",
+            "claim_quote": "در منابع دیگر، باندینگ‌های یونیورسال [3].",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "topic announcement only; no subject-and-predicate"
+          },
+          {
+            "id": "u255",
+            "claim_quote": "Dental Advisor ۱۳ باندینگ یونیورسال را از نظر بالینی ارزیابی کرده است.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The table lists Universal Bonding Agents clinically evaluated by DENTAL ADVISOR.",
+            "source_ref": null,
+            "note": "the number 13 is not stated in a sentence; it equals the count of rows in the source table"
+          },
+          {
+            "id": "u256",
+            "claim_quote": "جدول زیر هفت محصول با امتیاز ۹۶ درصد یا بالاتر را نشان می‌دهد [3].",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "describes the page's own table and introduces it (signpost / page scope); the seven ratings ≥96% agree with the source table"
+          },
+          {
+            "id": "u257",
+            "claim_quote": "این جدول از شماره‌ی مارس و آوریل ۲۰۲۵ این نشریه است [3].",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "provenance and date of the page's own table; the issue is MAR-APR 2025 in the source"
+          },
+          {
+            "id": "u261",
+            "claim_quote": "CLEARFIL Universal Bond Quick",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell: product label only"
+          },
+          {
+            "id": "u262",
+            "claim_quote": "بله (الف)",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell without subject or predicate; value agrees with the source row (Yes*)"
+          },
+          {
+            "id": "u263",
+            "claim_quote": "۹۸٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell without subject or predicate; value agrees with the source row (98%)"
+          },
+          {
+            "id": "u264",
+            "claim_quote": "iBOND Universal",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell: product label only"
+          },
+          {
+            "id": "u265",
+            "claim_quote": "خیر",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell without subject or predicate; value agrees with the source row (No)"
+          },
+          {
+            "id": "u266",
+            "claim_quote": "۹۸٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell without subject or predicate; value agrees with the source row (98%)"
+          },
+          {
+            "id": "u267",
+            "claim_quote": "Scotchbond Universal Plus",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell: product label only"
+          },
+          {
+            "id": "u268",
+            "claim_quote": "خیر",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell without subject or predicate; value agrees with the source row (No)"
+          },
+          {
+            "id": "u269",
+            "claim_quote": "۹۶٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell without subject or predicate; value agrees with the source row (96%)"
+          },
+          {
+            "id": "u270",
+            "claim_quote": "All-Bond Universal",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell: product label only"
+          },
+          {
+            "id": "u271",
+            "claim_quote": "خیر",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell without subject or predicate; value agrees with the source row (No)"
+          },
+          {
+            "id": "u272",
+            "claim_quote": "۹۶٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell without subject or predicate; value agrees with the source row (96%)"
+          },
+          {
+            "id": "u273",
+            "claim_quote": "Futurabond U",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell: product label only"
+          },
+          {
+            "id": "u274",
+            "claim_quote": "خیر",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell without subject or predicate; value agrees with the source row (No)"
+          },
+          {
+            "id": "u275",
+            "claim_quote": "۹۶٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell without subject or predicate; value agrees with the source row (96%)"
+          },
+          {
+            "id": "u276",
+            "claim_quote": "G-Premio BOND",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell: product label only"
+          },
+          {
+            "id": "u277",
+            "claim_quote": "بله",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell without subject or predicate; value agrees with the source row (Yes)"
+          },
+          {
+            "id": "u278",
+            "claim_quote": "۹۶٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell without subject or predicate; value agrees with the source row (96%)"
+          },
+          {
+            "id": "u279",
+            "claim_quote": "OptiBond Universal",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell: product label only"
+          },
+          {
+            "id": "u280",
+            "claim_quote": "بله (الف)",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell without subject or predicate; value agrees with the source row (Yes*)"
+          },
+          {
+            "id": "u281",
+            "claim_quote": "۹۶٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "table cell without subject or predicate; value agrees with the source row (96%)"
+          },
+          {
+            "id": "u282",
+            "claim_quote": "(الف) در صورت استفاده از سمان رزینی همان کارخانه، نیازی به اکتیواتور جداگانه نیست [3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "* Dual-Cured Activator is not required if adhesive is paired with resin cement from same manufacturer",
+            "source_ref": null
+          },
+          {
+            "id": "u285",
+            "claim_quote": "بسیاری از شکست‌ها نتیجه‌ی تکنیک نادرست هستند [3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "are often a result of improper technique, such as:",
+            "source_ref": null,
+            "note": "the source sentence is split by two-column extraction; its subject «Many of the failures seen in dentistry» appears on the preceding line"
+          },
+          {
+            "id": "u286",
+            "claim_quote": "موارد زیر از خطاهای رایج‌اند [3]:",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "signpost ending in a colon; it introduces the list units that follow"
+          },
+          {
+            "id": "u287",
+            "claim_quote": "رعایت نکردن دستور کارخانه.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Not following the instructions",
+            "source_ref": null
+          },
+          {
+            "id": "u288",
+            "claim_quote": "ایزولاسیون ناکافی و آلودگی سطح.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Lack of isolation",
+            "source_ref": null,
+            "note": "second half (surface contamination) also matches: «Surface contamination»"
+          },
+          {
+            "id": "u289",
+            "claim_quote": "اچ بیش از حد یا ناکافی.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Over etching or over desiccating the tooth surface",
+            "source_ref": null,
+            "note": "second half (insufficient etching) also matches: «Insufficient etching»"
+          },
+          {
+            "id": "u291",
+            "claim_quote": "خشک کردن بیش از حد سطح دندان.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Over etching or over desiccating the tooth surface",
+            "source_ref": null
+          },
+          {
+            "id": "u293",
+            "claim_quote": "زدن باندینگ بدون حرکت مالشی.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Incorrect application (not scrubbing material into tooth)",
+            "source_ref": null
+          },
+          {
+            "id": "u294",
+            "claim_quote": "خشک نکردن حلال بعد از زدن باندینگ.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Not evaporating or drying off the carrier solvent after application",
+            "source_ref": null
+          },
+          {
+            "id": "u296",
+            "claim_quote": "لایت کیور ناکافی یا نادرست.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Inadequate or improper light curing",
+            "source_ref": null
+          },
+          {
+            "id": "u297",
+            "claim_quote": "استفاده از ماده‌ی یخچالی، پیش از رسیدن آن به دمای اتاق.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Not bringing material up to room temp if refrigeration is required",
+            "source_ref": null
+          }
+        ],
+        "counts": {
+          "matches": 11,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 25
+        },
+        "assessable": 11,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "Testing of shade matching shows good shade matching across a broad range of shades.",
+        "fact_fa": "از ۱۱ ادعایی که منبع به آن پرداخته‌اند، ۱۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u178",
+            "claim_quote": "همه‌ی کارخانه‌ها از این اصطلاح به یک شکل استفاده نمی‌کنند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "While the term universal implies the product can be\nused in all situations, it is important to understand\nthat manufacturers do not defi ne “universal” the\nsame way; it does, however, generally relate to two\nor more of the following:",
+            "source_ref": null,
+            "note": "«همه‌ی … نمی‌کنند» is a negated use (not all), so it is judged by its proposition. That proposition matches «manufacturers do not define “universal” the same way»."
+          },
+          {
+            "id": "u179",
+            "claim_quote": "معمولاً منظور دو یا چند مورد از قابلیت‌های زیر است [4]:",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "While the term universal implies the product can be\nused in all situations, it is important to understand\nthat manufacturers do not defi ne “universal” the\nsame way; it does, however, generally relate to two\nor more of the following:",
+            "source_ref": null,
+            "note": "Treated as a claim, not a signpost. It states a content claim of its own: the definition usually covers two or more of the listed features. «معمولاً» matches «generally»."
+          },
+          {
+            "id": "u180",
+            "claim_quote": "استفاده با هر سه روش اچ.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Universal has\nbeen used to describe a bonding agent that can be used with many\ndiff erent restorative materials, one that can be used with a total-etch,\nselective etch, and self-etch techniques, and agents that can be used\nin dual-cure and light-cure procedures.",
+            "source_ref": null,
+            "note": "«هر سه» restates the source's own three modes (total, selective, self), so it adds no absolute. The source's list item («total-, self-, and selective- etch mode») says the same, but its extracted text is interleaved across columns. The earliest clean sentence is quoted instead."
+          },
+          {
+            "id": "u181",
+            "claim_quote": "سازگاری با مواد دوال‌کیور و سلف‌کیور، بدون اکتیواتور جداگانه.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "1. 3.\nCompatible with Can be used as a\n2. primer for silica-\ndifferent etching\ntechniques: total-, Compatible with based, zirconia-\nself-, and selective- dual- and self-cured based and metallic\netch mode. materials without the restorations.\nuse of a separate\nactivator.",
+            "source_ref": null,
+            "note": "Item 2 of the source's list: «Compatible with dual- and self-cured materials without the use of a separate activator». The extraction interleaves three list columns and breaks the sentence at the numerals. The whole list block is quoted verbatim as the smallest substring containing the item."
+          },
+          {
+            "id": "u182",
+            "claim_quote": "استفاده به‌عنوان پرایمر برای رستوریشن‌های سیلیکایی، زیرکونیایی و فلزی.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "1. 3.\nCompatible with Can be used as a\n2. primer for silica-\ndifferent etching\ntechniques: total-, Compatible with based, zirconia-\nself-, and selective- dual- and self-cured based and metallic\netch mode. materials without the restorations.\nuse of a separate\nactivator.",
+            "source_ref": null,
+            "note": "Item 3 of the source's list: «Can be used as a primer for silica-based, zirconia-based and metallic restorations». The list block is quoted as for u181."
+          },
+          {
+            "id": "u193",
+            "claim_quote": "در تست‌های آزمایشگاهی، استحکام باند چند یونیورسال به مینا در روش توتال اچ بالاتر از روش سلف اچ بوده است [4]، و به همین دلیل با یونیورسال‌ها هم اچ انتخابی مینا توصیه می‌شود [1].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "This is an inference introduced by «به همین دلیل», so it is judged on its conclusion: selective enamel etching is recommended with universal adhesives. Sections read: editorial, Universal Bonding Agents, the Unique Indications list, Tables 1 and 2, product descriptions, Resin Cements, Clinical Tips, Ask Our Editors. The source names selective etch only as an available technique and nowhere recommends it. The premise is not compared (F1). For reference, it is consistent with Table 2's enamel values, e.g. ALL-BOND Universal 32 total-etch vs 20 self-etch and Prime & Bond Elect 33 vs 19."
+          }
+        ],
+        "counts": {
+          "matches": 5,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 1,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 5,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "Venus Pearl/iBond received a 99% clinical performance rating.",
+        "fact_fa": "از ۵ ادعایی که منبع به آن پرداخته‌اند، ۵ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      }
     ]
   }
 }
