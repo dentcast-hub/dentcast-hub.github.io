@@ -72509,7 +72509,7 @@
             "note": "source calls generational classification problematic and unclear (Introduction) but nowhere states that knowing the generation alone is insufficient for clinical work; searched Abstract, Introduction, Review, Conclusion"
           },
           {
-            "id": "u14",
+            "id": "u13",
             "claim_quote": "مینا ۹۶ درصد وزنش ماده‌ی معدنی است و آب کمی دارد.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72518,7 +72518,7 @@
             "note": ""
           },
           {
-            "id": "u15",
+            "id": "u14",
             "claim_quote": "برای همین، باند به مینا ساده و قابل پیش‌بینی است [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72527,7 +72527,7 @@
             "note": ""
           },
           {
-            "id": "u16",
+            "id": "u15",
             "claim_quote": "عاج ۷۰ درصد ماده‌ی معدنی، ۲۰ درصد ماده‌ی آلی (بیشتر کلاژن) و ۱۰ درصد آب دارد.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72536,7 +72536,7 @@
             "note": ""
           },
           {
-            "id": "u17",
+            "id": "u16",
             "claim_quote": "آب و کلاژن زیاد، باند به عاج را سخت‌تر می‌کند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72545,7 +72545,7 @@
             "note": ""
           },
           {
-            "id": "u26",
+            "id": "u25",
             "claim_quote": "پرایمر هیدروفیل (آب‌دوست) است و حلال دارد.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72554,7 +72554,7 @@
             "note": ""
           },
           {
-            "id": "u27",
+            "id": "u26",
             "claim_quote": "کار آن این است که آب را از عاج کنار بزند و راه نفوذ به شبکه‌ی کلاژن را باز کند [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72563,7 +72563,7 @@
             "note": ""
           },
           {
-            "id": "u28",
+            "id": "u27",
             "claim_quote": "باند یک رزین هیدروفوب (آب‌گریز) و بدون حلال است که بعد از پرایمر زده می‌شود.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72572,16 +72572,16 @@
             "note": ""
           },
           {
-            "id": "u32",
-            "claim_quote": "وقتی باند هیدروفوب جداگانه‌ای در کار نباشد، لایه‌ی باندینگ آب‌دوست‌تر می‌شود، آب جذب می‌کند و در طول زمان زودتر تخریب می‌شود [1].",
+            "id": "u31",
+            "claim_quote": "وقتی پرایمر و باند در یک بطری باشند و لایه‌ی باند هیدروفوب جداگانه‌ای روی پرایمر زده نشود، لایه‌ی باندینگ آب‌دوست‌تر می‌شود، آب جذب می‌کند و در طول زمان زودتر تخریب می‌شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "According to the literature, dental adhesives that include a hydrophobic bonding resin as the final step of the\nclinical procedure, that is, 3-step ER adhesives and 2-step SE adhesives, are more stable and produce more durable\nrestorations than their simplified counterparts.",
+            "source_quote": "The omission of the separate application of the hydrophobic bonding resin in the 1-step SE adhesives makes them\nmore prone to hydrolytic degradation and poor clinical performance.",
             "source_ref": null,
-            "note": "hydrophilicity and water passage also described for simplified adhesives (permeable membranes)"
+            "note": "Governing sentence names the claim's condition (omission of the separate hydrophobic bonding resin) and states the degradation plainly. The other halves are also stated plainly: hydrophilicity ('These adhesives have been made more hydrophilic and acidic than their two-step counterparts'; 'Due to their hydrophilicity and exclusion of hydrophobic bonding resin coating'), and water uptake ('The hydrophobic bonding resin copolymerizes with and covers the hydrophilic polymerized primer, making it less susceptible to water sorption'). The scope covering both simplified types (2-step ER and 1-step SE) is supported by 'dental adhesives that include a hydrophobic bonding resin as the final step ... are more stable and produce more durable restorations than their simplified counterparts'. The hedged 'may function as permeable membranes' sentence is not governing, because plain sentences state the same propositions (F2-ii)."
           },
           {
-            "id": "u34",
+            "id": "u33",
             "claim_quote": "بعضی باندینگ‌ها با کامپوزیت‌ها و سمان‌های سلف‌کیور و دوال‌کیور سازگار نیستند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72590,7 +72590,7 @@
             "note": ""
           },
           {
-            "id": "u35",
+            "id": "u34",
             "claim_quote": "یعنی مونومرهای اسیدی که روی سطح باندینگ باقی می‌مانند، جلوی سفت شدن کامل این مواد را می‌گیرند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72599,7 +72599,7 @@
             "note": ""
           },
           {
-            "id": "u36",
+            "id": "u35",
             "claim_quote": "این مشکل در باندینگ‌های ساده‌شده (نسل پنج و نسل هفت) دیده می‌شود و وقتی باندینگ و کامپوزیت از دو کارخانه‌ی مختلف باشند، ممکن است بیشتر پیش بیاید [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72608,7 +72608,7 @@
             "note": "generation numbers for simplified adhesives are not stated in the text (figure content absent): silent"
           },
           {
-            "id": "u37",
+            "id": "u36",
             "claim_quote": "راه‌حل، استفاده از محصولی است که کارخانه برای همین کار ساخته، یا مخلوط کردن باندینگ با اکتیواتور همان کارخانه است [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72617,7 +72617,7 @@
             "note": "activator option stated in the next sentence (AdheSE/AdheSE DC)"
           },
           {
-            "id": "u39",
+            "id": "u38",
             "claim_quote": "تفاوت اصلی توتال اچ و سلف اچ در برخورد با اسمیر لایر و نحوه‌ی آماده‌سازی سطح دندان است [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72626,7 +72626,7 @@
             "note": "one predicate with two objects (F3), so one claim. The source makes the approach to the smear layer the criterion that separates ER from SE, which is the same proposition as the main difference. The surface-preparation half is the same distinction: separate phosphoric acid etch and rinse for ER, against acidic monomers that etch and prime at the same time and leave the smear layer for SE."
           },
           {
-            "id": "u41",
+            "id": "u40",
             "claim_quote": "در توتال اچ اسید روی مینا و عاج زده می‌شود، در اچ انتخابی فقط روی مینا، و در سلف اچ مرحله‌ی اسید و شستشو وجود ندارد [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72635,7 +72635,7 @@
             "note": ""
           },
           {
-            "id": "u43",
+            "id": "u42",
             "claim_quote": "در این روش، ابتدا اسید فسفریک روی مینا و عاج قرار می‌گیرد و سپس با آب شسته می‌شود.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72644,7 +72644,7 @@
             "note": ""
           },
           {
-            "id": "u44",
+            "id": "u43",
             "claim_quote": "اسید، اسمیر لایر را از روی عاج برمی‌دارد و شبکه‌ی کلاژن را نمایان می‌کند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72653,7 +72653,7 @@
             "note": ""
           },
           {
-            "id": "u45",
+            "id": "u44",
             "claim_quote": "باندینگ باید به داخل این شبکه نفوذ کند تا لایه‌ی هیبرید تشکیل شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72662,7 +72662,7 @@
             "note": ""
           },
           {
-            "id": "u47",
+            "id": "u46",
             "claim_quote": "اسید فسفریک ۳۰ تا ۴۰ درصد: روی مینا ۱۵ تا ۳۰ ثانیه و روی عاج ۱۵ ثانیه [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72671,7 +72671,7 @@
             "note": ""
           },
           {
-            "id": "u48",
+            "id": "u47",
             "claim_quote": "شستشو با آب تا اسید کامل پاک شود، حدود ۱۵ ثانیه [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72680,7 +72680,7 @@
             "note": ""
           },
           {
-            "id": "u49",
+            "id": "u48",
             "claim_quote": "خشک کردن ملایم با هوا؛ عاج نباید کامل خشک شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72689,7 +72689,7 @@
             "note": ""
           },
           {
-            "id": "u50",
+            "id": "u49",
             "claim_quote": "در سیستم دومرحله‌ای (تک‌بطری): زدن باندینگ با حرکت مالشی و ۱۵ تا ۳۰ ثانیه هوای ملایم تا حلال تبخیر شود.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72698,7 +72698,7 @@
             "note": ""
           },
           {
-            "id": "u51",
+            "id": "u50",
             "claim_quote": "سطح باید یکدست و براق دیده شود؛ اگر نبود، باندینگ دوباره زده و خشک می‌شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72707,7 +72707,7 @@
             "note": ""
           },
           {
-            "id": "u52",
+            "id": "u51",
             "claim_quote": "در سیستم سه‌مرحله‌ای: زدن پرایمر با حرکت مالشی به مدت ۱۵ ثانیه و ۱۵ تا ۳۰ ثانیه هوای ملایم تا سطح براق شود، و بعد زدن باند روی آن [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72716,7 +72716,7 @@
             "note": ""
           },
           {
-            "id": "u53",
+            "id": "u52",
             "claim_quote": "لایت کیور طبق دستور کارخانه [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72725,7 +72725,7 @@
             "note": ""
           },
           {
-            "id": "u55",
+            "id": "u54",
             "claim_quote": "در توتال اچ، عاج بعد از شستشو باید کمی مرطوب بماند و نباید کاملاً خشک یا خیس باشد [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72734,7 +72734,7 @@
             "note": ""
           },
           {
-            "id": "u56",
+            "id": "u55",
             "claim_quote": "خشکی زیاد باعث می‌شود رشته‌های کلاژن روی هم بخوابند و باندینگ نتواند نفوذ کند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72743,7 +72743,7 @@
             "note": ""
           },
           {
-            "id": "u59",
+            "id": "u58",
             "claim_quote": "تشخیص مقدار درست رطوبت در عمل ساده نیست و همین موضوع توتال اچ را به تکنیک حساس می‌کند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72752,7 +72752,7 @@
             "note": ""
           },
           {
-            "id": "u61",
+            "id": "u60",
             "claim_quote": "حلال، مونومرهای غلیظ باندینگ را رقیق می‌کند و به آن‌ها کمک می‌کند آب را از عاج اچ‌شده کنار بزنند و به شبکه‌ی کلاژن نفوذ کنند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72761,7 +72761,7 @@
             "note": ""
           },
           {
-            "id": "u62",
+            "id": "u61",
             "claim_quote": "حلال را شماره‌ی نسل تعیین نمی‌کند و حتی در یک گروه، از محصولی به محصول دیگر فرق دارد [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72770,7 +72770,7 @@
             "note": "half about generation not determining the solvent is not stated: silent"
           },
           {
-            "id": "u63",
+            "id": "u62",
             "claim_quote": "اتانول: امروز رایج‌ترین حلال است و تنها یا همراه آب استفاده می‌شود.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72779,7 +72779,7 @@
             "note": ""
           },
           {
-            "id": "u64",
+            "id": "u63",
             "claim_quote": "باندینگ‌های اتانولی به مقدار رطوبت عاج کمتر حساس‌اند و روی عاج خشک‌تر هم بهتر جواب می‌دهند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72788,7 +72788,7 @@
             "note": ""
           },
           {
-            "id": "u65",
+            "id": "u64",
             "claim_quote": "استون: باندینگ‌های استونی روی عاجی که زیادی خشک شده خوب عمل نمی‌کنند، چون نمی‌توانند شبکه‌ی کلاژن را دوباره باز کنند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72797,7 +72797,7 @@
             "note": ""
           },
           {
-            "id": "u66",
+            "id": "u65",
             "claim_quote": "با این محصولات، عاج بعد از اچ حتماً باید مرطوب بماند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72806,7 +72806,7 @@
             "note": ""
           },
           {
-            "id": "u67",
+            "id": "u66",
             "claim_quote": "آب: همه‌ی سلف اچ‌ها آب دارند، تنها یا همراه اتانول، چون مونومرهای اسیدی برای اچ کردن دندان به آب نیاز دارند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72815,7 +72815,7 @@
             "note": ""
           },
           {
-            "id": "u70",
+            "id": "u69",
             "claim_quote": "خود باندینگ مونومرهای اسیدی دارد که سطح دندان را آماده می‌کنند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72824,7 +72824,7 @@
             "note": ""
           },
           {
-            "id": "u71",
+            "id": "u70",
             "claim_quote": "اسمیر لایر هم شسته نمی‌شود.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72833,7 +72833,7 @@
             "note": ""
           },
           {
-            "id": "u72",
+            "id": "u71",
             "claim_quote": "مونومرهای اسیدی آن را حل می‌کنند و اسمیر لایر حل‌شده جزئی از لایه‌ی هیبرید می‌شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72842,7 +72842,7 @@
             "note": ""
           },
           {
-            "id": "u74",
+            "id": "u73",
             "claim_quote": "زدن پرایمر سلف اچ با حرکت مالشی روی مینا و عاج [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72851,7 +72851,7 @@
             "note": ""
           },
           {
-            "id": "u75",
+            "id": "u74",
             "claim_quote": "نازک کردن لایه با جریان ملایم هوا تا حلال تبخیر شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72860,7 +72860,7 @@
             "note": ""
           },
           {
-            "id": "u76",
+            "id": "u75",
             "claim_quote": "زدن باند جداگانه و نازک کردن آن با هوای ملایم به مدت ۱۰ ثانیه [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72869,7 +72869,7 @@
             "note": ""
           },
           {
-            "id": "u77",
+            "id": "u76",
             "claim_quote": "لایت کیور طبق دستور کارخانه [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72878,7 +72878,7 @@
             "note": ""
           },
           {
-            "id": "u79",
+            "id": "u78",
             "claim_quote": "زدن باندینگ با حرکت مالشی روی مینا و عاج.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72887,7 +72887,7 @@
             "note": ""
           },
           {
-            "id": "u80",
+            "id": "u79",
             "claim_quote": "اگر باندینگ دو مایع جدا دارد، اول با هم مخلوط می‌شوند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72896,7 +72896,7 @@
             "note": ""
           },
           {
-            "id": "u81",
+            "id": "u80",
             "claim_quote": "نازک کردن لایه با جریان ملایم هوا تا حلال تبخیر شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72905,7 +72905,7 @@
             "note": ""
           },
           {
-            "id": "u82",
+            "id": "u81",
             "claim_quote": "زدن لایه‌ی دوم و هوای ملایم به مدت ۱۰ ثانیه [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72914,7 +72914,7 @@
             "note": ""
           },
           {
-            "id": "u83",
+            "id": "u82",
             "claim_quote": "لایت کیور طبق دستور کارخانه [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72923,7 +72923,7 @@
             "note": ""
           },
           {
-            "id": "u85",
+            "id": "u84",
             "claim_quote": "مزیت اصلی سلف اچ حساسیت کمتر به رطوبت عاج است [1].",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -72932,7 +72932,7 @@
             "note": "ranking (main advantage): the source states lower moisture sensitivity and user-friendliness as advantages but ranks none as the main one; searched Self-Etch sections and Conclusion"
           },
           {
-            "id": "u86",
+            "id": "u85",
             "claim_quote": "اما باند آن به مینا ضعیف‌تر است، چون الگوی اچ ایجادشده روی مینا کم‌عمق است.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72941,7 +72941,7 @@
             "note": ""
           },
           {
-            "id": "u87",
+            "id": "u86",
             "claim_quote": "این موضوع می‌تواند به تغییر رنگ مارجین یا جدا شدن ترمیم در مارجین‌ها منجر شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72950,7 +72950,7 @@
             "note": ""
           },
           {
-            "id": "u88",
+            "id": "u87",
             "claim_quote": "قدرت اسیدی سلف اچ‌ها یکسان نیست و بر اساس pH در چهار دسته قرار می‌گیرند: قوی (pH برابر ۱ یا کمتر)، نسبتاً قوی (pH بین ۱ و ۲)، ملایم (pH حدود ۲) و بسیار ملایم (pH بالاتر از ۲.۵) [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72959,7 +72959,7 @@
             "note": ""
           },
           {
-            "id": "u90",
+            "id": "u89",
             "claim_quote": "انواع ملایم معمولاً باند خیلی خوبی به عاج دارند، اما باندشان به مینا ضعیف‌تر است.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72968,7 +72968,7 @@
             "note": ""
           },
           {
-            "id": "u91",
+            "id": "u90",
             "claim_quote": "در انواع قوی‌تر برعکس است: باند به مینا بهتر و باند به عاج ضعیف‌تر است [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72977,7 +72977,7 @@
             "note": ""
           },
           {
-            "id": "u93",
+            "id": "u92",
             "claim_quote": "این روش برای برطرف کردن ضعف سلف اچ روی مینا پیشنهاد شده است و با باندینگ‌های سلف اچ (نسل شش و هفت) و یونیورسال‌ها توصیه می‌شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72986,7 +72986,7 @@
             "note": "generation numbers not stated in the text: silent"
           },
           {
-            "id": "u94",
+            "id": "u93",
             "claim_quote": "در اینجا اسید فسفریک فقط روی مینا استفاده می‌شود و عاج بدون اچ جداگانه باقی می‌ماند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -72995,7 +72995,7 @@
             "note": ""
           },
           {
-            "id": "u96",
+            "id": "u95",
             "claim_quote": "اسید فسفریک فقط روی مارجین‌های مینایی، ۱۵ ثانیه [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73004,7 +73004,7 @@
             "note": "the Review text gives less than 15 sec; Table 3 states 15 sec unchanged"
           },
           {
-            "id": "u97",
+            "id": "u96",
             "claim_quote": "شستشو با آب، حدود ۱۵ ثانیه، و خشک کردن ملایم [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73013,7 +73013,7 @@
             "note": ""
           },
           {
-            "id": "u98",
+            "id": "u97",
             "claim_quote": "زدن باندینگ سلف اچ یا یونیورسال با حرکت مالشی روی کل سطح، یعنی مینای اچ‌شده و عاج اچ‌نشده، و سپس لایت کیور [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73022,7 +73022,7 @@
             "note": ""
           },
           {
-            "id": "u111",
+            "id": "u110",
             "claim_quote": "شکل زیر جای هر نسل را در دسته‌بندی بر اساس روش استفاده نشان می‌دهد [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73031,7 +73031,7 @@
             "note": "generations in brackets stated in the figure note"
           },
           {
-            "id": "u112",
+            "id": "u111",
             "claim_quote": "در این شکل ER یعنی توتال اچ، SE یعنی سلف اچ و Multi-Mode یعنی یونیورسال.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73040,7 +73040,7 @@
             "note": ""
           },
           {
-            "id": "u113",
+            "id": "u112",
             "claim_quote": "منبع شکل: Arandi 2023، شکل ۱ (مجوز CC BY-NC 3.0).",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73049,7 +73049,7 @@
             "note": "figure credit line"
           },
           {
-            "id": "u118",
+            "id": "u117",
             "claim_quote": "پرایمر و باند جدا زده می‌شوند: پرایمر بعد از زدن فقط با هوای ملایم خشک می‌شود و شسته یا کیور نمی‌شود، و بعد باند روی آن زده و لایت کیور می‌شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73058,7 +73058,7 @@
             "note": ""
           },
           {
-            "id": "u120",
+            "id": "u119",
             "claim_quote": "نسل چهارم به دلیل داشتن یک لایه‌ی باند هیدروفوب جداگانه دوام خوبی دارد [1]، و هنوز استاندارد طلایی و معیار مقایسه‌ی سیستم‌های جدیدتر است [2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73067,7 +73067,7 @@
             "note": "gold-standard half not stated: silent"
           },
           {
-            "id": "u125",
+            "id": "u124",
             "claim_quote": "پس بعد از اچ و شستشو، فقط یک باندینگ تک‌بطری زده می‌شود [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73076,7 +73076,7 @@
             "note": ""
           },
           {
-            "id": "u129",
+            "id": "u128",
             "claim_quote": "دلیلش این است که برای ماندن پرایمر و باند در یک بطری، باندینگ آب‌دوست‌تر ساخته شده است [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73085,7 +73085,7 @@
             "note": ""
           },
           {
-            "id": "u145",
+            "id": "u144",
             "claim_quote": "نمونه‌ی نوع دوم: Adper Prompt L-Pop (3M) و Xeno III (Dentsply) [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73094,7 +73094,7 @@
             "note": ""
           },
           {
-            "id": "u148",
+            "id": "u147",
             "claim_quote": "نوع اول معمولاً باند بهتری از سلف اچ‌های تک‌مرحله‌ای دارد.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73103,7 +73103,7 @@
             "note": ""
           },
           {
-            "id": "u149",
+            "id": "u148",
             "claim_quote": "سلف اچ‌های تک‌مرحله‌ای نوع دوم همین نسل و نسل هفت هستند [1].",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -73112,7 +73112,7 @@
             "note": "the assignment of 1-step SE adhesives to generations is not stated in the text; the figure carrying generations is not in the text"
           },
           {
-            "id": "u153",
+            "id": "u152",
             "claim_quote": "نمونه‌ی نسل هفتم: G-Bond (GC)، سلف اچ تک‌بطری [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73121,7 +73121,7 @@
             "note": "G-Bond listed under 1-step SE in Table 1; generation number not stated: silent"
           },
           {
-            "id": "u154",
+            "id": "u153",
             "claim_quote": "با این نسل هم اچ انتخابی مینا توصیه می‌شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73130,7 +73130,7 @@
             "note": ""
           },
           {
-            "id": "u157",
+            "id": "u156",
             "claim_quote": "در نتیجه در طول زمان زودتر تخریب می‌شود [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73139,7 +73139,7 @@
             "note": ""
           },
           {
-            "id": "u158",
+            "id": "u157",
             "claim_quote": "این باندینگ‌ها با کامپوزیت‌های سلف‌کیور و دوال‌کیور هم سازگار نیستند، مگر محصولاتی که کارخانه برای همین کاربرد طراحی کرده است [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73148,7 +73148,7 @@
             "note": ""
           },
           {
-            "id": "u165",
+            "id": "u164",
             "claim_quote": "یونیورسال‌ها را می‌توان با هر سه روش استفاده کرد [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73157,7 +73157,7 @@
             "note": ""
           },
           {
-            "id": "u166",
+            "id": "u165",
             "claim_quote": "بیشتر آن‌ها تک‌بطری هستند، اما نوع دوبطری هم وجود دارد [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73166,7 +73166,7 @@
             "note": ""
           },
           {
-            "id": "u167",
+            "id": "u166",
             "claim_quote": "سه نمونه‌ی یونیورسال تک‌بطری: OptiBond Universal (Kerr)، iBOND Universal (Kulzer) و Scotchbond Universal (3M) [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73175,7 +73175,7 @@
             "note": "Table 2 marks two-bottle systems; these three are listed without that mark"
           },
           {
-            "id": "u168",
+            "id": "u167",
             "claim_quote": "این باندینگ‌ها معمولاً حاوی مونومرهای فانکشنال مانند 10-MDP هستند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73184,7 +73184,7 @@
             "note": ""
           },
           {
-            "id": "u169",
+            "id": "u168",
             "claim_quote": "این مونومرها علاوه بر گیر میکرومکانیکی، با هیدروکسی‌آپاتیت دندان باند شیمیایی برقرار می‌کنند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73193,7 +73193,7 @@
             "note": ""
           },
           {
-            "id": "u170",
+            "id": "u169",
             "claim_quote": "روش پیشنهادی برای یونیورسال‌ها اچ انتخابی میناست [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73202,7 +73202,7 @@
             "note": ""
           },
           {
-            "id": "u171",
+            "id": "u170",
             "claim_quote": "در این حالت، بعد از شستشو سطح ۱۰ ثانیه با هوای ملایم خشک می‌شود.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73211,7 +73211,7 @@
             "note": ""
           },
           {
-            "id": "u172",
+            "id": "u171",
             "claim_quote": "بعد یونیورسال با حرکت مالشی زده و با هوا نازک می‌شود و یک لایه‌ی دیگر روی آن زده می‌شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73220,7 +73220,7 @@
             "note": "second layer stated in the next cell (Apply another layer)"
           },
           {
-            "id": "u181",
+            "id": "u180",
             "claim_quote": "همه‌ی یونیورسال‌ها با مواد دوال‌کیور و سلف‌کیور سازگار نیستند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73229,7 +73229,7 @@
             "note": ""
           },
           {
-            "id": "u182",
+            "id": "u181",
             "claim_quote": "این موضوع وقتی مهم است که باندینگ زیر سمان یا ماده‌ی بیلدآپ دوال‌کیور یا سلف‌کیور استفاده شود.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73238,7 +73238,7 @@
             "note": ""
           },
           {
-            "id": "u183",
+            "id": "u182",
             "claim_quote": "بعضی محصولات برای این کار به اکتیواتور جداگانه نیاز دارند که با باندینگ مخلوط می‌شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73247,7 +73247,7 @@
             "note": ""
           },
           {
-            "id": "u184",
+            "id": "u183",
             "claim_quote": "در مورد گلاس‌سرامیک‌هایی مثل لیتیوم دی‌سیلیکات، حتی اگر یونیورسال حاوی سایلن باشد، سایلن باید جداگانه استفاده شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73256,7 +73256,7 @@
             "note": ""
           },
           {
-            "id": "u185",
+            "id": "u184",
             "claim_quote": "وجود 10-MDP در ترکیب یونیورسال به باند به زیرکونیا کمک می‌کند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73265,7 +73265,7 @@
             "note": ""
           },
           {
-            "id": "u188",
+            "id": "u187",
             "claim_quote": "عملکرد یونیورسال‌ها هم به محصول بستگی دارد و هم به روش استفاده [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73274,7 +73274,7 @@
             "note": "dependence on application strategy stated in the next paragraph"
           },
           {
-            "id": "u228",
+            "id": "u227",
             "claim_quote": "با سلف اچ‌ها و یونیورسال‌ها اچ انتخابی مینا توصیه می‌شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73283,7 +73283,7 @@
             "note": ""
           },
           {
-            "id": "u229",
+            "id": "u228",
             "claim_quote": "روی عاج، سلف اچ به رطوبت حساسیت کمتری دارد [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73292,7 +73292,7 @@
             "note": ""
           },
           {
-            "id": "u230",
+            "id": "u229",
             "claim_quote": "سیستم‌هایی که لایه‌ی آخرشان باند هیدروفوب جداگانه است، یعنی نسل چهار و نوع اول نسل شش، پایدارترند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73301,7 +73301,7 @@
             "note": "generation numbers not stated in the text: silent"
           },
           {
-            "id": "u231",
+            "id": "u230",
             "claim_quote": "باندینگ‌های ساده‌تر، یعنی نسل پنج و نسل هفت، راحت‌تر استفاده می‌شوند ولی دوام کمتری دارند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73310,7 +73310,7 @@
             "note": "generation numbers not stated in the text: silent"
           },
           {
-            "id": "u233",
+            "id": "u232",
             "claim_quote": "نمونه‌های زیر از محصولات موجود در ژوئن ۲۰۲۳ انتخاب شده‌اند [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73319,7 +73319,7 @@
             "note": ""
           },
           {
-            "id": "u243",
+            "id": "u242",
             "claim_quote": "Adper Prompt L-Pop، Xeno III",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73328,7 +73328,7 @@
             "note": "list of product names with no predicate"
           },
           {
-            "id": "u285",
+            "id": "u284",
             "claim_quote": "عاج بعد از اچ باید کمی مرطوب بماند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73337,7 +73337,7 @@
             "note": ""
           },
           {
-            "id": "u288",
+            "id": "u287",
             "claim_quote": "هوای ملایم باید تا وقتی ادامه پیدا کند که سطح یکدست و براق شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73346,7 +73346,7 @@
             "note": ""
           },
           {
-            "id": "u294",
+            "id": "u293",
             "claim_quote": "همه‌ی باندینگ‌ها برای باند به همه‌ی مواد مناسب نیستند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73355,7 +73355,7 @@
             "note": ""
           },
           {
-            "id": "u298",
+            "id": "u297",
             "claim_quote": "سیستم‌هایی که لایه‌ی آخرشان یک باند هیدروفوب جداگانه است، پایدارترند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73364,7 +73364,7 @@
             "note": ""
           },
           {
-            "id": "u299",
+            "id": "u298",
             "claim_quote": "نوع حلال: محصولات استونی روی عاج خشک‌شده خوب عمل نمی‌کنند و با آن‌ها عاج بعد از اچ باید مرطوب بماند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73373,7 +73373,7 @@
             "note": ""
           },
           {
-            "id": "u300",
+            "id": "u299",
             "claim_quote": "محصولات اتانولی به این موضوع کمتر حساس‌اند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73382,7 +73382,7 @@
             "note": ""
           },
           {
-            "id": "u302",
+            "id": "u301",
             "claim_quote": "برای نمونه، حلال All-Bond Universal و Scotchbond Universal اتانول است و G-Premio Bond و iBOND Universal استون دارند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73391,7 +73391,7 @@
             "note": "Table 2 lists Scotchbond Universal as Ethanol/Water, G-Premio Bond as Water/Acetone and iBond Universal with acetone"
           },
           {
-            "id": "u303",
+            "id": "u302",
             "claim_quote": "قدرت اسیدی: سلف اچ‌ها و یونیورسال‌های ملایم باند خوبی به عاج دارند، ولی باندشان به مینا ضعیف‌تر است.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73400,7 +73400,7 @@
             "note": ""
           },
           {
-            "id": "u304",
+            "id": "u303",
             "claim_quote": "با این محصولات اچ انتخابی مینا اهمیت بیشتری دارد [1].",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -73409,7 +73409,7 @@
             "note": "comparative (more important with mild products) not stated; source suggests selective etching for SE and universal adhesives without ranking by pH"
           },
           {
-            "id": "u305",
+            "id": "u304",
             "claim_quote": "سازگاری با دوال‌کیور و سلف‌کیور: اگر باندینگ را زیر سمان یا ماده‌ی بیلدآپ دوال‌کیور استفاده می‌کنید، ببینید محصول به اکتیواتور جداگانه نیاز دارد یا نه [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73418,7 +73418,7 @@
             "note": ""
           },
           {
-            "id": "u306",
+            "id": "u305",
             "claim_quote": "10-MDP و سایلن: 10-MDP به باند به زیرکونیا کمک می‌کند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73427,7 +73427,7 @@
             "note": ""
           },
           {
-            "id": "u307",
+            "id": "u306",
             "claim_quote": "برای گلاس‌سرامیک، سایلن جداگانه لازم است [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73460,7 +73460,7 @@
         "text_basis": "FULL_TEXT",
         "claims": [
           {
-            "id": "u20",
+            "id": "u19",
             "claim_quote": "اسمیر لایر لایه‌ای از خرده‌های تراش است که بعد از تراش روی سطح دندان می‌ماند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73469,7 +73469,7 @@
             "note": ""
           },
           {
-            "id": "u21",
+            "id": "u20",
             "claim_quote": "ضخامت آن حدود ۱ میکرومتر است و مثل یک سد روی سطح عمل می‌کند [2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73478,7 +73478,7 @@
             "note": "thickness half quoted; barrier half also stated: 'In clinical conditions, a smear layer behaves as a true physical barrier, reducing dentinal permeability by 86% (16).'"
           },
           {
-            "id": "u22",
+            "id": "u21",
             "claim_quote": "پس باندینگ یا باید آن را بردارد، یا آن را حل کند و در خودش جا بدهد [2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73487,7 +73487,7 @@
             "note": "inference judged on its conclusion, which the source states"
           },
           {
-            "id": "u23",
+            "id": "u22",
             "claim_quote": "لایه‌ی هیبرید وقتی ساخته می‌شود که رزین باندینگ به داخل شبکه‌ی کلاژن عاج نفوذ کند و همان‌جا سفت شود.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73496,7 +73496,7 @@
             "note": "infiltration into the collagen network stated in the preceding sentence of the bonding step"
           },
           {
-            "id": "u24",
+            "id": "u23",
             "claim_quote": "گیر باندینگ به عاج از همین لایه می‌آید [2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73505,7 +73505,7 @@
             "note": "pointing word read through to the hybrid layer (u23)"
           },
           {
-            "id": "u29",
+            "id": "u28",
             "claim_quote": "از یک طرف روی پرایمر را می‌پوشاند و از طرف دیگر کامپوزیت به آن می‌چسبد.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73514,7 +73514,7 @@
             "note": "composite half also stated: 'Adhesives act as a link between the hydrophilic resin primer and the hydrophobic resin composite.'"
           },
           {
-            "id": "u30",
+            "id": "u29",
             "claim_quote": "یعنی باند رابط بین پرایمرِ آب‌دوست و کامپوزیتِ آب‌گریز است [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73523,7 +73523,7 @@
             "note": ""
           },
           {
-            "id": "u31",
+            "id": "u30",
             "claim_quote": "در بعضی باندینگ‌ها این دو جدا هستند و در بعضی در یک بطری.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73532,7 +73532,7 @@
             "note": ""
           },
           {
-            "id": "u57",
+            "id": "u56",
             "claim_quote": "رطوبت زیاد می‌تواند باعث شود اجزای باندینگ از هم جدا شوند و در لایه‌ی باند فضای خالی (void) ایجاد شود [2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73541,7 +73541,7 @@
             "note": "both hedged (می‌تواند / seems to)"
           },
           {
-            "id": "u69",
+            "id": "u68",
             "claim_quote": "در این روش، اسید فسفریک جداگانه استفاده نمی‌شود.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73550,7 +73550,7 @@
             "note": "pointing word read as the self-etch method"
           },
           {
-            "id": "u100",
+            "id": "u99",
             "claim_quote": "در اچ انتخابی، اسید فسفریک نباید به عاج برسد.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73559,7 +73559,7 @@
             "note": "instruction against the source's own recommendation, same strength"
           },
           {
-            "id": "u101",
+            "id": "u100",
             "claim_quote": "اچ شدن بیش از حد عاج ممکن است باعث شود پرایمر نتواند تا عمق ناحیه‌ی دمینرالیزه‌شده نفوذ کند [2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73568,7 +73568,7 @@
             "note": "both hedged (ممکن است / could)"
           },
           {
-            "id": "u109",
+            "id": "u108",
             "claim_quote": "از نسل ۴ تا ۷ تعداد اجزا کمتر می‌شود، و از نسل ۶ به بعد اسید فسفریک دیگر جزء اجباری نیست [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73577,7 +73577,7 @@
             "note": "Table 2 components 3, 2, 2, 1 for 4th-7th; 6th generation 'sought to eliminate the etching step'"
           },
           {
-            "id": "u110",
+            "id": "u109",
             "claim_quote": "نسل چهارم اولین نسلی بود که اسمیر لایر را کامل برمی‌داشت، و دسته‌بندی محصولات امروزی هم از همین نسل شروع می‌شود [2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73586,7 +73586,7 @@
             "note": "second half consistent with the title 'from the IV generation to the universal type' and Tables 3-7 starting at the 4th generation"
           },
           {
-            "id": "u116",
+            "id": "u115",
             "claim_quote": "در نسل چهارم، سه جزء جداگانه داریم که به ترتیب استفاده می‌شوند: اسید، پرایمر و باند [2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73595,7 +73595,7 @@
             "note": ""
           },
           {
-            "id": "u121",
+            "id": "u120",
             "claim_quote": "نقطه‌ضعف آن مراحل بیشتر و حساسیت به تکنیک است [2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73604,7 +73604,7 @@
             "note": "steps half also stated: 'these systems can be very confusing and time consuming with so many bottles and application steps'"
           },
           {
-            "id": "u124",
+            "id": "u123",
             "claim_quote": "در نسل پنجم، پرایمر و باند در یک بطری ترکیب شده‌اند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73613,7 +73613,7 @@
             "note": ""
           },
           {
-            "id": "u126",
+            "id": "u125",
             "claim_quote": "نمونه‌ی نسل پنجم: Stae (SDI).",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73622,7 +73622,7 @@
             "note": "Table 4, 5th generation"
           },
           {
-            "id": "u127",
+            "id": "u126",
             "claim_quote": "پرایمر و باند در یک بطری هستند و اسید جداگانه استفاده می‌شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73631,7 +73631,7 @@
             "note": ""
           },
           {
-            "id": "u128",
+            "id": "u127",
             "claim_quote": "نسل پنج ساده‌تر از نسل چهار است، ولی باند آن در طول زمان بیشتر در برابر آب تخریب می‌شود [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73640,7 +73640,7 @@
             "note": "plain sentence governs over the hedged 'may be more susceptible to water degradation over time than the fourth generation'"
           },
           {
-            "id": "u130",
+            "id": "u129",
             "claim_quote": "Adper Single Bond Plus (3M)، همان باندینگ نارنجی آشنا.",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -73649,7 +73649,7 @@
             "note": "product listed in Table 4, but its colour or familiarity is nowhere addressed; full text read including all tables"
           },
           {
-            "id": "u133",
+            "id": "u132",
             "claim_quote": "این باندینگ از نسل پنجم است و با روش توتال اچ استفاده می‌شود [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73658,7 +73658,7 @@
             "note": "Table 4, 5th Generation, Two-steps Etch-Rinse"
           },
           {
-            "id": "u138",
+            "id": "u137",
             "claim_quote": "در نسل ششم، اسید فسفریک جداگانه حذف می‌شود [2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73667,7 +73667,7 @@
             "note": ""
           },
           {
-            "id": "u139",
+            "id": "u138",
             "claim_quote": "این نسل دو نوع دارد:",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73676,7 +73676,7 @@
             "note": "signpost ending in colon announcing the following units"
           },
           {
-            "id": "u141",
+            "id": "u140",
             "claim_quote": "ابتدا پرایمر سلف اچ زده می‌شود و بعد باند جداگانه روی آن قرار می‌گیرد [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73685,7 +73685,7 @@
             "note": ""
           },
           {
-            "id": "u142",
+            "id": "u141",
             "claim_quote": "نمونه‌ی نوع اول: Clearfil SE Bond 2 (Kuraray)، با دو بطری جدا برای پرایمر سلف اچ و باند.",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -73694,7 +73694,7 @@
             "note": "source tables name 'Clearfil SE', never 'Clearfil SE Bond 2'; whether they are the same product is outside knowledge; full text and Tables 3-7 read"
           },
           {
-            "id": "u144",
+            "id": "u143",
             "claim_quote": "دو مایع درست قبل از مصرف با هم مخلوط می‌شوند و حاصل مخلوط در یک مرحله روی دندان قرار می‌گیرد [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73703,7 +73703,7 @@
             "note": "timing also stated: 'It is recommended that the components are mixed together immediately before use.'"
           },
           {
-            "id": "u147",
+            "id": "u146",
             "claim_quote": "با این نسل، اچ انتخابی مینا توصیه می‌شود [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73712,7 +73712,7 @@
             "note": ""
           },
           {
-            "id": "u152",
+            "id": "u151",
             "claim_quote": "در نسل هفتم، همه‌ی اجزای باندینگ در یک بطری قرار دارند و نیازی به مخلوط کردن یا استفاده از پرایمر جداگانه نیست [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73721,7 +73721,7 @@
             "note": "source uses its own 'all'; mixing half stated: 'The advantage of this generation was not any mixing required'"
           },
           {
-            "id": "u156",
+            "id": "u155",
             "claim_quote": "لایه‌ی باند در این سیستم‌ها هیدروفیل‌تر است و آب بیشتری جذب می‌کند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73730,7 +73730,7 @@
             "note": ""
           },
           {
-            "id": "u161",
+            "id": "u160",
             "claim_quote": "در یک دسته‌بندی، باندینگ‌های سلف اچ حاوی نانوفیلر که در سال ۲۰۱۰ معرفی شدند [2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73739,7 +73739,7 @@
             "note": "self-etch membership stated: 'These new agent from self-etch generations'"
           },
           {
-            "id": "u227",
+            "id": "u226",
             "claim_quote": "روی مینا، اچ با اسید فسفریک باند بهتری می‌دهد.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73748,7 +73748,7 @@
             "note": "ranking stated plainly; see also 'at enamel, the etch-and-rinse approach using phosphoric acid remains the preferred choice'"
           },
           {
-            "id": "u237",
+            "id": "u236",
             "claim_quote": "Adper Scotchbond Multi-Purpose، OptiBond FL",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73757,7 +73757,7 @@
             "note": "list of product names with no predicate"
           },
           {
-            "id": "u239",
+            "id": "u238",
             "claim_quote": "Adper Single Bond، OptiBond Solo Plus، Prime&Bond NT",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73766,7 +73766,7 @@
             "note": "list of product names with no predicate"
           },
           {
-            "id": "u241",
+            "id": "u240",
             "claim_quote": "Clearfil SE، AdheSE",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73775,7 +73775,7 @@
             "note": "list of product names with no predicate"
           },
           {
-            "id": "u245",
+            "id": "u244",
             "claim_quote": "Clearfil S3 Bond، G-Bond",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73784,7 +73784,7 @@
             "note": "list of product names with no predicate"
           },
           {
-            "id": "u247",
+            "id": "u246",
             "claim_quote": "Scotchbond Universal، All-Bond Universal، Clearfil Universal Bond",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73793,7 +73793,7 @@
             "note": "list of product names with no predicate"
           },
           {
-            "id": "u308",
+            "id": "u307",
             "claim_quote": "عنوان نسل هشتم: این عنوان به‌تنهایی روش استفاده را مشخص نمی‌کند [2، 3].",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -73826,7 +73826,7 @@
         "text_basis": "FULL_TEXT",
         "claims": [
           {
-            "id": "u162",
+            "id": "u161",
             "claim_quote": "در منابع دیگر، باندینگ‌های یونیورسال [3].",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73835,7 +73835,7 @@
             "note": "label/topic announcement with no predicate; asserts nothing about the source"
           },
           {
-            "id": "u198",
+            "id": "u197",
             "claim_quote": "بله",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73844,7 +73844,7 @@
             "note": "isolated table cell; asserts nothing on its own words"
           },
           {
-            "id": "u203",
+            "id": "u202",
             "claim_quote": "بله",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73853,7 +73853,7 @@
             "note": "isolated table cell; asserts nothing on its own words"
           },
           {
-            "id": "u208",
+            "id": "u207",
             "claim_quote": "خیر",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73862,7 +73862,7 @@
             "note": "isolated table cell; asserts nothing on its own words"
           },
           {
-            "id": "u213",
+            "id": "u212",
             "claim_quote": "خیر",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73871,7 +73871,7 @@
             "note": "isolated table cell; asserts nothing on its own words"
           },
           {
-            "id": "u218",
+            "id": "u217",
             "claim_quote": "خیر",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73880,7 +73880,7 @@
             "note": "isolated table cell; asserts nothing on its own words"
           },
           {
-            "id": "u249",
+            "id": "u248",
             "claim_quote": "Dental Advisor ۱۳ باندینگ یونیورسال را از نظر بالینی ارزیابی کرده است.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73889,7 +73889,7 @@
             "note": "the count of 13 is not stated in a sentence (only as table rows); number treated as silence, verdict from the stated half"
           },
           {
-            "id": "u250",
+            "id": "u249",
             "claim_quote": "جدول زیر هفت محصول با امتیاز ۹۶ درصد یا بالاتر را نشان می‌دهد [3].",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73898,7 +73898,7 @@
             "note": "announces the page's own following table (signpost / page scope); its contents are the cells that follow"
           },
           {
-            "id": "u251",
+            "id": "u250",
             "claim_quote": "این جدول از شماره‌ی مارس و آوریل ۲۰۲۵ این نشریه است [3].",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73907,7 +73907,7 @@
             "note": "provenance/date of the page's table; bibliographic, a fact about the text"
           },
           {
-            "id": "u255",
+            "id": "u254",
             "claim_quote": "CLEARFIL Universal Bond Quick",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73916,8 +73916,17 @@
             "note": "product name table cell"
           },
           {
-            "id": "u256",
+            "id": "u255",
             "claim_quote": "بله (الف)",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "isolated table cell"
+          },
+          {
+            "id": "u256",
+            "claim_quote": "۹۸٪",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
             "source_quote": "",
@@ -73926,15 +73935,6 @@
           },
           {
             "id": "u257",
-            "claim_quote": "۹۸٪",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u258",
             "claim_quote": "iBOND Universal",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73943,7 +73943,7 @@
             "note": "product name table cell"
           },
           {
-            "id": "u259",
+            "id": "u258",
             "claim_quote": "خیر",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73952,7 +73952,7 @@
             "note": "isolated table cell"
           },
           {
-            "id": "u260",
+            "id": "u259",
             "claim_quote": "۹۸٪",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73961,7 +73961,7 @@
             "note": "isolated table cell"
           },
           {
-            "id": "u261",
+            "id": "u260",
             "claim_quote": "Scotchbond Universal Plus",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73970,8 +73970,17 @@
             "note": "product name table cell"
           },
           {
-            "id": "u262",
+            "id": "u261",
             "claim_quote": "خیر",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "isolated table cell"
+          },
+          {
+            "id": "u262",
+            "claim_quote": "۹۶٪",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
             "source_quote": "",
@@ -73980,15 +73989,6 @@
           },
           {
             "id": "u263",
-            "claim_quote": "۹۶٪",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u264",
             "claim_quote": "All-Bond Universal",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73997,8 +73997,17 @@
             "note": "product name table cell"
           },
           {
-            "id": "u265",
+            "id": "u264",
             "claim_quote": "خیر",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "isolated table cell"
+          },
+          {
+            "id": "u265",
+            "claim_quote": "۹۶٪",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
             "source_quote": "",
@@ -74007,15 +74016,6 @@
           },
           {
             "id": "u266",
-            "claim_quote": "۹۶٪",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u267",
             "claim_quote": "Futurabond U",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -74024,7 +74024,7 @@
             "note": "product name table cell"
           },
           {
-            "id": "u268",
+            "id": "u267",
             "claim_quote": "خیر",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -74033,7 +74033,7 @@
             "note": "isolated table cell"
           },
           {
-            "id": "u269",
+            "id": "u268",
             "claim_quote": "۹۶٪",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -74042,7 +74042,7 @@
             "note": "isolated table cell"
           },
           {
-            "id": "u270",
+            "id": "u269",
             "claim_quote": "G-Premio BOND",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -74051,7 +74051,7 @@
             "note": "product name table cell"
           },
           {
-            "id": "u271",
+            "id": "u270",
             "claim_quote": "بله",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -74060,7 +74060,7 @@
             "note": "isolated table cell"
           },
           {
-            "id": "u272",
+            "id": "u271",
             "claim_quote": "۹۶٪",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -74069,7 +74069,7 @@
             "note": "isolated table cell"
           },
           {
-            "id": "u273",
+            "id": "u272",
             "claim_quote": "OptiBond Universal",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -74078,7 +74078,7 @@
             "note": "product name table cell"
           },
           {
-            "id": "u274",
+            "id": "u273",
             "claim_quote": "بله (الف)",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -74087,7 +74087,7 @@
             "note": "isolated table cell"
           },
           {
-            "id": "u275",
+            "id": "u274",
             "claim_quote": "۹۶٪",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -74096,7 +74096,7 @@
             "note": "isolated table cell"
           },
           {
-            "id": "u276",
+            "id": "u275",
             "claim_quote": "(الف) در صورت استفاده از سمان رزینی همان کارخانه، نیازی به اکتیواتور جداگانه نیست [3].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74105,7 +74105,7 @@
             "note": ""
           },
           {
-            "id": "u278",
+            "id": "u277",
             "claim_quote": "بسیاری از شکست‌ها نتیجه‌ی تکنیک نادرست هستند [3].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74114,7 +74114,7 @@
             "note": "the source sentence (Many of the failures seen in dentistry ... are often a result of improper technique) is split by column interleaving in the extracted text; the contiguous part carrying the finding is quoted"
           },
           {
-            "id": "u279",
+            "id": "u278",
             "claim_quote": "موارد زیر از خطاهای رایج‌اند [3]:",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -74123,7 +74123,7 @@
             "note": "signpost ending in a colon; the list items that follow are judged"
           },
           {
-            "id": "u280",
+            "id": "u279",
             "claim_quote": "رعایت نکردن دستور کارخانه.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74132,7 +74132,7 @@
             "note": "list item of the source's improper-technique list"
           },
           {
-            "id": "u281",
+            "id": "u280",
             "claim_quote": "ایزولاسیون ناکافی و آلودگی سطح.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74141,7 +74141,7 @@
             "note": "surface contamination is the next item of the same source list"
           },
           {
-            "id": "u282",
+            "id": "u281",
             "claim_quote": "اچ بیش از حد یا ناکافی.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74150,7 +74150,7 @@
             "note": "insufficient etching is a separate item of the same source list"
           },
           {
-            "id": "u284",
+            "id": "u283",
             "claim_quote": "خشک کردن بیش از حد سطح دندان.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74159,7 +74159,7 @@
             "note": ""
           },
           {
-            "id": "u286",
+            "id": "u285",
             "claim_quote": "زدن باندینگ بدون حرکت مالشی.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74168,7 +74168,7 @@
             "note": ""
           },
           {
-            "id": "u287",
+            "id": "u286",
             "claim_quote": "خشک نکردن حلال بعد از زدن باندینگ.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74177,7 +74177,7 @@
             "note": ""
           },
           {
-            "id": "u289",
+            "id": "u288",
             "claim_quote": "لایت کیور ناکافی یا نادرست.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74186,7 +74186,7 @@
             "note": ""
           },
           {
-            "id": "u290",
+            "id": "u289",
             "claim_quote": "استفاده از ماده‌ی یخچالی، پیش از رسیدن آن به دمای اتاق.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74219,7 +74219,7 @@
         "text_basis": "FULL_TEXT",
         "claims": [
           {
-            "id": "u174",
+            "id": "u173",
             "claim_quote": "همه‌ی کارخانه‌ها از این اصطلاح به یک شکل استفاده نمی‌کنند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74228,7 +74228,7 @@
             "note": "«همه‌ی» appears in a negated use (not all manufacturers), so it is judged by its proposition, not as an added absolute (F2-i)"
           },
           {
-            "id": "u175",
+            "id": "u174",
             "claim_quote": "معمولاً منظور دو یا چند مورد از قابلیت‌های زیر است [4]:",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74237,7 +74237,7 @@
             "note": "ends in a colon but states its own number (two or more), so it is a claim and not a signpost; «معمولاً» corresponds to «generally»"
           },
           {
-            "id": "u176",
+            "id": "u175",
             "claim_quote": "استفاده با هر سه روش اچ.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74246,7 +74246,7 @@
             "note": "earliest sentence naming all three etch techniques; the definitional list item 1 (column-scrambled in extraction: total-, self-, and selective-etch mode) states the same"
           },
           {
-            "id": "u177",
+            "id": "u176",
             "claim_quote": "سازگاری با مواد دوال‌کیور و سلف‌کیور، بدون اکتیواتور جداگانه.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74255,7 +74255,7 @@
             "note": "list item 2 is column-interleaved in the extraction; «Compatible with dual- and self-cured materials without the use of a separate activator» continues after «etch mode.» («materials without the … use of a separate … activator.»); also stated by «can be dual-cured, all without the use of separate activators or primers»"
           },
           {
-            "id": "u178",
+            "id": "u177",
             "claim_quote": "استفاده به‌عنوان پرایمر برای رستوریشن‌های سیلیکایی، زیرکونیایی و فلزی.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74264,7 +74264,7 @@
             "note": "list item 3 (column-interleaved in extraction): «Can be used as a primer for silica-based, zirconia-based and metallic restorations.»"
           },
           {
-            "id": "u189",
+            "id": "u188",
             "claim_quote": "در تست‌های آزمایشگاهی، استحکام باند چند یونیورسال به مینا در روش توتال اچ بالاتر از روش سلف اچ بوده است [4]، و به همین دلیل با یونیورسال‌ها هم اچ انتخابی مینا توصیه می‌شود [1].",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
