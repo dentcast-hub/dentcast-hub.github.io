@@ -789,5 +789,23 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "chairside/chairside-66": {
+    "queue_ref": "queue/35-chairside-unilateral-partial-two-abutments-keep-or-extract",
+    "record_sha256": "22ee33d3086eaf477eaebb5c36f94a783840c09155b6d22e3ee0285d15117c05",
+    "installed_at": "2026-12-02",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }
