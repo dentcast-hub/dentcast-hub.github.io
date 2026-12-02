@@ -15501,7 +15501,9 @@
       "file_size": 1134323,
       "key_finding": "Narrative review classifying dental adhesive systems from the 4th generation to universal adhesives (etch-and-rinse, self-etch, resin-modified glass-ionomer strategies). The authors note universal adhesives have broader applications than 7th-generation systems, while simplified adhesives are associated with lower in vitro bond strength and poorer in vivo longevity.",
       "clinical_bottom_line": "Expert narrative review: universal adhesives are versatile but simplification may cost durability; the selective enamel etching approach is described as a way to combine advantages.",
-      "linked_episodes": [],
+      "linked_episodes": [
+        "sharehub/share-66"
+      ],
       "drive_link": "",
       "status": "linked",
       "drive_download": "https://drive.google.com/uc?export=download&id=10sDsiujOGSTUKJzfZog3qjiCqfGbUh6b",
@@ -131520,6 +131522,135 @@
         "Wolfgang Hannak",
         "Elisabeth Prause"
       ]
+    },
+    {
+      "id": "P2970",
+      "title": "The Classification and Selection of Adhesive Agents; an Overview for the General Dentist",
+      "file_name": "The Classification and Selection of Adhesive Agents; an Overview for the General Dentist.pdf",
+      "topic": "biomimetic",
+      "topic_path": "biomimetic/Bonding",
+      "type": "narrative review",
+      "local_path": "",
+      "file_size": 1407920,
+      "key_finding": "Narrative review classifying dental adhesives as etch-and-rinse (3- and 2-step), self-etch (2- and 1-step, by pH) and universal (multi-mode). Etch-and-rinse bonds are strong but sensitive to dentin moisture; self-etch is simpler with slightly lower bond strength; universal adhesives are flexible but material-dependent.",
+      "clinical_bottom_line": "Choose the adhesive by substrate and clinical situation, understanding each category's limits, rather than by marketing.",
+      "linked_episodes": [
+        "sharehub/share-66"
+      ],
+      "drive_link": "https://drive.google.com/file/d/1Td_4PRXbvEXqSzTHFZfdqwtGWht7Ry82/view",
+      "status": "linked",
+      "drive_download": "https://drive.google.com/uc?export=download&id=1Td_4PRXbvEXqSzTHFZfdqwtGWht7Ry82",
+      "drive_view": "https://drive.google.com/file/d/1Td_4PRXbvEXqSzTHFZfdqwtGWht7Ry82/view",
+      "drive_id": "1Td_4PRXbvEXqSzTHFZfdqwtGWht7Ry82",
+      "tags": [
+        "bonding",
+        "adhesive-systems",
+        "universal-adhesive",
+        "etch-and-rinse-adhesive",
+        "self-etch-adhesive",
+        "etching",
+        "narrative-review",
+        "topic:biomimetic",
+        "topic:bonding",
+        "the-classification-and-selection-of-adhesive-agents-an-overview-for-the-general-dentist"
+      ],
+      "name_bucket": "meaningful",
+      "semantic_tagged": true,
+      "real_title": "The Classification and Selection of Adhesive Agents; an Overview for the General Dentist",
+      "doi": "10.2147/CCIDE.S425024",
+      "journal": "Clinical, Cosmetic and Investigational Dentistry",
+      "crossref_year": 2023,
+      "subjects": [],
+      "abstract": "Adhesive agents are essential to most restorative procedures used in everyday practice. Depending on the clinical situation, the dentist will choose among a rapidly evolving variety of adhesive agents (bonding agents). Due to the availability of many adhesive agents, appropriate selection can take time and effort. Typically, a practitioner relies more on marketing and experience than in-depth material knowledge. The classification of adhesive agents may need to be clarified and easier to remember due to its lack of relevance to clinical procedures. This paper reviews the published literature retrieved from PubMed, Google Scholar, and Scopus by using specific keywords \"adhesive agents\", \"classification\", \"dentin\", \"enamel\", \"universal\", \"self-etch\", \"etch-and-rinse\", and \"bonding\". The titles and abstracts were screened, and the relevant literature was retrieved. The list of references from each identified article was examined to find other potentially relevant articles. Adhesive agents can be classified as etch-and-rinse, self-etch, or \"multi-mode\" according to their approach to interacting with the smear layer, and each approach can be further classified according to the number of clinical steps required during application. This article reviews the classification of current adhesive agents and discusses the properties that make a specific adhesive agent the optimal choice for a particular clinical indication. The review will assist the general dentist in understanding the various types of available adhesive agents and how they function. Overall, the review will facilitate decision-making and allow the selection of appropriate materials.",
+      "display_title": "The Classification and Selection of Adhesive Agents; an Overview for the General Dentist",
+      "authors": [
+        "Naji Ziad Arandi"
+      ]
+    },
+    {
+      "id": "P2971",
+      "title": "Principles of Adhesion and Bonding",
+      "file_name": "Principles of Adhesion and Bonding.pdf",
+      "topic": "biomimetic",
+      "topic_path": "biomimetic/Bonding",
+      "type": "trade publication",
+      "local_path": "",
+      "file_size": 14813457,
+      "key_finding": "Trade-magazine issue on adhesion and bonding (universal adhesives, surface treatment, hybrid layer, light curing). The extracted text mainly holds manufacturer-supported product reports: a flowable composite in-vitro evaluation, a disinfectant wipe wetness test, an isolation device report and a CAD/CAM block case.",
+      "clinical_bottom_line": "Product-rating content from a trade publication; useful for orientation on adhesive and composite products, not as independent evidence.",
+      "linked_episodes": [
+        "sharehub/share-66"
+      ],
+      "drive_link": "https://drive.google.com/file/d/12H7Em2rb7yz06hQ93WfFjVpOeVMLQeCp/view",
+      "status": "linked",
+      "drive_download": "https://drive.google.com/uc?export=download&id=12H7Em2rb7yz06hQ93WfFjVpOeVMLQeCp",
+      "drive_view": "https://drive.google.com/file/d/12H7Em2rb7yz06hQ93WfFjVpOeVMLQeCp/view",
+      "drive_id": "12H7Em2rb7yz06hQ93WfFjVpOeVMLQeCp",
+      "tags": [
+        "bonding",
+        "adhesive-systems",
+        "universal-adhesive",
+        "hybrid-layer",
+        "light-curing",
+        "bond-strength",
+        "topic:biomimetic",
+        "topic:bonding",
+        "principles-of-adhesion-and-bonding"
+      ],
+      "name_bucket": "meaningful",
+      "semantic_tagged": true,
+      "real_title": "Principles of Adhesion and Bonding",
+      "doi": "",
+      "journal": "Dental Advisor",
+      "crossref_year": 2025,
+      "subjects": [],
+      "abstract": "",
+      "display_title": "Principles of Adhesion and Bonding",
+      "authors": [
+        "Matthew R. Miller"
+      ]
+    },
+    {
+      "id": "P2972",
+      "title": "Update on Adhesion – Universal Bonding Agents and Resin Cements",
+      "file_name": "Update on Adhesion – Universal Bonding Agents and Resin Cements.pdf",
+      "topic": "biomimetic",
+      "topic_path": "biomimetic/Bonding",
+      "type": "trade publication",
+      "local_path": "",
+      "file_size": 461979,
+      "key_finding": "Trade-magazine issue reviewing universal bonding agents and resin cements, plus product and long-term evaluations (Tetric EvoCeram at 8 years rated 97%, Venus Pearl and Venus Diamond with iBOND at 1 year, Riva Bond LC, Virtual XD, FluoroDose). The main adhesion article text is mostly missing from the extraction.",
+      "clinical_bottom_line": "Universal bonding agents can be used with total-etch or self-etch techniques for direct and indirect work, and resin cements have largely replaced water-based luting cements.",
+      "linked_episodes": [
+        "sharehub/share-66"
+      ],
+      "drive_link": "https://drive.google.com/file/d/1XMxOPqwlKMteDLFa2LQ7X2Y7_GOnxSmK/view",
+      "status": "linked",
+      "drive_download": "https://drive.google.com/uc?export=download&id=1XMxOPqwlKMteDLFa2LQ7X2Y7_GOnxSmK",
+      "drive_view": "https://drive.google.com/file/d/1XMxOPqwlKMteDLFa2LQ7X2Y7_GOnxSmK/view",
+      "drive_id": "1XMxOPqwlKMteDLFa2LQ7X2Y7_GOnxSmK",
+      "tags": [
+        "bonding",
+        "adhesive-systems",
+        "universal-adhesive",
+        "resin-cement",
+        "bond-strength",
+        "self-etch-adhesive",
+        "etch-and-rinse-adhesive",
+        "topic:biomimetic",
+        "topic:bonding",
+        "update-on-adhesion-universal-bonding-agents-and-resin-cements"
+      ],
+      "name_bucket": "meaningful",
+      "semantic_tagged": true,
+      "real_title": "Update on Adhesion – Universal Bonding Agents and Resin Cements",
+      "doi": "",
+      "journal": "The Dental Advisor",
+      "crossref_year": 2014,
+      "subjects": [],
+      "abstract": "",
+      "display_title": "Update on Adhesion – Universal Bonding Agents and Resin Cements",
+      "authors": []
     }
   ],
   "drive_matched": 2849,
@@ -133645,7 +133776,7 @@
     "note": "682 content-unidentified papers moved to private quarantine file",
     "quarantined_unidentified": 682
   },
-  "total_papers": 2134,
+  "total_papers": 2137,
   "tag_aliases": {
     "additive-manufacturing": "3d-printing",
     "adhesion": "bonding",

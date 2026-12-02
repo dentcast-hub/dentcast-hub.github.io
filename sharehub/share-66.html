@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <!-- Open the API connection while the HTML is still parsing: /me gates the
+       ad card, and on a first visit the TLS handshake was in front of it. -->
+  <link rel="preconnect" href="https://api.dentcast.ir" crossorigin>
+  <link rel="preconnect" href="https://api.dentcast.org" crossorigin>
+  <!-- Google Analytics (deferred: loads only after the page is fully rendered) -->
+  <script>
+    window.addEventListener('load', function () {
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', 'G-GMM0WC8X3M');
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-GMM0WC8X3M';
+      document.head.appendChild(ga);
+    });
+  </script>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="dc-notify" content="true">
+
+<title>راهنمای ساده و کاربردی باندینگ‌ها؛ از روش استفاده تا نسل‌ها | مرور منابع – دنت‌کست</title>
+
+<meta name="description" content="راهنمای باندینگ‌ها بر اساس روش استفاده؛ توتال اچ، سلف اچ، اچ انتخابی مینا، نسل‌های چهار تا هشت و باندینگ‌های یونیورسال.">
+
+<link rel="canonical" href="https://dentcast.org/sharehub/share-66.html">
+<link rel="alternate" hreflang="fa-IR" href="https://dentcast.ir/sharehub/share-66.html">
+<link rel="alternate" hreflang="fa" href="https://dentcast.org/sharehub/share-66.html">
+<link rel="alternate" hreflang="x-default" href="https://dentcast.org/sharehub/share-66.html">
+
+  <!-- Shared article layer (body/headings/lists/boxes/byline) — page-specific rules below -->
+  <link rel="stylesheet" href="/dc-article.css?v=6">
+  <style>
+    :root {
+      --blue:#0b5fff;
+      --lightblue:rgba(11,95,255,0.15);
+      --bg1:#eaf1ff;
+      --bg2:#f5f8ff;
+      --text:#111;
+      --muted:#444;
+      --radius:18px;
+      --shadow:0 18px 50px rgba(0,0,0,.2);
+    }
+
+    p { margin: 0.875rem 0; }
+
+
+    ul {
+      list-style: none;
+      padding-right: 0;
+      margin: 0.875rem 0;
+    }
+
+    ul li::before {
+      content: "✦ ";
+      color: var(--blue);
+      font-weight: bold;
+    }
+
+    /* summary tables — same pattern as .text-box table elsewhere on the site */
+    .glass-box table{
+      width:100%;
+      border-collapse:collapse;
+      margin:1.25rem 0 1.5rem;
+      font-size:.98rem;
+      line-height:1.7;
+    }
+    .glass-box table th,
+    .glass-box table td{
+      border:1px solid rgba(0,0,0,0.12);
+      padding:0.6rem 0.8rem;
+      text-align:right;
+      vertical-align:top;
+    }
+    .glass-box table thead th{
+      background:rgba(11,95,255,0.08);
+      color:#0a1638;
+      font-weight:700;
+    }
+    .glass-box table tbody tr:nth-child(even){
+      background:rgba(11,95,255,0.03);
+    }
+    @media (max-width:768px){
+      .glass-box table{font-size:.9rem;}
+      .glass-box table th,.glass-box table td{padding:0.45rem 0.5rem;}
+    }
+
+    /* images with a visible caption */
+    .glass-box figure { max-width: 30rem; margin: 1.25rem auto; }
+    .glass-box figcaption {
+      text-align: center;
+      font-size: .85rem;
+      opacity: .75;
+      margin-top: 0.5rem;
+      line-height: 1.8;
+    }
+
+    .author {
+      text-align: center;
+      margin-top: 3.125rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* section kicker above the title */
+    .sh-kicker {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.375rem;
+      direction: ltr;
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: .02em;
+      margin: 0 0 0.5rem;
+    }
+
+    /* references list */
+    .sh-refs { margin-top: 0.5rem; }
+    .sh-refs li { font-size: 0.95rem; line-height: 1.9; }
+    .sh-refs a { color: var(--blue); text-decoration: none; font-weight: 600; }
+    .sh-refs a:hover { text-decoration: underline; }
+
+    /* figure pairs and wide tables */
+    .glass-box .sh-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin: 1.25rem 0; }
+    .glass-box .sh-pair figure { margin: 0; }
+    .glass-box .sh-pair img { width: 100%; height: auto; }
+    /* Keep the supplied clinical crops at their native size; shrink only on narrow screens. */
+    .glass-box figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+    .sh-scroll { overflow-x: auto; }
+    .sh-scroll img { min-width: 32rem; }
+    @media (max-width:420px){ .glass-box .sh-pair { grid-template-columns: 1fr; } }
+
+
+    /* permission chips (مجاز / با محدودیت / استفاده نکن) */
+    .chip { display: inline-block; font-size: .78rem; font-weight: 700; padding: .05rem .55rem; border-radius: 999px; line-height: 1.7; white-space: nowrap; margin-inline-start: .25rem; }
+    .chip.ok { color: #1f7a3a; background: rgba(47,122,60,.14); }
+    .chip.warn { color: #9a6200; background: rgba(214,150,20,.16); }
+    .chip.no { color: #b3342b; background: rgba(179,52,43,.13); }
+    [data-theme="dark"] .chip.ok { color: #7fcf8a; }
+    [data-theme="dark"] .chip.warn { color: #f0bb5b; }
+    [data-theme="dark"] .chip.no { color: #f08a80; }
+
+    /* English-version toggle button */
+    .lang-btn{
+      display: flex;
+      width: fit-content;
+      max-width: 100%;
+      align-items: center;
+      gap: 0.375rem;
+      margin: 0 auto 1.125rem 0;
+      background: rgba(255,255,255,0.92);
+      border: 1px solid rgba(0,0,0,0.1);
+      border-radius: 0.75rem;
+      padding: 0.375rem 0.75rem;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      color: #0b5fff;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      cursor: pointer;
+      transition: transform .18s ease, background .18s ease;
+    }
+    .lang-btn:hover{
+      background:#fff;
+      transform: scale(1.03);
+    }
+
+    @media (max-width:768px){
+      .glass-box { padding: 1.25rem 1.375rem;}
+      p { line-height: 1.9;}
+    }
+  </style>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#0b5fff">
+
+  <!-- Share Hub Article Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://dentcast.org/sharehub/share-66.html",
+      "url": "https://dentcast.org/sharehub/share-66.html",
+      "name": "راهنمای ساده و کاربردی باندینگ‌ها؛ از روش استفاده تا نسل‌ها",
+      "inLanguage": "fa",
+      "isPartOf": {
+        "@id": "https://dentcast.org/#website"
+      },
+      "about": {
+        "@id": "https://dentcast.org/sharehub/share-66.html#creativework"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://dentcast.org/sharehub/share-66.html#creativework",
+      "name": "راهنمای ساده و کاربردی باندینگ‌ها؛ از روش استفاده تا نسل‌ها",
+      "headline": "راهنمای ساده و کاربردی باندینگ‌ها؛ از روش استفاده تا نسل‌ها",
+      "description": "راهنمای باندینگ‌ها بر اساس روش استفاده؛ توتال اچ، سلف اچ، اچ انتخابی مینا، نسل‌های چهار تا هشت و باندینگ‌های یونیورسال.",
+      "inLanguage": "fa",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "دکتر فواد شهابیان"
+        }
+      ],
+      "creator": [
+        {
+          "@type": "Person",
+          "name": "دکتر فواد شهابیان"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://dentcast.org/#org-dentcast",
+        "name": "DentCast",
+        "url": "https://dentcast.org/",
+        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+      },
+      "mainEntityOfPage": {
+        "@id": "https://dentcast.org/sharehub/share-66.html"
+      },
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "genre": "Dental Education",
+      "keywords": [
+        "Etch-and-Rinse",
+        "Self-Etch",
+        "Selective Enamel Etch",
+        "10-MDP",
+        "Universal Adhesive",
+        "اسمیر لایر",
+        "لایه‌ی هیبرید"
+      ]
+    }
+  ]
+}
+</script>
+
+    <link rel="stylesheet" href="/dc-theme.css?v=28">
+<link rel="stylesheet" href="/dc-nav.css?v=18">
+  <link rel="stylesheet" href="/global-search.css?v=5">
+  <script>(function(){var s=localStorage.getItem('dc-theme');var d=window.matchMedia('(prefers-color-scheme:dark)').matches;if(s==='dark'||(s===null&&d))document.documentElement.setAttribute('data-theme','dark');})()</script>
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="DentCast">
+  <meta property="og:title" content="راهنمای ساده و کاربردی باندینگ‌ها؛ از روش استفاده تا نسل‌ها | مرور منابع – دنت‌کست">
+  <meta property="og:description" content="راهنمای باندینگ‌ها بر اساس روش استفاده؛ توتال اچ، سلف اچ، اچ انتخابی مینا، نسل‌های چهار تا هشت و باندینگ‌های یونیورسال.">
+  <meta property="og:url" content="https://dentcast.org/sharehub/share-66.html">
+  <meta property="og:image" content="https://dentcast.org/dentcast-cover.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="راهنمای ساده و کاربردی باندینگ‌ها؛ از روش استفاده تا نسل‌ها | مرور منابع – دنت‌کست">
+  <meta name="twitter:description" content="راهنمای باندینگ‌ها بر اساس روش استفاده؛ توتال اچ، سلف اچ، اچ انتخابی مینا، نسل‌های چهار تا هشت و باندینگ‌های یونیورسال.">
+  <meta name="twitter:image" content="https://dentcast.org/dentcast-cover.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "DentCast",
+      "item": "https://dentcast.org/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "مرور منابع",
+      "item": "https://dentcast.org/sharehub/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "راهنمای ساده و کاربردی باندینگ‌ها؛ از روش استفاده تا نسل‌ها | مرور منابع – دنت‌کست",
+      "item": "https://dentcast.org/sharehub/share-66.html"
+    }
+  ]
+}
+</script>
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <script>/* PWA: park beforeinstallprompt for the deferred /dc-nav.js (window.__dcBip) */addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__dcBip=e;});</script>
+</head>
+
+<body>
+<!-- DC NAV: TOP BAR -->
+<header class="dc-topbar">
+  <div class="dc-topbar-actions">
+    <a href="/" aria-label="صفحه اصلی دنت‌کست" style="display:flex;align-items:center;margin-left:0.5rem;flex-shrink:0;"><img src="/logo-v2.png" alt="DentCast" width="38" height="38" style="display:block;object-fit:contain;"></a>
+    <button class="dc-topbar-btn" id="btn-toolbar-toggle" aria-label="ابزارها" aria-expanded="false"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
+    <button class="dc-topbar-btn" id="btn-radar-topbar" aria-label="رادار"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 7-7"/><path d="M12 12h.01"/></svg></button>
+    <button class="dc-topbar-btn dcOpenSearch" aria-label="جستجو"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+  </div>
+  <div class="dc-topbar-brand">
+    <div class="dc-topbar-brand-name">DentCast</div>
+    <a href="/about.html" class="dc-topbar-brand-sub">دکتر فواد شهابیان</a>
+  </div>
+</header>
+<div id="dcToolbarDrawer" class="dc-toolbar-drawer" aria-hidden="true">
+  <div class="dc-toolbar-drawer-inner">
+    <span class="dc-toolbar-drawer-label">ابزارها</span>
+    <button class="dc-drawer-tool-seg" type="button" id="tool-pwa"><span class="dc-drawer-tool-ico"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 18h4"/><path d="M12 7v6"/><path d="m9.5 10.5 2.5 2.5 2.5-2.5"/></svg></span><span class="dc-drawer-tool-txt">نصب</span></button>
+    <button class="dc-drawer-tool-seg" type="button" id="tool-consult"><span class="dc-drawer-tool-ico"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span class="dc-drawer-tool-txt">مشاوره</span></button>
+    <button class="dc-drawer-tool-seg" type="button" id="tool-about"><span class="dc-drawer-tool-ico"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></svg></span><span class="dc-drawer-tool-txt">درباره</span></button>
+  </div>
+</div>
+<div id="dcRadarOverlay" class="radar-overlay" aria-hidden="true">
+  <div class="radar-overlay-header">
+    <button id="dcCloseRadarOverlay" class="radar-close-btn">&times;</button>
+    <div class="radar-header-title">رادار دنت‌کست (جایگزین گوگل)</div>
+  </div>
+  <div class="radar-overlay-body">
+    <div class="radar-search-box">
+      <input type="text" id="dcRadarInput" placeholder="نام سایت، زمینه فعالیت یا کلمه کلیدی..." autocomplete="off">
+    </div>
+    <div id="dcRadarResults" class="radar-results">
+      <div class="radar-initial-msg">برای جستجو در بین سایت‌های دندانپزشکی، تایپ کنید...</div>
+    </div>
+  </div>
+</div>
+
+
+<main class="article-content-wrap">
+<div class="sh-kicker"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> مرور منابع</div>
+<h1>راهنمای ساده و کاربردی باندینگ‌ها؛ از روش استفاده تا نسل‌ها</h1>
+<div class="glass-box">
+<!-- dc-lang-toggle:off -->
+<div class="sh-dialogue">
+<p>روی جعبه‌ی باندینگ‌ها معمولاً شماره‌ای به‌عنوان نسل نوشته شده است؛ نسل چهار، پنج، شش، هفت یا حتی هشت.</p>
+<p>اما این شماره‌ها چقدر به ما کمک می‌کنند؟</p>
+<p><span class="dc-key">شماره‌ی نسل نشان می‌دهد آن نوع باندینگ در چه دوره‌ای ساخته شده است [1، 2]، و نسل بالاتر لزوماً به معنی باندینگ بهتر نیست [1].</span></p>
+<p>برای کار بالینی، دانستن شماره‌ی نسل به‌تنهایی کافی نیست. مهم‌تر این است که بدانیم باندینگ چطور استفاده می‌شود: آیا به اسید فسفریک جداگانه نیاز دارد؟ چند مرحله دارد؟ پرایمر و باند در یک بطری هستند یا جداگانه؟ [1]</p>
+<p>در این راهنما اول چند مفهوم پایه را مرور می‌کنیم، بعد روش‌های استفاده را می‌شناسیم و در آخر سراغ خود باندینگ‌ها می‌رویم. در بخش باندینگ‌ها روش‌ها را دوباره توضیح نمی‌دهیم و فقط می‌گوییم هر نسل با کدام روش استفاده می‌شود.</p>
+<h2>قبل از شروع: چند مفهوم پایه</h2>
+<p><strong>مینا و عاج</strong></p>
+<p>مینا ۹۶ درصد وزنش ماده‌ی معدنی است و آب کمی دارد. برای همین، باند به مینا ساده و قابل پیش‌بینی است [1].</p>
+<p>عاج ۷۰ درصد ماده‌ی معدنی، ۲۰ درصد ماده‌ی آلی (بیشتر کلاژن) و ۱۰ درصد آب دارد. آب و کلاژن زیاد، باند به عاج را سخت‌تر می‌کند [1]. به همین دلیل بیشتر نکته‌های این راهنما درباره‌ی عاج است.</p>
+<p><strong>اسمیر لایر و لایه‌ی هیبرید</strong></p>
+<p><a href="/glossary/smear-layer.html">اسمیر لایر</a> لایه‌ای از خرده‌های تراش است که بعد از تراش روی سطح دندان می‌ماند. ضخامت آن حدود ۱ میکرومتر است و مثل یک سد روی سطح عمل می‌کند [2]. پس باندینگ یا باید آن را بردارد، یا آن را حل کند و در خودش جا بدهد [2].</p>
+<p><a href="/glossary/hybrid-layer.html">لایه‌ی هیبرید</a> وقتی ساخته می‌شود که رزین باندینگ به داخل شبکه‌ی کلاژن عاج نفوذ کند و همان‌جا سفت شود. گیر باندینگ به عاج از همین لایه می‌آید [2].</p>
+<p><strong>پرایمر و باند</strong></p>
+<p>پرایمر هیدروفیل (آب‌دوست) است و حلال دارد. کار آن این است که آب را از عاج کنار بزند و راه نفوذ به شبکه‌ی کلاژن را باز کند [1، 2].</p>
+<p>باند یک رزین هیدروفوب (آب‌گریز) و بدون حلال است که بعد از پرایمر زده می‌شود. از یک طرف روی پرایمر را می‌پوشاند و از طرف دیگر کامپوزیت به آن می‌چسبد. یعنی باند رابط بین پرایمرِ آب‌دوست و کامپوزیتِ آب‌گریز است [1، 2].</p>
+<p>در بعضی باندینگ‌ها این دو جدا هستند و در بعضی در یک بطری. وقتی باند هیدروفوب جداگانه‌ای در کار نباشد، لایه‌ی باندینگ آب‌دوست‌تر می‌شود، آب جذب می‌کند و در طول زمان زودتر تخریب می‌شود [1].</p>
+<p><strong>سازگاری باندینگ با کامپوزیت و سمان</strong></p>
+<p>بعضی باندینگ‌ها با کامپوزیت‌ها و سمان‌های سلف‌کیور و دوال‌کیور سازگار نیستند. یعنی مونومرهای اسیدی که روی سطح باندینگ باقی می‌مانند، جلوی سفت شدن کامل این مواد را می‌گیرند [1].</p>
+<p>این مشکل در باندینگ‌های ساده‌شده (نسل پنج و نسل هفت) دیده می‌شود و وقتی باندینگ و کامپوزیت از دو کارخانه‌ی مختلف باشند، ممکن است بیشتر پیش بیاید [1]. راه‌حل، استفاده از محصولی است که کارخانه برای همین کار ساخته، یا مخلوط کردن باندینگ با اکتیواتور همان کارخانه است [1].</p>
+<h2>۱. سه روش استفاده از باندینگ‌ها</h2>
+<p>تفاوت اصلی این سه روش در برخورد با اسمیر لایر و نحوه‌ی آماده‌سازی سطح دندان است [1].</p>
+<figure><img src="/sharehub/share66-fig1.webp" alt="مراحل سه روش استفاده در کنار هم" width="1344" height="774" loading="lazy" decoding="async"><figcaption>مراحل سه روش استفاده در کنار هم</figcaption></figure>
+<p>در <a href="/glossary/etch-and-rinse.html">توتال اچ</a> اسید روی مینا و عاج زده می‌شود، در <a href="/glossary/selective-etch.html">اچ انتخابی</a> فقط روی مینا، و در <a href="/glossary/self-etch.html">سلف اچ</a> مرحله‌ی اسید و شستشو وجود ندارد [1].</p>
+<h3>توتال اچ (Etch-and-Rinse)</h3>
+<p>در این روش، ابتدا اسید فسفریک روی مینا و عاج قرار می‌گیرد و سپس با آب شسته می‌شود.</p>
+<p>اسید، اسمیر لایر را از روی عاج برمی‌دارد و شبکه‌ی کلاژن را نمایان می‌کند. باندینگ باید به داخل این شبکه نفوذ کند تا لایه‌ی هیبرید تشکیل شود [1].</p>
+<p>مراحل کار:</p>
+<ol>
+<li>اسید فسفریک ۳۰ تا ۴۰ درصد: روی مینا ۱۵ تا ۳۰ ثانیه و روی عاج ۱۵ ثانیه [1].</li>
+<li>شستشو با آب تا اسید کامل پاک شود، حدود ۱۵ ثانیه [1].</li>
+<li>خشک کردن ملایم با هوا؛ عاج نباید کامل خشک شود [1].</li>
+<li>در <a href="/glossary/two-step-adhesive-system.html">سیستم دومرحله‌ای</a> (تک‌بطری): زدن باندینگ با حرکت مالشی و ۱۵ تا ۳۰ ثانیه هوای ملایم تا حلال تبخیر شود. سطح باید یکدست و براق دیده شود؛ اگر نبود، باندینگ دوباره زده و خشک می‌شود [1].</li>
+<li>در <a href="/glossary/three-step-adhesive-system.html">سیستم سه‌مرحله‌ای</a>: زدن پرایمر با حرکت مالشی به مدت ۱۵ ثانیه و ۱۵ تا ۳۰ ثانیه هوای ملایم تا سطح براق شود، و بعد زدن باند روی آن [1].</li>
+<li>لایت کیور طبق دستور کارخانه [1].</li>
+</ol>
+<p><strong>نکته‌ی مهم: رطوبت عاج</strong></p>
+<p><span class="dc-key">در توتال اچ، عاج بعد از شستشو باید کمی مرطوب بماند و نباید کاملاً خشک یا خیس باشد [1، 2].</span></p>
+<ul>
+<li>خشکی زیاد باعث می‌شود رشته‌های کلاژن روی هم بخوابند و باندینگ نتواند نفوذ کند [1].</li>
+<li>رطوبت زیاد می‌تواند باعث شود اجزای باندینگ از هم جدا شوند و در لایه‌ی باند فضای خالی (void) ایجاد شود [2].</li>
+</ul>
+<figure><img src="/sharehub/share66-fig2.webp" alt="سه وضعیت رطوبت عاج بعد از اچ، نمای شماتیک" width="1344" height="576" loading="lazy" decoding="async"><figcaption>سه وضعیت رطوبت عاج بعد از اچ، نمای شماتیک</figcaption></figure>
+<p>تشخیص مقدار درست رطوبت در عمل ساده نیست و همین موضوع توتال اچ را به تکنیک حساس می‌کند [1].</p>
+<p><strong>حلال باندینگ: اتانول، استون یا آب</strong></p>
+<p>حلال، مونومرهای غلیظ باندینگ را رقیق می‌کند و به آن‌ها کمک می‌کند آب را از عاج اچ‌شده کنار بزنند و به شبکه‌ی کلاژن نفوذ کنند [1]. حلال را شماره‌ی نسل تعیین نمی‌کند و حتی در یک گروه، از محصولی به محصول دیگر فرق دارد [1].</p>
+<ul>
+<li>اتانول: امروز رایج‌ترین حلال است و تنها یا همراه آب استفاده می‌شود. باندینگ‌های اتانولی به مقدار رطوبت عاج کمتر حساس‌اند و روی عاج خشک‌تر هم بهتر جواب می‌دهند [1].</li>
+<li>استون: باندینگ‌های استونی روی عاجی که زیادی خشک شده خوب عمل نمی‌کنند، چون نمی‌توانند شبکه‌ی کلاژن را دوباره باز کنند. با این محصولات، عاج بعد از اچ حتماً باید مرطوب بماند [1].</li>
+<li>آب: همه‌ی سلف اچ‌ها آب دارند، تنها یا همراه اتانول، چون مونومرهای اسیدی برای اچ کردن دندان به آب نیاز دارند [1].</li>
+</ul>
+<h3>سلف اچ (Self-Etch)</h3>
+<p>در این روش، اسید فسفریک جداگانه استفاده نمی‌شود. خود باندینگ مونومرهای اسیدی دارد که سطح دندان را آماده می‌کنند [1].</p>
+<p>اسمیر لایر هم شسته نمی‌شود. مونومرهای اسیدی آن را حل می‌کنند و اسمیر لایر حل‌شده جزئی از لایه‌ی هیبرید می‌شود [1].</p>
+<p>مراحل کار در سلف اچ دومرحله‌ای:</p>
+<ol>
+<li>زدن پرایمر سلف اچ با حرکت مالشی روی مینا و عاج [1].</li>
+<li>نازک کردن لایه با جریان ملایم هوا تا حلال تبخیر شود [1].</li>
+<li>زدن باند جداگانه و نازک کردن آن با هوای ملایم به مدت ۱۰ ثانیه [1].</li>
+<li>لایت کیور طبق دستور کارخانه [1].</li>
+</ol>
+<p>مراحل کار در سلف اچ تک‌مرحله‌ای:</p>
+<ol>
+<li>زدن باندینگ با حرکت مالشی روی مینا و عاج. اگر باندینگ دو مایع جدا دارد، اول با هم مخلوط می‌شوند [1].</li>
+<li>نازک کردن لایه با جریان ملایم هوا تا حلال تبخیر شود [1].</li>
+<li>زدن لایه‌ی دوم و هوای ملایم به مدت ۱۰ ثانیه [1].</li>
+<li>لایت کیور طبق دستور کارخانه [1].</li>
+</ol>
+<p><strong>مزیت و محدودیت سلف اچ</strong></p>
+<p>مزیت اصلی سلف اچ حساسیت کمتر به رطوبت عاج است [1]. اما باند آن به مینا ضعیف‌تر است، چون الگوی اچ ایجادشده روی مینا کم‌عمق است. این موضوع می‌تواند به تغییر رنگ مارجین یا جدا شدن ترمیم در مارجین‌ها منجر شود [1].</p>
+<p>قدرت اسیدی سلف اچ‌ها یکسان نیست و بر اساس <a href="/glossary/ph-of-adhesive-systems.html">pH</a> در چهار دسته قرار می‌گیرند: قوی (pH برابر ۱ یا کمتر)، نسبتاً قوی (pH بین ۱ و ۲)، ملایم (pH حدود ۲) و بسیار ملایم (pH بالاتر از ۲.۵) [1].</p>
+<figure><img src="/sharehub/share66-fig3.webp" alt="چهار دسته‌ی سلف اچ بر اساس پی‌اچ" width="1344" height="400" loading="lazy" decoding="async"><figcaption>چهار دسته‌ی سلف اچ بر اساس پی‌اچ</figcaption></figure>
+<p>انواع ملایم معمولاً باند خیلی خوبی به عاج دارند، اما باندشان به مینا ضعیف‌تر است. در انواع قوی‌تر برعکس است: باند به مینا بهتر و باند به عاج ضعیف‌تر است [1].</p>
+<h3>اچ انتخابی مینا (Selective Enamel Etch)</h3>
+<p>این روش برای برطرف کردن ضعف سلف اچ روی مینا پیشنهاد شده است و با باندینگ‌های سلف اچ (نسل شش و هفت) و <a href="/glossary/universal-adhesive.html">یونیورسال‌ها</a> توصیه می‌شود [1].</p>
+<p>در اینجا اسید فسفریک فقط روی مینا استفاده می‌شود و عاج بدون اچ جداگانه باقی می‌ماند [1].</p>
+<p>مراحل کار:</p>
+<ol>
+<li>اسید فسفریک فقط روی مارجین‌های مینایی، ۱۵ ثانیه [1].</li>
+<li>شستشو با آب، حدود ۱۵ ثانیه، و خشک کردن ملایم [1].</li>
+<li>زدن باندینگ سلف اچ یا یونیورسال با حرکت مالشی روی کل سطح، یعنی مینای اچ‌شده و عاج اچ‌نشده، و سپس لایت کیور [1].</li>
+</ol>
+<p><strong>دقت کنید</strong></p>
+<p>در اچ انتخابی، <span class="dc-chip dc-chip-no" data-dc-presentation>استفاده نکن</span> اسید فسفریک نباید به عاج برسد. اچ شدن بیش از حد عاج ممکن است باعث شود پرایمر نتواند تا عمق ناحیه‌ی دمینرالیزه‌شده نفوذ کند [2].</p>
+<figure><img src="/sharehub/share66-fig4.webp" alt="محل اسید فسفریک در سه روش، برش شماتیک حفره" width="1344" height="564" loading="lazy" decoding="async"><figcaption>محل اسید فسفریک در سه روش، برش شماتیک حفره</figcaption></figure>
+<p>خط پررنگ جایی را نشان می‌دهد که اسید فسفریک زده می‌شود [1].</p>
+<h2>۲. نسل‌های باندینگ چه تفاوتی دارند؟</h2>
+<p>برای فهم <a href="/glossary/bonding-generations.html">نسل‌ها</a> لازم نیست تاریخچه‌ی آن‌ها را بدانیم. کافی است بدانیم هر نسل با کدام روش استفاده می‌شود و چند جزء دارد. روش‌ها و مراحل کار در بخش ۱ آمده‌اند و اینجا فقط به آن‌ها اشاره می‌کنیم.</p>
+<figure><img src="/sharehub/share66-fig5.webp" alt="اجزای هر نسل در یک نگاه" width="1344" height="918" loading="lazy" decoding="async"><figcaption>اجزای هر نسل در یک نگاه</figcaption></figure>
+<p>از نسل ۴ تا ۷ تعداد اجزا کمتر می‌شود، و از نسل ۶ به بعد اسید فسفریک دیگر جزء اجباری نیست [1، 2].</p>
+<p>نسل چهارم اولین نسلی بود که اسمیر لایر را کامل برمی‌داشت، و دسته‌بندی محصولات امروزی هم از همین نسل شروع می‌شود [2].</p>
+<p>شکل زیر جای هر نسل را در دسته‌بندی بر اساس روش استفاده نشان می‌دهد [1]. در این شکل ER یعنی توتال اچ، SE یعنی سلف اچ و Multi-Mode یعنی یونیورسال.</p>
+<figure><img src="/sharehub/share66-fig6.webp" alt="دسته‌بندی باندینگ‌ها بر اساس روش استفاده و تعداد مرحله، با نسل متناظر هر گروه" width="1600" height="789" loading="lazy" decoding="async"><figcaption>منبع شکل: Arandi 2023، شکل ۱ (مجوز CC BY-NC 3.0).</figcaption></figure>
+<h3>نسل چهارم؛ سه مرحله‌ای</h3>
+<p><strong>روش: توتال اچ</strong></p>
+<p>در نسل چهارم، سه جزء جداگانه داریم که به ترتیب استفاده می‌شوند: اسید، پرایمر و باند [2].</p>
+<figure><img src="/sharehub/share66-fig7.webp" alt="سه مرحله‌ی نسل چهارم: اچانت، پرایمر و ادهزیو" width="1080" height="806" loading="lazy" decoding="async"><figcaption>سه مرحله‌ی نسل چهارم: اسید (etchant)، پرایمر و باند (adhesive).</figcaption></figure>
+<p>پرایمر و باند جدا زده می‌شوند: پرایمر بعد از زدن فقط با هوای ملایم خشک می‌شود و شسته یا کیور نمی‌شود، و بعد باند روی آن زده و لایت کیور می‌شود [1].</p>
+<p><strong>نکته‌ی بالینی</strong></p>
+<p>نسل چهارم به دلیل داشتن یک لایه‌ی باند هیدروفوب جداگانه دوام خوبی دارد [1]، و هنوز استاندارد طلایی و معیار مقایسه‌ی سیستم‌های جدیدتر است [2].</p>
+<p>نقطه‌ضعف آن مراحل بیشتر و حساسیت به تکنیک است [2].</p>
+<h3>نسل پنجم؛ دو مرحله‌ای</h3>
+<p><strong>روش: توتال اچ</strong></p>
+<p>در نسل پنجم، پرایمر و باند در یک بطری ترکیب شده‌اند. پس بعد از اچ و شستشو، فقط یک باندینگ تک‌بطری زده می‌شود [1، 2].</p>
+<figure><img src="/sharehub/share66-fig8.webp" alt="بطری باندینگ Stae از SDI، نمونه‌ی نسل پنجم" width="605" height="889" loading="lazy" decoding="async"><figcaption>نمونه‌ی نسل پنجم: Stae (SDI). پرایمر و باند در یک بطری هستند و اسید جداگانه استفاده می‌شود [1].</figcaption></figure>
+<p>نسل پنج ساده‌تر از نسل چهار است، ولی باند آن در طول زمان بیشتر در برابر آب تخریب می‌شود [1، 2]. دلیلش این است که برای ماندن پرایمر و باند در یک بطری، باندینگ آب‌دوست‌تر ساخته شده است [1].</p>
+<figure><img src="/sharehub/share66-fig9.webp" alt="بطری نارنجی Adper Single Bond Plus از 3M ESPE" width="400" height="768" loading="lazy" decoding="async"><figcaption>Adper Single Bond Plus (3M)، همان باندینگ نارنجی آشنا.</figcaption></figure>
+<div role="note" class="dc-box">
+<p><strong>نکته: باندینگ نارنجی 3M</strong></p>
+<p>سال‌ها در بازار ایران، باندینگ نارنجی 3M (Adper Single Bond Plus) آن‌قدر رایج بود که خیلی‌ها کلمه‌ی «باند» را با همین محصول می‌شناختند.</p>
+<p>این باندینگ از نسل پنجم است و با روش توتال اچ استفاده می‌شود [1، 2]. زمان‌های دقیق را از دستور کارخانه‌ی همین محصول ببینید.</p>
+<p>اگر در ایران کار می‌کنید، این باندینگ را از منبع مطمئن بخرید تا تقلبی نباشد.</p>
+</div>
+<h3>نسل ششم؛ سلف اچ دومرحله‌ای یا دو جزئی</h3>
+<p><strong>روش: سلف اچ</strong></p>
+<p>در نسل ششم، اسید فسفریک جداگانه حذف می‌شود [2]. این نسل دو نوع دارد:</p>
+<p><strong>نوع اول: دو مرحله‌ای</strong></p>
+<p>ابتدا پرایمر سلف اچ زده می‌شود و بعد باند جداگانه روی آن قرار می‌گیرد [1، 2].</p>
+<figure><img src="/sharehub/share66-fig10.webp" alt="دو بطری Clearfil SE Bond 2: پرایمر و باند" width="648" height="661" loading="lazy" decoding="async"><figcaption>نمونه‌ی نوع اول: Clearfil SE Bond 2 (Kuraray)، با دو بطری جدا برای پرایمر سلف اچ و باند.</figcaption></figure>
+<p><strong>نوع دوم: دو جزئی</strong></p>
+<p>دو مایع درست قبل از مصرف با هم مخلوط می‌شوند و حاصل مخلوط در یک مرحله روی دندان قرار می‌گیرد [1، 2].</p>
+<p>نمونه‌ی نوع دوم: Adper Prompt L-Pop (3M) و Xeno III (Dentsply) [1، 2].</p>
+<p><strong>نکته‌ی بالینی</strong></p>
+<p>با این نسل، اچ انتخابی مینا توصیه می‌شود [1، 2]. نوع اول معمولاً باند بهتری از سلف اچ‌های تک‌مرحله‌ای دارد. سلف اچ‌های تک‌مرحله‌ای نوع دوم همین نسل و نسل هفت هستند [1].</p>
+<h3>نسل هفتم؛ سلف اچ تک‌بطری</h3>
+<p><strong>روش: سلف اچ</strong></p>
+<p>در نسل هفتم، همه‌ی اجزای باندینگ در یک بطری قرار دارند و نیازی به مخلوط کردن یا استفاده از پرایمر جداگانه نیست [1، 2].</p>
+<figure><img src="/sharehub/share66-fig11.webp" alt="جعبه و بطری G-Bond از GC، نمونه‌ی نسل هفتم" width="1080" height="490" loading="lazy" decoding="async"><figcaption>نمونه‌ی نسل هفتم: G-Bond (GC)، سلف اچ تک‌بطری [1].</figcaption></figure>
+<p>با این نسل هم اچ انتخابی مینا توصیه می‌شود [1].</p>
+<p><strong>سادگی بیشتر، دوام کمتر</strong></p>
+<p>لایه‌ی باند در این سیستم‌ها هیدروفیل‌تر است و آب بیشتری جذب می‌کند. در نتیجه در طول زمان زودتر تخریب می‌شود [1، 2].</p>
+<p><span class="dc-chip dc-chip-caution" data-dc-presentation>با محدودیت</span> این باندینگ‌ها با کامپوزیت‌های سلف‌کیور و دوال‌کیور هم سازگار نیستند، مگر محصولاتی که کارخانه برای همین کاربرد طراحی کرده است [1].</p>
+<h3>نسل هشتم؛ یک نام با دو معنی</h3>
+<p>در منابع، نسل هشتم به دو گروه متفاوت اشاره می‌کند:</p>
+<ul>
+<li>در یک دسته‌بندی، باندینگ‌های سلف اچ حاوی نانوفیلر که در سال ۲۰۱۰ معرفی شدند [2].</li>
+<li>در منابع دیگر، باندینگ‌های یونیورسال [3].</li>
+</ul>
+<p>پس اگر روی جعبه «نسل هشتم» نوشته شده بود، از این عنوان به‌تنهایی نمی‌توانید روش استفاده را بفهمید و باید مشخصات محصول را بررسی کنید.</p>
+<h2>۳. باندینگ‌های یونیورسال</h2>
+<p>یونیورسال‌ها را می‌توان با هر سه روش استفاده کرد [1، 2].</p>
+<p>بیشتر آن‌ها تک‌بطری هستند، اما نوع دوبطری هم وجود دارد [1].</p>
+<figure><img src="/sharehub/share66-fig12.webp" alt="سه بطری باندینگ یونیورسال: OptiBond Universal، iBOND Universal و Scotchbond Universal" width="1080" height="659" loading="lazy" decoding="async"><figcaption>سه نمونه‌ی یونیورسال تک‌بطری: OptiBond Universal (Kerr)، iBOND Universal (Kulzer) و Scotchbond Universal (3M) [1].</figcaption></figure>
+<p>این باندینگ‌ها معمولاً حاوی مونومرهای فانکشنال مانند <a href="/glossary/mdp.html">10-MDP</a> هستند. این مونومرها علاوه بر گیر میکرومکانیکی، با هیدروکسی‌آپاتیت دندان باند شیمیایی برقرار می‌کنند [1].</p>
+<p>روش پیشنهادی برای یونیورسال‌ها اچ انتخابی میناست [1]. در این حالت، بعد از شستشو سطح ۱۰ ثانیه با هوای ملایم خشک می‌شود. بعد یونیورسال با حرکت مالشی زده و با هوا نازک می‌شود و یک لایه‌ی دیگر روی آن زده می‌شود [1].</p>
+<p><strong>یونیورسال بودن دقیقاً یعنی چه؟</strong></p>
+<p>همه‌ی کارخانه‌ها از این اصطلاح به یک شکل استفاده نمی‌کنند. معمولاً منظور دو یا چند مورد از قابلیت‌های زیر است [4]:</p>
+<ul>
+<li>استفاده با هر سه روش اچ.</li>
+<li>سازگاری با مواد دوال‌کیور و سلف‌کیور، بدون اکتیواتور جداگانه.</li>
+<li>استفاده به‌عنوان پرایمر برای رستوریشن‌های سیلیکایی، زیرکونیایی و فلزی.</li>
+</ul>
+<p>پس باید دید کارخانه کدام‌یک از این قابلیت‌ها را برای محصول خود ذکر کرده است.</p>
+<p><strong>چند نکته‌ی مهم درباره‌ی یونیورسال‌ها:</strong></p>
+<ol>
+<li><span class="dc-chip dc-chip-caution" data-dc-presentation>با محدودیت</span> همه‌ی یونیورسال‌ها با مواد دوال‌کیور و سلف‌کیور سازگار نیستند. این موضوع وقتی مهم است که باندینگ زیر سمان یا ماده‌ی بیلدآپ دوال‌کیور یا سلف‌کیور استفاده شود. بعضی محصولات برای این کار به اکتیواتور جداگانه نیاز دارند که با باندینگ مخلوط می‌شود [1].</li>
+<li>در مورد گلاس‌سرامیک‌هایی مثل <a href="/glossary/lithium-disilicate.html">لیتیوم دی‌سیلیکات</a>، حتی اگر یونیورسال حاوی <a href="/glossary/silane.html">سایلن</a> باشد، سایلن باید جداگانه استفاده شود [1].</li>
+<li>وجود 10-MDP در ترکیب یونیورسال به باند به زیرکونیا کمک می‌کند [1].</li>
+</ol>
+<h3>آیا همه‌ی یونیورسال‌ها عملکرد یکسانی دارند؟</h3>
+<p>خیر. عملکرد یونیورسال‌ها هم به محصول بستگی دارد و هم به روش استفاده [1]. در تست‌های آزمایشگاهی، <a href="/glossary/bond-strength.html">استحکام باند</a> چند یونیورسال به مینا در روش توتال اچ بالاتر از روش سلف اچ بوده است [4]، و به همین دلیل با یونیورسال‌ها هم اچ انتخابی مینا توصیه می‌شود [1].</p>
+<h2>۴. جدول مقایسه‌ی نسل‌ها</h2>
+<div class="sh-scroll"><table>
+<thead><tr><th>نسل</th><th>روش</th><th>اسید جداگانه</th><th>بطری باندینگ</th><th>مراحل</th></tr></thead>
+<tbody>
+<tr><td>۴</td><td>توتال اچ</td><td>بله</td><td>۲</td><td>۳</td></tr>
+<tr><td>۵</td><td>توتال اچ</td><td>بله</td><td>۱</td><td>۲</td></tr>
+<tr><td>۶، نوع اول</td><td>سلف اچ</td><td>خیر</td><td>۲</td><td>۲</td></tr>
+<tr><td>۶، نوع دوم</td><td>سلف اچ</td><td>خیر</td><td>۲، با اختلاط</td><td>۱</td></tr>
+<tr><td>۷</td><td>سلف اچ</td><td>خیر</td><td>۱</td><td>۱</td></tr>
+<tr><td>یونیورسال</td><td>هر سه روش</td><td>اختیاری</td><td>معمولاً ۱</td><td>وابسته به روش</td></tr>
+</tbody></table></div>
+<div role="note" class="dc-box dc-box-bottom">
+<p><strong>خلاصه‌ی بالینی</strong></p>
+<ul>
+<li>روی مینا، اچ با اسید فسفریک باند بهتری می‌دهد. با سلف اچ‌ها و یونیورسال‌ها اچ انتخابی مینا توصیه می‌شود [1].</li>
+<li>روی عاج، سلف اچ به رطوبت حساسیت کمتری دارد [1].</li>
+<li>سیستم‌هایی که لایه‌ی آخرشان باند هیدروفوب جداگانه است، یعنی نسل چهار و نوع اول نسل شش، پایدارترند [1].</li>
+<li>باندینگ‌های ساده‌تر، یعنی نسل پنج و نسل هفت، راحت‌تر استفاده می‌شوند ولی دوام کمتری دارند [1].</li>
+</ul>
+</div>
+<h2>۵. نمونه محصولات هر نسل</h2>
+<p>نمونه‌های زیر از محصولات موجود در ژوئن ۲۰۲۳ انتخاب شده‌اند [1، 2].</p>
+<div class="sh-scroll"><table>
+<thead><tr><th>نسل</th><th>نمونه محصولات</th></tr></thead>
+<tbody>
+<tr><td>۴</td><td>Adper Scotchbond Multi-Purpose، OptiBond FL</td></tr>
+<tr><td>۵</td><td>Adper Single Bond، OptiBond Solo Plus، Prime&amp;Bond NT</td></tr>
+<tr><td>۶، نوع اول</td><td>Clearfil SE، AdheSE</td></tr>
+<tr><td>۶، نوع دوم</td><td>Adper Prompt L-Pop، Xeno III</td></tr>
+<tr><td>۷</td><td>Clearfil S3 Bond، G-Bond</td></tr>
+<tr><td>یونیورسال</td><td>Scotchbond Universal، All-Bond Universal، Clearfil Universal Bond</td></tr>
+</tbody></table></div>
+<h3>یونیورسال‌های ارزیابی‌شده توسط Dental Advisor</h3>
+<p>Dental Advisor ۱۳ باندینگ یونیورسال را از نظر بالینی ارزیابی کرده است. جدول زیر هفت محصول با امتیاز ۹۶ درصد یا بالاتر را نشان می‌دهد [3]. این جدول از شماره‌ی مارس و آوریل ۲۰۲۵ این نشریه است [3].</p>
+<div class="sh-scroll"><table>
+<thead><tr><th>محصول</th><th>اکتیواتور جداگانه برای دوال‌کیور</th><th>امتیاز</th></tr></thead>
+<tbody>
+<tr><td>CLEARFIL Universal Bond Quick</td><td>بله (الف)</td><td>۹۸٪</td></tr>
+<tr><td>iBOND Universal</td><td>خیر</td><td>۹۸٪</td></tr>
+<tr><td>Scotchbond Universal Plus</td><td>خیر</td><td>۹۶٪</td></tr>
+<tr><td>All-Bond Universal</td><td>خیر</td><td>۹۶٪</td></tr>
+<tr><td>Futurabond U</td><td>خیر</td><td>۹۶٪</td></tr>
+<tr><td>G-Premio BOND</td><td>بله</td><td>۹۶٪</td></tr>
+<tr><td>OptiBond Universal</td><td>بله (الف)</td><td>۹۶٪</td></tr>
+</tbody></table></div>
+<p>(الف) در صورت استفاده از سمان رزینی همان کارخانه، نیازی به اکتیواتور جداگانه نیست [3].</p>
+<h2>۶. خطاهای رایج هنگام استفاده از باندینگ</h2>
+<p>بسیاری از شکست‌ها نتیجه‌ی تکنیک نادرست هستند [3]. موارد زیر از خطاهای رایج‌اند [3]:</p>
+<ul>
+<li>رعایت نکردن دستور کارخانه.</li>
+<li><a href="/glossary/isolation.html">ایزولاسیون</a> ناکافی و آلودگی سطح.</li>
+<li>اچ بیش از حد یا ناکافی. زمان‌های اچ در بخش ۱ آمده است.</li>
+<li>خشک کردن بیش از حد سطح دندان. عاج بعد از اچ باید کمی مرطوب بماند [1].</li>
+<li>زدن باندینگ بدون حرکت مالشی.</li>
+<li>خشک نکردن حلال بعد از زدن باندینگ. هوای ملایم باید تا وقتی ادامه پیدا کند که سطح یکدست و براق شود [1].</li>
+<li>لایت کیور ناکافی یا نادرست.</li>
+<li>استفاده از ماده‌ی یخچالی، پیش از رسیدن آن به دمای اتاق.</li>
+</ul>
+<h2>۷. چک‌لیست انتخاب و خرید باندینگ</h2>
+<p>موقع خرید، به‌جای تمرکز روی شماره‌ی نسل، این موارد را بررسی کنید:</p>
+<ul>
+<li>کاربرد: باندینگ را فقط برای ترمیم مستقیم می‌خواهید یا برای سمان کردن رستوریشن غیرمستقیم هم؟ همه‌ی باندینگ‌ها برای باند به همه‌ی مواد مناسب نیستند [1].</li>
+<li>روش استفاده: محصول توتال اچ است، سلف اچ یا یونیورسال؟ [1]</li>
+<li>تعداد مراحل: آیا پرایمر و باند جدا هستند؟ سیستم‌هایی که لایه‌ی آخرشان یک باند هیدروفوب جداگانه است، پایدارترند [1].</li>
+<li>نوع حلال: محصولات استونی روی عاج خشک‌شده خوب عمل نمی‌کنند و با آن‌ها عاج بعد از اچ باید مرطوب بماند. محصولات اتانولی به این موضوع کمتر حساس‌اند [1]. حلال هر محصول در بخش ترکیبات بروشور یا برگه‌ی ایمنی کارخانه نوشته شده است. برای نمونه، حلال All-Bond Universal و Scotchbond Universal اتانول است و G-Premio Bond و iBOND Universal استون دارند [1].</li>
+<li>قدرت اسیدی: سلف اچ‌ها و یونیورسال‌های ملایم باند خوبی به عاج دارند، ولی باندشان به مینا ضعیف‌تر است. با این محصولات اچ انتخابی مینا اهمیت بیشتری دارد [1].</li>
+<li>سازگاری با دوال‌کیور و سلف‌کیور: اگر باندینگ را زیر سمان یا ماده‌ی بیلدآپ دوال‌کیور استفاده می‌کنید، ببینید محصول به اکتیواتور جداگانه نیاز دارد یا نه [1].</li>
+<li>10-MDP و سایلن: 10-MDP به باند به زیرکونیا کمک می‌کند. برای گلاس‌سرامیک، سایلن جداگانه لازم است [1].</li>
+<li>عنوان نسل هشتم: این عنوان به‌تنهایی روش استفاده را مشخص نمی‌کند [2، 3].</li>
+</ul>
+<p>اگر بخواهیم همه‌ی این راهنما را در یک جمله خلاصه کنیم:</p>
+<p><span class="dc-key">برای انتخاب باندینگ، به‌جای اینکه بپرسیم نسل چند است، باید بپرسیم چطور کار می‌کند، چند مرحله دارد و برای چه کاربردی طراحی شده است.</span></p>
+<h3>∆ منابع</h3>
+<ol class="sh-refs">
+  <li><a href="https://doi.org/10.2147/CCIDE.S425024" target="_blank" rel="noopener noreferrer">Arandi NZ</a>. The Classification and Selection of Adhesive Agents; an Overview for the General Dentist. Clin Cosmet Investig Dent. 2023;15:165-180. <a href="https://pubmed.ncbi.nlm.nih.gov/37692095/" target="_blank" rel="noopener noreferrer">PubMed</a></li>
+  <li><a href="https://doi.org/10.11138/ads/2017.8.1.001" target="_blank" rel="noopener noreferrer">Sofan E</a>, Sofan A, Palaia G, Tenore G, Romeo U, Migliau G. Classification review of dental adhesive systems: from the IV generation to the universal type. Ann Stomatol (Roma). 2017;8(1):1-17. <a href="https://pubmed.ncbi.nlm.nih.gov/28736601/" target="_blank" rel="noopener noreferrer">PubMed</a></li>
+  <li><a href="https://dentaladvisor.com/wp-content/uploads/2005/05/42-02-Principles-of-Adhesion-and-Bonding.pdf" target="_blank" rel="noopener noreferrer">Miller M</a>. Principles of Adhesion and Bonding. Dental Advisor. 2025;42(2). <a href="https://dentaladvisor.com/wp-content/uploads/2005/05/42-02-Principles-of-Adhesion-and-Bonding.pdf" target="_blank" rel="noopener noreferrer">PDF</a></li>
+  <li><a href="https://dentaladvisor.com/wp-content/uploads/2024/09/vol-31-no-07.pdf" target="_blank" rel="noopener noreferrer">Universal Bonding Agents</a>. The Dental Advisor. 2014;31(7). <a href="https://dentaladvisor.com/wp-content/uploads/2024/09/vol-31-no-07.pdf" target="_blank" rel="noopener noreferrer">PDF</a></li>
+</ol>
+</div>
+<div class="author-note">نویسنده: <a href="https://dentcast.org/#person-foad">دکتر فواد شهابیان</a></div>
+</div>
+
+
+
+<div class="dc-related-section">
+<h2 class="dc-related-label">کاوش بیشتر</h2>
+<div class="dc-related-capsules">
+<a href="/glossary/" class="dc-related-capsule">دانشنامه</a>
+<a href="/pillar/bonding/" class="dc-related-capsule">فهرست موضوعی</a>
+<a href="/notecast/episode-4.html" class="dc-related-capsule">استراتژی‌ها و نسل‌های باندینگ</a>
+<a href="/notecast/episode-5.html" class="dc-related-capsule">نکات کاربردی یونیورسال‌ها</a>
+<a href="/dentai/dentai-5.html" class="dc-related-capsule">سلف اچ در برابر توتال اچ در ۱۴ سال</a>
+</div>
+</div>
+  <footer class="dc-site-footer">
+  <div style="margin-bottom:1.375rem;">
+    <a href="/sharehub/"
+       style="
+         display:inline-block;
+         background:rgba(11,95,255,0.18);
+         color:var(--link);
+         border:1.8px solid rgba(var(--link-rgb),0.45);
+         border-radius:0.75rem;
+         padding:0.75rem 2.625rem;
+         font-weight:700;
+         text-decoration:none;
+         font-size:1rem;
+         box-shadow:0 0 14px rgba(11,95,255,0.15);
+         transition:all .25s ease;">
+      <svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> برگشت به صفحه‌ی قبل
+    </a>
+  </div>
+
+  <div style="margin-top:0.375rem;">
+    © 2025 DentCast
+  </div>
+</footer>
+
+</main>
+<div class="dc-global-filter-box" id="dcGlobalBox">
+  <button class="dc-close-results"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <h3 class="dc-global-filter-title">جستجوی سراسری دنت‌کست</h3>
+  <input id="dcSearch" class="dc-search-input" placeholder="جستجو در همهٔ بخش‌های دنت‌کست…">
+  <div class="dc-filter-list">
+    <button class="dc-filter-btn active" data-type="dentcast">دنت‌کست</button>
+    <button class="dc-filter-btn active" data-type="notecast">نوت‌کست</button>
+    <button class="dc-filter-btn active" data-type="clinical">نکات کلینیکی</button>
+    <button class="dc-filter-btn active" data-type="dentcast_plus">ویدیوها</button>
+    <button class="dc-filter-btn active" data-type="dentai">مقالات</button>
+    <button class="dc-filter-btn active" data-type="promptologist">پرامپتولوژیست</button>
+    <button class="dc-filter-btn active" data-type="meta">metanote</button>
+    <button class="dc-filter-btn active" data-type="chairside">chairside</button>
+    <button class="dc-filter-btn active" data-type="sharehub">Share Hub</button>
+  </div>
+  <div class="dc-results-box" id="dcResults"></div>
+</div>
+<script src="/global-search.js?v=30" defer></script>
+<script src="/dc-nav.js?v=369" defer></script>
+</body>
+</html>
