@@ -337,6 +337,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
     ],
     "target_paths": [
       ".dentcast/cabinet-enrichment/results.jsonl",
+      ".dentcast/des-fidelity-plans/sharehub/share-66.json",
       "dentcast_cabinet_enrichment.json",
       "dentcast_cabinet_full_catalog.json",
       "plus/des-scores.json",
@@ -357,7 +358,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
     ]
   },
   "reconciliation": {
-    "note": "Index-only refresh after staging delivery paths: .dentcast/cabinet-enrichment/results.jsonl, dentcast_cabinet_enrichment.json, dentcast_cabinet_full_catalog.json, plus/des-scores.json, sharehub/index.html, sharehub/share-66.html, sharehub/share66-fig1.webp, sharehub/share66-fig10.webp, sharehub/share66-fig11.webp, sharehub/share66-fig12.webp, sharehub/share66-fig2.webp, sharehub/share66-fig3.webp, sharehub/share66-fig4.webp, sharehub/share66-fig5.webp, sharehub/share66-fig6.webp, sharehub/share66-fig7.webp, sharehub/share66-fig8.webp, sharehub/share66-fig9.webp"
+    "note": "Index-only refresh after staging delivery paths: .dentcast/cabinet-enrichment/results.jsonl, .dentcast/des-fidelity-plans/sharehub/share-66.json, dentcast_cabinet_enrichment.json, dentcast_cabinet_full_catalog.json, plus/des-scores.json, sharehub/index.html, sharehub/share-66.html, sharehub/share66-fig1.webp, sharehub/share66-fig10.webp, sharehub/share66-fig11.webp, sharehub/share66-fig12.webp, sharehub/share66-fig2.webp, sharehub/share66-fig3.webp, sharehub/share66-fig4.webp, sharehub/share66-fig5.webp, sharehub/share66-fig6.webp, sharehub/share66-fig7.webp, sharehub/share66-fig8.webp, sharehub/share66-fig9.webp"
   },
   "schema": "publish-handoff-v3"
 }
