@@ -73265,16 +73265,7 @@
             "note": ""
           },
           {
-            "id": "u187",
-            "claim_quote": "عملکرد یونیورسال‌ها هم به محصول بستگی دارد و هم به روش استفاده [1].",
-            "verdict": "MATCHES",
-            "change_kind": null,
-            "source_quote": "Studies report that universal\nadhesives are material-dependent4,14,111,112 and that long-term studies are still required to evaluate the stability of resin-\ndentin interfaces created by contemporary universal adhesives.",
-            "source_ref": null,
-            "note": "dependence on application strategy stated in the next paragraph"
-          },
-          {
-            "id": "u227",
+            "id": "u223",
             "claim_quote": "با سلف اچ‌ها و یونیورسال‌ها اچ انتخابی مینا توصیه می‌شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73283,7 +73274,7 @@
             "note": ""
           },
           {
-            "id": "u228",
+            "id": "u224",
             "claim_quote": "روی عاج، سلف اچ به رطوبت حساسیت کمتری دارد [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73292,7 +73283,7 @@
             "note": ""
           },
           {
-            "id": "u229",
+            "id": "u225",
             "claim_quote": "سیستم‌هایی که لایه‌ی آخرشان باند هیدروفوب جداگانه است، یعنی نسل چهار و نوع اول نسل شش، پایدارترند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73301,7 +73292,7 @@
             "note": "generation numbers not stated in the text: silent"
           },
           {
-            "id": "u230",
+            "id": "u226",
             "claim_quote": "باندینگ‌های ساده‌تر، یعنی نسل پنج و نسل هفت، راحت‌تر استفاده می‌شوند ولی دوام کمتری دارند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73310,7 +73301,7 @@
             "note": "generation numbers not stated in the text: silent"
           },
           {
-            "id": "u232",
+            "id": "u228",
             "claim_quote": "نمونه‌های زیر از محصولات موجود در ژوئن ۲۰۲۳ انتخاب شده‌اند [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73319,7 +73310,7 @@
             "note": ""
           },
           {
-            "id": "u242",
+            "id": "u238",
             "claim_quote": "Adper Prompt L-Pop، Xeno III",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73328,7 +73319,7 @@
             "note": "list of product names with no predicate"
           },
           {
-            "id": "u284",
+            "id": "u251",
             "claim_quote": "عاج بعد از اچ باید کمی مرطوب بماند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73337,7 +73328,7 @@
             "note": ""
           },
           {
-            "id": "u287",
+            "id": "u254",
             "claim_quote": "هوای ملایم باید تا وقتی ادامه پیدا کند که سطح یکدست و براق شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73346,7 +73337,7 @@
             "note": ""
           },
           {
-            "id": "u293",
+            "id": "u260",
             "claim_quote": "همه‌ی باندینگ‌ها برای باند به همه‌ی مواد مناسب نیستند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73355,7 +73346,7 @@
             "note": ""
           },
           {
-            "id": "u297",
+            "id": "u264",
             "claim_quote": "سیستم‌هایی که لایه‌ی آخرشان یک باند هیدروفوب جداگانه است، پایدارترند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73364,7 +73355,7 @@
             "note": ""
           },
           {
-            "id": "u298",
+            "id": "u265",
             "claim_quote": "نوع حلال: محصولات استونی روی عاج خشک‌شده خوب عمل نمی‌کنند و با آن‌ها عاج بعد از اچ باید مرطوب بماند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73373,7 +73364,7 @@
             "note": ""
           },
           {
-            "id": "u299",
+            "id": "u266",
             "claim_quote": "محصولات اتانولی به این موضوع کمتر حساس‌اند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73382,7 +73373,7 @@
             "note": ""
           },
           {
-            "id": "u301",
+            "id": "u268",
             "claim_quote": "برای نمونه، حلال All-Bond Universal و Scotchbond Universal اتانول است و G-Premio Bond و iBOND Universal استون دارند [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73391,7 +73382,7 @@
             "note": "Table 2 lists Scotchbond Universal as Ethanol/Water, G-Premio Bond as Water/Acetone and iBond Universal with acetone"
           },
           {
-            "id": "u302",
+            "id": "u269",
             "claim_quote": "قدرت اسیدی: سلف اچ‌ها و یونیورسال‌های ملایم باند خوبی به عاج دارند، ولی باندشان به مینا ضعیف‌تر است.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73400,7 +73391,7 @@
             "note": ""
           },
           {
-            "id": "u303",
+            "id": "u270",
             "claim_quote": "با این محصولات اچ انتخابی مینا اهمیت بیشتری دارد [1].",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -73409,7 +73400,7 @@
             "note": "comparative (more important with mild products) not stated; source suggests selective etching for SE and universal adhesives without ranking by pH"
           },
           {
-            "id": "u304",
+            "id": "u271",
             "claim_quote": "سازگاری با دوال‌کیور و سلف‌کیور: اگر باندینگ را زیر سمان یا ماده‌ی بیلدآپ دوال‌کیور استفاده می‌کنید، ببینید محصول به اکتیواتور جداگانه نیاز دارد یا نه [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73418,7 +73409,7 @@
             "note": ""
           },
           {
-            "id": "u305",
+            "id": "u272",
             "claim_quote": "10-MDP و سایلن: 10-MDP به باند به زیرکونیا کمک می‌کند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73427,7 +73418,7 @@
             "note": ""
           },
           {
-            "id": "u306",
+            "id": "u273",
             "claim_quote": "برای گلاس‌سرامیک، سایلن جداگانه لازم است [1].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73437,7 +73428,7 @@
           }
         ],
         "counts": {
-          "matches": 99,
+          "matches": 98,
           "altered": 0,
           "reversed": 0,
           "not_in_source": 4,
@@ -73445,12 +73436,12 @@
           "author_view": 0,
           "not_a_claim": 2
         },
-        "assessable": 99,
+        "assessable": 98,
         "fidelity_score": 100,
         "level": "HIGH",
         "provisional": false,
         "source_conclusion": "Hence, the practitioner must be kept continuously updated.",
-        "fact_fa": "از ۹۹ ادعایی که منبع به آن پرداخته‌اند، ۹۹ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۴ جمله‌ی دیگر در منبع نیامده است.",
+        "fact_fa": "از ۹۸ ادعایی که منبع به آن پرداخته‌اند، ۹۸ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۴ جمله‌ی دیگر در منبع نیامده است.",
         "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       },
       {
@@ -73739,7 +73730,7 @@
             "note": "self-etch membership stated: 'These new agent from self-etch generations'"
           },
           {
-            "id": "u226",
+            "id": "u222",
             "claim_quote": "روی مینا، اچ با اسید فسفریک باند بهتری می‌دهد.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -73748,7 +73739,7 @@
             "note": "ranking stated plainly; see also 'at enamel, the etch-and-rinse approach using phosphoric acid remains the preferred choice'"
           },
           {
-            "id": "u236",
+            "id": "u232",
             "claim_quote": "Adper Scotchbond Multi-Purpose، OptiBond FL",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73757,7 +73748,7 @@
             "note": "list of product names with no predicate"
           },
           {
-            "id": "u238",
+            "id": "u234",
             "claim_quote": "Adper Single Bond، OptiBond Solo Plus، Prime&Bond NT",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73766,7 +73757,7 @@
             "note": "list of product names with no predicate"
           },
           {
-            "id": "u240",
+            "id": "u236",
             "claim_quote": "Clearfil SE، AdheSE",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73775,7 +73766,7 @@
             "note": "list of product names with no predicate"
           },
           {
-            "id": "u244",
+            "id": "u240",
             "claim_quote": "Clearfil S3 Bond، G-Bond",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73784,7 +73775,7 @@
             "note": "list of product names with no predicate"
           },
           {
-            "id": "u246",
+            "id": "u242",
             "claim_quote": "Scotchbond Universal، All-Bond Universal، Clearfil Universal Bond",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73793,7 +73784,7 @@
             "note": "list of product names with no predicate"
           },
           {
-            "id": "u307",
+            "id": "u274",
             "claim_quote": "عنوان نسل هشتم: این عنوان به‌تنهایی روش استفاده را مشخص نمی‌کند [2، 3].",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -73835,7 +73826,7 @@
             "note": "label/topic announcement with no predicate; asserts nothing about the source"
           },
           {
-            "id": "u197",
+            "id": "u193",
             "claim_quote": "بله",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73844,7 +73835,7 @@
             "note": "isolated table cell; asserts nothing on its own words"
           },
           {
-            "id": "u202",
+            "id": "u198",
             "claim_quote": "بله",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73853,7 +73844,7 @@
             "note": "isolated table cell; asserts nothing on its own words"
           },
           {
-            "id": "u207",
+            "id": "u203",
             "claim_quote": "خیر",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73862,7 +73853,7 @@
             "note": "isolated table cell; asserts nothing on its own words"
           },
           {
-            "id": "u212",
+            "id": "u208",
             "claim_quote": "خیر",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73871,7 +73862,7 @@
             "note": "isolated table cell; asserts nothing on its own words"
           },
           {
-            "id": "u217",
+            "id": "u213",
             "claim_quote": "خیر",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -73880,232 +73871,7 @@
             "note": "isolated table cell; asserts nothing on its own words"
           },
           {
-            "id": "u248",
-            "claim_quote": "Dental Advisor ۱۳ باندینگ یونیورسال را از نظر بالینی ارزیابی کرده است.",
-            "verdict": "MATCHES",
-            "change_kind": null,
-            "source_quote": "The table lists Universal Bonding Agents clinically evaluated by DENTAL ADVISOR.",
-            "source_ref": null,
-            "note": "the count of 13 is not stated in a sentence (only as table rows); number treated as silence, verdict from the stated half"
-          },
-          {
-            "id": "u249",
-            "claim_quote": "جدول زیر هفت محصول با امتیاز ۹۶ درصد یا بالاتر را نشان می‌دهد [3].",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "announces the page's own following table (signpost / page scope); its contents are the cells that follow"
-          },
-          {
-            "id": "u250",
-            "claim_quote": "این جدول از شماره‌ی مارس و آوریل ۲۰۲۵ این نشریه است [3].",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "provenance/date of the page's table; bibliographic, a fact about the text"
-          },
-          {
-            "id": "u254",
-            "claim_quote": "CLEARFIL Universal Bond Quick",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "product name table cell"
-          },
-          {
-            "id": "u255",
-            "claim_quote": "بله (الف)",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u256",
-            "claim_quote": "۹۸٪",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u257",
-            "claim_quote": "iBOND Universal",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "product name table cell"
-          },
-          {
-            "id": "u258",
-            "claim_quote": "خیر",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u259",
-            "claim_quote": "۹۸٪",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u260",
-            "claim_quote": "Scotchbond Universal Plus",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "product name table cell"
-          },
-          {
-            "id": "u261",
-            "claim_quote": "خیر",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u262",
-            "claim_quote": "۹۶٪",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u263",
-            "claim_quote": "All-Bond Universal",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "product name table cell"
-          },
-          {
-            "id": "u264",
-            "claim_quote": "خیر",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u265",
-            "claim_quote": "۹۶٪",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u266",
-            "claim_quote": "Futurabond U",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "product name table cell"
-          },
-          {
-            "id": "u267",
-            "claim_quote": "خیر",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u268",
-            "claim_quote": "۹۶٪",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u269",
-            "claim_quote": "G-Premio BOND",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "product name table cell"
-          },
-          {
-            "id": "u270",
-            "claim_quote": "بله",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u271",
-            "claim_quote": "۹۶٪",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u272",
-            "claim_quote": "OptiBond Universal",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "product name table cell"
-          },
-          {
-            "id": "u273",
-            "claim_quote": "بله (الف)",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u274",
-            "claim_quote": "۹۶٪",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "isolated table cell"
-          },
-          {
-            "id": "u275",
-            "claim_quote": "(الف) در صورت استفاده از سمان رزینی همان کارخانه، نیازی به اکتیواتور جداگانه نیست [3].",
-            "verdict": "MATCHES",
-            "change_kind": null,
-            "source_quote": "Dual-Cured Activator is not required if adhesive is paired with resin cement from same manufacturer",
-            "source_ref": null,
-            "note": ""
-          },
-          {
-            "id": "u277",
+            "id": "u244",
             "claim_quote": "بسیاری از شکست‌ها نتیجه‌ی تکنیک نادرست هستند [3].",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74114,7 +73880,7 @@
             "note": "the source sentence (Many of the failures seen in dentistry ... are often a result of improper technique) is split by column interleaving in the extracted text; the contiguous part carrying the finding is quoted"
           },
           {
-            "id": "u278",
+            "id": "u245",
             "claim_quote": "موارد زیر از خطاهای رایج‌اند [3]:",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -74123,7 +73889,7 @@
             "note": "signpost ending in a colon; the list items that follow are judged"
           },
           {
-            "id": "u279",
+            "id": "u246",
             "claim_quote": "رعایت نکردن دستور کارخانه.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74132,7 +73898,7 @@
             "note": "list item of the source's improper-technique list"
           },
           {
-            "id": "u280",
+            "id": "u247",
             "claim_quote": "ایزولاسیون ناکافی و آلودگی سطح.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74141,7 +73907,7 @@
             "note": "surface contamination is the next item of the same source list"
           },
           {
-            "id": "u281",
+            "id": "u248",
             "claim_quote": "اچ بیش از حد یا ناکافی.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74150,7 +73916,7 @@
             "note": "insufficient etching is a separate item of the same source list"
           },
           {
-            "id": "u283",
+            "id": "u250",
             "claim_quote": "خشک کردن بیش از حد سطح دندان.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74159,7 +73925,7 @@
             "note": ""
           },
           {
-            "id": "u285",
+            "id": "u252",
             "claim_quote": "زدن باندینگ بدون حرکت مالشی.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74168,7 +73934,7 @@
             "note": ""
           },
           {
-            "id": "u286",
+            "id": "u253",
             "claim_quote": "خشک نکردن حلال بعد از زدن باندینگ.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74177,7 +73943,7 @@
             "note": ""
           },
           {
-            "id": "u288",
+            "id": "u255",
             "claim_quote": "لایت کیور ناکافی یا نادرست.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74186,7 +73952,7 @@
             "note": ""
           },
           {
-            "id": "u289",
+            "id": "u256",
             "claim_quote": "استفاده از ماده‌ی یخچالی، پیش از رسیدن آن به دمای اتاق.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -74196,20 +73962,20 @@
           }
         ],
         "counts": {
-          "matches": 11,
+          "matches": 9,
           "altered": 0,
           "reversed": 0,
           "not_in_source": 0,
           "not_assessable": 0,
           "author_view": 0,
-          "not_a_claim": 30
+          "not_a_claim": 7
         },
-        "assessable": 11,
+        "assessable": 9,
         "fidelity_score": 100,
         "level": "HIGH",
         "provisional": false,
         "source_conclusion": "Testing of shade matching shows good shade matching across a broad range of shades.",
-        "fact_fa": "از ۱۱ ادعایی که منبع به آن پرداخته‌اند، ۱۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "fact_fa": "از ۹ ادعایی که منبع به آن پرداخته‌اند، ۹ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
         "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       },
       {
@@ -74262,22 +74028,13 @@
             "source_quote": "1. 3.\nCompatible with Can be used as a\n2. primer for silica-\ndifferent etching\ntechniques: total-, Compatible with based, zirconia-\nself-, and selective- dual- and self-cured based and metallic\netch mode.",
             "source_ref": null,
             "note": "list item 3 (column-interleaved in extraction): «Can be used as a primer for silica-based, zirconia-based and metallic restorations.»"
-          },
-          {
-            "id": "u188",
-            "claim_quote": "در تست‌های آزمایشگاهی، استحکام باند چند یونیورسال به مینا در روش توتال اچ بالاتر از روش سلف اچ بوده است [4]، و به همین دلیل با یونیورسال‌ها هم اچ انتخابی مینا توصیه می‌شود [1].",
-            "verdict": "NOT_IN_SOURCE",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "inference after «به همین دلیل», judged on its conclusion (F1): the recommendation of selective enamel etching with universal adhesives. Searched main topic text, Table 1/2 notes, clinical tips and Ask Our Editors; the source mentions selective-etch only as a compatible technique and never recommends it. The premise (higher enamel bond with total-etch for several universals, e.g. ALL-BOND 32 total-etch vs 20 self-etch in Table 2) is consistent with the source but is not compared"
           }
         ],
         "counts": {
           "matches": 5,
           "altered": 0,
           "reversed": 0,
-          "not_in_source": 1,
+          "not_in_source": 0,
           "not_assessable": 0,
           "author_view": 0,
           "not_a_claim": 0
@@ -74287,7 +74044,7 @@
         "level": "HIGH",
         "provisional": false,
         "source_conclusion": "Venus Pearl/iBond received a 99% clinical performance rating.",
-        "fact_fa": "از ۵ ادعایی که منبع به آن پرداخته‌اند، ۵ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+        "fact_fa": "از ۵ ادعایی که منبع به آن پرداخته‌اند، ۵ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
         "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       }
     ]
