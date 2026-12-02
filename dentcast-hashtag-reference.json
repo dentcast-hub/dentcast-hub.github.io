@@ -605,6 +605,84 @@
    ]
   },
   {
+   "key": "مرور_منابع",
+   "tag": "#مرور_منابع",
+   "domain": "brand",
+   "words": 2,
+   "definition": "نام بخش مرور منابع (پیش‌تر Share Hub / شیرهاب) — خوانش دنت‌کست از یک یا چند مقاله، همیشه با ذکر منبع.",
+   "use_when": "روی هر مدخل مرور منابع (پوشهٔ sharehub/)، و هیچ‌جای دیگر.",
+   "aliases": [
+    "share hub",
+    "share_hub",
+    "شیرهاب",
+    "شر هاب"
+   ],
+   "variants": [
+    "#Share_Hub"
+   ],
+   "co_tags": [],
+   "count": 57,
+   "content_ids": [
+    "sharehub/share-1",
+    "sharehub/share-2",
+    "sharehub/share-3",
+    "sharehub/share-4",
+    "sharehub/share-5",
+    "sharehub/share-6",
+    "sharehub/share-7",
+    "sharehub/share-8",
+    "sharehub/share-9",
+    "sharehub/share-10",
+    "sharehub/share-11",
+    "sharehub/share-12",
+    "sharehub/share-13",
+    "sharehub/share-14",
+    "sharehub/share-15",
+    "sharehub/share-16",
+    "sharehub/share-17",
+    "sharehub/share-18",
+    "sharehub/share-19",
+    "sharehub/share-20",
+    "sharehub/share-21",
+    "sharehub/share-22",
+    "sharehub/share-23",
+    "sharehub/share-24",
+    "sharehub/share-25",
+    "sharehub/share-26",
+    "sharehub/share-27",
+    "sharehub/share-28",
+    "sharehub/share-29",
+    "sharehub/share-30",
+    "sharehub/share-31",
+    "sharehub/share-32",
+    "sharehub/share-33",
+    "sharehub/share-34",
+    "sharehub/share-35",
+    "sharehub/share-36",
+    "sharehub/share-38",
+    "sharehub/share-39",
+    "sharehub/share-40",
+    "sharehub/share-41",
+    "sharehub/share-42",
+    "sharehub/share-43",
+    "sharehub/share-44",
+    "sharehub/share-45",
+    "sharehub/share-46",
+    "sharehub/share-47",
+    "sharehub/share-51",
+    "sharehub/share-52",
+    "sharehub/share-55",
+    "sharehub/share-58",
+    "sharehub/share-59",
+    "sharehub/share-60",
+    "sharehub/share-62",
+    "sharehub/share-63",
+    "sharehub/share-64",
+    "sharehub/share-65",
+    "sharehub/share-66"
+   ]
+  },
+  {
    "key": "طرح_درمان",
    "tag": "#طرح_درمان",
    "domain": "clinical",
@@ -685,83 +763,6 @@
    ]
   },
   {
-   "key": "مرور_منابع",
-   "tag": "#مرور_منابع",
-   "domain": "brand",
-   "words": 2,
-   "definition": "نام بخش مرور منابع (پیش‌تر Share Hub / شیرهاب) — خوانش دنت‌کست از یک یا چند مقاله، همیشه با ذکر منبع.",
-   "use_when": "روی هر مدخل مرور منابع (پوشهٔ sharehub/)، و هیچ‌جای دیگر.",
-   "aliases": [
-    "share hub",
-    "share_hub",
-    "شیرهاب",
-    "شر هاب"
-   ],
-   "variants": [
-    "#Share_Hub"
-   ],
-   "co_tags": [],
-   "count": 56,
-   "content_ids": [
-    "sharehub/share-1",
-    "sharehub/share-2",
-    "sharehub/share-3",
-    "sharehub/share-4",
-    "sharehub/share-5",
-    "sharehub/share-6",
-    "sharehub/share-7",
-    "sharehub/share-8",
-    "sharehub/share-9",
-    "sharehub/share-10",
-    "sharehub/share-11",
-    "sharehub/share-12",
-    "sharehub/share-13",
-    "sharehub/share-14",
-    "sharehub/share-15",
-    "sharehub/share-16",
-    "sharehub/share-17",
-    "sharehub/share-18",
-    "sharehub/share-19",
-    "sharehub/share-20",
-    "sharehub/share-21",
-    "sharehub/share-22",
-    "sharehub/share-23",
-    "sharehub/share-24",
-    "sharehub/share-25",
-    "sharehub/share-26",
-    "sharehub/share-27",
-    "sharehub/share-28",
-    "sharehub/share-29",
-    "sharehub/share-30",
-    "sharehub/share-31",
-    "sharehub/share-32",
-    "sharehub/share-33",
-    "sharehub/share-34",
-    "sharehub/share-35",
-    "sharehub/share-36",
-    "sharehub/share-38",
-    "sharehub/share-39",
-    "sharehub/share-40",
-    "sharehub/share-41",
-    "sharehub/share-42",
-    "sharehub/share-43",
-    "sharehub/share-44",
-    "sharehub/share-45",
-    "sharehub/share-46",
-    "sharehub/share-47",
-    "sharehub/share-51",
-    "sharehub/share-52",
-    "sharehub/share-55",
-    "sharehub/share-58",
-    "sharehub/share-59",
-    "sharehub/share-60",
-    "sharehub/share-62",
-    "sharehub/share-63",
-    "sharehub/share-64",
-    "sharehub/share-65"
-   ]
-  },
-  {
    "key": "curated_content",
    "tag": "#Curated_Content",
    "domain": "brand",
@@ -775,7 +776,7 @@
    ],
    "variants": [],
    "co_tags": [],
-   "count": 54,
+   "count": 55,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -830,7 +831,8 @@
     "sharehub/share-57",
     "sharehub/share-61",
     "sharehub/share-63",
-    "sharehub/share-65"
+    "sharehub/share-65",
+    "sharehub/share-66"
    ]
   },
   {
@@ -1600,7 +1602,7 @@
    ],
    "variants": [],
    "co_tags": [],
-   "count": 31,
+   "count": 32,
    "content_ids": [
     "episodes/episode-4",
     "episodes/episode-5",
@@ -1632,7 +1634,8 @@
     "notecast/episode-42",
     "sharehub/share-23",
     "notecast/episode-44",
-    "insight/insight-121"
+    "insight/insight-121",
+    "sharehub/share-66"
    ]
   },
   {
@@ -4270,6 +4273,40 @@
    ]
   },
   {
+   "key": "پروتکل_باند",
+   "tag": "#پروتکل_باند",
+   "domain": null,
+   "words": 2,
+   "definition": "ترتیب و جزئیاتِ مراحل باندینگ.",
+   "use_when": "مقاله پروتکل را عاملِ نتیجه بداند.",
+   "aliases": [
+    "bonding protocol",
+    "پروتکل باندینگ",
+    "پروتکل ادهزیو",
+    "adhesive protocol"
+   ],
+   "variants": [
+    "#پروتکل_باندینگ",
+    "#پروتکل_ادهزیو"
+   ],
+   "co_tags": [],
+   "count": 12,
+   "content_ids": [
+    "episodes/episode-129",
+    "episodes/episode-138",
+    "episodes/episode-149",
+    "notecast/episode-9",
+    "notecast/episode-11",
+    "notecast/episode-12",
+    "dentai/dentai-8",
+    "insight/insight-36",
+    "dentai/dentai-25",
+    "metanotes/meta-14",
+    "chairside/chairside-32",
+    "sharehub/share-66"
+   ]
+  },
+  {
    "key": "گیر_غذایی",
    "tag": "#گیر_غذایی",
    "domain": "clinical",
@@ -4531,39 +4568,6 @@
     "dentai/dentai-32",
     "taraz/taraz1-8",
     "taraz/taraz1-10"
-   ]
-  },
-  {
-   "key": "پروتکل_باند",
-   "tag": "#پروتکل_باند",
-   "domain": null,
-   "words": 2,
-   "definition": "ترتیب و جزئیاتِ مراحل باندینگ.",
-   "use_when": "مقاله پروتکل را عاملِ نتیجه بداند.",
-   "aliases": [
-    "bonding protocol",
-    "پروتکل باندینگ",
-    "پروتکل ادهزیو",
-    "adhesive protocol"
-   ],
-   "variants": [
-    "#پروتکل_باندینگ",
-    "#پروتکل_ادهزیو"
-   ],
-   "co_tags": [],
-   "count": 11,
-   "content_ids": [
-    "episodes/episode-129",
-    "episodes/episode-138",
-    "episodes/episode-149",
-    "notecast/episode-9",
-    "notecast/episode-11",
-    "notecast/episode-12",
-    "dentai/dentai-8",
-    "insight/insight-36",
-    "dentai/dentai-25",
-    "metanotes/meta-14",
-    "chairside/chairside-32"
    ]
   },
   {
@@ -7754,6 +7758,35 @@
    ]
   },
   {
+   "key": "اچ_اند_رینس",
+   "tag": "#اچ_اند_رینس",
+   "domain": null,
+   "words": 3,
+   "definition": "ادهزیو سه‌مرحله‌ای با اچ جداگانه.",
+   "use_when": "مقاله این نسل را مقایسه یا ارزیابی کند.",
+   "aliases": [
+    "etch and rinse",
+    "etch & rinse",
+    "توتال اچ",
+    "total etch",
+    "اچ و رینس",
+    "اچ اند رینز",
+    "اچ و شستشو"
+   ],
+   "variants": [
+    "#توتال_اچ"
+   ],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "dentai/dentai-5",
+    "notecast/episode-4",
+    "notecast/episode-5",
+    "sharehub/share-23",
+    "sharehub/share-66"
+   ]
+  },
+  {
    "key": "ایمپلنت_دیجیتال",
    "tag": "#ایمپلنت_دیجیتال",
    "domain": "clinical",
@@ -8134,6 +8167,30 @@
     "litecast/lite-CAST5",
     "litecast/lite-CAST19",
     "sharehub/share-7"
+   ]
+  },
+  {
+   "key": "سلف_اچ",
+   "tag": "#سلف_اچ",
+   "domain": null,
+   "words": 2,
+   "definition": "ادهزیو خوداچ‌کننده.",
+   "use_when": "مقاله سلف‌اچ را مقایسه یا ارزیابی کند.",
+   "aliases": [
+    "self etch",
+    "self-etch",
+    "سلف اچ",
+    "خود اچ کننده"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "dentai/dentai-5",
+    "notecast/episode-4",
+    "notecast/episode-5",
+    "sharehub/share-23",
+    "sharehub/share-66"
    ]
   },
   {
@@ -8626,6 +8683,41 @@
    ]
   },
   {
+   "key": "یونیورسال_باند",
+   "tag": "#یونیورسال_باند",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "ادهزیو تک‌بطری با هر سه حالت اچ.",
+   "use_when": "مقاله یونیورسال را ارزیابی یا مقایسه کند.",
+   "aliases": [
+    "universal adhesive",
+    "universal bond",
+    "universal bonding",
+    "باند یونیورسال",
+    "باندینگ یونیورسال",
+    "ادهزیو یونیورسال",
+    "یونیورسال ادهزیو",
+    "multi mode adhesive",
+    "ادهزیو مولتی مود",
+    "باندینگ نسل هشتم",
+    "eighth generation adhesive",
+    "scotchbond universal",
+    "single bond universal",
+    "سینگل باند یونیورسال",
+    "اسکاچ باند یونیورسال"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "episodes/episode-5",
+    "notecast/episode-4",
+    "notecast/episode-5",
+    "sharehub/share-23",
+    "sharehub/share-66"
+   ]
+  },
+  {
    "key": "dahl_concept",
    "tag": "#Dahl_Concept",
    "domain": "clinical",
@@ -9016,34 +9108,6 @@
     "insight/insight-37",
     "chairside/chairside-34",
     "insight/insight-70"
-   ]
-  },
-  {
-   "key": "اچ_اند_رینس",
-   "tag": "#اچ_اند_رینس",
-   "domain": null,
-   "words": 3,
-   "definition": "ادهزیو سه‌مرحله‌ای با اچ جداگانه.",
-   "use_when": "مقاله این نسل را مقایسه یا ارزیابی کند.",
-   "aliases": [
-    "etch and rinse",
-    "etch & rinse",
-    "توتال اچ",
-    "total etch",
-    "اچ و رینس",
-    "اچ اند رینز",
-    "اچ و شستشو"
-   ],
-   "variants": [
-    "#توتال_اچ"
-   ],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "dentai/dentai-5",
-    "notecast/episode-4",
-    "notecast/episode-5",
-    "sharehub/share-23"
    ]
   },
   {
@@ -9650,29 +9714,6 @@
     "notecast/episode-29",
     "notecast/episode-30",
     "sharehub/share-32"
-   ]
-  },
-  {
-   "key": "سلف_اچ",
-   "tag": "#سلف_اچ",
-   "domain": null,
-   "words": 2,
-   "definition": "ادهزیو خوداچ‌کننده.",
-   "use_when": "مقاله سلف‌اچ را مقایسه یا ارزیابی کند.",
-   "aliases": [
-    "self etch",
-    "self-etch",
-    "سلف اچ",
-    "خود اچ کننده"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "dentai/dentai-5",
-    "notecast/episode-4",
-    "notecast/episode-5",
-    "sharehub/share-23"
    ]
   },
   {
@@ -10492,40 +10533,6 @@
     "sharehub/share-21",
     "insight/insight-94",
     "sharehub/share-59"
-   ]
-  },
-  {
-   "key": "یونیورسال_باند",
-   "tag": "#یونیورسال_باند",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "ادهزیو تک‌بطری با هر سه حالت اچ.",
-   "use_when": "مقاله یونیورسال را ارزیابی یا مقایسه کند.",
-   "aliases": [
-    "universal adhesive",
-    "universal bond",
-    "universal bonding",
-    "باند یونیورسال",
-    "باندینگ یونیورسال",
-    "ادهزیو یونیورسال",
-    "یونیورسال ادهزیو",
-    "multi mode adhesive",
-    "ادهزیو مولتی مود",
-    "باندینگ نسل هشتم",
-    "eighth generation adhesive",
-    "scotchbond universal",
-    "single bond universal",
-    "سینگل باند یونیورسال",
-    "اسکاچ باند یونیورسال"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "episodes/episode-5",
-    "notecast/episode-4",
-    "notecast/episode-5",
-    "sharehub/share-23"
    ]
   },
   {
@@ -15339,6 +15346,33 @@
    "content_ids": [
     "episodes/episode-22",
     "notecast/episode-22"
+   ]
+  },
+  {
+   "key": "نسل_باندینگ",
+   "tag": "#نسل_باندینگ",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "دسته‌بندیِ سیستم‌های باندینگ به نسل‌ها — از اچ-اند-رینسِ چندمرحله‌ای تا سلف‌اچ و یونیورسال — و تفاوتِ عملکردشان.",
+   "use_when": "مقاله نسل‌های باندینگ را مرور یا مقایسه کند.",
+   "aliases": [
+    "نسل باندینگ",
+    "نسل های باندینگ",
+    "نسل ادهزیو",
+    "bonding generations",
+    "سیستم باندینگ",
+    "adhesive generations",
+    "generations of bonding",
+    "نسل های ادهزیو",
+    "جنریشن باندینگ",
+    "نسل باند"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "episodes/episode-4",
+    "sharehub/share-66"
    ]
   },
   {
@@ -22452,32 +22486,6 @@
    "count": 1,
    "content_ids": [
     "insight/insight-46"
-   ]
-  },
-  {
-   "key": "نسل_باندینگ",
-   "tag": "#نسل_باندینگ",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "دسته‌بندیِ سیستم‌های باندینگ به نسل‌ها — از اچ-اند-رینسِ چندمرحله‌ای تا سلف‌اچ و یونیورسال — و تفاوتِ عملکردشان.",
-   "use_when": "مقاله نسل‌های باندینگ را مرور یا مقایسه کند.",
-   "aliases": [
-    "نسل باندینگ",
-    "نسل های باندینگ",
-    "نسل ادهزیو",
-    "bonding generations",
-    "سیستم باندینگ",
-    "adhesive generations",
-    "generations of bonding",
-    "نسل های ادهزیو",
-    "جنریشن باندینگ",
-    "نسل باند"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "episodes/episode-4"
    ]
   },
   {
