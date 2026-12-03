@@ -596,12 +596,14 @@ def text_for(s, texts, n):
     return t
 
 
-def build(content_id, sources, units, mode, plan, texts, outdir):
+def build(content_id, sources, units, mode, plan, texts, outdir, pooled_ids=None):
     """One input block per CALL. Under POOLED (spec v2.7 F6) that is one
     block PER SOURCE, each judged alone as scope SOURCE and carrying
     `pooled_part` («S2») so the caller can merge the answers afterwards
     (`--merge`) — one model never reads two full papers in one call, which is
-    where the v2.7 precision test lost its verdicts."""
+    where the v2.7 precision test lost its verdicts. `pooled_ids` ({«S2»: ids})
+    narrows a POOLED re-check: each source gets only its own units, and a source
+    with none gets no block."""
     outdir = Path(outdir)
     outdir.mkdir(parents=True, exist_ok=True)
     by_id = {u["id"]: u for u in units}
@@ -613,9 +615,12 @@ def build(content_id, sources, units, mode, plan, texts, outdir):
             for n, s in enumerate(sources, 1):
                 if not scorable(s):
                     continue
+                part_ids = ids if pooled_ids is None else pooled_ids.get(f"S{n}", [])
+                if not part_ids:
+                    continue
                 t = text_for(s, texts, n)
                 blk = {"mode": "FIDELITY", "scope": "SOURCE", "pooled_part": f"S{n}",
-                       "source_text": t["source_text"], "text_basis": t["text_basis"], "units": pub(ids),
+                       "source_text": t["source_text"], "text_basis": t["text_basis"], "units": pub(part_ids),
                        "derivative_url": url,
                        "source_conclusion": source_conclusion_for(t)}
                 p = outdir / f"input-pooled-S{n}.json"
@@ -665,6 +670,38 @@ def compose_fa(claims, counts, assessable, level, version, pooled):
     return fact, interp
 
 
+def pool_pick(rows, complete):
+    """One unit's pooled verdict from its per-source rows [(«S2», claim), …] (F6)."""
+    cid = rows[0][1]["id"]
+    base = {"id": cid, "claim_quote": rows[0][1]["claim_quote"]}
+    for want in ("MATCHES", "ALTERED", "REVERSED"):
+        hit = [(tag, c) for tag, c in rows if c["verdict"] == want]
+        if hit:
+            tag, c = hit[0]
+            pick = {**base, "verdict": want, "change_kind": c.get("change_kind") if want == "ALTERED" else None,
+                    "source_quote": c.get("source_quote", ""), "source_ref": tag}
+            others = [f"{t2}: {c2['verdict']}" for t2, c2 in rows if t2 != tag and c2["verdict"] not in SILENT]
+            note = (c.get("note") or "").strip()
+            if others:
+                note = (note + "; " if note else "") + "other sources: " + ", ".join(others)
+            if note:
+                pick["note"] = note
+            return pick
+    if all(c["verdict"] in EXCLUDED for _, c in rows):
+        v = rows[0][1]["verdict"]
+        return {**base, "verdict": v, "change_kind": None, "source_quote": "", "source_ref": None,
+                "note": rows[0][1].get("note") or v.lower()}
+    v = "NOT_IN_SOURCE" if complete else "NOT_ASSESSABLE"
+    return {**base, "verdict": v, "change_kind": None, "source_quote": "", "source_ref": None,
+            "note": "no source addresses it: " + ", ".join(f"{t2}: {c2['verdict']}" for t2, c2 in rows)}
+
+
+def pooled_complete(basis, version):
+    # v3.3: a SECONDARY_REPORT read whole is a complete text for this question
+    # (silence → NOT_IN_SOURCE, not provisional); below 3.3 it was abstract-like.
+    return basis == "FULL_TEXT" or (basis == "SECONDARY_REPORT" and vp.des_ge(version or "2.8", (3, 3)))
+
+
 def merge_pooled(parts, basis):
     """Spec v2.7 F6: fold the per-source answers of a POOLED page into the one
     pooled object, deterministically. Per unit: MATCHES when any source states
@@ -675,40 +712,13 @@ def merge_pooled(parts, basis):
     default). `parts` is {"S1": output, "S2": output, …}."""
     tags = sorted(parts, key=lambda s: int(s[1:]))
     n_units = len(parts[tags[0]]["claims"])
-    # v3.3: a SECONDARY_REPORT read whole is a complete text for this question
-    # (silence → NOT_IN_SOURCE, not provisional); below 3.3 it was abstract-like.
-    complete = basis == "FULL_TEXT" or (
-        basis == "SECONDARY_REPORT" and vp.des_ge(parts[tags[0]].get("des_version", "2.8"), (3, 3)))
+    complete = pooled_complete(basis, parts[tags[0]].get("des_version", "2.8"))
     claims = []
     for i in range(n_units):
         rows = [(tag, parts[tag]["claims"][i]) for tag in tags]
         cid = rows[0][1]["id"]
         assert all(c["id"] == cid for _, c in rows), f"part outputs disagree on unit order at {cid}"
-        base = {"id": cid, "claim_quote": rows[0][1]["claim_quote"]}
-        pick = None
-        for want in ("MATCHES", "ALTERED", "REVERSED"):
-            hit = [(tag, c) for tag, c in rows if c["verdict"] == want]
-            if hit:
-                tag, c = hit[0]
-                pick = {**base, "verdict": want, "change_kind": c.get("change_kind") if want == "ALTERED" else None,
-                        "source_quote": c.get("source_quote", ""), "source_ref": tag}
-                others = [f"{t2}: {c2['verdict']}" for t2, c2 in rows if t2 != tag and c2["verdict"] not in SILENT]
-                note = (c.get("note") or "").strip()
-                if others:
-                    note = (note + "; " if note else "") + "other sources: " + ", ".join(others)
-                if note:
-                    pick["note"] = note
-                break
-        if pick is None:
-            if all(c["verdict"] in EXCLUDED for _, c in rows):
-                v = rows[0][1]["verdict"]
-                pick = {**base, "verdict": v, "change_kind": None, "source_quote": "", "source_ref": None,
-                        "note": rows[0][1].get("note") or v.lower()}
-            else:
-                v = "NOT_IN_SOURCE" if complete else "NOT_ASSESSABLE"
-                pick = {**base, "verdict": v, "change_kind": None, "source_quote": "", "source_ref": None,
-                        "note": "no source addresses it: " + ", ".join(f"{t2}: {c2['verdict']}" for t2, c2 in rows)}
-        claims.append(pick)
+        claims.append(pool_pick(rows, complete))
     vs = [c["verdict"] for c in claims]
     counts = {"matches": vs.count("MATCHES"), "altered": vs.count("ALTERED"), "reversed": vs.count("REVERSED"),
               "not_in_source": vs.count("NOT_IN_SOURCE"), "not_assessable": vs.count("NOT_ASSESSABLE"),
@@ -722,35 +732,54 @@ def merge_pooled(parts, basis):
             "fidelity_score": score, "level": level, "provisional": not complete,
             "source_conclusion": concl, "fact_fa": fact, "interpretation_fa": interp}
 
-def pooled_carry(base, units):
-    """Founder decision (2026-12-03, publish-queue item 59): «وقتی همه قبلاً تایید
-    شدن برای اصلاح همون تک جمله فقط با منابع سنجیده می‌شه». A POOLED page whose
-    text changed keeps the stored verdict of every unit whose exact text is still
-    on the page (re-keyed by text, as --rekey does); only a new or edited unit is
-    judged again, by every source with text. Returns ({new id: carried claim},
-    [ids to judge], [vanished old ids])."""
+
+def pooled_carry(base, units, tags):
+    """Founder decisions on a POOLED page whose text changed: «وقتی همه قبلاً
+    تایید شدن برای اصلاح همون تک جمله فقط با منابع سنجیده می‌شه» and «وقتی
+    اصلاحش می‌کنیم … با همون منبع تطابق پیدا کرده و ایراد رفع شده یا نه». Every unit
+    whose exact text is still on the page keeps its stored verdict (re-keyed by
+    text, as --rekey does). An edited sentence that a source had flagged
+    (ALTERED/REVERSED) is judged by that source alone: under F6 its match there is
+    what settles it. Any other edited or new unit is judged by every source in
+    `tags`. Returns ({new id: carried claim}, {«S2»: ids to judge}, vanished old ids)."""
     old = [{"id": c["id"], "text": c["claim_quote"]} for c in base["claims"]]
     mapping, vanished, _problems = rekey_units(old, units)
     carried = {mapping[c["id"]]: {**c, "id": mapping[c["id"]]} for c in base["claims"] if c["id"] in mapping}
-    todo = [u["id"] for u in units if u["id"] not in carried]
-    return carried, todo, vanished
+    flagged_by = {}
+    sm = difflib.SequenceMatcher(None, [u["text"] for u in old], [u["text"] for u in units], autojunk=False)
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "replace" and i2 - i1 == j2 - j1:
+            for d in range(i2 - i1):
+                c = base["claims"][i1 + d]
+                if c["verdict"] in FLAGGED and c.get("source_ref") in tags:
+                    flagged_by[units[j1 + d]["id"]] = c["source_ref"]
+    todo = {tag: [] for tag in tags}
+    for u in units:
+        if u["id"] in carried:
+            continue
+        for tag in ([flagged_by[u["id"]]] if u["id"] in flagged_by else tags):
+            todo[tag].append(u["id"])
+    return carried, {k: v for k, v in todo.items() if v}, vanished
 
 
-def pooled_splice(base, units, parts, basis):
+def pooled_splice(base, units, parts, basis, tags):
     """The stored POOLED object with the re-judged units put in: carried units keep
-    their verdicts, the others take merge_pooled's verdict over `parts` (outputs of
-    --build --only over exactly those units); counts, score, level and the Persian
-    lines are recomputed. Never a verdict by hand."""
-    carried, todo, _vanished = pooled_carry(base, units)
-    fresh = {}
-    if todo:
-        for tag, part in parts.items():
-            got = [c["id"] for c in part.get("claims", [])]
-            if got != todo:
-                sys.exit(f"--merge --base: out-{tag}.json judges {got}, the units to re-check are {todo} "
-                         "(build them with --build DIR --only " + ",".join(todo) + ")")
-        fresh = {c["id"]: c for c in merge_pooled(parts, basis)["claims"]}
-    claims = [carried.get(u["id"]) or fresh[u["id"]] for u in units]
+    their verdicts; each re-judged unit takes F6's verdict over the parts that
+    judged it (outputs of the blocks --merge --base built). Counts, score, level
+    and the Persian lines are recomputed. Never a verdict by hand."""
+    carried, todo, _vanished = pooled_carry(base, units, tags)
+    if set(parts) != set(todo):
+        sys.exit(f"--merge --base: the units to re-check need out-{sorted(todo)}.json, found {sorted(parts)}")
+    for tag, ids in todo.items():
+        got = [c["id"] for c in parts[tag].get("claims", [])]
+        if got != ids:
+            sys.exit(f"--merge --base: out-{tag}.json judges {got}, the units for {tag} are {ids}")
+    complete = pooled_complete(basis, base.get("des_version"))
+    by_unit = {}
+    for tag in sorted(parts, key=lambda s: int(s[1:])):
+        for c in parts[tag]["claims"]:
+            by_unit.setdefault(c["id"], []).append((tag, c))
+    claims = [carried.get(u["id"]) or pool_pick(by_unit[u["id"]], complete) for u in units]
     out = refold(base, claims)
     fact, interp = compose_fa(claims, out["counts"], out["assessable"], out["level"],
                               base.get("des_version"), pooled=True)
@@ -1552,24 +1581,26 @@ def main():
             base = json.loads(Path(a.base).read_text(encoding="utf-8"))
             if not isinstance(base, dict) or base.get("scope") != "POOLED":
                 sys.exit("--merge --base FILE: FILE is the stored POOLED object (fidelity.json)")
-            carried, todo, vanished = pooled_carry(base, units)
+            tags = sorted(want, key=lambda s: int(s[1:]))
+            carried, todo, vanished = pooled_carry(base, units, tags)
             if todo and not parts:
                 print(json.dumps({"carried": len(carried), "vanished": vanished, "rejudge": todo},
                                  ensure_ascii=False))
                 if a.texts:
                     texts = {k.lower(): v for k, v in json.loads(Path(a.texts).read_text(encoding="utf-8")).items()}
-                    for p in build(a.content_id, sources, units, mode, {"pooled": todo}, texts, str(d)):
+                    ids = [u["id"] for u in units if any(u["id"] in v for v in todo.values())]
+                    for p in build(a.content_id, sources, units, mode, {"pooled": ids}, texts, str(d),
+                                   pooled_ids=todo):
                         print(p)
                     print(f"next: one sweeper call per block (out-S<n>.json in {d}), then the same "
                           f"--merge {d} --base {a.base}")
                 return
-            if todo and set(parts) != want:
-                sys.exit(f"--merge needs {sorted(want)}, found {sorted(parts)}")
             basis = weakest([p.get("text_basis") for p in parts.values()]) if parts else base.get("text_basis")
-            merged = pooled_splice(base, units, parts if todo else {}, basis)
+            merged = pooled_splice(base, units, parts if todo else {}, basis, tags)
+            n = len({i for v in todo.values() for i in v})
             (d / "pooled.json").write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding="utf-8")
             print(d / "pooled.json", merged["fidelity_score"], merged["level"],
-                  f"(re-judged {len(todo)}, carried {len(carried)})")
+                  f"(re-judged {n}, carried {len(carried)})")
             print_founder_report(merged)
             return
         if set(parts) != want:
