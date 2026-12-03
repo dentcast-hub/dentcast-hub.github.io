@@ -722,6 +722,45 @@ def merge_pooled(parts, basis):
             "fidelity_score": score, "level": level, "provisional": not complete,
             "source_conclusion": concl, "fact_fa": fact, "interpretation_fa": interp}
 
+def pooled_carry(base, units):
+    """Founder decision (2026-12-03, publish-queue item 59): «وقتی همه قبلاً تایید
+    شدن برای اصلاح همون تک جمله فقط با منابع سنجیده می‌شه». A POOLED page whose
+    text changed keeps the stored verdict of every unit whose exact text is still
+    on the page (re-keyed by text, as --rekey does); only a new or edited unit is
+    judged again, by every source with text. Returns ({new id: carried claim},
+    [ids to judge], [vanished old ids])."""
+    old = [{"id": c["id"], "text": c["claim_quote"]} for c in base["claims"]]
+    mapping, vanished, _problems = rekey_units(old, units)
+    carried = {mapping[c["id"]]: {**c, "id": mapping[c["id"]]} for c in base["claims"] if c["id"] in mapping}
+    todo = [u["id"] for u in units if u["id"] not in carried]
+    return carried, todo, vanished
+
+
+def pooled_splice(base, units, parts, basis):
+    """The stored POOLED object with the re-judged units put in: carried units keep
+    their verdicts, the others take merge_pooled's verdict over `parts` (outputs of
+    --build --only over exactly those units); counts, score, level and the Persian
+    lines are recomputed. Never a verdict by hand."""
+    carried, todo, _vanished = pooled_carry(base, units)
+    fresh = {}
+    if todo:
+        for tag, part in parts.items():
+            got = [c["id"] for c in part.get("claims", [])]
+            if got != todo:
+                sys.exit(f"--merge --base: out-{tag}.json judges {got}, the units to re-check are {todo} "
+                         "(build them with --build DIR --only " + ",".join(todo) + ")")
+        fresh = {c["id"]: c for c in merge_pooled(parts, basis)["claims"]}
+    claims = [carried.get(u["id"]) or fresh[u["id"]] for u in units]
+    out = refold(base, claims)
+    fact, interp = compose_fa(claims, out["counts"], out["assessable"], out["level"],
+                              base.get("des_version"), pooled=True)
+    out["fact_fa"], out["interpretation_fa"] = fact, interp
+    if parts:
+        out["text_basis"] = weakest([base.get("text_basis"), basis])
+    out["recheck"] = list(base.get("recheck") or []) + [{"rejudged": todo, "carried": len(carried)}]
+    return out
+
+
 FLAGGED = ("ALTERED", "REVERSED")
 
 
@@ -1361,7 +1400,9 @@ def main():
                     "confirming runs of step 4.13 Part 2c")
     ap.add_argument("--base", metavar="OLD_DIR", help="with --vote: re-check only. OLD_DIR holds the voted-src<k>.json "
                     "of the last full run; DIR holds runs over the EDITED units alone (Part 3b). Every other unit "
-                    "must still be on the page with the same id and text, or the tool refuses")
+                    "must still be on the page with the same id and text, or the tool refuses. With --merge (POOLED page): FILE is the stored POOLED "
+                    "object (fidelity.json); every unit whose exact text is still on the page keeps its verdict, only new or edited units "
+                    "are judged (DIR without out-S<n>.json: list them, and with --texts build their blocks into DIR)")
     ap.add_argument("--carry", metavar="OLD_DIR", help="figure captions were added to the page after the full run "
                     "whose voted-src<k>.json is in OLD_DIR (founder 2026-11-07): map every old unit to its new id by "
                     "its text, list the caption units to judge now (with --texts/--build DIR: build blocks of those "
@@ -1507,6 +1548,30 @@ def main():
         d = Path(a.merge)
         parts = {p.stem[4:]: json.loads(p.read_text(encoding="utf-8")) for p in sorted(d.glob("out-S*.json"))}
         want = {f"S{n}" for n, s in enumerate(sources, 1) if scorable(s)}
+        if a.base:
+            base = json.loads(Path(a.base).read_text(encoding="utf-8"))
+            if not isinstance(base, dict) or base.get("scope") != "POOLED":
+                sys.exit("--merge --base FILE: FILE is the stored POOLED object (fidelity.json)")
+            carried, todo, vanished = pooled_carry(base, units)
+            if todo and not parts:
+                print(json.dumps({"carried": len(carried), "vanished": vanished, "rejudge": todo},
+                                 ensure_ascii=False))
+                if a.texts:
+                    texts = {k.lower(): v for k, v in json.loads(Path(a.texts).read_text(encoding="utf-8")).items()}
+                    for p in build(a.content_id, sources, units, mode, {"pooled": todo}, texts, str(d)):
+                        print(p)
+                    print(f"next: one sweeper call per block (out-S<n>.json in {d}), then the same "
+                          f"--merge {d} --base {a.base}")
+                return
+            if todo and set(parts) != want:
+                sys.exit(f"--merge needs {sorted(want)}, found {sorted(parts)}")
+            basis = weakest([p.get("text_basis") for p in parts.values()]) if parts else base.get("text_basis")
+            merged = pooled_splice(base, units, parts if todo else {}, basis)
+            (d / "pooled.json").write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding="utf-8")
+            print(d / "pooled.json", merged["fidelity_score"], merged["level"],
+                  f"(re-judged {len(todo)}, carried {len(carried)})")
+            print_founder_report(merged)
+            return
         if set(parts) != want:
             sys.exit(f"--merge needs {sorted(want)}, found {sorted(parts)}")
         # the pooled basis is the weakest of the PARTS' own (each copied its
@@ -1702,7 +1767,8 @@ def main():
     if a.carry:
         # founder ruling 2026-11-07: captions added after a full run → only they are judged
         if mode == "POOLED":
-            sys.exit("--carry is per source (scope SOURCE); a POOLED page runs its full step")
+            sys.exit("--carry is per source (scope SOURCE); on a POOLED page use --merge DIR --base <stored fidelity.json>, "
+                     "which carries every unchanged unit and judges only the new ones")
         if plan_path(a.content_id).exists():
             sys.exit(f"{plan_path(a.content_id).relative_to(ROOT)} names the old page's unit ids — captions added "
                      "to a page with a recorded plan need the full step")

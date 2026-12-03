@@ -31,7 +31,7 @@ PINNED_BLOBS = {
     '04-taxonomy-and-navigation.md': 'b6366cddd2989ef18aa542d7b9ae22b76fd9b639',
     '05-semantic-linking.md': '477bb8dcba36adc36ded151e2c48c7bf9f78e59c',
     '06-paper-ingestion.md': 'ce9ff376c0a10d83be94ce18fa8d1d72c999d612',
-    '08-des-fidelity.md': '7922f955e5f191e0d77f8c60430768f4343a5151',
+    '08-des-fidelity.md': '67c87518a80d59f32fa31d29703c63d9f93040e5',
     '09-challenge.md': 'b1faa96b9e0d71dd1fd70ff2fe0075dc5ad4c2cc',
     '11-build-and-version.md': 'a3f2dc88dc26eb48c6db60448e40bda403f9d2d4',
     '12-english-notify-verify.md': '0304758d81d619373b73e9918df7ad4934d6e150',

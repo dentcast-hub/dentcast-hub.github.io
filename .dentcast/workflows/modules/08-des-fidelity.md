@@ -583,7 +583,9 @@ sweep for orphans:
 
 A multi-source page or a long article follows the same steps 1–4, once per source
 call. A `POOLED` page runs one sweeper call per part and `--merge` (Part 2b); it is
-not judged per part and not voted. The stored JSON (`voted-src<k>.json`, Part 4)
+not judged per part and not voted. After its text is edited (a Part 3b fix or any
+other approved change), only the new or edited units are judged again (`--merge
+--base`, Part 3b below); never the whole page. The stored JSON (`voted-src<k>.json`, Part 4)
 has the same shape on every path, so Phase F and `tools/queue_install_des.py` read
 it unchanged.
 <!-- /fidelity-single-source-tier:v1 -->
@@ -774,6 +776,17 @@ never a «بله» to the others.
   `source_text` and basis, one sweeper run, then
   `--vote <dir2> --base <dir1>` against `<dir1>`'s `voted-src<k>.json`). Never patch a
   verdict by hand.
+- **A `POOLED` page whose text changed** (founder decision: «وقتی همه قبلاً تایید شدن برای اصلاح همون تک جمله فقط با منابع سنجیده
+  می‌شه»): every unit whose exact text is still on the page keeps its stored verdict,
+  including a sentence the founder kept with «ادامه بده»; only new or edited units are
+  judged, by every source with text. `python3 tools/des_fidelity_units.py <content_id>
+  --merge <dir2> --base <stored POOLED fidelity.json> --texts texts.json` lists them and
+  builds one block per source over those units alone; one sweeper call per block
+  (`out-S<n>.json`), then the same `--merge <dir2> --base …` splices the new verdicts
+  into the stored object (units re-keyed by text, counts, score, level and the Persian
+  lines recomputed) and writes `<dir2>/pooled.json`; `--accept` it as always. With no
+  unit to judge it only re-keys, with no model call. A full POOLED run is owed only when
+  the sources or their texts change.
 - **Figure captions added after the full run** — only the captions are checked;
   every other verdict stands. A `<figcaption>` is page text and its sentences are units, so
   inserting one renumbers every unit after it. Do not rerun the page:
@@ -800,7 +813,8 @@ never a «بله» to the others.
   and level recomputed), moves the recorded plan the same way, and writes the record
   only after `--accept` passes it on the page; no model call. It refuses when any unit
   is new or its text changed: re-key first without that edit, then re-check the edited
-  sentences (`--build --only`, `--vote --base`), or run the full step.
+  sentences (`--build --only`, `--vote --base`; on a `POOLED` page `--merge --base`), or
+  run the full step.
 - **A source text that grows** (spec v3.5 rule 14 — the founder adds pages to an
   excerpt): pass the new `texts.json` with `--vote <dir2> --base <dir1> --texts
   texts.json`. The tool compares it with `<dir1>/input-src<k>.json`; when the old
