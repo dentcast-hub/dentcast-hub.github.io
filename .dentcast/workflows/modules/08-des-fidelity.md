@@ -779,9 +779,12 @@ never a «بله» to the others.
 - **A `POOLED` page whose text changed** (founder decision: «وقتی همه قبلاً تایید شدن برای اصلاح همون تک جمله فقط با منابع سنجیده
   می‌شه»): every unit whose exact text is still on the page keeps its stored verdict,
   including a sentence the founder kept with «ادامه بده»; only new or edited units are
-  judged, by every source with text. `python3 tools/des_fidelity_units.py <content_id>
-  --merge <dir2> --base <stored POOLED fidelity.json> --texts texts.json` lists them and
-  builds one block per source over those units alone; one sweeper call per block
+  judged. A flagged sentence that was fixed (`ALTERED`/`REVERSED` with its
+  `source_ref`) is judged by that source alone («با همون منبع تطابق پیدا کرده و ایراد
+  رفع شده یا نه»): under F6 its match there is what settles it. Any other edited or new
+  unit is judged by every source with text. `python3 tools/des_fidelity_units.py
+  <content_id> --merge <dir2> --base <stored POOLED fidelity.json> --texts texts.json`
+  lists them and builds one block per source that has units to judge; one sweeper call per block
   (`out-S<n>.json`), then the same `--merge <dir2> --base …` splices the new verdicts
   into the stored object (units re-keyed by text, counts, score, level and the Persian
   lines recomputed) and writes `<dir2>/pooled.json`; `--accept` it as always. With no
