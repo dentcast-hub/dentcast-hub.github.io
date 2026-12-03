@@ -1,0 +1,353 @@
+{
+ "des_version": "3.7",
+ "mode": "FIDELITY",
+ "scope": "POOLED",
+ "text_basis": "FULL_TEXT",
+ "claims": [
+  {
+   "id": "u1",
+   "claim_quote": "هم‌رنگ کردن روکش زیرکونیا با لمینیت: چرا پرسلن PFM انتخاب درستی نیست؟",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u2",
+   "claim_quote": "وقتی روکش زیرکونیا کنار لمینیت قرار می‌گیرد، یکی کردن رنگ آن‌ها دشوار است.",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "One of the biggest challenges for any dental ceramist is to develop a uniform appearance when using different materials in the same patient.",
+   "source_ref": "S1"
+  },
+  {
+   "id": "u3",
+   "claim_quote": "یک راه منطقی این است که لایه‌ی سطحی هر دو از یک پرسلن مشترک ساخته شود.",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "Fortunately, a zirconium oxide crown can be layered with the same ceramic from which the adjacent laminate veneer is made.",
+   "source_ref": "S1"
+  },
+  {
+   "id": "u4",
+   "claim_quote": "این کانسپت درست است و در عمل هم اجرا شده است.",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "Such is the case in the following clinical example.",
+   "source_ref": "S1",
+   "note": "both halves addressed: the concept by «Fortunately, a zirconium oxide crown can be layered with the same ceramic…», its execution by the quoted sentence"
+  },
+  {
+   "id": "u5",
+   "claim_quote": "در یک گزارش مورد، لمینیت‌ها و لایه‌ی روی کور زیرکونیا با یک پرسلن ساخته شده‌اند [۱].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "The same porcelain (CZR [Noritake Dental Materials]) was used for the veneers and to add the layered porcelain over the zirconia oxide cores (crowns) and framework (bridge).",
+   "source_ref": "S1"
+  },
+  {
+   "id": "u6",
+   "claim_quote": "اشتباه از جایی شروع می‌شود که برای این کار پرسلن PFM انتخاب شود، چون در این انتخاب ضریب انبساط حرارتی نادیده گرفته شده است.",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u7",
+   "claim_quote": "تصویر ۱. پرسلن مشترک روی روکش زیرکونیا و لمینیت.",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "figure label with no predicate"
+  },
+  {
+   "id": "u8",
+   "claim_quote": "ضریب انبساط حرارتی (CTE)",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u9",
+   "claim_quote": "هر ماده با گرم شدن منبسط و با سرد شدن منقبض می‌شود و CTE مقدار این تغییر را نشان می‌دهد.",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u10",
+   "claim_quote": "پرسلن در کوره روی کور پخته می‌شود و بعد هر دو، چسبیده به هم، سرد می‌شوند.",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "The restoration veneering process involves high temperature sintering (750–900°C) and subsequently cooling to room temperature.",
+   "source_ref": "S2"
+  },
+  {
+   "id": "u11",
+   "claim_quote": "پس اگر یکی بیشتر از دیگری جمع شود، آن یکی را با خودش می‌کشد یا فشار می‌دهد.",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "In addition, a mismatch in the coefficient of thermal expansion (CTE) between the ceramics produces residual stresses near the interface that could influence the fracture mode of these laminates [8–12].",
+   "source_ref": "S2",
+   "note": "Inference judged on its conclusion. A CTE mismatch producing stress between the layers is stated plainly; the hedged 'could' applies only to the effect on fracture mode, which the unit does not claim."
+  },
+  {
+   "id": "u12",
+   "claim_quote": "قاعده این است که پرسلن کمی کمتر از کور منقبض شود [۲].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "Usually, in both metal-ceramic and all-ceramic restorations, the porcelain CTE is slightly lower than the framework CTE, producing compressive stresses in the porcelain surface and compensatory tensile stresses in the framework surface [2, 8, 9, 21].",
+   "source_ref": "S2",
+   "note": "'Usually' describes the design convention the unit calls a rule. It is neither a hedge on the list nor a different magnitude."
+  },
+  {
+   "id": "u13",
+   "claim_quote": "در این حالت کور موقع سرد شدن بیشتر جمع می‌شود و پرسلن را هم با خودش جمع می‌کند.",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "Usually, in both metal-ceramic and all-ceramic restorations, the porcelain CTE is slightly lower than the framework CTE, producing compressive stresses in the porcelain surface and compensatory tensile stresses in the framework surface [2, 8, 9, 21].",
+   "source_ref": "S2",
+   "note": "The unit restates the same finding: porcelain with a lower CTE than the core is compressed by it."
+  },
+  {
+   "id": "u14",
+   "claim_quote": "پرسلن فشرده می‌شود [۲]، و پرسلنِ فشرده سخت‌تر ترک می‌خورد، مثل شیشه‌ی سکوریت.",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "Usually, in both metal-ceramic and all-ceramic restorations, the porcelain CTE is slightly lower than the framework CTE, producing compressive stresses in the porcelain surface and compensatory tensile stresses in the framework surface [2, 8, 9, 21].",
+   "source_ref": "S2",
+   "note": "F3: compression of the porcelain matches. The second half, that compressed porcelain cracks less readily, is NOT_IN_SOURCE: the source says nothing about residual compression strengthening porcelain."
+  },
+  {
+   "id": "u15",
+   "claim_quote": "کلمه‌ی «کمی» مهم است.",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "importance judgment only"
+  },
+  {
+   "id": "u16",
+   "claim_quote": "اگر اختلاف زیاد باشد، دو لایه در مرزشان از هم جدا می‌شوند.",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u17",
+   "claim_quote": "تصویر ۲. قاعده‌ی CTE: کور بیشتر جمع می‌شود و پرسلن فشرده می‌ماند.",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "Usually, in both metal-ceramic and all-ceramic restorations, the porcelain CTE is slightly lower than the framework CTE, producing compressive stresses in the porcelain surface and compensatory tensile stresses in the framework surface [2, 8, 9, 21].",
+   "source_ref": "S2",
+   "note": "Caption with a predicate, so it is judged as a claim."
+  },
+  {
+   "id": "u18",
+   "claim_quote": "چرا پرسلن PFM روی زیرکونیا جواب نمی‌دهد",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u19",
+   "claim_quote": "هر پرسلن برای فریم‌ورک خودش ساخته می‌شود و ترکیب این دو هم با هم فرق دارد.",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "The veneers exhibit some compositional and microstructural differences, but are manufactured to identical international standards in terms of mechanical properties [13].",
+   "source_ref": "S3",
+   "note": "The half about porcelain being made for its own framework is also stated: 'Veneer compositions are adjusted so that their thermal expansions are optimized for the framework materials they are designed to be used with.'"
+  },
+  {
+   "id": "u20",
+   "claim_quote": "پرسلن PFM لوسایت دارد، ولی پرسلن زیرکونیا بدون لوسایت است [۳].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "The fracture toughness of the leucite free veneer was measured to be 0.73 MPa m ± 0.02 MPa m, which is less than that for the porcelain fused to metal (PFM) veneering ceramic: 1.10 MPa ± 0.2 MPa.",
+   "source_ref": "S3",
+   "note": "The PFM half is also stated: 'precrack identification was difficult for the leucite containing feldspathic porcelain PFM veneer.'"
+  },
+  {
+   "id": "u21",
+   "claim_quote": "فلز موقع سرد شدن زیاد منقبض می‌شود، پس پرسلن PFM را هم طوری ساخته‌اند که زیاد منقبض شود.",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u22",
+   "claim_quote": "زیرکونیا ولی کمتر از فلز منقبض می‌شود.",
+   "verdict": "ALTERED",
+   "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+   "source_quote": "Leucite is not needed for thermal expansion purposes in the PFZ veneering ceramic since the thermal expansion of zirconia is much less than of dental noble metals.",
+   "source_ref": "S3",
+   "note": "The source compares zirconia with dental noble metals only. The claim widens this to metal in general."
+  },
+  {
+   "id": "u23",
+   "claim_quote": "اگر پرسلن PFM روی زیرکونیا پخته شود، قاعده برعکس می‌شود و این بار پرسلن بیشتر از کور جمع می‌شود.",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u24",
+   "claim_quote": "شاید به نظر برسد این‌طوری پرسلن محکم‌تر دور کور می‌نشیند.",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: AUTHOR_VIEW, S2: AUTHOR_VIEW, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u25",
+   "claim_quote": "ولی پرسلن می‌خواهد کوچک‌تر از اندازه‌ای شود که کورِ زیرش اجازه می‌دهد، و کور جلوی آن را می‌گیرد.",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u26",
+   "claim_quote": "پس در پرسلن نیروی کششی (Tensile) می‌ماند، مثل کش تنگی که دور چیزی بزرگ‌تر از خودش افتاده باشد.",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u27",
+   "claim_quote": "کش این کشیدگی را تحمل می‌کند، ولی پرسلن کش نمی‌آید و می‌شکند.",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u28",
+   "claim_quote": "نتیجه‌اش ترک، چیپ شدن یا جدا شدن پرسلن از روی زیرکونیاست.",
+   "verdict": "ALTERED",
+   "change_kind": "HEDGE_REMOVED",
+   "source_quote": "These residual stresses are induced by the large temperature difference between layers during cooling and may result in cracks and porcelain chipping [2, 8, 10].",
+   "source_ref": "S2",
+   "note": "The source states that residual tensile stresses in porcelain-zirconia structures 'may result in' cracks and chipping. The unit states this outcome as certain. Separation (delamination) from residual stress is not addressed; the source reports delamination only under loading."
+  },
+  {
+   "id": "u29",
+   "claim_quote": "تصویر ۳. پرسلن PFM روی زیرکونیا: نیروی کششی در پرسلن و ترک.",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_A_CLAIM, S2: NOT_A_CLAIM, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u30",
+   "claim_quote": "انتخاب درست",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u31",
+   "claim_quote": "برای اجرای این کانسپت باید پرسلنی انتخاب شود که هم برای زیرکونیا ساخته شده باشد و هم بتوان لمینیت را با آن ساخت.",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u32",
+   "claim_quote": "در همان گزارش موردی که اول مقاله به آن اشاره کردم هم دقیقاً همین کار انجام شده است.",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "The same porcelain (CZR [Noritake Dental Materials]) was used for the veneers and to add the layered porcelain over the zirconia oxide cores (crowns) and framework (bridge).",
+   "source_ref": "S1",
+   "note": "the use of one porcelain for both is stated; whether that porcelain is designed for zirconia is u33's claim and is silent"
+  },
+  {
+   "id": "u33",
+   "claim_quote": "پرسلن مشترک آن، CZR نوریتاکه، پرسلنی است که برای لایه‌گذاری روی زیرکونیا ساخته شده، نه پرسلن PFM [۱].",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u34",
+   "claim_quote": "این نیاز آن‌قدر شناخته‌شده است که برایش پرسلن اختصاصی هم طراحی شده است.",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u35",
+   "claim_quote": "در یک اختراع ثبت‌شده در آمریکا (پتنت)، پرسلنی معرفی شده که می‌توان آن را هم روی زیرکونیا و هم روی لیتیوم دی‌سیلیکات پخت، با این هدف که رنگ این دو نوع رستوریشن کنار هم یکدست شود.",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u36",
+   "claim_quote": "CTE این پرسلن ۹.۰ تا ۹.۵ ppm/°C (در ۵۰۰ درجه) است [۴].",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
+  },
+  {
+   "id": "u37",
+   "claim_quote": "تصویر ۴. انتخاب درست: یک پرسلن مخصوص زیرکونیا برای هر دو.",
+   "verdict": "NOT_IN_SOURCE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_A_CLAIM, S2: NOT_A_CLAIM, S3: NOT_IN_SOURCE"
+  }
+ ],
+ "counts": {
+  "matches": 13,
+  "altered": 2,
+  "reversed": 0,
+  "not_in_source": 16,
+  "not_assessable": 0,
+  "author_view": 0,
+  "not_a_claim": 6
+ },
+ "assessable": 15,
+ "fidelity_score": 93,
+ "level": "HIGH",
+ "provisional": false,
+ "source_conclusion": "[S1] Nash reports no conflicts of interest.\n[S2] ** Quantitative data from YZ-FT group was not included in the statistical analysis.\n[S3] 5 Precracks in the veneer for the PFZ system (a), (b), (c), and ((d) and (e).",
+ "fact_fa": "از ۱۵ ادعایی که منابع به آن پرداخته‌اند، ۱۳ مورد مطابق است، ۲ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱۶ جمله‌ی دیگر در منابع نیامده است.",
+ "interpretation_fa": "موارد تغییریافته یا برعکس: «زیرکونیا ولی کمتر از فلز منقبض می‌شود.…» (دامنه گسترده‌تر از منبع)؛ «نتیجه‌اش ترک، چیپ شدن یا جدا شدن پرسلن از روی زیرک…» (قاطع‌تر از منبع)."
+}

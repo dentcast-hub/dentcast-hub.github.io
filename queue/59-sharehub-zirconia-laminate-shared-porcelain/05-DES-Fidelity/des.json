@@ -1,0 +1,301 @@
+{
+ "scored_at": "2026-12-03",
+ "sources": [
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "A New Smile for Judy: A Multimaterial Approach",
+    "authors": "Nash",
+    "year": 2010,
+    "journal": "Dentistry Today",
+    "doi": ""
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 30,
+    "anchor": "single-patient clinical case report (THERAPY case series / case report row, 30)",
+    "evidence_quote": "Such is the case in the following clinical example."
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "Step 3 has no tool row for a case report, so the non-randomized/observational row (ROBINS-I) applies. Sections read: Introduction, The Challenge, Case Report (Diagnosis and Treatment Planning, Preparation, Impressions and Provisionals, Dental Laboratory, Delivery, Finished Case). No comparison group appears, and no adjustment, matching, restriction or stratification is described. No wording about confounding, controls or alternative explanations appears anywhere in the text."
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "Sections read: Case Report (Diagnosis and Treatment Planning) and the introductory sections. The text gives no account of how this patient was chosen from the cases treated: no consecutive or eligibility criteria and no statement on why this case was reported. The patient's presenting complaint describes the patient, not a selection safeguard."
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "low",
+      "evidence_quote": "Zirconium oxide crowns were planned for the 2 maxillary central incisors.",
+      "note": "Each tooth's intervention is stated explicitly: zirconia crowns on the centrals, feldspathic veneers on the laterals and canines, and zirconia bridges in the mandible. Materials and techniques are named."
+     },
+     {
+      "domain": "missing data",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "Sections read: Delivery, Finished Case and Acknowledgement. There is no statement of follow-up visits, losses or completeness of outcome data, and no recall interval after delivery. The figures and the final result describe outcomes, which is not a statement about missing data."
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "Sections read: Finished Case and the figure legends. The outcome is reported only as photographs and the author's and patient's impressions. No outcome criteria, assessment method, assessor, calibration or blinding are described. Result statements such as 'she was extremely pleased with the result' report the outcome but do not describe how it was measured."
+     }
+    ],
+    "multiplier": 0.3
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement, or manufacturer funding of a tested product without independent-analysis statement",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "Disclosure: Dr. Nash reports no conflicts of interest.",
+     "note": "A disclosure is present and no funder is named, so this row does not fire. The author bio separately states he is a consultant to numerous dental products manufacturers, which is left visible for the reader to weigh."
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "Not applicable: this row is for RCTs only."
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 2,
+     "evidence_quote": "Such is the case in the following clinical example.",
+     "note": "This is a primary clinical report of one patient with no justification of the sample. ROBINS-I does not assess sample size, so this is not double counting. Scaled: round_half_up(5 × 30 ÷ 100 = 1.5) = 2."
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "Does not fire. The stated outcome is the aesthetic result at delivery, and the case makes no survival or longevity claim that a follow-up would need to support."
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 7,
+   "band": "E",
+   "provisional": false,
+   "fact_fa": "امتیاز DES این مقاله ۷ از ۱۰۰ و در باند E (سطح پیش‌زمینه و نظر) برای پرسش THERAPY است.",
+   "interpretation_fa": "این متن گزارش درمان یک بیمار است. نحوه‌ی انتخاب بیمار، روش سنجش نتیجه و پیگیری پس از تحویل در آن نیامده است. نشان می‌دهد که می‌توان کراون zirconia و ونیر feldspathic را با یک porcelain مشترک در یک کیس هماهنگ کرد. ارزش آن تکنیکی و آموزشی است و شاهدی بر دوام این درمان یا برتری زیبایی آن نسبت به PFM نیست."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "MATERIAL",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "Flexural strength and failure modes of layered ceramic structures",
+    "authors": "Borba M, de Araújo MD, de Lima E, Yoshimura HN, Cesar PF, Griggs JA, Della Bona A",
+    "year": 2011,
+    "journal": "Dent Mater",
+    "doi": "10.1016/j.dental.2011.09.008"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 85,
+    "anchor": "in-vitro three-point flexure study under ISO 6872:2008, n=10 per group, defined loading (1 MPa/s, 37°C artificial saliva) (MATERIAL in-vitro validated-protocol row, 85)",
+    "evidence_quote": "The mechanical testing was performed according to the ISO 6872:2008 with a three-point flexure fixture with 2-mm diameter rollers and 12.0 mm span."
+   },
+   "q_method": {
+    "tool": "QUIN",
+    "domains": [
+     {
+      "domain": "clearly stated aims",
+      "rating": "low",
+      "evidence_quote": "the objective of this study was to systematically evaluate the effect of the specimen design on the flexural strength and failure mode of ceramic materials"
+     },
+     {
+      "domain": "sample size justification",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "no sample size or power calculation and no stated reason for n=10 in Materials and Methods (materials → specimen fabrication → group classification → mechanical testing → equations → fractography → statistics), Results or Discussion; ISO 6872:2008 is cited for chamfering and the test fixture, not as the reason for the specimen count; the count per group itself does not address the domain"
+     },
+     {
+      "domain": "randomization / allocation of specimens",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "no random or otherwise described allocation method anywhere in Materials and Methods; the sentence that half of the bi-layered specimens were polished on the framework side and half on the porcelain side states the split, not how specimens were assigned; no random/randomly/allocation wording in the text"
+     },
+     {
+      "domain": "operator and assessor blinding",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "no blinding of the operator, the testing or the fractographic assessment in Materials and Methods (testing, thickness measurement, stereomicroscope/SEM analysis, indentation) or elsewhere; no blind/masked wording in the text"
+     },
+     {
+      "domain": "appropriate statistical analysis",
+      "rating": "low",
+      "evidence_quote": "analyzed using Kruskal-Wallis one-way analysis of variance on ranks and Student-Newman-Keuls method for multiple comparisons"
+     },
+     {
+      "domain": "conflict of interest / funding",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "no conflict-of-interest, funding, grant or acknowledgement block anywhere in the text (read from title through Conclusion, figure legends and Tables 1-4); checked for ligature-split forms (Conﬂict, ﬁnancial) as well, none present"
+     }
+    ],
+    "multiplier": 0.3
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "covered in Q_method (QUIN conflict of interest / funding rated high)"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: RCTs only, this is an in-vitro study"
+    },
+    {
+     "item": "no sample size justification / in-vitro specimen count <10 per group",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "Bar-shaped specimens were produced in three different designs (n=10)",
+     "note": "specimen count per group is 10, not below 10; absence of a justification is already covered in Q_method (QUIN sample size justification rated high)"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: in-vitro strength test with no survival or follow-up claim"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 26,
+   "band": "D",
+   "provisional": false,
+   "fact_fa": "امتیاز DES این مقاله ۲۶ از ۱۰۰ است و در باند D (شواهد ضعیف) برای سؤال MATERIAL قرار می‌گیرد.",
+   "interpretation_fa": "پروتکل آزمون بر پایه‌ی ISO 6872 و با n=10 در هر گروه است، اما توجیه حجم نمونه، تخصیص تصادفی، blinding و اعلام تعارض منافع در متن نیامده است. یافته‌ی اصلی این است که flexural strength ساختار لایه‌ای را ماده‌ی زیر کشش تعیین می‌کند و framework قوی، شکست porcelain زیر کشش را جبران نمی‌کند. نسبت ضخامت bar با connector بالینی فرق دارد و ارزش یافته بیشتر مفهومی است."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "MATERIAL",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "Fracture Toughness of Veneering Ceramics for Fused to Metal (PFM) and Zirconia Dental Restorative Materials",
+    "authors": "Quinn JB, Quinn GD, Sundar V",
+    "year": 2010,
+    "journal": "J Res Natl Inst Stand Technol",
+    "doi": "10.6028/jres.115.024"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 65,
+    "anchor": "in-vitro SCF fracture-toughness study, standardized method run with a non-standard loading (three-point instead of the recommended four-point), six specimens per material, fully described (MATERIAL row, 65)",
+    "evidence_quote": "Bars were broken in three-point flexure with a 20 mm span"
+   },
+   "q_method": {
+    "tool": "QUIN",
+    "domains": [
+     {
+      "domain": "clearly stated aims",
+      "rating": "low",
+      "evidence_quote": "The goals of this work were to ascertain whether the SCF method was suitable for dental veneering ceramics and whether a conventional PFM veneer had a different resistance to fracture than a new PFZ veneer.",
+      "note": ""
+     },
+     {
+      "domain": "sample size justification",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "no sample size or power calculation and no stated reason for six specimens per material in Introduction, Materials (2.1), Methods (2.2), Results or Discussion; the specimen count itself is not a justification"
+     },
+     {
+      "domain": "randomization / allocation of specimens",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "no description of randomization, allocation or testing order of specimens in Materials (2.1), Methods (2.2) or Results; no random/allocation wording anywhere in the text"
+     },
+     {
+      "domain": "operator and assessor blinding",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "no statement of operator or assessor blinding for precrack measurement in Methods (2.2) or Results; the multiple-observer agreement cited refers to Scherrer et al., not to this study"
+     },
+     {
+      "domain": "appropriate statistical analysis",
+      "rating": "low",
+      "evidence_quote": "P < 0.01 %, Students’ t distribution",
+      "note": ""
+     },
+     {
+      "domain": "conflict of interest / funding",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "no funding, conflict-of-interest or disclosure statement anywhere in the text (Abstract through Conclusion and figure legends read); products from one manufacturer tested with no declaration"
+     }
+    ],
+    "multiplier": 0.3
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "covered in Q_method"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: RCTs only"
+    },
+    {
+     "item": "no sample size justification / specimen count per group <10 with no justification",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "covered in Q_method"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: single-time laboratory fracture-toughness measurement with no survival or longevity claim"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 20,
+   "band": "D",
+   "provisional": false,
+   "fact_fa": "این مقاله امتیاز DES برابر ۲۰ و باند D (weak evidence) را در نوع سؤال MATERIAL گرفته است.",
+   "interpretation_fa": "روش SCF استاندارد است اما با three-point loading به‌جای four-point و تنها شش نمونه برای هر ماده اجرا شده و توجیه حجم نمونه، blinding و اعلام تعارض منافع ندارد. یافته‌ی اصلی، fracture toughness کمتر veneer مخصوص zirconia نسبت به veneer متال‌سرامیک، با یک برند از هر نوع به دست آمده و برای توضیح chipping بالینی فقط یک فرضیه‌ی آزمایشگاهی است."
+  },
+  {
+   "des_version": "3.7",
+   "error": "INSUFFICIENT_TEXT"
+  }
+ ]
+}
