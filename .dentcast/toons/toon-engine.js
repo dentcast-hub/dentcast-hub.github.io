@@ -160,6 +160,8 @@ const EXTRA_HOODIE = {
   headBack: `<path d="M-118 ${HY + 40} Q-130 ${HY - 120} 0 ${HY - 124} Q130 ${HY - 120} 118 ${HY + 40} Q60 ${HY + 100} 0 ${HY + 96} Q-60 ${HY + 100} -118 ${HY + 40}Z" fill="#d9823b" stroke="${OL}" stroke-width="8"/>`
 };
 const EXTRA_PLAIN = { shirt: '#5f8f6e', pants: '#3a3a44' };
+// café waiter (one-off extra): dark uniform, white apron, red bow tie
+const EXTRA_WAITER = {...EXTRA_PLAIN,shirt:'#2f2f36',pants:'#2f2f36',torso:`<path d="M-44 -120 L44 -120 L50 0 L-50 0Z" fill="#f4f4f2" stroke="${OL}" stroke-width="6"/><path d="M-20 -176 L0 -160 L20 -176 L0 -150Z" fill="#d9534f" stroke="${OL}" stroke-width="4"/>`};
 
 // ---------- props ----------
 const mirror = (id, s = 1) => `<g id="${id}"><g transform="scale(${s})"><line x1="0" y1="0" x2="0" y2="70" stroke="${OL}" stroke-width="16" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="70" stroke="#b8c2c8" stroke-width="7" stroke-linecap="round"/><circle cx="0" cy="-18" r="22" fill="#dfeaf0" stroke="${OL}" stroke-width="7"/><path d="M-10 -26 L-2 -32" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g></g>`;
@@ -185,6 +187,18 @@ const BAG_ITEMS = [
   `<circle r="16" fill="#e0b43a" stroke="${OL}" stroke-width="5"/>`,
   `<g><rect x="-30" y="-22" width="60" height="44" rx="8" fill="#6aa86b" stroke="${OL}" stroke-width="5"/><circle r="10" fill="#fff" stroke="${OL}" stroke-width="4"/></g>`,
 ];
+
+// café props: FOOD items (coffee, cake, croissant, donut, pizza, ice cream), each drawn on a plate: `${PLATE}${FOOD[i]}`; menu card
+const PLATE = `<ellipse cx="0" cy="22" rx="52" ry="11" fill="#fff" stroke="${OL}" stroke-width="5"/>`;
+const FOOD = [
+ `<path d="M-26 -30 L26 -30 L20 20 L-20 20Z" fill="#f4f4f2" stroke="${OL}" stroke-width="6"/><path d="M24 -18 Q44 -16 40 2 Q36 14 22 10" fill="none" stroke="${OL}" stroke-width="7"/><ellipse cy="-30" rx="26" ry="7" fill="#6b4226" stroke="${OL}" stroke-width="5"/>`,
+ `<path d="M-34 20 L34 20 L34 -14 L-34 6Z" fill="#f2d27a" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/><path d="M-34 6 L34 -14 L34 -26 L-34 -4Z" fill="#e58a9a" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/><circle cx="20" cy="-32" r="9" fill="#d9534f" stroke="${OL}" stroke-width="4"/>`,
+ `<path d="M-44 14 Q-34 -30 0 -32 Q34 -30 44 14 Q22 0 0 -2 Q-22 0 -44 14Z" fill="#e0a526" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/><path d="M-14 -28 Q-10 -10 -12 0 M14 -28 Q10 -10 12 0" stroke="${OL}" stroke-width="4" fill="none"/>`,
+ `<circle r="30" cy="-4" fill="#c9965a" stroke="${OL}" stroke-width="6"/><circle r="24" cy="-6" fill="#e58a9a"/><circle r="9" cy="-4" fill="#6b4a3a" stroke="${OL}" stroke-width="4"/>`,
+ `<path d="M-34 -26 L34 -26 L0 26Z" fill="#f2c45a" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/><path d="M-36 -26 L36 -26" stroke="#c9965a" stroke-width="12" stroke-linecap="round"/><circle cx="-10" cy="-12" r="6" fill="#d9534f"/><circle cx="10" cy="-6" r="6" fill="#d9534f"/><circle cx="0" cy="6" r="5" fill="#d9534f"/>`,
+ `<path d="M-18 -6 L0 36 L18 -6Z" fill="#e0b43a" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/><circle cy="-18" r="20" fill="#f4f0e6" stroke="${OL}" stroke-width="6"/><circle cx="-8" cy="-34" r="14" fill="#e58a9a" stroke="${OL}" stroke-width="5"/>`,
+];
+const MENU_CARD = `<g><rect x="-50" y="-70" width="100" height="140" rx="8" fill="#7a2e2e" stroke="${OL}" stroke-width="6"/><text x="0" y="-20" font-size="26" fill="#f2d27a" text-anchor="middle">منو</text><rect x="-32" y="0" width="64" height="6" fill="#f2d27a"/><rect x="-32" y="18" width="64" height="6" fill="#f2d27a"/><rect x="-32" y="36" width="50" height="6" fill="#f2d27a"/></g>`;
 
 // speech bubble in world coords; tailX = x the tail points to. Call fitBubble(id) each frame after it is visible.
 const bubble = (id, text, x, y, fs = 54, tailX = x + 100) => `<g id="${id}" opacity="0"><rect id="${id}_r" x="${x}" y="${y}" width="300" height="${fs * 1.9}" rx="30" fill="#fff" stroke="${OL}" stroke-width="7"/><path id="${id}_t" d="" fill="#fff" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/><rect id="${id}_c" x="0" y="0" width="0" height="0" fill="#fff"/><text id="${id}_x" x="${x}" y="${y + fs * 1.32}" font-size="${fs}" fill="${OL}" text-anchor="middle" direction="rtl" data-tail="${tailX}">${text}</text></g>`;
@@ -240,6 +254,43 @@ const SET = {
   homeCounter: () => `<rect x="80" y="1150" width="920" height="240" fill="#bfa58a" stroke="${OL}" stroke-width="8"/><rect x="60" y="1130" width="960" height="34" rx="8" fill="#d8c3a8" stroke="${OL}" stroke-width="8"/>`,
   // plain teal wall for close-ups / reaction cuts
   plain: (col = '#33545c', line = '#2d4b52') => `<rect width="1080" height="1920" fill="${col}"/>${tiles(0, 0, 1080, 1920, 90, line)}`,
+  // street outside the clinic, world x -400..3000: building facade, sidewalk at FLOOR_Y, road; clinic door with sign
+  // «مطب دکتر اصغر» at x 140..370, tree at x 1190, café front with awning and «کافه» sign at x 1950..2510.
+  // Walking: place(id+'root', x, 1190). Follow with cam(); keep fx inside 540..2000.
+  street: () => {let s=`<rect x="-400" y="0" width="3400" height="${FLOOR_Y}" fill="#9fd0e6"/>`;
+ s+=`<rect x="-400" y="260" width="3400" height="${FLOOR_Y-260}" fill="#c9a882" stroke="${OL}" stroke-width="8"/>`;
+ for(let x=-340;x<3000;x+=230)for(let y=340;y<900;y+=230)s+=`<rect x="${x}" y="${y}" width="120" height="150" rx="6" fill="#7fb3c9" stroke="${OL}" stroke-width="6"/><line x1="${x+60}" y1="${y}" x2="${x+60}" y2="${y+150}" stroke="${OL}" stroke-width="4"/>`;
+ s+=`<rect x="-400" y="${FLOOR_Y}" width="3400" height="120" fill="#a3a3a8"/><rect x="-400" y="${FLOOR_Y}" width="3400" height="12" fill="${OL}" opacity=".6"/>`;
+ for(let x=-400;x<3000;x+=120)s+=`<line x1="${x}" y1="${FLOOR_Y}" x2="${x}" y2="${FLOOR_Y+120}" stroke="#8d8d92" stroke-width="5"/>`;
+ s+=`<rect x="-400" y="${FLOOR_Y+120}" width="3400" height="600" fill="#4a4a50"/>`;
+ for(let x=-400;x<3000;x+=200)s+=`<rect x="${x}" y="${FLOOR_Y+260}" width="110" height="16" fill="#e8e0d4"/>`;
+ // clinic door + sign
+ s+=`<rect x="140" y="960" width="230" height="420" fill="#5a7d8a" stroke="${OL}" stroke-width="9"/><rect x="170" y="990" width="170" height="170" fill="#9fd0e6" stroke="${OL}" stroke-width="6"/><circle cx="330" cy="1190" r="12" fill="#e0b43a" stroke="${OL}" stroke-width="5"/>
+ <rect x="90" y="860" width="330" height="80" rx="10" fill="#f4f0e6" stroke="${OL}" stroke-width="7"/><text x="255" y="915" font-size="44" fill="${OL}" text-anchor="middle">مطب دکتر اصغر</text>`;
+ // tree
+ s+=`<rect x="1170" y="980" width="40" height="400" fill="#6b4a2f" stroke="${OL}" stroke-width="7"/><circle cx="1190" cy="900" r="150" fill="#5fa867" stroke="${OL}" stroke-width="8"/><circle cx="1110" cy="960" r="90" fill="#5fa867" stroke="${OL}" stroke-width="8"/><circle cx="1280" cy="950" r="95" fill="#5fa867" stroke="${OL}" stroke-width="8"/>`;
+ // cafe front
+ s+=`<rect x="1950" y="900" width="560" height="480" fill="#6b4a3a" stroke="${OL}" stroke-width="9"/><rect x="1990" y="980" width="300" height="300" fill="#f2d9a8" stroke="${OL}" stroke-width="7"/><rect x="2320" y="1000" width="150" height="380" fill="#3a2a22" stroke="${OL}" stroke-width="7"/>
+ ${[...Array(8)].map((_,i)=>`<path d="M${1930+i*75} 900 L${2005+i*75} 900 L${2005+i*75} 950 Q${1967+i*75} 980 ${1930+i*75} 950Z" fill="${i%2?'#f4f4f2':'#d9534f'}" stroke="${OL}" stroke-width="6"/>`).join('')}
+ <rect x="2040" y="800" width="380" height="90" rx="12" fill="#2f2f36" stroke="${OL}" stroke-width="7"/><text x="2230" y="865" font-size="60" fill="#f2d27a" text-anchor="middle">کافه</text>
+ <path d="M2080 1240 L2110 1140 L2170 1140 L2200 1240Z" fill="#f4f4f2" stroke="${OL}" stroke-width="5"/>`;
+ return s;},
+  // café, x 0..1080: wood wall, «کافه» sign, two pendant lamps, «دستشویی» door at x 900..1070, chair backs at x 330 and 750.
+  // Sit: place(id+'root', 330|750, 1095) with legs(id,80), then draw SET.cafeTable() AFTER the sitters.
+  cafe: () => {let s=`<rect x="0" y="0" width="1080" height="${FLOOR_Y}" fill="#7a5442"/>`;
+ for(let x=0;x<1080;x+=90)s+=`<rect x="${x}" y="760" width="86" height="${FLOOR_Y-760}" fill="#6b4a3a"/>`;
+ s+=`<rect x="0" y="740" width="1080" height="26" fill="#5a3a2a" stroke="${OL}" stroke-width="6"/>`;
+ s+=floor(0,1080,'#3a2a22','#33241d');
+ // sign + lamps
+ s+=`<rect x="330" y="360" width="420" height="120" rx="16" fill="#2f2f36" stroke="${OL}" stroke-width="8"/><text x="540" y="445" font-size="76" fill="#f2d27a" text-anchor="middle">کافه</text>`;
+ for(const x of [200,880])s+=`<line x1="${x}" y1="0" x2="${x}" y2="520" stroke="${OL}" stroke-width="6"/><path d="M${x-60} 580 Q${x} 490 ${x+60} 580Z" fill="#e0b43a" stroke="${OL}" stroke-width="7"/><ellipse cx="${x}" cy="582" rx="30" ry="9" fill="#fff6c8"/>`;
+ // toilet door
+ s+=`<rect x="900" y="900" width="170" height="480" fill="#a67c5b" stroke="${OL}" stroke-width="8"/><circle cx="925" cy="1150" r="10" fill="#e0b43a" stroke="${OL}" stroke-width="4"/><rect x="920" y="960" width="130" height="70" rx="8" fill="#f4f0e6" stroke="${OL}" stroke-width="5"/><text x="985" y="1007" font-size="34" fill="${OL}" text-anchor="middle">دستشویی</text>`;
+ // chair backs
+ for(const x of [330,750])s+=`<rect x="${x-90}" y="880" width="180" height="230" rx="18" fill="#c96d4a" stroke="${OL}" stroke-width="8"/>`;
+ return s;},
+  // café table (top at y 1135, x 250..830); food piles go on it with y about 1110
+  cafeTable: () => `<rect x="250" y="1135" width="580" height="34" rx="10" fill="#d8c3a8" stroke="${OL}" stroke-width="8"/><rect x="510" y="1169" width="60" height="200" fill="#8a6a50" stroke="${OL}" stroke-width="7"/><rect x="420" y="1360" width="240" height="24" rx="10" fill="#8a6a50" stroke="${OL}" stroke-width="7"/>`,
 };
 // patient reclined in the dental chair. Root at place(p+'root', 560, 1150).
 // Each frame: tf(p+'t', `rotate(${a})`) with a = -70 lying .. -28 sitting up, and tf(p+'_head', `rotate(${-a} 0 -175)`) keeps the head upright.
