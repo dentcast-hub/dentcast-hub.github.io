@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<!-- Cast sheet: node render.js with PAGE=cast.html, or shot.js 0 -> cast.png -->
+<style>
+@font-face{font-family:V;src:url(../../fonts/Vazirmatn-Black.woff2);font-weight:900}
+@font-face{font-family:V;src:url(../../fonts/Vazirmatn-Medium.woff2);font-weight:500}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#33545c;font-family:V,sans-serif}
+svg text{font-family:V;font-weight:900}
+</style>
+</head>
+<body>
+<svg id="v" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<script src="toon-engine.js"></script>
+<script>
+const CAST=[['DR',DR_ASGHAR,'دکتر اصغر','دندانپزشک'],['PA',MAHMOUD,'آقا محمود','بیمار'],['SE',ASGHARI,'آقای اصغری','منشی']];
+let S=SET.plain();
+S+=`<text x="540" y="200" font-size="84" fill="#f2d27a" stroke="${OL}" stroke-width="10" paint-order="stroke" text-anchor="middle">کاراکترهای ثابت</text>`;
+CAST.forEach(([id,o,name,role],i)=>{const x=190+i*350;
+ S+=`<g transform="translate(${x} 840) scale(.95)">${person(id,o)}</g>
+ <text x="${x}" y="1080" font-size="54" fill="#fff" stroke="${OL}" stroke-width="8" paint-order="stroke" text-anchor="middle">${name}</text>
+ <text x="${x}" y="1140" font-size="40" fill="#cfe3e8" text-anchor="middle" style="font-weight:500">${role}</text>`;});
+// expression strip of the dentist
+S+=`<text x="540" y="1300" font-size="46" fill="#fff" text-anchor="middle">حالت‌های چهره</text>`;
+EXPRESSIONS.forEach((e,i)=>{const c=i%7,r=Math.floor(i/7);const x=95+c*148,y=1600+r*260;
+ S+=`<g transform="translate(${x} ${y}) scale(.55)"><circle cx="0" cy="${HY}" r="${HR}" fill="${SK}" stroke="${OL}" stroke-width="8"/><g id="ex${i}_f"></g></g><text x="${x}" y="${y-60}" font-size="26" fill="#cfe3e8" text-anchor="middle" direction="ltr">${e}</text>`;});
+$('v').innerHTML=S;
+function render(){CAST.forEach(([id])=>{face(id,'neutral');arm(id,'L',-70,-30,1);arm(id,'R',70,-30,-1);});face('DR','proud');face('SE','sus');
+ EXPRESSIONS.forEach((e,i)=>face('ex'+i,e));}
+window.render=render;window.END=1;
+document.fonts.ready.then(render);
+</script>
+</body>
+</html>

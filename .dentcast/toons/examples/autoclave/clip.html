@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:V;src:url(../../../../fonts/Vazirmatn-Medium.woff2);font-weight:500}
+@font-face{font-family:V;src:url(../../../../fonts/Vazirmatn-Bold.woff2);font-weight:700}
+@font-face{font-family:V;src:url(../../../../fonts/Vazirmatn-Black.woff2);font-weight:900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1d1b22;font-family:V,sans-serif}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden}
+svg#v{position:absolute;left:0;top:0}
+svg text{font-family:V;font-weight:900}
+#cap{position:absolute;left:60px;right:140px;top:1180px;text-align:center}
+#cap span.box{display:inline-block;max-width:800px;background:rgba(24,22,28,.93);color:#f2f2f2;border-radius:26px;padding:14px 36px 20px;font-size:58px;font-weight:900;line-height:1.45}
+#cap b{color:#5fc9a4;font-weight:900}
+#chip{position:absolute;left:50%;top:250px;transform:translateX(-50%);background:#23212a;border:5px solid #d9534f;border-radius:22px;
+ color:#f2f2f2;font-size:46px;font-weight:900;padding:10px 34px 14px;white-space:nowrap;box-shadow:0 8px 0 rgba(0,0,0,.25)}
+#chip b{color:#e0524d;font-size:54px;margin-right:14px}
+#fade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="st">
+<svg id="v" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<div id="chip"></div>
+<div id="cap"></div>
+<div id="fade"></div>
+</div>
+<script>
+// =============== TIMELINE (seconds) ===============
+// Each line: start time, caption chunks [text, highlighted word]. Retime to the TTS audio here.
+const LINES=[
+ [0,[["وقتی روکشت نمی‌شینه رو دندون،","روکشت"],["دقیق‌تر فکر کن.","دقیق‌تر",1.9]]],
+ [3.67,[["شاید صبح توربینت رو","توربینت"],["خوب روغن‌کاری نکردی.","روغن‌کاری",4.95]]],
+ [6.34,[["روغن ریخته رو دستکشت،","دستکشت"],["دستکشت لیز شده","لیز",7.97],["و آینه از دستت افتاده.","آینه",9.37]]],
+ [11.11,[["آینه رو نگاه کن.","نگاه"],["ترک برنداشته.","ترک",12.11]]],
+ [13.11,[["ولی صدای افتادنش رو","صدای"],["منشی شنیده، هول کرده","منشی",14.86],["و اسم بیمار رو اشتباه نوشته.","اشتباه",16.41]]],
+ [18.39,[["یعنی این بیمار،","این"],["اون بیماری نیست که روکشش رو ساختی.","نیست",19.48]]],
+ [21.53,[["برای همین روکش نمی‌شینه","نمی‌شینه"],["و بایتش هم بلنده.","بلنده",22.85]]],
+ [24.4,[["ازش بپرس اسمت چیه.","اسمت"],["برای اینکه مطمئن شی خودشه،","خودشه",25.43],["بگو کارت ملی و شناسنامه‌ش رو بیاره.","شناسنامه‌ش",26.71]]],
+ [30.83,[["تو همین فاصله","فاصله"],["کافیه آینه رو بذاری تو اتوکلاو.","اتوکلاو",31.81]]],
+ [33.58,[["و تمام.","تمام"]]],
+];
+const END=36.93;
+const ST=LINES.map(l=>l[0]);
+const CT=(l,c)=>LINES[l][1][c][2]!==undefined?LINES[l][1][c][2]:LINES[l][0];
+const FA=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+
+// =============== helpers ===============
+const OL='#1d1b22', SK='#f4f4f2';
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const P=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), ei=x=>x*x*x, eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const back=x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const lerp=(a,b,p)=>a+(b-a)*p;
+const at=(id,k,v)=>{const e=$(id);if(e)e.setAttribute(k,v)};
+const tf=(id,v)=>at(id,'transform',v);
+const op=(id,v)=>{const e=$(id);if(e)e.style.opacity=v};
+let rs=7;const rnd=()=>{rs=(rs*16807)%2147483647;return rs/2147483647};
+
+function stk(id,pts,col,w){const s=pts.map(p=>p.join(',')).join(' ');
+ return `<polyline id="${id}o" points="${s}" fill="none" stroke="${OL}" stroke-width="${w+14}" stroke-linecap="round" stroke-linejoin="round"/><polyline id="${id}i" points="${s}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;}
+function setStk(id,pts){const s=pts.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ');at(id+'o','points',s);at(id+'i','points',s);}
+
+// =============== characters ===============
+// local frame: hip at (0,0); head centre (0,-265) r=100
+const HY=-265, HR=100, SHY=-150;
+function person(id,o){
+ let s=`<g id="${id}">`;
+ if(o.legs!==false){
+  s+=stk(id+'_lgL',[[-24,-4],[-28,170]],o.pants,24)+stk(id+'_lgR',[[24,-4],[28,170]],o.pants,24);
+  s+=`<path id="${id}_shL" d="M-62 172 Q-62 152 -36 154 L-14 156 Q-8 186 -20 188 L-58 188 Q-66 186 -62 172Z" fill="${o.shoe||'#f4f4f2'}" stroke="${OL}" stroke-width="7"/>`;
+  s+=`<path id="${id}_shR" d="M62 172 Q62 152 36 154 L14 156 Q8 186 20 188 L58 188 Q66 186 62 172Z" fill="${o.shoe||'#f4f4f2'}" stroke="${OL}" stroke-width="7"/>`;
+ }
+ s+=o.behind||'';
+ s+=`<path d="M-48 -168 Q0 -178 48 -168 Q70 -160 76 -126 L58 -116 L62 0 L-62 0 L-58 -116 L-76 -126 Q-70 -160 -48 -168Z" fill="${o.shirt}" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/>`;
+ s+=o.torso||'';
+ s+=`<g id="${id}_head"><g>${o.headBack||''}</g><circle cx="0" cy="${HY}" r="${HR}" fill="${SK}" stroke="${OL}" stroke-width="8"/><g id="${id}_f"></g><g>${o.headX||''}</g></g>`;
+ for(const sd of ['L','R']){const x=sd=='L'?-56:56;
+  s+=`<g id="${id}_arm${sd}">`+stk(id+'_a'+sd,[[x,SHY],[x,-60],[x,-20]],o.arm||SK,12)+
+   `<circle id="${id}_hd${sd}" cx="${x}" cy="-20" r="20" fill="${o.hand||SK}" stroke="${OL}" stroke-width="7"/></g>`;}
+ s+=`<g id="${id}_held"></g>`;
+ return s+'</g>';
+}
+// arm: shoulder -> hand target with elbow bend (local coords)
+function arm(id,sd,hx,hy,bend=1,L=135){const sx=sd=='L'?-56:56, sy=SHY;
+ const dx=hx-sx, dy=hy-sy, d=Math.hypot(dx,dy)||1;let ex,ey;
+ if(d>=L){ex=sx+dx/2;ey=sy+dy/2}else{const h=Math.sqrt((L/2)**2-(d/2)**2);ex=sx+dx/2-dy/d*h*bend;ey=sy+dy/2+dx/d*h*bend;}
+ setStk(id+'_a'+sd,[[sx,sy],[ex,ey],[hx,hy]]);at(id+'_hd'+sd,'cx',hx);at(id+'_hd'+sd,'cy',hy);}
+function legs(id,len=170,swing=0,lift=0){
+ const fL=[-28+swing*60,-4+len-Math.max(0,Math.sin(lift))*25], fR=[28-swing*60,-4+len-Math.max(0,-Math.sin(lift))*25];
+ setStk(id+'_lgL',[[-24,-4],fL]);setStk(id+'_lgR',[[24,-4],fR]);
+ tf(id+'_shL',`translate(${fL[0]+28} ${fL[1]-170})`);tf(id+'_shR',`translate(${fR[0]-28} ${fR[1]-170})`);}
+// faces
+function face(id,e,lx=0,ly=0,extra=''){
+ const Y=HY, ey=Y-12;
+ const eye=(x,r=21)=>`<circle cx="${x}" cy="${ey}" r="${r}" fill="#fff" stroke="${OL}" stroke-width="6"/><circle cx="${x+lx*9}" cy="${ey+ly*9}" r="${r*.43}" fill="${OL}"/>`;
+ const hap=x=>`<path d="M${x-18} ${ey+4} Q${x} ${ey-18} ${x+18} ${ey+4}" fill="none" stroke="${OL}" stroke-width="8" stroke-linecap="round"/>`;
+ const shut=x=>`<path d="M${x-18} ${ey} Q${x} ${ey+10} ${x+18} ${ey}" fill="none" stroke="${OL}" stroke-width="8" stroke-linecap="round"/>`;
+ const half=x=>`<circle cx="${x}" cy="${ey}" r="20" fill="#fff" stroke="${OL}" stroke-width="6"/><circle cx="${x+lx*8}" cy="${ey+5}" r="8" fill="${OL}"/><path d="M${x-22} ${ey-2} L${x+22} ${ey-2}" stroke="${OL}" stroke-width="8" stroke-linecap="round"/><path d="M${x-21} ${ey-4} A21 21 0 0 1 ${x+21} ${ey-4}Z" fill="${SK}"/>`;
+ const xe=x=>`<path d="M${x-14} ${ey-14} L${x+10} ${ey} L${x-14} ${ey+14}" fill="none" stroke="${OL}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="${x<0?'':`rotate(180 ${x} ${ey})`}"/>`;
+ const br=(x,a,dy=0)=>`<line x1="${x-17}" y1="${ey-40+dy}" x2="${x+17}" y2="${ey-40+dy}" stroke="${OL}" stroke-width="10" stroke-linecap="round" transform="rotate(${x<0?a:-a} ${x} ${ey-40+dy})"/>`;
+ const M={
+  flat:`<path d="M-20 ${Y+48} L20 ${Y+48}" stroke="${OL}" stroke-width="9" stroke-linecap="round"/>`,
+  smile:`<path d="M-32 ${Y+36} Q0 ${Y+40} 32 ${Y+36} Q26 ${Y+78} 0 ${Y+80} Q-26 ${Y+78} -32 ${Y+36}Z" fill="${OL}"/><path d="M-14 ${Y+66} Q0 ${Y+58} 14 ${Y+66} Q8 ${Y+78} 0 ${Y+79} Q-8 ${Y+78} -14 ${Y+66}Z" fill="#d9534f"/>`,
+  frown:`<path d="M-26 ${Y+62} Q0 ${Y+34} 26 ${Y+62}" fill="none" stroke="${OL}" stroke-width="9" stroke-linecap="round"/>`,
+  o:`<ellipse cx="0" cy="${Y+56}" rx="15" ry="20" fill="${OL}"/>`,
+  yawn:`<ellipse cx="0" cy="${Y+56}" rx="22" ry="34" fill="${OL}"/><ellipse cx="0" cy="${Y+74}" rx="12" ry="10" fill="#d9534f"/>`,
+  wavy:`<path d="M-30 ${Y+54} Q-15 ${Y+42} 0 ${Y+54} Q15 ${Y+66} 30 ${Y+54}" fill="none" stroke="${OL}" stroke-width="9" stroke-linecap="round"/>`,
+  smirk:`<path d="M-24 ${Y+52} Q4 ${Y+60} 26 ${Y+44}" fill="none" stroke="${OL}" stroke-width="9" stroke-linecap="round"/>`,
+  teeth:`<path d="M-30 ${Y+44} L30 ${Y+44} L26 ${Y+68} L-26 ${Y+68}Z" fill="#fff" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/><line x1="-28" y1="${Y+56}" x2="28" y2="${Y+56}" stroke="${OL}" stroke-width="4"/>`,
+  closed:`<path d="M-22 ${Y+52} L22 ${Y+52}" stroke="${OL}" stroke-width="12" stroke-linecap="round"/>`,
+ };
+ let s='';
+ switch(e){
+  case'neutral':s=eye(-36)+eye(36)+M.flat;break;
+  case'think':s=half(-36)+half(36)+br(-36,14,6)+br(36,14,6)+M.flat.replace('-20','-6');break;
+  case'shock':s=eye(-38,27)+eye(38,27)+br(-38,-12,-14)+br(38,-12,-14)+M.o;break;
+  case'yawn':s=shut(-36)+shut(36)+M.yawn;break;
+  case'sleepy':s=half(-36)+half(36)+M.flat;break;
+  case'happy':s=hap(-36)+hap(36)+M.smile;break;
+  case'relief':s=shut(-36)+shut(36)+br(-36,-16,-4)+br(36,-16,-4)+M.smile;break;
+  case'worried':s=eye(-36)+eye(36)+br(-36,-20,-6)+br(36,-20,-6)+M.wavy;break;
+  case'panic':s=eye(-38,26)+eye(38,26)+br(-38,-22,-14)+br(38,-22,-14)+M.teeth;break;
+  case'sus':s=half(-36)+eye(36,19)+br(-36,16,4)+br(36,-14,-10)+M.smirk;break;
+  case'pain':s=xe(-36)+xe(36)+br(-36,-18,-4)+br(36,-18,-4)+M.frown;break;
+  case'confused':s=eye(-36)+eye(36,17)+br(-36,0,-8)+br(36,-24,-14)+M.wavy;break;
+  case'bite':s=eye(-36)+eye(36)+M.closed;break;
+  case'proud':s=hap(-36)+hap(36)+M.smirk;break;
+ }
+ const f=$(id+'_f');if(f)f.innerHTML=s+extra;
+}
+const sweat=(x=70,y=HY-40)=>`<path d="M${x} ${y} Q${x+14} ${y+22} ${x+8} ${y+30} Q${x} ${y+36} ${x-6} ${y+28} Q${x-8} ${y+18} ${x} ${y}Z" fill="#8ed3f0" stroke="${OL}" stroke-width="5"/>`;
+
+const DENT={shirt:'#3e6a8a',pants:'#3e6a8a',hand:'#8fd0ea',shoe:'#f4f4f2',
+ headX:`<path d="M-92 ${HY-30} Q-96 ${HY-104} 0 ${HY-104} Q96 ${HY-104} 92 ${HY-30} Q70 ${HY-70} 0 ${HY-72} Q-70 ${HY-70} -92 ${HY-30}Z" fill="#2b2b33" stroke="${OL}" stroke-width="7"/>
+ <g class="loupe"><rect x="-58" y="${HY-80}" width="116" height="12" rx="6" fill="#55565e" stroke="${OL}" stroke-width="5"/><rect x="-46" y="${HY-92}" width="30" height="34" rx="6" fill="#2b2b33" stroke="${OL}" stroke-width="5"/><rect x="16" y="${HY-92}" width="30" height="34" rx="6" fill="#2b2b33" stroke="${OL}" stroke-width="5"/></g>`,
+ torso:`<path d="M-40 -170 Q0 -150 40 -170 L36 -150 Q0 -132 -36 -150Z" fill="#a8d8ec" stroke="${OL}" stroke-width="6"/><line x1="0" y1="-160" x2="0" y2="-125" stroke="${OL}" stroke-width="5"/>`};
+const PAT={shirt:'#8a5a3c',pants:'#4a5866',
+ headX:`<path d="M-100 ${HY+6} Q-108 ${HY-34} -86 ${HY-56} Q-80 ${HY-26} -96 ${HY+12}Z" fill="#b9b9b9" stroke="${OL}" stroke-width="6"/><path d="M100 ${HY+6} Q108 ${HY-34} 86 ${HY-56} Q80 ${HY-26} 96 ${HY+12}Z" fill="#b9b9b9" stroke="${OL}" stroke-width="6"/>
+ <path d="M-46 ${HY+34} Q-30 ${HY+16} 0 ${HY+26} Q30 ${HY+16} 46 ${HY+34} Q40 ${HY+44} 0 ${HY+38} Q-40 ${HY+44} -46 ${HY+34}Z" fill="#9a9a9a" stroke="${OL}" stroke-width="6"/><path d="M-40 ${HY-82} Q-20 ${HY-92} 0 ${HY-90}" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/>`,
+ torso:`<path d="M-6 -168 L-26 -120 L0 -96 L26 -120 L6 -168Z" fill="#e8dcc6" stroke="${OL}" stroke-width="6"/><line x1="-40" y1="-166" x2="50" y2="-10" stroke="#5a3a26" stroke-width="10"/>`};
+const SEC={shirt:'#6f7d8c',pants:'#3a3a44',
+ headX:`<path d="M-96 ${HY-14} Q-104 ${HY-106} 0 ${HY-104} Q104 ${HY-106} 96 ${HY-14} Q84 ${HY-62} 40 ${HY-64} Q0 ${HY-56} -40 ${HY-64} Q-84 ${HY-62} -96 ${HY-14}Z" fill="#1f1d24" stroke="${OL}" stroke-width="7"/>
+ <path d="M-62 ${HY+40} Q-48 ${HY+8} 0 ${HY+22} Q48 ${HY+8} 62 ${HY+40} Q66 ${HY+56} 52 ${HY+52} Q30 ${HY+38} 0 ${HY+40} Q-30 ${HY+38} -52 ${HY+52} Q-66 ${HY+56} -62 ${HY+40}Z" fill="#1f1d24" stroke="${OL}" stroke-width="6"/>`,
+ torso:`<path d="M-30 -172 L0 -140 L30 -172" fill="none" stroke="${OL}" stroke-width="7"/>`};
+const HOOD={shirt:'#d9823b',pants:'#3a4f6a',
+ headBack:`<path d="M-118 ${HY+40} Q-130 ${HY-120} 0 ${HY-124} Q130 ${HY-120} 118 ${HY+40} Q60 ${HY+100} 0 ${HY+96} Q-60 ${HY+100} -118 ${HY+40}Z" fill="#d9823b" stroke="${OL}" stroke-width="8"/>`};
+
+// =============== props ===============
+const mirror=(id,s=1)=>`<g id="${id}"><g transform="scale(${s})"><line x1="0" y1="0" x2="0" y2="70" stroke="${OL}" stroke-width="16" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="70" stroke="#b8c2c8" stroke-width="7" stroke-linecap="round"/><circle cx="0" cy="-18" r="22" fill="#dfeaf0" stroke="${OL}" stroke-width="7"/><path d="M-10 -26 L-2 -32" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g></g>`;
+const turbine=`<g><path d="M-80 -10 L40 -10 Q52 -10 52 2 L52 6 Q52 18 40 18 L-80 18Z" fill="#c9d0d6" stroke="${OL}" stroke-width="7"/><rect x="36" y="-26" width="30" height="40" rx="10" fill="#aab3bb" stroke="${OL}" stroke-width="7"/><line x1="51" y1="14" x2="51" y2="40" stroke="${OL}" stroke-width="6"/><rect x="-96" y="-14" width="20" height="36" rx="5" fill="#8a949c" stroke="${OL}" stroke-width="6"/></g>`;
+const bubble=(id,text,x,y,fs=54,tail='left')=>`<g id="${id}" opacity="0"><rect id="${id}_r" x="${x}" y="${y}" width="300" height="${fs*1.9}" rx="30" fill="#fff" stroke="${OL}" stroke-width="7"/><path id="${id}_t" d="" fill="#fff" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/><rect id="${id}_c" x="0" y="0" width="0" height="0" fill="#fff"/><text id="${id}_x" x="${x}" y="${y+fs*1.32}" font-size="${fs}" fill="${OL}" text-anchor="middle" direction="rtl" data-tail="${tail}">${text}</text></g>`;
+function fitBubble(id){const x=$(id+'_x');if(!x||x.dataset.f)return;const w=x.getComputedTextLength();if(!w)return;
+ const r=$(id+'_r');const rx=+r.getAttribute('x'),ry=+r.getAttribute('y'),h=+r.getAttribute('height');const W=w+70;
+ r.setAttribute('width',W);x.setAttribute('x',rx+W/2);
+ const tl=+x.dataset.tail;const by=ry+h;const tx=cl(tl,rx+50,rx+W-50);const dx=cl((tl-tx)*.5,-40,40);
+ $(id+'_t').setAttribute('d',`M${tx-16} ${by-4} L${tx+dx} ${by+42} L${tx+18} ${by-4}`);
+ const c=$(id+'_c');c.setAttribute('x',tx-12);c.setAttribute('y',by-12);c.setAttribute('width',26);c.setAttribute('height',10);
+ x.dataset.f=1;}
+
+// =============== build scenes ===============
+const tiles=(x0,y0,w,h,step,col)=>{let s='';for(let x=x0;x<=x0+w;x+=step)s+=`<line x1="${x}" y1="${y0}" x2="${x}" y2="${y0+h}" stroke="${col}" stroke-width="4"/>`;for(let y=y0;y<=y0+h;y+=step)s+=`<line x1="${x0}" y1="${y}" x2="${x0+w}" y2="${y}" stroke="${col}" stroke-width="4"/>`;return s};
+const floorY=1380;
+const FLOOR=(x0,w,c1,c2)=>`<rect x="${x0}" y="${floorY}" width="${w}" height="700" fill="${c1}"/><rect x="${x0}" y="${floorY}" width="${w}" height="14" fill="${OL}" opacity=".7"/>`+[1,2,3,4].map(i=>`<line x1="${x0}" y1="${floorY+i*95}" x2="${x0+w}" y2="${floorY+i*95}" stroke="${c2}" stroke-width="5"/>`).join('');
+
+let S='';
+S+=`<defs><radialGradient id="vig" cx="50%" cy="45%" r="70%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".55"/></radialGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6c8" stop-opacity=".75"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></linearGradient></defs>`;
+
+// ---------- OPERATORY (scenes 1,7,8,9,10) ----------
+S+=`<g id="sOP"><g id="opcam">
+ <rect x="-600" y="0" width="2800" height="${floorY}" fill="#33545c"/>${tiles(-600,0,2800,floorY,90,'#2d4b52')}
+ ${FLOOR(-600,2800,'#3f3532','#352c29')}
+ <g><rect x="-140" y="430" width="300" height="170" rx="10" fill="#e9eef0" stroke="${OL}" stroke-width="8"/><rect x="-120" y="455" width="120" height="120" rx="6" fill="#cfd8dc" stroke="${OL}" stroke-width="5"/><rect x="20" y="455" width="120" height="120" rx="6" fill="#cfd8dc" stroke="${OL}" stroke-width="5"/></g>
+ <g><line x1="560" y1="0" x2="560" y2="200" stroke="${OL}" stroke-width="30"/><line x1="560" y1="0" x2="560" y2="200" stroke="#c9d0d6" stroke-width="16"/><line x1="560" y1="200" x2="330" y2="330" stroke="${OL}" stroke-width="30" stroke-linecap="round"/><line x1="560" y1="200" x2="330" y2="330" stroke="#c9d0d6" stroke-width="16" stroke-linecap="round"/>
+ <path d="M250 330 Q330 270 410 330 L400 352 L260 352Z" fill="#e9eef0" stroke="${OL}" stroke-width="8"/><ellipse cx="330" cy="352" rx="70" ry="12" fill="#fff6c8" stroke="${OL}" stroke-width="6"/></g>
+ <!-- sterilisation corner -->
+ <g><rect x="1150" y="1120" width="760" height="260" fill="#d6dde1" stroke="${OL}" stroke-width="8"/><rect x="1130" y="1100" width="800" height="34" rx="8" fill="#eef2f4" stroke="${OL}" stroke-width="8"/>
+  <rect x="1190" y="1160" width="160" height="190" rx="8" fill="#c3ccd1" stroke="${OL}" stroke-width="6"/><rect x="1380" y="1160" width="160" height="190" rx="8" fill="#c3ccd1" stroke="${OL}" stroke-width="6"/><line x1="1250" y1="1255" x2="1290" y2="1255" stroke="${OL}" stroke-width="8" stroke-linecap="round"/><line x1="1440" y1="1255" x2="1480" y2="1255" stroke="${OL}" stroke-width="8" stroke-linecap="round"/>
+  <g id="AC"><rect x="1240" y="880" width="320" height="222" rx="22" fill="#e6eaed" stroke="${OL}" stroke-width="9"/><circle cx="1360" cy="990" r="78" fill="#2b2f36" stroke="${OL}" stroke-width="8"/>
+   <g id="acMir">${mirror('acM',1)}</g>
+   <g id="acDoor"><circle cx="1360" cy="990" r="78" fill="#aeb8bf" stroke="${OL}" stroke-width="8"/><circle cx="1360" cy="990" r="50" fill="#8f9aa2" stroke="${OL}" stroke-width="6"/><rect x="1342" y="978" width="36" height="24" rx="6" fill="#dfe6ea" stroke="${OL}" stroke-width="5"/></g>
+   <circle id="acLed" cx="1505" cy="925" r="15" fill="#6b747b" stroke="${OL}" stroke-width="6"/><rect x="1480" y="1010" width="50" height="40" rx="8" fill="#d9534f" stroke="${OL}" stroke-width="6" id="acBtn"/>
+   <g id="steam" fill="none" stroke="#e9f1f4" stroke-width="12" stroke-linecap="round"><path id="st1" d="M1300 860 Q1285 830 1300 800"/><path id="st2" d="M1360 860 Q1375 820 1360 790"/><path id="st3" d="M1420 860 Q1405 830 1420 800"/></g></g>
+ </g>
+ <!-- chair base -->
+ <g><rect x="470" y="1240" width="90" height="140" fill="#6c7a85" stroke="${OL}" stroke-width="8"/><rect x="380" y="1350" width="280" height="40" rx="14" fill="#55616b" stroke="${OL}" stroke-width="8"/></g>
+ <!-- dentist -->
+ <g id="Droot">${person('D',DENT)}</g>
+ <!-- patient in chair -->
+ <g id="PLroot">
+  <path d="M-40 -40 L300 -50 Q330 -50 330 -20 L330 20 L-50 26Z" fill="#7fb3c9" stroke="${OL}" stroke-width="8"/>
+  <path d="M290 -30 L360 150 L420 150" fill="none" stroke="${OL}" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/><path d="M290 -30 L360 150 L420 150" fill="none" stroke="#7fb3c9" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  ${stk('PLleg1',[[0,-20],[250,-40],[300,120]],'#4a5866',30)}
+  <path d="M286 126 Q290 102 320 108 L352 112 Q360 140 344 144 L296 144 Q284 140 286 126Z" fill="#2e2b2b" stroke="${OL}" stroke-width="7"/>
+  <g id="PLt"><path d="M-46 30 L-60 -330 Q-60 -360 -30 -360 L40 -360 Q70 -360 70 -330 L60 30Z" fill="#7fb3c9" stroke="${OL}" stroke-width="8"/>
+   ${person('PL',{...PAT,legs:false})}
+  </g>
+  <g id="bag"><path d="M10 -70 L130 -70 L140 10 L0 10Z" fill="#6b4a2f" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/><path d="M0 -40 L140 -40" stroke="${OL}" stroke-width="6"/><rect x="58" y="-46" width="24" height="18" rx="4" fill="#e0b43a" stroke="${OL}" stroke-width="5"/></g>
+ </g>
+ <g id="dHeld">${mirror('dMir',1)}</g>
+ <g id="paper"><rect x="-70" y="-10" width="120" height="22" rx="4" fill="#3b7dd8" stroke="${OL}" stroke-width="5"/></g>
+ <g id="items"></g>
+ ${bubble('bq1','اسمت چیه؟',500,625,60,600)}
+ ${bubble('bq2','محمود.',150,720,60,360)}
+ ${bubble('bq3','کارت ملی و شناسنامه، لطفاً.',60,625,50,600)}
+</g>
+ <!-- inset (screen space) -->
+ <g id="inset" opacity="0"><g transform="translate(250 600) scale(.8) translate(-760 -640)"><circle cx="760" cy="640" r="210" fill="#e9eef0" stroke="${OL}" stroke-width="10"/>
+  <clipPath id="icl"><circle cx="760" cy="640" r="204"/></clipPath>
+  <g clip-path="url(#icl)"><rect x="540" y="700" width="440" height="200" fill="#d98c96"/>
+   <path d="M660 860 Q650 700 690 690 L830 690 Q870 700 860 860" fill="#fff" stroke="${OL}" stroke-width="9"/>
+   <g id="crownI"><path d="M650 690 Q640 560 700 550 Q760 575 820 550 Q880 560 870 690Z" fill="#f2d27a" stroke="${OL}" stroke-width="9"/><circle id="dotI" cx="790" cy="575" r="0" fill="#3b7dd8"/></g>
+   <g id="gapI" stroke="#d9534f" stroke-width="8" stroke-linecap="round"><line x1="900" y1="690" x2="900" y2="620"/><path d="M886 640 L900 616 L914 640" fill="none"/></g>
+  </g>
+  <text id="exI" x="760" y="420" font-size="110" fill="#e0524d" text-anchor="middle" stroke="${OL}" stroke-width="5">!</text>
+ </g></g>
+ <g id="qmark" opacity="0"><text x="0" y="0" font-size="120" fill="#5fb0d9" stroke="${OL}" stroke-width="6" text-anchor="middle">؟</text></g>
+</g>`;
+
+// ---------- FLASHBACK MORNING (scene 2) ----------
+S+=`<g id="sFB" opacity="0"><g id="fbcam">
+ <rect x="0" y="0" width="1080" height="${floorY}" fill="#6a5747"/>${tiles(0,0,1080,floorY,90,'#62503f')}${FLOOR(0,1080,'#4a3b31','#3f3229')}
+ <g><rect x="620" y="420" width="330" height="300" fill="#f3b46a" stroke="#e8e0d4" stroke-width="18"/><circle id="sun" cx="785" cy="680" r="70" fill="#ffe08a"/><rect x="620" y="560" width="330" height="10" fill="#e8e0d4"/><rect x="780" y="420" width="10" height="300" fill="#e8e0d4"/><rect x="600" y="712" width="370" height="22" rx="6" fill="#e8e0d4" stroke="${OL}" stroke-width="6"/></g>
+ <g><circle cx="230" cy="560" r="80" fill="#f4f0e6" stroke="${OL}" stroke-width="9"/><line x1="230" y1="560" x2="230" y2="505" stroke="${OL}" stroke-width="9" stroke-linecap="round"/><line x1="230" y1="560" x2="230" y2="618" stroke="${OL}" stroke-width="6" stroke-linecap="round"/></g>
+ <g id="D2root">${person('D2',DENT)}</g>
+ <rect x="80" y="1150" width="920" height="240" fill="#bfa58a" stroke="${OL}" stroke-width="8"/><rect x="60" y="1130" width="960" height="34" rx="8" fill="#d8c3a8" stroke="${OL}" stroke-width="8"/>
+ <g id="can"><rect x="-26" y="-40" width="52" height="96" rx="10" fill="#d9534f" stroke="${OL}" stroke-width="7"/><rect x="-14" y="-62" width="28" height="22" rx="4" fill="#c9d0d6" stroke="${OL}" stroke-width="6"/><rect x="-18" y="-10" width="36" height="34" rx="4" fill="#f2d27a" stroke="${OL}" stroke-width="5"/></g>
+ <g id="turb2">${turbine}</g>
+ <g id="puff" fill="#f4e7b5" stroke="${OL}" stroke-width="4"><circle id="pf1" r="8"/><circle id="pf2" r="6"/><circle id="pf3" r="5"/></g>
+ <g id="drops"><path id="dr1" d="M0 -16 Q12 2 0 12 Q-12 2 0 -16Z" fill="#e0a526" stroke="${OL}" stroke-width="4"/><path id="dr2" d="M0 -16 Q12 2 0 12 Q-12 2 0 -16Z" fill="#e0a526" stroke="${OL}" stroke-width="4"/><path id="dr3" d="M0 -16 Q12 2 0 12 Q-12 2 0 -16Z" fill="#e0a526" stroke="${OL}" stroke-width="4"/></g>
+ <g id="glob" opacity="0"><ellipse cx="0" cy="0" rx="22" ry="14" fill="#e0a526" stroke="${OL}" stroke-width="5"/><path d="M-8 -5 L2 -8" stroke="#fff6c8" stroke-width="5" stroke-linecap="round"/></g>
+</g><rect x="0" y="0" width="1080" height="1920" fill="#c98a3a" opacity=".16"/><rect x="0" y="0" width="1080" height="1920" fill="url(#vig)"/></g>`;
+
+// ---------- CLOSE-UP HAND + FALL (scene 3) ----------
+S+=`<g id="sHand" opacity="0"><g id="hcam">
+ <rect x="0" y="0" width="1080" height="1920" fill="#2a3a40"/>${tiles(0,0,1080,1300,120,'#25343a')}
+ <rect x="0" y="1300" width="1080" height="620" fill="#d9dee0"/>${(()=>{let s='';for(let i=0;i<10;i++)s+=`<line x1="${i*120}" y1="1300" x2="${i*120-200}" y2="1920" stroke="#b8c0c4" stroke-width="6"/>`;return s+`<line x1="0" y1="1460" x2="1080" y2="1460" stroke="#b8c0c4" stroke-width="6"/><line x1="0" y1="1660" x2="1080" y2="1660" stroke="#b8c0c4" stroke-width="6"/><rect x="0" y="1294" width="1080" height="14" fill="${OL}" opacity=".6"/>`})()}
+ <g id="bigHand"><g transform="translate(-500 -464) scale(1.6)">
+  <line x1="1200" y1="1100" x2="700" y2="760" stroke="${OL}" stroke-width="150" stroke-linecap="round"/><line x1="1200" y1="1100" x2="700" y2="760" stroke="#3e6a8a" stroke-width="124" stroke-linecap="round"/>
+  <path d="M760 690 Q860 700 860 800 Q840 880 740 880 L620 860 Q560 840 560 790 Q560 720 640 700Z" fill="#8fd0ea" stroke="${OL}" stroke-width="12"/>
+  <g id="bigMir"><g transform="translate(560 760) rotate(-70)">${mirror('bm',3.2)}</g></g>
+  <path d="M580 700 Q520 700 520 735 Q520 768 585 768Z M590 760 Q510 765 512 800 Q515 832 600 826Z M610 820 Q540 832 548 862 Q556 890 630 878Z" fill="#8fd0ea" stroke="${OL}" stroke-width="12" stroke-linejoin="round"/>
+  <g fill="#e0a526" stroke="${OL}" stroke-width="5"><ellipse cx="700" cy="740" rx="26" ry="14"/><ellipse cx="560" cy="790" rx="18" ry="10"/><ellipse cx="780" cy="830" rx="20" ry="11"/></g>
+  <g id="shine" fill="#fff"><path d="M690 732 L704 728" stroke="#fff6c8" stroke-width="6" stroke-linecap="round"/></g>
+ </g></g>
+ <g id="falling" opacity="0">${mirror('fm',5.1)}</g>
+ <g id="tagh" opacity="0"><path d="M0 -120 L28 -40 L110 -60 L50 0 L120 60 L30 40 L0 120 L-30 40 L-120 60 L-50 0 L-110 -60 L-28 -40Z" fill="#f2d27a" stroke="${OL}" stroke-width="9"/><text x="0" y="26" font-size="84" fill="${OL}" text-anchor="middle">تق!</text></g>
+ <g id="slipL" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity="0"><line x1="460" y1="700" x2="420" y2="690"/><line x1="470" y1="740" x2="420" y2="740"/><line x1="460" y1="780" x2="420" y2="790"/></g>
+ <text id="slow" x="540" y="560" font-size="56" fill="#f2f2f2" text-anchor="middle" opacity="0">اسلوموشن ×۰٫۲۵</text>
+</g>
+ <g id="shockCut" opacity="0"><rect width="1080" height="1920" fill="#33545c"/>${tiles(0,0,1080,1920,90,'#2d4b52')}
+  <g id="shockRays" stroke="#f2d27a" stroke-width="14" stroke-linecap="round" opacity=".9"></g>
+  <g transform="translate(540 1320) scale(2.3)">${person('D3',{...DENT,legs:false})}</g></g>
+</g>`;
+
+// ---------- INSPECT MIRROR (scene 4) ----------
+S+=`<g id="sIns" opacity="0"><g id="icam">
+ <rect x="0" y="0" width="1080" height="${floorY}" fill="#33545c"/>${tiles(0,0,1080,floorY,90,'#2d4b52')}${FLOOR(0,1080,'#3f3532','#352c29')}
+ <path id="beamP" d="M560 330 L860 330 L1000 1380 L380 1380Z" fill="url(#beam)" opacity=".55"/>
+ <g transform="translate(380 0)"><line x1="330" y1="0" x2="330" y2="270" stroke="${OL}" stroke-width="30"/><line x1="330" y1="0" x2="330" y2="270" stroke="#c9d0d6" stroke-width="16"/>
+ <path d="M200 330 Q330 230 460 330 L450 352 L210 352Z" fill="#e9eef0" stroke="${OL}" stroke-width="8"/><ellipse cx="330" cy="352" rx="120" ry="16" fill="#fff6c8" stroke="${OL}" stroke-width="6"/></g>
+ <g id="D4root">${person('D4',DENT)}</g>
+ <g id="insMir">${mirror('im',1.5)}</g>
+ <g id="spark" opacity="0" fill="#fff6c8" stroke="${OL}" stroke-width="5"><path d="M0 -50 L12 -12 L50 0 L12 12 L0 50 L-12 12 L-50 0 L-12 -12Z"/></g>
+ <g id="okTag" opacity="0"><rect x="-150" y="-50" width="300" height="100" rx="24" fill="#5fc9a4" stroke="${OL}" stroke-width="8"/><text x="0" y="22" font-size="54" fill="${OL}" text-anchor="middle">بدون ترک ✓</text></g>
+</g></g>`;
+
+// ---------- RECEPTION (scene 5) ----------
+S+=`<g id="sRec" opacity="0"><g id="rcam">
+ <rect x="0" y="0" width="1080" height="${floorY}" fill="#3a3350"/>${(()=>{let s='';for(let x=0;x<1080;x+=70)s+=`<rect x="${x}" y="0" width="30" height="${floorY}" fill="#363049"/>`;return s})()}${FLOOR(0,1080,'#2e2a33','#28242d')}
+ <g><rect x="90" y="430" width="250" height="180" rx="10" fill="#f4f0e6" stroke="${OL}" stroke-width="8"/><path d="M120 580 Q170 480 215 540 Q250 470 310 580Z" fill="#5fc9a4" stroke="${OL}" stroke-width="6"/><circle cx="160" cy="490" r="20" fill="#f2d27a" stroke="${OL}" stroke-width="5"/></g>
+ <g id="SEroot">${person('SE',SEC)}</g>
+ <g transform="translate(40 110)"><rect x="620" y="770" width="330" height="230" rx="16" fill="#2b2b33" stroke="${OL}" stroke-width="9"/><rect x="640" y="790" width="290" height="190" rx="8" fill="#e9eef0"/><rect x="760" y="1000" width="50" height="60" fill="#55565e" stroke="${OL}" stroke-width="7"/>
+  <text x="785" y="850" font-size="38" fill="#55565e" text-anchor="middle">نام بیمار:</text>
+  <text id="nm1" x="785" y="925" font-size="58" fill="${OL}" text-anchor="middle">محمود</text>
+  <text id="nm2" x="785" y="925" font-size="58" fill="#d9534f" text-anchor="middle" opacity="0">مخمود</text>
+  <path id="sq" d="M705 945 q10 -10 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#d9534f" stroke-width="5" opacity="0"/></g>
+ <rect x="40" y="1170" width="1000" height="220" fill="#8a5a3c" stroke="${OL}" stroke-width="9"/><rect x="20" y="1150" width="1040" height="36" rx="8" fill="#a06b48" stroke="${OL}" stroke-width="8"/>
+ <rect id="kb" x="380" y="1122" width="240" height="34" rx="8" fill="#55565e" stroke="${OL}" stroke-width="7"/>
+ <g id="sound" opacity="0"><g fill="none" stroke="#f2d27a" stroke-width="10" stroke-linecap="round"><path d="M60 560 Q40 600 60 640"/><path d="M30 530 Q0 600 30 670"/></g><text x="150" y="420" font-size="80" fill="#f2d27a" stroke="${OL}" stroke-width="5" text-anchor="middle">تق!</text></g>
+ <g id="typeL" transform="translate(0 110)" stroke="#f2f2f2" stroke-width="7" stroke-linecap="round" opacity="0"><line x1="380" y1="960" x2="360" y2="940"/><line x1="620" y1="960" x2="640" y2="940"/><line x1="500" y1="950" x2="500" y2="925"/></g>
+</g></g>`;
+
+// ---------- WAITING ROOM (scene 6) ----------
+S+=`<g id="sWait" opacity="0"><g id="wcam">
+ <rect x="0" y="0" width="1080" height="${floorY}" fill="#3e5246"/>${(()=>{let s='';for(let x=40;x<1080;x+=110)for(let y=60;y<floorY;y+=110)s+=`<circle cx="${x}" cy="${y}" r="10" fill="#384a3f"/>`;return s})()}${FLOOR(0,1080,'#4a3a36','#3f312d')}
+ <g><rect x="400" y="430" width="280" height="200" rx="10" fill="#f4f0e6" stroke="${OL}" stroke-width="8"/><path d="M500 470 Q540 440 580 470 L580 530 Q540 590 500 530Z" fill="#fff" stroke="${OL}" stroke-width="6"/><text x="540" y="605" font-size="34" fill="${OL}" text-anchor="middle">مسواک بزنید</text></g>
+ <g id="chairs">${[290,790].map(x=>`<rect x="${x-110}" y="1110" width="220" height="40" rx="12" fill="#c96d4a" stroke="${OL}" stroke-width="8"/><rect x="${x-110}" y="960" width="220" height="150" rx="16" fill="#c96d4a" stroke="${OL}" stroke-width="8"/><line x1="${x-90}" y1="1150" x2="${x-90}" y2="1380" stroke="${OL}" stroke-width="14"/><line x1="${x+90}" y1="1150" x2="${x+90}" y2="1380" stroke="${OL}" stroke-width="14"/>`).join('')}</g>
+ <g id="PAroot">${person('PA',PAT)}</g>
+ <g id="HBroot">${person('HB',HOOD)}</g>
+ <g id="card"><rect x="-50" y="-34" width="100" height="68" rx="8" fill="#fff" stroke="${OL}" stroke-width="6"/><rect x="-34" y="-18" width="68" height="8" fill="${OL}"/><rect x="-34" y="0" width="50" height="7" fill="#9fb0bc"/></g>
+ <g id="hbQ" opacity="0"><text x="0" y="0" font-size="130" fill="#5fb0d9" stroke="${OL}" stroke-width="6" text-anchor="middle">؟</text></g>
+ ${bubble('bw','آقای مخمود؟',30,560,62,60)}
+</g></g>`;
+
+// ---------- END TITLE ----------
+S+=`<g id="endT" opacity="0"><text x="540" y="560" font-size="230" fill="#f2d27a" stroke="${OL}" stroke-width="14" paint-order="stroke" text-anchor="middle">و تمام.</text>
+ <path d="M200 610 Q540 650 880 610" fill="none" stroke="#f2d27a" stroke-width="10" stroke-linecap="round"/><circle cx="540" cy="636" r="12" fill="#f2d27a"/>
+ <g id="endSp" fill="#fff6c8" stroke="${OL}" stroke-width="5"><path transform="translate(900 380)" d="M0 -40 L10 -10 L40 0 L10 10 L0 40 L-10 10 L-40 0 L-10 -10Z"/></g></g>`;
+
+$('v').innerHTML=S;
+// rays for shock cut
+(()=>{let s='';for(let i=0;i<14;i++){const a=i/14*Math.PI*2;s+=`<line x1="${540+Math.cos(a)*330}" y1="${720+Math.sin(a)*330}" x2="${540+Math.cos(a)*520}" y2="${720+Math.sin(a)*520}"/>`;}$('shockRays').innerHTML=s;})();
+// flying items from the bag
+const ITEMS=[
+ `<g><circle cx="0" cy="0" r="16" fill="none" stroke="${OL}" stroke-width="12"/><circle cx="0" cy="0" r="16" fill="none" stroke="#e0b43a" stroke-width="6"/><rect x="12" y="-6" width="40" height="12" fill="#e0b43a" stroke="${OL}" stroke-width="5"/></g>`,
+ `<path d="M-30 -20 Q0 -40 30 -20 Q40 10 20 26 Q-10 36 -30 20 Q-42 0 -30 -20Z" fill="#fff" stroke="${OL}" stroke-width="6"/>`,
+ `<g><rect x="-22" y="-34" width="44" height="68" fill="#fff" stroke="${OL}" stroke-width="5"/><line x1="-12" y1="-16" x2="12" y2="-16" stroke="#9fb0bc" stroke-width="5"/><line x1="-12" y1="0" x2="12" y2="0" stroke="#9fb0bc" stroke-width="5"/><line x1="-12" y1="16" x2="6" y2="16" stroke="#9fb0bc" stroke-width="5"/></g>`,
+ `<circle r="26" fill="#d9534f" stroke="${OL}" stroke-width="6"/>`,
+ `<rect x="-22" y="-40" width="44" height="80" rx="10" fill="#2b2b33" stroke="${OL}" stroke-width="6"/>`,
+ `<path d="M-80 -18 Q0 -34 80 -18 Q90 0 80 18 Q0 34 -80 18 Q-90 0 -80 -18Z" fill="#c9965a" stroke="${OL}" stroke-width="6"/>`,
+ `<rect x="-36" y="-6" width="72" height="12" rx="6" fill="#3b7dd8" stroke="${OL}" stroke-width="5"/>`,
+ `<circle r="16" fill="#e0b43a" stroke="${OL}" stroke-width="5"/>`,
+ `<g><rect x="-30" y="-22" width="60" height="44" rx="8" fill="#6aa86b" stroke="${OL}" stroke-width="5"/><circle r="10" fill="#fff" stroke="${OL}" stroke-width="4"/></g>`,
+];
+const FLY=[];{let html='';for(let i=0;i<22;i++){const k=i%ITEMS.length;FLY.push({t0:ST[7]+2.9+i*.3,vx:-260+rnd()*620,vy:-1050-rnd()*450,w:(rnd()-.5)*900,k});
+ html+=`<g id="it${i}" opacity="0">${ITEMS[k]}</g>`;}$('items').innerHTML=html;}
+
+// =============== RENDER ===============
+let lastFace={};
+function F(id,e,lx=0,ly=0,extra=''){const k=e+lx.toFixed(2)+ly.toFixed(2)+extra;if(lastFace[id]===k)return;lastFace[id]=k;face(id,e,lx,ly,extra);}
+function place(id,x,y,s=1,r=0){tf(id,`translate(${x} ${y}) rotate(${r}) scale(${s})`);}
+function cam(id,fx,fy,z,sx=540,sy=860){tf(id,`translate(${sx} ${sy}) scale(${z}) translate(${-fx} ${-fy})`);}
+
+function render(t){
+ // line + chunk
+ let k=0;for(let i=0;i<ST.length;i++)if(t>=ST[i])k=i;
+ const lEnd=k<ST.length-1?ST[k+1]:END-1.2, ch=LINES[k][1];
+ const tot=ch.reduce((a,c)=>a+c[0].length,0);let acc=ST[k],ci=0;
+ for(let i=0;i<ch.length;i++){const s0=ch[i][2]!==undefined?ch[i][2]:acc;if(t>=s0)ci=i;acc=s0+(lEnd-ST[k])*ch[i][0].length/tot;}
+ const [txt,hl]=ch[ci];
+ $('cap').innerHTML=`<span class="box">${txt.replace(hl,`<b>${hl}</b>`)}</span>`;
+ const cps=$('cap').firstChild;const cs=ch[ci][2]!==undefined?ch[ci][2]:ST[k];cps.style.transform=`scale(${.9+.1*back(P(t,cs,cs+.18))})`;
+ // chip
+ $('chip').innerHTML=k<9?`سرنخ‌های پیدا‌شده:<b>${FA(k)}</b>`:`پرونده:<b style="color:#5fc9a4">بسته شد ✓</b>`;
+ // scene visibility
+ const sc={sOP:[0,6,7,8,9],sFB:[1],sHand:[2],sIns:[3],sRec:[4],sWait:[5]};
+ for(const id in sc)op(id,sc[id].includes(k)?1:0);
+ const lt=t-ST[k];
+ $('fade').style.opacity=lt<.12?(1-lt/.12)*.6:0;
+
+ // ================= OPERATORY =================
+ if(k===0||k>=6){
+  // defaults
+  let pth=-70, dx=560, dy=1100, drot=0, cx=450, cy=1000, z=1.3;
+  op('inset',0);op('qmark',0);op('paper',0);op('dHeld',0);op('endT',0);
+  ['bq1','bq2','bq3'].forEach(b=>op(b,0));
+  F('PL','neutral',0.6,-0.4);
+  // patient body in chair (head counter-rotated to stay upright)
+  let handsPL=[[-40,-60],[40,-40]];
+  if(k===0){
+   const T=ST[0];
+   // dentist pushing crown
+   const push=Math.sin(lt*9)*.5+.5;
+   F('D',lt<1.9?'worried':'think',lt<1.9?-.7:0,lt<1.9?.8:0);
+   arm('D','L',-150+push*6,-50+push*8,1);arm('D','R',70,-30,-1);
+   op('inset',P(t,T+.4,T+.7));
+   const cw=lt<1.9?Math.sin(lt*14)*5:0;tf('crownI',`translate(0 ${-30+Math.abs(cw)}) rotate(${cw} 760 690)`);op('gapI',1);at('dotI','r',0);
+   op('exI',Math.floor(t*4)%2?1:.3);
+   const zp=eio(P(t,T+1.9,T+2.5));z=lerp(1.3,2.1,zp);cx=lerp(450,dx,zp);cy=lerp(1000,dy+HY-20,zp);
+   if(lt>1.9)op('inset',1-zp);
+   op('qmark',P(t,T+2.5,T+2.8));tf('qmark',`translate(${dx+130} ${dy+HY-130-10*Math.sin(t*4)}) scale(.8)`);
+  }
+  if(k===6){ // bite check
+   F('D','neutral',-.6,.6);
+   const bp=P(t,ST[6]+.2,ST[6]+.8);
+   op('paper',1);place('paper',lerp(200,420,eo(bp)),1052);
+   arm('D','L',-150,-55,1);arm('D','R',70,-30,-1);
+   if(lt>1.0)F('PL',lt>1.4?'pain':'bite',0,0);else F('PL','neutral',.6,-.4);
+   if(lt>1.5){const up=eo(P(t,ST[6]+1.5,ST[6]+1.9));handsPL=[[-40,-60],[lerp(40,-40,up),lerp(-40,-330,up)]];}
+   op('inset',P(t,ST[6]+1.2,ST[6]+1.5));tf('crownI','translate(0 -40)');at('dotI','r',16*eo(P(t,ST[6]+1.6,ST[6]+1.9)));op('gapI',Math.floor(t*4)%2?1:.3);op('exI',0);
+  }
+  if(k>=7){
+   const T=ST[7];
+   // sit up after asking, rummage
+   const su=eio(P(t,T+2.5,T+3.1));pth=lerp(-70,-28,su);
+   if(k===7){
+    const B2=CT(7,1)-T, B3=CT(7,2)-T;drot=lerp(0,-8,eo(P(t,T,T+.4)))*(1-eo(P(t,T+2.4,T+2.8)));dx=lerp(560,700,eo(P(t,T+2.4,T+3.0)));
+    F('D',lt<B3?'sus':'neutral',-.8,.3);
+    arm('D','L',-80,-30,1);
+    if(lt>B3){const ex=eo(P(t,T+B3,T+3.1));arm('D','R',lerp(60,10,ex),lerp(-30,-120,ex),-1);}else arm('D','R',70,-40,-1);
+    op('bq1',lt>.05&&lt<B2?1:0);op('bq2',lt>B2&&lt<B3?1:0);op('bq3',lt>B3?1:0);
+    F('PL',lt<B2?'confused':lt<B3?'neutral':'worried',.8,-.4);
+    const pp=lt>1.9&&lt<2.8;if(pp){/* patient speaking */}
+   }
+  }
+  if(k>=7&&lt>2.7||k>=8){ // rummaging hands (patient-local)
+   const r=t*7;handsPL=[[-10+Math.sin(r)*20,-40+Math.cos(r)*15],[60+Math.cos(r*1.3)*20,-30+Math.sin(r*1.1)*15]];
+   if(k>=8)F('PL','worried',Math.sin(t*3)*.8,.6);
+  }
+  if(k===8){ // walk to autoclave
+   const T=ST[8];const w=P(t,T+.1,T+1.3);dx=lerp(700,1180,eio(w));
+   const walking=w>0&&w<1;legs('D',170,walking?Math.sin(t*14)*.35:0,walking?t*14:0);
+   dy=lerp(1100,1190,eio(w))-(walking?Math.abs(Math.sin(t*14))*10:0);
+   cx=lerp(450,1080,eio(P(t,T+.0,T+1.3)));cy=lerp(1000,950,eio(w));z=lerp(1.3,1.1,eio(w));
+   F('D','neutral',.6,0);
+   arm('D','L',-80,-30,1);
+   const ins=P(t,T+1.35,T+1.75);
+   arm('D','R',lerp(70,150,eo(ins)),lerp(-40,-180,eo(ins)),-1);
+   const hx=dx+lerp(70,150,eo(ins)),hy=dy+lerp(-40,-180,eo(ins));
+   op('dHeld',ins<1?1:0);tf('dHeld',`translate(${hx} ${hy-10}) rotate(${lerp(10,90,eo(ins))})`);
+   op('acMir',ins>=1?1:0);tf('acMir',`translate(1360 1000) rotate(90)`);
+   const door=P(t,T+1.75,T+2.05);op('acDoor',door<=0?0:1);tf('acDoor',`translate(1360 990) scale(${lerp(.1,1,eo(door))} 1) translate(-1360 -990)`);
+   at('acBtn','fill',t>T+2.15?'#b33c38':'#d9534f');
+  }else{legs('D',170,0,0);}
+  if(k===9){
+   const T=ST[9];dx=1180;dy=1190;cx=1080;
+   F('D',lt>.5?'proud':'neutral',0,0);
+   const cr=eo(P(t,T+.2,T+.6));arm('D','L',lerp(-80,40,cr),lerp(-30,-90,cr),1);arm('D','R',lerp(70,-40,cr),lerp(-40,-80,cr),-1);
+   z=1.1+.15*eio(P(t,T+.2,T+1.4));cy=lerp(950,900,eio(P(t,T+.2,T+1.4)));
+   op('endT',P(t,T+.8,T+1.0));tf('endT',`translate(540 470) scale(${back(P(t,T+.8,T+1.15))}) translate(-540 -470)`);
+   tf('endSp',`rotate(${t*90} 900 380)`);
+   op('acMir',1);tf('acMir',`translate(1360 1000) rotate(90)`);op('acDoor',1);tf('acDoor','');
+  }
+  if(k<8){op('acMir',0);op('acDoor',1);tf('acDoor','');}
+  // autoclave running
+  const run=t>ST[8]+2.15;at('acLed','fill',run?(Math.floor(t*3)%2?'#5fc9a4':'#3a8f6f'):'#6b747b');
+  ['st1','st2','st3'].forEach((s,i)=>{const ph=(t*.9+i*.33)%1;op(s,run?Math.sin(ph*Math.PI):0);tf(s,`translate(0 ${-ph*60})`);});
+  // place patient
+  place('PLroot',560,1150);
+  tf('PLt',`rotate(${pth})`);
+  tf('PL_head',`rotate(${-pth} 0 -175)`);
+  arm('PL','L',handsPL[0][0],handsPL[0][1],1);arm('PL','R',handsPL[1][0],handsPL[1][1],-1);
+  op('bag',k>=7?P(t,ST[7]+2.5,ST[7]+2.8):0);
+  // dentist
+  place('Droot',dx,dy,1,drot);
+  // flying items (world)
+  const bx=560+70,by=1150-60, g=2200;
+  FLY.forEach((f,i)=>{const d=t-f.t0;const e=$('it'+i);if(d<0||k<7){e.style.opacity=0;return;}
+   let x=bx+f.vx*d,y=by+f.vy*d+.5*g*d*d,r=f.w*d;const yl=1405+(i%4)*14;
+   if(y>yl&&d>.3){const tl=(-f.vy+Math.sqrt(f.vy*f.vy+2*g*(yl-by)))/g;x=bx+f.vx*tl;y=yl;r=f.w*tl;}
+   e.style.opacity=1;tf('it'+i,`translate(${x} ${y}) rotate(${r})`);});
+  // bubbles anchor (world coords already)
+  ['bq1','bq2','bq3'].forEach(fitBubble);
+  cam('opcam',cx,cy,z,540,860);
+ }
+
+ // ================= FLASHBACK =================
+ if(k===1){
+  const T=ST[1];
+  place('D2root',540,1190);
+  F('D2',lt<.8?'yawn':'sleepy',lt<.8?0:-.3,.5);
+  // turbine in left hand, spray can in right hand
+  const lhx=-110,lhy=-60, rhx=lerp(110,60,eo(P(t,T+.6,T+.9))),rhy=lerp(-30,-130,eo(P(t,T+.6,T+.9)));
+  arm('D2','L',lhx,lhy,1);arm('D2','R',rhx,rhy,-1);
+  place('turb2',540+lhx+40,1190+lhy-24,1,-10);
+  place('can',540+rhx,1190+rhy-40,1,lerp(0,-35,eo(P(t,T+.6,T+.9))));
+  // tiny puff
+  const pp=P(t,T+1.0,T+1.3);['pf1','pf2','pf3'].forEach((p,i)=>{at(p,'cx',540+rhx-40-pp*(40+i*20));at(p,'cy',1190+rhy-80-i*8);op(p,pp>0&&pp<1?1-pp:0);});
+  // drips: from turbine onto glove
+  ['dr1','dr2','dr3'].forEach((d,i)=>{const q=P(t,T+1.2+i*.25,T+1.55+i*.25);op(d,q>0&&q<1?1:0);tf(d,`translate(${540+lhx+10} ${1190+lhy-60+q*55})`);});
+  op('glob',P(t,T+1.55,T+1.7));tf('glob',`translate(${540+lhx} ${1190+lhy+2})`);
+  at('sun','cy',lerp(700,640,P(t,T,T+3.2)));
+  const zp=eio(P(t,T+1.3,T+2.2));cam('fbcam',lerp(540,540+lhx,zp),lerp(960,1190+lhy,zp),1.5+.9*zp);
+ }
+
+ // ================= HAND CLOSE-UP + FALL =================
+ if(k===2){
+  const T=ST[2];
+  const FS=CT(2,1)+.25;const shake=t>FS-.8&&t<FS?Math.sin(t*40)*4:0;
+  tf('bigHand',`translate(${shake} 0)`);
+  tf('shine',`translate(${Math.sin(t*3)*6} 0)`);
+  const sl=eo(P(t,FS-.6,FS));
+  op('slipL',t>FS-.6&&t<FS+.1?1:0);
+  const fallStart=FS, fd=Math.max(0,t-fallStart);
+  if(t<fallStart){op('bigMir',1);tf('bigMir',`translate(${-sl*60} ${sl*20})`);op('falling',0);op('slow',0);}
+  else{op('bigMir',0);op('falling',1);
+   const g=380, vx=-40; // slow motion
+   let y=752+.5*g*fd*fd, x=396+vx*fd, r=-70-fd*95;
+   const yf=1250;let tag=0;
+   if(y>yf){const tl=Math.sqrt(2*(yf-752)/g);const a=fd-tl;y=yf-Math.max(0,Math.sin(a*7)*60*Math.exp(-a*3));x=396+vx*tl+a*20;r=-70-tl*95+a*30;tag=a;}
+   tf('falling',`translate(${x} ${y}) rotate(${r})`);
+   op('slow',y<yf?1:0);
+   const tl2=Math.sqrt(2*(yf-752)/g);op('tagh',fd>tl2&&fd<tl2+.9?1:0);tf('tagh',`translate(640 1230) scale(${back(P(fd,tl2,tl2+.2))})`);
+  }
+  // cut to shocked face for the last ~0.8 s
+  const cut=lt>(ST[3]-T)-.5;op('shockCut',cut?1:0);
+  if(cut){F('D3','shock');arm('D3','L',-70,-210,1);arm('D3','R',70,-210,-1);tf('shockRays',`rotate(${t*30} 540 720)`);}
+  cam('hcam',540,960,1+lt*.015,540,960);
+ }else op('shockCut',0);
+
+ // ================= INSPECT =================
+ if(k===3){
+  const T=ST[3];
+  place('D4root',540,1190);
+  const up=eo(P(t,T+.1,T+.6));
+  const hx=lerp(70,170,up),hy=lerp(-40,-380,up);
+  arm('D4','R',hx,hy,-1);arm('D4','L',-80,-30,1);
+  tf('insMir',`translate(${540+hx} ${1190+hy-20}) rotate(${Math.sin(t*2.5)*25})`);
+  const RL=CT(3,1)-T;const lp=P(t,T+.2,T+.45), lr=P(t,T+RL,T+RL+.25);
+  const loupeDown=lp>0&&lr<1;
+  document.querySelectorAll('#D4 .loupe').forEach(e=>e.setAttribute('transform',`translate(0 ${loupeDown?lerp(0,68,eo(lp))*(1-eo(lr)):0})`));
+  if(lt<RL)F('D4',lp>0?'think':'neutral',.8,-.9);else F('D4','relief',0,0,sweat());
+  op('spark',lt>.45&&lt<RL+.4?1:0);tf('spark',`translate(${540+hx+10} ${1190+hy-50}) rotate(${t*200}) scale(${.6+.4*Math.sin(t*12)})`);
+  op('okTag',P(t,T+RL+.05,T+RL+.25));tf('okTag',`translate(540 620) scale(${back(P(t,T+RL+.05,T+RL+.35))}) rotate(-4)`);
+  cam('icam',600,lerp(900,860,lt/3),1.3+.08*lt/3);
+ }
+
+ // ================= RECEPTION =================
+ if(k===4){
+  const T=ST[4];
+  const jump=P(t,T+.2,T+.7);const jy=-Math.sin(jump*Math.PI)*70;
+  place('SEroot',500,1190+jy);
+  op('sound',lt>.0&&lt<1.0?1:0);tf('sound',`translate(${190+P(t,T,T+.6)*40} 60)`);
+  let e='neutral',lx=.5,ly=.4;
+  if(lt>.2)e='shock',lx=-.9,ly=0;if(lt>.9){e='panic';lx=.8;ly=.6;}
+  F('SE',e,lx,ly,lt>.9?sweat(-80):'');
+  const fr=lt>.9?t*40:t*10, amp=lt>.9?14:4;
+  if(lt>.2&&lt<.9){arm('SE','L',-110,-230,1);arm('SE','R',110,-230,-1);}
+  else{arm('SE','L',-50+Math.sin(fr)*amp,-60+Math.abs(Math.cos(fr))*amp,1);arm('SE','R',60+Math.cos(fr*1.1)*amp,-60+Math.abs(Math.sin(fr))*amp,-1);}
+  op('typeL',lt>.9?(Math.floor(t*10)%2):0);
+  const NM=CT(4,2)-T+.2;const nm=lt>NM;op('nm1',nm?0:1);op('nm2',nm?1:0);op('sq',lt>NM+.3?1:0);
+  cam('rcam',560,960,1.3+.05*lt/5);
+ }
+
+ // ================= WAITING ROOM =================
+ if(k===5){
+  const T=ST[5];
+  const sit=1-eo(P(t,T+.5,T+.8));const walk=P(t,T+.8,T+2.8);
+  const pax=lerp(290,1300,walk), pay=lerp(1190,1095,sit)-(walk>0&&walk<1?Math.abs(Math.sin(t*12))*10:0);
+  place('PAroot',pax,pay);legs('PA',lerp(170,80,sit),walk>0&&walk<1?Math.sin(t*12)*.35:0,walk>0?t*12:0);
+  F('PA',lt<.5?'neutral':'happy',lt<.3?.6:-.8,0);
+  arm('PA','L',-70,-30,1);arm('PA','R',70,-30,-1);
+  place('HBroot',790,1095);legs('HB',80);
+  const lookx=walk>0?cl((pax-790)/250,-1,1):-.4;
+  F('HB',lt>1.1?'confused':'neutral',lookx,0);
+  const raise=eo(P(t,T+1.1,T+1.5));arm('HB','R',lerp(70,130,raise),lerp(-30,-260,raise),-1);arm('HB','L',-70,-30,1);
+  place('card',790+lerp(70,130,raise),1095+lerp(-30,-260,raise)-40,1,lerp(0,-10,raise));
+  op('hbQ',P(t,T+1.3,T+1.5));tf('hbQ',`translate(900 ${640-8*Math.sin(t*5)})`);
+  op('bw',lt>.05&&lt<1.2?1:0);fitBubble('bw');
+  cam('wcam',540,920,1.12);
+ }
+}
+window.render=render;window.END=END;
+document.fonts.ready.then(()=>render(0));
+</script>
+</body>
+</html>

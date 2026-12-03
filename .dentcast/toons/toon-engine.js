@@ -1,0 +1,267 @@
+// DentCast toon engine: fixed cast, clinic sets, props, captions.
+// Load from a clip page with <script src="toon-engine.js"></script>, then build the
+// scene SVG string and define render(t) and END (see template.html).
+// Coordinates: stage 1080x1920. Character local frame: hip at (0,0), head centre (0,-265), r=100.
+
+// ---------- helpers ----------
+const OL = '#1d1b22', SK = '#f4f4f2';
+const $ = id => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const P = (t, a, b) => cl((t - a) / (b - a));              // progress of t inside [a,b]
+const eo = x => 1 - Math.pow(1 - x, 3), ei = x => x * x * x;
+const eio = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const back = x => { const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const lerp = (a, b, p) => a + (b - a) * p;
+const at = (id, k, v) => { const e = $(id); if (e) e.setAttribute(k, v); };
+const tf = (id, v) => at(id, 'transform', v);
+const op = (id, v) => { const e = $(id); if (e) e.style.opacity = v; };
+const FA = n => String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+let rs = 7; const rnd = () => { rs = (rs * 16807) % 2147483647; return rs / 2147483647; };
+function place(id, x, y, s = 1, r = 0) { tf(id, `translate(${x} ${y}) rotate(${r}) scale(${s})`); }
+// camera: world point (fx,fy) shown at screen (sx,sy) with zoom z
+function cam(id, fx, fy, z, sx = 540, sy = 860) { tf(id, `translate(${sx} ${sy}) scale(${z}) translate(${-fx} ${-fy})`); }
+
+function stk(id, pts, col, w) {
+  const s = pts.map(p => p.join(',')).join(' ');
+  return `<polyline id="${id}o" points="${s}" fill="none" stroke="${OL}" stroke-width="${w + 14}" stroke-linecap="round" stroke-linejoin="round"/>` +
+    `<polyline id="${id}i" points="${s}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+}
+function setStk(id, pts) { const s = pts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' '); at(id + 'o', 'points', s); at(id + 'i', 'points', s); }
+
+// ---------- body ----------
+const HY = -265, HR = 100, SHY = -150;
+function person(id, o) {
+  let s = `<g id="${id}">`;
+  if (o.legs !== false) {
+    s += stk(id + '_lgL', [[-24, -4], [-28, 170]], o.pants, 24) + stk(id + '_lgR', [[24, -4], [28, 170]], o.pants, 24);
+    s += `<path id="${id}_shL" d="M-62 172 Q-62 152 -36 154 L-14 156 Q-8 186 -20 188 L-58 188 Q-66 186 -62 172Z" fill="${o.shoe || '#f4f4f2'}" stroke="${OL}" stroke-width="7"/>`;
+    s += `<path id="${id}_shR" d="M62 172 Q62 152 36 154 L14 156 Q8 186 20 188 L58 188 Q66 186 62 172Z" fill="${o.shoe || '#f4f4f2'}" stroke="${OL}" stroke-width="7"/>`;
+  }
+  s += o.behind || '';
+  s += `<path d="M-48 -168 Q0 -178 48 -168 Q70 -160 76 -126 L58 -116 L62 0 L-62 0 L-58 -116 L-76 -126 Q-70 -160 -48 -168Z" fill="${o.shirt}" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/>`;
+  s += o.torso || '';
+  s += `<g id="${id}_head"><g>${o.headBack || ''}</g><circle cx="0" cy="${HY}" r="${HR}" fill="${SK}" stroke="${OL}" stroke-width="8"/><g id="${id}_f"></g><g>${o.headX || ''}</g></g>`;
+  for (const sd of ['L', 'R']) {
+    const x = sd == 'L' ? -56 : 56;
+    s += `<g id="${id}_arm${sd}">` + stk(id + '_a' + sd, [[x, SHY], [x, -60], [x, -20]], o.arm || SK, 12) +
+      `<circle id="${id}_hd${sd}" cx="${x}" cy="-20" r="20" fill="${o.hand || SK}" stroke="${OL}" stroke-width="7"/></g>`;
+  }
+  s += `<g id="${id}_held"></g>`;
+  return s + '</g>';
+}
+// arm: shoulder -> hand target (local coords) with an elbow; bend 1 or -1 picks the elbow side
+function arm(id, sd, hx, hy, bend = 1, L = 135) {
+  const sx = sd == 'L' ? -56 : 56, sy = SHY, dx = hx - sx, dy = hy - sy, d = Math.hypot(dx, dy) || 1;
+  let ex, ey;
+  if (d >= L) { ex = sx + dx / 2; ey = sy + dy / 2; }
+  else { const h = Math.sqrt((L / 2) ** 2 - (d / 2) ** 2); ex = sx + dx / 2 - dy / d * h * bend; ey = sy + dy / 2 + dx / d * h * bend; }
+  setStk(id + '_a' + sd, [[sx, sy], [ex, ey], [hx, hy]]); at(id + '_hd' + sd, 'cx', hx); at(id + '_hd' + sd, 'cy', hy);
+}
+// legs: len 170 standing, about 80 seated; swing/lift animate walking (swing=sin(t*12)*.35, lift=t*12)
+function legs(id, len = 170, swing = 0, lift = 0) {
+  const fL = [-28 + swing * 60, -4 + len - Math.max(0, Math.sin(lift)) * 25], fR = [28 - swing * 60, -4 + len - Math.max(0, -Math.sin(lift)) * 25];
+  setStk(id + '_lgL', [[-24, -4], fL]); setStk(id + '_lgR', [[24, -4], fR]);
+  tf(id + '_shL', `translate(${fL[0] + 28} ${fL[1] - 170})`); tf(id + '_shR', `translate(${fR[0] - 28} ${fR[1] - 170})`);
+}
+
+// ---------- faces ----------
+// expressions: neutral think shock yawn sleepy happy relief worried panic sus pain confused bite proud
+// lx, ly in -1..1 move the pupils (gaze); extra is SVG appended to the face (e.g. sweat()).
+const EXPRESSIONS = ['neutral', 'think', 'shock', 'yawn', 'sleepy', 'happy', 'relief', 'worried', 'panic', 'sus', 'pain', 'confused', 'bite', 'proud'];
+function face(id, e, lx = 0, ly = 0, extra = '') {
+  const Y = HY, ey = Y - 12;
+  const eye = (x, r = 21) => `<circle cx="${x}" cy="${ey}" r="${r}" fill="#fff" stroke="${OL}" stroke-width="6"/><circle cx="${x + lx * 9}" cy="${ey + ly * 9}" r="${r * .43}" fill="${OL}"/>`;
+  const hap = x => `<path d="M${x - 18} ${ey + 4} Q${x} ${ey - 18} ${x + 18} ${ey + 4}" fill="none" stroke="${OL}" stroke-width="8" stroke-linecap="round"/>`;
+  const shut = x => `<path d="M${x - 18} ${ey} Q${x} ${ey + 10} ${x + 18} ${ey}" fill="none" stroke="${OL}" stroke-width="8" stroke-linecap="round"/>`;
+  const half = x => `<circle cx="${x}" cy="${ey}" r="20" fill="#fff" stroke="${OL}" stroke-width="6"/><circle cx="${x + lx * 8}" cy="${ey + 5}" r="8" fill="${OL}"/><path d="M${x - 22} ${ey - 2} L${x + 22} ${ey - 2}" stroke="${OL}" stroke-width="8" stroke-linecap="round"/><path d="M${x - 21} ${ey - 4} A21 21 0 0 1 ${x + 21} ${ey - 4}Z" fill="${SK}"/>`;
+  const xe = x => `<path d="M${x - 14} ${ey - 14} L${x + 10} ${ey} L${x - 14} ${ey + 14}" fill="none" stroke="${OL}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="${x < 0 ? '' : `rotate(180 ${x} ${ey})`}"/>`;
+  const br = (x, a, dy = 0) => `<line x1="${x - 17}" y1="${ey - 40 + dy}" x2="${x + 17}" y2="${ey - 40 + dy}" stroke="${OL}" stroke-width="10" stroke-linecap="round" transform="rotate(${x < 0 ? a : -a} ${x} ${ey - 40 + dy})"/>`;
+  const M = {
+    flat: `<path d="M-20 ${Y + 48} L20 ${Y + 48}" stroke="${OL}" stroke-width="9" stroke-linecap="round"/>`,
+    smile: `<path d="M-32 ${Y + 36} Q0 ${Y + 40} 32 ${Y + 36} Q26 ${Y + 78} 0 ${Y + 80} Q-26 ${Y + 78} -32 ${Y + 36}Z" fill="${OL}"/><path d="M-14 ${Y + 66} Q0 ${Y + 58} 14 ${Y + 66} Q8 ${Y + 78} 0 ${Y + 79} Q-8 ${Y + 78} -14 ${Y + 66}Z" fill="#d9534f"/>`,
+    frown: `<path d="M-26 ${Y + 62} Q0 ${Y + 34} 26 ${Y + 62}" fill="none" stroke="${OL}" stroke-width="9" stroke-linecap="round"/>`,
+    o: `<ellipse cx="0" cy="${Y + 56}" rx="15" ry="20" fill="${OL}"/>`,
+    yawn: `<ellipse cx="0" cy="${Y + 56}" rx="22" ry="34" fill="${OL}"/><ellipse cx="0" cy="${Y + 74}" rx="12" ry="10" fill="#d9534f"/>`,
+    wavy: `<path d="M-30 ${Y + 54} Q-15 ${Y + 42} 0 ${Y + 54} Q15 ${Y + 66} 30 ${Y + 54}" fill="none" stroke="${OL}" stroke-width="9" stroke-linecap="round"/>`,
+    smirk: `<path d="M-24 ${Y + 52} Q4 ${Y + 60} 26 ${Y + 44}" fill="none" stroke="${OL}" stroke-width="9" stroke-linecap="round"/>`,
+    teeth: `<path d="M-30 ${Y + 44} L30 ${Y + 44} L26 ${Y + 68} L-26 ${Y + 68}Z" fill="#fff" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/><line x1="-28" y1="${Y + 56}" x2="28" y2="${Y + 56}" stroke="${OL}" stroke-width="4"/>`,
+    closed: `<path d="M-22 ${Y + 52} L22 ${Y + 52}" stroke="${OL}" stroke-width="12" stroke-linecap="round"/>`,
+  };
+  let s = '';
+  switch (e) {
+    case 'neutral': s = eye(-36) + eye(36) + M.flat; break;
+    case 'think': s = half(-36) + half(36) + br(-36, 14, 6) + br(36, 14, 6) + M.flat.replace('-20', '-6'); break;
+    case 'shock': s = eye(-38, 27) + eye(38, 27) + br(-38, -12, -14) + br(38, -12, -14) + M.o; break;
+    case 'yawn': s = shut(-36) + shut(36) + M.yawn; break;
+    case 'sleepy': s = half(-36) + half(36) + M.flat; break;
+    case 'happy': s = hap(-36) + hap(36) + M.smile; break;
+    case 'relief': s = shut(-36) + shut(36) + br(-36, -16, -4) + br(36, -16, -4) + M.smile; break;
+    case 'worried': s = eye(-36) + eye(36) + br(-36, -20, -6) + br(36, -20, -6) + M.wavy; break;
+    case 'panic': s = eye(-38, 26) + eye(38, 26) + br(-38, -22, -14) + br(38, -22, -14) + M.teeth; break;
+    case 'sus': s = half(-36) + eye(36, 19) + br(-36, 16, 4) + br(36, -14, -10) + M.smirk; break;
+    case 'pain': s = xe(-36) + xe(36) + br(-36, -18, -4) + br(36, -18, -4) + M.frown; break;
+    case 'confused': s = eye(-36) + eye(36, 17) + br(-36, 0, -8) + br(36, -24, -14) + M.wavy; break;
+    case 'bite': s = eye(-36) + eye(36) + M.closed; break;
+    case 'proud': s = hap(-36) + hap(36) + M.smirk; break;
+  }
+  const f = $(id + '_f'); if (f) f.innerHTML = s + extra;
+}
+// cached face: call every frame, redraws only on change
+const _lastFace = {};
+function F(id, e, lx = 0, ly = 0, extra = '') { const k = e + lx.toFixed(2) + ly.toFixed(2) + extra; if (_lastFace[id] === k) return; _lastFace[id] = k; face(id, e, lx, ly, extra); }
+const sweat = (x = 70, y = HY - 40) => `<path d="M${x} ${y} Q${x + 14} ${y + 22} ${x + 8} ${y + 30} Q${x} ${y + 36} ${x - 6} ${y + 28} Q${x - 8} ${y + 18} ${x} ${y}Z" fill="#8ed3f0" stroke="${OL}" stroke-width="5"/>`;
+
+// ---------- the fixed cast (README.md: character sheet) ----------
+// دکتر اصغر: blue scrubs, light blue gloves, dark hair, loupes on the forehead (class .loupe, can be lowered)
+const DR_ASGHAR = {
+  shirt: '#3e6a8a', pants: '#3e6a8a', hand: '#8fd0ea', shoe: '#f4f4f2',
+  headX: `<path d="M-92 ${HY - 30} Q-96 ${HY - 104} 0 ${HY - 104} Q96 ${HY - 104} 92 ${HY - 30} Q70 ${HY - 70} 0 ${HY - 72} Q-70 ${HY - 70} -92 ${HY - 30}Z" fill="#2b2b33" stroke="${OL}" stroke-width="7"/>
+ <g class="loupe"><rect x="-58" y="${HY - 80}" width="116" height="12" rx="6" fill="#55565e" stroke="${OL}" stroke-width="5"/><rect x="-46" y="${HY - 92}" width="30" height="34" rx="6" fill="#2b2b33" stroke="${OL}" stroke-width="5"/><rect x="16" y="${HY - 92}" width="30" height="34" rx="6" fill="#2b2b33" stroke="${OL}" stroke-width="5"/></g>`,
+  torso: `<path d="M-40 -170 Q0 -150 40 -170 L36 -150 Q0 -132 -36 -150Z" fill="#a8d8ec" stroke="${OL}" stroke-width="6"/><line x1="0" y1="-160" x2="0" y2="-125" stroke="${OL}" stroke-width="5"/>`
+};
+// آقا محمود: brown jacket, bald with grey side tufts, grey mustache, bag strap across the chest
+const MAHMOUD = {
+  shirt: '#8a5a3c', pants: '#4a5866',
+  headX: `<path d="M-100 ${HY + 6} Q-108 ${HY - 34} -86 ${HY - 56} Q-80 ${HY - 26} -96 ${HY + 12}Z" fill="#b9b9b9" stroke="${OL}" stroke-width="6"/><path d="M100 ${HY + 6} Q108 ${HY - 34} 86 ${HY - 56} Q80 ${HY - 26} 96 ${HY + 12}Z" fill="#b9b9b9" stroke="${OL}" stroke-width="6"/>
+ <path d="M-46 ${HY + 34} Q-30 ${HY + 16} 0 ${HY + 26} Q30 ${HY + 16} 46 ${HY + 34} Q40 ${HY + 44} 0 ${HY + 38} Q-40 ${HY + 44} -46 ${HY + 34}Z" fill="#9a9a9a" stroke="${OL}" stroke-width="6"/><path d="M-40 ${HY - 82} Q-20 ${HY - 92} 0 ${HY - 90}" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/>`,
+  torso: `<path d="M-6 -168 L-26 -120 L0 -96 L26 -120 L6 -168Z" fill="#e8dcc6" stroke="${OL}" stroke-width="6"/><line x1="-40" y1="-166" x2="50" y2="-10" stroke="#5a3a26" stroke-width="10"/>`
+};
+// آقای اصغری (secretary): grey-blue shirt, short black hair, thick black mustache
+const ASGHARI = {
+  shirt: '#6f7d8c', pants: '#3a3a44',
+  headX: `<path d="M-96 ${HY - 14} Q-104 ${HY - 106} 0 ${HY - 104} Q104 ${HY - 106} 96 ${HY - 14} Q84 ${HY - 62} 40 ${HY - 64} Q0 ${HY - 56} -40 ${HY - 64} Q-84 ${HY - 62} -96 ${HY - 14}Z" fill="#1f1d24" stroke="${OL}" stroke-width="7"/>
+ <path d="M-62 ${HY + 40} Q-48 ${HY + 8} 0 ${HY + 22} Q48 ${HY + 8} 62 ${HY + 40} Q66 ${HY + 56} 52 ${HY + 52} Q30 ${HY + 38} 0 ${HY + 40} Q-30 ${HY + 38} -52 ${HY + 52} Q-66 ${HY + 56} -62 ${HY + 40}Z" fill="#1f1d24" stroke="${OL}" stroke-width="6"/>`,
+  torso: `<path d="M-30 -172 L0 -140 L30 -172" fill="none" stroke="${OL}" stroke-width="7"/>`
+};
+// extras for one-off roles (never a recurring character): recolour with {...EXTRA, shirt:'#...'}
+const EXTRA_HOODIE = {
+  shirt: '#d9823b', pants: '#3a4f6a',
+  headBack: `<path d="M-118 ${HY + 40} Q-130 ${HY - 120} 0 ${HY - 124} Q130 ${HY - 120} 118 ${HY + 40} Q60 ${HY + 100} 0 ${HY + 96} Q-60 ${HY + 100} -118 ${HY + 40}Z" fill="#d9823b" stroke="${OL}" stroke-width="8"/>`
+};
+const EXTRA_PLAIN = { shirt: '#5f8f6e', pants: '#3a3a44' };
+
+// ---------- props ----------
+const mirror = (id, s = 1) => `<g id="${id}"><g transform="scale(${s})"><line x1="0" y1="0" x2="0" y2="70" stroke="${OL}" stroke-width="16" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="70" stroke="#b8c2c8" stroke-width="7" stroke-linecap="round"/><circle cx="0" cy="-18" r="22" fill="#dfeaf0" stroke="${OL}" stroke-width="7"/><path d="M-10 -26 L-2 -32" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g></g>`;
+const turbine = `<g><path d="M-80 -10 L40 -10 Q52 -10 52 2 L52 6 Q52 18 40 18 L-80 18Z" fill="#c9d0d6" stroke="${OL}" stroke-width="7"/><rect x="36" y="-26" width="30" height="40" rx="10" fill="#aab3bb" stroke="${OL}" stroke-width="7"/><line x1="51" y1="14" x2="51" y2="40" stroke="${OL}" stroke-width="6"/><rect x="-96" y="-14" width="20" height="36" rx="5" fill="#8a949c" stroke="${OL}" stroke-width="6"/></g>`;
+const sprayCan = `<g><rect x="-26" y="-40" width="52" height="96" rx="10" fill="#d9534f" stroke="${OL}" stroke-width="7"/><rect x="-14" y="-62" width="28" height="22" rx="4" fill="#c9d0d6" stroke="${OL}" stroke-width="6"/><rect x="-18" y="-10" width="36" height="34" rx="4" fill="#f2d27a" stroke="${OL}" stroke-width="5"/></g>`;
+const articPaper = `<rect x="-70" y="-10" width="120" height="22" rx="4" fill="#3b7dd8" stroke="${OL}" stroke-width="5"/>`;
+const idCard = `<g><rect x="-50" y="-34" width="100" height="68" rx="8" fill="#fff" stroke="${OL}" stroke-width="6"/><rect x="-34" y="-18" width="68" height="8" fill="${OL}"/><rect x="-34" y="0" width="50" height="7" fill="#9fb0bc"/></g>`;
+const patientBag = `<g><path d="M10 -70 L130 -70 L140 10 L0 10Z" fill="#6b4a2f" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/><path d="M0 -40 L140 -40" stroke="${OL}" stroke-width="6"/><rect x="58" y="-46" width="24" height="18" rx="4" fill="#e0b43a" stroke="${OL}" stroke-width="5"/></g>`;
+const oilDrop = id => `<path id="${id}" d="M0 -16 Q12 2 0 12 Q-12 2 0 -16Z" fill="#e0a526" stroke="${OL}" stroke-width="4"/>`;
+const qmark = (id, fs = 120) => `<g id="${id}" opacity="0"><text x="0" y="0" font-size="${fs}" fill="#5fb0d9" stroke="${OL}" stroke-width="6" text-anchor="middle">؟</text></g>`;
+const burst = (id, text) => `<g id="${id}" opacity="0"><path d="M0 -120 L28 -40 L110 -60 L50 0 L120 60 L30 40 L0 120 L-30 40 L-120 60 L-50 0 L-110 -60 L-28 -40Z" fill="#f2d27a" stroke="${OL}" stroke-width="9"/><text x="0" y="26" font-size="84" fill="${OL}" text-anchor="middle">${text}</text></g>`;
+const tag = (id, text, col = '#5fc9a4', w = 300) => `<g id="${id}" opacity="0"><rect x="${-w / 2}" y="-50" width="${w}" height="100" rx="24" fill="${col}" stroke="${OL}" stroke-width="8"/><text x="0" y="22" font-size="54" fill="${OL}" text-anchor="middle">${text}</text></g>`;
+const spark = id => `<g id="${id}" opacity="0" fill="#fff6c8" stroke="${OL}" stroke-width="5"><path d="M0 -50 L12 -12 L50 0 L12 12 L0 50 L-12 12 L-50 0 L-12 -12Z"/></g>`;
+// small objects that fly out of a bag (keys, tissue, receipt, apple, phone, sangak bread, pen, coin, wallet)
+const BAG_ITEMS = [
+  `<g><circle cx="0" cy="0" r="16" fill="none" stroke="${OL}" stroke-width="12"/><circle cx="0" cy="0" r="16" fill="none" stroke="#e0b43a" stroke-width="6"/><rect x="12" y="-6" width="40" height="12" fill="#e0b43a" stroke="${OL}" stroke-width="5"/></g>`,
+  `<path d="M-30 -20 Q0 -40 30 -20 Q40 10 20 26 Q-10 36 -30 20 Q-42 0 -30 -20Z" fill="#fff" stroke="${OL}" stroke-width="6"/>`,
+  `<g><rect x="-22" y="-34" width="44" height="68" fill="#fff" stroke="${OL}" stroke-width="5"/><line x1="-12" y1="-16" x2="12" y2="-16" stroke="#9fb0bc" stroke-width="5"/><line x1="-12" y1="0" x2="12" y2="0" stroke="#9fb0bc" stroke-width="5"/><line x1="-12" y1="16" x2="6" y2="16" stroke="#9fb0bc" stroke-width="5"/></g>`,
+  `<circle r="26" fill="#d9534f" stroke="${OL}" stroke-width="6"/>`,
+  `<rect x="-22" y="-40" width="44" height="80" rx="10" fill="#2b2b33" stroke="${OL}" stroke-width="6"/>`,
+  `<path d="M-80 -18 Q0 -34 80 -18 Q90 0 80 18 Q0 34 -80 18 Q-90 0 -80 -18Z" fill="#c9965a" stroke="${OL}" stroke-width="6"/>`,
+  `<rect x="-36" y="-6" width="72" height="12" rx="6" fill="#3b7dd8" stroke="${OL}" stroke-width="5"/>`,
+  `<circle r="16" fill="#e0b43a" stroke="${OL}" stroke-width="5"/>`,
+  `<g><rect x="-30" y="-22" width="60" height="44" rx="8" fill="#6aa86b" stroke="${OL}" stroke-width="5"/><circle r="10" fill="#fff" stroke="${OL}" stroke-width="4"/></g>`,
+];
+
+// speech bubble in world coords; tailX = x the tail points to. Call fitBubble(id) each frame after it is visible.
+const bubble = (id, text, x, y, fs = 54, tailX = x + 100) => `<g id="${id}" opacity="0"><rect id="${id}_r" x="${x}" y="${y}" width="300" height="${fs * 1.9}" rx="30" fill="#fff" stroke="${OL}" stroke-width="7"/><path id="${id}_t" d="" fill="#fff" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/><rect id="${id}_c" x="0" y="0" width="0" height="0" fill="#fff"/><text id="${id}_x" x="${x}" y="${y + fs * 1.32}" font-size="${fs}" fill="${OL}" text-anchor="middle" direction="rtl" data-tail="${tailX}">${text}</text></g>`;
+function fitBubble(id) {
+  const x = $(id + '_x'); if (!x || x.dataset.f) return; const w = x.getComputedTextLength(); if (!w) return;
+  const r = $(id + '_r'); const rx = +r.getAttribute('x'), ry = +r.getAttribute('y'), h = +r.getAttribute('height'); const W = w + 70;
+  r.setAttribute('width', W); x.setAttribute('x', rx + W / 2);
+  const tl = +x.dataset.tail; const by = ry + h; const tx = cl(tl, rx + 50, rx + W - 50); const dx = cl((tl - tx) * .5, -40, 40);
+  $(id + '_t').setAttribute('d', `M${tx - 16} ${by - 4} L${tx + dx} ${by + 42} L${tx + 18} ${by - 4}`);
+  const c = $(id + '_c'); c.setAttribute('x', tx - 12); c.setAttribute('y', by - 12); c.setAttribute('width', 26); c.setAttribute('height', 10);
+  x.dataset.f = 1;
+}
+
+// ---------- sets (backgrounds only; put characters on top) ----------
+const FLOOR_Y = 1380;   // characters standing: place(root, x, 1190); seated on a set chair: y 1095 with legs(id,80)
+const tiles = (x0, y0, w, h, step, col) => { let s = ''; for (let x = x0; x <= x0 + w; x += step) s += `<line x1="${x}" y1="${y0}" x2="${x}" y2="${y0 + h}" stroke="${col}" stroke-width="4"/>`; for (let y = y0; y <= y0 + h; y += step) s += `<line x1="${x0}" y1="${y}" x2="${x0 + w}" y2="${y}" stroke="${col}" stroke-width="4"/>`; return s; };
+const floor = (x0, w, c1, c2) => `<rect x="${x0}" y="${FLOOR_Y}" width="${w}" height="700" fill="${c1}"/><rect x="${x0}" y="${FLOOR_Y}" width="${w}" height="14" fill="${OL}" opacity=".7"/>` + [1, 2, 3, 4].map(i => `<line x1="${x0}" y1="${FLOOR_Y + i * 95}" x2="${x0 + w}" y2="${FLOOR_Y + i * 95}" stroke="${c2}" stroke-width="5"/>`).join('');
+const SET = {
+  // operatory of دکتر اصغر, world x -600..2200: teal tiles, x-ray viewer, dental light over the chair at x 560,
+  // sterilisation counter with autoclave at x 1240..1560 (ids AC, acDoor, acLed, acBtn, acMir, st1..st3)
+  operatory: (p = '') => `
+ <rect x="-600" y="0" width="2800" height="${FLOOR_Y}" fill="#33545c"/>${tiles(-600, 0, 2800, FLOOR_Y, 90, '#2d4b52')}
+ ${floor(-600, 2800, '#3f3532', '#352c29')}
+ <g><rect x="-140" y="430" width="300" height="170" rx="10" fill="#e9eef0" stroke="${OL}" stroke-width="8"/><rect x="-120" y="455" width="120" height="120" rx="6" fill="#cfd8dc" stroke="${OL}" stroke-width="5"/><rect x="20" y="455" width="120" height="120" rx="6" fill="#cfd8dc" stroke="${OL}" stroke-width="5"/></g>
+ <g><line x1="560" y1="0" x2="560" y2="200" stroke="${OL}" stroke-width="30"/><line x1="560" y1="0" x2="560" y2="200" stroke="#c9d0d6" stroke-width="16"/><line x1="560" y1="200" x2="330" y2="330" stroke="${OL}" stroke-width="30" stroke-linecap="round"/><line x1="560" y1="200" x2="330" y2="330" stroke="#c9d0d6" stroke-width="16" stroke-linecap="round"/>
+ <path d="M250 330 Q330 270 410 330 L400 352 L260 352Z" fill="#e9eef0" stroke="${OL}" stroke-width="8"/><ellipse cx="330" cy="352" rx="70" ry="12" fill="#fff6c8" stroke="${OL}" stroke-width="6"/></g>
+ <g><rect x="1150" y="1120" width="760" height="260" fill="#d6dde1" stroke="${OL}" stroke-width="8"/><rect x="1130" y="1100" width="800" height="34" rx="8" fill="#eef2f4" stroke="${OL}" stroke-width="8"/>
+  <rect x="1190" y="1160" width="160" height="190" rx="8" fill="#c3ccd1" stroke="${OL}" stroke-width="6"/><rect x="1380" y="1160" width="160" height="190" rx="8" fill="#c3ccd1" stroke="${OL}" stroke-width="6"/><line x1="1250" y1="1255" x2="1290" y2="1255" stroke="${OL}" stroke-width="8" stroke-linecap="round"/><line x1="1440" y1="1255" x2="1480" y2="1255" stroke="${OL}" stroke-width="8" stroke-linecap="round"/>
+  <g id="${p}AC"><rect x="1240" y="880" width="320" height="222" rx="22" fill="#e6eaed" stroke="${OL}" stroke-width="9"/><circle cx="1360" cy="990" r="78" fill="#2b2f36" stroke="${OL}" stroke-width="8"/>
+   <g id="${p}acMir" opacity="0">${mirror(p + 'acM', 1)}</g>
+   <g id="${p}acDoor"><circle cx="1360" cy="990" r="78" fill="#aeb8bf" stroke="${OL}" stroke-width="8"/><circle cx="1360" cy="990" r="50" fill="#8f9aa2" stroke="${OL}" stroke-width="6"/><rect x="1342" y="978" width="36" height="24" rx="6" fill="#dfe6ea" stroke="${OL}" stroke-width="5"/></g>
+   <circle id="${p}acLed" cx="1505" cy="925" r="15" fill="#6b747b" stroke="${OL}" stroke-width="6"/><rect x="1480" y="1010" width="50" height="40" rx="8" fill="#d9534f" stroke="${OL}" stroke-width="6" id="${p}acBtn"/>
+   <g fill="none" stroke="#e9f1f4" stroke-width="12" stroke-linecap="round"><path id="${p}st1" d="M1300 860 Q1285 830 1300 800" opacity="0"/><path id="${p}st2" d="M1360 860 Q1375 820 1360 790" opacity="0"/><path id="${p}st3" d="M1420 860 Q1405 830 1420 800" opacity="0"/></g></g>
+ </g>
+ <g><rect x="470" y="1240" width="90" height="140" fill="#6c7a85" stroke="${OL}" stroke-width="8"/><rect x="380" y="1350" width="280" height="40" rx="14" fill="#55616b" stroke="${OL}" stroke-width="8"/></g>`,
+  // reception, x 0..1080: purple striped wall, framed picture, desk front drawn by SET.receptionDesk (draw it AFTER the secretary)
+  reception: () => `<rect x="0" y="0" width="1080" height="${FLOOR_Y}" fill="#3a3350"/>${(() => { let s = ''; for (let x = 0; x < 1080; x += 70) s += `<rect x="${x}" y="0" width="30" height="${FLOOR_Y}" fill="#363049"/>`; return s; })()}${floor(0, 1080, '#2e2a33', '#28242d')}
+ <g><rect x="90" y="430" width="250" height="180" rx="10" fill="#f4f0e6" stroke="${OL}" stroke-width="8"/><path d="M120 580 Q170 480 215 540 Q250 470 310 580Z" fill="#5fc9a4" stroke="${OL}" stroke-width="6"/><circle cx="160" cy="490" r="20" fill="#f2d27a" stroke="${OL}" stroke-width="5"/></g>`,
+  // desk with monitor; monitor text ids: p+'scrL' (label), p+'scrV' (value). Secretary stands behind it at place(id,500,1190).
+  receptionDesk: (p = '', label = 'نام بیمار:', value = 'محمود') => `<g transform="translate(40 110)"><rect x="620" y="770" width="330" height="230" rx="16" fill="#2b2b33" stroke="${OL}" stroke-width="9"/><rect x="640" y="790" width="290" height="190" rx="8" fill="#e9eef0"/><rect x="760" y="1000" width="50" height="60" fill="#55565e" stroke="${OL}" stroke-width="7"/>
+  <text id="${p}scrL" x="785" y="850" font-size="38" fill="#55565e" text-anchor="middle">${label}</text>
+  <text id="${p}scrV" x="785" y="925" font-size="58" fill="${OL}" text-anchor="middle">${value}</text></g>
+ <rect x="40" y="1170" width="1000" height="220" fill="#8a5a3c" stroke="${OL}" stroke-width="9"/><rect x="20" y="1150" width="1040" height="36" rx="8" fill="#a06b48" stroke="${OL}" stroke-width="8"/>
+ <rect x="380" y="1122" width="240" height="34" rx="8" fill="#55565e" stroke="${OL}" stroke-width="7"/>`,
+  // waiting room, x 0..1080: green dotted wall, "مسواک بزنید" poster, two chairs at x 290 and 790 (sit: place(id,x,1095); legs(id,80))
+  waiting: () => `<rect x="0" y="0" width="1080" height="${FLOOR_Y}" fill="#3e5246"/>${(() => { let s = ''; for (let x = 40; x < 1080; x += 110) for (let y = 60; y < FLOOR_Y; y += 110) s += `<circle cx="${x}" cy="${y}" r="10" fill="#384a3f"/>`; return s; })()}${floor(0, 1080, '#4a3a36', '#3f312d')}
+ <g><rect x="400" y="430" width="280" height="200" rx="10" fill="#f4f0e6" stroke="${OL}" stroke-width="8"/><path d="M500 470 Q540 440 580 470 L580 530 Q540 590 500 530Z" fill="#fff" stroke="${OL}" stroke-width="6"/><text x="540" y="605" font-size="34" fill="${OL}" text-anchor="middle">مسواک بزنید</text></g>
+ ${[290, 790].map(x => `<rect x="${x - 110}" y="1110" width="220" height="40" rx="12" fill="#c96d4a" stroke="${OL}" stroke-width="8"/><rect x="${x - 110}" y="960" width="220" height="150" rx="16" fill="#c96d4a" stroke="${OL}" stroke-width="8"/><line x1="${x - 90}" y1="1150" x2="${x - 90}" y2="1380" stroke="${OL}" stroke-width="14"/><line x1="${x + 90}" y1="1150" x2="${x + 90}" y2="1380" stroke="${OL}" stroke-width="14"/>`).join('')}`,
+  // دکتر اصغر's home, morning: warm wall, window with rising sun (id p+'sun'), clock; counter drawn by SET.homeCounter after him
+  home: (p = '') => `<rect x="0" y="0" width="1080" height="${FLOOR_Y}" fill="#6a5747"/>${tiles(0, 0, 1080, FLOOR_Y, 90, '#62503f')}${floor(0, 1080, '#4a3b31', '#3f3229')}
+ <g><rect x="620" y="420" width="330" height="300" fill="#f3b46a" stroke="#e8e0d4" stroke-width="18"/><circle id="${p}sun" cx="785" cy="680" r="70" fill="#ffe08a"/><rect x="620" y="560" width="330" height="10" fill="#e8e0d4"/><rect x="780" y="420" width="10" height="300" fill="#e8e0d4"/><rect x="600" y="712" width="370" height="22" rx="6" fill="#e8e0d4" stroke="${OL}" stroke-width="6"/></g>
+ <g><circle cx="230" cy="560" r="80" fill="#f4f0e6" stroke="${OL}" stroke-width="9"/><line x1="230" y1="560" x2="230" y2="505" stroke="${OL}" stroke-width="9" stroke-linecap="round"/><line x1="230" y1="560" x2="230" y2="618" stroke="${OL}" stroke-width="6" stroke-linecap="round"/></g>`,
+  homeCounter: () => `<rect x="80" y="1150" width="920" height="240" fill="#bfa58a" stroke="${OL}" stroke-width="8"/><rect x="60" y="1130" width="960" height="34" rx="8" fill="#d8c3a8" stroke="${OL}" stroke-width="8"/>`,
+  // plain teal wall for close-ups / reaction cuts
+  plain: (col = '#33545c', line = '#2d4b52') => `<rect width="1080" height="1920" fill="${col}"/>${tiles(0, 0, 1080, 1920, 90, line)}`,
+};
+// patient reclined in the dental chair. Root at place(p+'root', 560, 1150).
+// Each frame: tf(p+'t', `rotate(${a})`) with a = -70 lying .. -28 sitting up, and tf(p+'_head', `rotate(${-a} 0 -175)`) keeps the head upright.
+const chairPatient = (p, who = MAHMOUD) => `<g id="${p}root">
+  <path d="M-40 -40 L300 -50 Q330 -50 330 -20 L330 20 L-50 26Z" fill="#7fb3c9" stroke="${OL}" stroke-width="8"/>
+  <path d="M290 -30 L360 150 L420 150" fill="none" stroke="${OL}" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/><path d="M290 -30 L360 150 L420 150" fill="none" stroke="#7fb3c9" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  ${stk(p + 'leg', [[0, -20], [250, -40], [300, 120]], who.pants, 30)}
+  <path d="M286 126 Q290 102 320 108 L352 112 Q360 140 344 144 L296 144 Q284 140 286 126Z" fill="#2e2b2b" stroke="${OL}" stroke-width="7"/>
+  <g id="${p}t"><path d="M-46 30 L-60 -330 Q-60 -360 -30 -360 L40 -360 Q70 -360 70 -330 L60 30Z" fill="#7fb3c9" stroke="${OL}" stroke-width="8"/>
+   ${person(p, { ...who, legs: false })}
+  </g></g>`;
+function reclinePatient(p, a) { tf(p + 't', `rotate(${a})`); tf(p + '_head', `rotate(${-a} 0 -175)`); }
+// round tooth close-up inset (screen space). ids: p+'crown', p+'gap', p+'ex'
+const toothInset = (p, x = 250, y = 600, s = .8) => `<g id="${p}" opacity="0"><g transform="translate(${x} ${y}) scale(${s}) translate(-760 -640)"><circle cx="760" cy="640" r="210" fill="#e9eef0" stroke="${OL}" stroke-width="10"/>
+  <clipPath id="${p}cl"><circle cx="760" cy="640" r="204"/></clipPath>
+  <g clip-path="url(#${p}cl)"><rect x="540" y="700" width="440" height="200" fill="#d98c96"/>
+   <path d="M660 860 Q650 700 690 690 L830 690 Q870 700 860 860" fill="#fff" stroke="${OL}" stroke-width="9"/>
+   <g id="${p}crown"><path d="M650 690 Q640 560 700 550 Q760 575 820 550 Q880 560 870 690Z" fill="#f2d27a" stroke="${OL}" stroke-width="9"/></g>
+   <g id="${p}gap" stroke="#d9534f" stroke-width="8" stroke-linecap="round"><line x1="900" y1="690" x2="900" y2="620"/><path d="M886 640 L900 616 L914 640" fill="none"/></g>
+  </g>
+  <text id="${p}ex" x="760" y="420" font-size="110" fill="#e0524d" text-anchor="middle" stroke="${OL}" stroke-width="5">!</text>
+ </g></g>`;
+const SVG_DEFS = `<defs><radialGradient id="vig" cx="50%" cy="45%" r="70%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".55"/></radialGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6c8" stop-opacity=".75"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></linearGradient></defs>`;
+// flashback look: wrap a scene's closing tags with this to get warm sepia + vignette
+const FLASHBACK_TINT = `<rect x="0" y="0" width="1080" height="1920" fill="#c98a3a" opacity=".16"/><rect x="0" y="0" width="1080" height="1920" fill="url(#vig)"/>`;
+
+// ---------- timeline, caption, chip ----------
+// LINES: [[start, [[chunk text, highlighted word, optional absolute start], ...]], ...] (one line = one scene)
+// Chunks without a start are spread over the line by character count.
+function lineAt(LINES, t) { let k = 0; for (let i = 0; i < LINES.length; i++) if (t >= LINES[i][0]) k = i; return k; }
+const CT = (LINES, l, c) => LINES[l][1][c][2] !== undefined ? LINES[l][1][c][2] : LINES[l][0];
+function caption(LINES, END, t) {
+  const k = lineAt(LINES, t), ST = LINES.map(l => l[0]);
+  const lEnd = k < ST.length - 1 ? ST[k + 1] : END - 1.2, ch = LINES[k][1];
+  const tot = ch.reduce((a, c) => a + c[0].length, 0); let acc = ST[k], ci = 0;
+  for (let i = 0; i < ch.length; i++) { const s0 = ch[i][2] !== undefined ? ch[i][2] : acc; if (t >= s0) ci = i; acc = s0 + (lEnd - ST[k]) * ch[i][0].length / tot; }
+  const [txt, hl] = ch[ci];
+  $('cap').innerHTML = `<span class="box">${hl ? txt.replace(hl, `<b>${hl}</b>`) : txt}</span>`;
+  const cs = ch[ci][2] !== undefined ? ch[ci][2] : ST[k];
+  $('cap').firstChild.style.transform = `scale(${.9 + .1 * back(P(t, cs, cs + .18))})`;
+  return k;
+}
+function chip(html) { const c = $('chip'); c.style.display = html ? '' : 'none'; if (html) c.innerHTML = html; }
+// quick white-ish flash at each scene change: call with time since the line started
+function cutFlash(lt) { $('fade').style.opacity = lt < .12 ? (1 - lt / .12) * .6 : 0; }
