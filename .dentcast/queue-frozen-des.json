@@ -807,5 +807,23 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "sharehub/share-67": {
+    "queue_ref": "queue/36-sharehub-from-paper-to-pixels-occlusal-analysis",
+    "record_sha256": "888603c9cd1a6cd1e5995f3530e7a308584da70aa03662e8a0e38c3a996878d3",
+    "installed_at": "2026-12-03",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }
