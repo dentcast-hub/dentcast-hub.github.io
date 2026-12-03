@@ -34,7 +34,7 @@ svg text{font-family:V;font-weight:900}
 // ===== timeline: times come from the retimed voice (README.md, «صدا») =====
 const LINES=[
  [0,  [["دکتر اصغر مطمئنه.","مطمئنه"],["همیشه مطمئنه.","همیشه",1.4]]],
- [3,  [["آقای اصغری هم مطمئنه","اصغری"],["که اسم رو درست نوشته.","درست",4.3]]],
+ [3,  [["صغرا خانم هم مطمئنه","صغرا"],["که اسم رو درست نوشته.","درست",4.3]]],
  [6,  [["آقا مخمود؟","مخمود"]]],
 ];
 const END=9;
@@ -42,7 +42,7 @@ const END=9;
 // ===== scenes: one <g> per scene, each with its own camera group =====
 let S=SVG_DEFS;
 S+=`<g id="s0"><g id="c0">${SET.operatory()}<g id="DRroot">${person('DR',DR_ASGHAR)}</g>${chairPatient('PL')}</g></g>`;
-S+=`<g id="s1" opacity="0"><g id="c1">${SET.reception()}<g id="SEroot">${person('SE',ASGHARI)}</g>${SET.receptionDesk('r','نام بیمار:','مخمود')}</g></g>`;
+S+=`<g id="s1" opacity="0"><g id="c1">${SET.reception()}<g id="SEroot">${person('SE',SOGHRA)}</g>${SET.receptionDesk('r','نام بیمار:','مخمود')}</g></g>`;
 S+=`<g id="s2" opacity="0"><g id="c2">${SET.waiting()}<g id="PAroot">${person('PA',MAHMOUD)}</g>${bubble('bw','آقای مخمود؟',30,560,62,60)}</g></g>`;
 $('v').innerHTML=S;
 

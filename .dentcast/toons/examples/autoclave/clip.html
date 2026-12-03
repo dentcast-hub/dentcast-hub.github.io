@@ -75,7 +75,7 @@ function person(id,o){
   s+=`<path id="${id}_shR" d="M62 172 Q62 152 36 154 L14 156 Q8 186 20 188 L58 188 Q66 186 62 172Z" fill="${o.shoe||'#f4f4f2'}" stroke="${OL}" stroke-width="7"/>`;
  }
  s+=o.behind||'';
- s+=`<path d="M-48 -168 Q0 -178 48 -168 Q70 -160 76 -126 L58 -116 L62 0 L-62 0 L-58 -116 L-76 -126 Q-70 -160 -48 -168Z" fill="${o.shirt}" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/>`;
+ s+=`<path d="${o.body||'M-48 -168 Q0 -178 48 -168 Q70 -160 76 -126 L58 -116 L62 0 L-62 0 L-58 -116 L-76 -126 Q-70 -160 -48 -168Z'}" fill="${o.shirt}" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/>`;
  s+=o.torso||'';
  s+=`<g id="${id}_head"><g>${o.headBack||''}</g><circle cx="0" cy="${HY}" r="${HR}" fill="${SK}" stroke="${OL}" stroke-width="8"/><g id="${id}_f"></g><g>${o.headX||''}</g></g>`;
  for(const sd of ['L','R']){const x=sd=='L'?-56:56;
@@ -142,10 +142,16 @@ const PAT={shirt:'#8a5a3c',pants:'#4a5866',
  headX:`<path d="M-100 ${HY+6} Q-108 ${HY-34} -86 ${HY-56} Q-80 ${HY-26} -96 ${HY+12}Z" fill="#b9b9b9" stroke="${OL}" stroke-width="6"/><path d="M100 ${HY+6} Q108 ${HY-34} 86 ${HY-56} Q80 ${HY-26} 96 ${HY+12}Z" fill="#b9b9b9" stroke="${OL}" stroke-width="6"/>
  <path d="M-46 ${HY+34} Q-30 ${HY+16} 0 ${HY+26} Q30 ${HY+16} 46 ${HY+34} Q40 ${HY+44} 0 ${HY+38} Q-40 ${HY+44} -46 ${HY+34}Z" fill="#9a9a9a" stroke="${OL}" stroke-width="6"/><path d="M-40 ${HY-82} Q-20 ${HY-92} 0 ${HY-90}" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/>`,
  torso:`<path d="M-6 -168 L-26 -120 L0 -96 L26 -120 L6 -168Z" fill="#e8dcc6" stroke="${OL}" stroke-width="6"/><line x1="-40" y1="-166" x2="50" y2="-10" stroke="#5a3a26" stroke-width="10"/>`};
-const SEC={shirt:'#6f7d8c',pants:'#3a3a44',
- headX:`<path d="M-96 ${HY-14} Q-104 ${HY-106} 0 ${HY-104} Q104 ${HY-106} 96 ${HY-14} Q84 ${HY-62} 40 ${HY-64} Q0 ${HY-56} -40 ${HY-64} Q-84 ${HY-62} -96 ${HY-14}Z" fill="#1f1d24" stroke="${OL}" stroke-width="7"/>
- <path d="M-62 ${HY+40} Q-48 ${HY+8} 0 ${HY+22} Q48 ${HY+8} 62 ${HY+40} Q66 ${HY+56} 52 ${HY+52} Q30 ${HY+38} 0 ${HY+40} Q-30 ${HY+38} -52 ${HY+52} Q-66 ${HY+56} -62 ${HY+40}Z" fill="#1f1d24" stroke="${OL}" stroke-width="6"/>`,
- torso:`<path d="M-30 -172 L0 -140 L30 -172" fill="none" stroke="${OL}" stroke-width="7"/>`};
+const SEC = {
+  shirt: '#9a6b8f', pants: '#3a3a44', shoe: '#2e2b2b',
+  body: 'M-58 -172 Q0 -184 58 -172 Q100 -162 118 -116 Q140 -60 128 -10 Q120 16 84 18 L-84 18 Q-120 16 -128 -10 Q-140 -60 -118 -116 Q-100 -162 -58 -172Z',
+  headBack: `<path d="M-120 ${HY + 30} Q-128 ${HY - 124} 0 ${HY - 126} Q128 ${HY - 124} 120 ${HY + 30} Q118 ${HY + 96} 86 ${HY + 128} L-86 ${HY + 128} Q-118 ${HY + 96} -120 ${HY + 30}Z" fill="#2c2f45" stroke="${OL}" stroke-width="8"/>`,
+  headX: `<path d="M-100 ${HY - 6} Q-104 ${HY - 108} 0 ${HY - 108} Q104 ${HY - 108} 100 ${HY - 6} Q92 ${HY - 62} 0 ${HY - 64} Q-92 ${HY - 62} -100 ${HY - 6}Z" fill="#2c2f45" stroke="${OL}" stroke-width="7"/>
+ <ellipse cx="-62" cy="${HY + 22}" rx="20" ry="13" fill="#e88a8a" opacity=".75"/><ellipse cx="62" cy="${HY + 22}" rx="20" ry="13" fill="#e88a8a" opacity=".75"/>
+ <ellipse cx="0" cy="${HY + 22}" rx="17" ry="14" fill="#f0c9b8" stroke="${OL}" stroke-width="5"/><rect x="-22" y="${HY - 60}" width="44" height="11" rx="5" fill="${OL}"/>
+ <circle cx="46" cy="${HY + 50}" r="8" fill="#5a3a26"/><circle cx="50" cy="${HY + 46}" r="2" fill="#5a3a26"/><path d="M-46 ${HY + 90} Q0 ${HY + 116} 46 ${HY + 90}" fill="none" stroke="${OL}" stroke-width="7" stroke-linecap="round" opacity=".7"/>`,
+  torso: `<path d="M-30 -170 L0 -136 L30 -170" fill="#2c2f45" stroke="${OL}" stroke-width="6"/><circle cx="0" cy="-100" r="6" fill="#e0b43a" stroke="${OL}" stroke-width="3"/><circle cx="0" cy="-60" r="6" fill="#e0b43a" stroke="${OL}" stroke-width="3"/>`
+};
 const HOOD={shirt:'#d9823b',pants:'#3a4f6a',
  headBack:`<path d="M-118 ${HY+40} Q-130 ${HY-120} 0 ${HY-124} Q130 ${HY-120} 118 ${HY+40} Q60 ${HY+100} 0 ${HY+96} Q-60 ${HY+100} -118 ${HY+40}Z" fill="#d9823b" stroke="${OL}" stroke-width="8"/>`};
 
