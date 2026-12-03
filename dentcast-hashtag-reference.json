@@ -264,7 +264,7 @@
     "#اینسایت"
    ],
    "co_tags": [],
-   "count": 138,
+   "count": 139,
    "content_ids": [
     "episodes/episode-122-1",
     "episodes/episode-122-2",
@@ -403,7 +403,8 @@
     "insight/insight-119",
     "insight/insight-120",
     "insight/insight-121",
-    "insight/insight-122"
+    "insight/insight-122",
+    "insight/insight-123"
    ]
   },
   {
@@ -3328,6 +3329,39 @@
    ]
   },
   {
+   "key": "قالبگیری",
+   "tag": "#قالبگیری",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "ثبتِ وضعیتِ دهان برای ساختِ کار — چترِ عامِ قالب‌گیری.",
+   "use_when": "همراه تگ مشخص‌ترِ تکنیک بیاید، نه به‌تنهایی.",
+   "aliases": [
+    "impression",
+    "ایمپرشن",
+    "قالب گیری"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 15,
+   "content_ids": [
+    "episodes/episode-20",
+    "episodes/episode-21",
+    "notecast/episode-20",
+    "notecast/episode-21",
+    "metanotes/meta-9",
+    "insight/insight-34",
+    "dentai/dentai-20",
+    "insight/insight-75",
+    "insight/insight-80",
+    "insight/insight-83",
+    "sharehub/share-54",
+    "insight/insight-109",
+    "insight/insight-110",
+    "insight/insight-111",
+    "insight/insight-123"
+   ]
+  },
+  {
    "key": "کامپوزیت",
    "tag": "#کامپوزیت",
    "domain": "clinical",
@@ -3504,38 +3538,6 @@
     "insight/insight-27",
     "dentai/dentai-25",
     "episodes/episode-159-1"
-   ]
-  },
-  {
-   "key": "قالبگیری",
-   "tag": "#قالبگیری",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "ثبتِ وضعیتِ دهان برای ساختِ کار — چترِ عامِ قالب‌گیری.",
-   "use_when": "همراه تگ مشخص‌ترِ تکنیک بیاید، نه به‌تنهایی.",
-   "aliases": [
-    "impression",
-    "ایمپرشن",
-    "قالب گیری"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 14,
-   "content_ids": [
-    "episodes/episode-20",
-    "episodes/episode-21",
-    "notecast/episode-20",
-    "notecast/episode-21",
-    "metanotes/meta-9",
-    "insight/insight-34",
-    "dentai/dentai-20",
-    "insight/insight-75",
-    "insight/insight-80",
-    "insight/insight-83",
-    "sharehub/share-54",
-    "insight/insight-109",
-    "insight/insight-110",
-    "insight/insight-111"
    ]
   },
   {
@@ -6241,6 +6243,34 @@
    ]
   },
   {
+   "key": "خطای_قالبگیری",
+   "tag": "#خطای_قالبگیری",
+   "domain": null,
+   "words": 2,
+   "definition": "خطایی که در مرحله‌ی ثبت وارد کار می‌شود و بعداً دیده می‌شود.",
+   "use_when": "مقاله منشأ خطا را به قالب‌گیری برگرداند.",
+   "aliases": [
+    "خطای قالب",
+    "ایمپرشن اشتباه",
+    "impression error",
+    "خطای ایمپرشن",
+    "impression distortion",
+    "دیستورشن قالب"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "chairside/chairside-12",
+    "insight/insight-75",
+    "insight/insight-109",
+    "insight/insight-110",
+    "insight/insight-111",
+    "insight/insight-113",
+    "insight/insight-123"
+   ]
+  },
+  {
    "key": "خطای_لابراتوار",
    "tag": "#خطای_لابراتوار",
    "domain": "clinical",
@@ -7013,33 +7043,6 @@
     "insight/insight-112",
     "sharehub/share-56",
     "sharehub/share-61"
-   ]
-  },
-  {
-   "key": "خطای_قالبگیری",
-   "tag": "#خطای_قالبگیری",
-   "domain": null,
-   "words": 2,
-   "definition": "خطایی که در مرحله‌ی ثبت وارد کار می‌شود و بعداً دیده می‌شود.",
-   "use_when": "مقاله منشأ خطا را به قالب‌گیری برگرداند.",
-   "aliases": [
-    "خطای قالب",
-    "ایمپرشن اشتباه",
-    "impression error",
-    "خطای ایمپرشن",
-    "impression distortion",
-    "دیستورشن قالب"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "chairside/chairside-12",
-    "insight/insight-75",
-    "insight/insight-109",
-    "insight/insight-110",
-    "insight/insight-111",
-    "insight/insight-113"
    ]
   },
   {
@@ -13817,6 +13820,26 @@
    ]
   },
   {
+   "key": "ترای_این",
+   "tag": "#ترای_این",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "مرحله‌ی امتحانِ کار پیش از سمان.",
+   "use_when": "مقاله ارزیابیِ حین ترای‌این را موضوع کند.",
+   "aliases": [
+    "try in",
+    "امتحان روکش",
+    "پروو"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "insight/insight-44",
+    "insight/insight-123"
+   ]
+  },
+  {
    "key": "ترمیم_مستقیم",
    "tag": "#ترمیم_مستقیم",
    "domain": "clinical",
@@ -14377,6 +14400,29 @@
    "content_ids": [
     "episodes/episode-111-1",
     "photocast/episode-3"
+   ]
+  },
+  {
+   "key": "راک_روکش",
+   "tag": "#راک_روکش",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "تکان/لِنگی روکش روی تراش هنگام امتحان — علامت است، نه علت.",
+   "use_when": "مقاله راک را ببیند و علتش را دنبال کند.",
+   "aliases": [
+    "crown rocking",
+    "لق زدن روکش",
+    "تکان روکش",
+    "راکینگ روکش",
+    "راکینگ",
+    "rocking crown"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "dentcast-plus/video-3",
+    "insight/insight-123"
    ]
   },
   {
@@ -18745,25 +18791,6 @@
    ]
   },
   {
-   "key": "ترای_این",
-   "tag": "#ترای_این",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "مرحله‌ی امتحانِ کار پیش از سمان.",
-   "use_when": "مقاله ارزیابیِ حین ترای‌این را موضوع کند.",
-   "aliases": [
-    "try in",
-    "امتحان روکش",
-    "پروو"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "insight/insight-44"
-   ]
-  },
-  {
    "key": "ترتیب_تراش",
    "tag": "#ترتیب_تراش",
    "domain": "clinical",
@@ -19887,28 +19914,6 @@
    "count": 1,
    "content_ids": [
     "insight/insight-52"
-   ]
-  },
-  {
-   "key": "راک_روکش",
-   "tag": "#راک_روکش",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "تکان/لِنگی روکش روی تراش هنگام امتحان — علامت است، نه علت.",
-   "use_when": "مقاله راک را ببیند و علتش را دنبال کند.",
-   "aliases": [
-    "crown rocking",
-    "لق زدن روکش",
-    "تکان روکش",
-    "راکینگ روکش",
-    "راکینگ",
-    "rocking crown"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "dentcast-plus/video-3"
    ]
   },
   {
