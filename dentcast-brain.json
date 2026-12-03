@@ -20155,5 +20155,32 @@
       "secondary": [],
       "subtopic": "strategies"
     }
+  },
+  {
+    "type": "sharehub",
+    "id": "67",
+    "title": "اکلوژن را با چه ابزاری بررسی کنیم؟",
+    "caption": "از کاغذ آرتیکولیشن تا ثبت دیجیتال حرکت فک، هر ابزار به کدام سؤال بالینی جواب می‌دهد؟",
+    "author": "دکتر فواد شهابیان",
+    "source": "https://dentcast.org",
+    "hashtags": [
+      "#مرور_منابع",
+      "#Curated_Content",
+      "#اکلوژن"
+    ],
+    "keywords": [
+      "occlusal analysis",
+      "articulating paper",
+      "shimstock",
+      "T-Scan",
+      "intraoral scanner",
+      "jaw tracking"
+    ],
+    "url": "/sharehub/share-67.html",
+    "pillar": {
+      "primary": "occlusion",
+      "secondary": [],
+      "subtopic": "occlusal-analysis-adjustment"
+    }
   }
 ]
