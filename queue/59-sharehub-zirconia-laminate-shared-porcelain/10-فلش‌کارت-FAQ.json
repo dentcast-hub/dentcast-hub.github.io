@@ -1,0 +1,124 @@
+{
+ "definedTermSets": [
+  {
+   "@context": "https://schema.org",
+   "@type": "DefinedTermSet",
+   "@id": "{{PAGE_URL}}#flashcards",
+   "hasDefinedTerm": [
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c1",
+     "name": "ضریب انبساط حرارتی (CTE)",
+     "description": "CTE مقدار انبساط ماده با گرم شدن و انقباض آن با سرد شدن را نشان می‌دهد.",
+     "source": "authored"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c2",
+     "name": "قاعدهٔ CTE پرسلن و کور",
+     "description": "پرسلن باید کمی کمتر از کور منقبض شود تا موقع سرد شدن فشرده شود.",
+     "source": "authored"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c3",
+     "name": "مزیت پرسلن فشرده",
+     "description": "پرسلنی که زیر فشار است سخت‌تر ترک می‌خورد.",
+     "source": "authored"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c4",
+     "name": "اختلاف زیاد CTE پرسلن و کور",
+     "description": "اگر اختلاف انقباض پرسلن و کور زیاد باشد، دو لایه در مرزشان از هم جدا می‌شوند.",
+     "source": "authored"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c5",
+     "name": "لوسایت در پرسلن PFM و پرسلن زیرکونیا",
+     "description": "پرسلن PFM لوسایت دارد، ولی پرسلن زیرکونیا بدون لوسایت است.",
+     "source": "authored"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c6",
+     "name": "پرسلن PFM روی زیرکونیا",
+     "description": "چون پرسلن PFM بیشتر از کور زیرکونیا منقبض می‌شود، در آن نیروی کششی (Tensile) می‌ماند.",
+     "source": "authored"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c7",
+     "name": "پیامد تنش کششی در پرسلن روی زیرکونیا",
+     "description": "نتیجهٔ تنش کششی در پرسلن می‌تواند ترک و چیپ شدن پرسلن روی زیرکونیا باشد.",
+     "source": "authored"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c8",
+     "name": "پرسلن مشترک برای روکش زیرکونیا و لمینیت",
+     "description": "پرسلن مشترک باید هم برای زیرکونیا ساخته شده باشد و هم بتوان لمینیت را با آن ساخت.",
+     "source": "authored"
+    }
+   ]
+  }
+ ],
+ "faqPages": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "@id": "{{PAGE_URL}}#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "آیا پرسلن باید کمی کمتر از کور منقبض شود؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "بله؛ در این حالت کور موقع سرد شدن پرسلن را با خودش جمع می‌کند و پرسلن فشرده می‌شود."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "آیا پرسلن PFM برای لایه‌گذاری روی زیرکونیا مناسب است؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "خیر؛ پرسلن PFM بیشتر از کور زیرکونیا منقبض می‌شود و در آن نیروی کششی می‌ماند."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "آیا پرسلن زیرکونیا لوسایت دارد؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "خیر؛ پرسلن PFM لوسایت دارد، ولی پرسلن زیرکونیا بدون لوسایت است."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "آیا زیرکونیا کمتر از آلیاژهای PFM منقبض می‌شود؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "بله؛ زیرکونیا موقع سرد شدن کمتر از آلیاژهای PFM منقبض می‌شود."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "آیا تنش کششی در پرسلن روی زیرکونیا می‌تواند به چیپ شدن آن برسد؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "بله؛ نتیجهٔ آن می‌تواند ترک و چیپ شدن پرسلن روی زیرکونیا باشد."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "آیا پرسلنی هست که هم روی زیرکونیا و هم روی لیتیوم دی‌سیلیکات پخته شود؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "بله؛ در یک پتنت آمریکایی پرسلنی معرفی شده که روی هر دو پخته می‌شود تا رنگ دو رستوریشن کنار هم یکدست شود."
+     }
+    }
+   ]
+  }
+ ]
+}
