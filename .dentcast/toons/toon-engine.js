@@ -40,7 +40,7 @@ function person(id, o) {
   s += o.behind || '';
   s += `<path d="${o.body || 'M-48 -168 Q0 -178 48 -168 Q70 -160 76 -126 L58 -116 L62 0 L-62 0 L-58 -116 L-76 -126 Q-70 -160 -48 -168Z'}" fill="${o.shirt}" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/>`;
   s += o.torso || '';
-  s += `<g id="${id}_head"><g>${o.headBack || ''}</g><circle cx="0" cy="${HY}" r="${HR}" fill="${SK}" stroke="${OL}" stroke-width="8"/><g id="${id}_f"></g><g>${o.headX || ''}</g></g>`;
+  s += `<g id="${id}_head"><g>${o.headBack || ''}</g><circle cx="0" cy="${HY}" r="${HR}" fill="${SK}" stroke="${OL}" stroke-width="8"/><g>${o.headSkin || ''}</g><g id="${id}_f"></g><g>${o.headX || ''}</g></g>`;
   for (const sd of ['L', 'R']) {
     const x = sd == 'L' ? -56 : 56;
     s += `<g id="${id}_arm${sd}">` + stk(id + '_a' + sd, [[x, SHY], [x, -60], [x, -20]], o.arm || SK, 12) +
@@ -137,6 +137,23 @@ const SOGHRA = {
  <circle cx="46" cy="${HY + 50}" r="8" fill="#5a3a26"/><circle cx="50" cy="${HY + 46}" r="2" fill="#5a3a26"/><path d="M-46 ${HY + 90} Q0 ${HY + 116} 46 ${HY + 90}" fill="none" stroke="${OL}" stroke-width="7" stroke-linecap="round" opacity=".7"/>`,
   torso: `<path d="M-30 -170 L0 -136 L30 -170" fill="#2c2f45" stroke="${OL}" stroke-width="6"/><circle cx="0" cy="-100" r="6" fill="#e0b43a" stroke="${OL}" stroke-width="3"/><circle cx="0" cy="-60" r="6" fill="#e0b43a" stroke="${OL}" stroke-width="3"/>`
 };
+// کاپیتان دنت‌کست: DentCast's own hero (never a copy of an existing superhero). Navy suit in the logo colour
+// #112b48, white clinic-coat cape, white eye mask band, chest badge with the DentCast D-and-microphone mark.
+// He flies in at the end of a patient-awareness clip and says the correct, sourced message.
+const CAPTAIN = {
+  shirt: '#112b48', pants: '#112b48', hand: '#f4f4f2', arm: '#112b48', shoe: '#0b1d33',
+  behind: `<path d="M-58 -170 Q-104 -60 -96 70 Q-30 90 20 76 Q70 96 124 60 Q104 -50 58 -170Z" fill="#f4f4f2" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/><path d="M-78 50 Q-70 -20 -56 -90 M96 40 Q84 -20 66 -90" fill="none" stroke="#c9d3dc" stroke-width="6" stroke-linecap="round"/>`,
+  headSkin: `<path d="M-92 ${HY - 36} Q0 ${HY - 52} 92 ${HY - 36} L96 ${HY + 8} Q0 ${HY - 6} -96 ${HY + 8}Z" fill="#112b48"/>`,
+  headX: `<path d="M-90 ${HY - 38} Q-96 ${HY - 106} 0 ${HY - 106} Q96 ${HY - 106} 90 ${HY - 38} Q60 ${HY - 70} 10 ${HY - 66} Q30 ${HY - 92} -20 ${HY - 70} Q-70 ${HY - 68} -90 ${HY - 38}Z" fill="#1f1d24" stroke="${OL}" stroke-width="7"/>`,
+  torso: `<path d="M-60 -168 Q-44 -150 -34 -120 M60 -168 Q44 -150 34 -120" fill="none" stroke="#f4f4f2" stroke-width="12" stroke-linecap="round"/>
+ <circle cx="0" cy="-96" r="38" fill="#f4f4f2" stroke="${OL}" stroke-width="6"/>
+ <path d="M-20 -122 L4 -122 Q30 -122 30 -96 Q30 -70 4 -70 L-6 -70 Q8 -78 10 -88 L-20 -88Z" fill="#112b48"/>
+ <rect x="-6" y="-116" width="12" height="20" rx="6" fill="#f4f4f2"/><path d="M-12 -104 Q-12 -90 0 -90 Q12 -90 12 -104" fill="none" stroke="#f4f4f2" stroke-width="3"/>
+ <rect x="-62" y="-26" width="124" height="16" rx="4" fill="#f4f4f2" stroke="${OL}" stroke-width="5"/><rect x="-12" y="-30" width="24" height="24" rx="5" fill="#5fc9a4" stroke="${OL}" stroke-width="5"/>`
+};
+// entrance effects for the captain: speed lines (rotate the group to the flight direction) and a landing flash
+const speedLines = id => `<g id="${id}" opacity="0" stroke="#f4f4f2" stroke-width="10" stroke-linecap="round">${[-90, -40, 10, 60, 110].map((y, i) => `<line x1="${-60 - i * 14}" y1="${y}" x2="${-60 - i * 14}" y2="${y - 260 - i * 30}"/>`).join('')}</g>`;
+const heroFlash = id => `<g id="${id}" opacity="0"><circle r="170" fill="#f2d27a" opacity=".35"/>${[...Array(12)].map((_, i) => { const a = i / 12 * Math.PI * 2; return `<line x1="${Math.cos(a) * 120}" y1="${Math.sin(a) * 120}" x2="${Math.cos(a) * 220}" y2="${Math.sin(a) * 220}" stroke="#f2d27a" stroke-width="12" stroke-linecap="round"/>`; }).join('')}</g>`;
 // extras for one-off roles (never a recurring character): recolour with {...EXTRA, shirt:'#...'}
 const EXTRA_HOODIE = {
   shirt: '#d9823b', pants: '#3a4f6a',
