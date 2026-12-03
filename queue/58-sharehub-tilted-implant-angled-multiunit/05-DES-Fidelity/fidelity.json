@@ -1,0 +1,401 @@
+{
+ "des_version": "3.7",
+ "mode": "FIDELITY",
+ "scope": "POOLED",
+ "text_basis": "ABSTRACT_ONLY",
+ "claims": [
+  {
+   "id": "u1",
+   "claim_quote": "ایمپلنت کج و مالتی یونیت زاویه‌دار: نیرو کجا می‌رود؟",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u2",
+   "claim_quote": "گاهی ایمپلنت عمداً کج گذاشته می‌شود تا از استخوان موجود استفاده شود، مثل ایمپلنت‌های دیستال در all-on-4 یا ایمپلنت زایگوما، و اباتمنت مالتی یونیت زاویه‌دار مسیر پروتز را اصلاح می‌کند.",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "However, anatomic limitations sometimes make nonparallel implants necessary.",
+   "source_ref": "S5",
+   "note": "half on angled multi-unit abutments correcting the prosthetic path: not addressed in the abstract (NOT_ASSESSABLE); other sources: S9: MATCHES"
+  },
+  {
+   "id": "u3",
+   "claim_quote": "در این حالت نیروی جویدن دیگر در راستای محور ایمپلنت وارد نمی‌شود.",
+   "verdict": "NOT_ASSESSABLE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_ASSESSABLE, S2: NOT_ASSESSABLE, S3: NOT_ASSESSABLE, S4: NOT_ASSESSABLE, S5: NOT_ASSESSABLE, S6: NOT_ASSESSABLE, S7: NOT_ASSESSABLE, S8: NOT_ASSESSABLE, S9: NOT_ASSESSABLE, S10: NOT_ASSESSABLE, S11: NOT_ASSESSABLE, S12: NOT_ASSESSABLE, S13: NOT_ASSESSABLE, S14: NOT_ASSESSABLE, S15: NOT_ASSESSABLE, S17: NOT_ASSESSABLE, S19: NOT_ASSESSABLE"
+  },
+  {
+   "id": "u4",
+   "claim_quote": "۱.",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u5",
+   "claim_quote": "کج بودن ایمپلنت چه فرقی در نیرو ایجاد می‌کند؟",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u6",
+   "claim_quote": "در ایمپلنت عمودی، بیشتر نیرو در راستای محور ایمپلنت منتقل می‌شود.",
+   "verdict": "NOT_ASSESSABLE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_ASSESSABLE, S2: NOT_ASSESSABLE, S3: NOT_ASSESSABLE, S4: NOT_ASSESSABLE, S5: NOT_ASSESSABLE, S6: NOT_ASSESSABLE, S7: NOT_ASSESSABLE, S8: NOT_ASSESSABLE, S9: NOT_ASSESSABLE, S10: NOT_ASSESSABLE, S11: NOT_ASSESSABLE, S12: NOT_ASSESSABLE, S13: NOT_ASSESSABLE, S14: NOT_ASSESSABLE, S15: NOT_ASSESSABLE, S17: NOT_ASSESSABLE, S19: NOT_ASSESSABLE"
+  },
+  {
+   "id": "u7",
+   "claim_quote": "وقتی ایمپلنت کج باشد، بخشی از نیرو عمود بر محور وارد می‌شود و اثر خمشی دارد.",
+   "verdict": "NOT_ASSESSABLE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_ASSESSABLE, S2: NOT_ASSESSABLE, S3: NOT_ASSESSABLE, S4: NOT_ASSESSABLE, S5: NOT_ASSESSABLE, S6: NOT_ASSESSABLE, S7: NOT_ASSESSABLE, S8: NOT_ASSESSABLE, S9: NOT_ASSESSABLE, S10: NOT_ASSESSABLE, S11: NOT_ASSESSABLE, S12: NOT_ASSESSABLE, S13: NOT_ASSESSABLE, S14: NOT_ASSESSABLE, S15: NOT_ASSESSABLE, S17: NOT_ASSESSABLE, S19: NOT_ASSESSABLE"
+  },
+  {
+   "id": "u8",
+   "claim_quote": "در مدل اجزای محدود (Finite Element)، هرچه زاویه بیشتر باشد تنش در استخوان، ایمپلنت و پیچ پروتزی هم بیشتر است [۲].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "Increased inclination of the implants resulted in higher stress concentration in the bone tissue, implants, and prosthetic screws.",
+   "source_ref": "S2",
+   "note": "other sources: S1: REVERSED, S3: REVERSED, S5: ALTERED, S15: REVERSED, S17: ALTERED"
+  },
+  {
+   "id": "u9",
+   "claim_quote": "در یک محاسبه مثلثاتی ساده (نه یافته یک مطالعه)، از ۱۰۰ نیوتن نیروی عمودی در زاویه ۳۰ درجه ۵۰ نیوتن و در ۴۵ درجه حدود ۷۱ نیوتن خمشی است.",
+   "verdict": "NOT_ASSESSABLE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_ASSESSABLE, S2: NOT_ASSESSABLE, S3: NOT_ASSESSABLE, S4: NOT_ASSESSABLE, S5: AUTHOR_VIEW, S6: NOT_ASSESSABLE, S7: NOT_ASSESSABLE, S8: NOT_ASSESSABLE, S9: NOT_ASSESSABLE, S10: NOT_ASSESSABLE, S11: NOT_ASSESSABLE, S12: NOT_ASSESSABLE, S13: NOT_ASSESSABLE, S14: NOT_ASSESSABLE, S15: NOT_ASSESSABLE, S17: AUTHOR_VIEW, S19: NOT_ASSESSABLE"
+  },
+  {
+   "id": "u10",
+   "claim_quote": "۲.",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u11",
+   "claim_quote": "این نیرو به استخوان آسیب می‌زند یا به اجزای پروتز؟",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u12",
+   "claim_quote": "شواهد موجود بیشتر به اجزای پروتز اشاره دارد.",
+   "verdict": "NOT_ASSESSABLE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_ASSESSABLE, S2: NOT_ASSESSABLE, S3: NOT_ASSESSABLE, S4: NOT_ASSESSABLE, S5: NOT_ASSESSABLE, S6: NOT_ASSESSABLE, S7: NOT_ASSESSABLE, S8: NOT_ASSESSABLE, S9: NOT_ASSESSABLE, S10: NOT_ASSESSABLE, S11: NOT_ASSESSABLE, S12: NOT_ASSESSABLE, S13: NOT_ASSESSABLE, S14: NOT_ASSESSABLE, S15: NOT_ASSESSABLE, S17: NOT_ASSESSABLE, S19: NOT_ASSESSABLE"
+  },
+  {
+   "id": "u13",
+   "claim_quote": "زاویه ایمپلنت و کانتی‌لور تحلیل استخوان مارژینال را به طور معنی‌دار تغییر نداده‌اند [۴، ۶]، ولی کانتی‌لور عوارض مکانیکی را به طور معنی‌دار بیشتر کرده است [۶].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "There were no apparent significant effects of tilted dental implants on the occurrence of marginal bone loss (MD 0.03, 95% CI -0.03 to 0.08; P=0.32).",
+   "source_ref": "S4",
+   "note": "implant-angle half matches the Results sentence (stated plainly; the Conclusions sentence hedges it with 'might'); the cantilever halves (no MBL effect, more mechanical complications) are not addressed in this abstract; other sources: S6: MATCHES, S7: ALTERED, S14: ALTERED, S19: MATCHES"
+  },
+  {
+   "id": "u14",
+   "claim_quote": "شایع‌ترین این عوارض شکستگی‌های کوچک پرسلن و شل شدن پیچ است [۷].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "The most common complications were minor porcelain fractures and bridge-screw loosening.",
+   "source_ref": "S7",
+   "note": "other sources: S19: ALTERED"
+  },
+  {
+   "id": "u15",
+   "claim_quote": "تنها استثنا ماگزیلا است که در آن ایمپلنت‌های کج بیشتر از دست رفته‌اند [۴].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "A statistically significant difference was found for implant failures when studies evaluating implants inserted in maxillae only were pooled (RR 1.70, 95% CI 1.05-2.74; P=0.03), the same not happening for the mandible (RR 0.77, 95% CI 0.39-1.52; P=0.45).",
+   "source_ref": "S4",
+   "note": "«تنها» restates the source's own exclusion: significant in maxilla, not in mandible, and not significant overall"
+  },
+  {
+   "id": "u16",
+   "claim_quote": "۳.",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u17",
+   "claim_quote": "چرا پیچ‌ها درگیر می‌شوند؟",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u18",
+   "claim_quote": "پیچ پروتزی پروتز را روی اباتمنت نگه می‌دارد و باید در برابر مؤلفه خمشی نیرو مقاومت کند.",
+   "verdict": "NOT_ASSESSABLE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_ASSESSABLE, S2: NOT_ASSESSABLE, S3: NOT_ASSESSABLE, S4: NOT_ASSESSABLE, S5: NOT_ASSESSABLE, S6: NOT_ASSESSABLE, S7: NOT_ASSESSABLE, S8: NOT_ASSESSABLE, S9: NOT_ASSESSABLE, S10: NOT_ASSESSABLE, S11: NOT_ASSESSABLE, S12: NOT_ASSESSABLE, S13: NOT_ASSESSABLE, S14: NOT_ASSESSABLE, S15: NOT_ASSESSABLE, S17: NOT_ASSESSABLE, S19: NOT_ASSESSABLE"
+  },
+  {
+   "id": "u19",
+   "claim_quote": "به همین دلیل با بیشتر شدن زاویه ایمپلنت تنش پیچ پروتزی بالا می‌رود [۲] و با مایل‌تر شدن بار، پیچ اباتمنت در آزمایش راحت‌تر شل می‌شود [۸].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "Increased inclination of the implants resulted in higher stress concentration in the bone tissue, implants, and prosthetic screws.",
+   "source_ref": "S2",
+   "note": "inference judged on its conclusion; the premise (u18) is not compared. Second half (abutment screw loosening under more oblique load) is NOT_ASSESSABLE: abstract reports stress, not loosening; other sources: S8: MATCHES, S15: REVERSED"
+  },
+  {
+   "id": "u20",
+   "claim_quote": "درباره خود اباتمنت‌های زاویه‌دار، نتایج آزمایشگاهی یک‌دست نیست [۹].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "However, other articles reported nonsignificant differences in screw loosening because of angulation after cyclic loading (P>.05).",
+   "source_ref": "S9"
+  },
+  {
+   "id": "u21",
+   "claim_quote": "۴.",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u22",
+   "claim_quote": "اسپلینت کردن شل شدن پیچ را کم می‌کند؟",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u23",
+   "claim_quote": "احتمالاً بله، ولی شواهد مستقیم برای ایمپلنت زاویه‌دار محدود است.",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "Results of this prospective 3-year study of splinted ipsilateral and nonsplinted contralateral implants in 15 patients show: (1) peri-implant bone levels around splinted and nonsplinted implants were not statistically different for implants greater than 6 mm in length; (2) nonsplinted 6-mm implants revealed a gain in bone at 24 and 36 months compared with baseline; (3) all screw loosening only occurred on the nonsplinted side for 5 of 15 patients; and (4) implant loss after loading occurred for one 6-mm nonsplinted implant.",
+   "source_ref": "S10",
+   "note": "hedged answer that splinting reduces screw loosening is a hedged generalization of the reported finding (F2-ii item 1); the limited direct evidence for angled implants is a claim about the evidence across sources, silent here (F3); other sources: S1: AUTHOR_VIEW, S2: AUTHOR_VIEW, S6: AUTHOR_VIEW, S9: AUTHOR_VIEW, S11: MATCHES, S12: REVERSED, S13: REVERSED, S19: AUTHOR_VIEW"
+  },
+  {
+   "id": "u24",
+   "claim_quote": "اسپلینت کردن ایمپلنت‌های کج تنش پیچ پروتزی را در مدل کم می‌کند [۲].",
+   "verdict": "ALTERED",
+   "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+   "source_quote": "However, splinted restorations contributed to reduction of the stress for the oblique loading, mainly in the bone tissue and prosthetic screw of the first molar, as the stress was shared between the first and second premolar restorations.",
+   "source_ref": "S2",
+   "note": "source attaches the reduction to oblique loading and mainly to the first molar; the claim drops both conditions"
+  },
+  {
+   "id": "u25",
+   "claim_quote": "داده بالینی از ایمپلنت‌های کوتاه است، نه زاویه‌دار، و در آن‌ها شل شدن پیچ در رستوریشن‌های غیر اسپلینت بیشتر بوده است [۱۰، ۱۱].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "Results of this prospective 3-year study of splinted ipsilateral and nonsplinted contralateral implants in 15 patients show: (1) peri-implant bone levels around splinted and nonsplinted implants were not statistically different for implants greater than 6 mm in length; (2) nonsplinted 6-mm implants revealed a gain in bone at 24 and 36 months compared with baseline; (3) all screw loosening only occurred on the nonsplinted side for 5 of 15 patients; and (4) implant loss after loading occurred for one 6-mm nonsplinted implant.",
+   "source_ref": "S10",
+   "note": "screw loosening higher on nonsplinted short-implant restorations matches the reported difference; the statement that the clinical data come from short rather than angled implants describes the evidence base and is not compared (F3); other sources: S11: MATCHES, S13: REVERSED"
+  },
+  {
+   "id": "u26",
+   "claim_quote": "همه مطالعات این تفاوت را نشان نداده‌اند [۱۲، ۱۳] و در پروتز اسپلینت شده هم ارتفاع زیاد پروتز و کانتی‌لور بلند با شل شدن پیچ همراه است [۱۴].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "In the clinical evaluation, the values of pH and CD in study group were statistically higher than those in control group, whereas the values of ID had no significant difference.",
+   "source_ref": "S14",
+   "note": "the half about what all studies showed is a cross-source relation and silent here; the source's splinted prostheses are two-implant posterior 2-4-unit FDPs"
+  },
+  {
+   "id": "u27",
+   "claim_quote": "۵.",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u28",
+   "claim_quote": "برای پیچ، ایمپلنت کج بهتر است یا کانتی‌لور؟",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u29",
+   "claim_quote": "ایمپلنت کج بهتر است، به شرطی که کانتی‌لور را کوتاه کند.",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "This stress is reduced to \"normal\" levels when the cantilever arm is negated by the distal implant being apically inclined to support the distal end of the cantilever.",
+   "source_ref": "S1",
+   "note": "the heading's screw condition is not read in (no pointing word); the source ranks a tilted implant that removes the cantilever above the cantilever; other sources: S3: MATCHES, S15: MATCHES"
+  },
+  {
+   "id": "u30",
+   "claim_quote": "در مدل all-on-4، وقتی با کج کردن ایمپلنت خلفی کانتی‌لور کوتاه‌تر شد، تنش پیچ پروتزی کاهش پیدا کرد و بیشترین تنش اجزای پروتزی در حالت ایمپلنت عمودی بود [۱۵].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "Tilted distal implants, with consequent reduction of the posterior cantilevers, resulted in decreased stress values for all of the variables: -12.9%, -18.3%, and -11.5% for the 15-degree configuration; -47.5%, -52.6%, and -31.3% for the 30-degree configuration; and -73.5%, -77.7%, and -85.6% for the 45-degree configuration",
+   "source_ref": "S3",
+   "note": "highest framework stress in the vertical configuration is stated; prosthetic-screw stress half is silent; the model is four splinted implants with tilted distal implants; other sources: S15: MATCHES"
+  },
+  {
+   "id": "u31",
+   "claim_quote": "با بلندتر شدن کانتی‌لور، تنش اجزای پروتزی بالا می‌رود [۱۶].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "Tilted distal implants, with consequent reduction of the posterior cantilevers, resulted in decreased stress values for all of the variables: -12.9%, -18.3%, and -11.5% for the 15-degree configuration; -47.5%, -52.6%, and -31.3% for the 30-degree configuration; and -73.5%, -77.7%, and -85.6% for the 45-degree configuration",
+   "source_ref": "S3",
+   "note": "framework stress falls as the cantilever shortens; in this model cantilever length changes together with implant tilt; other sources: S14: MATCHES, S15: MATCHES"
+  },
+  {
+   "id": "u32",
+   "claim_quote": "اگر ایمپلنت کج شود ولی کانتی‌لور کوتاه نشود، مزیتی ندارد و تنش اجزا بیشتر می‌شود [۱۷، ۱۸].",
+   "verdict": "ALTERED",
+   "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+   "source_quote": "When posterior angulation was applied without cantilever reduction or increased distal support, tilted models showed higher peak stresses than axial models.",
+   "source_ref": "S17",
+   "note": "direction agrees on both halves (no advantage; higher component stress, also stated in the conclusion), but the source attaches two conditions, no cantilever reduction and no increased distal support; the claim keeps only the first, so it extends the finding to tilting that does gain distal support"
+  },
+  {
+   "id": "u33",
+   "claim_quote": "در یک مطالعه بالینی فول آرچ، پروتزهایی که دچار عارضه شدند هم زاویه ایمپلنت بیشتر و هم کانتی‌لور بلندتری داشتند و شایع‌ترین عارضه شل شدن مکرر پیچ بود [۱۹].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "Repeated screw loosening was the most common prosthetic complication and was observed in 13 (43.3%) patients, followed by framework fracture in 11 (36.7%) patients and catastrophic veneering material fracture in 6 (20.0%) patients.",
+   "source_ref": "S19",
+   "note": "the angulation and cantilever half also matches the Results sentence reporting significantly greater angulation and distal cantilever length in the case group"
+  },
+  {
+   "id": "u34",
+   "claim_quote": "همین الگو برای استخوان و فریم هم دیده شده است [۱، ۳].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "This stress is reduced to \"normal\" levels when the cantilever arm is negated by the distal implant being apically inclined to support the distal end of the cantilever.",
+   "source_ref": "S1",
+   "note": "pointing word read through to the section heading's pattern (a tilted implant is better than a cantilever when it shortens it); bone half matches; frame half not addressed; other sources: S3: MATCHES, S15: MATCHES"
+  },
+  {
+   "id": "u35",
+   "claim_quote": "جمع‌بندی سریع برای کار بالینی",
+   "verdict": "NOT_A_CLAIM",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "heading only"
+  },
+  {
+   "id": "u36",
+   "claim_quote": "اثر بار خارج از محور بیشتر در اجزای پروتز دیده می‌شود تا در استخوان [۴، ۶، ۷].",
+   "verdict": "NOT_ASSESSABLE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_ASSESSABLE, S2: NOT_ASSESSABLE, S3: NOT_ASSESSABLE, S4: NOT_ASSESSABLE, S5: NOT_ASSESSABLE, S6: NOT_ASSESSABLE, S7: NOT_ASSESSABLE, S8: NOT_ASSESSABLE, S9: NOT_ASSESSABLE, S10: NOT_ASSESSABLE, S11: NOT_ASSESSABLE, S12: NOT_ASSESSABLE, S13: NOT_ASSESSABLE, S14: NOT_ASSESSABLE, S15: NOT_ASSESSABLE, S17: NOT_ASSESSABLE, S19: NOT_ASSESSABLE"
+  },
+  {
+   "id": "u37",
+   "claim_quote": "ایمپلنت کج بهتر است اسپلینت شود، چون تنش استخوان و پیچ پروتزی را کم می‌کند [۲].",
+   "verdict": "ALTERED",
+   "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+   "source_quote": "However, splinted restorations contributed to reduction of the stress for the oblique loading, mainly in the bone tissue and prosthetic screw of the first molar, as the stress was shared between the first and second premolar restorations.",
+   "source_ref": "S2",
+   "note": "reason clause judged as its own half: source reports the reduction for oblique loading and mainly at the first molar, conditions the claim drops. Recommendation half: abstract makes no recommendation, reported effect favourable; ALTERED outranks it; other sources: S11: ALTERED"
+  },
+  {
+   "id": "u38",
+   "claim_quote": "برای پیچ هم کوتاه کردن کانتی‌لور از عمودی بودن ایمپلنت مهم‌تر است.",
+   "verdict": "NOT_ASSESSABLE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_ASSESSABLE, S2: NOT_ASSESSABLE, S3: NOT_ASSESSABLE, S4: NOT_ASSESSABLE, S5: NOT_ASSESSABLE, S6: NOT_ASSESSABLE, S7: NOT_ASSESSABLE, S8: NOT_ASSESSABLE, S9: NOT_ASSESSABLE, S10: NOT_ASSESSABLE, S11: NOT_ASSESSABLE, S12: NOT_ASSESSABLE, S13: NOT_ASSESSABLE, S14: NOT_ASSESSABLE, S15: NOT_ASSESSABLE, S17: NOT_ASSESSABLE, S19: NOT_ASSESSABLE"
+  },
+  {
+   "id": "u39",
+   "claim_quote": "کج کردن ایمپلنت وقتی مفید است که کانتی‌لور را کوتاه کند [۱۵، ۱۷، ۱۸].",
+   "verdict": "MATCHES",
+   "change_kind": null,
+   "source_quote": "This stress is reduced to \"normal\" levels when the cantilever arm is negated by the distal implant being apically inclined to support the distal end of the cantilever.",
+   "source_ref": "S1",
+   "note": "other sources: S3: MATCHES, S15: MATCHES"
+  },
+  {
+   "id": "u40",
+   "claim_quote": "پیچ‌ها باید دوره‌ای کنترل شوند، به‌خصوص وقتی پروتز بلند است یا کانتی‌لور دارد [۷، ۱۴].",
+   "verdict": "NOT_ASSESSABLE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_ASSESSABLE, S2: NOT_ASSESSABLE, S3: NOT_ASSESSABLE, S4: NOT_ASSESSABLE, S5: NOT_ASSESSABLE, S6: NOT_ASSESSABLE, S7: NOT_ASSESSABLE, S8: NOT_ASSESSABLE, S9: NOT_ASSESSABLE, S10: NOT_ASSESSABLE, S11: NOT_ASSESSABLE, S12: NOT_ASSESSABLE, S13: NOT_ASSESSABLE, S14: NOT_ASSESSABLE, S15: NOT_ASSESSABLE, S17: NOT_ASSESSABLE, S19: NOT_ASSESSABLE"
+  },
+  {
+   "id": "u41",
+   "claim_quote": "تماس‌های طرفی روی واحدهای متکی به ایمپلنت کج باید محدود بماند [۵، ۸].",
+   "verdict": "ALTERED",
+   "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+   "source_quote": "When loading was combined with distal tilting, the stress values were significantly increased, especially in models P3(DD) and C1(PD).",
+   "source_ref": "S5",
+   "note": "instruction judged by its reported effect (F2-iii way 2): the source reports increased bone stress when loading is combined with distal tilting; the unit applies it to every tilted implant. The source's own advice concerns placement with distal tilting, a different action, so it does not govern"
+  },
+  {
+   "id": "u42",
+   "claim_quote": "در ماگزیلا احتیاط بیشتری لازم است [۴].",
+   "verdict": "NOT_ASSESSABLE",
+   "change_kind": null,
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_ASSESSABLE, S2: NOT_ASSESSABLE, S3: NOT_ASSESSABLE, S4: NOT_ASSESSABLE, S5: NOT_ASSESSABLE, S6: NOT_ASSESSABLE, S7: NOT_ASSESSABLE, S8: NOT_ASSESSABLE, S9: NOT_ASSESSABLE, S10: NOT_ASSESSABLE, S11: NOT_ASSESSABLE, S12: NOT_ASSESSABLE, S13: NOT_ASSESSABLE, S14: NOT_ASSESSABLE, S15: NOT_ASSESSABLE, S17: NOT_ASSESSABLE, S19: NOT_ASSESSABLE"
+  }
+ ],
+ "counts": {
+  "matches": 16,
+  "altered": 4,
+  "reversed": 0,
+  "not_in_source": 0,
+  "not_assessable": 10,
+  "author_view": 0,
+  "not_a_claim": 12
+ },
+ "assessable": 20,
+ "fidelity_score": 90,
+ "level": "HIGH",
+ "provisional": true,
+ "source_conclusion": "[S1] There is a biomechanical advantage in using tilted distal implants rather than distal cantilever units.\n[S2] Additionally, splinting restorations reduced the stress concentration area in the simulated bone tissue, implants, and prosthetic screws in the first molar, as the stress was shared with the adjacent implants.\n[S3] This treatment modality seems to be a valid therapeutic alternative to conventional maxillary fixed complete prostheses supported by vertical dental implants with posterior cantilevers.\n[S4] The reliability and validity of the data collected and the potential for biases and confounding factors are some of the shortcomings of the present study.\n[S5] Moreover, placement of the implants with distal tilting should be avoided in the posterior mandible.\n[S6] However, the incidence of mechanical complications significantly increased in the cantilever group.\n[S7] The incorporation of cantilevers into implant-borne prostheses may be associated with a higher incidence of minor technical complications.\n[S8] Moreover, the anti-loosening performance of the abutment screws decreased with higher external load loading angles.\n[S9] The current evidence does not clearly indicate the superiority of any single solution for minimizing screw loosening.\n[S10] Results of this prospective 3-year study of splinted ipsilateral and nonsplinted contralateral implants in 15 patients show: (1) peri-implant bone levels around splinted and nonsplinted implants were not statistically different for implants greater than 6 mm in length; (2) nonsplinted 6-mm implants revealed a gain in bone at 24 and 36 months compared with baseline; (3) all screw loosening only occurred on the nonsplinted side for 5 of 15 patients; and (4) implant loss after loading occurred for one 6-mm nonsplinted implant.\n[S11] Additionally, splinting extra-short implants is associated with fewer prosthetic complications and lower implant failure rate compared with nonsplinted implants.\n[S12] However, splinted restorations were associated with decreased implant failure.\n[S13] Within the limitations of the present meta-analysis, it might be concluded that splinted short implants (≤8.5 mm) do not present superior performance in survival rate, marginal bone maintenance and prevention of mechanical complications compared with single-unit prostheses.\n[S14] When TIS-FDPs were delivered in posterior region, the PH and the CD, rather than the ID, seemed to have a significant impact on the stress concentration of the prosthetic screws and the incident of prosthetic screws loosening.\n[S15] The groups with 30- and 45-degree tilted posterior implants and shorter cantilever lengths showed better stress distributions in comparison to the straight and 17-degree tilted groups.\n[S17] Implant macrodesign also influenced stress transfer.\n[S19] Accurate prosthetically driven implant placement may reduce technical complications and improve the long-term prosthetic success.",
+ "fact_fa": "از ۲۰ ادعایی که منابع به آن پرداخته‌اند، ۱۶ مورد مطابق است، ۴ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+ "interpretation_fa": "موارد تغییریافته یا برعکس: «اسپلینت کردن ایمپلنت‌های کج تنش پیچ پروتزی را در م…» (دامنه گسترده‌تر از منبع)؛ «اگر ایمپلنت کج شود ولی کانتی‌لور کوتاه نشود، مزیتی…» (دامنه گسترده‌تر از منبع)؛ «ایمپلنت کج بهتر است اسپلینت شود، چون تنش استخوان و…» (دامنه گسترده‌تر از منبع)؛ «تماس‌های طرفی روی واحدهای متکی به ایمپلنت کج باید …» (دامنه گسترده‌تر از منبع)."
+}

@@ -1,0 +1,1695 @@
+{
+ "scored_at": "2026-12-03",
+ "sources": [
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "MATERIAL",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Tilting of splinted implants for improved prosthodontic support: a two-dimensional finite element analysis",
+    "authors": "Zampelis A, Rangert B, Heijl L",
+    "year": 2007,
+    "journal": "The Journal of prosthetic dentistry",
+    "doi": "10.1016/S0022-3913(07)60006-7"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 65,
+    "anchor": "2-D finite element analysis (in silico bench model) with non-standard but described geometry, materials and loading (MATERIAL in-vitro non-standard protocol row, 65)",
+    "evidence_quote": "A 2-dimensional (2-D) model for finite element analysis was developed using two 13-mm implants splinted by a titanium beam, 16 x 3 mm."
+   },
+   "q_method": {
+    "tool": "QUIN",
+    "domains": [
+     {
+      "domain": "clearly stated aims",
+      "rating": "low",
+      "evidence_quote": "The aim of this study was to evaluate if tilting of splinted implants affects stress distribution in the bone surrounding the implant cervix"
+     },
+     {
+      "domain": "sample size justification",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in abstract; silence carries no information under ABSTRACT_ONLY"
+     },
+     {
+      "domain": "randomization / allocation of specimens",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in abstract"
+     },
+     {
+      "domain": "operator and assessor blinding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in abstract"
+     },
+     {
+      "domain": "appropriate statistical analysis",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in abstract"
+     },
+     {
+      "domain": "conflict of interest / funding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in abstract"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / specimen count",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: computational model with no follow-up and no survival claim"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 36,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۳۶ از ۱۰۰ و باند D (شواهد ضعیف) در نوع سؤال MATERIAL است و چون فقط abstract در دست بود، مقدماتی است.",
+   "interpretation_fa": "این مطالعه یک finite element analysis دوبعدی است و در جدول MATERIAL، ردیف in-vitro با پروتکل غیراستاندارد اما توصیف‌شده را گرفت. بیشتر domainهای QUIN در abstract گزارش نشده‌اند. یافته‌اش منطق بیومکانیکی tilted implant دیستال به‌جای cantilever را نشان می‌دهد، اما مدل دوبعدی با یک بار ۵۰ نیوتنی است و بقای بالینی را نمی‌سنجد."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "MATERIAL",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Effect of Splinting of Tilted External Hexagon Implants on 3-Unit Implant-Supported Prostheses in the Posterior Maxilla: A 3D Finite Element Analysis",
+    "authors": "de Faria Almeida DA, Verri FR, Lemos CAA, de Souza Batista VE, Santiago Júnior JF, Rosa CDDRD, Noritomi PY, Pellizzer EP",
+    "year": 2022,
+    "journal": "Journal of prosthodontics : official journal of the American College of Prosthodontists",
+    "doi": "10.1111/jopr.13460"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 65,
+    "anchor": "3D finite element analysis (computational bench study), read as laboratory work under MATERIAL: protocol described (models, implant inclinations, crown designs, loads, stress criteria) but no ISO or validated standard stated and one model per configuration, so MATERIAL row 'in-vitro with non-standard but fully described protocol', 65",
+    "evidence_quote": "Six models were used to simulate a posterior maxilla bone block (type IV) from the first premolar to the first molar."
+   },
+   "q_method": {
+    "tool": "QUIN",
+    "domains": [
+     {
+      "domain": "clearly stated aims",
+      "rating": "low",
+      "evidence_quote": "To assess the effects of tilted external hexagon implants and splinted restorations in terms of stress distribution on the bone tissue, implants, and prosthetic screws, using three-dimensional finite element analysis.",
+      "note": ""
+     },
+     {
+      "domain": "sample size justification",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in the abstract; under ABSTRACT_ONLY silence is NR"
+     },
+     {
+      "domain": "randomization / allocation of specimens",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in the abstract; under ABSTRACT_ONLY silence is NR"
+     },
+     {
+      "domain": "operator and assessor blinding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in the abstract; under ABSTRACT_ONLY silence is NR"
+     },
+     {
+      "domain": "appropriate statistical analysis",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract names the stress criteria (Von Mises, maximum principal stress) but these are outcome measures, not an analysis of results; not addressed, NR under ABSTRACT_ONLY"
+     },
+     {
+      "domain": "conflict of interest / funding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in the abstract; under ABSTRACT_ONLY silence is NR"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: RCTs only"
+    },
+    {
+     "item": "no sample size justification / in-vitro specimen count per group <10 with no justification",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract: one deterministic model per configuration, and absence of a justification in an abstract is not evidence of the flaw"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: computational study with no follow-up and no survival claim"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 36,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۳۶ و در باند D (شواهد ضعیف) برای نوع سؤال MATERIAL است و چون فقط abstract در دست بود، موقت است.",
+   "interpretation_fa": "این مطالعه finite element analysis است و روی مدل کامپیوتری انجام شده، نه روی نمونه یا بیمار. از abstract بیشتر حوزه‌های روش‌شناسی قابل ارزیابی نبود و همین ضریب را پایین آورد. ارزشش در نشان دادن روند افزایش تنش با زاویه‌ی ایمپلنت و کاهش تنش مولر با اسپلینت است، نه پیش‌بینی بقای بالینی."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "MATERIAL",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "The influence of cantilever length and implant inclination on stress distribution in maxillary implant-supported fixed dentures.",
+    "authors": "Bevilacqua M, Tealdo T, Menini M, Pera F, Mossolov A, Drago C, Pera P",
+    "year": 2011,
+    "journal": "The Journal of prosthetic dentistry",
+    "doi": "10.1016/S0022-3913(10)60182-5"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 65,
+    "anchor": "3-D finite element analysis, a computational bench study on a single virtual maxillary model. The protocol is non-standard but described (software, model, four configurations, defined 150 N load, outcome measure). Routed to the MATERIAL in-vitro row 'non-standard but fully described protocol', 65.",
+    "evidence_quote": "A 3-D edentulous maxillary model was created using customized computer software (FEMAP 8.3)."
+   },
+   "q_method": {
+    "tool": "QUIN",
+    "domains": [
+     {
+      "domain": "clearly stated aims",
+      "rating": "low",
+      "evidence_quote": "The purpose of this study was to compare and analyze, via 3-dimensional (3-D) finite element analysis, stresses transmitted to tilted versus vertical implants and the surrounding periimplant bone in the maxillae.",
+      "note": ""
+     },
+     {
+      "domain": "sample size justification",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract does not state a reason for using one model per configuration."
+     },
+     {
+      "domain": "randomization / allocation of specimens",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract does not address allocation. The study is a deterministic computational model."
+     },
+     {
+      "domain": "operator and assessor blinding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract does not mention blinding."
+     },
+     {
+      "domain": "appropriate statistical analysis",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract describes no statistical analysis. It reports percentage changes in stress only."
+     },
+     {
+      "domain": "conflict of interest / funding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract contains no funding or conflict-of-interest statement."
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / in-vitro specimen count <10 without justification",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract. The specimen-count logic does not straightforwardly apply to a deterministic FEA model."
+    },
+    {
+     "item": "follow-up shorter than outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: computational study with no follow-up"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 36,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۳۶ و در باند D (شواهد ضعیف) برای نوع سؤال MATERIAL است و چون فقط بر پایه‌ی چکیده است، موقت است.",
+   "interpretation_fa": "این یک مطالعه‌ی finite element analysis روی یک مدل مجازی فک بالاست. از چکیده، جزئیاتی مثل خواص مواد و شرایط مرزی پیدا نیست. یافته‌ی آن این است که implant مایل همراه با cantilever کوتاه‌تر استرس را کم می‌کند، و این منطق بیومکانیکی مفهوم tilted implant را پشتیبانی می‌کند. با این حال این عددها محاسباتی‌اند و درباره‌ی بقای بالینی ایمپلنت یا prosthesis چیزی نمی‌گویند."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Tilted versus axially placed dental implants: a meta-analysis.",
+    "authors": "Chrcanovic BR, Albrektsson T, Wennerberg A",
+    "year": 2015,
+    "journal": "Journal of dentistry",
+    "doi": "10.1016/j.jdent.2014.09.002"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR/meta-analysis of randomised and non-randomised clinical studies (THERAPY SR/MA row, 100, via Step 2 routing)",
+    "evidence_quote": "Eligibility criteria included clinical human studies, either randomised or not, interventional or observational."
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not mention a protocol or its registration; silence is not assessable under ABSTRACT_ONLY"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "some_concerns",
+      "evidence_quote": "An electronic search without time or language restrictions was undertaken in July 2014.",
+      "note": "search described, but the number of databases is not stated, so the two-database threshold cannot be checked"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract gives no screening account, eligibility list of exclusions or excluded studies; not assessable under ABSTRACT_ONLY"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract describes no appraisal step; the closing sentence on potential biases is a stated limitation, not a description of a risk-of-bias assessment"
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "some_concerns",
+      "evidence_quote": "The estimates of an intervention were expressed in risk ratio (RR) and mean difference (MD) in millimetres.",
+      "note": "effect measures stated; pooling model and heterogeneity handling not described in the abstract"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not mention publication bias or small-study effects; not assessable under ABSTRACT_ONLY"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "applies to RCTs only; this is a systematic review"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract: no follow-up duration is stated, so a short follow-up is not affirmatively shown"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 55,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۵۵ از ۱۰۰ و در باند C (شواهد محدود) برای نوع سؤال THERAPY است و چون فقط abstract در دست بود، موقت است.",
+   "interpretation_fa": "این meta-analysis در failure کلی بین implantهای tilted و axial و در marginal bone loss تفاوت معناداری نیافت، اما در maxilla خطر failure برای tilted بیشتر بود. از abstract تعداد database، ثبت protocol، ارزیابی risk of bias و publication bias معلوم نیست. ترکیب مطالعات غیرتصادفی هم قطعیت نتیجه را کم می‌کند، به‌ویژه برای یافته‌ی maxilla."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "MATERIAL",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Bone stress analysis of various angulations of mesiodistal implants with splinted crowns in the posterior mandible: a three-dimensional finite element study.",
+    "authors": "Lan TH, Pan CY, Lee HE, Huang HL, Wang CH",
+    "year": 2010,
+    "journal": "The International journal of oral & maxillofacial implants",
+    "doi": ""
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 65,
+    "anchor": "three-dimensional finite element (in-silico biomechanical laboratory) study; MATERIAL in-vitro row with non-standard but described protocol, 65",
+    "evidence_quote": "Three-dimensional finite element models were constructed using the mean values measured for the Asian mandible in the first and second molar areas."
+   },
+   "q_method": {
+    "tool": "QUIN",
+    "domains": [
+     {
+      "domain": "clearly stated aims",
+      "rating": "low",
+      "evidence_quote": "The purpose of this study was to determine the bone stresses on implants tilted at various angles and to determine what arrangements might carry a higher risk of failure."
+     },
+     {
+      "domain": "sample size justification",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not address a reason for the number of models; silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "randomization / allocation of specimens",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not address allocation; silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "operator and assessor blinding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not address blinding; silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "appropriate statistical analysis",
+      "rating": "some_concerns",
+      "evidence_quote": "The main effects of each level of the three investigated factors (loading type, relationship of implant apices, and distal tilting of one or both implants) in terms of the stress values were computed for all models.",
+      "note": "analysis approach described as main-effects computation, but no statistical method or test is named"
+     },
+     {
+      "domain": "conflict of interest / funding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract carries no disclosure block; silence under ABSTRACT_ONLY is NR"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / specimen count per group <10 with no justification",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "covered in Q_method (QUIN sample size justification domain)"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: computational study with no follow-up"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 36,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۳۶ از ۱۰۰ و در باند D (شواهد ضعیف) برای سؤال از نوع MATERIAL است و چون فقط چکیده در دسترس بود، مقدماتی است.",
+   "interpretation_fa": "این یک مطالعه‌ی finite element سه‌بعدی است که تنش استخوان را در مدل کامپیوتری شبیه‌سازی می‌کند، نه پیامد بالینی ایمپلنت‌ها را. چکیده ویژگی‌های مواد، شرایط مرزی و اعتبارسنجی مدل را گزارش نمی‌کند. یافته‌ی اصلی، یعنی اثر غالب نوع بار و افزایش تنش با tilt دیستالی، یک فرضیه‌ی بیومکانیکی مفید است، ولی به‌تنهایی پیش‌بینی‌کننده‌ی شکست بالینی نیست."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Implant-supported fixed prostheses with cantilever: a systematic review and meta-analysis.",
+    "authors": "Kondo Y, Sakai K, Minakuchi H, Horimai T, Kuboki T, JSOI Clinical Guideline Working Group collaborators",
+    "year": 2024,
+    "journal": "International journal of implant dentistry",
+    "doi": "10.1186/s40729-024-00573-8"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR/meta-analysis; designs of the included studies not stated in the abstract (THERAPY SR/MA row, 100, via Step 2 routing)",
+    "evidence_quote": "This systematic review (SR) aimed to investigate whether the presence of a cantilever affects the results of implant treatment for partial edentulism"
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no protocol or registration mentioned; abstract only, silence is NR"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "some_concerns",
+      "evidence_quote": "An electronic search was performed, and original articles published between 1995 and November 2023 were included.",
+      "note": "search described with a date range, but the databases are not named, so the 2-database threshold cannot be checked"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no screening account or list of excluded studies in the abstract; under ABSTRACT_ONLY silence is NR (3b-iii)"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "low",
+      "evidence_quote": "Two SR members independently examined the validity of the studies, extracted evidence from the included studies, and performed risk of bias assessment"
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "the abstract states only that a meta-analysis was performed; no model, heterogeneity handling or pooling method is described"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no publication bias assessment mentioned; abstract only, silence is NR"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "RCTs only; not applicable to a systematic review"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract: no follow-up duration of the included studies is stated"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 55,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "این مقاله در DES نمره‌ی ۵۵ و باند C (شواهد محدود) با نوع سؤال THERAPY گرفته است و نمره مقدماتی است.",
+   "interpretation_fa": "طراحی systematic review و meta-analysis سقف بالایی دارد، اما abstract پروتکل ثبت‌شده، پایگاه‌های داده‌ی جست‌وجو، روش meta-analysis و بررسی publication bias را گزارش نمی‌کند و همین multiplier را پایین می‌آورد. یافته‌ی کاربردی آن افزایش معنادار عوارض مکانیکی در پروتزهای cantilever است، در حالی که survival ایمپلنت، bone loss و رضایت بیمار تفاوت معناداری نداشتند. نوع مطالعات واردشده در abstract مشخص نیست."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Survival and complication rates of implant-supported fixed partial dentures with cantilevers: a systematic review.",
+    "authors": "Zurdo J, Romão C, Wennström JL",
+    "year": 2009,
+    "journal": "Clinical oral implants research",
+    "doi": "10.1111/j.1600-0501.2009.01773.x"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR of cohort and case-control studies (THERAPY SR/MA row, 100, via Step 2 routing)",
+    "evidence_quote": "The objective of the present systematic review was to analyze the potential effect of incorporation of cantilever extensions"
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not mention a protocol or registration; silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "high",
+      "evidence_quote": "A MEDLINE search was conducted up to and including November 2008",
+      "note": "3b-i threshold: fewer than 2 bibliographic databases searched; only MEDLINE is named"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract gives screening counts (103 titles, 12 full texts, 3 included) but no list of excluded studies or reasons; 3b-iii does not apply under ABSTRACT_ONLY, so NR"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no quality or risk-of-bias appraisal mentioned in the abstract; silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "weighted means appear only as results; no pooling method is described in the abstract"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not mentioned in the abstract; silence under ABSTRACT_ONLY is NR"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "applies to RCTs only; this is a systematic review"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "longitudinal studies with a mean follow-up period of at least 5 years",
+     "note": "5-year survival claims rest on studies with at least 5 years of follow-up; not short relative to the claim"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 55,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۵۵ از ۱۰۰ در باند C (شواهد محدود) برای سؤال THERAPY است و چون فقط abstract در دسترس بود، مقدماتی است.",
+   "interpretation_fa": "این systematic review فقط سه مطالعه‌ی cohort و case-control را جمع کرده و جستجو را به MEDLINE محدود کرده است؛ بیشتر جنبه‌های روش‌شناسی در abstract گزارش نشده‌اند. یافته‌ی اصلی، survival پنج‌ساله‌ی کمی پایین‌تر و عوارض تکنیکال جزئی بیشتر در FPDهای ایمپلنتی با cantilever است. داده‌ها محدودند و خود نویسندگان تفسیر با احتیاط را لازم می‌دانند."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "MATERIAL",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Effect of Loading Angles on Abutment Screw Loosening: In Vitro Study.",
+    "authors": "Sun F, Xu LB, Lin Z, Jiang LL",
+    "year": 2025,
+    "journal": "Clinical implant dentistry and related research",
+    "doi": "10.1111/cid.13421"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 45,
+    "anchor": "in-vitro bench study (preload, loosening torque, dynamic loosening) with FEA; the text in hand names no standard, specimen count or loading parameters (MATERIAL in-vitro row, incomplete protocol description, 45)",
+    "evidence_quote": "Abutments and abutment screws with 30°, 60°, 90°, and 180° fitting tapers were fabricated and tested for preload and initial loosening torque."
+   },
+   "q_method": {
+    "tool": "QUIN",
+    "domains": [
+     {
+      "domain": "clearly stated aims",
+      "rating": "low",
+      "evidence_quote": "This study aimed to examine the impact of abutment screw design and external load loading angles on abutment screw loosening.",
+      "note": ""
+     },
+     {
+      "domain": "sample size justification",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract only: no specimen count or sample size rationale reported"
+     },
+     {
+      "domain": "randomization / allocation of specimens",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract only: allocation of specimens to groups not reported"
+     },
+     {
+      "domain": "operator and assessor blinding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract only: blinding not reported"
+     },
+     {
+      "domain": "appropriate statistical analysis",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract only: no statistical test reported; FEA is a modelling method, not the statistical analysis"
+     },
+     {
+      "domain": "conflict of interest / funding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract only: no disclosure or funding statement"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: in-vitro study, not an RCT"
+    },
+    {
+     "item": "specimen count per group <10 with no justification",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: bench study makes no follow-up-based survival claim"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 25,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۲۵ و باند آن D (شواهد ضعیف) در نوع سؤال MATERIAL است و چون فقط چکیده در دست بود، امتیاز موقت است.",
+   "interpretation_fa": "این یک مطالعه‌ی in-vitro همراه با finite element analysis است و چکیده نه استاندارد آزمون، نه تعداد نمونه و نه روش آماری را گزارش می‌کند، پس بیشتر حوزه‌های روش‌شناسی قابل ارزیابی نیست. یافته‌ی آن، مقاومت بیشتر پیچ‌های با taper کوچک‌تر در برابر شل‌شدن و کاهش آن با افزایش زاویه‌ی بار، یک سیگنال مکانیکی است و پیامد بالینی شل‌شدن پیچ را مستقیم نشان نمی‌دهد."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "MATERIAL",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Screw loosening in angulation-correcting single implant restorations: A systematic review of in vitro studies.",
+    "authors": "Pitman J, Van Craenenbroeck M, Glibert M, Christiaens V",
+    "year": 2024,
+    "journal": "The Journal of prosthetic dentistry",
+    "doi": "10.1016/j.prosdent.2022.08.003"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "Systematic review of in-vitro studies, qualitative synthesis, no meta-analysis (MATERIAL SR/MA of in-vitro studies row, 100)",
+    "evidence_quote": "The purpose of this systematic review was to assess the effect of angled abutments, angled screw channel abutments, and angled implants on prosthetic screw loosening."
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract does not mention protocol registration (PROSPERO or other). This is not assessable under ABSTRACT_ONLY."
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "low",
+      "evidence_quote": "Searches were performed through 31 December 2021 in PubMed/MEDLINE, EMBASE, and Web of Science with no year limit",
+      "note": "Three bibliographic databases were searched, which meets the threshold of at least 2."
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "some_concerns",
+      "evidence_quote": "Nine of the remaining 36 articles selected for full-text analysis met the selection criteria.",
+      "note": "The abstract gives screening counts but no list of excluded full-text studies with reasons."
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract has no quality, bias or appraisal wording. This is not assessable under ABSTRACT_ONLY."
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract reports only a qualitative analysis and describes no pooling method. This is not assessable under ABSTRACT_ONLY."
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract does not mention publication bias. This is not assessable under ABSTRACT_ONLY."
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: applies to RCTs only"
+    },
+    {
+     "item": "no sample size justification",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "The source text makes no survival claim and does not state a short follow-up duration."
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 55,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۵۵ از ۱۰۰ و در باند C (شواهد محدود) با نوع سؤال MATERIAL است و چون فقط چکیده در دسترس بود موقت است.",
+   "interpretation_fa": "این مقاله یک systematic review از مطالعات in vitro است که در سه پایگاه داده جستجو کرده است. چکیده درباره‌ی ثبت پروتکل، ارزیابی ریسک سوگیری مطالعات و publication bias چیزی نمی‌گوید. نتیجه‌ی خود مقاله این است که برتری هیچ روش اصلاح زاویه در کاهش شل‌شدن پیچ روشن نیست. داده‌ها آزمایشگاهی‌اند و مستقیماً به رفتار بالینی تعمیم نمی‌یابند."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Split-Mouth Comparison of Splinted and Nonsplinted Prostheses on Short Implants: 3-Year Results",
+    "authors": "Clelland N, Chaudhry J, Rashid RG, McGlumphy E",
+    "year": 2016,
+    "journal": "Int J Oral Maxillofac Implants",
+    "doi": "10.11607/jomi.4565"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 85,
+    "anchor": "randomized split-mouth trial, side allocated at random (THERAPY RCT row, 85)",
+    "evidence_quote": "After 3 to 5 months, patients were randomly restored with splinted prostheses on their left or right side."
+   },
+   "q_method": {
+    "tool": "RoB2",
+    "domains": [
+     {
+      "domain": "randomization process",
+      "rating": "some_concerns",
+      "evidence_quote": "patients were randomly restored with splinted prostheses on their left or right side",
+      "note": "random allocation of side stated; sequence generation and allocation concealment not described in the abstract"
+     },
+     {
+      "domain": "deviations from intended interventions",
+      "rating": "some_concerns",
+      "evidence_quote": "one deviated from study protocol by smoking, and one was splinted on both sides due to repeated screw breakage",
+      "note": "two protocol deviations reported; how they were handled in the analysis is not stated"
+     },
+     {
+      "domain": "missing outcome data",
+      "rating": "some_concerns",
+      "evidence_quote": "One patient was lost to follow-up",
+      "note": "18 enrolled, 15 with 3-year bone level comparisons; handling of the missing patients not described"
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "some_concerns",
+      "evidence_quote": "Radiographic bone levels were analyzed and compared (SAS 9.4) to determine differences between splinted and nonsplinted implants.",
+      "note": "radiographic measurement described; examiner blinding and calibration not mentioned"
+     },
+     {
+      "domain": "selection of the reported result",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no trial registration, protocol or pre-specified analysis plan in the abstract; silence under ABSTRACT_ONLY is NR"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "Results of this prospective 3-year study",
+     "note": "3-year follow-up is adequate for the bone level and complication outcomes reported"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 47,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۴۷ و در Band C (شواهد محدود) با نوع پرسش THERAPY است و نتیجه بر پایه‌ی abstract، مقدماتی است.",
+   "interpretation_fa": "طراحی split-mouth تصادفی، مقایسه‌ی splinted و nonsplinted را در یک بیمار ممکن کرده است، اما abstract جزئیات randomization، blinding ارزیاب و نحوه‌ی برخورد با سه بیمار خارج‌شده را نمی‌دهد. یافته‌ی اصلی بالینی تمرکز screw loosening در سمت nonsplinted و تفاوت bone level فقط برای implant های ۶ میلی‌متری است، با نمونه‌ی ۱۵ بیمار.",
+   "issuing_bodies": null,
+   "issuing_quote": null,
+   "evidence_basis": null,
+   "basis_quote": null
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Long-Term Effectiveness of Extra-Short (≤ 6 mm) Dental Implants: A Systematic Review.",
+    "authors": "Ravidà A, Barootchi S, Askar H, Suárez-López Del Amo F, Tavelli L, Wang HL",
+    "year": 2019,
+    "journal": "Int J Oral Maxillofac Implants",
+    "doi": "10.11607/jomi.6893"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR/meta-analysis of clinical implant studies, included designs not stated in abstract (THERAPY SR/MA row, 100, via Step 2 routing)",
+    "evidence_quote": "This systematic review evaluated the mean survival rate and marginal bone loss (MBL) of dental implants with ≤ 6 mm in length"
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not mention a protocol or registration (PROSPERO or other); silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "low",
+      "evidence_quote": "An electronic literature search in PubMed (MEDLINE) and EMBASE (OVID) and Cochrane were performed",
+      "note": "three bibliographic databases (PubMed/MEDLINE, Embase via Ovid, Cochrane); manual journal search not counted; 3b-i threshold of 2 met"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract gives only 515 screened and 19 included, no list or reasons for exclusions; per 3b-iii, ABSTRACT_ONLY silence stays NR"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no quality, bias or appraisal step mentioned in Materials and Methods or elsewhere in the abstract"
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract reports pooled results (mean survival, RR with 95% CI) but describes no model, weighting or heterogeneity handling; results do not address the methods domain (3b-ii)"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no funnel plot, Egger test or other publication-bias assessment mentioned in the abstract"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "applies to RCTs only; this is a systematic review"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "After 5 years of follow-up, a mean survival rate of 94.1% (90% in the maxilla and 96% in the mandible) and a maximum bone loss of 0.53 mm were demonstrated.",
+     "note": "survival claim rests on a stated 5-year follow-up, not shorter than the 3-year bar for survival claims; penalty does not fire"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 55,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۵۵ و در باند C (شواهد محدود) با نوع سؤال THERAPY است و چون فقط چکیده در دست بود، نتیجه موقت است.",
+   "interpretation_fa": "این systematic review با جستجو در سه پایگاه داده، بقای ۹۴.۱ درصدی implantهای extra-short را در پنج سال گزارش می‌کند. ثبت protocol، ارزیابی risk of bias مطالعات و روش‌های meta-analysis در چکیده نیامده و ضریب روش را پایین آورده است. برای برتری splinting در شکست implant، فاصله اطمینان RR از ۱ عبور می‌کند و این بخش از نتیجه قطعی نیست."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Should the restoration of adjacent implants be splinted or nonsplinted? A systematic review and meta-analysis.",
+    "authors": "de Souza Batista VE, Verri FR, Lemos CAA, Cruz RS, Oliveira HFF, Gomes JML, Pellizzer EP",
+    "year": 2019,
+    "journal": "The Journal of prosthetic dentistry",
+    "doi": "10.1016/j.prosdent.2018.03.004"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR/meta-analysis of clinical implant studies, design of included studies not stated in abstract (THERAPY SR/MA row, 100, via Step 2 routing)",
+    "evidence_quote": "The purpose of this systematic review and meta-analysis was to assess the marginal bone loss, implant survival rate, and prosthetic complications of splinted and nonsplinted implant restorations."
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "low",
+      "evidence_quote": "this review was registered at the International Prospective Register of Systematic Reviews (PROSPERO) (CRD42017080162)",
+      "note": ""
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "low",
+      "evidence_quote": "An electronic search in the PubMed/MEDLINE, Cochrane Library, and Scopus databases was conducted up to November 2017.",
+      "note": "three bibliographic databases (PubMed/MEDLINE counted once), meets the 3b-i threshold of at least 2"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract only: no screening account, flow diagram or list of excluded studies; silence is NR under ABSTRACT_ONLY"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract only: no quality, bias or appraisal wording in the abstract; silence is NR under ABSTRACT_ONLY"
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "some_concerns",
+      "evidence_quote": "The meta-analysis was based on the Mantel-Haenszel and inverse variance methods to assess the marginal bone loss, implant survival, and prosthetic complications of splinted and nonsplinted implant restorations.",
+      "note": "pooling estimators named, but effect model and heterogeneity handling not described in the abstract"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract only: publication bias not mentioned; silence is NR under ABSTRACT_ONLY"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "applies to RCTs only; this is an SR/meta-analysis"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "the mean follow-up was 87.8 months (range=12-264 months)",
+     "note": "mean follow-up of about 7.3 years is adequate for the survival and bone-loss claims; no short-follow-up flaw affirmatively shown in the abstract"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 55,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "این مقاله برای سؤال THERAPY امتیاز DES مقدماتی ۵۵ و باند C (شواهد محدود) گرفته است.",
+   "interpretation_fa": "این systematic review و meta-analysis در PROSPERO ثبت شده و سه پایگاه داده را جست‌وجو کرده، اما abstract درباره‌ی ارزیابی risk of bias، مطالعات کنارگذاشته و publication bias چیزی نمی‌گوید؛ پس امتیاز مقدماتی است. نوع طراحی مطالعات واردشده هم مشخص نیست. یافته‌اش برای ایمپلنت‌های مجاور کاربردی است: تفاوتی در marginal bone loss و عوارض پروتزی نبود و splinted با شکست کمتر ایمپلنت همراه بود."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Survival Rates of Splinted and Nonsplinted Prostheses Supported by Short Dental Implants (≤8.5 mm): A Systematic Review and Meta-Analysis",
+    "authors": "Li QL, Yao MF, Cao RY, Zhao K, Wang XD",
+    "year": 2022,
+    "journal": "J Prosthodont",
+    "doi": "10.1111/jopr.13402"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR/meta-analysis of comparative clinical studies appraised with the Newcastle-Ottawa Scale, i.e. predominantly non-randomized (THERAPY SR/MA row, 100, via Step 2 routing)",
+    "evidence_quote": "Within the limitations of the present meta-analysis"
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no protocol or registration mentioned; abstract only"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "low",
+      "evidence_quote": "Electronic database (MEDLINE, CENTRAL, Web of Science, and EMBASE) and manual searches up to May 2021 were conducted",
+      "note": "4 bibliographic databases plus manual search"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no screening account or excluded-studies list in abstract"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "low",
+      "evidence_quote": "The quality of included studies and risk-of-bias were assessed according to the Newcastle-Ottawa Scale.",
+      "note": ""
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "low",
+      "evidence_quote": "A random-effects model was used to analyze the data.",
+      "note": ""
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "publication bias not mentioned; abstract only"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: RCTs only"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "with a follow-up time ranging from 1 to 16 years",
+     "note": "abstract gives only a range extending to 16 years and does not show the survival claim rests mainly on short follow-up; flaw not affirmatively shown in abstract"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 55,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۵۵ و در باند C (شواهد محدود) برای سؤال THERAPY است و چون فقط abstract در دسترس بود، مقدماتی است.",
+   "interpretation_fa": "طراحی systematic review و meta-analysis بالاترین جایگاه طراحی را دارد، اما ثبت protocol، توجیه مطالعات حذف‌شده و publication bias از abstract قابل ارزیابی نیست و امتیاز را پایین آورده است. یافته اصلی این است که اسپلینت کردن ایمپلنت‌های کوتاه (≤8.5 mm) در survival، marginal bone loss و عوارض مکانیکی برتری آماری نداشته است."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "ETIOLOGY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "The prosthetic screw loosening of two-implant supported screw-retained fixed dental prostheses in the posterior region: A retrospective evaluation and finite element analysis",
+    "authors": "Chen J, Wang L, Yang L, Zhang X, Huang B, Li J",
+    "year": 2021,
+    "journal": "Journal of biomechanics",
+    "doi": "10.1016/j.jbiomech.2021.110423"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 60,
+    "anchor": "retrospective case-control comparison of FDPs with vs without prosthetic screw loosening, with an adjunct finite element analysis (ETIOLOGY case-control row, 60)",
+    "evidence_quote": "In the retrospective study, a study group of TIS-FDPs (n = 23) presenting prosthetic screw loosening and a control group of TIS-FDPs (n = 32) absent of prosthetic screw loosening during observation period were included."
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not state any adjustment, matching, restriction or stratification; silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "some_concerns",
+      "evidence_quote": "a study group of TIS-FDPs (n = 23) presenting prosthetic screw loosening and a control group of TIS-FDPs (n = 32) absent of prosthetic screw loosening during observation period were included",
+      "note": "groups defined by outcome; source population, eligibility criteria and recruitment period not described"
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "some_concerns",
+      "evidence_quote": "The prosthesis height (PH), inter-implant distance (ID) and cantilever distance (CD) of TIS-FDPs were measured and compared within two groups.",
+      "note": "exposures named and measured, but measurement method, calibration and blinding to group not described"
+     },
+     {
+      "domain": "missing data",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no enrolled vs analysed numbers, losses or exclusions in the abstract"
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "how screw loosening was defined or ascertained is not stated in the abstract"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract: observation period duration not stated"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 33,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۳۳ و در باند D (شواهد ضعیف) برای سؤال ETIOLOGY است و چون فقط abstract در دست بود موقت است.",
+   "interpretation_fa": "طراحی case-control گذشته‌نگر با گروه‌های تعریف‌شده بر اساس شل‌شدن پیچ، ارتباط را نشان می‌دهد نه علیت، و abstract درباره‌ی confounding و نحوه‌ی تشخیص شل‌شدن چیزی نمی‌گوید. بخش FEA یک مدل مکانیکی است. ارزش بالینی آن معرفی ارتفاع پروتز و طول cantilever به‌عنوان عوامل خطر احتمالی در بریج‌های دوایمپلنتی خلفی است."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "MATERIAL",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Biomechanical Comparison of Different Implant Inclinations and Cantilever Lengths in All-on-4 Treatment Concept by Three-Dimensional Finite Element Analysis.",
+    "authors": "Ozan O, Kurtulmus-Yilmaz S",
+    "year": 2018,
+    "journal": "The International journal of oral & maxillofacial implants",
+    "doi": "10.11607/jomi.6201"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 65,
+    "anchor": "three-dimensional finite element analysis (computational laboratory study), scored on the MATERIAL in-vitro row for a non-standard but fully described protocol (65)",
+    "evidence_quote": "Four different finite element models (0-0, 17-17, 30-30, 45-30) were designed according to the tilting angle (0, 17, 30, and 45 degrees) of the posterior implant and angle of multiunit abutments (0, 17, and 30 degrees)."
+   },
+   "q_method": {
+    "tool": "QUIN",
+    "domains": [
+     {
+      "domain": "clearly stated aims",
+      "rating": "low",
+      "evidence_quote": "The aim of this study was to evaluate the effect of implant inclination and cantilever length on the stress distribution in mandibular cortical bone, implant, abutment, prosthetic framework, and prosthetic screw via three-dimensional (3D) finite element analysis (FEA)."
+     },
+     {
+      "domain": "sample size justification",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not address a reason for the number of models"
+     },
+     {
+      "domain": "randomization / allocation of specimens",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not address allocation"
+     },
+     {
+      "domain": "operator and assessor blinding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not address blinding"
+     },
+     {
+      "domain": "appropriate statistical analysis",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract reports stress values only and does not describe any statistical analysis"
+     },
+     {
+      "domain": "conflict of interest / funding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no disclosure in abstract"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / specimen count per group <10 without justification",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: computational study with no follow-up and no survival claim"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 36,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۳۶ و در باند D (شواهد ضعیف) برای سؤال از نوع MATERIAL است و چون فقط چکیده در دست بود، نتیجه مقدماتی است.",
+   "interpretation_fa": "این مطالعه یک finite element analysis است و روی مدل محاسباتی انجام شده، نه روی نمونه یا بیمار واقعی. چکیده بیشتر جنبه‌های روش، از جمله آمار و منبع مالی، را گزارش نمی‌کند. یافته‌ی آن، کاهش تنش با tilt کردن ایمپلنت خلفی و کوتاه‌تر شدن cantilever در All-on-4، توضیح مکانیکی مفیدی است ولی بقا یا شکست بالینی را نشان نمی‌دهد."
+  },
+  {
+   "des_version": "3.7",
+   "error": "INSUFFICIENT_TEXT"
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "MATERIAL",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Posterior implant angulation without cantilever reduction in mandibular All-on-4: a controlled finite element analysis of stress transfer and implant macrodesign effects.",
+    "authors": "Küçükkurt S",
+    "year": 2026,
+    "journal": "BMC oral health",
+    "doi": "10.1186/s12903-026-08925-z"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 65,
+    "anchor": "in-silico finite element bench study with non-standard but described protocol (MATERIAL in-vitro row, 65; bench study priced on the MATERIAL table)",
+    "evidence_quote": "Four three-dimensional finite element models of an edentulous mandible were created"
+   },
+   "q_method": {
+    "tool": "QUIN",
+    "domains": [
+     {
+      "domain": "clearly stated aims",
+      "rating": "low",
+      "evidence_quote": "This finite element analysis isolated the effect of posterior angulation under standardized prosthetic geometry and assessed whether implant macrodesign modified stress transfer under healed, bonded-interface assumptions.",
+      "note": ""
+     },
+     {
+      "domain": "sample size justification",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract only; no reason given for the number of models, and the model count alone does not address this domain"
+     },
+     {
+      "domain": "randomization / allocation of specimens",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract only; allocation not addressed"
+     },
+     {
+      "domain": "operator and assessor blinding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract only; blinding not addressed"
+     },
+     {
+      "domain": "appropriate statistical analysis",
+      "rating": "some_concerns",
+      "evidence_quote": "Ranking stability was tested by ± 10% load variation.",
+      "note": "deterministic linear static analysis; robustness checked by load sensitivity analysis, no further analytic description in the abstract"
+     },
+     {
+      "domain": "conflict of interest / funding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract only; no disclosure or funding statement"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / specimen count per group <10 without justification",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: simulation study with no follow-up or survival claim"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 36,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۳۶ از ۱۰۰ است، در باند D (شواهد ضعیف) برای نوع سؤال MATERIAL، به‌صورت مقدماتی و بر پایه‌ی چکیده.",
+   "interpretation_fa": "این یک finite element analysis است که اثر angulation ایمپلنت‌های خلفی در All-on-4 را با ثابت نگه داشتن طول کانتیلور جدا کرده است. طراحی کنترل‌شده ارزش مکانیکی دارد، اما مدل خطی و فرض اتصال کامل استخوان، نتیجه را به روندهای مقایسه‌ای محدود می‌کند. چکیده بیشتر حوزه‌های روش‌شناسی را گزارش نمی‌کند. طبق این مدل، tilt بدون کاهش کانتیلور مزیت مکانیکی ندارد."
+  },
+  {
+   "des_version": "3.7",
+   "error": "INSUFFICIENT_TEXT"
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "ETIOLOGY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Association Between Implant Positioning Parameters and Prosthetic Failure in Full-Arch Fixed Implant-Supported Prostheses: A Retrospective Matched Case-Control Study",
+    "authors": "Midha S, Jamdar SF, Singla S, Kaur J, Eppala J, Gohil J, Mahajan A",
+    "year": 2026,
+    "journal": "Cureus",
+    "doi": "10.7759/cureus.110180"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 60,
+    "anchor": "retrospective matched case-control study of risk factors (ETIOLOGY case-control row, 60)",
+    "evidence_quote": "This retrospective matched case-control study was conducted in the Department of Prosthodontics and Crown and Bridge"
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "some_concerns",
+      "evidence_quote": "comprising 30 patients with prosthetic failure and 60 matched controls without complications",
+      "note": "controls are matched, but the abstract does not name the matching variables or report any adjusted analysis; group comparisons are reported unadjusted"
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "some_concerns",
+      "evidence_quote": "using archived patient records from January 2020 to December 2024",
+      "note": "source population and period stated; eligibility criteria and how cases and controls were identified are not reported"
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "some_concerns",
+      "evidence_quote": "Cone-beam computed tomography (CBCT) records were evaluated to assess the mesiodistal angulation",
+      "note": "exposures measured on CBCT records; examiner blinding to case status and measurement calibration are not reported"
+     },
+     {
+      "domain": "missing data",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract gives no statement of records excluded, incomplete CBCT data or how missing data were handled"
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not define prosthetic failure or how it was ascertained from records; complication frequencies in Results are results, not a description of outcome measurement"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract: follow-up duration of the prostheses is not stated"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 33,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۳۳ و باند D (شواهد ضعیف) در نوع سؤال ETIOLOGY است و چون فقط abstract در دست بوده، مقدماتی است.",
+   "interpretation_fa": "این یک case-control گذشته‌نگر است که ارتباط angulation، طول cantilever و AP spread را با شکست پروتز full-arch نشان می‌دهد، نه رابطه‌ی علّی را. abstract متغیرهای matching، تعریف شکست و تحلیل تعدیل‌شده را گزارش نمی‌کند. یافته‌ها با اصول بیومکانیک سازگارند و برای جای‌گذاری prosthetically driven ایمپلنت پشتوانه‌ی محدودی فراهم می‌کنند."
+  }
+ ]
+}
