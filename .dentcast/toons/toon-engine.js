@@ -31,7 +31,7 @@ function setStk(id, pts) { const s = pts.map(p => p[0].toFixed(1) + ',' + p[1].t
 // ---------- body ----------
 const HY = -265, HR = 100, SHY = -150;
 function person(id, o) {
-  let s = `<g id="${id}">`;
+  let s = `<g id="${id}">` + (o.cape || '');   // cape: drawn behind the legs
   if (o.legs !== false) {
     s += stk(id + '_lgL', [[-24, -4], [-28, 170]], o.pants, 24) + stk(id + '_lgR', [[24, -4], [28, 170]], o.pants, 24);
     s += `<path id="${id}_shL" d="M-62 172 Q-62 152 -36 154 L-14 156 Q-8 186 -20 188 L-58 188 Q-66 186 -62 172Z" fill="${o.shoe || '#f4f4f2'}" stroke="${OL}" stroke-width="7"/>`;
@@ -142,7 +142,7 @@ const SOGHRA = {
 // He flies in at the end of a patient-awareness clip and says the correct, sourced message.
 const CAPTAIN = {
   shirt: '#112b48', pants: '#112b48', hand: '#f4f4f2', arm: '#112b48', shoe: '#0b1d33',
-  behind: `<path d="M-58 -170 Q-104 -60 -96 70 Q-30 90 20 76 Q70 96 124 60 Q104 -50 58 -170Z" fill="#f4f4f2" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/><path d="M-78 50 Q-70 -20 -56 -90 M96 40 Q84 -20 66 -90" fill="none" stroke="#c9d3dc" stroke-width="6" stroke-linecap="round"/>`,
+  cape: `<path d="M-58 -170 Q-104 -60 -96 70 Q-30 90 20 76 Q70 96 124 60 Q104 -50 58 -170Z" fill="#f4f4f2" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/><path d="M-78 50 Q-70 -20 -56 -90 M96 40 Q84 -20 66 -90" fill="none" stroke="#c9d3dc" stroke-width="6" stroke-linecap="round"/>`,
   headSkin: `<path d="M-92 ${HY - 36} Q0 ${HY - 52} 92 ${HY - 36} L96 ${HY + 8} Q0 ${HY - 6} -96 ${HY + 8}Z" fill="#112b48"/>`,
   headX: `<path d="M-90 ${HY - 38} Q-96 ${HY - 106} 0 ${HY - 106} Q96 ${HY - 106} 90 ${HY - 38} Q60 ${HY - 70} 10 ${HY - 66} Q30 ${HY - 92} -20 ${HY - 70} Q-70 ${HY - 68} -90 ${HY - 38}Z" fill="#1f1d24" stroke="${OL}" stroke-width="7"/>`,
   torso: `<path d="M-60 -168 Q-44 -150 -34 -120 M60 -168 Q44 -150 34 -120" fill="none" stroke="#f4f4f2" stroke-width="12" stroke-linecap="round"/>
