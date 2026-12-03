@@ -1,0 +1,272 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "sharehub",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "هم‌رنگ کردن روکش زیرکونیا با لمینیت: چرا پرسلن PFM انتخاب درستی نیست؟",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "وقتی روکش زیرکونیا و لمینیت کنار هم با یک پرسلن مشترک ساخته می‌شوند، چرا پرسلن PFM روی کور زیرکونیا ممکن است ترک بخورد و چه پرسلنی باید انتخاب شود؟ نقش ضریب انبساط حرارتی (CTE).",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-shared-porcelain-concept.webp",
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "alt_fa": {
+     "value": "یک پرسلن مشترک روی روکش و لمینیت",
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "caption_fa": {
+     "value": "تصویر ۱. پرسلن مشترک روی روکش زیرکونیا و لمینیت.",
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "02",
+    "file": {
+     "value": "03-تصاویر/02-cte-rule-compression.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "کور بیشتر جمع می‌شود و پرسلن را فشرده می‌کند",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "caption_fa": {
+     "value": "تصویر ۲. قاعده‌ی CTE: کور بیشتر جمع می‌شود و پرسلن فشرده می‌ماند.",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "03",
+    "file": {
+     "value": "03-تصاویر/03-pfm-on-zirconia-tensile.webp",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_fa": {
+     "value": "پرسلن PFM بیشتر از کور جمع می‌شود و ترک می‌خورد",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "caption_fa": {
+     "value": "تصویر ۳. پرسلن PFM روی زیرکونیا: نیروی کششی در پرسلن و ترک.",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "04",
+    "file": {
+     "value": "03-تصاویر/04-correct-choice.webp",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "alt_fa": {
+     "value": "یک پرسلنِ مخصوص زیرکونیا برای روکش و لمینیت",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_fa": {
+     "value": "تصویر ۴. انتخاب درست: یک پرسلن مخصوص زیرکونیا برای هر دو.",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "references",
+   "items": [
+    {
+     "label_fa": "Nash، Dentistry Today، ۲۰۱۰",
+     "label_en": "",
+     "href": "https://www.dentistrytoday.com/a-new-smile-for-judy-a-multimaterial-approach/",
+     "from": "04-منبع/منابع.md:29"
+    },
+    {
+     "label_fa": "Borba و همکاران، Dent Mater، ۲۰۱۱",
+     "label_en": "",
+     "href": "https://doi.org/10.1016/j.dental.2011.09.008",
+     "from": "04-منبع/منابع.md:30"
+    },
+    {
+     "label_fa": "Quinn و همکاران، J Res NIST، ۲۰۱۰",
+     "label_en": "",
+     "href": "https://doi.org/10.6028/jres.115.024",
+     "from": "04-منبع/منابع.md:31"
+    },
+    {
+     "label_fa": "پتنت آمریکا US11426332B2، ۲۰۲۲",
+     "label_en": "",
+     "href": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11426332",
+     "from": "04-منبع/منابع.md:32"
+    }
+   ]
+  },
+  "from": "04-منبع/منابع.md:25"
+ },
+ "catalog": {
+  "value": [
+   {
+    "skip": "catalog Part 2 fields are not frozen in the item; nothing is written to the catalog (a follow-up for the founder, never a publish-day guess)"
+   }
+  ],
+  "from": "default: 04-منبع/منابع.md holds no frozen catalog entry"
+ },
+ "hashtags": {
+  "value": [
+   "#مرور_منابع",
+   "#انتخاب_متریال",
+   "#شکست_پرسلن",
+   "#زیرکونیا",
+   "#لمینیت_سرامیکی",
+   "#انتخاب_shade",
+   "#پرسلن"
+  ],
+  "from": "07-ورودی‌ها.md:16"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "ceramics",
+   "subtopic": "failures",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:13"
+ },
+ "pulse": {
+  "value": {
+   "text": null,
+   "link_phrase": "هم‌رنگ کردن روکش زیرکونیا با لمینیت: چرا پرسلن PFM انتخاب درستی نیست؟"
+  },
+  "from": "07-ورودی‌ها.md:21"
+ },
+ "keywords": {
+  "value": [
+   "پرسلن مشترک روکش زیرکونیا و لمینیت",
+   "هم‌رنگ کردن روکش زیرکونیا با لمینیت",
+   "ضریب انبساط حرارتی پرسلن و زیرکونیا",
+   "پرسلن PFM روی زیرکونیا",
+   "چیپ شدن پرسلن روی زیرکونیا",
+   "تنش کششی در پرسلن روکش زیرکونیا",
+   "پرسلن مخصوص زیرکونیا و لیتیوم دی‌سیلیکات",
+   "coefficient of thermal expansion",
+   "zirconia veneering porcelain",
+   "porcelain chipping on zirconia"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "زیرکونیا",
+    "href": "/glossary/zirconia.html",
+    "from": "11-لینک‌های-گلاسری.md:12"
+   },
+   {
+    "phrase": "لمینیت",
+    "href": "/glossary/laminate-veneer.html",
+    "from": "11-لینک‌های-گلاسری.md:13"
+   },
+   {
+    "phrase": "لیتیوم دی‌سیلیکات",
+    "href": "/glossary/lithium-disilicate.html",
+    "from": "11-لینک‌های-گلاسری.md:14"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:8"
+ },
+ "backlinks_47": {
+  "value": [
+   {
+    "term": "dental-ceramics",
+    "anchor": "هم‌رنگ کردن روکش زیرکونیا با لمینیت: انتخاب پرسلن",
+    "from": "11-لینک‌های-گلاسری.md:22"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:18"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/insight/insight-107.html",
+    "label": "تغییر رنگ روکش زیرکونیا با سمان موقت؛ چرا رنگ روکش با لمینیت هماهنگ نیست؟",
+    "from": "11-لینک‌های-گلاسری.md:34"
+   },
+   {
+    "href": "/insight/insight-92.html",
+    "label": "تطابق رنگ لمینیت و روکش در یک کیس: حل مرحله‌ای مسئله",
+    "from": "11-لینک‌های-گلاسری.md:35"
+   },
+   {
+    "href": "/episodes/episode-123-4.html",
+    "label": "فول‌ماوس زیرکونیا: ونیر شده یا مونولیتیک؟",
+    "from": "11-لینک‌های-گلاسری.md:36"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:30"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
