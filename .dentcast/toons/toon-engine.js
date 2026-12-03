@@ -235,6 +235,8 @@ const SET = {
  </g>
  <g><rect x="470" y="1240" width="90" height="140" fill="#6c7a85" stroke="${OL}" stroke-width="8"/><rect x="380" y="1350" width="280" height="40" rx="14" fill="#55616b" stroke="${OL}" stroke-width="8"/></g>`,
   // reception, x 0..1080: purple striped wall, framed picture, desk front drawn by SET.receptionDesk (draw it AFTER the secretary)
+  // fixed layout: صغرا behind the desk at place(id,470,1190); her name tag on the desk front: nameTag('منشی صغرا',470,1300);
+  // visitors stand IN FRONT of the desk (drawn after it) at x 170 and 770; the monitor sits at x 680..970, keep heads clear of it.
   reception: () => `<rect x="0" y="0" width="1080" height="${FLOOR_Y}" fill="#3a3350"/>${(() => { let s = ''; for (let x = 0; x < 1080; x += 70) s += `<rect x="${x}" y="0" width="30" height="${FLOOR_Y}" fill="#363049"/>`; return s; })()}${floor(0, 1080, '#2e2a33', '#28242d')}
  <g><rect x="90" y="430" width="250" height="180" rx="10" fill="#f4f0e6" stroke="${OL}" stroke-width="8"/><path d="M120 580 Q170 480 215 540 Q250 470 310 580Z" fill="#5fc9a4" stroke="${OL}" stroke-width="6"/><circle cx="160" cy="490" r="20" fill="#f2d27a" stroke="${OL}" stroke-width="5"/></g>`,
   // desk with monitor; monitor text ids: p+'scrL' (label), p+'scrV' (value). Secretary stands behind it at place(id,500,1190).
@@ -337,3 +339,57 @@ function caption(LINES, END, t) {
 function chip(html) { const c = $('chip'); c.style.display = html ? '' : 'none'; if (html) c.innerHTML = html; }
 // quick white-ish flash at each scene change: call with time since the line started
 function cutFlash(lt) { $('fade').style.opacity = lt < .12 ? (1 - lt / .12) * .6 : 0; }
+
+// ---------- reusable pieces from finished clips ----------
+// name under a character: put it inside the root group (y 236 = under the feet), or in world coords with x,y.
+// Hide in close-ups: showNames('s3', false) hides every .nm inside that scene group.
+const nameTag = (t, x = 0, y = 236, fs = 52) => `<text class="nm" x="${x}" y="${y}" font-size="${fs}" fill="#fff" stroke="${OL}" stroke-width="10" paint-order="stroke" text-anchor="middle">${t}</text>`;
+function showNames(sceneId, on) { document.querySelectorAll('#' + sceneId + ' .nm').forEach(e => e.style.opacity = on ? 1 : 0); }
+// camera move between two shots A,B = [fx, fy, zoom, screenY] with progress p
+function camL(id, A, B, p) { const q = eio(cl(p)); cam(id, lerp(A[0], B[0], q), lerp(A[1], B[1], q), lerp(A[2], B[2], q), 540, lerp(A[3], B[3], q)); }
+function walk(id, x, y, t, moving, f = 12, amp = .35) { place(id + 'root', x, y); legs(id, 170, moving ? Math.sin(t * f) * amp : 0, moving ? t * f : 0); }
+function sit(id, x, y = 1095) { place(id + 'root', x, y); legs(id, 80); }
+
+// lip sync: voice_env.py writes env.js (const ENV = loudness per frame at 30 fps). Load it after this file.
+// speak(T, [[start,end],...]) returns a mouth overlay for F(..., extra) while that character's lines play, '' otherwise.
+// T is the time in the final audio (if render() remaps time for a hold, pass the original time).
+function mouthOpen(e) { e = Math.round(e * 4) / 4; return e <= 0 ? '' : `<rect x="-36" y="${HY + 32}" width="72" height="54" fill="${SK}"/><ellipse cx="0" cy="${HY + 56}" rx="${11 + 6 * e}" ry="${3 + 17 * e}" fill="${OL}"/>`; }
+function speak(T, iv) {
+  if (typeof ENV === 'undefined' || !iv.some(([a, b]) => T >= a - .05 && T <= b + .05)) return '';
+  const i = Math.round(T * 30); return mouthOpen(Math.max(ENV[i] || 0, (ENV[i - 1] || 0) * .6));
+}
+
+// narrator captain: small, floating in the room, unseen by the others. Markup once per clip, then each frame:
+// narrator('CPn', t, x, y, lookX, lookY, mouth, mood) with screen coords; mouth = speak(...); hide with op('CPnN',0).
+const captainNarrator = id => `<g id="${id}N" opacity="0"><g id="${id}root"><path id="${id}fl" d="" fill="#f4f4f2" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/>${person(id, CAPTAIN)}</g></g>`;
+function narrator(id, t, x, y, tx, ty, mouth = '', mood = 'neutral', s = .42) {
+  op(id + 'N', 1); place(id + 'N', x, y + Math.sin(t * 2.4) * 10, s, Math.sin(t * 1.4) * 4);
+  legs(id, 150, Math.sin(t * 2) * .15, 0);
+  const w = Math.sin(t * 7), w2 = Math.sin(t * 7 + 1.3), w3 = Math.sin(t * 7 + 2.4);
+  at(id + 'fl', 'd', `M-56 -168 L56 -168 Q110 -40 ${150 + w * 14} ${80 + w2 * 16} Q70 ${120 + w3 * 12} 0 ${104 + w * 10} Q-80 ${124 + w2 * 12} ${-140 + w3 * 14} ${76 + w * 16} Q-110 -40 -56 -168Z`);
+  const g = mouth ? 1 : 0, ph = t * 3.2;   // talking hand stays beside the body, never in front of the face
+  arm(id, 'L', -150 + Math.sin(ph) * 16 * g, lerp(-40, -110, g) + Math.cos(ph * 1.3) * 14 * g, 1); arm(id, 'R', 95, -40, -1);
+  const hy = y - 265 * s; F(id, mood, cl((tx - x) / 220, -1, 1), cl((ty - hy) / 220, -1, 1), mouth);
+}
+
+// props
+// complete denture (front view). id is the outer group, so tf/place can move it.
+const denture = (id, s = 1, x = 0, y = 0, r = 0) => `<g id="${id}" transform="translate(${x} ${y}) rotate(${r})"><g transform="scale(${s})">${[-3, -2, -1, 0, 1, 2, 3].map(i => `<rect x="${i * 17 - 8}" y="${-16 + Math.abs(i) * 2}" width="16" height="${30 - Math.abs(i) * 3}" rx="5" fill="#fff" stroke="${OL}" stroke-width="4"/>`).join('')}<path d="M-68 -6 Q-72 -42 -40 -46 Q0 -54 40 -46 Q72 -42 68 -6 Q34 -12 0 -10 Q-34 -12 -68 -6Z" fill="#e58a9a" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/></g></g>`;
+// cloth sack full of dentures; origin = rim centre (the hand holds it there), bottom at y 284, scale about .72 when carried.
+// n hidden dentures id+'_p0..' sit inside; move them up with tf to pop them out. Squash: tf(id+'_b', ...).
+const sack = (id, n = 0) => `<g id="${id}"><g id="${id}_b"><ellipse cx="0" cy="0" rx="78" ry="20" fill="#5a4a33" stroke="${OL}" stroke-width="7"/>
+ ${denture(id + '_s0', .55, -34, -4, -20)}${denture(id + '_s1', .55, 30, -8, 16)}${denture(id + '_s2', .55, 0, -20, 3)}
+ ${[...Array(n)].map((_, i) => denture(id + '_p' + i, .55, 0, 80)).join('')}
+ <path d="M-78 0 Q-140 80 -130 190 Q-120 282 0 284 Q120 282 130 190 Q140 80 78 0 Q0 20 -78 0Z" fill="#cdb68a" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/>
+ <path d="M-70 110 Q-60 170 -80 230 M64 90 Q82 150 70 222 M-12 140 Q0 170 -6 200" stroke="#b39c70" stroke-width="7" fill="none" stroke-linecap="round"/>
+ <rect x="28" y="200" width="44" height="36" rx="6" fill="#b8a070" stroke="${OL}" stroke-width="5" transform="rotate(8 50 218)"/></g></g>`;
+// impression tray (handle down; rotate 90 to point it at a mouth)
+const impressionTray = id => `<g id="${id}"><rect x="-8" y="0" width="16" height="70" rx="6" fill="#c9d0d6" stroke="${OL}" stroke-width="6"/><path d="M-62 4 Q-62 -50 0 -50 Q62 -50 62 4 L40 4 Q40 -28 0 -28 Q-40 -28 -40 4Z" fill="#7fc97a" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/></g>`;
+// magnifying glass (the captain's "look at the evidence")
+const magnifier = id => `<g id="${id}"><line x1="0" y1="40" x2="0" y2="140" stroke="${OL}" stroke-width="22" stroke-linecap="round"/><line x1="0" y1="40" x2="0" y2="140" stroke="#8a5a3c" stroke-width="12" stroke-linecap="round"/><circle r="58" fill="#cfeaf5" fill-opacity=".55" stroke="${OL}" stroke-width="12"/><circle r="58" fill="none" stroke="#e0b43a" stroke-width="6"/><path d="M-30 -22 Q-18 -38 0 -40" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></g>`;
+// long bill that unrolls downwards: billStrip(id) once, then unrollBill(id, height 10..340)
+const billStrip = id => `<g id="${id}"><clipPath id="${id}C"><rect id="${id}CR" x="-40" y="0" width="80" height="10"/></clipPath><rect id="${id}R" x="-40" y="0" width="80" height="10" fill="#fff" stroke="${OL}" stroke-width="5"/><g clip-path="url(#${id}C)" stroke="#9fb0bc" stroke-width="5">${[...Array(16)].map((_, i) => `<line x1="-26" y1="${20 + i * 22}" x2="${i % 3 ? 20 : 6}" y2="${20 + i * 22}"/>`).join('')}</g></g>`;
+function unrollBill(id, h) { at(id + 'R', 'height', h); at(id + 'CR', 'height', h); }
+// twinkling sparkles around a point: sparkles('sp', n) in markup, twinkle('sp', n, x, y, radius, t, on) each frame
+const sparkles = (p, n) => [...Array(n)].map((_, i) => spark(p + i)).join('');
+function twinkle(p, n, cx, cy, R, t, on) { for (let i = 0; i < n; i++) { const ph = (t * 1.6 + i / n) % 1, a = i * 2.4; place(p + i, cx + Math.cos(a) * R * (.6 + .4 * ph), cy + Math.sin(a) * R * .7 * (.6 + .4 * ph), .35 + .45 * Math.sin(ph * Math.PI)); op(p + i, on ? Math.sin(ph * Math.PI) : 0); } }
