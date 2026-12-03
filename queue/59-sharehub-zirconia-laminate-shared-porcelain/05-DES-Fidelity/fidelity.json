@@ -19,7 +19,8 @@
    "verdict": "MATCHES",
    "change_kind": null,
    "source_quote": "One of the biggest challenges for any dental ceramist is to develop a uniform appearance when using different materials in the same patient.",
-   "source_ref": "S1"
+   "source_ref": "S1",
+   "note": "narrowed to a zirconia crown beside a veneer, a subset of the source's different materials in the same patient"
   },
   {
    "id": "u3",
@@ -34,9 +35,9 @@
    "claim_quote": "این کانسپت درست است و در عمل هم اجرا شده است.",
    "verdict": "MATCHES",
    "change_kind": null,
-   "source_quote": "Such is the case in the following clinical example.",
+   "source_quote": "Fortunately, a zirconium oxide crown can be layered with the same ceramic from which the adjacent laminate veneer is made.",
    "source_ref": "S1",
-   "note": "implemented-in-practice half stated; correctness of the concept is supported by the preceding sentence on layering with the same ceramic"
+   "note": "the implemented-in-practice half is also stated: 'Such is the case in the following clinical example.'"
   },
   {
    "id": "u5",
@@ -62,7 +63,7 @@
    "change_kind": null,
    "source_quote": "",
    "source_ref": null,
-   "note": "figure label with no predicate"
+   "note": "figure caption, label with no predicate"
   },
   {
    "id": "u8",
@@ -97,7 +98,7 @@
    "change_kind": null,
    "source_quote": "In addition, a mismatch in the coefficient of thermal expansion (CTE) between the ceramics produces residual stresses near the interface that could influence the fracture mode of these laminates [8–12].",
    "source_ref": "S2",
-   "note": "inference judged on its conclusion: differential contraction produces stress between the layers; the hedged clause on fracture mode is not part of the claim"
+   "note": "conclusion of the inference (mismatched contraction produces stress between the layers) is stated plainly by «produces residual stresses»"
   },
   {
    "id": "u12",
@@ -106,7 +107,7 @@
    "change_kind": null,
    "source_quote": "Usually, in both metal-ceramic and all-ceramic restorations, the porcelain CTE is slightly lower than the framework CTE, producing compressive stresses in the porcelain surface and compensatory tensile stresses in the framework surface [2, 8, 9, 21].",
    "source_ref": "S2",
-   "note": "«usually» is not on the hedge list and «قاعده» is not on the absolute-word list"
+   "note": "«usually» read as describing the norm the page calls a rule; not a word on the hedge or absolute lists"
   },
   {
    "id": "u13",
@@ -114,7 +115,8 @@
    "verdict": "MATCHES",
    "change_kind": null,
    "source_quote": "Usually, in both metal-ceramic and all-ceramic restorations, the porcelain CTE is slightly lower than the framework CTE, producing compressive stresses in the porcelain surface and compensatory tensile stresses in the framework surface [2, 8, 9, 21].",
-   "source_ref": "S2"
+   "source_ref": "S2",
+   "note": "«در این حالت» read through to u12"
   },
   {
    "id": "u14",
@@ -123,7 +125,7 @@
    "change_kind": null,
    "source_quote": "Usually, in both metal-ceramic and all-ceramic restorations, the porcelain CTE is slightly lower than the framework CTE, producing compressive stresses in the porcelain surface and compensatory tensile stresses in the framework surface [2, 8, 9, 21].",
    "source_ref": "S2",
-   "note": "second half (compressed porcelain resists cracking, tempered-glass analogy) is NOT_IN_SOURCE and does not decide the verdict"
+   "note": "compression half matches; the half that compressed porcelain cracks less readily is not addressed (silent, not scored)"
   },
   {
    "id": "u15",
@@ -146,10 +148,11 @@
   {
    "id": "u17",
    "claim_quote": "تصویر ۲. قاعده‌ی CTE: کور بیشتر جمع می‌شود و پرسلن فشرده می‌ماند.",
-   "verdict": "MATCHES",
+   "verdict": "NOT_IN_SOURCE",
    "change_kind": null,
-   "source_quote": "Usually, in both metal-ceramic and all-ceramic restorations, the porcelain CTE is slightly lower than the framework CTE, producing compressive stresses in the porcelain surface and compensatory tensile stresses in the framework surface [2, 8, 9, 21].",
-   "source_ref": "S2"
+   "source_quote": "",
+   "source_ref": null,
+   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_A_CLAIM, S3: NOT_A_CLAIM"
   },
   {
    "id": "u18",
@@ -167,7 +170,7 @@
    "change_kind": null,
    "source_quote": "The veneers exhibit some compositional and microstructural differences, but are manufactured to identical international standards in terms of mechanical properties [13].",
    "source_ref": "S3",
-   "note": "the made-for-its-own-framework half is stated by: Veneer compositions are adjusted so that their thermal expansions are optimized for the framework materials they are designed to be used with."
+   "note": "composition half matched by the quoted sentence; the framework half is stated by 'Veneer compositions are adjusted so that their thermal expansions are optimized for the framework materials they are designed to be used with.'"
   },
   {
    "id": "u20",
@@ -176,7 +179,7 @@
    "change_kind": null,
    "source_quote": "The fracture toughness of the leucite free veneer was measured to be 0.73 MPa m ± 0.02 MPa m, which is less than that for the porcelain fused to metal (PFM) veneering ceramic: 1.10 MPa ± 0.2 MPa.",
    "source_ref": "S3",
-   "note": "leucite in the PFM veneer is stated in the abstract's last sentence (leucite containing feldspathic porcelain PFM veneer)"
+   "note": "leucite-free zirconia veneer stated here; the PFM half is stated by 'precrack identification was difficult for the leucite containing feldspathic porcelain PFM veneer' and Methods (about 0.30 volume fraction leucite in Ceramco 3)"
   },
   {
    "id": "u21",
@@ -190,11 +193,11 @@
   {
    "id": "u22",
    "claim_quote": "زیرکونیا ولی کمتر از آلیاژهای PFM منقبض می‌شود.",
-   "verdict": "MATCHES",
-   "change_kind": null,
+   "verdict": "ALTERED",
+   "change_kind": "POPULATION_OR_CONDITION_CHANGED",
    "source_quote": "Leucite is not needed for thermal expansion purposes in the PFZ veneering ceramic since the thermal expansion of zirconia is much less than of dental noble metals.",
    "source_ref": "S3",
-   "note": "source names dental noble metals as the comparator"
+   "note": "the source compares zirconia with dental noble metals; the claim widens the comparison to PFM alloys in general"
   },
   {
    "id": "u23",
@@ -248,7 +251,7 @@
    "change_kind": null,
    "source_quote": "These residual stresses are induced by the large temperature difference between layers during cooling and may result in cracks and porcelain chipping [2, 8, 10].",
    "source_ref": "S2",
-   "note": "same hedge (may/می‌تواند); source attributes the residual stresses to thermal gradient rather than CTE, which is the premise and not compared"
+   "note": "same hedge level; the source attributes these tensile stresses to cooling gradients with YZ, the page to a CTE reversal, which is the premise and is not compared"
   },
   {
    "id": "u29",
@@ -257,7 +260,7 @@
    "change_kind": null,
    "source_quote": "",
    "source_ref": null,
-   "note": "figure label with no predicate"
+   "note": "figure caption, label with no predicate"
   },
   {
    "id": "u30",
@@ -271,11 +274,11 @@
   {
    "id": "u31",
    "claim_quote": "برای اجرای این کانسپت باید پرسلنی انتخاب شود که هم برای زیرکونیا ساخته شده باشد و هم بتوان لمینیت را با آن ساخت.",
-   "verdict": "NOT_IN_SOURCE",
+   "verdict": "MATCHES",
    "change_kind": null,
-   "source_quote": "",
-   "source_ref": null,
-   "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
+   "source_quote": "Fortunately, a zirconium oxide crown can be layered with the same ceramic from which the adjacent laminate veneer is made.",
+   "source_ref": "S1",
+   "note": "instruction judged by F2-iii way 2 against a favourable reported use; the half that the porcelain is made for zirconia is not addressed (silent)"
   },
   {
    "id": "u32",
@@ -284,16 +287,16 @@
    "change_kind": null,
    "source_quote": "The same porcelain (CZR [Noritake Dental Materials]) was used for the veneers and to add the layered porcelain over the zirconia oxide cores (crowns) and framework (bridge).",
    "source_ref": "S1",
-   "note": "same porcelain for veneers and zirconia layering is stated; that it was made for zirconia is silent (NOT_IN_SOURCE); other sources: S2: AUTHOR_VIEW"
+   "note": "that the porcelain was made for zirconia is not stated by the source (silent half)"
   },
   {
    "id": "u33",
-   "claim_quote": "پرسلن مشترک آن، CZR نوریتاکه، پرسلنی است که برای لایه‌گذاری روی زیرکونیا ساخته شده، نه پرسلن PFM [۱].",
+   "claim_quote": "در آن گزارش، لمینیت‌ها و لایه‌ی روی زیرکونیا هر دو با یک پرسلن، CZR نوریتاکه، ساخته شده‌اند، نه پرسلن PFM [۱].",
    "verdict": "MATCHES",
    "change_kind": null,
    "source_quote": "The same porcelain (CZR [Noritake Dental Materials]) was used for the veneers and to add the layered porcelain over the zirconia oxide cores (crowns) and framework (bridge).",
    "source_ref": "S1",
-   "note": "the common porcelain being CZR Noritake is stated; that CZR is designed for zirconia rather than PFM is not stated in the source (NOT_IN_SOURCE half)"
+   "note": "the half 'not PFM porcelain' is not addressed (silent)"
   },
   {
    "id": "u34",
@@ -329,12 +332,12 @@
    "change_kind": null,
    "source_quote": "",
    "source_ref": null,
-   "note": "figure label with no predicate"
+   "note": "figure caption, label with no predicate"
   }
  ],
  "counts": {
-  "matches": 16,
-  "altered": 0,
+  "matches": 15,
+  "altered": 1,
   "reversed": 0,
   "not_in_source": 13,
   "not_assessable": 0,
@@ -342,10 +345,10 @@
   "not_a_claim": 8
  },
  "assessable": 16,
- "fidelity_score": 100,
+ "fidelity_score": 97,
  "level": "HIGH",
  "provisional": false,
  "source_conclusion": "[S1] Nash reports no conflicts of interest.\n[S2] ** Quantitative data from YZ-FT group was not included in the statistical analysis.\n[S3] 5 Precracks in the veneer for the PFZ system (a), (b), (c), and ((d) and (e).",
- "fact_fa": "از ۱۶ ادعایی که منابع به آن پرداخته‌اند، ۱۶ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱۳ جمله‌ی دیگر در منابع نیامده است.",
- "interpretation_fa": "هر ادعای قابل‌بررسی با دست‌کم یکی از منابع مطابق است."
+ "fact_fa": "از ۱۶ ادعایی که منابع به آن پرداخته‌اند، ۱۵ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱۳ جمله‌ی دیگر در منابع نیامده است.",
+ "interpretation_fa": "موارد تغییریافته یا برعکس: «زیرکونیا ولی کمتر از آلیاژهای PFM منقبض می‌شود.…» (دامنه گسترده‌تر از منبع)."
 }
