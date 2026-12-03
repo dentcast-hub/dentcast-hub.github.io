@@ -1,0 +1,313 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "sharehub",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "ایمپلنت کج و مالتی یونیت زاویه‌دار: نیرو کجا می‌رود؟",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "وقتی ایمپلنت کج گذاشته می‌شود و اباتمنت مالتی یونیت زاویه‌دار مسیر پروتز را اصلاح می‌کند، بار خارج از محور به استخوان آسیب می‌زند یا به پیچ و اجزای پروتز؟ شواهد درباره‌ی زاویه، اسپلینت و طول کانتی‌لور.",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-angled-multiunit-abutments.webp",
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "alt_fa": {
+     "value": "اباتمنت‌های مالتی یونیت مستقیم و زاویه‌دار با زاویه‌های مختلف",
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "caption_fa": {
+     "value": "تصویر ۱. اباتمنت‌های مالتی یونیت مستقیم و زاویه‌دار با زاویه‌های مختلف.",
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "02",
+    "file": {
+     "value": "03-تصاویر/02-angled-multiunit-abutments.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "نمونه‌ی دیگری از اباتمنت‌های مالتی یونیت مستقیم و زاویه‌دار",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "caption_fa": {
+     "value": "تصویر ۲. نمونه‌ی دیگری از اباتمنت‌های مالتی یونیت مستقیم و زاویه‌دار.",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "references",
+   "items": [
+    {
+     "label_fa": "Zampelis و همکاران، J Prosthet Dent، ۲۰۰۷",
+     "label_en": "",
+     "href": "https://doi.org/10.1016/S0022-3913(07)60006-7",
+     "from": "04-منبع/منابع.md:45"
+    },
+    {
+     "label_fa": "de Faria Almeida و همکاران، J Prosthodont، ۲۰۲۲",
+     "label_en": "",
+     "href": "https://doi.org/10.1111/jopr.13460",
+     "from": "04-منبع/منابع.md:46"
+    },
+    {
+     "label_fa": "Bevilacqua و همکاران، J Prosthet Dent، ۲۰۱۱",
+     "label_en": "",
+     "href": "https://doi.org/10.1016/S0022-3913(10)60182-5",
+     "from": "04-منبع/منابع.md:47"
+    },
+    {
+     "label_fa": "Chrcanovic و همکاران، J Dent، ۲۰۱۵",
+     "label_en": "",
+     "href": "https://doi.org/10.1016/j.jdent.2014.09.002",
+     "from": "04-منبع/منابع.md:48"
+    },
+    {
+     "label_fa": "Lan و همکاران، Int J Oral Maxillofac Implants، ۲۰۱۰",
+     "label_en": "",
+     "href": "https://pubmed.ncbi.nlm.nih.gov/20657872/",
+     "from": "04-منبع/منابع.md:49"
+    },
+    {
+     "label_fa": "Kondo و همکاران، Int J Implant Dent، ۲۰۲۴",
+     "label_en": "",
+     "href": "https://doi.org/10.1186/s40729-024-00573-8",
+     "from": "04-منبع/منابع.md:50"
+    },
+    {
+     "label_fa": "Zurdo و همکاران، Clin Oral Implants Res، ۲۰۰۹",
+     "label_en": "",
+     "href": "https://doi.org/10.1111/j.1600-0501.2009.01773.x",
+     "from": "04-منبع/منابع.md:51"
+    },
+    {
+     "label_fa": "Sun و همکاران، Clin Implant Dent Relat Res، ۲۰۲۵",
+     "label_en": "",
+     "href": "https://doi.org/10.1111/cid.13421",
+     "from": "04-منبع/منابع.md:52"
+    },
+    {
+     "label_fa": "Pitman و همکاران، J Prosthet Dent، ۲۰۲۴",
+     "label_en": "",
+     "href": "https://doi.org/10.1016/j.prosdent.2022.08.003",
+     "from": "04-منبع/منابع.md:53"
+    },
+    {
+     "label_fa": "Clelland و همکاران، Int J Oral Maxillofac Implants، ۲۰۱۶",
+     "label_en": "",
+     "href": "https://doi.org/10.11607/jomi.4565",
+     "from": "04-منبع/منابع.md:54"
+    },
+    {
+     "label_fa": "Ravidà و همکاران، Int J Oral Maxillofac Implants، ۲۰۱۹",
+     "label_en": "",
+     "href": "https://doi.org/10.11607/jomi.6893",
+     "from": "04-منبع/منابع.md:55"
+    },
+    {
+     "label_fa": "de Souza Batista و همکاران، J Prosthet Dent، ۲۰۱۹",
+     "label_en": "",
+     "href": "https://doi.org/10.1016/j.prosdent.2018.03.004",
+     "from": "04-منبع/منابع.md:56"
+    },
+    {
+     "label_fa": "Li و همکاران، J Prosthodont، ۲۰۲۲",
+     "label_en": "",
+     "href": "https://doi.org/10.1111/jopr.13402",
+     "from": "04-منبع/منابع.md:57"
+    },
+    {
+     "label_fa": "Chen و همکاران، J Biomech، ۲۰۲۱",
+     "label_en": "",
+     "href": "https://doi.org/10.1016/j.jbiomech.2021.110423",
+     "from": "04-منبع/منابع.md:58"
+    },
+    {
+     "label_fa": "Ozan و همکاران، Int J Oral Maxillofac Implants، ۲۰۱۸",
+     "label_en": "",
+     "href": "https://doi.org/10.11607/jomi.6201",
+     "from": "04-منبع/منابع.md:59"
+    },
+    {
+     "label_fa": "Akgün، J Funct Biomater، ۲۰۲۶",
+     "label_en": "",
+     "href": "https://doi.org/10.3390/jfb17090458",
+     "from": "04-منبع/منابع.md:60"
+    },
+    {
+     "label_fa": "Küçükkurt، BMC Oral Health، ۲۰۲۶",
+     "label_en": "",
+     "href": "https://doi.org/10.1186/s12903-026-08925-z",
+     "from": "04-منبع/منابع.md:61"
+    },
+    {
+     "label_fa": "Tribst و همکاران، Dent J (Basel)، ۲۰۲۲",
+     "label_en": "",
+     "href": "https://doi.org/10.3390/dj10010012",
+     "from": "04-منبع/منابع.md:62"
+    },
+    {
+     "label_fa": "Midha و همکاران، Cureus، ۲۰۲۶",
+     "label_en": "",
+     "href": "https://doi.org/10.7759/cureus.110180",
+     "from": "04-منبع/منابع.md:63"
+    }
+   ]
+  },
+  "from": "04-منبع/منابع.md:41"
+ },
+ "catalog": {
+  "value": [
+   {
+    "skip": "catalog Part 2 fields are not frozen in the item; nothing is written to the catalog (a follow-up for the founder, never a publish-day guess)"
+   }
+  ],
+  "from": "default: 04-منبع/منابع.md holds no frozen catalog entry"
+ },
+ "hashtags": {
+  "value": [
+   "#مرور_منابع",
+   "#کانتی_لیور",
+   "#مولتی_یونیت_اباتمنت",
+   "#شل_شدن_پیچ",
+   "#عوارض_مکانیکی",
+   "#اسپلینت_ایمپلنت",
+   "#تحلیل_استخوان_کرستال",
+   "#ایمپلنت_فول_آرچ"
+  ],
+  "from": "07-ورودی‌ها.md:16"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "implantology",
+   "subtopic": "prosthetic-components",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:13"
+ },
+ "pulse": {
+  "value": {
+   "text": null,
+   "link_phrase": "ایمپلنت کج و مالتی یونیت زاویه‌دار: نیرو کجا می‌رود؟"
+  },
+  "from": "07-ورودی‌ها.md:22"
+ },
+ "keywords": {
+  "value": [
+   "ایمپلنت کج و اباتمنت مالتی یونیت زاویه‌دار",
+   "بار خارج از محور روی ایمپلنت",
+   "شل شدن پیچ در ایمپلنت‌های کج",
+   "ایمپلنت کج یا کانتی‌لور در all-on-4",
+   "طول کانتی‌لور و تنش اجزای پروتز",
+   "اسپلینت کردن ایمپلنت‌های کج",
+   "تحلیل استخوان مارژینال در ایمپلنت‌های کج",
+   "عوارض مکانیکی پروتز فول آرچ روی ایمپلنت",
+   "tilted implants",
+   "angled multi-unit abutment",
+   "cantilever length",
+   "prosthetic screw stress"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "اباتمنت مالتی یونیت زاویه‌دار",
+    "href": "/episodes/episode-108.html",
+    "from": "11-لینک‌های-گلاسری.md:12"
+   },
+   {
+    "phrase": "all-on-4",
+    "href": "/dentai/dentai-31.html",
+    "from": "11-لینک‌های-گلاسری.md:13"
+   },
+   {
+    "phrase": "ایمپلنت زایگوما",
+    "href": "/episodes/episode-147-8.html",
+    "from": "11-لینک‌های-گلاسری.md:14"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:8"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/episodes/episode-108.html",
+    "label": "مولتی‌یونیت اباتمنت‌ها (Multi-Unit Abutments)",
+    "from": "11-لینک‌های-گلاسری.md:36"
+   },
+   {
+    "href": "/episodes/episode-161.html",
+    "label": "Cantilever in Implant Dentistry: part1",
+    "from": "11-لینک‌های-گلاسری.md:37"
+   },
+   {
+    "href": "/dentai/dentai-31.html",
+    "label": "All-on-4: خلاصه‌ی بالینی",
+    "from": "11-لینک‌های-گلاسری.md:38"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:32"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
