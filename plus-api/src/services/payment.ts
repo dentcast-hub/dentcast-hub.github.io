@@ -81,11 +81,11 @@ const PAYMENT_COLUMNS =
  * the plan, a slice of the account, and when it was opened.
  */
 function mintOrderId(userId: string, months: number, now: Date): string {
-  // Two random characters after the millisecond: a double-click opens two
+  // Four random characters after the millisecond: a double-click opens two
   // purchases in the same instant, and without them the second one met the
   // unique index on order_id and answered 500 (a tester reproduced it,
   // 2026-12-04).
-  const salt = randomBytes(2).toString('hex').slice(0, 2);
+  const salt = randomBytes(2).toString('hex');
   return `sub${months}_${userId.slice(0, 8)}_${now.getTime().toString(36)}${salt}`;
 }
 
