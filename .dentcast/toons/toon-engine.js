@@ -490,6 +490,23 @@ function narrator(id, t, x, y, tx, ty, mouth = '', mood = 'neutral', s = .42) {
   const hy = y - 265 * s; F(id, mood, cl((tx - x) / 220, -1, 1), cl((ty - hy) / 220, -1, 1), mouth);
 }
 
+// sub-state of the narrator captain, as in the published clips: the small captain appears beside someone to guide
+// them, inside a soft yellow glow (the bubble), with a hero flash on entry, sparkles twinkling around him and his name
+// tag «کاپیتان دنت‌کست» under him. Markup once per clip: captainBubble('CPb'). Each frame while he is on screen:
+// bubbleNarrator('CPb', t, x, y, lookX, lookY, speak(...), mood, tIn) (tIn = the moment he pops in); otherwise
+// bubbleOff('CPb', t). Same arguments as narrator(); s = scale (.42), stars = false stops the sparkles.
+const captainBubble = id => `<g id="${id}G" opacity="0"><circle r="95" fill="#fff6c8" opacity=".45"/><circle r="140" fill="#fff6c8" opacity=".18"/></g>${heroFlash(id + 'hf')}${captainNarrator(id)}<g id="${id}Nm" opacity="0">${nameTag('کاپیتان دنت‌کست', 0, 0, 40)}</g>${sparkles(id + 'sp', 6)}`;
+function bubbleOff(id, t = 0) { ['G', 'hf', 'N', 'Nm'].forEach(k => op(id + k, 0)); twinkle(id + 'sp', 6, 0, 0, 1, t, false); }
+function bubbleNarrator(id, t, x, y, tx, ty, mouth = '', mood = 'neutral', tIn = 0, s = .42, stars = true) {
+  if (t < tIn) { bubbleOff(id, t); return; }
+  const ap = back(P(t, tIn, tIn + .4)), k = s / .42;
+  op(id + 'hf', t < tIn + .6 ? 1 - P(t, tIn + .2, tIn + .6) : 0); place(id + 'hf', x, y - 110 * k, (.25 + P(t, tIn, tIn + .4) * .4) * k);
+  op(id + 'G', .9); place(id + 'G', x, y - 90 * k + Math.sin(t * 2.4) * 10, ap * k * (1 + .05 * Math.sin(t * 4)) + .001);
+  twinkle(id + 'sp', 6, x, y - 100 * k, 120 * k, t, stars);
+  op(id + 'Nm', 1); place(id + 'Nm', x, y + 130 * k);
+  narrator(id, t, x, y, tx, ty, mouth, mood, s * ap + .001);
+}
+
 // props
 // complete denture (front view). id is the outer group, so tf/place can move it.
 const denture = (id, s = 1, x = 0, y = 0, r = 0) => `<g id="${id}" transform="translate(${x} ${y}) rotate(${r})"><g transform="scale(${s})">${[-3, -2, -1, 0, 1, 2, 3].map(i => `<rect x="${i * 17 - 8}" y="${-16 + Math.abs(i) * 2}" width="16" height="${30 - Math.abs(i) * 3}" rx="5" fill="#fff" stroke="${OL}" stroke-width="4"/>`).join('')}<path d="M-68 -6 Q-72 -42 -40 -46 Q0 -54 40 -46 Q72 -42 68 -6 Q34 -12 0 -10 Q-34 -12 -68 -6Z" fill="#e58a9a" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/></g></g>`;
