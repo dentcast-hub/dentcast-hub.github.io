@@ -1451,13 +1451,19 @@ def parent_episode(w, n, m, prev):
 
 # ------------------------------------------------------------------ other files
 
-def landing_row(w, cat, n, prev_n, title, prev_title):
+SHAREHUB_DEFAULT_CREDIT = "دکتر فواد شهابیان"
+SHAREHUB_CREDIT = re.compile(r" \(مطلبی از [^()<]+\)$")
+
+
+def landing_row(w, cat, n, prev_n, title, prev_title, credit=None):
     """Every feed landing lists newest first, one row per page in the same
     shape, «<row_label> <Persian digits> — <title>»: the new row goes on top,
     cloned from the previous page's row. The number is the page's own number,
     except on Share Hub, whose list is one date-ordered series with the closed
     DentAI/PhotoCast pages interleaved: there it is the row's place, so the
-    previous top row's number plus one."""
+    previous top row's number plus one, and its row ends «(مطلبی از <credit>)» with the
+    item's own credit (manifest «landing_credit», else the founder) — never the previous
+    row's, which may name another author."""
     c = CATEGORIES[cat]
     rel = c["landing"]
     doc = w.text(rel)
@@ -1474,6 +1480,9 @@ def landing_row(w, cat, n, prev_n, title, prev_title):
     else:
         refuse("LANDING_ROW", f"{rel}: top row for {c['stem']}{prev_n} not found with its exact title")
     if cat == "sharehub":
+        if not SHAREHUB_CREDIT.search(tail):
+            refuse("LANDING_ROW", f"{rel}: top row for {c['stem']}{prev_n} does not end «(مطلبی از …)»")
+        tail = SHAREHUB_CREDIT.sub(lambda _: f" (مطلبی از {esc(credit or SHAREHUB_DEFAULT_CREDIT)})", tail)
         num = fa_digits(int(mm.group(3).translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹", "0123456789"))) + 1)
     else:
         if mm.group(3) != fa_digits(prev_n):
@@ -2062,7 +2071,10 @@ def assemble(a):
         en, _, _ = builder(n, english_template_number(cat, n), m, date, item, "en")
         w.put(f"{c['dir']}/en/{c['stem']}{n}.html", en)
     _, _, tentry = template_facts(cat, prev)
-    landing_row(w, cat, n, prev, m["title_fa"], tentry["title"])
+    if cat == "sharehub" and not m.get("landing_credit"):
+        defaults.append({"field": "landing_credit", "rule": "no «فهرست مرور منابع» line in 07: the landing row "
+                         "credits the founder", "value": SHAREHUB_DEFAULT_CREDIT})
+    landing_row(w, cat, n, prev, m["title_fa"], tentry["title"], m.get("landing_credit"))
     if cat == "notecast":
         parent_episode(w, n, m, prev)
     if m["hashtags"]:

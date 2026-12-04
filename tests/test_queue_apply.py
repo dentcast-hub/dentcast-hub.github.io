@@ -213,6 +213,14 @@ class ManifestTests(unittest.TestCase):
         defaults = {x["field"] for x in qm.defaults_of(d)}
         self.assertTrue({"explore_49", "backlinks_47"} <= defaults)
 
+    def test_sharehub_landing_credit_is_read_from_07_never_guessed(self):
+        d = qm.draft(self.make_item(extra={"07-ورودی‌ها.md": "سطر\n- فهرست مرور منابع: مطلبی از «Dr. Jane Roe»\n"}))
+        self.assertEqual(d["landing_credit"]["value"], "Dr. Jane Roe")
+        self.assertEqual(d["landing_credit"]["from"], "07-ورودی‌ها.md:2")
+        self.assertIn("landing_credit", qm.PAGE_TEXT)
+        d = qm.draft(self.make_item())
+        self.assertIsNone(d["landing_credit"]["value"])
+
     def test_supplement_cannot_override_frozen_value(self):
         item = self.make_item()
         d = qm.draft(item)
@@ -1032,6 +1040,25 @@ class MetaNoteGoldenReplayTests(unittest.TestCase):
                              + (12 if cat == "metanote" else 0), cat)
             if cat == "metanote":
                 self.assertIn('"numberOfItems": %d,' % (n + 2), new)
+
+    def test_sharehub_row_credit_is_its_own_never_the_previous_rows(self):
+        class W:
+            def __init__(s): s.files = {}
+            def text(s, rel): return s.files.get(rel) or (ROOT / rel).read_bytes().decode("utf-8")
+            def put(s, rel, x): s.files[rel] = x
+        import re as _r
+        c = qa.CATEGORIES["sharehub"]
+        doc = (ROOT / c["landing"]).read_bytes().decode("utf-8")
+        m0 = _r.search(r'<li><a href="%s(\d+)\.html">%s [۰-۹]+ — ([^<]*)</a></li>' % (c["stem"], c["row_label"]), doc)
+        n, prev_title = int(m0.group(1)), _r.sub(r" \(مطلبی از[^)]*\)$", "", m0.group(2))
+        w = W()
+        qa.landing_row(w, "sharehub", n + 1, n, "یک", prev_title)
+        qa.landing_row(w, "sharehub", n + 2, n + 1, "دو", "یک", "Dr. A & B")
+        qa.landing_row(w, "sharehub", n + 3, n + 2, "سه", "دو")
+        rows = _r.findall(r'<li><a href="%s(\d+)\.html">([^<]*)</a></li>' % c["stem"], w.files[c["landing"]])
+        self.assertTrue(rows[2][1].endswith(f"یک (مطلبی از {qa.SHAREHUB_DEFAULT_CREDIT})"))
+        self.assertTrue(rows[1][1].endswith("دو (مطلبی از Dr. A &amp; B)"))
+        self.assertTrue(rows[0][1].endswith(f"سه (مطلبی از {qa.SHAREHUB_DEFAULT_CREDIT})"))
 
 
 class QueueRefTests(unittest.TestCase):
