@@ -8406,10 +8406,11 @@ function handlePWAInstall(){
       return;
     }
 
-    /* Newest first: brain types and the notecast/litecast/dentcast/photocast
-       sources are ordered oldest→newest, so reverse them. sharehub's index is
-       already newest→oldest, and glossary is an alphabetical reference — leave both. */
-    if(src !== 'sharehub' && src !== 'glossary') items.reverse();
+    /* Newest first: brain types and the litecast/dentcast/photocast sources
+       are ordered oldest→newest, so reverse them. The notecast and sharehub
+       index pages already list newest→oldest, and glossary is an alphabetical
+       reference — leave those three. */
+    if(src !== 'notecast' && src !== 'sharehub' && src !== 'glossary') items.reverse();
 
     colBCount.textContent = items.length + ' مطلب';
 

@@ -71,28 +71,28 @@ CATEGORIES = {
         "dir": "sharehub", "stem": "share-", "brain_type": "sharehub", "brain_id": "{n}",
         "title_suffix": " | مرور منابع – دنت‌کست", "title_suffix_en": " | Share Hub – DentCast",
         "image": "share{n}-fig{k}.webp", "body_open": '<div class="sh-dialogue">',
-        "landing": "sharehub/index.html", "landing_mode": "top", "style": "compact",
+        "landing": "sharehub/index.html", "landing_mode": "top", "style": "compact", "row_label": "مرور منابع",
     },
     "insight": {
         "dir": "insight", "stem": "insight-", "brain_type": "clinical", "brain_id": "clinical-{n}",
         "image": "insight{n}-{k}.webp", "body_open": None,
-        "landing": "insight/index.html", "landing_mode": "top", "style": "insight",
+        "landing": "insight/index.html", "landing_mode": "top", "style": "insight", "row_label": "نکتهٔ کلینیکی",
     },
     "chairside": {
         "dir": "chairside", "stem": "chairside-", "brain_type": "chairside", "brain_id": "chairside-{n}",
         "image": "cs{n}-{k}.webp", "body_open": None,
-        "landing": "chairside/index.html", "landing_mode": "top", "style": "chairside",
+        "landing": "chairside/index.html", "landing_mode": "top", "style": "chairside", "row_label": "ویزیت",
     },
     "notecast": {
         "dir": "notecast", "stem": "episode-", "brain_type": "notecast", "brain_id": "{n}",
         "image": "notecast{n}-{k}.webp", "body_open": None,
-        "landing": "notecast/index.html", "landing_mode": "bottom-ordinal", "style": "indented",
+        "landing": "notecast/index.html", "landing_mode": "top", "style": "indented", "row_label": "خلاصهٔ اپیزود",
         "label_fa": "خلاصهٔ اپیزود", "label_en": "NoteCast", "parent": "episodes/episode-{n}",
     },
     "metanote": {
         "dir": "metanotes", "stem": "meta-", "brain_type": "meta", "brain_id": "meta-{n}",
         "image": "meta-{n}.webp", "body_open": None,
-        "landing": "metanotes/index.html", "landing_mode": "bottom-ordinal-colon", "style": "metanote",
+        "landing": "metanotes/index.html", "landing_mode": "top", "style": "metanote", "row_label": "ایدهٔ",
         "label_fa": "ایدهٔ", "label_en": "MetaNote",
     },
 }
@@ -1397,14 +1397,14 @@ def metanote_itemlist(w, n, prev_n, title):
     c = CATEGORIES["metanote"]
     rel = c["landing"]
     doc = w.text(rel)
-    mm = re.search(r'(\{(\r?\n)([ \t]*)"@type": "ListItem",\r?\n[ \t]*"position": %d,\r?\n[ \t]*"name": "[^"]*",\r?\n'
+    mm = re.search(r'(\{(\r?\n)([ \t]*)"@type": "ListItem",\r?\n[ \t]*"position": %d,\r?\n[ \t]*"name": "(?:[^"\\]|\\.)*",\r?\n'
                    r'[ \t]*"url": "https://dentcast\.org/metanotes/meta-%d\.html"\r?\n[ \t]*\})' % (prev_n, prev_n), doc)
     if not mm:
         refuse("LANDING_ROW", f"{rel}: ItemList entry for meta-{prev_n} not found")
     blk = mm.group(1)
-    name = json.dumps(f"{c['label_fa']} {fa_ordinal(n)}: {title}", ensure_ascii=False)
+    name = json.dumps(f"{c['row_label']} {fa_digits(n)} — {title}", ensure_ascii=False)
     new = re.sub(r'"position": %d,' % prev_n, f'"position": {n},', blk)
-    new = re.sub(r'"name": "[^"]*",', lambda _: f'"name": {name},', new)
+    new = re.sub(r'"name": "(?:[^"\\]|\\.)*",', lambda _: f'"name": {name},', new)
     new = new.replace(f"meta-{prev_n}.html", f"meta-{n}.html")
     k = mm.end()
     lead = re.search(r"(\r?\n[ \t]*)\{$", doc[:mm.start() + 1])
@@ -1452,38 +1452,42 @@ def parent_episode(w, n, m, prev):
 # ------------------------------------------------------------------ other files
 
 def landing_row(w, cat, n, prev_n, title, prev_title):
+    """Every feed landing lists newest first, one row per page in the same
+    shape, «<row_label> <Persian digits> — <title>»: the new row goes on top,
+    cloned from the previous page's row. The number is the page's own number,
+    except on Share Hub, whose list is one date-ordered series with the closed
+    DentAI/PhotoCast pages interleaved: there it is the row's place, so the
+    previous top row's number plus one."""
     c = CATEGORIES[cat]
     rel = c["landing"]
     doc = w.text(rel)
-    if c["landing_mode"] == "bottom-ordinal":
-        mm = re.search(r'(\r?\n)([ \t]*)<li><a href="%s">%s %s ([—–]) ([^<]*)</a></li>'
-                       % (re.escape(f"{c['stem']}{prev_n}.html"), c["label_fa"], fa_ordinal(prev_n)), doc)
-        if not mm or html.unescape(mm.group(4)) != prev_title:
-            refuse("LANDING_ROW", f"{rel}: last row for {c['stem']}{prev_n} not found in the ordinal form")
-        row = f'{mm.group(1)}{mm.group(2)}<li><a href="{c["stem"]}{n}.html">{c["label_fa"]} {fa_ordinal(n)} {mm.group(3)} {esc(title)}</a></li>'
-        w.put(rel, doc[:mm.end()] + row + doc[mm.end():])
-        return
-    if c["landing_mode"] == "bottom-ordinal-colon":  # «ایدهٔ نوزدهم: …» (was «متانوت نوزده: …» until 1405/08/17)
-        mm = re.search(r'(\r?\n)([ \t]*)<li><a href="%s">%s %s: ([^<]*)</a></li>'
-                       % (re.escape(f"{c['stem']}{prev_n}.html"), c["label_fa"], fa_ordinal(prev_n)), doc)
-        if not mm or html.unescape(mm.group(3)) != prev_title:
-            refuse("LANDING_ROW", f"{rel}: last row for {c['stem']}{prev_n} not found in the «ایدهٔ <ordinal>:» form")
-        row = f'{mm.group(1)}{mm.group(2)}<li><a href="{c["stem"]}{n}.html">{c["label_fa"]} {fa_ordinal(n)}: {esc(title)}</a></li>'
-        w.put(rel, doc[:mm.end()] + row + doc[mm.end():])
-        metanote_itemlist(w, n, prev_n, title)
-        return
-    pat = re.compile(r'(\n([ \t]*)<li><a href="' + re.escape(f"{c['stem']}{prev_n}.html") + r'">)([^<]*)(</a></li>)')
+    pat = re.compile(r'(\n([ \t]*)<li><a href="' + re.escape(f"{c['stem']}{prev_n}.html") + r'">)'
+                     + re.escape(c["row_label"]) + r' ([۰-۹]+) — ([^<]*)(</a></li>)')
     mm = pat.search(doc)
-    if not mm or prev_title not in mm.group(3):
+    if not mm:
+        refuse("LANDING_ROW", f"{rel}: top row for {c['stem']}{prev_n} not found in the «{c['row_label']} <number> — …» form")
+    tail = mm.group(4)
+    if prev_title in tail:
+        tail = tail.replace(prev_title, esc(title), 1)
+    elif esc(prev_title) in tail:
+        tail = tail.replace(esc(prev_title), esc(title), 1)
+    else:
         refuse("LANDING_ROW", f"{rel}: top row for {c['stem']}{prev_n} not found with its exact title")
-    label = mm.group(3).replace(prev_title, title, 1)
-    if cat == "chairside":  # «ویزیت ۴۷ — …»: the row carries its own number
-        label = label.replace(f"ویزیت {fa_digits(str(prev_n).zfill(2))} ", f"ویزیت {fa_digits(str(n).zfill(2))} ", 1)
-    nl = "\r\n" if doc[mm.start() - 1:mm.start() + 1] == "\r\n" else "\n"
-    row = mm.group(1).replace(f"{c['stem']}{prev_n}.html", f"{c['stem']}{n}.html") + label + mm.group(4)
-    row = row.replace("\n", nl) if nl == "\r\n" and "\r\n" not in row else row
-    new = doc[:mm.start()] + row + doc[mm.start():]
-    w.put(rel, new)
+    if cat == "sharehub":
+        num = fa_digits(int(mm.group(3).translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹", "0123456789"))) + 1)
+    else:
+        if mm.group(3) != fa_digits(prev_n):
+            refuse("LANDING_ROW", f"{rel}: row for {c['stem']}{prev_n} carries number {mm.group(3)}, not {fa_digits(prev_n)}")
+        num = fa_digits(n)
+    # The new row goes in at the start of the previous top row's line, with that
+    # line's own ending, so a CRLF file stays CRLF and no stray \r is left behind.
+    at = mm.start() + 1
+    eol = "\r\n" if doc[mm.end():mm.end() + 2] == "\r\n" else "\n"
+    row = (mm.group(1)[1:].replace(f"{c['stem']}{prev_n}.html", f"{c['stem']}{n}.html")
+           + f"{c['row_label']} {num} — {tail}" + mm.group(5) + eol)
+    w.put(rel, doc[:at] + row + doc[at:])
+    if cat == "metanote":
+        metanote_itemlist(w, n, prev_n, title)
 
 
 PULSE_RENAMED_LEADS = (
