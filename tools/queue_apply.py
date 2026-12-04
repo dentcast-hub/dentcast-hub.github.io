@@ -1409,7 +1409,15 @@ def metanote_itemlist(w, n, prev_n, title):
     k = mm.end()
     lead = re.search(r"(\r?\n[ \t]*)\{$", doc[:mm.start() + 1])
     indent = lead.group(1) if lead else mm.group(2) + " " * 10
-    w.put(rel, doc[:k] + "," + indent + new + doc[k:])
+    doc = doc[:k] + "," + indent + new + doc[k:]
+    # numberOfItems follows the list it counts (it sat at 24 while meta-25 and
+    # meta-26 were added): one count, rewritten after every insertion
+    count = len(re.findall(r'"url": "https://dentcast\.org/metanotes/meta-\d+\.html"', doc))
+    nums = re.findall(r'"numberOfItems": \d+,', doc)
+    if len(nums) != 1:
+        refuse("LANDING_ROW", f"{rel}: expected one ItemList numberOfItems, found {len(nums)}")
+    doc = re.sub(r'"numberOfItems": \d+,', f'"numberOfItems": {count},', doc)
+    w.put(rel, doc)
 
 
 def parent_episode(w, n, m, prev):

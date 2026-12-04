@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dentcast.org/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://dentcast.org/chairside/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -2876,7 +2876,7 @@
   </url>
   <url>
     <loc>https://dentcast.org/insight/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -3039,6 +3039,12 @@
   <url>
     <loc>https://dentcast.org/insight/insight-122.html</loc>
     <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dentcast.org/insight/insight-123.html</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3614,7 +3620,7 @@
   </url>
   <url>
     <loc>https://dentcast.org/metanotes/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -3717,6 +3723,18 @@
   <url>
     <loc>https://dentcast.org/metanotes/meta-24.html</loc>
     <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dentcast.org/metanotes/meta-25.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dentcast.org/metanotes/meta-26.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4058,7 +4076,7 @@
   </url>
   <url>
     <loc>https://dentcast.org/pillar/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4088,19 +4106,19 @@
   </url>
   <url>
     <loc>https://dentcast.org/pillar/fixed-pros/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dentcast.org/pillar/implantology/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dentcast.org/pillar/occlusion/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4112,7 +4130,7 @@
   </url>
   <url>
     <loc>https://dentcast.org/pillar/practice-infrastructure/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4130,7 +4148,7 @@
   </url>
   <url>
     <loc>https://dentcast.org/plak-sefr/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -4167,6 +4185,12 @@
   <url>
     <loc>https://dentcast.org/plak-sefr/plak1-14.html</loc>
     <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dentcast.org/plak-sefr/plak1-15.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4232,7 +4256,7 @@
   </url>
   <url>
     <loc>https://dentcast.org/sharehub/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -4611,6 +4635,12 @@
   <url>
     <loc>https://dentcast.org/sharehub/share-66.html</loc>
     <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dentcast.org/sharehub/share-67.html</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

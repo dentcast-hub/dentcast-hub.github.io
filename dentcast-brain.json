@@ -20155,5 +20155,141 @@
       "secondary": [],
       "subtopic": "strategies"
     }
+  },
+  {
+    "type": "sharehub",
+    "id": "67",
+    "title": "اکلوژن را با چه ابزاری بررسی کنیم؟",
+    "caption": "از کاغذ آرتیکولیشن تا ثبت دیجیتال حرکت فک، هر ابزار به کدام سؤال بالینی جواب می‌دهد؟",
+    "author": "دکتر فواد شهابیان",
+    "source": "https://dentcast.org",
+    "hashtags": [
+      "#مرور_منابع",
+      "#Curated_Content",
+      "#اکلوژن"
+    ],
+    "keywords": [
+      "occlusal analysis",
+      "articulating paper",
+      "shimstock",
+      "T-Scan",
+      "intraoral scanner",
+      "jaw tracking"
+    ],
+    "url": "/sharehub/share-67.html",
+    "pillar": {
+      "primary": "occlusion",
+      "secondary": [],
+      "subtopic": "occlusal-analysis-adjustment"
+    }
+  },
+  {
+    "type": "clinical",
+    "id": "clinical-123",
+    "title": "فریم روی کست ثابت است، اما در دهان حرکت می‌کند؛ مشکل از کجاست؟",
+    "caption": "فریم روی کست ثابت است اما در دهان حرکت باکولینگوالی دارد؛ یعنی کست نماینده‌ی دهان نیست. علت یا در مسیر قالب تا کست است یا در جابه‌جایی دندان پایه بعد از قالب‌گیری.",
+    "hashtags": [
+      "#نکته_کلینیکی",
+      "#راک_روکش",
+      "#ترای_این",
+      "#خطای_قالبگیری",
+      "#قالبگیری"
+    ],
+    "keywords": [
+      "راک فریم در دهان",
+      "امتحان فریم",
+      "دقت کست",
+      "واش",
+      "جابه‌جایی دندان پایه",
+      "رستوریشن موقت",
+      "ریختن گچ",
+      "قالب‌گیری مجدد"
+    ],
+    "page_url": "/insight/insight-123.html",
+    "pillar": {
+      "primary": "fixed-pros",
+      "secondary": [],
+      "subtopic": "impression"
+    }
+  },
+  {
+    "type": "meta",
+    "id": "meta-25",
+    "title": "وقتی در وسط قوس کانتکت باز می‌شود، فضا از کجا می‌آید؟",
+    "caption": "موقع تحویل، کانتکت بین دو پرمولر برقرار است. چند ماه بعد همان کانتکت باز شده. وقتی هر دو دندان وسط قوس‌اند، این فضای تازه از کجا آمده؟",
+    "hashtags": [
+      "#از_دست_رفتن_کانتکت",
+      "#کانتکت_پروگزیمال"
+    ],
+    "keywords": [
+      "proximal contact",
+      "open proximal contact",
+      "premolar",
+      "tooth rotation",
+      "buccolingual displacement"
+    ],
+    "page_url": "/metanotes/meta-25.html",
+    "pillar": {
+      "primary": "fixed-pros",
+      "secondary": [],
+      "subtopic": "crowns-onlays"
+    }
+  },
+  {
+    "type": "plak_sefr",
+    "id": "plak1-15",
+    "title": "پلاک صفر — سرچ کنسول، پرونده‌ای که گوگل از سایت شما دارد",
+    "caption": "قسمت ۱۵: سایت روی دامنه‌ی خودت باز می‌شود، ولی گوگل آن را می‌شناسد؟ در این قسمت سایت را به سرچ کنسول معرفی می‌کنی، با یک خط TXT در آروان ثابت می‌کنی که سایت مال توست و یاد می‌گیری سه گزارش مهم آن را بخوانی. با سه نشانه برای اینکه بفهمی درست انجام داده‌ای.",
+    "hashtags": [
+      "#پلاک_صفر",
+      "#سایت_مطب",
+      "#سرچ_کنسول",
+      "#دامنه_سایت",
+      "#جستجوپذیری_محتوا"
+    ],
+    "keywords": [
+      "سرچ کنسول ابزار رایگان گوگل برای دیدن پرونده‌ی سایت در گوگل است",
+      "گزینه‌ی DOMAIN همه‌ی شکل‌های آدرس سایت را با هم می‌گیرد",
+      "مالکیت دامنه با یک رکورد TXT در دفتر DNS ثابت می‌شود",
+      "خط TXT تأیید گوگل بعد از تأیید هم باید در دفتر بماند",
+      "Performance نشان می‌دهد سایت چند بار در نتیجه‌های گوگل آمده و چند بار رویش زده‌اند",
+      "فقط صفحه‌های ایندکس‌شده می‌توانند در نتیجه‌های گوگل بیایند",
+      "با URL inspection و REQUEST INDEXING یک صفحه را مستقیم به گوگل معرفی می‌کنید"
+    ],
+    "page_url": "/plak-sefr/plak1-15.html",
+    "pillar": {
+      "primary": "practice-infrastructure",
+      "secondary": [],
+      "subtopic": "site-ownership"
+    }
+  },
+  {
+    "type": "meta",
+    "id": "meta-26",
+    "title": "انتخاب مولتی‌یونیت اباتمنت؛ زاویه و ارتفاع را چطور تعیین کنیم؟",
+    "caption": "بیمار با چند ایمپلنت آمده که هنوز مولتی‌یونیتی رویشان بسته نشده. زاویه، ارتفاع لثه‌ای و جهت هر مولتی‌یونیت را چطور تعیین کنیم، بدون این‌که از هر زاویه چند قطعه بخریم؟",
+    "hashtags": [
+      "#انتخاب_اباتمنت",
+      "#مولتی_یونیت_اباتمنت",
+      "#اباتمنت_زاویه_دار",
+      "#فوتوگرامتری",
+      "#ارتباط_با_لابراتوار",
+      "#اسکن_بادی",
+      "#اباتمنت"
+    ],
+    "keywords": [
+      "multi-unit abutment",
+      "angled multi-unit abutment",
+      "gingival height",
+      "fixture-level scan",
+      "abutment-level scan",
+      "photogrammetry"
+    ],
+    "page_url": "/metanotes/meta-26.html",
+    "pillar": {
+      "primary": "implantology",
+      "secondary": [],
+      "subtopic": "prosthetic-components"
+    }
   }
 ]

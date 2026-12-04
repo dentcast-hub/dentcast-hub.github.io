@@ -996,6 +996,9 @@ class MetaNoteGoldenReplayTests(unittest.TestCase):
         import re as _re
         cut = _re.sub(r"\r\n[ \t]*<li><a href=\"meta-22\.html\">[^\n]*</li>", "", cut)
         cut = _re.sub(r'(meta-21\.html"\r\n\s*\}),\s*(\r\n\s*\])', r"\1\2", cut)
+        # numberOfItems as it stood with 22 MetaNotes, and with 21 before the rebuild
+        before = _re.sub(r'"numberOfItems": \d+,', '"numberOfItems": 22,', before)
+        cut = _re.sub(r'"numberOfItems": \d+,', '"numberOfItems": 21,', cut)
         w.files["metanotes/index.html"] = cut.encode("utf-8")
         qa.landing_row(w, "metanote", 22, 21, self.m["title_fa"], "رابردم موقع تراش فضای پست؛ سؤالی که کسی درست اندازه‌اش نگرفته")
         self.assertEqual(w.files["metanotes/index.html"].decode("utf-8"), before)
