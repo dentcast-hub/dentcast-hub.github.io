@@ -393,3 +393,28 @@ function unrollBill(id, h) { at(id + 'R', 'height', h); at(id + 'CR', 'height', 
 // twinkling sparkles around a point: sparkles('sp', n) in markup, twinkle('sp', n, x, y, radius, t, on) each frame
 const sparkles = (p, n) => [...Array(n)].map((_, i) => spark(p + i)).join('');
 function twinkle(p, n, cx, cy, R, t, on) { for (let i = 0; i < n; i++) { const ph = (t * 1.6 + i / n) % 1, a = i * 2.4; place(p + i, cx + Math.cos(a) * R * (.6 + .4 * ph), cy + Math.sin(a) * R * .7 * (.6 + .4 * ph), .35 + .45 * Math.sin(ph * Math.PI)); op(p + i, on ? Math.sin(ph * Math.PI) : 0); } }
+
+// two-implant overdenture panel (screen space, x 100..980, y 280..700): lower jaw with two implants, the lower
+// denture clicks onto them, then three benefit rows tick in. Markup: implantPanel('ip'); each frame:
+// implantPanelAt('ip', t, {show, imps, drop, rows:[t1,t2,t3]}) with the start time of each step.
+const IP_ROWS = [['محکم‌تر', `<g><rect x="-26" y="-6" width="52" height="40" rx="8" fill="#e0b43a" stroke="${OL}" stroke-width="5"/><path d="M-16 -6 L-16 -18 Q-16 -36 0 -36 Q16 -36 16 -18 L16 -6" fill="none" stroke="${OL}" stroke-width="7"/></g>`],
+  ['جویدن و حرف زدن', `<g><circle cx="-18" cy="4" r="22" fill="#d9534f" stroke="${OL}" stroke-width="5"/><path d="M-18 -18 Q-14 -30 -6 -32" stroke="${OL}" stroke-width="5" fill="none"/><rect x="10" y="-26" width="40" height="30" rx="10" fill="#fff" stroke="${OL}" stroke-width="5"/><path d="M18 4 L14 16 L28 4" fill="#fff" stroke="${OL}" stroke-width="5" stroke-linejoin="round"/></g>`],
+  ['کیفیت زندگی', `<g><circle r="28" fill="#f2d27a" stroke="${OL}" stroke-width="5"/><circle cx="-10" cy="-6" r="4" fill="${OL}"/><circle cx="10" cy="-6" r="4" fill="${OL}"/><path d="M-14 8 Q0 22 14 8" fill="none" stroke="${OL}" stroke-width="5" stroke-linecap="round"/></g>`]];
+const checkMark = (x, y) => `<circle cx="${x}" cy="${y}" r="24" fill="#5fc9a4" stroke="${OL}" stroke-width="5"/><path d="M${x - 11} ${y} L${x - 3} ${y + 9} L${x + 12} ${y - 9}" fill="none" stroke="${OL}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>`;
+const implantPost = x => `<g><rect x="${x - 13}" y="530" width="26" height="86" rx="6" fill="#c9d0d6" stroke="${OL}" stroke-width="5" opacity=".9"/>${[0, 1, 2, 3].map(i => `<line x1="${x - 13}" y1="${546 + i * 18}" x2="${x + 13}" y2="${540 + i * 18}" stroke="${OL}" stroke-width="4"/>`).join('')}<rect x="${x - 9}" y="500" width="18" height="34" fill="#aab3bb" stroke="${OL}" stroke-width="5"/><circle cx="${x}" cy="498" r="13" fill="#dfe6ea" stroke="${OL}" stroke-width="5"/></g>`;
+const implantPanel = (p, rows = IP_ROWS) => `<g id="${p}" opacity="0"><rect x="100" y="280" width="880" height="420" rx="34" fill="#f4f0e6" stroke="${OL}" stroke-width="9"/>
+ <text x="355" y="350" font-size="40" fill="${OL}" text-anchor="middle">فک پایین</text>
+ <clipPath id="${p}C"><rect x="130" y="360" width="460" height="320"/></clipPath>
+ <g clip-path="url(#${p}C)"><rect x="150" y="600" width="410" height="100" fill="#efe3c8"/>
+  <path d="M150 700 L150 560 Q150 520 200 520 L510 520 Q560 520 560 560 L560 700Z" fill="#e58a9a" stroke="${OL}" stroke-width="7"/>
+  <g id="${p}imps" opacity="0">${implantPost(270)}${implantPost(440)}</g>
+  <g id="${p}dent">${denture(p + 'd', 2.6, 0, 0, 180)}</g></g>
+ <g id="${p}click" opacity="0"><text x="355" y="660" font-size="54" fill="#fff" stroke="${OL}" stroke-width="8" paint-order="stroke" text-anchor="middle">کلیک!</text></g>
+ ${rows.map(([lab, ic], i) => `<g id="${p}row${i}" opacity="0"><g transform="translate(935 ${390 + i * 110}) scale(.85)">${ic}</g><text x="882" y="${400 + i * 110}" font-size="28" fill="${OL}" text-anchor="start">${lab}</text>${checkMark(632, 390 + i * 110)}</g>`).join('')}
+</g>`;
+function implantPanelAt(p, t, T) {
+  op(p, P(t, T.show, T.show + .4)); op(p + 'imps', P(t, T.imps, T.imps + .4));
+  tf(p + 'dent', `translate(355 ${lerp(300, 412, eio(P(t, T.drop, T.drop + 1)))})`);
+  const c = T.drop + 1; op(p + 'click', t > c && t < c + 1 ? 1 : 0); tf(p + 'click', `translate(0 ${-20 * P(t, c, c + 1)})`);
+  (T.rows || []).forEach((s, i) => op(p + 'row' + i, P(t, s, s + .15) > 0 ? 1 : 0));
+}
