@@ -548,7 +548,7 @@ function dentwoodAt(p, t) {
 }
 
 // ---------- call to action banner (during the clip, not at the end) ----------
-// ctaBanner(p, [line1, line2]): screen-space banner under the caption (y 1390..1530), white pill, paper-plane (send)
+// ctaBanner(p, [line1, line2]): fixed CTA slot under the caption (y 1356..1496, above the bottom safe zone), white pill, paper-plane (send)
 // icon, line 1 dark, line 2 red; long lines shrink to fit. Each clip gets its own text, e.g.
 // ['اینو بفرست برای اون دوستت', 'که دنبال تخفیفه']. Put it last in the svg.
 // ctaBannerAt(p, t, [[t0, t1], ...]): slides up at t0, holds, slides down at t1. Show it once soon after the premise
@@ -556,10 +556,10 @@ function dentwoodAt(p, t) {
 // viewers leave before the end.
 function ctaBanner(p = 'cta', lines = ['اینو بفرست', 'برای دوستت']) {
   const plane = `<path d="M-46 4 L50 -38 L16 46 L4 16Z" fill="#ffffff" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/><path d="M4 16 L50 -38" stroke="${OL}" stroke-width="5"/>`;
-  return `<g id="${p}" opacity="0"><g id="${p}m"><rect x="70" y="1390" width="940" height="146" rx="40" fill="#fff6e0" stroke="${OL}" stroke-width="8"/>
- <circle cx="930" cy="1463" r="50" fill="#f2d27a" stroke="${OL}" stroke-width="6"/><g id="${p}pl" transform="translate(930 1463)">${plane}</g>
- <g id="${p}x0"><text x="500" y="1452" font-size="54" fill="${OL}" text-anchor="middle" style="font-weight:900">${lines[0]}</text></g>
- <g id="${p}x1"><text x="500" y="1512" font-size="50" fill="#b0302a" text-anchor="middle" style="font-weight:900">${lines[1] || ''}</text></g></g></g>`;
+  return `<g id="${p}" opacity="0"><g id="${p}m"><rect x="70" y="1356" width="940" height="140" rx="40" fill="#fff6e0" stroke="${OL}" stroke-width="8"/>
+ <circle cx="930" cy="1426" r="48" fill="#f2d27a" stroke="${OL}" stroke-width="6"/><g id="${p}pl" transform="translate(930 1426)">${plane}</g>
+ <g id="${p}x0"><text x="480" y="1414" font-size="54" fill="${OL}" text-anchor="middle" style="font-weight:900">${lines[0]}</text></g>
+ <g id="${p}x1"><text x="480" y="1472" font-size="50" fill="#b0302a" text-anchor="middle" style="font-weight:900">${lines[1] || ''}</text></g></g></g>`;
 }
 function ctaBannerAt(p, t, win) {
   const w = win.find(([a, b]) => t >= a && t <= b + .4);
@@ -567,7 +567,7 @@ function ctaBannerAt(p, t, win) {
   op(p, 1);
   const g = eo(P(t, w[0], w[0] + .35)) * (1 - eo(P(t, w[1], w[1] + .35)));
   tf(p + 'm', `translate(0 ${lerp(420, 0, g)})`);
-  tf(p + 'pl', `translate(930 1463) rotate(${Math.sin(t * 6) * 8})`);
-  [0, 1].forEach(i => { const e = $(p + 'x' + i); if (e && e.dataset.k === undefined) { const bw = e.getBBox().width; e.dataset.k = Math.min(1, 780 / (bw || 1)); const y = i ? 1494 : 1438;
-    e.setAttribute('transform', `translate(500 ${y}) scale(${e.dataset.k}) translate(-500 ${-y})`); } });
+  tf(p + 'pl', `translate(930 1426) rotate(${Math.sin(t * 6) * 8})`);
+  [0, 1].forEach(i => { const e = $(p + 'x' + i); if (!e) return; const t0 = e.firstChild, bw = t0.getBBox().width, k = Math.min(1, 740 / (bw || 1)), y = i ? 1455 : 1398;
+    e.setAttribute('transform', `translate(480 ${y}) scale(${k}) translate(-480 ${-y})`); });   // measured on the text itself, every frame
 }
