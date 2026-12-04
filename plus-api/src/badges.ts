@@ -22,7 +22,7 @@ import { config } from './config.js';
  * was derived from.
  */
 
-export type MetalTier = 'bronze' | 'silver' | 'gold';
+export type MetalTier = 'bronze' | 'silver' | 'gold' | 'platinum';
 export type Visibility = 'always' | 'mystery' | 'earned_only';
 
 export interface BadgeLevel {
@@ -38,6 +38,13 @@ export interface BadgeLevel {
    * bronzes and one-shot badges deliberately never do.
    */
   discount_percent?: number;
+  /**
+   * 'whole' = this level's discount is spent in ONE purchase, outside the
+   * per-purchase cap, at most one such credit per purchase (platinum levels).
+   * Absent = an ordinary credit that goes into the discount box and is spent
+   * through the cap.
+   */
+  discount_mode?: 'whole';
 }
 
 export interface Badge {
