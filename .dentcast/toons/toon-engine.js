@@ -140,7 +140,7 @@ const ABBAS = {
   torso: `<path d="M-30 -170 L0 -128 L30 -170" fill="#e8dcc6" stroke="${OL}" stroke-width="6"/><line x1="0" y1="-128" x2="0" y2="-10" stroke="${OL}" stroke-width="5"/><rect x="18" y="-110" width="30" height="24" rx="4" fill="#45603f" stroke="${OL}" stroke-width="4"/>`
 };
 // سلطان: a fake dentist with no licence ("نادندانپزشک"), more confident than anyone; dirty white coat buttoned
-// every other button, messy hair, stubble, pencil behind the ear. Works in SET.basement.
+// every other button, bald with a thin comb-over, stubble, pencil behind the ear. Works in SET.basement.
 const SOLTAN = {
   shirt: '#d8d2c0', pants: '#5a5048',
   // dirty blue slippers over white socks
@@ -149,7 +149,7 @@ const SOLTAN = {
  <path d="M-64 179 Q-64 156 -40 158 L-14 160 Q-8 170 -12 179Z" fill="#f2f2ee" stroke="${OL}" stroke-width="6"/>
  <path d="M-66 180 Q-64 160 -48 158 L-38 159 Q-32 168 -30 180Z" fill="#4f78a0" stroke="${OL}" stroke-width="6"/>
  <circle cx="-50" cy="186" r="3" fill="#5e5540"/><circle cx="-24" cy="186" r="3" fill="#5e5540"/><circle cx="-54" cy="170" r="3" fill="#5e5540"/>`,
-  headX: `<path d="M-94 ${HY - 20} Q-110 ${HY - 70} -80 ${HY - 92} L-70 ${HY - 120} L-44 ${HY - 98} L-30 ${HY - 128} L-6 ${HY - 102} L14 ${HY - 130} L30 ${HY - 100} L58 ${HY - 122} L64 ${HY - 92} Q104 ${HY - 80} 96 ${HY - 22} Q80 ${HY - 66} 0 ${HY - 70} Q-76 ${HY - 66} -94 ${HY - 20}Z" fill="#2b2b33" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/>
+  headX: `<path d="M-98 ${HY + 14} Q-108 ${HY - 20} -90 ${HY - 44} Q-82 ${HY - 16} -88 ${HY + 18}Z M98 ${HY + 14} Q108 ${HY - 20} 90 ${HY - 44} Q82 ${HY - 16} 88 ${HY + 18}Z" fill="#2b2b33" stroke="${OL}" stroke-width="5"/><g fill="none" stroke="#2b2b33" stroke-width="4" stroke-linecap="round"><path d="M-92 ${HY - 30} Q-40 ${HY - 90} 50 ${HY - 80} Q74 ${HY - 74} 88 ${HY - 48}"/><path d="M-94 ${HY - 20} Q-36 ${HY - 76} 46 ${HY - 66} Q70 ${HY - 60} 80 ${HY - 40}"/><path d="M-90 ${HY - 36} Q-50 ${HY - 92} 20 ${HY - 88}"/></g>
  ${[[-60, 58], [-48, 70], [-34, 78], [-18, 84], [0, 86], [18, 84], [34, 78], [48, 70], [60, 58], [-40, 60], [40, 60], [-24, 72], [24, 72], [-70, 40], [70, 40]].map(([x, y]) => `<circle cx="${x}" cy="${HY + y}" r="3" fill="#6b6b70"/>`).join('')}
  <g transform="rotate(-62 96 ${HY - 40})"><rect x="60" y="${HY - 48}" width="80" height="14" rx="3" fill="#e0b43a" stroke="${OL}" stroke-width="5"/><path d="M140 ${HY - 48} L156 ${HY - 41} L140 ${HY - 34}Z" fill="#f0c9b8" stroke="${OL}" stroke-width="4"/></g>`,
   torso: `<path d="M-40 -168 L-6 -118 L-6 0 M40 -168 L6 -118 L6 0" fill="none" stroke="#b8b09a" stroke-width="6"/>
@@ -514,17 +514,17 @@ function implantPanelAt(p, t, T) {
   (T.rows || []).forEach((s, i) => op(p + 'row' + i, P(t, s, s + .15) > 0 ? 1 : 0));
 }
 
-// ---------- Dentwood studio card (end of clips: «ساخته شده در استودیوی دنت‌وود") ----------
-// Screen-space markup for 1080x1920: dusk sky, a molar rising as the sun, white DENTWOOD letters on posts along a hill,
-// «دنت‌وود» title and the credit line. dentwoodAt(p, t) animates it from t=0 (about 3.5 s; letters pop one by one).
+// ---------- Dentiwood studio card (end of clips: «ساخته شده در استودیوی دنتی‌وود") ----------
+// Screen-space markup for 1080x1920: dusk sky, a molar rising as the sun, white DENTIWOOD letters on posts along a hill,
+// «دنتی‌وود» title and the credit line. dentwoodAt(p, t) animates it from t=0 (about 3.5 s; letters pop one by one).
 // Put it last in the svg so it covers the scene; op(p, 0) hides it.
-const DW_LETTERS = 'DENTWOOD';
+const DW_LETTERS = 'DENTIWOOD';
 function dentwoodCard(p = 'dw', credit = true) {
   const molar = `<path d="M-120 -40 Q-130 -150 -60 -150 Q-30 -150 0 -125 Q30 -150 60 -150 Q130 -150 120 -40 Q112 30 80 70 L70 160 Q62 190 44 160 L22 80 Q0 66 -22 80 L-44 160 Q-62 190 -70 160 L-80 70 Q-112 30 -120 -40Z" fill="#fff6e0" stroke="${OL}" stroke-width="10" stroke-linejoin="round"/>
  <path d="M-70 -110 Q-90 -60 -76 -20" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>`;
   let L = '';
   [...DW_LETTERS].forEach((c, i) => {
-    const x = [120, 232, 344, 450, 568, 700, 820, 940][i], y = 1060 - Math.sin(i / 7 * Math.PI) * 70, r = [-6, 3, -3, 5, -4, 2, -5, 4][i];
+    const x = [112, 216, 318, 418, 494, 592, 718, 832, 948][i], y = 1060 - Math.sin(i / 8 * Math.PI) * 70, r = [-6, 3, -3, 5, -2, 2, -5, 4, -3][i];
     L += `<g id="${p}L${i}" transform="translate(${x} ${y})"><g transform="rotate(${r})">
  <line x1="-22" y1="0" x2="-26" y2="76" stroke="${OL}" stroke-width="11"/><line x1="22" y1="0" x2="26" y2="76" stroke="${OL}" stroke-width="12"/>
  <text x="0" y="0" font-size="124" fill="#ffffff" stroke="${OL}" stroke-width="10" paint-order="stroke" text-anchor="middle" style="font-weight:900">${c}</text></g></g>`;
@@ -536,8 +536,8 @@ function dentwoodCard(p = 'dw', credit = true) {
  <path d="M-40 1160 Q200 920 540 970 Q860 930 1120 1140 L1120 1920 L-40 1920Z" fill="#3f6b4a" stroke="${OL}" stroke-width="10"/>
  <path d="M-40 1300 Q300 1180 640 1250 Q900 1220 1120 1310 L1120 1920 L-40 1920Z" fill="#335a3e"/>
  ${L}
- <g id="${p}t"><text x="540" y="1470" font-size="160" fill="#f2d27a" stroke="${OL}" stroke-width="12" paint-order="stroke" text-anchor="middle" style="font-weight:900">دنت‌وود</text></g>
- ${credit ? `<g id="${p}c"><text x="540" y="1600" font-size="58" fill="#ffffff" stroke="${OL}" stroke-width="9" paint-order="stroke" text-anchor="middle" style="font-weight:900">ساخته شده در استودیوی دنت‌وود</text></g>` : ''}
+ <g id="${p}t"><text x="540" y="1470" font-size="160" fill="#f2d27a" stroke="${OL}" stroke-width="12" paint-order="stroke" text-anchor="middle" style="font-weight:900">دنتی‌وود</text></g>
+ ${credit ? `<g id="${p}c"><text x="540" y="1600" font-size="58" fill="#ffffff" stroke="${OL}" stroke-width="9" paint-order="stroke" text-anchor="middle" style="font-weight:900">ساخته شده در استودیوی دنتی‌وود</text></g>` : ''}
 </g>`;
 }
 function dentwoodAt(p, t) {
@@ -545,4 +545,29 @@ function dentwoodAt(p, t) {
   [...DW_LETTERS].forEach((c, i) => { const g = back(P(t, .5 + i * .13, .8 + i * .13)); op(p + 'L' + i, g > 0 ? 1 : 0); const e = $(p + 'L' + i); if (e) { const tr = e.getAttribute('transform').replace(/ scale\([^)]*\)/, ''); e.setAttribute('transform', tr + ` scale(${Math.max(.001, g)})`); } });
   op(p + 't', P(t, 1.7, 2.1)); tf(p + 't', `translate(0 ${lerp(30, 0, eo(P(t, 1.7, 2.1)))})`);
   op(p + 'c', P(t, 2.2, 2.6));
+}
+
+// ---------- call to action banner (during the clip, not at the end) ----------
+// ctaBanner(p, [line1, line2]): fixed CTA slot under the caption (y 1356..1496, above the bottom safe zone), white pill, paper-plane (send)
+// icon, line 1 dark, line 2 red; long lines shrink to fit. Each clip gets its own text, e.g.
+// ['اینو بفرست برای اون دوستت', 'که دنبال تخفیفه']. Put it last in the svg.
+// ctaBannerAt(p, t, [[t0, t1], ...]): slides up at t0, holds, slides down at t1. Show it once soon after the premise
+// is clear (about 3 s; not in the first seconds, which are the hook) and once again near the end, because many
+// viewers leave before the end.
+function ctaBanner(p = 'cta', lines = ['اینو بفرست', 'برای دوستت']) {
+  const plane = `<path d="M-46 4 L50 -38 L16 46 L4 16Z" fill="#ffffff" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/><path d="M4 16 L50 -38" stroke="${OL}" stroke-width="5"/>`;
+  return `<g id="${p}" opacity="0"><g id="${p}m"><rect x="70" y="1356" width="940" height="140" rx="40" fill="#fff6e0" stroke="${OL}" stroke-width="8"/>
+ <circle cx="930" cy="1426" r="48" fill="#f2d27a" stroke="${OL}" stroke-width="6"/><g id="${p}pl" transform="translate(930 1426)">${plane}</g>
+ <g id="${p}x0"><text x="480" y="1414" font-size="54" fill="${OL}" text-anchor="middle" style="font-weight:900">${lines[0]}</text></g>
+ <g id="${p}x1"><text x="480" y="1472" font-size="50" fill="#b0302a" text-anchor="middle" style="font-weight:900">${lines[1] || ''}</text></g></g></g>`;
+}
+function ctaBannerAt(p, t, win) {
+  const w = win.find(([a, b]) => t >= a && t <= b + .4);
+  if (!w) { op(p, 0); return; }
+  op(p, 1);
+  const g = eo(P(t, w[0], w[0] + .35)) * (1 - eo(P(t, w[1], w[1] + .35)));
+  tf(p + 'm', `translate(0 ${lerp(420, 0, g)})`);
+  tf(p + 'pl', `translate(930 1426) rotate(${Math.sin(t * 6) * 8})`);
+  [0, 1].forEach(i => { const e = $(p + 'x' + i); if (!e) return; const t0 = e.firstChild, bw = t0.getBBox().width, k = Math.min(1, 740 / (bw || 1)), y = i ? 1455 : 1398;
+    e.setAttribute('transform', `translate(480 ${y}) scale(${k}) translate(-480 ${-y})`); });   // measured on the text itself, every frame
 }
