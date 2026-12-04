@@ -168,7 +168,7 @@ export interface ReportBadge {
   icon: string;
   level: number;
   /** The metal of that level for a leveled badge; null for a one-shot. */
-  metal: 'bronze' | 'silver' | 'gold' | null;
+  metal: 'bronze' | 'silver' | 'gold' | 'platinum' | null;
   announced_at: string;
 }
 
@@ -360,8 +360,14 @@ async function badgesIn(userId: string, w: MonthWindow, db: Queryable): Promise<
     // the highest level reached, and for a leveled badge that is the metal to
     // name. A one-shot badge has no metal — the wall never writes «طلا» for it
     // and neither does this.
-    const metal = badge.leveled && badge.levels && r.level >= 1
-      ? (badge.levels[Math.min(r.level, badge.levels.length) - 1]?.tier ?? null)
+    //
+    // `level` is the same 0-based index evaluateBadge gives and the ledger
+    // stores (0 bronze, 1 silver, 2 gold, 3 platinum). It was read as 1-based
+    // here, which drew a bronze as a one-shot ring and every higher level one
+    // metal too low; clamped to the catalog as it is now, like
+    // pendingAnnouncements, so a rung removed later reads as the top one left.
+    const metal = badge.leveled && badge.levels?.length && r.level >= 0
+      ? (badge.levels[Math.min(r.level, badge.levels.length - 1)]?.tier ?? null)
       : null;
     out.push({
       key: badge.key,

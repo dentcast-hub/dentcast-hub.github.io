@@ -12,16 +12,16 @@
 //   - the visitor is not signed in -> the button signs them in first
 // Each says something different, because a customer who is told the wrong
 // reason goes away for good.
-import { el } from './util.js?v=266';
-import { api, currentUser } from './api.js?v=266';
-import { openLoginModal } from './login-modal.js?v=266';
+import { el } from './util.js?v=268';
+import { api, currentUser } from './api.js?v=268';
+import { openLoginModal } from './login-modal.js?v=268';
 import {
   paymentsNeedIrHost, paymentsIrUrl, PLAN_MONTHS, PLAN_PRICES_RIAL, FROM_MONTHLY_RIAL,
   GIFT_CARD, BANK_TRANSFER,
-} from './config.js?v=266';
-import { premiumBenefits } from './premium-benefits.js?v=266';
-import { registerSW } from './pwa.js?v=266';
-import { wirePageBack } from './page-back.js?v=266';
+} from './config.js?v=268';
+import { premiumBenefits } from './premium-benefits.js?v=268';
+import { registerSW } from './pwa.js?v=268';
+import { wirePageBack } from './page-back.js?v=268';
 
 const FA_DIGITS = '۰۱۲۳۴۵۶۷۸۹';
 const toFa = (s) => String(s).replace(/\d/g, (d) => FA_DIGITS[Number(d)]);
@@ -554,6 +554,25 @@ const REFERRAL_ERROR_FA = {
  * new code, exactly the pattern login-modal.js's code step (dcp-input-code)
  * and collections.js's found/not-found preview already use.
  */
+/**
+ * The ✓ line of an applied code. `applied_percent` (what the code takes off
+ * THIS purchase) is below `percent` only when another discount took this
+ * purchase's one whole slot and the code fell into the discount box: then the
+ * line says where the rest went, rather than promising the full figure here.
+ * An older API sends no `applied_percent`, and the line reads as it always did.
+ */
+function referralOkLine(ref) {
+  const applied = typeof ref.applied_percent === 'number' ? ref.applied_percent : ref.percent;
+  const head = `✓ کد «${ref.code}» فعال شد، `;
+  if (applied >= ref.percent) return head + `٪${toFa(ref.percent)} تخفیف روی این خرید`;
+  // A larger whole credit took this purchase and smaller box credits filled
+  // the cap: nothing of the code is spent now. «٪۰ روی این خرید» read as a
+  // refusal of a code that was in fact accepted.
+  if (applied <= 0) return head + `٪${toFa(ref.percent)} به صندوقچهٔ تخفیفت اضافه می‌شود و در خریدهای بعد کم می‌شود`;
+  return head + `٪${toFa(applied)} روی این خرید و ٪${toFa(ref.percent - applied)} `
+    + 'در صندوقچهٔ تخفیفت برای خریدهای بعد';
+}
+
 function referralInput(info, value, onApply) {
   const input = el('input', {
     type: 'text', inputmode: 'text', class: 'dcp-input dcp-input-code',
@@ -562,7 +581,7 @@ function referralInput(info, value, onApply) {
   const applyBtn = el('button', { class: 'dcp-btn dcp-btn-ghost', type: 'button' }, 'اعمال');
   const msg = el('p', { class: 'dcp-price-fine dcp-referral-msg', role: 'status' }, [
     info?.referral?.percent
-      ? `✓ کد «${info.referral.code}» فعال شد — ٪${toFa(info.referral.percent)} تخفیف روی این خرید`
+      ? referralOkLine(info.referral)
       : info?.referral?.error
         ? `✗ ${REFERRAL_ERROR_FA[info.referral.error] || 'این کد معرف قابل استفاده نیست.'}`
         : '',
@@ -602,7 +621,7 @@ function referralInput(info, value, onApply) {
   // leave the page one tap above the pay button. The referrer's half is
   // explained where it can be acted on, in the profile.
   const about = el('p', { class: 'dcp-price-fine' },
-    `کدِ کسی را دارید؟ ٪${toFa(10)} از این خرید کم می‌شود.`);
+    'کدِ کسی را دارید؟ بنویسید و «اعمال» را بزنید تا تخفیفش همین‌جا حساب شود.');
 
   return el('div', { class: 'dcp-referral' }, [
     el('label', { class: 'dcp-label' }, 'کد معرف داری؟'),
@@ -825,9 +844,9 @@ async function main() {
   // EVERY discount on this page is personal, and an anonymous /pay/plans carries
   // none of them: `pillar_discount` and `onetime_discount` are both null, the
   // prices are the list prices, and the page says nothing. On screen that is
-  // indistinguishable from "you have no discount" — so a reader holding a
-  // one-time credit sees the full price, believes it, and the credit is never
-  // spent. Nothing else on the site would tell them otherwise: the badge wall
+  // indistinguishable from "you have no discount" — so a reader with credit
+  // in their discount box sees the full price, believes it, and the credit is
+  // never spent. Nothing else on the site would tell them otherwise: the badge wall
   // is behind the same login.
   //
   // It is not only the signed-out visitor. The two mirrors keep SEPARATE
@@ -846,9 +865,9 @@ async function main() {
       if (res && res.user) location.reload();
     });
     notices.push(notice('ok', 'این قیمت‌ها قیمتِ عمومی است',
-      'تخفیف‌ها شخصی‌اند و فقط بعد از ورود اعمال می‌شوند: نشان‌هایی که گرفته‌اید و '
-      + 'تخفیف دائمی «ستون». اگر تخفیف یک‌بارمصرفی داشته باشید، بعد از ورود روی '
-      + 'همین قیمت‌ها می‌نشیند و همین‌جا نوشته می‌شود.', signIn));
+      'تخفیف‌ها شخصی‌اند و فقط بعد از ورود اعمال می‌شوند: صندوقچهٔ تخفیف (نشان‌ها، '
+      + 'هدیه‌ها و معرفی‌ها) و تخفیف دائمی «ستون». اگر تخفیفی داشته باشید، بعد از ورود '
+      + 'روی همین قیمت‌ها می‌نشیند و همین‌جا نوشته می‌شود.', signIn));
   }
 
   // A «ستون» seat-holder's prices are already 20% down, silently — and a
@@ -860,32 +879,42 @@ async function main() {
       + `٪${toFa(info.pillar_discount.percent)} ارزان‌تر محاسبه شده‌اند — همیشه و در هر قیمتی.`));
   }
 
-  // The one-time credits (badge silver/gold levels, seasonal grants) already
-  // folded into the personalised prices above. Said out loud for two reasons:
-  // a discount with no visible cause reads as a pricing mistake, and «با همین
-  // خرید مصرف می‌شود» must be on screen BEFORE the pay button — one-time-ness
-  // is never allowed to be a surprise. Stacks under the pillar notice, so a
-  // seat-holder can read ٪۲۶ as ٪۲۰ + ٪۶.
-  // A certificate's first-purchase discount sits OUTSIDE the badge cap, so it
-  // gets its own card — folded into the one below it would print ٪۲۰ beside
-  // «سقف ٪۱۰» and contradict itself.
+  // The credits already folded into the personalised prices above: what this
+  // purchase takes from the discount box (badge levels, grants, referrals) and
+  // the one whole credit, if any. Said out loud for two reasons: a discount
+  // with no visible cause reads as a pricing mistake, and «با همین خرید مصرف
+  // می‌شود» must be on screen BEFORE the pay button, so spending is never a
+  // surprise. Stacks under the pillar notice, so a seat-holder can read ٪۳۰
+  // as ٪۲۰ + ٪۱۰.
+  // A whole credit sits OUTSIDE the box's cap, so it gets its own card;
+  // folded into the one below it would print ٪۲۰ beside «تا ٪۱۰» and
+  // contradict itself.
+  // A whole credit is no longer only a certificate (a platinum badge level, or
+  // a کد معرف claimed earlier, can be it too), so the card names it from
+  // `whole_next` when the API sends one; an older API falls back to the
+  // certificate wording it always meant.
   const firstPct = (info.onetime_discount && info.onetime_discount.first_purchase_percent) || 0;
+  const wholeNext = info.onetime_discount && info.onetime_discount.whole_next;
   if (firstPct > 0) {
-    notices.push(notice('ok', 'تخفیف گواهی‌نامهٔ شما اعمال شد',
-      `٪${toFa(firstPct)} تخفیف گواهی‌نامه، ویژهٔ اولین خریدِ اشتراک، یک‌جا روی قیمت‌های این `
-      + 'صفحه اعمال شده و با همین خرید مصرف می‌شود.'));
+    notices.push(wholeNext && wholeNext.kind !== 'grant'
+      ? notice('ok', 'تخفیف یک‌جای شما اعمال شد',
+        `٪${toFa(firstPct)} ${wholeNext.kind === 'referral' ? 'تخفیفِ کد معرف' : `تخفیفِ نشانِ «${wholeNext.label_fa}»`} یک‌جا روی قیمت‌های این `
+        + 'صفحه اعمال شده و با همین خرید مصرف می‌شود.')
+      : notice('ok', 'تخفیف گواهی‌نامهٔ شما اعمال شد',
+        `٪${toFa(firstPct)} تخفیف گواهی‌نامه، ویژهٔ اولین خریدِ اشتراک، یک‌جا روی قیمت‌های این `
+        + 'صفحه اعمال شده و با همین خرید مصرف می‌شود.'));
   }
   const cappedPct = info.onetime_discount ? info.onetime_discount.percent - firstPct : 0;
   if (info.onetime_discount && cappedPct > 0) {
-    notices.push(notice('ok', 'تخفیف نشان‌های شما اعمال شد',
-      `٪${toFa(cappedPct)} تخفیف یک‌بارمصرفِ نشان‌هایتان روی قیمت‌های این `
+    notices.push(notice('ok', 'تخفیف صندوقچهٔ شما اعمال شد',
+      `٪${toFa(cappedPct)} از صندوقچهٔ تخفیفت (نشان‌ها، هدیه‌ها و معرفی‌ها) روی قیمت‌های این `
       + 'صفحه اعمال شده و با همین خرید مصرف می‌شود. '
-      // «سقف تخفیفِ نشان‌ها», never «سقف این تخفیف»: the pillar notice is a
-      // SEPARATE card above this one, so an unowned «این» let a seat-holder read
-      // the ceiling as covering their permanent ٪۲۰ too. It does not — payment.ts
-      // adds the pillar percent on top of the capped credits.
-      + `سقف تخفیفِ نشان‌ها در هر خرید ٪${toFa(info.onetime_discount.cap_percent)} است؛ `
-      + 'نشان‌هایی که جا نشوند برای خرید بعد می‌مانند.'));
+      // «از صندوقچه», never «سقف این تخفیف»: the pillar notice is a SEPARATE
+      // card above this one, so an unowned «این» let a seat-holder read the
+      // ceiling as covering their permanent ٪۲۰ too. It does not — payment.ts
+      // adds the pillar percent (and a whole credit) on top of the box.
+      + `هر خرید تا ٪${toFa(info.onetime_discount.cap_percent)} از صندوقچه برمی‌دارد؛ `
+      + 'باقی‌مانده، حتی بخشی از یک تخفیف، برای خریدهای بعد می‌ماند.'));
   }
 
   // An existing subscriber is buying MORE time, not a first subscription — and

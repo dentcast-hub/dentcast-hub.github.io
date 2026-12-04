@@ -563,6 +563,11 @@ DELETE of non-full rows is enough for shields.
 
 ### 8.3 The badge — «چلنجر»
 
+> Current truth, 2026-12-04: «چلنجر» is `earned_only` (no tile until earned);
+> silver gives ٪۵ and gold ٪۱۰ like every leveled badge, as ordinary credits in
+> the discount box (`plus-api/src/services/discount-credits.ts`). The JSON and
+> percents below are the original design, kept as history.
+
 Append to `plus/badges.json` following the `treasury` entry's shape exactly.
 Every badge is derived, so this needs no migration and is retroactive by
 construction. Silver/gold discounts are the file's existing convention (٪۱

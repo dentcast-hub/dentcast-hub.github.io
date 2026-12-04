@@ -31,7 +31,7 @@ import { reconcilePendingPayments } from '../services/payment-reconcile.js';
 import { pillarRoster, grantPillarSeat, revokePillarSeat } from '../services/pillar.js';
 import { pillarWelcomeBackfill, schedulePillarWelcome } from '../services/pillar-notify.js';
 import {
-  availableCredits, creditPercent, pickCredits, insertGrant, CREDIT_CAP_PERCENT,
+  creditLedger, creditPercent, planPurchase, describePlan, insertGrant, CREDIT_CAP_PERCENT,
 } from '../services/discount-credits.js';
 import {
   pendingRedemptions, approveRedemption, rejectRedemption, confirmRedemptionAmount,
@@ -1968,8 +1968,11 @@ ${renderQuickPublish()}
   <h3 style="margin-top:26px">گواهی</h3>
   <div class="muted">
     گواهی معمولاً با قبولی در آزمون خودش صادر می‌شود؛ این‌جا برای صدور دستی است (یک خوانندهٔ بنیان‌گذار، یک
-    پایلوت). کد یکتای <span dir="ltr">DC-XXX-XXX</span> می‌گیرد، صفحهٔ تأییدِ عمومی دارد، و ٪۱۰ تخفیف (یک خرید،
-    کامل) همان لحظه برای خواننده نوشته می‌شود. نامِ روی گواهی همان‌جا قفل می‌شود و باید <b>نام و نام خانوادگی
+    پایلوت). کد یکتای <span dir="ltr">DC-XXX-XXX</span> می‌گیرد، صفحهٔ تأییدِ عمومی دارد، و تخفیفِ همان مسیر
+    همان لحظه برای خواننده نوشته می‌شود، دقیقاً مثل گواهیِ آزمون: اگر خانهٔ «تخفیف ٪» را خالی بگذاری درصدِ خودِ مسیر
+    (مثلاً ٪۲۰ برای «ارزیابی شواهد و استدلال بالینی»، وگرنه ٪۱۰). تا سقفِ ٪۱۰ یک اعتبارِ عادیِ صندوقچهٔ تخفیف است؛
+    بیشتر از آن روی اولین خریدش یک‌جا کم می‌شود و اگر قبلاً خریده باشد به صندوقچه می‌رود. ۰ یعنی بدون تخفیف.
+    نامِ روی گواهی همان‌جا قفل می‌شود و باید <b>نام و نام خانوادگی
     واقعی</b> باشد — نامِ مستعارِ حساب پذیرفته نمی‌شود و سرور هم آن را رد می‌کند. گواهی هرگز حذف
     نمی‌شود، فقط باطل می‌شود (کدش شاید روی لینکدین کسی باشد).
   </div>
@@ -1986,8 +1989,8 @@ ${renderQuickPublish()}
         <input id="ceFirst" type="text" maxlength="120" placeholder="مهسا"></div>
       <div style="flex:1 1 180px"><label for="ceLast">نام خانوادگی واقعی</label>
         <input id="ceLast" type="text" maxlength="120" placeholder="رضایی"></div>
-      <div style="flex:0 0 120px"><label for="cePct">تخفیف ٪</label>
-        <input id="cePct" type="number" min="0" max="100" value="10"></div>
+      <div style="flex:0 0 140px"><label for="cePct">تخفیف ٪</label>
+        <input id="cePct" type="number" min="0" max="100" placeholder="پیش‌فرض مسیر"></div>
     </div>
     <button id="ceSend" type="button">صدور گواهی</button>
     <span id="ceOut" class="muted"></span>
@@ -2015,9 +2018,27 @@ ${renderQuickPublish()}
       }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); });
     }
     var titles = {};
+    // Each pathway's own certificate percent, so an empty «تخفیف ٪» box can
+    // show (placeholder) and confirm what the server will mint. The server
+    // decides it either way: an empty box sends no discount_percent at all.
+    var pcts = {};
+    var cePct = document.getElementById('cePct');
+    function ceHint() {
+      var p = pcts[val('cePath')];
+      cePct.placeholder = typeof p === 'number' ? 'مسیر: ' + p : 'پیش‌فرض مسیر';
+    }
+    document.getElementById('cePath').addEventListener('change', ceHint);
+    cePct.addEventListener('focus', ceHint);
     fetch('/admin/pathways/catalog', { credentials: 'include' })
       .then(function (r) { return r.json(); })
-      .then(function (d) { (d.pathways || []).forEach(function (p) { titles[p.id] = p.title_fa; }); loadCerts(); })
+      .then(function (d) {
+        (d.pathways || []).forEach(function (p) {
+          titles[p.id] = p.title_fa;
+          if (typeof p.certificate_discount_percent === 'number') pcts[p.id] = p.certificate_discount_percent;
+        });
+        ceHint();
+        loadCerts();
+      })
       .catch(function () {});
 
     function loadCerts() {
@@ -2048,14 +2069,21 @@ ${renderQuickPublish()}
       // it server-side as well).
       if (!val('ceFirst') || !val('ceLast')) { ceOut.textContent = 'نام و نام خانوادگی واقعی را بنویس.'; return; }
       var ceFull = val('ceFirst') + ' ' + val('ceLast');
+      // Empty = the pathway's own percent, decided by the server exactly as for
+      // a certificate earned through the exam (services/certificates.ts). A
+      // typed number (0 included) overrides it.
+      var cePctTyped = val('cePct') !== '' ? parseInt(val('cePct'), 10) : null;
+      var ceShownPct = cePctTyped !== null ? cePctTyped : pcts[val('cePath')];
       if (!confirm('گواهی «' + (titles[val('cePath')] || val('cePath')) + '» به نام «' + ceFull
-        + '» صادر شود؟ نام بعداً قابل تغییر نیست.')) return;
+        + '» صادر شود؟ نام بعداً قابل تغییر نیست.'
+        + (typeof ceShownPct === 'number' ? ' تخفیف: ٪' + ceShownPct + (cePctTyped === null ? ' (پیش‌فرض مسیر)' : '') + '.' : ''))) return;
       ceBtn.disabled = true; ceOut.textContent = 'در حال صدور…';
-      post('/admin/certificates/issue', {
+      var ceBody = {
         user: val('ceUser'), pathway_id: val('cePath'),
-        holder_first_name: val('ceFirst'), holder_last_name: val('ceLast'),
-        discount_percent: parseInt(val('cePct') || '10', 10)
-      }).then(function (res) {
+        holder_first_name: val('ceFirst'), holder_last_name: val('ceLast')
+      };
+      if (cePctTyped !== null && !isNaN(cePctTyped)) ceBody.discount_percent = cePctTyped;
+      post('/admin/certificates/issue', ceBody).then(function (res) {
         ceBtn.disabled = false;
         if (!res.ok) { ceOut.textContent = 'نشد: ' + (res.j.message || res.j.error || 'خطا'); return; }
         var c = res.j.certificate || {};
@@ -2873,7 +2901,7 @@ ${renderQuickPublish()}
   </script>
 
   <h3 style="margin-top:26px">اهدای نشان</h3>
-  <div class="muted">نشان‌های کلاسِ اهدایی (مثل «همراه») را این‌جا به یک نفر بده. یک بار برای هر نفر — دوباره زدن هیچ‌چیزِ تازه‌ای نمی‌سازد. تخفیفِ اختیاری، یک اعتبارِ یک‌بارمصرفِ عادی است (سهم اعتبارها در هر خرید تا سقف ٪۱۰).</div>
+  <div class="muted">نشان‌های کلاسِ اهدایی (مثل «همراه») را این‌جا به یک نفر بده. یک بار برای هر نفر — دوباره زدن هیچ‌چیزِ تازه‌ای نمی‌سازد. تخفیفِ اختیاری یک اعتبارِ عادی در صندوقچهٔ تخفیفِ اوست: هر خرید تا ٪۱۰ از کلِ صندوقچه برمی‌دارد و باقی‌اش، حتی بخشی از یک اعتبار، برای خریدهای بعد می‌ماند.</div>
   <form class="bc" id="bgForm" onsubmit="return false">
     <div><label for="bgUser">کاربر (موبایل، نام کاربری یا شناسه)</label><input id="bgUser" type="text"></div>
     <div class="row">
@@ -2931,7 +2959,7 @@ ${renderQuickPublish()}
   </script>
 
   <h3 style="margin-top:26px">نشان‌های کمیاب</h3>
-  <div class="muted">هر نشان و هر سطحش، با تعدادِ کسانی که به آن رسیده‌اند — کمیاب‌ترین بالا، و آن‌هایی که هنوز هیچ‌کس نگرفته پایین. زیرِ نامِ هر نشان نوشته که دارنده‌اش چه کرده؛ روی نام بزن تا متنِ خودِ کاتالوگ را هم ببینی. «چه کسانی؟» فهرستِ دارنده‌ها را درست زیرِ همان ردیف باز می‌کند. هر دو با زدنِ دوباره بسته می‌شوند. دو نکته: عدد یعنی «تا حالا به این سطح رسیده»، نه «همین الان دارد» (نشانی که بعداً خاموش شده هم شمرده می‌شود)؛ و دارندهٔ طلا در شمارِ نقره و برنز هم هست. حسابی که از زمانِ راه‌افتادنِ اعلانِ نشان‌ها هیچ کاری نکرده در این آمار نیست.</div>
+  <div class="muted">هر نشان و هر سطحش، با تعدادِ کسانی که به آن رسیده‌اند — کمیاب‌ترین بالا، و آن‌هایی که هنوز هیچ‌کس نگرفته پایین. زیرِ نامِ هر نشان نوشته که دارنده‌اش چه کرده؛ روی نام بزن تا متنِ خودِ کاتالوگ را هم ببینی. «چه کسانی؟» فهرستِ دارنده‌ها را درست زیرِ همان ردیف باز می‌کند. هر دو با زدنِ دوباره بسته می‌شوند. دو نکته: عدد یعنی «تا حالا به این سطح رسیده»، نه «همین الان دارد» (نشانی که بعداً خاموش شده هم شمرده می‌شود)؛ و دارندهٔ هر سطح در شمارِ سطح‌های پایین‌ترِ همان نشان هم هست (دارندهٔ پلاتینیوم در شمارِ طلا، نقره و برنز). حسابی که از زمانِ راه‌افتادنِ اعلانِ نشان‌ها هیچ کاری نکرده در این آمار نیست.</div>
   <div class="row" style="margin-top:8px">
     <button id="brLoad" type="button">نمایش</button>
     <span id="brInfo" class="muted"></span>
@@ -4213,7 +4241,7 @@ ${renderQuickPublish()}
         ['gift-day', 'هدیهٔ روز پریمیوم به یک نفر', 'هدیه‌ی روزِ پریمیوم', '', 0, 'هدیه روز'],
         ['forever', 'پریمیوم ابدی به یک نفر', 'پریمیومِ ابدی', '', 0, 'ابدی همیشگی'],
         ['badge', 'اهدای نشان', 'اهدای نشان', '', 0, 'نشان همراه دانشجو ستون تخفیف'],
-        ['badge-rarity', 'نشان‌های کمیاب', 'نشان‌های کمیاب', '', 0, 'نشان کمیاب دارنده مدال طلا نقره برنز چه کسی'],
+        ['badge-rarity', 'نشان‌های کمیاب', 'نشان‌های کمیاب', '', 0, 'نشان کمیاب دارنده مدال پلاتینیوم طلا نقره برنز چه کسی'],
         ['streak-board', 'رتبه‌بندی استریک‌ها', 'رتبه‌بندی استریک', '', 0, 'استریک رتبه برترین جایزه بالاترین'],
         ['streak-presence', 'حضور در بازهٔ اخیر', 'حضور در بازه', '', 0, 'حضور روز فعال بازه جایزه دو سوم قرعه'],
         ['streak', 'ترمیم استریک شکسته', 'ترمیم استریک', '', 0, 'استریک ترمیم']
@@ -5692,7 +5720,8 @@ export async function adminRoutes(app: FastifyInstance): Promise<void> {
   // The founder's side of the generic credit engine (services/discount-credits.ts).
   // Badge credits are derived and need no admin surface; these two endpoints
   // exist for the credits that CANNOT be derived — a birthday, an Eid campaign,
-  // an apology — which become ordinary credits under the same per-purchase cap.
+  // an apology — which become ordinary box credits under the same per-purchase
+  // cap (spent in part when they do not fit; the rest waits).
 
   // POST /admin/discounts/grant { user|phone, percent, label, kind?, days? }
   // One gift for one account. `label` is what the reader's own surfaces call
@@ -5700,9 +5729,8 @@ export async function adminRoutes(app: FastifyInstance): Promise<void> {
   // `days` bounds a seasonal credit's life; omitted means it waits forever.
   //
   // `percent` is the TOTAL meant, not a per-purchase figure: anything above the
-  // cap is written as several credits and spent one per purchase (20 → two 10s
-  // over two payments). Typing a number the engine could never pay out used to
-  // answer `ok: true` and hand the reader nothing — see splitGrantPercent().
+  // cap is written as several credits (20 → two 10s, see splitGrantPercent())
+  // and the box pays it out at most one cap per purchase.
   app.post('/admin/discounts/grant', userBody({
     percent: { type: 'integer', minimum: 1, maximum: 100 },
     label: { type: 'string', minLength: 1, maxLength: 120 },
@@ -5732,6 +5760,9 @@ export async function adminRoutes(app: FastifyInstance): Promise<void> {
   // GET /admin/discounts?user= — what this account could spend right now, and
   // the full grant list. The badge credits appear here too, derived on the
   // spot, so "چقدر تخفیف دارد؟" has one answer and this is where it lives.
+  // `ready_credits` carry the REMAINING percent (a partly spent box credit
+  // shows what is left); `ledger` is every credit with total/spent/remaining,
+  // and the box fields mean what GET /achievements documents.
   app.get('/admin/discounts', {
     schema: {
       querystring: {
@@ -5742,8 +5773,8 @@ export async function adminRoutes(app: FastifyInstance): Promise<void> {
   }, async (request, reply) => {
     const who = await resolveUser(pick(request.query as { user?: string; phone?: string }), reply);
     if (!who) return reply;
-    const [ready, grants, redemptions] = await Promise.all([
-      availableCredits(who.id),
+    const [ledger, grants, redemptions] = await Promise.all([
+      creditLedger(who.id),
       query('select id, percent, kind, label_fa, expires_at, created_at from discount_grants where user_id = $1 order by created_at desc', [who.id]),
       query(
         `select r.source, r.percent, r.created_at, p.status as payment_status, p.order_id
@@ -5752,13 +5783,18 @@ export async function adminRoutes(app: FastifyInstance): Promise<void> {
         [who.id],
       ),
     ]);
+    const ready = ledger.filter((c) => c.percent > 0);
+    const plan = planPurchase(ready);
     return reply.send({
       ok: true,
       user_id: who.id,
       ready_percent: creditPercent(ready),
-      next_purchase_percent: creditPercent(pickCredits(ready)),
+      // The one-time credits only («ستون» is not part of this endpoint).
+      next_purchase_percent: creditPercent(plan.whole ? [plan.whole, ...plan.box] : plan.box),
       cap_percent: CREDIT_CAP_PERCENT,
+      ...describePlan(plan),
       ready_credits: ready,
+      ledger,
       grants: grants.rows,
       redemptions: redemptions.rows,
     });
@@ -6869,7 +6905,13 @@ export async function adminRoutes(app: FastifyInstance): Promise<void> {
     // those two only the certifiable rows.
     const pathways = getPathways()
       .filter((p) => p.kind !== 'bundle')
-      .map((p) => ({ id: p.id, title_fa: p.title_fa, steps: p.steps.length, certifiable: isCertifiable(p) }));
+      // certificate_discount_percent: what a certificate of this pathway mints
+      // (its own, else the config default), so the hand-issue form can show
+      // the figure an empty «تخفیف ٪» box will get.
+      .map((p) => ({
+        id: p.id, title_fa: p.title_fa, steps: p.steps.length, certifiable: isCertifiable(p),
+        certificate_discount_percent: p.certificate_discount_percent ?? config.certificate.discountPercent,
+      }));
     return reply.send({ ok: true, pathways });
   });
 

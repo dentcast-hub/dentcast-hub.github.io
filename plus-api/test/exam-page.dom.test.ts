@@ -197,12 +197,19 @@ describe('a reader who reached the exam without the plan', () => {
   });
 
   it('the contract states the discount this pathway mints', async () => {
-    await mount({ ...BASE, state: 'ready', discount: { percent: 20, first_purchase: true } });
+    await mount({ ...BASE, state: 'ready', discount: { percent: 20, first_purchase: true, cap_percent: 10 } });
     const c = root().querySelector('[data-exam-contract]')!.textContent!;
-    expect(c).toContain('٪۲۰');
+    expect(c).toContain('٪۲۰ تخفیف اشتراک');
     expect(c).toContain('اولین خرید');
+    expect(c).toContain('هر خرید تا ٪۱۰ از صندوقچه');
+    // The cap is the payload's, not a literal.
+    await mount({ ...BASE, state: 'ready', discount: { percent: 20, first_purchase: true, cap_percent: 12 } });
+    expect(root().querySelector('[data-exam-contract]')!.textContent).toContain('هر خرید تا ٪۱۲ از صندوقچه');
     await mount({ ...BASE, state: 'ready', discount: { percent: 10, first_purchase: false } });
-    expect(root().querySelector('[data-exam-contract]')!.textContent).toContain('٪۱۰ تخفیف خرید بعدی');
+    const c2 = root().querySelector('[data-exam-contract]')!.textContent!;
+    expect(c2).toContain('٪۱۰ تخفیف اشتراک');
+    expect(c2).toContain('صندوقچهٔ تخفیفت');
+    expect(c2).not.toContain('اولین خرید');
   });
 
   it('not finished: the 402 names both doors and no step, no count', async () => {

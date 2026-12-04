@@ -72,7 +72,7 @@ export type NotificationKind =
   /**
    * Someone claimed this account's کد معرف and just completed their FIRST
    * settled purchase — the exact moment services/discount-credits.ts's
-   * referralCredits() starts crediting the referrer's ٪۵ (services/referrals.ts
+   * referralCredits() starts crediting the referrer's credit (services/referrals.ts
    * decision 2.4). Fired once per referred account, from the same `seat ===
    * null` vantage point services/pillar.ts already reads in settlePayment.
    * Deliberately CAPPED (unlike 'pillar_seat'): this is good news, not a

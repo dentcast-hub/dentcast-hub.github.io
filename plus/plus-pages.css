@@ -1231,7 +1231,7 @@ a.dcp-progress-row:hover { text-decoration: none; }
 
 /* ===== profile: «افتخارات» ================================================
    Two metal scales meet in this one section — the league's seven dental
-   materials (the medals) and the badges' bronze/silver/gold. They are kept
+   materials (the medals) and the badges' bronze/silver/gold/platinum. They are kept
    apart by SHAPE, not by colour: a medal is the league's own tooth-shield
    (reusing .dcp-tier-t1..t7 from plus.css verbatim, so a medal can never drift
    from the tier badge it is meant to be), and a badge is a disc. The word
@@ -1252,6 +1252,11 @@ a.dcp-progress-row:hover { text-decoration: none; }
 .dcp-ach-pip.is-b { background: linear-gradient(155deg, #e8c9a6, #b97a43); }
 .dcp-ach-pip.is-s { background: linear-gradient(155deg, #dfe5ec, #8e9aa8); }
 .dcp-ach-pip.is-g { background: linear-gradient(155deg, #f3dea1, #c99a2e); }
+/* Platinum, the fourth and last rung on a few badges. Not a brighter silver:
+   beside silver's neutral grey-blue it would read as the same metal, so it is
+   a cool pearl (cyan into lavender) that is clearly its own hue in both themes
+   and never warm, so it cannot be mistaken for gold or the premium amber. */
+.dcp-ach-pip.is-p { background: linear-gradient(155deg, #9fe2f0, #2f9fbb 45%, #6f62d2); }
 
 /* ---- medal row ---- */
 .dcp-md-row {
@@ -1325,8 +1330,13 @@ a.dcp-progress-row:hover { text-decoration: none; }
   background: radial-gradient(circle at 32% 26%, rgba(201,154,46,.26), transparent 70%), var(--card-bg, #fff);
   box-shadow: 0 0 0 4px rgba(201,154,46,.12);
 }
+.dcp-bg-disc.is-on.is-platinum {
+  border-color: #4fb0c6;
+  background: radial-gradient(circle at 32% 26%, rgba(138,127,216,.22), transparent 70%), var(--card-bg, #fff);
+  box-shadow: 0 0 0 4px rgba(79,176,198,.16);
+}
 /* A one-shot badge has no metal to show, so it wears the accent — earned, but
-   plainly not part of the bronze/silver/gold ladder. */
+   plainly not part of the bronze/silver/gold/platinum ladder. */
 .dcp-bg-disc.is-on.is-plain {
   border-color: var(--ac, #0b5fff);
   background: radial-gradient(circle at 32% 26%, rgba(var(--ac-rgb, 11,95,255), .16), transparent 70%), var(--card-bg, #fff);
@@ -1383,6 +1393,7 @@ a.dcp-progress-row:hover { text-decoration: none; }
 [data-theme="dark"] .dcp-ach-pip.is-b { background: linear-gradient(155deg, #7a5330, #d0925a); }
 [data-theme="dark"] .dcp-ach-pip.is-s { background: linear-gradient(155deg, #5b6672, #aab6c4); }
 [data-theme="dark"] .dcp-ach-pip.is-g { background: linear-gradient(155deg, #7d6320, #e3b849); }
+[data-theme="dark"] .dcp-ach-pip.is-p { background: linear-gradient(155deg, #9be3f0, #4aa9bf 45%, #a89cf2); }
 [data-theme="dark"] .dcp-bg-disc.is-on.is-bronze {
   border-color: #d0925a;
   background: radial-gradient(circle at 32% 26%, rgba(208,146,90,.22), transparent 70%), var(--card-bg, #1e2c3a);
@@ -1396,19 +1407,25 @@ a.dcp-progress-row:hover { text-decoration: none; }
   background: radial-gradient(circle at 32% 26%, rgba(227,184,73,.24), transparent 70%), var(--card-bg, #1e2c3a);
   box-shadow: 0 0 0 4px rgba(227,184,73,.14);
 }
+[data-theme="dark"] .dcp-bg-disc.is-on.is-platinum {
+  border-color: #7fd3e3;
+  background: radial-gradient(circle at 32% 26%, rgba(168,156,242,.24), transparent 70%), var(--card-bg, #1e2c3a);
+  box-shadow: 0 0 0 4px rgba(127,211,227,.16);
+}
 [data-theme="dark"] .dcp-ach-lv-done { color: #4bcb8b; }
 /* The tier gradients are painted for a light ground; on dark they glare. A
    touch less brightness keeps the shield reading as the same object as the one
    on the league card without lighting up the whole section. */
 [data-theme="dark"] .dcp-md-shield:not(.is-off) { filter: drop-shadow(0 4px 9px rgba(0,0,0,.45)) brightness(.94); }
 
-/* ---- the money layer: one-time discount credits --------------------------
-   Three additions to the wall, all reading from GET /achievements' discount
-   data: the strip above the medals (what the next purchase is worth), the
-   value tag on a disc (what this badge still holds), and the per-level chip
-   in the sheet. All of them say a PERCENT and never a metal's name — a level
-   stays a ring colour, not a word. Green marks money still spendable, the
-   same green ✓ already means "done" in the sheet. */
+/* ---- the money layer: «صندوقچهٔ تخفیف» and the wall's value tags ----------
+   All reading from GET /achievements' discount data: the box, a profile
+   section of its own beside «پلن» (balance, what the next purchase takes,
+   whole credits, the ledger by name), the value tag on a disc (what this
+   badge still holds) and the per-level chip in the sheet. All of them say a
+   PERCENT and never a metal's name: a level stays a ring colour, not a word.
+   Green marks money still spendable, the same green ✓ already means "done"
+   in the sheet. */
 .dcp-disc {
   border: 1px solid var(--border, rgba(2,35,96,.10)); border-radius: var(--r-md, 14px);
   background: var(--surface2, #f4f6fb); padding: 13px 14px; margin-bottom: 16px;
@@ -1459,7 +1476,14 @@ a.dcp-progress-row:hover { text-decoration: none; }
 }
 .dcp-disc-ledger b { font-size: .95rem; font-weight: 800; font-variant-numeric: tabular-nums; }
 .dcp-disc-ledger span { font-size: .68rem; color: var(--txt3, #62779a); text-align: center; }
-.dcp-disc-foot { margin: 9px 2px 0; font-size: .72rem; color: var(--txt3, #62779a); line-height: 1.8; }
+/* One plain sentence per fact (cap, remainder, whole credit, «ستون»), each
+   its own line so a reader can find the one they are looking for. */
+.dcp-disc-foot { margin: 10px 2px 0; font-size: .74rem; color: var(--txt2, #4a5f85); line-height: 1.85; }
+.dcp-disc-foot p { margin: 0 0 2px; }
+.dcp-disc-sub {
+  margin: 13px 2px 0; font-size: .7rem; font-weight: 800; color: var(--txt3, #62779a);
+}
+.dcp-disc-sub + .dcp-disc-items { margin-top: 6px; }
 .dcp-disc-link {
   display: inline-block; margin-top: 6px; font-size: .78rem; font-weight: 800;
   color: var(--ac, #0b5fff); text-decoration: none;
@@ -1931,6 +1955,7 @@ html:not([data-theme="dark"]) .dcp-overlay {
 .dcp-rp-badge-disc.dcp-bg-bronze { border-color: #b97a43; }
 .dcp-rp-badge-disc.dcp-bg-silver { border-color: #8d97a8; }
 .dcp-rp-badge-disc.dcp-bg-gold { border-color: #d3a63c; }
+.dcp-rp-badge-disc.dcp-bg-platinum { border-color: #4fb0c6; box-shadow: 0 0 0 3px rgba(138,127,216,.22); }
 .dcp-rp-badge-disc.dcp-bg-oneshot { border-color: var(--ac, #0b5fff); }
 .dcp-rp-badge-n { font-size: .74rem; font-weight: 600; line-height: 1.3; }
 .dcp-rp-badge-disc .dcp-bg-ico svg { width: 26px; height: 26px; display: block; }
@@ -2305,6 +2330,8 @@ body.dcp-page .dcp-bg-disc.is-on.is-silver { background: conic-gradient(from 0de
 body.dcp-page .dcp-bg-disc.is-on.is-silver::after { background: rgba(160,175,200,.6); }
 body.dcp-page .dcp-bg-disc.is-on.is-bronze { background: conic-gradient(from 0deg, #b97a43, #e9b98a, #8a5426, #dca87a, #b97a43); }
 body.dcp-page .dcp-bg-disc.is-on.is-bronze::after { background: rgba(185,122,67,.55); }
+body.dcp-page .dcp-bg-disc.is-on.is-platinum { background: conic-gradient(from 0deg, #2f9fbb, #9fe2f0, #6f62d2, #c3b9f6, #2f9fbb); }
+body.dcp-page .dcp-bg-disc.is-on.is-platinum::after { background: rgba(110,150,225,.55); }
 body.dcp-page .dcp-bg-disc.is-on.is-plain { background: conic-gradient(from 0deg, #2b78ff, #9cc2ff, #022360, #7fb0ff, #2b78ff); }
 body.dcp-page .dcp-bg-disc.is-on.is-plain::after { background: rgba(11,95,255,.5); }
 body.dcp-page .dcp-bg-disc.is-mystery { opacity: 1; color: transparent; text-shadow: 0 0 6px var(--txt3, #62779a); }

@@ -31,6 +31,9 @@ import { settlePayment } from './payment.js';
  * `settlePayment`: it refuses to re-settle only `paid`, and its claim is
  * `where status <> 'paid'`. So a customer who wanders back and pays at minute
  * forty still activates normally through the ordinary callback.
+ * One exception: closing released the row's discount credits, and if they
+ * priced another purchase since, settlePayment refuses the row (payment.ts,
+ * reclaimCredits).
  */
 
 export interface ReconcileResult {

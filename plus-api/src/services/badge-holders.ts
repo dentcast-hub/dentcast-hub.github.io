@@ -17,7 +17,8 @@
  *
  *  · One row per (reader, badge) carrying the HIGHEST level reached. So a level's
  *    count is every row at that level OR ABOVE — a gold holder reached silver —
- *    and the counts fall monotonically from bronze to gold.
+ *    and the counts fall monotonically from bronze to gold, and on to platinum
+ *    for the few badges that have it (a platinum holder reached gold).
  *
  *  · An account appears only once it has been synced, which happens on its first
  *    write after migration 0025. An account silent since then is absent, and
@@ -39,14 +40,21 @@ import { getTiers } from './league.js';
 
 export const HOLDERS_CAP = 200;
 
-const METAL_FA = ['برنز', 'نقره', 'طلا'];
+/**
+ * The panel DOES write metal names; the reader's wall never does. Keyed by the
+ * level's own tier rather than its index, so a fourth rung reads «پلاتینیوم»
+ * and an unknown tier falls back to its position instead of a wrong metal.
+ */
+const METAL_FA: Record<string, string> = {
+  bronze: 'برنز', silver: 'نقره', gold: 'طلا', platinum: 'پلاتینیوم',
+};
 
 export interface RarityRow {
   /** The ledger key: a badge key, or `medal:<key>`. */
   key: string;
   level: number;
   title_fa: string;
-  /** «برنز» / «نقره» / «طلا» for a leveled badge; empty for a one-shot badge or a medal. */
+  /** «برنز» / «نقره» / «طلا» / «پلاتینیوم» for a leveled badge; empty for a one-shot badge or a medal. */
   level_fa: string;
   kind: 'badge' | 'medal';
   visibility: string;
@@ -133,7 +141,7 @@ async function slots(): Promise<Slot[]> {
   for (const b of catalog.badges) {
     if (b.leveled && b.levels?.length) {
       b.levels.forEach((lv, i) => out.push({
-        key: b.key, level: i, title_fa: b.title_fa, level_fa: METAL_FA[i] ?? String(i + 1),
+        key: b.key, level: i, title_fa: b.title_fa, level_fa: METAL_FA[lv.tier] ?? String(i + 1),
         kind: 'badge', visibility: b.visibility,
         meaning_fa: meaningOf(lv.metric ?? b.metric, lv.threshold, needOf(lv.threshold, b.unit_fa)),
         need_fa: needOf(lv.threshold, b.unit_fa), unlock_fa: lv.unlock_fa ?? '', detail_fa: b.detail_fa ?? '',

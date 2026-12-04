@@ -59,7 +59,8 @@ describe('GET /admin/badges/rarity', () => {
     expect(meaning('flame', 2)).toBe('کسی که ۱۰۰ روز پشتِ‌سرهم فعال بوده.');
     expect(meaning('eagle', 2)).toBe('کسی که ۲۵ بار مطلبی را در ساعتِ اولِ انتشارش خوانده.');
     expect(meaning('conqueror', 0)).toBe('کسی که همهٔ مطالبِ یک بخش را تمام کرده.');
-    expect(meaning('wayfarer', 2)).toBe('کسی که همهٔ مسیرهای یادگیری را کامل تمام کرده.');
+    // Wayfarer's gold is a fixed ten since the 1405 Azar review (it was 'all').
+    expect(meaning('wayfarer', 2)).toBe('کسی که ۱۰ مسیرِ یادگیری را کامل تمام کرده.');
     expect(meaning('treasury', 0)).toBe('کسی که اولین کالکشنش را ساخته.');
     expect(meaning('night_owl', 0)).toBe('کسی که بین نیمه‌شب و ۴ صبح فعال بوده.');
     // No badge in the catalog is left with the thin fallback sentence.
@@ -72,7 +73,7 @@ describe('GET /admin/badges/rarity', () => {
     expect((flame(2) as unknown as { unlock_fa: string; detail_fa: string }).unlock_fa.length).toBeGreaterThan(5);
     expect((flame(0) as unknown as { detail_fa: string }).detail_fa).toContain('استریک');
     const wayfarer = j.rows.find((r) => r.key === 'wayfarer' && r.level === 2) as unknown as { need_fa: string };
-    expect(wayfarer.need_fa).toBe('همهٔ مسیرها');
+    expect(wayfarer.need_fa).toBe('۱۰ مسیر');
 
     // Held ones first, ascending; nobody-yet ones after every held one.
     const held = j.rows.filter((r) => r.holders > 0).map((r) => r.holders);
@@ -116,6 +117,25 @@ describe('GET /admin/badges/holders', () => {
     expect(j.rows.map((r: { user_id: string }) => r.user_id)).toEqual([a, b]);
     expect(j.rows[0]).toMatchObject({ display_name: 'الف', phone: '09150000041', level_fa: 'طلا', seeded: true });
     expect(j.rows[1]).toMatchObject({ level_fa: 'نقره', seeded: false });
+  });
+
+  it('counts platinum as a fourth level, named, and monotonic with gold below it', async () => {
+    const a = await user('الف', '09150000051');
+    const b = await user('ب', '09150000052');
+    await told(a, 'flame', 3);
+    await told(b, 'flame', 2);
+
+    const j = (await get('/admin/badges/rarity')).json() as { rows: Row[] };
+    const flame = (lv: number) => j.rows.find((r) => r.key === 'flame' && r.level === lv)!;
+    expect([0, 1, 2, 3].map((lv) => flame(lv).holders)).toEqual([2, 2, 2, 1]);
+    expect(flame(3).level_fa).toBe('پلاتینیوم');
+    expect(flame(3)).toMatchObject({ need_fa: '۳۶۵ روز' });
+    // A badge without a fourth level has no fourth row.
+    expect(j.rows.find((r) => r.key === 'storm' && r.level === 3)).toBeUndefined();
+
+    const who = (await get('/admin/badges/holders?badge=flame&level=2')).json();
+    expect(who.total).toBe(2);
+    expect(who.rows.map((r: { level_fa: string }) => r.level_fa)).toEqual(['پلاتینیوم', 'طلا']);
   });
 
   it('404s a badge or level the catalog does not define', async () => {

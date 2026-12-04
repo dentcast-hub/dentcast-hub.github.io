@@ -324,7 +324,9 @@ describe('score, XP and the badge fire only on a fully-correct answer', () => {
     expect(await weeklyXp()).toBe(0);
   });
 
-  it('«چلنجر» bronze lights on a full answer and stays dark on a miss', async () => {
+  // «چلنجر» is `earned_only` (plus/badges.json): a reader who has not earned
+  // it gets no tile at all, not a dark one (routes/achievements.ts filter).
+  it('«چلنجر» bronze lights on a full answer and is absent from the wall on a miss', async () => {
     await seedChallenge();
     await makePremium();
     vi.spyOn(ai, 'matchKeyPoints').mockResolvedValue(
@@ -333,7 +335,7 @@ describe('score, XP and the badge fire only on a fully-correct answer', () => {
     await answer(GOOD_ANSWER);
     const miss = await app.inject({ method: 'GET', url: '/achievements', headers: { cookie } });
     const missBadge = miss.json().badges.find((b: { key: string }) => b.key === 'challenger');
-    expect(missBadge.earned).toBe(false);
+    expect(missBadge).toBeUndefined();
 
     await seedChallenge(KEY_POINTS, `${CONTENT}-win`);
     allCovered();

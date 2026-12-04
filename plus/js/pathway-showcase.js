@@ -30,8 +30,8 @@
 //     A locked pathway leads to the catalog, never to the pricing page.
 //   - A subscriber never sees it (every pathway is theirs); the callers decide
 //     that, this module only draws.
-import { el, faNum, icon } from './util.js?v=266';
-import { api } from './api.js?v=266';
+import { el, faNum, icon } from './util.js?v=268';
+import { api } from './api.js?v=268';
 
 const CATALOG_HREF = '/plus/pathways.html';
 /** How many locked discs the collapsed strip shows before «+N». */
@@ -116,8 +116,9 @@ function discountOf(v) {
  * grey and ends in «به‌زودی» — a discount nobody can earn yet is not
  * announced loudly. Once open it turns certificate green, never amber: the
  * discount is earned, not bought. «٪۲۰» is true for every reader who can see
- * the card (a first purchase takes it whole, a returning one in cap-sized
- * instalments), which is why the card never says «یک‌جا».
+ * the card (a first purchase takes it whole; otherwise it goes into the
+ * discount box and each purchase takes up to the cap from there), which is
+ * why the card never says «یک‌جا».
  */
 function certLabel(p) {
   const off = p.discount ? '٪' + faNum(p.discount) + ' تخفیف اشتراک' : null;

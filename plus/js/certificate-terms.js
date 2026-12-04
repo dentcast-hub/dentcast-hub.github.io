@@ -14,13 +14,13 @@
 // something else. The only place a number is stated is the exam page itself,
 // where it comes from the form the reader is about to sit and is true by
 // construction. Everything here is what does not change.
-import { el } from './util.js?v=266';
-import { closeSheet } from './sheet.js?v=266';
+import { el } from './util.js?v=268';
+import { closeSheet } from './sheet.js?v=268';
 // The certificate's own words live in ONE place (CERT_TEXT) and are imported
 // by every renderer — the DOM sheet, the canvas download, and now this. The
 // «امتیاز بازآموزی نیست» line in particular belongs in front of the decision,
 // not only under a certificate already issued.
-import { CERT_TEXT } from './certificate-image.js?v=266';
+import { CERT_TEXT } from './certificate-image.js?v=268';
 
 /** What must be true — identical for every pathway, which is why it is stated once. */
 const EARN = [
@@ -34,7 +34,7 @@ const GET = [
   'گواهی به نام و نام خانوادگی واقعی خودت؛ بعد از صدور تغییر نمی‌کند.',
   'کد یکتا و صفحهٔ تأیید عمومی، برای گذاشتن روی لینکدین یا رزومه.',
   'فایل دانلودی A4 و نسخهٔ مربع برای استوری.',
-  'یک تخفیف یک‌بارمصرف روی خرید بعدی‌ات.',
+  'یک تخفیف اشتراک. روی اولین خریدت یک‌جا کم می‌شود، مگر تخفیف یک‌جای دیگری همان خرید را بگیرد. وگرنه به صندوقچهٔ تخفیفت می‌رود.',
 ];
 
 function list(items, marker) {

@@ -1,6 +1,8 @@
 import type { FastifyInstance } from 'fastify';
 import { requireAuth } from '../middleware/auth.js';
-import { getBadgeCatalog, evaluateBadge, type MetalTier } from '../badges.js';
+import {
+  getBadgeCatalog, evaluateBadge, revealedLevelCount, type MetalTier,
+} from '../badges.js';
 import { getTiers } from '../services/league.js';
 import { getPathways } from '../pathways.js';
 import { computeAchievementFacts } from '../services/achievements.js';
@@ -8,8 +10,8 @@ import {
   syncAchievements, pendingAnnouncements, markAnnouncementsSeen,
 } from '../services/achievement-sync.js';
 import {
-  badgeCredits, grantCredits, referralCredits, spentSources, creditPercent, pickCredits,
-  CREDIT_CAP_PERCENT, firstPurchasePercent, type DiscountCredit,
+  creditLedger, planPurchase, describePlan, creditPercent,
+  CREDIT_CAP_PERCENT, type LedgerCredit,
 } from '../services/discount-credits.js';
 import { PILLAR_DISCOUNT_PERCENT } from '../services/pillar.js';
 
@@ -44,43 +46,24 @@ export async function achievementRoutes(app: FastifyInstance): Promise<void> {
     // publishing a sixteenth pathway moves the goal instead of un-earning a gold.
     const totals: Record<string, number> = { pathways_completed: getPathways().length };
 
-    // The monetary layer: which one-time credits exist, and which are spent.
-    // Guarded as a unit — the wall predates the discount tables and must keep
-    // rendering if they are missing; a null here simply hides the money strip
-    // and the per-level chips, never the badges.
-    let spent: Set<string> | null = null;
-    let readyCredits: DiscountCredit[] = [];
-    let spentCredits: DiscountCredit[] = [];
+    // The monetary layer: every one-time credit, with what is spent and what is
+    // left. Guarded as a unit — the wall predates the discount tables and must
+    // keep rendering if they are missing; a null here simply hides the money
+    // strip and the per-level chips, never the badges.
+    //
+    // ONE ledger, the same function /pay/plans and /pay/start read through
+    // (discount-credits.ts creditLedger), so this screen cannot quote a figure
+    // the till would then change — the kamyabhimself report (2026-08-24: ٪۲۷
+    // shown here while /pay/plans gave ٪۳۰) came from this route rebuilding
+    // the union itself; it no longer does, and the pick no longer depends on
+    // array order either.
+    let ledger: LedgerCredit[] | null = null;
     try {
-      // referralCredits() joins here too — its own doc explains why leaving
-      // it out would show the profile a SMALLER number than /pay/plans
-      // quotes for the exact same account (pay.ts:52-54's own promise).
-      const [grants, referral] = await Promise.all([
-        grantCredits(user.id), referralCredits(user.id),
-      ]);
-      spent = await spentSources(user.id);
-      // Largest first, same ordering discount-credits.ts's own availableCredits()
-      // applies before its callers pick from it — and for the same reason: the
-      // line below feeds this straight into pickCredits(), whose greedy walk
-      // fills the cap in ARRAY ORDER, not by size. Unsorted, a handful of small
-      // badge levels (1-2% each, and first in this concatenation) filled the
-      // cap on their own and stranded a real 5-10% grant/referral credit that
-      // came after them — quoting a smaller "تمدید بعدی" than /pay/plans would
-      // actually charge for the exact same account (kamyabhimself, 2026-08-24:
-      // shown ٪۲۷ here while the ٪۳۰ /pay/plans would give was sitting unused).
-      const mine = [...badgeCredits(facts), ...grants, ...referral]
-        .sort((a, b) => b.percent - a.percent || (a.source < b.source ? -1 : 1));
-      readyCredits = mine.filter((c) => !spent!.has(c.source));
-      // The other half of the same partition. A reader looking at «تخفیف‌های
-      // من» is asking about their whole position, and "what is left" alone
-      // cannot answer it: an account that has spent everything reads
-      // identically to one that never earned anything.
-      spentCredits = mine.filter((c) => spent!.has(c.source));
+      ledger = await creditLedger(user.id, { facts });
     } catch {
-      spent = null;
-      readyCredits = [];
-      spentCredits = [];
+      ledger = null;
     }
+    const ledgerBySource = new Map((ledger ?? []).map((c) => [c.source, c]));
     const groupName = new Map(catalog.groups.map((g) => [g.key, g.title_fa]));
     const tierByOrder = new Map(tiers.map((t) => [t.tier_order, t]));
 
@@ -121,21 +104,38 @@ export async function achievementRoutes(app: FastifyInstance): Promise<void> {
       // A mystery still dark keeps its secret: no name, no icon, no criterion.
       // Finding it is the whole reward, and a tooltip would spend it.
       const hidden = b.visibility === 'mystery' && !e.earned;
+      // Platinum is cut here, before anything about it is serialised, until the
+      // reader holds gold (badges.ts, revealedLevelCount): no threshold, no
+      // copy, no chip, no fourth pip. `slice` keeps every index below the cut
+      // identical, so `done` and `e.thresholds[i]` still line up.
       const levels = b.leveled && b.levels
-        ? b.levels.map((l, i) => {
+        ? b.levels.slice(0, revealedLevelCount(b, e.level)).map((l, i) => {
           const done = e.level >= i;
           const pct = typeof l.discount_percent === 'number' && l.discount_percent > 0
             ? l.discount_percent
             : null;
+          const levelCredit = pct === null ? undefined : ledgerBySource.get(`badge:${b.key}:${l.tier}`);
           return {
             tier: l.tier, threshold: e.thresholds[i], unlock_fa: l.unlock_fa, done,
             // The money on this level, and where it stands: 'ready' | 'spent'
             // for a reached level, 'future' for one still being climbed to.
             // Null percent = a level that simply carries no money (bronzes).
             discount_percent: pct,
-            discount_state: pct === null || spent === null
+            discount_state: pct === null || ledger === null
               ? null
-              : !done ? 'future' : spent.has(`badge:${b.key}:${l.tier}`) ? 'spent' : 'ready',
+              : !done ? 'future' : (levelCredit?.percent ?? 0) > 0 ? 'ready' : 'spent',
+            // The box's partial redemption, per level. A partly spent level
+            // still reads 'ready' above (it does hold money, and a client that
+            // predates these fields keeps rendering it as such); these say how
+            // much. Null wherever discount_state is null or 'future'.
+            discount_remaining_percent: done && levelCredit ? levelCredit.percent : null,
+            discount_spent_percent: done && levelCredit ? levelCredit.spent_percent : null,
+            discount_partly_spent: !!(done && levelCredit
+              && levelCredit.percent > 0 && levelCredit.spent_percent > 0),
+            // 'whole' = spent in ONE purchase, outside the per-purchase cap
+            // (platinum). Carried from the catalog only so the sheet can say
+            // so; what it does to a price is discount-credits.ts's business.
+            discount_mode: pct !== null && l.discount_mode === 'whole' ? 'whole' : null,
           };
         })
         : null;
@@ -181,39 +181,98 @@ export async function achievementRoutes(app: FastifyInstance): Promise<void> {
     syncAchievements(user.id, { facts, force: true })
       .catch(() => { /* the wall is the product; the ledger is bookkeeping */ });
 
-    // The money strip's numbers. `ready_percent` is everything unspent (it can
-    // sit above the cap — the strip says the rest waits for a later purchase);
-    // `next_purchase_percent` is the figure /pay/start would actually apply
-    // right now, pillar included. Null when the credit tables were unreachable.
+    /*
+     * THE `discount` BLOCK — the money strip and «صندوقچهٔ تخفیف». Null when
+     * the credit tables were unreachable. Every figure is a whole percent.
+     * Engine and vocabulary: services/discount-credits.ts (header). In short:
+     * BOX credits are balances, each purchase takes up to `cap_percent` from
+     * the box in total (the last one possibly in part); at most ONE WHOLE
+     * credit per purchase is taken outside the cap; «ستون» sits on top.
+     *
+     * Kept from before the box (a client that predates it still renders):
+     *   ready_percent          Σ what is left on every credit: box balances,
+     *                          the whole credits, everything unspent. Can sit
+     *                          far above what one purchase takes.
+     *   spent_percent          Σ what purchases (pending or paid) have taken.
+     *                          With a catalog value lowered after spending,
+     *                          ready + spent can exceed what is held now.
+     *   cap_percent            CREDIT_CAP_PERCENT — the box's per-purchase cap.
+     *   pillar_percent         «ستون»'s permanent percent, 0 without a seat.
+     *   first_purchase_percent the whole credit the next purchase takes
+     *                          (outside the cap), 0 if none. Was "a
+     *                          certificate's first-purchase discount"; now
+     *                          any whole credit (certificate, referral,
+     *                          platinum badge level).
+     *   next_purchase_percent  what /pay/start would apply right now:
+     *                          pillar_percent + whole_next + box_next_percent.
+     *   items[]                one row per credit ever held:
+     *     label_fa, kind ('badge' | 'grant' | 'referral'),
+     *     state                'ready' while anything is left, else 'spent';
+     *     percent              what is left when 'ready', what was taken when
+     *                          'spent' (so an old client's sums stay honest).
+     *
+     * Added for the box UI:
+     *   box_percent            the box balance: Σ remaining of the credits the
+     *                          next purchase spends through the cap, including
+     *                          a certificate/referral credit that will fall in
+     *                          because another credit takes the whole slot.
+     *   box_next_percent       how much of box_percent the next purchase takes
+     *                          (min(box_percent, cap_percent)).
+     *   whole_next             { percent, label_fa, kind } — the whole credit
+     *                          the next purchase takes, or null.
+     *   whole_waiting[]        { percent, label_fa, kind } — whole-only credits
+     *                          (platinum levels) not taken next time; each
+     *                          waits for a later purchase, never split.
+     *   items[] also carry:
+     *     total_percent        the credit's value now (catalog / stored row);
+     *     remaining_percent    what is left of it;
+     *     spent_percent        what purchases have taken from it;
+     *     partly_spent         true when something is taken AND something left;
+     *     mode                 'whole' when the next purchase would take it
+     *                          whole (or it can only ever be taken whole),
+     *                          'box' otherwise.
+     *
+     * Per badge level (badges[].levels[]), beside discount_percent /
+     * discount_state ('ready' | 'spent' | 'future'; a partly spent level reads
+     * 'ready'): discount_remaining_percent, discount_spent_percent,
+     * discount_partly_spent.
+     */
     const pillarPct = (facts.metrics.pillar_seat ?? 0) > 0 ? PILLAR_DISCOUNT_PERCENT : 0;
-    const discount = spent === null ? null : {
-      ready_percent: creditPercent(readyCredits),
-      // What has already been consumed by a purchase — the half of the ledger
-      // «تخفیف‌های من» needs in order to be a position rather than a teaser.
-      // Counted on the same definition availableCredits() uses (a credit is
-      // spent while its payment reads pending or paid), so ready + spent is
-      // always everything this account has ever held, with no third state.
-      spent_percent: creditPercent(spentCredits),
-      cap_percent: CREDIT_CAP_PERCENT,
-      // Of `ready_percent`, the part the cap does not bound (a certificate's
-      // first-purchase discount), so the box never tells a newcomer that the
-      // half above ٪۱۰ «waits for a later purchase» when it is all taken now.
-      first_purchase_percent: firstPurchasePercent(readyCredits),
-      pillar_percent: pillarPct,
-      next_purchase_percent: pillarPct + creditPercent(pickCredits(readyCredits)),
-      // The itemized position: every credit this account holds, named. Before
-      // this the strip only ever spoke in totals ("٪۳ نشان‌ها یک‌بارمصرف") —
-      // label_fa was always stored (badgeCredits/grantCredits/referralCredits
-      // all set it) but never left this route, so a founder-granted badge like
-      // «همراه» minted real money that no reader surface ever named as theirs.
-      items: [...readyCredits, ...spentCredits]
-        .map((c) => ({
-          label_fa: c.label_fa, percent: c.percent, kind: c.kind,
-          state: (spent!.has(c.source) ? 'spent' : 'ready') as 'ready' | 'spent',
-        }))
-        .sort((a, b) => (a.state === b.state ? 0 : a.state === 'ready' ? -1 : 1)
-          || b.percent - a.percent || a.label_fa.localeCompare(b.label_fa, 'fa')),
-    };
+    const discount = ledger === null ? null : (() => {
+      const ready = ledger.filter((c) => c.percent > 0);
+      const plan = planPurchase(ready);
+      const box = describePlan(plan);
+      const wholePct = plan.whole?.percent ?? 0;
+      return {
+        ready_percent: creditPercent(ready),
+        spent_percent: ledger.reduce((s, c) => s + c.spent_percent, 0),
+        cap_percent: CREDIT_CAP_PERCENT,
+        first_purchase_percent: wholePct,
+        pillar_percent: pillarPct,
+        next_purchase_percent: pillarPct + wholePct + box.box_next_percent,
+        ...box,
+        // The itemized position: every credit this account holds, named. The
+        // reason «صندوقچهٔ تخفیف» is a position and not a teaser.
+        items: ledger
+          .filter((c) => c.percent > 0 || c.spent_percent > 0)
+          .map((c) => {
+            const isReady = c.percent > 0;
+            return {
+              label_fa: c.label_fa,
+              percent: isReady ? c.percent : c.spent_percent,
+              kind: c.kind,
+              state: (isReady ? 'ready' : 'spent') as 'ready' | 'spent',
+              total_percent: c.total_percent,
+              remaining_percent: c.percent,
+              spent_percent: c.spent_percent,
+              partly_spent: isReady && c.spent_percent > 0,
+              mode: (c.outside_cap || c.whole_only ? 'whole' : 'box') as 'whole' | 'box',
+            };
+          })
+          .sort((a, b) => (a.state === b.state ? 0 : a.state === 'ready' ? -1 : 1)
+            || b.percent - a.percent || a.label_fa.localeCompare(b.label_fa, 'fa')),
+      };
+    })();
 
     return reply.send({
       summary: {
@@ -222,6 +281,10 @@ export async function achievementRoutes(app: FastifyInstance): Promise<void> {
         bronze: countMetal('bronze'),
         silver: countMetal('silver'),
         gold: countMetal('gold'),
+        // Present ONLY when the reader holds one. A constant `platinum: 0`
+        // told every account that a fourth level exists, which is the one
+        // thing the hidden-until-gold rule promises not to say.
+        ...(countMetal('platinum') > 0 ? { platinum: countMetal('platinum') } : {}),
       },
       discount,
       medals,

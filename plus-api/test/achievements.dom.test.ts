@@ -223,178 +223,195 @@ describe('the tally', () => {
   });
 });
 
-// ------------------------------------------------------- the discount block ---
+// --------------------------------------------- «صندوقچهٔ تخفیف» (the box) ---
 //
-// Reported by the founder, 2026-08-08: the block told a «ستون» seat-holder that
-// «در هر خرید تا سقف ٪۱۰ اعمال می‌شود» — a sentence with no subject, which reads
-// as a ceiling on their own discount. It is not: payment.ts computes
-// `pillar + creditPercent(credits)`, so the permanent ٪۲۰ stacks ON TOP of the
-// cap and is never trimmed. The cap governs the one-time badge credits alone.
-//
-// Copy is exactly where this class of bug hides — the numbers were right the
-// whole time and every test stayed green.
-describe('a certificate\'s first-purchase discount in the box', () => {
-  const box = (d: Record<string, unknown>) => {
-    document.body.replaceChildren();
-    const b = discountBody(payload({ discount: { cap_percent: 10, spent_percent: 0, pillar_percent: 0, ...d } }));
-    if (b) document.body.appendChild(b);
-    return document.querySelector('.dcp-disc-foot')?.textContent ?? '';
-  };
-
-  it('never tells a newcomer the half above the cap «waits for a later purchase»', () => {
-    const foot = box({ ready_percent: 20, next_purchase_percent: 20, first_purchase_percent: 20 });
-    expect(document.querySelector('.dcp-disc-pct')!.textContent).toBe('٪۲۰');
-    expect(foot).not.toContain('باقی‌مانده');
-    expect(foot).toContain('اولین خرید');
-    expect(foot).toContain('یک‌جا');
+// The section the engine's box model (services/discount-credits.ts) is read
+// through. Copy is exactly where this class of bug hides: the numbers can be
+// right while a sentence tells a reader something false, e.g. an unowned
+// «سقف ٪۱۰» that a «ستون» seat-holder reads as a ceiling on their permanent
+// ٪۲۰ (founder report, 2026-08-08). So these tests read the words.
+describe('«صندوقچهٔ تخفیف»', () => {
+  const item = (label_fa: string, kind: string, total: number, remaining: number, spent: number, mode = 'box') => ({
+    label_fa, kind, total_percent: total, remaining_percent: remaining, spent_percent: spent,
+    percent: remaining > 0 ? remaining : spent, state: remaining > 0 ? 'ready' : 'spent',
+    partly_spent: remaining > 0 && spent > 0, mode,
   });
-
-  it('beside capped credits, the remainder is counted from the capped part only', () => {
-    const foot = box({ ready_percent: 35, next_purchase_percent: 30, first_purchase_percent: 20 });
-    expect(foot).toContain('٪۵ باقی‌مانده');
-    expect(foot).toContain('اولین خرید');
-  });
-
-  it('instalments (paid before) read as ordinary capped credit', () => {
-    const foot = box({ ready_percent: 20, next_purchase_percent: 10, first_purchase_percent: 0 });
-    expect(foot).toContain('٪۱۰ باقی‌مانده');
-    expect(foot).not.toContain('اولین خرید');
-  });
-});
-
-describe('the discount block says what the cap governs', () => {
-  const discount = (over: Record<string, unknown> = {}) => ({
+  const box = (over: Record<string, unknown> = {}) => ({
     discount: {
-      pillar_percent: 20, ready_percent: 6, next_purchase_percent: 26, cap_percent: 10,
-      spent_percent: 0, ...over,
+      ready_percent: 0, spent_percent: 0, cap_percent: 10, pillar_percent: 0,
+      first_purchase_percent: 0, next_purchase_percent: 0,
+      box_percent: 0, box_next_percent: 0, whole_next: null, whole_waiting: [], items: [],
+      ...over,
     },
   });
-
-  // «تخفیف‌های من» is its own section since 2026-08-13 (it was a strip under
-  // the «افتخارات» heading, which announced a trophy shelf and showed a
-  // price). The copy rules below are unchanged; only the mount point moved.
-  function mount(data: Record<string, unknown>) {
+  function mount(data: unknown) {
     document.body.replaceChildren();
     const body = discountBody(data);
     if (body) document.body.appendChild(body);
     return body;
   }
+  const ledger = () => [...document.querySelectorAll('.dcp-disc-ledger b')].map((n) => n.textContent);
+  const notes = () => [...document.querySelectorAll('.dcp-disc-foot p')].map((n) => n.textContent!);
+  const pills = () => [...document.querySelectorAll('.dcp-disc-item')]
+    .map((r) => [r.querySelector('.dcp-disc-item-label')!.textContent, r.querySelector('.dcp-ach-lv-val')!.textContent]);
+  const all = () => document.body.textContent!;
 
-  it('never lets a seat-holder read the cap as covering their permanent ٪۲۰', () => {
-    mount(payload(discount()));
-    const foot = document.querySelector('.dcp-disc-foot')!.textContent!;
-
-    // The cap must name its subject...
-    expect(foot).toContain('سهم نشان‌ها');
-    // ...and the permanent discount must be said to sit outside it.
-    expect(foot).toContain('جدا از این سقف');
-    expect(foot).toContain('٪۲۰');
+  it('states the balance, what the next purchase takes, and what stays', () => {
+    mount(box({
+      ready_percent: 12, spent_percent: 5, next_purchase_percent: 10, box_percent: 12, box_next_percent: 10,
+      items: [item('خواننده', 'badge', 10, 7, 3), item('قلم', 'badge', 5, 5, 0)],
+    }));
+    expect(document.querySelector('.dcp-disc-pct')!.textContent).toBe('٪۱۰');
+    expect(document.querySelector('.dcp-disc-t h3')!.textContent).toBe('خرید بعدی‌ات ٪۱۰ ارزان‌تر است');
+    // balance · next purchase · spent
+    expect(ledger()).toEqual(['٪۱۲', '٪۱۰', '٪۵']);
+    expect(notes()).toEqual([
+      'هر خرید تا ٪۱۰ از صندوقچه برمی‌دارد.',
+      'خرید بعدی ٪۱۰ برمی‌دارد و ٪۲ برای خریدهای بعد می‌ماند.',
+    ]);
+    // A credit the box has taken part of says so, instead of its full value.
+    expect(pills()).toEqual([['خواننده', '٪۷ از ٪۱۰ مانده'], ['قلم', '٪۵']]);
   });
 
-  it('does the same when the badge credits are under the cap', () => {
-    // The branch most readers actually hit — and the one that had no subject.
-    mount(payload(discount({ ready_percent: 3, next_purchase_percent: 23 })));
-    const foot = document.querySelector('.dcp-disc-foot')!.textContent!;
-
-    expect(foot).toContain('سهم نشان‌ها');
-    expect(foot).toContain('جدا از این سقف');
-    // Under the cap nothing is held back, so it must not promise a remainder.
-    expect(foot).not.toContain('برای خرید بعد می‌ماند');
+  it('under the cap, the whole balance goes on the next purchase and nothing is promised for later', () => {
+    mount(box({ ready_percent: 5, next_purchase_percent: 5, box_percent: 5, box_next_percent: 5 }));
+    expect(notes()).toContain('همهٔ ٪۵ موجودی صندوقچه روی خرید بعدی کم می‌شود.');
+    expect(all()).not.toContain('برای خریدهای بعد می‌ماند');
   });
 
-  it('still explains the leftover when the credits overflow the cap', () => {
-    mount(payload(discount({ ready_percent: 14, next_purchase_percent: 30 })));
-    const foot = document.querySelector('.dcp-disc-foot')!.textContent!;
-
-    expect(foot).toContain('سهم نشان‌ها');
-    expect(foot).toContain('باقی‌مانده برای خریدهای بعد می‌ماند');
+  it('names the whole credit the next purchase takes, outside the box\'s cap', () => {
+    mount(box({
+      ready_percent: 20, next_purchase_percent: 20, first_purchase_percent: 20,
+      whole_next: { percent: 20, label_fa: 'تخفیف معرفی', kind: 'referral' },
+      items: [item('تخفیف معرفی', 'referral', 20, 20, 0, 'whole')],
+    }));
+    expect(document.querySelector('.dcp-disc-pct')!.textContent).toBe('٪۲۰');
+    expect(notes()).toEqual(['تخفیف ٪۲۰ کد معرف جدا از سقف صندوقچه، یک‌جا روی خرید بعدی کم می‌شود.']);
+    // With an empty box nothing is said about the cap at all.
+    expect(all()).not.toContain('هر خرید تا');
+    expect(pills()).toEqual([['تخفیف معرفی', '٪۲۰ · یک‌جا']]);
   });
 
-  it('says nothing about a pillar discount to a reader who has none', () => {
-    mount(payload(discount({ pillar_percent: 0, ready_percent: 3, next_purchase_percent: 3 })));
-    const foot = document.querySelector('.dcp-disc-foot')!.textContent!;
-
-    expect(foot).toContain('سهم نشان‌ها');
-    expect(foot).not.toContain('ستون');
+  it('says that only one whole credit goes per purchase, and which ones wait', () => {
+    mount(box({
+      ready_percent: 75, next_purchase_percent: 50, first_purchase_percent: 50,
+      whole_next: { percent: 50, label_fa: 'شعله', kind: 'badge' },
+      whole_waiting: [{ percent: 25, label_fa: 'خواننده', kind: 'badge' }],
+    }));
+    expect(notes()).toEqual([
+      'تخفیف ٪۵۰ نشان «شعله» جدا از سقف صندوقچه، یک‌جا روی خرید بعدی کم می‌شود.',
+      'در هر خرید فقط یک تخفیف یک‌جا کم می‌شود.',
+      'تخفیف ٪۲۵ نشان «خواننده» برای یکی از خریدهای بعدی می‌ماند و همان‌جا یک‌جا کم می‌شود.',
+    ]);
   });
 
-  // ---------------------------------------------------------- the position ---
-  //
-  // Founder report, 2026-08-13: the box has to answer «چقدر دارم، چقدرش را
-  // استفاده کرده‌ام، چقدرش مانده» — a position, not a teaser. Before this it
-  // reported only what was ready and vanished outright once that hit zero, so
-  // an account that had SPENT its credit was indistinguishable from one that
-  // never earned any, precisely when the reader was asking.
-  describe('reports the whole position, not just what is ready', () => {
-    const ledger = () => [...document.querySelectorAll('.dcp-disc-ledger b')]
-      .map((n) => n.textContent);
-
-    it('shows unspent, spent and what the next purchase takes', () => {
-      mount(payload(discount({
-        pillar_percent: 0, ready_percent: 6, spent_percent: 4, next_purchase_percent: 6,
-      })));
-      expect(ledger()).toEqual(['٪۶', '٪۴', '٪۶']);
-    });
-
-    it('still renders for an account that has spent everything', () => {
-      const body = mount(payload(discount({
-        pillar_percent: 0, ready_percent: 0, spent_percent: 10, next_purchase_percent: 0,
-      })));
-      expect(body).not.toBeNull();
-      expect(ledger()).toEqual(['٪۰', '٪۱۰', '٪۰']);
-      // ...and says so, rather than advertising a discount that is not there.
-      expect(document.querySelector('.dcp-disc-t h3')!.textContent)
-        .toContain('تخفیف آماده‌ای نداری');
-    });
-
-    it('renders nothing at all for an account with no position either way', () => {
-      expect(discountBody(payload(discount({
-        pillar_percent: 0, ready_percent: 0, spent_percent: 0, next_purchase_percent: 0,
-      })))).toBeNull();
-      expect(discountBody(payload())).toBeNull(); // no `discount` block at all
-      expect(discountBody(null)).toBeNull();
-    });
+  it('puts «ستون» beside the box and the whole credit, never under the cap', () => {
+    mount(box({
+      ready_percent: 70, spent_percent: 0, pillar_percent: 20, next_purchase_percent: 80,
+      first_purchase_percent: 50, box_percent: 20, box_next_percent: 10,
+      whole_next: { percent: 50, label_fa: 'شعله', kind: 'badge' },
+    }));
+    expect(document.querySelector('.dcp-disc-pct')!.textContent).toBe('٪۸۰');
+    expect([...document.querySelectorAll('.dcp-disc-chip')].map((c) => c.textContent))
+      .toEqual(['ستون · ٪۲۰', 'یک‌جا · ٪۵۰', 'صندوقچه · ٪۱۰']);
+    expect(notes()).toContain('تخفیف ٪۲۰ ستون همیشگی است و جدا از صندوقچه روی هر خرید کم می‌شود.');
+    // The cap is always said with its subject.
+    expect(notes()).toContain('هر خرید تا ٪۱۰ از صندوقچه برمی‌دارد.');
   });
 
-  // The split itself. Without this, moving the strip back under «افتخارات»
-  // would go unnoticed until somebody looked at the profile again.
-  it('is no longer part of the «افتخارات» body', () => {
+  it('shows no parts row when the next purchase is made of one thing only', () => {
+    mount(box({ pillar_percent: 20, next_purchase_percent: 20 }));
+    expect(document.querySelector('.dcp-disc-parts')).toBeNull();
+    expect(notes()).toEqual(['تخفیف ٪۲۰ ستون همیشگی است و جدا از صندوقچه روی هر خرید کم می‌شود.']);
+  });
+
+  it('still renders a spent-out account, and says the box is empty', () => {
+    const body = mount(box({
+      spent_percent: 15,
+      items: [item('خواننده', 'badge', 10, 0, 10), item('قلم', 'badge', 5, 0, 5)],
+    }));
+    expect(body).not.toBeNull();
+    expect(ledger()).toEqual(['٪۰', '٪۰', '٪۱۵']);
+    expect(document.querySelector('.dcp-disc-t h3')!.textContent).toBe('الان تخفیف آماده‌ای نداری');
+    expect(pills()).toEqual([['خواننده', '٪۱۰ · مصرف شد'], ['قلم', '٪۵ · مصرف شد']]);
+    expect(document.querySelectorAll('.dcp-disc-item .is-spent')).toHaveLength(2);
+  });
+
+  it('renders nothing at all for an account with no position either way', () => {
+    expect(discountBody(payload(box()))).toBeNull();
+    expect(discountBody(payload())).toBeNull(); // no `discount` block at all
+    expect(discountBody(null)).toBeNull();
+  });
+
+  it('reads an API older than the box from the old fields, and never prints undefined or NaN', () => {
+    mount({ discount: {
+      ready_percent: 26, spent_percent: 4, cap_percent: 10, pillar_percent: 20,
+      first_purchase_percent: 20, next_purchase_percent: 46,
+      items: [
+        { label_fa: 'گواهی «ارزیابی شواهد»', percent: 20, kind: 'grant', state: 'ready' },
+        { label_fa: 'قلم', percent: 6, kind: 'badge', state: 'ready' },
+        { label_fa: 'همراه', percent: 4, kind: 'grant', state: 'spent' },
+      ],
+    } });
+    // box = ready − the whole credit; next purchase takes next − pillar − whole of it.
+    expect(ledger()).toEqual(['٪۶', '٪۴۶', '٪۴']);
+    expect(notes()).toContain('همهٔ ٪۶ موجودی صندوقچه روی خرید بعدی کم می‌شود.');
+    expect(notes()).toContain('تخفیف ٪۲۰ جدا از سقف صندوقچه، یک‌جا روی خرید بعدی کم می‌شود.');
+    expect(pills()).toEqual([['گواهی «ارزیابی شواهد»', '٪۲۰'], ['قلم', '٪۶'], ['همراه', '٪۴ · مصرف شد']]);
+    expect(all()).not.toMatch(/undefined|NaN|null/);
+
+    // ...and with even less: a block of nothing but a ready total.
+    mount({ discount: { ready_percent: 3 } });
+    expect(all()).not.toMatch(/undefined|NaN|null/);
+    expect(ledger()).toEqual(['٪۳', '٪۳', '٪۰']);
+    expect(document.querySelectorAll('.dcp-disc-item')).toHaveLength(0);
+  });
+
+  // The split from the wall. Without this, moving the box back under
+  // «افتخارات» would go unnoticed until somebody looked at the profile again.
+  it('is not part of the «افتخارات» body', () => {
     document.body.replaceChildren();
-    const body = achievementsBody(payload(discount()))!;
+    const body = achievementsBody(payload(box({ ready_percent: 5, next_purchase_percent: 5, box_percent: 5 })))!;
     document.body.appendChild(body);
     expect(document.querySelector('.dcp-disc')).toBeNull();
-    // ...while the wall itself is untouched.
     expect(document.querySelector('.dcp-bg-wall')).not.toBeNull();
-    expect(document.querySelector('.dcp-md-row')).not.toBeNull();
+  });
+});
+
+// The wall's own money: a level the box has taken part of must not advertise
+// its full value on the disc or in the sheet (discount_remaining_percent).
+describe('a partly spent level on the wall', () => {
+  const lv = (over: Record<string, unknown>) => ({
+    tier: 'silver', threshold: 10, unlock_fa: 'ده بار.', done: true,
+    discount_percent: 5, discount_state: 'ready', ...over,
+  });
+  const wall = (levels: unknown[]) => payload({
+    badges: [{
+      key: 'reader', title_fa: 'خواننده', icon: 'book', group_fa: 'مطالعه', premium: false, leveled: true,
+      hidden: false, earned: true, level: levels.length - 1, metal: 'silver', value: 12, target: 50, ratio: .1,
+      unit_fa: 'مطلب', lead_fa: 'ده مطلب.', detail_fa: 'خواندن.', levels: [
+        { tier: 'bronze', threshold: 1, unlock_fa: 'یکی.', done: true, discount_percent: null, discount_state: null },
+        ...levels,
+      ],
+    }],
   });
 
-  // -------------------------------------------------------- the itemized position ---
-  //
-  // Founder report, 2026-08-14: the strip only ever spoke in totals («٪۳
-  // نشان‌ها یک‌بارمصرف») — a founder-granted badge like «همراه» mints a real
-  // discount_grants row with its own label_fa ('همراه'), but that name never
-  // left the API, so a reader could never tell which of their credits it was.
-  describe('names every credit it counts', () => {
-    it('lists ready and spent credits by their own label, ready first', () => {
-      mount(payload(discount({
-        ready_percent: 5, spent_percent: 10, next_purchase_percent: 5,
-        items: [
-          { label_fa: 'همراه', percent: 5, kind: 'grant', state: 'ready' },
-          { label_fa: 'پاداش معرفی', percent: 10, kind: 'referral', state: 'spent' },
-        ],
-      })));
-      const rows = [...document.querySelectorAll('.dcp-disc-item')];
-      expect(rows).toHaveLength(2);
-      expect(rows[0].querySelector('.dcp-disc-item-label')!.textContent).toBe('همراه');
-      expect(rows[0].querySelector('.dcp-ach-lv-val')!.classList.contains('is-spent')).toBe(false);
-      expect(rows[1].querySelector('.dcp-disc-item-label')!.textContent).toBe('پاداش معرفی');
-      expect(rows[1].querySelector('.dcp-ach-lv-val')!.classList.contains('is-spent')).toBe(true);
-    });
+  it('tags the disc and the level chip with what is left', () => {
+    document.body.replaceChildren();
+    document.body.appendChild(achievementsBody(wall([lv({
+      discount_remaining_percent: 2, discount_spent_percent: 3, discount_partly_spent: true,
+    })]))!);
+    expect(document.querySelector('.dcp-bg-val')!.textContent).toBe('٪۲');
+    (document.querySelector('.dcp-bg-tile') as HTMLElement).click();
+    const chips = [...document.querySelectorAll('.dcp-ach-lv-val')].map((c) => c.textContent);
+    expect(chips).toContain('٪۲ از ٪۵ مانده');
+  });
 
-    it('renders no itemized list when the route sends none, without breaking the rest', () => {
-      const body = mount(payload(discount()));
-      expect(body).not.toBeNull();
-      expect(document.querySelectorAll('.dcp-disc-item')).toHaveLength(0);
-    });
+  it('falls back to the full value when the API sends no remainder', () => {
+    document.body.replaceChildren();
+    document.body.appendChild(achievementsBody(wall([lv({})]))!);
+    expect(document.querySelector('.dcp-bg-val')!.textContent).toBe('٪۵');
+    (document.querySelector('.dcp-bg-tile') as HTMLElement).click();
+    expect([...document.querySelectorAll('.dcp-ach-lv-val')].map((c) => c.textContent)).toContain('٪۵ · آمادهٔ استفاده');
   });
 });

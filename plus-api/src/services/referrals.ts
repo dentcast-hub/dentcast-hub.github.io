@@ -1,7 +1,7 @@
 import { one, query, type Queryable, pool } from '../db.js';
 import { toLatinDigits } from './phone.js';
 import {
-  spentSources, pickCredits, creditPercent, CREDIT_CAP_PERCENT,
+  redeemedPercents, pickCredits, creditPercent,
   REFERRAL_QUALIFIED_SQL, type DiscountCredit,
 } from './discount-credits.js';
 
@@ -9,12 +9,14 @@ import {
  * کد معرف — referral codes. Design ledger: .dentcast/referral-handoff.md.
  *
  * WHAT IS WRITTEN is a `referrals` row — the fact that X referred Y — and
- * BOTH discounts (the referred's ٪۱۰, the referrer's ٪۵) are DERIVED from it
- * in services/discount-credits.ts (referralCredits()), never minted here.
- * Same doctrine as pillar.ts / badge_grants / achievements.ts: this module
- * only ever writes the decision.
+ * BOTH discounts are DERIVED from it in services/discount-credits.ts
+ * (referralCredits()), never minted here: the referred account's (a WHOLE
+ * credit on its first purchase, outside the per-purchase cap; into the box
+ * if another whole credit takes that purchase's one slot) and the
+ * referrer's (an ordinary box credit). Same doctrine as pillar.ts /
+ * badge_grants / achievements.ts: this module only ever writes the decision.
  *
- * The referrer's ٪۵ exists only once the referred account has a REAL paid
+ * The referrer's credit exists only once the referred account has a REAL paid
  * row (decision 2.4 — the only anti-farming rule this needs: a code alone
  * mints nothing, an account has to actually buy). The referred account may
  * claim a code only on its FIRST purchase (decision 2.5): once any payment
@@ -26,8 +28,14 @@ import {
  * lets someone steal a freshly-shared code's referrals by renaming into it.
  */
 
-export const REFERRED_DISCOUNT_PERCENT = 10;
-export const REFERRER_DISCOUNT_PERCENT = 5;
+/**
+ * Stamped onto each new `referrals` row (decision 2.3), so changing them never
+ * moves a referral already made. 10/5 until 2026-12-04, when the founder
+ * raised them to 20/10 and made the referred side a whole credit
+ * (.dentcast/referral-handoff.md, «تصمیم ۱۴۰۵/۰۹/۱۳»).
+ */
+export const REFERRED_DISCOUNT_PERCENT = 20;
+export const REFERRER_DISCOUNT_PERCENT = 10;
 
 /** Lowercase ASCII only — no digits, no Persian. A digit in the alias would
  * make `dens6`+`1` and `dens`+`61` collide on the same final code `dens61`. */
@@ -165,8 +173,8 @@ export async function checkClaim(userId: string, code: string): Promise<CheckRes
   // The first cut asked `payments` alone, which is the one table a manual sale
   // never writes: somebody who had already bought six months by واریز به شبا or
   // by gift card looked like a brand-new account, so their SECOND subscription
-  // took the newcomer's ٪۱۰ and minted their referrer a ٪۵ (founder review,
-  // 2026-08-13). gift_redemptions is where both of those rails settle.
+  // took the newcomer's discount and minted their referrer a credit (founder
+  // review, 2026-08-13). gift_redemptions is where both of those rails settle.
   //
   // Free premium is deliberately NOT counted — a league prize or an admin gift
   // writes a `subscriptions` row and nothing else, and testing that table
@@ -236,7 +244,7 @@ export interface ReferralStats {
   spent_percent: number;
   /** The part still to spend. Always `earned_percent - spent_percent`. */
   available_percent: number;
-  /** What a purchase started right now would apply from this source alone — availableCredits()/pickCredits() decide the real, cap-combined figure at purchase time; this is this source's own contribution. */
+  /** What a purchase started right now would take from this source alone — min(available, cap), since the box spends a credit in part; availableCredits()/pickCredits() decide the real, box-combined figure at purchase time. */
   next_purchase_percent: number;
 }
 
@@ -247,21 +255,19 @@ export interface ReferralStats {
  * SPENT-NESS COMES FROM discount-credits.ts, NOT FROM A SECOND QUERY HERE.
  * The first cut summed every qualified `referrer_percent` and reported
  * `min(that, cap)` as the next purchase's discount — which is the total ever
- * EARNED, not what is left. A referrer who had already spent their ٪۱۰ was
- * still promised ٪۱۰ on the profile while /pay/plans, reading through
- * availableCredits()' `spentSources` filter, quoted the true figure. Two
- * screens, two numbers, for the same account — exactly what pay.ts:52-54
- * swears must never happen. So the one definition of "spent" is imported and
- * the arithmetic is closed here: earned = spent + available, always.
+ * EARNED, not what is left. A referrer who had already spent their credit was
+ * still promised it on the profile while /pay/plans quoted the true figure.
+ * Two screens, two numbers, for the same account. So the one definition of
+ * "taken" (redeemedPercents) is imported and the arithmetic is closed here:
+ * earned = spent + available, always — partial redemption included, since a
+ * referrer_percent is stamped on its row and never moves under a spend.
  *
- * `next_purchase_percent` runs the REAL pick rather than `min(available, cap)`
- * because a credit is atomic: three ٪۷ credits are ٪۲۱ available but only ٪۷
- * spendable, and min() would say ٪۱۰. Today every referral credit is ٪۵ and
- * the two agree; they stop agreeing the day REFERRER_DISCOUNT_PERCENT is
- * re-tuned, which is precisely when nobody will remember to look.
+ * `next_purchase_percent` runs the REAL pick (pickCredits), which today is
+ * min(available, cap) for box credits; reading it from the engine keeps this
+ * figure honest if the box rules change again.
  */
 export async function referralStats(userId: string): Promise<ReferralStats> {
-  const [codeRow, rows, spent] = await Promise.all([
+  const [codeRow, rows, redeemed] = await Promise.all([
     myCode(userId),
     query<{ id: string; percent: number; qualified: boolean }>(
       // Same definition of "has actually paid" the credit engine uses, imported
@@ -273,7 +279,7 @@ export async function referralStats(userId: string): Promise<ReferralStats> {
         where r.referrer_user_id = $1`,
       [userId],
     ),
-    spentSources(userId),
+    redeemedPercents(userId),
   ]);
 
   // Only a settled referral has earned anything (decision 2.4).
@@ -281,14 +287,15 @@ export async function referralStats(userId: string): Promise<ReferralStats> {
   const earned = qualified.reduce((sum, r) => sum + r.percent, 0);
 
   const available: DiscountCredit[] = qualified
-    .filter((r) => !spent.has(`referral_bonus:${r.id}`))
-    .map((r) => ({
-      source: `referral_bonus:${r.id}`, percent: r.percent,
-      label_fa: 'پاداش معرفی', kind: 'referral' as const,
-    }))
-    // pickCredits() does not sort — availableCredits() is what normally hands
-    // it an ordered list, so the order has to be reproduced here.
-    .sort((a, b) => b.percent - a.percent || (a.source < b.source ? -1 : 1));
+    .map((r) => {
+      const source = `referral_bonus:${r.id}`;
+      return {
+        source,
+        percent: Math.max(0, r.percent - (redeemed.get(source) ?? 0)),
+        label_fa: 'پاداش معرفی', kind: 'referral' as const,
+      };
+    })
+    .filter((c) => c.percent > 0);
   const availablePercent = creditPercent(available);
 
   return {

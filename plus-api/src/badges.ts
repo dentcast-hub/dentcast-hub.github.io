@@ -22,7 +22,7 @@ import { config } from './config.js';
  * was derived from.
  */
 
-export type MetalTier = 'bronze' | 'silver' | 'gold';
+export type MetalTier = 'bronze' | 'silver' | 'gold' | 'platinum';
 export type Visibility = 'always' | 'mystery' | 'earned_only';
 
 export interface BadgeLevel {
@@ -33,11 +33,18 @@ export interface BadgeLevel {
   /** Rare: a level that measures something different from its badge (treasury's bronze). */
   metric?: string;
   /**
-   * Reaching this level mints a one-time subscription discount of this many
-   * percent (services/discount-credits.ts). Silver and gold levels carry it;
+   * Reaching this level mints a subscription discount credit of this many
+   * percent (services/discount-credits.ts). Silver, gold and platinum levels carry it;
    * bronzes and one-shot badges deliberately never do.
    */
   discount_percent?: number;
+  /**
+   * 'whole' = this level's discount is spent in ONE purchase, outside the
+   * per-purchase cap, at most one such credit per purchase (platinum levels).
+   * Absent = an ordinary credit that goes into the discount box and is spent
+   * through the cap.
+   */
+  discount_mode?: 'whole';
 }
 
 export interface Badge {
@@ -162,7 +169,34 @@ export function resolveThreshold(
   return totals[metric] ?? Number.MAX_SAFE_INTEGER;
 }
 
-export const METALS: MetalTier[] = ['bronze', 'silver', 'gold'];
+/**
+ * The metal ladder, in order. Platinum is the fourth and LAST rung and only a
+ * few badges carry it; every other leveled badge stops at gold. Used only as a
+ * fallback; a level's own `tier` is what names its metal (see evaluateBadge),
+ * so a badge's ladder is whatever the catalog writes, never an index into this.
+ */
+export const METALS: MetalTier[] = ['bronze', 'silver', 'gold', 'platinum'];
+
+/**
+ * How many of a badge's levels a reader at `level` may be told about.
+ *
+ * Platinum stays hidden until the level before it is held: until then the
+ * response carries no platinum threshold, no copy, no discount chip and no
+ * fourth pip. It is the same no-leak discipline a `mystery` tile keeps, applied to
+ * one rung. A rung nobody has been told exists cannot read as a wall that just
+ * grew taller, and gold keeps meaning "the top" to everyone still climbing to
+ * it. The moment gold is held, platinum is simply the next goal.
+ *
+ * Evaluation is untouched by this: `evaluateBadge` always sees every level, so
+ * `target` at gold is the platinum threshold and nothing downstream (sync,
+ * credits) has to know what is hidden. Hiding is a property of what is SAID.
+ */
+export function revealedLevelCount(badge: Badge, level: number): number {
+  const levels = badge.levels ?? [];
+  const p = levels.findIndex((l) => l.tier === 'platinum');
+  if (p < 0) return levels.length;
+  return level >= p - 1 ? levels.length : p;
+}
 
 /**
  * The GRANTED class — badges the founder gives by hand («همراه» is the first).
@@ -184,7 +218,7 @@ export function grantableBadges(): Badge[] {
 
 export interface EvaluatedBadge {
   earned: boolean;
-  /** -1 = not earned. 0..2 = bronze..gold. 0 for an earned one-shot badge. */
+  /** -1 = not earned. 0..2 = bronze..gold, 3 = platinum where the badge has it. 0 for an earned one-shot badge. */
   level: number;
   metal: MetalTier | 'plain' | null;
   value: number;
@@ -240,7 +274,9 @@ export function evaluateBadge(
   return {
     earned,
     level,
-    metal: earned ? METALS[level] : null,
+    // The level's own tier names the metal, not its position: the ladder is the
+    // catalog's, and a fourth rung must never be read off a three-entry list.
+    metal: earned ? badge.levels[level].tier ?? METALS[level] ?? null : null,
     value,
     target,
     ratio: target === null ? 1 : Math.max(0, Math.min(1, span > 0 ? (value - floor) / span : 1)),
