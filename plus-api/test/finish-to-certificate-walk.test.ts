@@ -26,6 +26,9 @@ import { resetRateLimits } from '../src/services/rate-limit.js';
 const PATHWAY = 'digital';
 const OPEN_PATHWAY = 'evidence-literacy';
 const STEPS = getPathwayById(PATHWAY)!.steps.map((s) => s.content_id);
+// Each pathway mints its own percent (2026-12-04): ٪۱۵ here, ٪۳۰ for the open one.
+const PCT = getPathwayById(PATHWAY)!.certificate_discount_percent!;
+const OPEN_PCT = getPathwayById(OPEN_PATHWAY)!.certificate_discount_percent!;
 const basic = 'Basic ' + Buffer.from(`${config.admin.user}:${config.admin.password}`).toString('base64');
 
 let app: FastifyInstance;
@@ -136,17 +139,23 @@ describe('a reader with no subscription', () => {
     //    them into the pathway page they cannot open.
     expect((await wall()).exam.state).toBe('ready');
     const s = (await me.get(`/exams/${PATHWAY}`)).json();
-    expect(s).toMatchObject({ state: 'ready', pathway_open: false, discount: { percent: 10, first_purchase: false } });
+    // Above the cap, so a first-purchase credit: whole on their first purchase.
+    expect(PCT).toBe(15);
+    expect(s).toMatchObject({ state: 'ready', pathway_open: false, discount: { percent: PCT, first_purchase: true } });
 
-    // ── They sit it and pass: a certificate, and ٪۱۰ off their first purchase.
+    // ── They sit it and pass: a certificate, and ٪۱۵ off their first purchase, whole.
     const passed = await sitAndPass(me);
     expect(passed.certificate.verify_code).toMatch(/^DC-/);
     box = await inbox(phone);
-    expect(box[box.length - 1].body).toContain('۱۰٪ تخفیف');
+    expect(box[box.length - 1].body).toContain('۱۵٪');
     const verify = await app.inject({ method: 'GET', url: `/certificates/verify/${passed.certificate.verify_code}` });
     expect(verify.statusCode).toBe(200);
     const plans = (await me.get('/pay/plans')).json();
-    expect(plans.onetime_discount).toMatchObject({ percent: 10, first_purchase_percent: 0 });
+    // The certificate is the purchase's whole credit; the ٪۵ beside it is the
+    // badge credit this walk's reading also earned (storm, silver), taken from the box.
+    expect(plans.onetime_discount).toMatchObject({
+      percent: PCT + 5, first_purchase_percent: PCT, box_next_percent: 5, whole_next: { percent: PCT, kind: 'grant' },
+    });
 
     // ── And the pathway page is still the subscription's.
     expect((await me.get(`/pathways/${PATHWAY}`)).statusCode).toBe(402);
@@ -212,7 +221,7 @@ describe('the pathway open to everybody is untouched', () => {
     expect(await inbox(phone)).toHaveLength(0);
   });
 
-  it('once released: sat without finishing-as-a-door, ٪۲۰ whole on a first purchase, and still no progress notice', async () => {
+  it('once released: sat without finishing-as-a-door, ٪۳۰ whole on a first purchase, and still no progress notice', async () => {
     const raw = JSON.parse(JSON.stringify(getPathways())) as Array<{ id: string; certificate?: string; steps: { content_id: string; milestone?: boolean }[] }>;
     const p = raw.find((x) => x.id === OPEN_PATHWAY)!;
     delete p.certificate;
@@ -229,10 +238,11 @@ describe('the pathway open to everybody is untouched', () => {
     expect((await inbox(phone)).filter((n) => n.kind === 'pathway_progress')).toHaveLength(0);
     // The page is theirs, so the exam's own rule applies: enrol, finish, sit.
     const s0 = (await me.get(`/exams/${OPEN_PATHWAY}`)).json();
-    expect(s0).toMatchObject({ state: 'locked', pathway_open: true, discount: { percent: 20, first_purchase: true } });
+    expect(OPEN_PCT).toBe(30);
+    expect(s0).toMatchObject({ state: 'locked', pathway_open: true, discount: { percent: OPEN_PCT, first_purchase: true } });
     await read(phone, ids.slice(-1));
     expect((await me.get(`/exams/${OPEN_PATHWAY}`)).json().state).toBe('ready');
     await sitAndPass(me, OPEN_PATHWAY);
-    expect((await me.get('/pay/plans')).json().onetime_discount).toMatchObject({ percent: 20, first_purchase_percent: 20 });
+    expect((await me.get('/pay/plans')).json().onetime_discount).toMatchObject({ percent: OPEN_PCT, first_purchase_percent: OPEN_PCT });
   });
 });

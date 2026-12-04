@@ -41,6 +41,8 @@ const basic = 'Basic ' + Buffer.from(`${config.admin.user}:${config.admin.passwo
 
 const PATHWAY = 'digital';
 const STEPS = getPathwayById(PATHWAY)!.steps.map((s) => s.content_id);
+// What this pathway's certificate mints (its own percent, ٪۱۵ since 2026-12-04).
+const CERT_PERCENT = getPathwayById(PATHWAY)!.certificate_discount_percent!;
 const BUNDLE_ID = 'bundle-digital-core';
 
 const MCQ = (n: number, correct = 1): ExamQuestion => ({
@@ -728,7 +730,7 @@ describe('a reader without a subscription', () => {
     expect((await pool.query('select 1 from user_pathways where user_id = $1', [uid])).rowCount).toBe(0);
   });
 
-  it('has finished: enrolled by finishing, sits, passes, holds a certificate and ٪۱۰ — the pathway page stays locked', async () => {
+  it('has finished: enrolled by finishing, sits, passes, holds a certificate and its credit — the pathway page stays locked', async () => {
     await free();
     await openForm(PATHWAY, { questions: [MCQ(1), MCQ(2)] });
     const uid = await userId();
@@ -744,7 +746,9 @@ describe('a reader without a subscription', () => {
     expect(done.json()).toMatchObject({ state: 'passed' });
     expect(done.json().certificate.verify_code).toMatch(/^DC-/);
     const credits = await availableCredits(uid);
-    expect(credits.find((c) => c.kind === 'grant')?.percent).toBe(10);
+    expect(CERT_PERCENT).toBe(15);
+    // Above the cap and never paid: whole on the first purchase.
+    expect(credits.find((c) => c.kind === 'grant')).toMatchObject({ percent: CERT_PERCENT, outside_cap: true });
     expect((await get(`/pathways/${PATHWAY}`)).statusCode).toBe(402);
   });
 
@@ -1005,7 +1009,7 @@ describe('submitting', () => {
     expect(certs).toHaveLength(1);
     expect(certs[0].holder_name).toBe('دکتر نگار حسینی');
     expect(certs[0].attempt_id).toBe(s.history[0].id);
-    expect((await availableCredits(uid)).find((c) => c.kind === 'grant')?.percent).toBe(10);
+    expect((await availableCredits(uid)).find((c) => c.kind === 'grant')?.percent).toBe(CERT_PERCENT);
 
     const n = await notices(uid);
     expect(n.map((x) => x.kind)).toEqual(['exam_result']); // one message, not the certificate's too
