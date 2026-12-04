@@ -34,8 +34,11 @@ function person(id, o) {
   let s = `<g id="${id}">` + (o.cape || '');   // cape: drawn behind the legs
   if (o.legs !== false) {
     s += stk(id + '_lgL', [[-24, -4], [-28, 170]], o.pants, 24) + stk(id + '_lgR', [[24, -4], [28, 170]], o.pants, 24);
+    if (o.foot) s += `<g id="${id}_shL">${o.foot}</g><g id="${id}_shR"><g transform="scale(-1 1)">${o.foot}</g></g>`;   // custom footwear (left foot, mirrored)
+    else {
     s += `<path id="${id}_shL" d="M-62 172 Q-62 152 -36 154 L-14 156 Q-8 186 -20 188 L-58 188 Q-66 186 -62 172Z" fill="${o.shoe || '#f4f4f2'}" stroke="${OL}" stroke-width="7"/>`;
     s += `<path id="${id}_shR" d="M62 172 Q62 152 36 154 L14 156 Q8 186 20 188 L58 188 Q66 186 62 172Z" fill="${o.shoe || '#f4f4f2'}" stroke="${OL}" stroke-width="7"/>`;
+    }
   }
   s += o.behind || '';
   s += `<path d="${o.body || 'M-48 -168 Q0 -178 48 -168 Q70 -160 76 -126 L58 -116 L62 0 L-62 0 L-58 -116 L-76 -126 Q-70 -160 -48 -168Z'}" fill="${o.shirt}" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/>`;
@@ -138,7 +141,13 @@ const ABBAS = {
 // سلطان: a fake dentist with no licence ("نادندانپزشک"), more confident than anyone; dirty white coat buttoned
 // every other button, messy hair, stubble, pencil behind the ear. Works in SET.basement.
 const SOLTAN = {
-  shirt: '#d8d2c0', pants: '#5a5048', shoe: '#3a2e26',
+  shirt: '#d8d2c0', pants: '#5a5048',
+  // dirty blue slippers over white socks
+  foot: `<path d="M-40 138 L-16 138 L-14 166 L-42 166Z" fill="#f2f2ee" stroke="${OL}" stroke-width="6"/>
+ <path d="M-62 172 Q-62 156 -38 158 L-14 160 Q-10 172 -16 178 L-58 178Z" fill="#f2f2ee" stroke="${OL}" stroke-width="6"/>
+ <path d="M-70 180 Q-70 172 -56 172 L-10 172 Q-2 180 -10 190 L-62 190 Q-72 188 -70 180Z" fill="#4f78a0" stroke="${OL}" stroke-width="6"/>
+ <path d="M-60 174 Q-46 150 -26 170" fill="none" stroke="${OL}" stroke-width="16" stroke-linecap="round"/><path d="M-60 174 Q-46 150 -26 170" fill="none" stroke="#4f78a0" stroke-width="8" stroke-linecap="round"/>
+ <circle cx="-48" cy="184" r="4" fill="#5e5540"/><circle cx="-26" cy="182" r="3" fill="#5e5540"/><path d="M-66 186 L-54 186" stroke="#5e5540" stroke-width="4"/>`,
   headX: `<path d="M-94 ${HY - 20} Q-110 ${HY - 70} -80 ${HY - 92} L-70 ${HY - 120} L-44 ${HY - 98} L-30 ${HY - 128} L-6 ${HY - 102} L14 ${HY - 130} L30 ${HY - 100} L58 ${HY - 122} L64 ${HY - 92} Q104 ${HY - 80} 96 ${HY - 22} Q80 ${HY - 66} 0 ${HY - 70} Q-76 ${HY - 66} -94 ${HY - 20}Z" fill="#2b2b33" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/>
  ${[[-60, 58], [-48, 70], [-34, 78], [-18, 84], [0, 86], [18, 84], [34, 78], [48, 70], [60, 58], [-40, 60], [40, 60], [-24, 72], [24, 72], [-70, 40], [70, 40]].map(([x, y]) => `<circle cx="${x}" cy="${HY + y}" r="3" fill="#6b6b70"/>`).join('')}
  <g transform="rotate(-62 96 ${HY - 40})"><rect x="60" y="${HY - 48}" width="80" height="14" rx="3" fill="#e0b43a" stroke="${OL}" stroke-width="5"/><path d="M140 ${HY - 48} L156 ${HY - 41} L140 ${HY - 34}Z" fill="#f0c9b8" stroke="${OL}" stroke-width="4"/></g>`,
