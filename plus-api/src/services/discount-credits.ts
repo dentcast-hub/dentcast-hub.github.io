@@ -87,8 +87,9 @@ export const CREDIT_CAP_PERCENT = 10;
 
 /**
  * discount_grants.kind of a certificate discount larger than the cap (a
- * pathway's `certificate_discount_percent`, founder 1405/07/03 —
- * «ارزیابی شواهد و استدلال بالینی» mints ٪۲۰). Everybody who earns it gets the
+ * pathway's `certificate_discount_percent`, founder 1405/07/03; since
+ * 2026-12-04 every certifiable pathway is above it: ٪۱۵ or ٪۲۰, and
+ * «ارزیابی شواهد و استدلال بالینی» ٪۳۰). Everybody who earns it gets the
  * WHOLE percent; what differs is only WHEN, decided at read time:
  *
  *   · no paid purchase yet and untouched → a WHOLE credit (one purchase,

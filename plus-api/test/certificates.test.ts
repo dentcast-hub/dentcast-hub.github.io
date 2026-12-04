@@ -3,12 +3,14 @@ import type { FastifyInstance } from 'fastify';
 import { makeApp, resetDb, loginAs } from './helpers.js';
 import { pool } from '../src/db.js';
 import { config } from '../src/config.js';
-import { getPathways, applyRemotePathways, resetRemotePathways, isCertifiable } from '../src/pathways.js';
+import {
+  getPathways, getPathwayById, applyRemotePathways, resetRemotePathways, isCertifiable,
+} from '../src/pathways.js';
 import {
   issueCertificate, revokeCertificate, verifyCertificate, listCertificates,
 } from '../src/services/certificates.js';
 import { assignExam, listAssignments, deleteAssignment } from '../src/services/pathway-exams.js';
-import { availableCredits, CREDIT_CAP_PERCENT } from '../src/services/discount-credits.js';
+import { availableCredits, CREDIT_CAP_PERCENT, FIRST_PURCHASE_KIND } from '../src/services/discount-credits.js';
 
 let app: FastifyInstance;
 let cookie: string;
@@ -19,6 +21,8 @@ const basic = 'Basic ' + Buffer.from(
 
 const PATHWAY_ID = 'digital';
 const PATHWAY_TITLE = getPathways().find((p) => p.id === PATHWAY_ID)!.title_fa;
+// The pathway's own percent (٪۱۵ for «دیجیتال» since the raise of 2026-12-04).
+const PATHWAY_PERCENT = getPathwayById(PATHWAY_ID)!.certificate_discount_percent!;
 const BUNDLE_ID = getPathways().find((p) => p.kind === 'bundle')!.id;
 
 beforeEach(async () => {
@@ -43,20 +47,25 @@ const adminPost = (url: string, body: unknown) => app.inject({
 const adminGet = (url: string) => app.inject({ method: 'GET', url, headers: { authorization: basic } });
 
 describe('issuing a certificate', () => {
-  it('writes the row, mints a DC- code, and writes the ٪۱۰ credit in the same act', async () => {
+  it('writes the row, mints a DC- code, and writes the pathway\'s own credit in the same act', async () => {
     const uid = await userId();
     const r = await issueCertificate(uid, PATHWAY_ID, { holderName: 'دکتر مهسا رضایی', notify: false });
     expect(r.created).toBe(true);
     expect(r.certificate.verify_code).toMatch(/^DC-[ACDEFGHJKMNPQRTUVWXY2346789]{3}-[ACDEFGHJKMNPQRTUVWXY2346789]{3}$/);
     expect(r.certificate.holder_name).toBe('دکتر مهسا رضایی');
-    expect(r.discount_percent).toBe(config.certificate.discountPercent);
+    expect(PATHWAY_PERCENT).toBe(15);
+    expect(r.discount_percent).toBe(PATHWAY_PERCENT);
 
     const credits = await availableCredits(uid);
     const mine = credits.find((c) => c.source === `grant:${r.certificate.discount_grant_id}`);
-    expect(mine).toMatchObject({ percent: 10, kind: 'grant' });
+    expect(mine).toMatchObject({ percent: PATHWAY_PERCENT, kind: 'grant' });
     expect(mine!.label_fa).toContain(PATHWAY_TITLE);
-    // Ten is the whole cap: it is spent in ONE purchase, never sliced.
-    expect(mine!.percent).toBe(CREDIT_CAP_PERCENT);
+    // Above the cap: ONE first-purchase row, whole on this unpaid account's
+    // first purchase (outside the cap), never sliced into instalments.
+    expect(PATHWAY_PERCENT).toBeGreaterThan(CREDIT_CAP_PERCENT);
+    expect(mine!.outside_cap).toBe(true);
+    const rows = await pool.query('select percent, kind from discount_grants where user_id = $1', [uid]);
+    expect(rows.rows).toEqual([{ percent: PATHWAY_PERCENT, kind: FIRST_PURCHASE_KIND }]);
   });
 
   it('is idempotent while a live certificate exists — no second code, no second credit', async () => {
@@ -94,7 +103,7 @@ describe('issuing a certificate', () => {
   it('re-issuing after a revoke carries the first credit — it never mints a second', async () => {
     const uid = await userId();
     const first = await issueCertificate(uid, PATHWAY_ID, { holderName: 'نام غلط', notify: false });
-    expect(first.discount_percent).toBe(config.certificate.discountPercent);
+    expect(first.discount_percent).toBe(PATHWAY_PERCENT);
     await revokeCertificate(first.certificate.id);
 
     const second = await issueCertificate(uid, PATHWAY_ID, { holderName: 'نام درست', notify: false });
@@ -107,7 +116,7 @@ describe('issuing a certificate', () => {
     expect(grants.rows[0].n).toBe(1);
     const credits = await availableCredits(uid);
     expect(credits).toHaveLength(1);
-    expect(credits[0].percent).toBe(config.certificate.discountPercent);
+    expect(credits[0].percent).toBe(PATHWAY_PERCENT);
   });
 
   // A pathway's own `certificate_discount_percent` above the cap is a
@@ -144,7 +153,7 @@ describe('issuing a certificate', () => {
     );
     const firstNotice = n.rows.find((r) => r.body.includes(first.certificate.verify_code));
     const secondNotice = n.rows.find((r) => r.body.includes(second.certificate.verify_code));
-    expect(firstNotice!.body).toContain('تخفیف'); // the ٪۱۰ really was minted then
+    expect(firstNotice!.body).toContain('تخفیف'); // the credit really was minted then
     expect(secondNotice!.body).not.toContain('تخفیف'); // and not again now
   });
 
@@ -318,15 +327,19 @@ describe('the admin panel routes', () => {
   // empty, which overrode a pathway minting ٪۲۰. An empty box now sends
   // nothing, and a hand-issued certificate gets exactly what an earned one
   // would: the pathway's own percent, as the same kind of credit.
+  // Since 2026-12-04 every certifiable pathway carries a percent of its own, so
+  // the fallback case is stubbed: one pathway has its field removed.
   it('a hand issue with no percent mints the pathway\'s own, as the same kind of credit an earned one gets', async () => {
+    const FALLBACK_ID = 'occlusion';
     const raw = JSON.parse(JSON.stringify(getPathways())) as Array<{ id: string; certificate_discount_percent?: number }>;
     raw.find((p) => p.id === PATHWAY_ID)!.certificate_discount_percent = 20;
+    delete raw.find((p) => p.id === FALLBACK_ID)!.certificate_discount_percent;
     expect(applyRemotePathways(raw as never)).toBe(true);
     try {
       const cat = (await adminGet('/admin/pathways/catalog')).json().pathways as
         Array<{ id: string; certificate_discount_percent: number }>;
       expect(cat.find((p) => p.id === PATHWAY_ID)!.certificate_discount_percent).toBe(20);
-      const other = cat.find((p) => p.id !== PATHWAY_ID && (getPathways().find((x) => x.id === p.id)?.certificate_discount_percent ?? null) === null)!;
+      const other = cat.find((p) => p.id === FALLBACK_ID)!;
       expect(other.certificate_discount_percent).toBe(config.certificate.discountPercent);
 
       const issued = await adminPost('/admin/certificates/issue', {

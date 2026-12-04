@@ -19,16 +19,16 @@
 // the premium card; premium → recording starts. Founder decision 2026-09-13,
 // argued in routes/clips.ts: audio is the one place where the value of a single
 // mark is felt in full the moment it is made, so this is gated at creation.
-import { el, faNum } from './util.js?v=268';
-import { api, currentUser } from './api.js?v=268';
-import { openLoginModal } from './login-modal.js?v=268';
-import { openSheet, closeSheet, gateCard } from './sheet.js?v=268';
-import { premiumCta } from './premium-cta.js?v=268';
-import { LABELS, pageSearch } from './config.js?v=268';
-import { toast } from './hl-view.js?v=268';
+import { el, faNum } from './util.js?v=269';
+import { api, currentUser } from './api.js?v=269';
+import { openLoginModal } from './login-modal.js?v=269';
+import { openSheet, closeSheet, gateCard } from './sheet.js?v=269';
+import { premiumCta } from './premium-cta.js?v=269';
+import { LABELS, pageSearch } from './config.js?v=269';
+import { toast } from './hl-view.js?v=269';
 import {
   fmtClock, fmtLength, episodeNumber, episodeCatalog, playSegment, stopSegment, seekWhenReady,
-} from './clip-audio.js?v=268';
+} from './clip-audio.js?v=269';
 
 /** A clip shorter than this is a mis-tap; the end press waits for it. */
 export const MIN_CLIP_S = 1;
