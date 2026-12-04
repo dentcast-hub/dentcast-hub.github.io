@@ -26,7 +26,7 @@ S+=`<text x="540" y="1330" font-size="46" fill="#fff" text-anchor="middle">حا�
 EXPRESSIONS.forEach((e,i)=>{const c=i%7,r=Math.floor(i/7);const x=95+c*148,y=1600+r*260;
  S+=`<g transform="translate(${x} ${y}) scale(.55)"><circle cx="0" cy="${HY}" r="${HR}" fill="${SK}" stroke="${OL}" stroke-width="8"/><g id="ex${i}_f"></g></g><text x="${x}" y="${y-60}" font-size="26" fill="#cfe3e8" text-anchor="middle" direction="ltr">${e}</text>`;});
 $('v').innerHTML=S;
-function render(){CAST.forEach(([id])=>{face(id,'neutral');arm(id,'L',-70,-30,1);arm(id,'R',70,-30,-1);});face('DR','proud');face('SE','sus');face('CP','proud');face('AB','sus');face('SO','proud');face('AR','sus');face('SM','happy');arm('SM','R',95,-150,-1);arm('AR','L',-104,-30,1);arm('AR','R',104,-30,-1);arm('CP','R',95,-345,-1);arm('CP','L',-60,-30,1);
+function render(){CAST.forEach(([id])=>{face(id,'neutral');arm(id,'L',-70,-30,1);arm(id,'R',70,-30,-1);});face('DR','proud');face('SE','sus');face('CP','proud');face('AB','sus');face('SO','proud');face('AR','sus');face('SM','happy');arm('SM','R',95,-150,-1);bling('SM',.3);arm('AR','L',-104,-30,1);arm('AR','R',104,-30,-1);arm('CP','R',95,-345,-1);arm('CP','L',-60,-30,1);
  EXPRESSIONS.forEach((e,i)=>face('ex'+i,e));}
 window.render=render;window.END=1;
 document.fonts.ready.then(render);

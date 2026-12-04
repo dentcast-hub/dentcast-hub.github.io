@@ -26,7 +26,7 @@ function stk(id, pts, col, w) {
   return `<polyline id="${id}o" points="${s}" fill="none" stroke="${OL}" stroke-width="${w + 14}" stroke-linecap="round" stroke-linejoin="round"/>` +
     `<polyline id="${id}i" points="${s}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
 }
-function setStk(id, pts) { const s = pts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' '); at(id + 'o', 'points', s); at(id + 'i', 'points', s); }
+function setStk(id, pts) { const s = pts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' '); at(id + 'o', 'points', s); at(id + 'i', 'points', s); if ($(id + 'h')) at(id + 'h', 'points', s); }
 
 // ---------- body ----------
 const HY = -265, HR = 100, SHY = -150;
@@ -48,7 +48,10 @@ function person(id, o) {
   for (const sd of ['L', 'R']) {
     SHX[id] = o.shoulder || 56; const x = sd == 'L' ? -SHX[id] : SHX[id];   // o.shoulder: wider frame (default 56)
     s += `<g id="${id}_arm${sd}">` + stk(id + '_a' + sd, [[x, SHY], [x, -60], [x, -20]], o.arm || SK, 12) +
-      `<circle id="${id}_hd${sd}" cx="${x}" cy="-20" r="20" fill="${o.hand || SK}" stroke="${OL}" stroke-width="7"/></g>`;
+      (o.hairyArms ? `<defs><pattern id="hairTex" width="11" height="9" patternUnits="userSpaceOnUse"><path d="M2 7 Q4 3 3 1 M7 8 Q9 5 9 2" fill="none" stroke="#3a2a22" stroke-width="1.8" stroke-linecap="round"/></pattern></defs><polyline id="${id}_a${sd}h" points="${x},${SHY} ${x},-60 ${x},-20" fill="none" stroke="url(#hairTex)" stroke-width="12" stroke-linecap="round"/>` : '') +
+      `<circle id="${id}_hd${sd}" cx="${x}" cy="-20" r="20" fill="${o.hand || SK}" stroke="${OL}" stroke-width="7"/>` +
+      (o.rings ? `<g id="${id}_rg${sd}" transform="translate(${x} -20)"><ellipse cx="0" cy="11" rx="14" ry="6" fill="#e0b43a" stroke="${OL}" stroke-width="3"/><circle cx="0" cy="6" r="5" fill="#fff6c8" stroke="${OL}" stroke-width="2"/>
+ <path id="${id}_sp${sd}" d="M16 -26 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z" fill="#fff6c8" stroke="#e0b43a" stroke-width="2"/></g>` : '') + `</g>`;
   }
   s += `<g id="${id}_held"></g>`;
   return s + '</g>';
@@ -59,7 +62,7 @@ function arm(id, sd, hx, hy, bend = 1, L = 135) {
   let ex, ey;
   if (d >= L) { ex = sx + dx / 2; ey = sy + dy / 2; }
   else { const h = Math.sqrt((L / 2) ** 2 - (d / 2) ** 2); ex = sx + dx / 2 - dy / d * h * bend; ey = sy + dy / 2 + dx / d * h * bend; }
-  setStk(id + '_a' + sd, [[sx, sy], [ex, ey], [hx, hy]]); at(id + '_hd' + sd, 'cx', hx); at(id + '_hd' + sd, 'cy', hy);
+  setStk(id + '_a' + sd, [[sx, sy], [ex, ey], [hx, hy]]); at(id + '_hd' + sd, 'cx', hx); at(id + '_hd' + sd, 'cy', hy); if ($(id + '_rg' + sd)) tf(id + '_rg' + sd, `translate(${hx} ${hy})`);
 }
 // legs: len 170 standing, about 80 seated; swing/lift animate walking (swing=sin(t*12)*.35, lift=t*12)
 function legs(id, len = 170, swing = 0, lift = 0) {
@@ -172,16 +175,18 @@ const ARSHAM = {
  <path d="M-60 -60 Q-40 -50 -30 -70 M40 -40 Q56 -30 66 -50" fill="none" stroke="#2e3036" stroke-width="5"/>`
 };
 // سامی بلاگر (always called by this full name): a male blogger who takes money for fake ads; tall glossy quiff with a blond streak, sunglasses pushed up on the
-// hair, hot-pink shirt with an open collar, white sneakers. Usually holds selfieStick() in one hand.
+// hair, thin groomed chin-strap beard, hot-pink shirt unbuttoned low with chest hair showing, hairy arms, a shiny gold ring on each hand (twinkle with
+// bling(id, t)), white sneakers. Usually holds selfieStick() in one hand.
 const SAMI = {
-  shirt: '#e0679a', pants: '#2f3e5c', shoe: '#ffffff',
+  shirt: '#e0679a', pants: '#2f3e5c', shoe: '#ffffff', hairyArms: true, rings: true,
   headX: `<path d="M-92 ${HY - 22} Q-104 ${HY - 92} -40 ${HY - 112} Q10 ${HY - 170} 86 ${HY - 140} Q60 ${HY - 128} 70 ${HY - 110} Q100 ${HY - 80} 94 ${HY - 24} Q78 ${HY - 70} 0 ${HY - 74} Q-70 ${HY - 70} -92 ${HY - 22}Z" fill="#3a2a22" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M-90 ${HY + 8} Q-80 ${HY + 82} 0 ${HY + 88} Q80 ${HY + 82} 90 ${HY + 8}" fill="none" stroke="#3a2a22" stroke-width="10" stroke-linecap="round"/><path d="M-12 ${HY + 80} Q0 ${HY + 94} 12 ${HY + 80} Q0 ${HY + 86} -12 ${HY + 80}Z" fill="#3a2a22" stroke="#3a2a22" stroke-width="5" stroke-linejoin="round"/>
  <path d="M-30 ${HY - 116} Q20 ${HY - 160} 74 ${HY - 136}" fill="none" stroke="#e8c86a" stroke-width="12" stroke-linecap="round"/>
  <g><rect x="-74" y="${HY - 98}" width="62" height="30" rx="12" fill="${OL}"/><rect x="12" y="${HY - 98}" width="62" height="30" rx="12" fill="${OL}"/><line x1="-12" y1="${HY - 86}" x2="12" y2="${HY - 86}" stroke="${OL}" stroke-width="6"/><path d="M-62 ${HY - 90} L-40 ${HY - 90}" stroke="#6a7a8a" stroke-width="4"/></g>`,
-  torso: `<path d="M-30 -168 L0 -120 L30 -168" fill="${SK}" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/>
- <path d="M-30 -168 L-48 -140 L-14 -150Z M30 -168 L48 -140 L14 -150Z" fill="#f08cb4" stroke="${OL}" stroke-width="5" stroke-linejoin="round"/>
- <circle cx="0" cy="-96" r="5" fill="#fff" stroke="${OL}" stroke-width="3"/><circle cx="0" cy="-60" r="5" fill="#fff" stroke="${OL}" stroke-width="3"/><circle cx="0" cy="-24" r="5" fill="#fff" stroke="${OL}" stroke-width="3"/>`
-};
+  torso: `<path d="M-34 -170 L0 -88 L34 -170Z" fill="${SK}" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/>
+ <path d="M-14 -144 Q-13 -149 -12 -151 M0 -162 Q-5 -169 -4 -169 M11 -137 Q11 -137 8 -144 M-3 -127 Q2 -131 1 -133 M-18 -156 Q-22 -161 -21 -166 M-3 -123 Q-6 -129 -3 -130 M-2 -120 Q-3 -126 -4 -129 M3 -112 Q2 -113 1 -121 M-4 -116 Q-3 -117 0 -122 M-1 -156 Q-1 -159 -6 -164 M-2 -106 Q-1 -111 0 -115 M7 -109 Q3 -112 6 -119 M12 -122 Q13 -124 15 -129 M-2 -164 Q-7 -166 -5 -171 M-12 -157 Q-16 -163 -14 -168 M11 -129 Q11 -134 15 -138 M15 -142 Q14 -147 19 -148 M-1 -150 Q-4 -155 0 -158 M2 -141 Q5 -144 8 -149 M-10 -120 Q-4 -122 -5 -129 M-4 -139 Q-9 -147 -8 -148 M-15 -152 Q-20 -158 -17 -159 M-7 -159 Q-9 -166 -13 -168 M-7 -149 Q-4 -149 -8 -156 M-1 -134 Q-4 -139 -4 -141 M-5 -110 Q-8 -117 -11 -119" fill="none" stroke="#3a2a22" stroke-width="3" stroke-linecap="round"/>
+ <path d="M-34 -170 L-56 -132 L-16 -146Z M34 -170 L56 -132 L16 -146Z" fill="#f08cb4" stroke="${OL}" stroke-width="5" stroke-linejoin="round"/>
+ <circle cx="0" cy="-66" r="5" fill="#fff" stroke="${OL}" stroke-width="3"/><circle cx="0" cy="-30" r="5" fill="#fff" stroke="${OL}" stroke-width="3"/>`};
 // selfie stick with a phone recording (red dot); local coords, origin at the hand, pointing up. Put it in a group and
 // place it at the hand: place(gid, rootX + hx, rootY + hy, scale, rotation).
 const selfieStick = id => `<g id="${id}"><line x1="0" y1="0" x2="0" y2="-230" stroke="${OL}" stroke-width="14" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-230" stroke="#9aa3ab" stroke-width="6" stroke-linecap="round"/>
@@ -599,3 +604,6 @@ function fliesAt(p, t, n = 3, cx = 0, cy = HY, R = 150) {
     tf(p + i + 'w', `scale(1 ${Math.sin(t * 90 + i) > 0 ? 1 : .3})`);
   }
 }
+
+// twinkle of the gold rings (characters with rings: true, e.g. SAMI): call every frame.
+function bling(id, t) { ['L', 'R'].forEach((sd, i) => { const k = .55 + .45 * Math.abs(Math.sin(t * 5 + i * 1.7)); tf(id + '_sp' + sd, `translate(22 -17) scale(${k.toFixed(2)}) translate(-22 17)`); }); }
