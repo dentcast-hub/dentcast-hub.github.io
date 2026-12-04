@@ -345,6 +345,29 @@ const SET = {
  <rect x="530" y="960" width="220" height="150" rx="14" fill="#6b4a3a" stroke="${OL}" stroke-width="8"/><path d="M580 990 L620 1010 L600 1040" stroke="#d9c39a" stroke-width="6" fill="none"/>
  <rect x="530" y="1110" width="220" height="40" rx="10" fill="#6b4a3a" stroke="${OL}" stroke-width="8"/><line x1="550" y1="1150" x2="540" y2="1380" stroke="${OL}" stroke-width="14"/><line x1="730" y1="1150" x2="742" y2="1380" stroke="${OL}" stroke-width="14"/>`;
  return s;},
+  // outside سلطان's basement, x -300..1380: a cave-like rock face with a dark arched entrance (x 360..720) and
+  // stairs going down; big rusty sign «نادندانپزشکی سلطان» above it with a hanging board «ارزان‌تر از همه جا»;
+  // bare bulb at the entrance (id p+'bulb'), dirt ground with pebbles and a puddle. Stand: place(id,x,1190).
+  soltanOutside: (p = '') => {let s=`<rect x="-300" y="0" width="1680" height="${FLOOR_Y}" fill="#8fa0a8"/>
+ <path d="M-300 420 Q-200 300 -80 340 Q20 230 160 300 Q260 180 400 250 Q520 160 640 230 Q780 170 880 260 Q1000 200 1120 300 Q1260 260 1380 360 L1380 ${FLOOR_Y} L-300 ${FLOOR_Y}Z" fill="#6b625a" stroke="${OL}" stroke-width="9"/>`;
+ [[-180,700,90],[60,520,70],[880,560,80],[1120,760,100],[-60,1040,70],[1000,1060,80],[260,880,50],[820,900,55]].forEach(([x,y,r])=>s+=`<path d="M${x-r} ${y} Q${x-r} ${y-r*.8} ${x} ${y-r} Q${x+r*.9} ${y-r*.7} ${x+r} ${y} Q${x+r*.6} ${y+r*.6} ${x} ${y+r*.6} Q${x-r*.7} ${y+r*.5} ${x-r} ${y}Z" fill="#5c544d" stroke="#4a433d" stroke-width="5"/>`);
+ s+=`<path d="M330 ${FLOOR_Y} L330 820 Q330 640 540 630 Q750 640 750 820 L750 ${FLOOR_Y}Z" fill="#4a433d" stroke="${OL}" stroke-width="9"/>
+ <path d="M360 ${FLOOR_Y} L360 830 Q362 670 540 662 Q718 670 720 830 L720 ${FLOOR_Y}Z" fill="#141218"/>
+ ${[0,1,2,3,4].map(i=>`<rect x="${410+i*14}" y="${1120+i*52}" width="${260-i*28}" height="20" fill="#2a2724" stroke="#3a3632" stroke-width="3"/>`).join('')}
+ ${[400,450,520,600,660].map((x,i)=>`<path d="M${x-14} ${672+(i%2)*6} L${x} ${712+(i%3)*10} L${x+14} ${672+(i%2)*6}Z" fill="#4a433d" stroke="${OL}" stroke-width="4"/>`).join('')}
+ <line x1="300" y1="700" x2="300" y2="760" stroke="${OL}" stroke-width="5"/><g id="${p}bulb"><circle cx="300" cy="782" r="60" fill="#fff6c8" opacity=".2"/><rect x="290" y="752" width="20" height="14" fill="#55565e" stroke="${OL}" stroke-width="4"/><circle cx="300" cy="782" r="17" fill="#fff6c8" stroke="${OL}" stroke-width="5"/></g>
+ <line x1="210" y1="470" x2="210" y2="660" stroke="${OL}" stroke-width="26"/><line x1="210" y1="470" x2="210" y2="660" stroke="#7a5a3a" stroke-width="14"/>
+ <line x1="870" y1="470" x2="870" y2="660" stroke="${OL}" stroke-width="26"/><line x1="870" y1="470" x2="870" y2="660" stroke="#7a5a3a" stroke-width="14"/>
+ <g transform="rotate(-2 540 410)"><rect x="110" y="320" width="860" height="170" rx="14" fill="#e8d9a8" stroke="${OL}" stroke-width="10"/><rect x="126" y="336" width="828" height="138" rx="8" fill="none" stroke="#8a6a42" stroke-width="6"/>
+  <path d="M150 340 Q170 372 158 410 M930 350 Q912 392 938 440 M520 478 Q560 470 600 482" stroke="#9a5a3a" stroke-width="7" fill="none" opacity=".7"/>
+  <text x="540" y="440" font-size="86" fill="#b0302a" stroke="${OL}" stroke-width="3" paint-order="stroke" text-anchor="middle">نادندانپزشکی سلطان</text></g>
+ <line x1="380" y1="486" x2="390" y2="540" stroke="${OL}" stroke-width="5"/><line x1="700" y1="486" x2="690" y2="546" stroke="${OL}" stroke-width="5"/>
+ <g transform="rotate(4 540 575)"><rect x="330" y="534" width="420" height="84" rx="10" fill="#f2d27a" stroke="${OL}" stroke-width="8"/>
+  <text x="540" y="592" font-size="46" fill="${OL}" text-anchor="middle">ارزان‌تر از همه جا</text></g>
+ <rect x="-300" y="${FLOOR_Y}" width="1680" height="700" fill="#6a5a48"/><rect x="-300" y="${FLOOR_Y}" width="1680" height="14" fill="${OL}" opacity=".7"/>
+ <ellipse cx="860" cy="${FLOOR_Y+130}" rx="150" ry="24" fill="#4f5e66" opacity=".8"/>
+ ${[[90,60],[160,140],[300,90],[640,170],[990,70],[1180,150],[-120,110]].map(([x,y])=>`<ellipse cx="${x}" cy="${FLOOR_Y+y}" rx="16" ry="9" fill="#857258" stroke="${OL}" stroke-width="4"/>`).join('')}`;
+ return s;},
   // café, x 0..1080: wood wall, «کافه» sign, two pendant lamps, «دستشویی» door at x 900..1070, chair backs at x 330 and 750.
   // Sit: place(id+'root', 330|750, 1095) with legs(id,80), then draw SET.cafeTable() AFTER the sitters.
   cafe: () => {let s=`<rect x="0" y="0" width="1080" height="${FLOOR_Y}" fill="#7a5442"/>`;
