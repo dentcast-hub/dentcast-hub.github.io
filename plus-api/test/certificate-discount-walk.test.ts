@@ -1,16 +1,16 @@
 // THE CERTIFICATE DISCOUNT, WALKED AS FOUR PEOPLE (founder, 1405/07/03).
 //
 // «ارزیابی شواهد و استدلال بالینی» is the pathway open to free accounts, and its
-// certificate mints ٪۲۰ (`certificate_discount_percent`). Everybody who earns it
-// gets the whole ٪۲۰; what differs is WHEN:
+// certificate mints ٪۳۰ (`certificate_discount_percent`; ٪۲۰ until the raise of
+// 2026-12-04). Everybody who earns it gets the whole ٪۳۰; what differs is WHEN:
 //
 //   · a first purchase takes it whole, outside the ٪۱۰ box cap. With a referral
-//     code (also a whole ٪۲۰ since 2026-12-04) only one of the two can be the
-//     purchase's whole credit: the code takes it and the certificate falls into
-//     the box — ٪۳۰ now, the certificate's other ٪۱۰ later;
-//   · somebody who has paid before has it as a box credit: ٪۱۰ + ٪۱۰ over two
-//     purchases, inside the cap — so a «ستون» seat-holder never passes
-//     ٪۲۰ + ٪۱۰ with it.
+//     code (a whole ٪۲۰) only one of the two can be the purchase's whole
+//     credit: the larger wins, so the certificate takes the slot and the code
+//     falls into the box. ٪۳۰ + ٪۱۰ = ٪۴۰ now, the code's other ٪۱۰ later;
+//   · somebody who has paid before has it as a box credit: ٪۱۰ + ٪۱۰ + ٪۱۰
+//     over three purchases, inside the cap, so a «ستون» seat-holder never
+//     passes ٪۲۰ + ٪۱۰ with it.
 //
 // Every step goes through the surfaces a person uses (the pathway, the exam,
 // /pay/plans, /achievements, the purchase and its settlement) and asserts what
@@ -43,7 +43,7 @@ let trk = 0;
  * The shipped pathway is still `pending` and under the step floor (its series
  * is being written), so the walk releases it the way the founder will: the flag
  * comes off and the pathway has grown past MIN_CERTIFICATE_STEPS. Everything
- * else — `premium: false`, the ٪۲۰ — is read from the shipped file.
+ * else (`premium: false`, the ٪۳۰) is read from the shipped file.
  */
 function releasePathway(): string[] {
   const raw = JSON.parse(JSON.stringify(getPathways())) as Array<{
@@ -159,7 +159,7 @@ async function fillPillarSeats(): Promise<void> {
 /* ══════════════════════════════════════════════════════════════════════════ */
 
 describe('1 · a free reader, first purchase', () => {
-  it('opens the pathway for free, earns the certificate, and takes ٪۲۰ at once', async () => {
+  it('opens the pathway for free, earns the certificate, and takes ٪۳۰ at once', async () => {
     await openExam();
     const phone = '09121300001';
     const cookie = await loginAs(app, phone);
@@ -181,18 +181,18 @@ describe('1 · a free reader, first purchase', () => {
     const code = await earnCertificate(phone, cookie);
     expect(code).toMatch(/^DC-/);
     const note = await pool.query(`select body from notification_log where user_id = $1 and title like '%قبول شدی%'`, [await uidOf(phone)]);
-    expect(note.rows[0].body).toContain('۲۰٪');
+    expect(note.rows[0].body).toContain('۳۰٪');
     expect(note.rows[0].body).toContain('یک‌جا');
 
-    // The pricing page and the profile box agree: ٪۲۰, all of it now, named as
-    // the certificate's — never «٪۲۰ … سقف ٪۱۰».
+    // The pricing page and the profile box agree: ٪۳۰, all of it now, named as
+    // the certificate's, never «٪۳۰ … سقف ٪۱۰».
     s = await screens(cookie);
-    expect(s.six.amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 20));
-    expect(s.plans.onetime_discount).toMatchObject({ percent: 20, first_purchase_percent: 20, cap_percent: 10 });
-    expect(s.discount).toMatchObject({ ready_percent: 20, first_purchase_percent: 20, next_purchase_percent: 20 });
+    expect(s.six.amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 30));
+    expect(s.plans.onetime_discount).toMatchObject({ percent: 30, first_purchase_percent: 30, cap_percent: 10 });
+    expect(s.discount).toMatchObject({ ready_percent: 30, first_purchase_percent: 30, next_purchase_percent: 30 });
 
     // The till charges exactly what the page quoted.
-    expect(await buy(phone)).toBe(discountedRial(SIX_MONTH_RIAL, 20));
+    expect(await buy(phone)).toBe(discountedRial(SIX_MONTH_RIAL, 30));
     expect((await pool.query('select tier from profiles where phone = $1', [phone])).rows[0].tier).toBe('premium');
 
     // Spent whole, once: no instalments appear afterwards. (Being among the
@@ -201,12 +201,12 @@ describe('1 · a free reader, first purchase', () => {
     expect(await availableCredits(await uidOf(phone))).toHaveLength(0);
     s = await screens(cookie);
     expect(s.plans.onetime_discount).toBeNull();
-    expect(s.discount).toMatchObject({ ready_percent: 0, spent_percent: 20 });
+    expect(s.discount).toMatchObject({ ready_percent: 0, spent_percent: 30 });
     expect(pctOff(await buy(phone))).toBe(20);
     expect(pctOff(await buy(phone))).toBe(20);
   });
 
-  it('with a referral code on the same first purchase: ٪۳۰', async () => {
+  it('with a referral code on the same first purchase: ٪۴۰ (the certificate whole, the code through the box)', async () => {
     await openExam();
     const refCookie = await loginAs(app, '09121300009');
     const mint = await as(refCookie).post('/referral', { alias: 'evidence' });
@@ -218,16 +218,17 @@ describe('1 · a free reader, first purchase', () => {
     await earnCertificate(phone, cookie);
 
     const preview = (await as(cookie).get(`/pay/plans?ref=${refCode}`)).json();
-    expect(preview.plans.find((p: { months: number }) => p.months === 6).amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 30));
-    expect(await buy(phone, refCode)).toBe(discountedRial(SIX_MONTH_RIAL, 30));
-    // The code was the whole credit; the certificate gave ٪۱۰ through the box
-    // and keeps the other ٪۱۰, now an ordinary box credit.
+    expect(preview.plans.find((p: { months: number }) => p.months === 6).amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 40));
+    expect(await buy(phone, refCode)).toBe(discountedRial(SIX_MONTH_RIAL, 40));
+    // The larger whole credit wins the slot: the certificate's ٪۳۰ was taken
+    // whole; the code's ٪۲۰ fell into the box, gave ٪۱۰ and keeps the other
+    // ٪۱۰, now an ordinary box credit.
     const left = await availableCredits(await uidOf(phone));
-    expect(left).toEqual([expect.objectContaining({ kind: 'grant', percent: 10 })]);
+    expect(left).toEqual([expect.objectContaining({ kind: 'referral', percent: 10 })]);
     expect(left[0].outside_cap).toBeUndefined();
   });
 
-  it('a refused first payment gives the ٪۲۰ back whole', async () => {
+  it('a refused first payment gives the ٪۳۰ back whole', async () => {
     await openExam();
     const phone = '09121300003';
     const cookie = await loginAs(app, phone);
@@ -235,13 +236,13 @@ describe('1 · a free reader, first purchase', () => {
 
     fetchMock.mockResolvedValueOnce({ status: 200, json: async () => ({ result: 102, message: 'nope' }) } as unknown as Response);
     expect((await startPayment({ userId: await uidOf(phone), months: 6 })).ok).toBe(false);
-    expect((await screens(cookie)).plans.onetime_discount).toMatchObject({ percent: 20, first_purchase_percent: 20 });
-    expect(await buy(phone)).toBe(discountedRial(SIX_MONTH_RIAL, 20));
+    expect((await screens(cookie)).plans.onetime_discount).toMatchObject({ percent: 30, first_purchase_percent: 30 });
+    expect(await buy(phone)).toBe(discountedRial(SIX_MONTH_RIAL, 30));
   });
 });
 
 describe('2 · somebody who has paid before (no «ستون» seat)', () => {
-  it('gets the whole ٪۲۰ too, from the box: ٪۱۰ + ٪۱۰ over two purchases, inside the cap', async () => {
+  it('gets the whole ٪۳۰ too, from the box: ٪۱۰ + ٪۱۰ + ٪۱۰ over three purchases, inside the cap', async () => {
     await fillPillarSeats();
     await openExam();
     const phone = '09121300004';
@@ -256,22 +257,25 @@ describe('2 · somebody who has paid before (no «ستون» seat)', () => {
 
     let s = await screens(cookie);
     expect(s.plans.onetime_discount).toMatchObject({ percent: 10, first_purchase_percent: 0 });
-    expect(s.discount).toMatchObject({ ready_percent: 20, first_purchase_percent: 0, next_purchase_percent: 10 });
-    // One credit in the box, not two instalments.
+    expect(s.discount).toMatchObject({ ready_percent: 30, first_purchase_percent: 0, next_purchase_percent: 10 });
+    // One credit in the box, not three instalments.
     expect(s.discount.items).toEqual([expect.objectContaining({
-      state: 'ready', percent: 20, total_percent: 20, mode: 'box', partly_spent: false,
+      state: 'ready', percent: 30, total_percent: 30, mode: 'box', partly_spent: false,
     })]);
 
     expect(pctOff(await buy(phone))).toBe(10);
     s = await screens(cookie);
-    expect(s.discount).toMatchObject({ ready_percent: 10, spent_percent: 10, next_purchase_percent: 10 });
+    expect(s.discount).toMatchObject({ ready_percent: 20, spent_percent: 10, next_purchase_percent: 10 });
     expect(s.discount.items).toEqual([expect.objectContaining({
-      state: 'ready', percent: 10, remaining_percent: 10, spent_percent: 10, partly_spent: true,
+      state: 'ready', percent: 20, remaining_percent: 20, spent_percent: 10, partly_spent: true,
     })]);
     expect(pctOff(await buy(phone))).toBe(10);
     s = await screens(cookie);
+    expect(s.discount).toMatchObject({ ready_percent: 10, spent_percent: 20, next_purchase_percent: 10 });
+    expect(pctOff(await buy(phone))).toBe(10);
+    s = await screens(cookie);
     expect(s.plans.onetime_discount).toBeNull();
-    expect(s.discount).toMatchObject({ ready_percent: 0, spent_percent: 20 });
+    expect(s.discount).toMatchObject({ ready_percent: 0, spent_percent: 30 });
     expect(pctOff(await buy(phone))).toBe(0);
   });
 
@@ -287,13 +291,14 @@ describe('2 · somebody who has paid before (no «ستون» seat)', () => {
     // The box takes the smallest first and the last one in part:
     expect(pctOff(await buy(phone))).toBe(10); // the ٪۵ + ٪۵ of the certificate
     expect(pctOff(await buy(phone))).toBe(10); // ٪۱۰ more of the certificate
+    expect(pctOff(await buy(phone))).toBe(10); // ٪۱۰ more
     expect(pctOff(await buy(phone))).toBe(5);  // its last ٪۵
     expect(pctOff(await buy(phone))).toBe(0);
   });
 });
 
 describe('3 · a «ستون» seat-holder', () => {
-  it('never passes ٪۳۰ on one purchase: ٪۲۰ seat + ٪۱۰ from the box, twice, then ٪۲۰', async () => {
+  it('never passes ٪۳۰ on one purchase: ٪۲۰ seat + ٪۱۰ from the box, three times, then ٪۲۰', async () => {
     await openExam();
     const phone = '09121300006';
     const cookie = await loginAs(app, phone);
@@ -305,6 +310,7 @@ describe('3 · a «ستون» seat-holder', () => {
     expect(s.six.amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 30));
     expect(s.discount).toMatchObject({ pillar_percent: 20, next_purchase_percent: 30, first_purchase_percent: 0 });
 
+    expect(pctOff(await buy(phone))).toBe(30);
     expect(pctOff(await buy(phone))).toBe(30);
     expect(pctOff(await buy(phone))).toBe(30);
     expect(pctOff(await buy(phone))).toBe(20);
@@ -325,12 +331,20 @@ describe('4 · edges', () => {
     expect((await screens(cookie)).plans.onetime_discount).toMatchObject({ percent: 10, first_purchase_percent: 0 });
   });
 
-  it('every other pathway still mints the ordinary ٪۱۰, and stays premium', () => {
+  it('every other pathway carries its own ٪۱۵ or ٪۲۰ (raise of 2026-12-04) and stays premium; bundles carry none', () => {
+    const table: Record<string, number> = {
+      digital: 15, 'ai-dentistry': 15, 'failure-troubleshooting': 15, 'operative-cariology': 15, 'removable-pros': 15,
+      occlusion: 20, 'implant-surgical': 20, 'post-and-core': 20, 'implant-prosthetic': 20, 'fixed-pros': 20,
+      esthetic: 20, 'treatment-planning': 20, ceramics: 20, biomimetic: 20,
+    };
     const others = getPathways().filter((p) => p.kind !== 'bundle' && p.id !== PATHWAY);
-    for (const p of others) {
-      expect(p.certificate_discount_percent).toBeUndefined();
-      expect(p.premium).not.toBe(false);
+    expect(Object.fromEntries(others.map((p) => [p.id, p.certificate_discount_percent]))).toEqual(table);
+    for (const p of others) expect(p.premium).not.toBe(false);
+    for (const b of getPathways().filter((p) => p.kind === 'bundle')) {
+      expect(b.certificate_discount_percent).toBeUndefined();
     }
-    expect(getPathwayById(PATHWAY)).toMatchObject({ premium: false, certificate_discount_percent: 20 });
+    expect(getPathwayById(PATHWAY)).toMatchObject({ premium: false, certificate_discount_percent: 30 });
+    // The ordinary fallback is unchanged; no certifiable pathway leans on it now.
+    expect(config.certificate.discountPercent).toBe(10);
   });
 });
