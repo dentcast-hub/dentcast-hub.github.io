@@ -74722,5 +74722,64 @@
         "interpretation_fa": "این قسمت یک راهنمای گام‌به‌گام فنی برای Search Console است و ادعای بالینی یا پژوهشی ندارد. دلیل کارها و زمان‌بندی‌های محتمل را صریح می‌گوید، ولی خود را تجربه یا نظر شخصی معرفی نمی‌کند و نسبتش با منبعی منتشرشده روشن نیست. ارزش آن عملی و فنی است و باند E حکمی درباره‌ی درستی دستورها نیست."
       }
     ]
+  },
+  "metanotes/meta-26": {
+    "scored_at": "2026-12-04",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "COMMENTARY",
+        "question_type": null,
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "انتخاب مولتی‌یونیت اباتمنت؛ زاویه و ارتفاع را چطور تعیین کنیم؟",
+          "authors": "دکتر فواد شهابیان",
+          "year": 2026,
+          "journal": "",
+          "doi": ""
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": null,
+        "q_method": null,
+        "penalties": null,
+        "commentary_checklist": [
+          {
+            "item": "reasoning chain is explicit",
+            "points": 4,
+            "evidence_quote": "دقت نهایی پروتز به اسکن اول وابسته نیست. اسکن فیکسچر لول در این مرحله فقط برای انتخاب مولتی‌یونیت استفاده می‌شود.",
+            "note": ""
+          },
+          {
+            "item": "relationship to published evidence is stated",
+            "points": 0,
+            "evidence_quote": "",
+            "note": "متن هیچ‌جا خود را نسبت به شواهد منتشرشده نمی‌سنجد و نبود شواهد را هم بیان نمی‌کند"
+          },
+          {
+            "item": "scope of the claim is bounded",
+            "points": 3,
+            "evidence_quote": "البته این روش دو پیش‌نیاز دارد.",
+            "note": ""
+          },
+          {
+            "item": "explicitly labeled as experience/opinion, not evidence",
+            "points": 3,
+            "evidence_quote": "MetaNoteها می‌توانند ایده‌های شخصی یا برداشت‌های الهام‌گرفته از دیگران باشند.",
+            "note": "اعلانِ سطحِ بخش، از metanotes/index.html"
+          }
+        ],
+        "des_score": 15,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "این متن یک Commentary با امتیاز ۱۵ از ۱۰۰ در باند E (سطح تجربه و نظر) است.",
+        "interpretation_fa": "امتیاز از شفافیت متن می‌آید: زنجیره‌ی استدلال، پیش‌نیازها و هزینه‌ی روش صریح بیان شده‌اند، اما نسبت روش با شواهد منتشرشده مشخص نشده است. ارزش بالینی متن یک گردش کار عملی است: اسکن Fixture Level فقط برای انتخاب مولتی‌یونیت در نرم‌افزار لابراتوار و رکورد نهایی در Abutment Level، که خرید قطعات آزمایشی را حذف می‌کند."
+      }
+    ],
+    "fidelity": [
+      null
+    ]
   }
 }
