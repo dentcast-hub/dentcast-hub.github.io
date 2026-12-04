@@ -313,6 +313,52 @@ describe('the admin panel routes', () => {
   it('is behind admin auth', async () => {
     expect((await app.inject({ method: 'GET', url: '/admin/certificates' })).statusCode).toBe(401);
   });
+
+  // The hand-issue form used to send discount_percent: 10 whenever its box was
+  // empty, which overrode a pathway minting ٪۲۰. An empty box now sends
+  // nothing, and a hand-issued certificate gets exactly what an earned one
+  // would: the pathway's own percent, as the same kind of credit.
+  it('a hand issue with no percent mints the pathway\'s own, as the same kind of credit an earned one gets', async () => {
+    const raw = JSON.parse(JSON.stringify(getPathways())) as Array<{ id: string; certificate_discount_percent?: number }>;
+    raw.find((p) => p.id === PATHWAY_ID)!.certificate_discount_percent = 20;
+    expect(applyRemotePathways(raw as never)).toBe(true);
+    try {
+      const cat = (await adminGet('/admin/pathways/catalog')).json().pathways as
+        Array<{ id: string; certificate_discount_percent: number }>;
+      expect(cat.find((p) => p.id === PATHWAY_ID)!.certificate_discount_percent).toBe(20);
+      const other = cat.find((p) => p.id !== PATHWAY_ID && (getPathways().find((x) => x.id === p.id)?.certificate_discount_percent ?? null) === null)!;
+      expect(other.certificate_discount_percent).toBe(config.certificate.discountPercent);
+
+      const issued = await adminPost('/admin/certificates/issue', {
+        phone, pathway_id: PATHWAY_ID, holder_name: 'مهسا رضایی', notify: false,
+      });
+      expect(issued.statusCode).toBe(200);
+      expect(issued.json()).toMatchObject({ discount_percent: 20, first_purchase: true });
+      const g = await pool.query<{ percent: number; kind: string }>(
+        'select percent, kind from discount_grants where user_id = $1', [await userId()]);
+      // One row, written whole: the first-purchase kind the exam would mint.
+      expect(g.rows).toEqual([{ percent: 20, kind: 'certificate_first' }]);
+
+      // A pathway with no percent of its own: the config default, an ordinary box credit.
+      await adminPost('/admin/certificates/issue', {
+        phone, pathway_id: other.id, holder_name: 'مهسا رضایی', notify: false,
+      });
+      const g2 = await pool.query<{ percent: number; kind: string }>(
+        `select percent, kind from discount_grants where user_id = $1 and kind <> 'certificate_first'`, [await userId()]);
+      expect(g2.rows).toEqual([{ percent: config.certificate.discountPercent, kind: 'certificate' }]);
+    } finally {
+      resetRemotePathways();
+    }
+  });
+
+  it('a typed percent still overrides the pathway\'s own, and 0 mints nothing', async () => {
+    const res = await adminPost('/admin/certificates/issue', {
+      phone, pathway_id: PATHWAY_ID, holder_name: 'مهسا رضایی', discount_percent: 0, notify: false,
+    });
+    expect(res.json().discount_percent).toBe(0);
+    const g = await pool.query('select 1 from discount_grants where user_id = $1', [await userId()]);
+    expect(g.rows).toHaveLength(0);
+  });
 });
 
 // «قرعه‌کشی بین گواهی‌گرفته‌ها» on /admin: the pool is everybody with a LIVE

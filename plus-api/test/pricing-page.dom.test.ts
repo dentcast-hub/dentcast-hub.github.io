@@ -340,13 +340,40 @@ describe('a certificate discount on a first purchase', () => {
   it('with badge credits too, each card says its own part', async () => {
     const text = okText(await renderPricing(at(30, 20), READER));
     expect(text).toContain('٪۲۰ تخفیف گواهی‌نامه');
-    expect(text).toContain('٪۱۰ تخفیف یک‌بارمصرفِ نشان‌هایتان');
+    expect(text).toContain('٪۱۰ از صندوقچهٔ تخفیفت');
   });
 
-  it('an instalment for somebody who has paid before is an ordinary capped credit', async () => {
+  it('a certificate for somebody who has paid before is an ordinary box credit', async () => {
     const text = okText(await renderPricing(at(10, 0), READER));
     expect(text).not.toContain('گواهی‌نامه');
-    expect(text).toContain('سقف تخفیفِ نشان‌ها');
+    expect(text).toContain('هر خرید تا ٪۱۰ از صندوقچه برمی‌دارد');
+  });
+
+  // The API names the whole credit (`whole_next`): a platinum level or a کد
+  // معرف can be it as well as a certificate, and the card must say which.
+  const withWhole = (pct: number, first: number, whole_next: Record<string, unknown>) => {
+    const s = at(pct, first);
+    return { ...s, onetime_discount: { ...s.onetime_discount, whole_next } };
+  };
+
+  it('names a platinum badge as the whole credit, and still keeps it apart from the box', async () => {
+    const text = okText(await renderPricing(withWhole(60, 50, { percent: 50, label_fa: 'شعله', kind: 'badge' }), READER));
+    expect(text).toContain('تخفیف یک‌جای شما اعمال شد');
+    expect(text).toContain('٪۵۰ تخفیفِ نشانِ «شعله» یک‌جا');
+    expect(text).not.toContain('گواهی‌نامه');
+    // The box's ٪۱۰ is its own card, with the cap named as the box's.
+    expect(text).toContain('٪۱۰ از صندوقچهٔ تخفیفت');
+  });
+
+  it('names a کد معرف as the whole credit', async () => {
+    const text = okText(await renderPricing(withWhole(20, 20, { percent: 20, label_fa: 'تخفیف معرفی', kind: 'referral' }), READER));
+    expect(text).toContain('٪۲۰ تخفیفِ کد معرف یک‌جا');
+    expect(text).not.toContain('سقف');
+  });
+
+  it('keeps the certificate wording for a certificate\'s whole credit', async () => {
+    const text = okText(await renderPricing(withWhole(20, 20, { percent: 20, label_fa: 'گواهی «x»', kind: 'grant' }), READER));
+    expect(text).toContain('تخفیف گواهی‌نامهٔ شما');
   });
 });
 
@@ -357,7 +384,8 @@ describe('a visitor we could not identify', () => {
     const text = notices.map((n) => n.textContent).join(' ');
 
     expect(text).toContain('عمومی');
-    expect(text).toContain('یک‌بارمصرف');
+    expect(text).toContain('صندوقچهٔ تخفیف');
+    expect(text).not.toContain('یک‌بارمصرف');
     expect(root.querySelector('.dcp-price-login')).toBeTruthy();
   });
 

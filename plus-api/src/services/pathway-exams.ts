@@ -1214,8 +1214,10 @@ export interface ExamState {
   certificate: { verify_code: string; verify_url: string } | null;
   /** What a pass mints (the pathway's own percent, else the default), and
    * whether it is a first-purchase one — so the exam page's contract states
-   * the figure this pathway actually pays instead of a hard-coded ٪۱۰. */
-  discount: { percent: number; first_purchase: boolean };
+   * the figure this pathway actually pays instead of a hard-coded ٪۱۰.
+   * `cap_percent` is the discount box's per-purchase cap, so the page never
+   * restates it as a literal. */
+  discount: { percent: number; first_purchase: boolean; cap_percent: number };
   /** Whether THIS reader may open the pathway page — decided by the route,
    * which knows the plan; the page links back to it only when true. */
   pathway_open?: boolean;
@@ -1371,9 +1373,9 @@ export async function examState(userId: string, pathwayId: string, now = new Dat
 }
 
 /** The certificate discount a pathway mints — certificates.ts's own rule, restated for display only. */
-function certificateDiscount(p: Pathway): { percent: number; first_purchase: boolean } {
+function certificateDiscount(p: Pathway): { percent: number; first_purchase: boolean; cap_percent: number } {
   const percent = p.certificate_discount_percent ?? config.certificate.discountPercent;
-  return { percent, first_purchase: percent > CREDIT_CAP_PERCENT };
+  return { percent, first_purchase: percent > CREDIT_CAP_PERCENT, cap_percent: CREDIT_CAP_PERCENT };
 }
 
 /* ------------------------------------------- a reader without the plan -- */

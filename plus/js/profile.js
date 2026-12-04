@@ -1,17 +1,17 @@
 // Reusable profile renderer (spec 2.7). Used by the /plus/profile.html page and
 // the header overlay. Site design language; a clear, readable week strip. Nothing
 // here is mandatory: the pseudonym is editable, no real name is ever required.
-import { el, faNum, tehranDay, sectionIcon } from './util.js?v=266';
-import { certificatesBody } from './certificates.js?v=266';
-import { api, ApiError, currentUser } from './api.js?v=266';
-import { remindersBlock } from './reminders.js?v=266';
-import { telegramLoginEnabled, telegramCallbackUrl, telegramBotUsername, googleLoginEnabled } from './config.js?v=266';
-import { mountGoogleButton } from './google-login.js?v=266';
-import { baleEnabled, baleDeepLink } from './config.js?v=266';
-import { leagueEntryButton } from './league.js?v=266';
-import { achievementsBody, discountBody, maybeCelebrate } from './achievements.js?v=266';
-import { subscriptionCta } from './premium-cta.js?v=266';
-import { copyToClipboard, confirmStrip, toast } from './hl-view.js?v=266';
+import { el, faNum, tehranDay, sectionIcon } from './util.js?v=268';
+import { certificatesBody } from './certificates.js?v=268';
+import { api, ApiError, currentUser } from './api.js?v=268';
+import { remindersBlock } from './reminders.js?v=268';
+import { telegramLoginEnabled, telegramCallbackUrl, telegramBotUsername, googleLoginEnabled } from './config.js?v=268';
+import { mountGoogleButton } from './google-login.js?v=268';
+import { baleEnabled, baleDeepLink } from './config.js?v=268';
+import { leagueEntryButton } from './league.js?v=268';
+import { achievementsBody, discountBody, maybeCelebrate } from './achievements.js?v=268';
+import { subscriptionCta } from './premium-cta.js?v=268';
+import { copyToClipboard, confirmStrip, toast } from './hl-view.js?v=268';
 
 const JALALI_DAY = new Intl.DateTimeFormat('fa-IR-u-ca-persian', {
   timeZone: 'Asia/Tehran', year: 'numeric', month: 'long', day: 'numeric',
@@ -516,11 +516,13 @@ function referralCodeBlock(stats) {
     ]),
     el('p', { class: 'dcp-sec-hint' },
       !stats.earned_percent
-        ? 'هر کس با این کد در صفحه‌ی پرداخت مشترک شود، ٪۱۰ تخفیف می‌گیرد و تو ٪۵ اعتبار.'
+        ? 'هر کس با این کد در صفحهٔ پرداخت مشترک شود، ٪۲۰ از اولین خریدش کم می‌شود و ٪۱۰ به صندوقچهٔ تخفیف تو اضافه می‌شود.'
         : stats.available_percent
-          ? `٪${faNum(stats.available_percent)} هنوز مصرف‌نشده است و از خرید بعدی‌ات `
-            + `٪${faNum(stats.next_purchase_percent)} کم می‌شود (سقف هر خرید ٪۱۰).`
-          : 'همهٔ اعتبارِ معرفی‌ات مصرف شده. معرفیِ بعدی دوباره پرش می‌کند.'),
+          ? `٪${faNum(stats.available_percent)} از اعتبار معرفی‌ات هنوز در صندوقچهٔ تخفیف است. `
+            // The box, not this one source, decides what a purchase takes, so
+            // the sentence states the box's rule rather than a figure.
+            + `هر خرید تا ٪${faNum(10)} از کل صندوقچه برمی‌دارد.`
+          : 'همهٔ اعتبار معرفی‌ات مصرف شده. معرفی بعدی دوباره صندوقچه را پر می‌کند.'),
   ]);
 }
 
@@ -534,21 +536,22 @@ function referralCodeBlock(stats) {
  * چه دردم می‌خورد؟» — went unanswered on the only surface that could answer
  * it, and a person with no answer does not go and share a code.
  *
- * All four lines matter and none is decoration: the ٪۱۰ is what makes the
- * code worth sending, the ٪۵ is what makes it worth YOUR while, the cap is
- * the thing that would otherwise read as a broken promise the first time ٪۲۵
- * of credit took ٪۱۰ off a purchase, and the last line is the one most
- * readers get wrong — a free account earns and banks credit exactly like a
- * paid one, which is precisely the reader this program needs to reach.
+ * All four lines matter and none is decoration: the ٪۲۰ is what makes the
+ * code worth sending, the ٪۱۰ is what makes it worth YOUR while, the box's
+ * per-purchase cap is the thing that would otherwise read as a broken promise
+ * the first time ٪۲۵ of credit took ٪۱۰ off a purchase, and the last line is
+ * the one most readers get wrong: a free account earns and keeps credit
+ * exactly like a paid one, which is precisely the reader this program needs
+ * to reach.
  */
 function referralAbout() {
   return el('div', { class: 'dcp-referral-about' }, [
     el('p', {}, 'کد معرف، کدِ شخصیِ توست برای دعوتِ همکارها و دوستانت.'),
     el('ul', {}, [
-      el('li', {}, `هر کس کدت را در صفحهٔ پرداخت وارد کند، ٪${faNum(10)} از اولین خریدش کم می‌شود.`),
-      el('li', {}, `به‌ازای هر کسی که با کدت واقعاً مشترک شود، ٪${faNum(5)} اعتبار برای تو ثبت می‌شود.`),
-      el('li', {}, `اعتبارت سقفِ جمع‌شدن ندارد؛ فقط در هر خرید تا ٪${faNum(10)} از آن اعمال می‌شود و باقی‌اش برای خریدهای بعد می‌ماند.`),
-      el('li', {}, 'لازم نیست خودت پریمیوم باشی — اعتبار می‌مانَد تا روزی که خودت خرید کنی.'),
+      el('li', {}, `هر کس کدت را در صفحهٔ پرداخت وارد کند، ٪${faNum(20)} از اولین خریدش کم می‌شود.`),
+      el('li', {}, `به‌ازای هر کسی که با کدت واقعاً مشترک شود، ٪${faNum(10)} اعتبار به صندوقچهٔ تخفیفت اضافه می‌شود.`),
+      el('li', {}, `صندوقچه سقف جمع‌شدن ندارد. هر خرید تا ٪${faNum(10)} از آن برمی‌دارد و باقی‌اش، حتی بخشی از یک اعتبار، برای خریدهای بعد می‌ماند.`),
+      el('li', {}, 'لازم نیست خودت پریمیوم باشی. اعتبار در صندوقچه می‌ماند تا روزی که خودت خرید کنی.'),
     ]),
   ]);
 }
@@ -705,12 +708,13 @@ export async function renderProfile(root, { me: preMe } = {}) {
     // see referralBlock().
     section('کد معرف', referralBlock(me, referral), 'referral'),
     section('پلن', planBlock(me)),
-    // «تخفیف‌های من» is its own section and no longer a strip inside
-    // «افتخارات» — a money box under a trophy heading was announcing one
-    // subject and showing another. It sits beside «پلن» because that is the
-    // question it answers, and it renders only when there is a position to
-    // report (discountBody returns null otherwise).
-    ...(discBody ? [section('تخفیف‌های من', discBody, 'discounts')] : []),
+    // «صندوقچهٔ تخفیف» is its own section and not a strip inside
+    // «افتخارات»: a money box under a trophy heading announced one subject
+    // and showed another. It sits beside «پلن» because that is the question
+    // it answers, and it renders only when there is a position to report
+    // (discountBody returns null otherwise). The title is also the icon key
+    // in util.js SECTION_ICONS, which matches it exactly.
+    ...(discBody ? [section('صندوقچهٔ تخفیف', discBody, 'discounts')] : []),
     section('هفته شما', stats.week && stats.week.length ? weekStrip(stats.week) : el('div', { class: 'dcp-muted' }, '—')),
     section('رکوردها', el('div', { class: 'dcp-records' }, [
       el('div', {}, [el('b', {}, faNum(stats.records?.current_streak || 0)), el('span', {}, 'استریک فعلی')]),

@@ -3,8 +3,8 @@
 // The shape is the badge wall's, deliberately (.dcp-bg-* vocabulary, one disc
 // per thing, locked ones dashed and dim): a reader meets this section right
 // under «افتخارات» and should not have to learn a second way of reading a
-// shelf. What differs is what a disc MEANS. A badge disc is a level — bronze,
-// silver, gold — so it carries a metal. A certificate has no levels: you hold
+// shelf. What differs is what a disc MEANS. A badge disc is a level (bronze,
+// silver, gold, platinum), so it carries a metal. A certificate has no levels: you hold
 // it or you do not, so the earned disc wears the site's green tick and the
 // unearned one is simply waiting.
 //
@@ -16,10 +16,10 @@
 // A revoked certificate does NOT tick its pathway. The wall shows what stands
 // today; the record of a revoked one lives in the API's `certificates` list
 // and on its own verify page, which still answers for the code.
-import { el, faNum, icon } from './util.js?v=266';
-import { openSheet, closeSheet } from './sheet.js?v=266';
-import { certificateTerms } from './certificate-terms.js?v=266';
-import { downloadCertificate } from './certificate-image.js?v=266';
+import { el, faNum, icon } from './util.js?v=268';
+import { openSheet, closeSheet } from './sheet.js?v=268';
+import { certificateTerms } from './certificate-terms.js?v=268';
+import { downloadCertificate } from './certificate-image.js?v=268';
 
 const FA_DATE = new Intl.DateTimeFormat('fa-IR', { year: 'numeric', month: 'long', day: 'numeric' });
 const when = (iso) => { try { return FA_DATE.format(new Date(iso)); } catch (_) { return ''; } };

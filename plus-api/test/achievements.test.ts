@@ -128,7 +128,11 @@ describe('the catalog and the service cannot drift apart', () => {
       if (b.leveled) {
         // A leveled badge shows locked copy before bronze and one line per level.
         expect(b.locked_fa, `${b.key} needs locked copy`).toBeTruthy();
-        expect(b.levels?.length).toBe(3);
+        // Bronze, silver, gold; a fourth level only ever as the last one, and
+        // only ever platinum (badges-platinum.test.ts pins which badges).
+        const tiers = (b.levels ?? []).map((l) => l.tier);
+        expect(tiers.slice(0, 3), b.key).toEqual(['bronze', 'silver', 'gold']);
+        expect(tiers.length === 3 || (tiers.length === 4 && tiers[3] === 'platinum'), b.key).toBe(true);
         for (const l of b.levels!) expect(l.unlock_fa, `${b.key}/${l.tier}`).toBeTruthy();
       } else if (b.visibility !== 'earned_only') {
         expect(b.unlock_fa, `${b.key} needs unlock copy`).toBeTruthy();
@@ -366,8 +370,8 @@ describe('GET /achievements', () => {
 
 // ------------------------------------------------- the itemized discount position ---
 //
-// Founder report, 2026-08-14: «تخفیف‌های من» only ever spoke in totals («٪۳
-// نشان‌ها یک‌بارمصرف»). A founder-granted badge like «همراه» mints a real
+// Founder report, 2026-08-14: the discount section (now «صندوقچهٔ تخفیف»)
+// only ever spoke in totals. A founder-granted badge like «همراه» mints a real
 // discount_grants row with its own label_fa ('همراه'), and that name — always
 // stored, per badge-grants.test.ts — never left this route, so the reader
 // could never see which of their credits it was.
@@ -379,7 +383,12 @@ describe('GET /achievements names every credit in `discount.items`', () => {
     const body = await get();
     expect(body.discount.ready_percent).toBe(5);
     const item = body.discount.items.find((i: { label_fa: string }) => i.label_fa === 'همراه');
-    expect(item).toEqual({ label_fa: 'همراه', percent: 5, kind: 'grant', state: 'ready' });
+    // The fields that name and value it; the box fields beside them are
+    // asserted in discounts.test.ts.
+    expect(item).toMatchObject({
+      label_fa: 'همراه', percent: 5, kind: 'grant', state: 'ready',
+      total_percent: 5, remaining_percent: 5, spent_percent: 0, partly_spent: false, mode: 'box',
+    });
   });
 
   it('flips a credit to spent once a payment has actually consumed it', async () => {
@@ -624,10 +633,9 @@ describe('«یادآور» — روزهای مرور، نه تعدادِ کار�
     // The reason the metric matters: this level is money.
     const silver = getBadgeCatalog().badges.find((b: Badge) => b.key === 'recaller')!
       .levels!.find((l) => l.tier === 'silver')!;
-    // ٪۲ since 1405/06/21 — every badge percent was doubled at the founder's
-    // decision («یک درصد بی‌معنی است»); the shape (silver pays, bronze does
-    // not) is what this test guards, the figure is catalog policy.
-    expect(silver.discount_percent).toBe(2);
+    // ٪۵ since the 1405 Azar review (٪۲ before it); the shape (silver pays,
+    // bronze does not) is what this test guards, the figure is catalog policy.
+    expect(silver.discount_percent).toBe(5);
   });
 });
 

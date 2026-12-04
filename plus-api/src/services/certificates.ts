@@ -38,12 +38,17 @@ import { assertHolderName } from './holder-name.js';
  * A missing row would read as "never existed"; a revoked one says what
  * happened, which is the honest answer to whoever is checking.
  *
- * **The ٪۱۰ is written, never derived** — an ordinary `discount_grants` row
- * in the same transaction (`kind: 'certificate'`), because pathway progress
- * goes BACKWARDS whenever publish step 5.6 files new content into a pathway,
- * and a credit derived from "finished the pathway" would silently vanish
- * with it (services/pathway-standings.ts). Ten is one purchase's whole cap
- * on purpose: spent in a single purchase, never sliced across several.
+ * **The discount is written, never derived**: one `discount_grants` row in
+ * the same transaction, because pathway progress goes BACKWARDS whenever
+ * publish step 5.6 files new content into a pathway, and a credit derived
+ * from "finished the pathway" would silently vanish with it
+ * (services/pathway-standings.ts). Its size is the pathway's own
+ * `certificate_discount_percent`, else config.certificate.discountPercent
+ * (٪۱۰); the same rule for an earned and a hand-issued certificate. Up to
+ * the cap it is an ordinary box credit (`kind: 'certificate'`); above it
+ * (`FIRST_PURCHASE_KIND`) it is taken whole on a first purchase unless
+ * another whole credit takes that purchase, and otherwise falls into the box
+ * (services/discount-credits.ts).
  *
  * The verify surface is PUBLIC and deliberately thin: name as printed,
  * pathway title, issue date, revoked-or-not. No user id, no phone, no
@@ -125,13 +130,14 @@ export function discountSentence(percent: number, firstPurchase: boolean): strin
   const FA = '۰۱۲۳۴۵۶۷۸۹';
   const fa = (n: number) => String(n).replace(/\d/g, (d) => FA[Number(d)]);
   if (percent <= 0) return '';
-  // Says both halves, because which one applies is decided at the till: the
-  // whole percent at once on a first subscription, cap-sized instalments for a
-  // reader who already has one.
+  // Says both halves, because which one applies is decided at the till
+  // (discount-credits.ts planPurchase): the whole percent at once on a first
+  // subscription, otherwise a box credit that each purchase takes from up to
+  // the cap, in part if need be.
   return firstPurchase
-    ? ` · ${fa(percent)}٪ تخفیف ثبت شد: اگر اولین خرید اشتراکت باشد یک‌جا،`
-      + ` و اگر قبلاً اشتراک خریده‌ای در خریدهای بعدی، هر بار ${fa(CREDIT_CAP_PERCENT)}٪.`
-    : ` · ${fa(percent)}٪ تخفیف برای خرید بعدی‌ات ثبت شد.`;
+    ? ` · ${fa(percent)}٪ تخفیف ثبت شد. اگر اولین خرید اشتراکت باشد یک‌جا کم می‌شود،`
+      + ` وگرنه به صندوقچهٔ تخفیفت می‌رود و هر خرید تا ${fa(CREDIT_CAP_PERCENT)}٪ از صندوقچه برمی‌دارد.`
+    : ` · ${fa(percent)}٪ تخفیف به صندوقچهٔ تخفیفت اضافه شد.`;
 }
 
 /**
@@ -167,7 +173,7 @@ export async function issueCertificate(
     if (live) return { certificate: live, created: false, minted: 0 };
 
     // ONE certificate credit per (reader, pathway), ever — including across a
-    // revoke. Revoking does not claw the ٪۱۰ back (revokeBadgeGrant's rule:
+    // revoke. Revoking does not claw the discount back (revokeBadgeGrant's rule:
     // money already promised, possibly already spent, is the founder's to
     // withdraw by hand), so minting a second one here would pay twice for one
     // pathway on the most ordinary repair there is: issue, notice the holder

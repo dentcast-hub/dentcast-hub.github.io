@@ -110,8 +110,8 @@ export async function computeAchievementFacts(
            -- and it made the badge farmable for money: a card is born due
            -- (card_state is inserted with next_review_at = null), so creating
            -- highlights and answering them straight away produced hundreds of
-           -- "sessions" in an afternoon, and silver/gold here mint real one-time
-           -- purchase discounts (٪۱ / ٪۲, see discount-credits.ts). On
+           -- "sessions" in an afternoon, and silver/gold here mint real
+           -- purchase discounts (see discount-credits.ts). On
            -- 2026-08-08 one account logged 765 of them across 4 days.
            --
            -- A day is the unit that cannot be looped: answering six hundred

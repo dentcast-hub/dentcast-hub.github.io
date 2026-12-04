@@ -374,10 +374,12 @@ export const config = {
   },
 
   // The pathway completion certificate (services/certificates.ts). The credit
-  // that rides along with an issued certificate — one ordinary discount_grants
-  // row, WRITTEN at issue, so a pathway growing under the holder can never take
-  // it back. Ten is one purchase's whole cap on purpose: it is spent in a
-  // single purchase, never sliced, and reads in one sentence.
+  // that rides along with an issued certificate: one discount_grants row,
+  // WRITTEN at issue, so a pathway growing under the holder can never take it
+  // back. This is the default for a pathway with no
+  // `certificate_discount_percent` of its own. At or under the box's cap
+  // (CREDIT_CAP_PERCENT) it is an ordinary box credit; a pathway's larger
+  // percent is whole on a first purchase (discount-credits.ts).
   certificate: {
     discountPercent: int('CERTIFICATE_DISCOUNT_PERCENT', 10),
   },

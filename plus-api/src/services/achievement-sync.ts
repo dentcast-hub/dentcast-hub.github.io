@@ -180,7 +180,12 @@ export async function syncAchievements(
   let announced = 0;
   for (const [key, v] of state) {
     const seen = known.get(key);
-    if (seen !== undefined && seen >= v.level) continue; // high-water: never twice
+    // High-water: never twice. Levels are plain indices (0 bronze … 3 platinum),
+    // so a rung added to the catalog later (platinum) is announced exactly once,
+    // on the next sync, to a reader whose ledger stopped at gold, the same as
+    // any level they had just reached, and a still-unseeded account files it
+    // silently with the rest of its history.
+    if (seen !== undefined && seen >= v.level) continue;
     // Claim first, then write the notice. If the notice insert fails the ledger
     // still says "told them", which loses one announcement — the opposite order
     // would re-announce the same badge on every sync forever, which is worse:
@@ -248,6 +253,11 @@ export async function pendingAnnouncements(userId: string): Promise<
     key: string; title_fa: string; body_fa: string; icon: string | null; metal: string | null;
     /** The one-time discount the announced level minted, for the card's chip. */
     discount_percent: number | null;
+    /**
+     * 'whole' when that discount is spent in ONE purchase outside the cap
+     * (platinum), so the card can say it is not an ordinary box credit.
+     */
+    discount_mode: 'whole' | null;
   }[]
 > {
   const rows = await query<{ badge_key: string; level: number }>(
@@ -277,6 +287,7 @@ export async function pendingAnnouncements(userId: string): Promise<
         icon: null,
         metal: null,
         discount_percent: null,
+        discount_mode: null,
       });
       continue;
     }
@@ -285,7 +296,11 @@ export async function pendingAnnouncements(userId: string): Promise<
     // render an empty card. The ledger row stays, so it can never come back as
     // news if the badge is restored.
     if (!badge) continue;
+    // Clamped to the catalog as it is NOW: a ledger row can sit above the last
+    // level if a rung (platinum, say) is later removed, and must then read as
+    // the highest level that still exists rather than as an empty card.
     const level = Math.max(0, Math.min(r.level, (badge.levels?.length ?? 1) - 1));
+    const lv = badge.leveled && badge.levels ? badge.levels[level] : undefined;
     out.push({
       key: badge.key,
       title_fa: badge.title_fa,
@@ -297,8 +312,8 @@ export async function pendingAnnouncements(userId: string): Promise<
       // The card's one extra line: what this level is worth. The money is the
       // companion of the badge, never its reason, so the client shows it AFTER
       // the catalog's own unlock copy.
-      discount_percent:
-        (badge.leveled && badge.levels ? badge.levels[level]?.discount_percent : null) ?? null,
+      discount_percent: lv?.discount_percent ?? null,
+      discount_mode: lv?.discount_percent && lv.discount_mode === 'whole' ? 'whole' as const : null,
     });
   }
   return out;

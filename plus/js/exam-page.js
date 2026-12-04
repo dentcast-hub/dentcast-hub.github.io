@@ -24,15 +24,15 @@
 // answers were right, how many key points each free answer covered — and
 // never the key itself: the pool is small and the second attempt may draw
 // the same question.
-import { el, faNum, debounce } from './util.js?v=266';
-import { api, ApiError, currentUser, meStatus } from './api.js?v=266';
-import { premiumCta, lapsedNote, unreachableGate } from './premium-cta.js?v=266';
-import { openLoginModal } from './login-modal.js?v=266';
-import { registerSW } from './pwa.js?v=266';
-import { wirePageBack } from './page-back.js?v=266';
-import { intentRow } from './pathways.js?v=266';
-import { certificateTerms } from './certificate-terms.js?v=266';
-import { openSheet } from './sheet.js?v=266';
+import { el, faNum, debounce } from './util.js?v=268';
+import { api, ApiError, currentUser, meStatus } from './api.js?v=268';
+import { premiumCta, lapsedNote, unreachableGate } from './premium-cta.js?v=268';
+import { openLoginModal } from './login-modal.js?v=268';
+import { registerSW } from './pwa.js?v=268';
+import { wirePageBack } from './page-back.js?v=268';
+import { intentRow } from './pathways.js?v=268';
+import { certificateTerms } from './certificate-terms.js?v=268';
+import { openSheet } from './sheet.js?v=268';
 
 const FA_DATE = new Intl.DateTimeFormat('fa-IR', { dateStyle: 'medium' });
 const FA_DATETIME = new Intl.DateTimeFormat('fa-IR', { dateStyle: 'medium', timeStyle: 'short' });
@@ -86,13 +86,16 @@ export function contract(rules, s) {
     + (rules.retry_days ? ' با فاصلهٔ دست‌کم ' + faNum(rules.retry_days) + ' روز' : '')
     + (s.attempts_used ? ' — ' + faNum(s.attempts_used) + ' تلاش استفاده شده' : '') + '.');
   // The figure THIS pathway mints (s.discount), never a hard-coded ٪۱۰: the
-  // pathway open to everybody mints ٪۲۰, whole on a first purchase.
+  // pathway open to everybody mints ٪۲۰, whole on a first purchase. The
+  // box's cap comes with it; an API before `cap_percent` meant ten.
   const d = s.discount || { percent: 10, first_purchase: false };
+  const cap = typeof d.cap_percent === 'number' ? d.cap_percent : 10;
   items.push('با قبولی، گواهی‌نامهٔ تکمیل مسیر با کد یکتا و صفحهٔ تأیید عمومی به نام خودت صادر می‌شود، به‌علاوهٔ ٪'
-    + faNum(d.percent) + ' تخفیف'
-    + (d.first_purchase
-      ? ' — یک‌جا اگر اولین خرید اشتراکت باشد، وگرنه در خریدهای بعدی هر بار ٪' + faNum(10) + '.'
-      : ' خرید بعدی.'));
+    + faNum(d.percent) + ' تخفیف اشتراک.');
+  items.push(d.first_purchase
+    ? 'اگر اولین خرید اشتراکت باشد این تخفیف یک‌جا کم می‌شود، وگرنه به صندوقچهٔ تخفیفت می‌رود و هر خرید تا ٪'
+      + faNum(cap) + ' از صندوقچه برمی‌دارد.'
+    : 'این تخفیف به صندوقچهٔ تخفیفت اضافه می‌شود.');
   return el('ul', { class: 'dcp-exam-contract', 'data-exam-contract': '' }, items.map((t) => el('li', {}, t)));
 }
 
