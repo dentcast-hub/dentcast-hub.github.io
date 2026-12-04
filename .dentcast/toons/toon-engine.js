@@ -135,6 +135,21 @@ const ABBAS = {
  <path d="M-58 ${HY + 36} Q-34 ${HY + 10} 0 ${HY + 24} Q34 ${HY + 10} 58 ${HY + 36} Q48 ${HY + 54} 0 ${HY + 42} Q-48 ${HY + 54} -58 ${HY + 36}Z" fill="#2b2b33" stroke="${OL}" stroke-width="5"/>`,
   torso: `<path d="M-30 -170 L0 -128 L30 -170" fill="#e8dcc6" stroke="${OL}" stroke-width="6"/><line x1="0" y1="-128" x2="0" y2="-10" stroke="${OL}" stroke-width="5"/><rect x="18" y="-110" width="30" height="24" rx="4" fill="#45603f" stroke="${OL}" stroke-width="4"/>`
 };
+// سلطان: a fake dentist with no licence ("نادندانپزشک"), more confident than anyone; dirty white coat buttoned
+// every other button, messy hair, stubble, pencil behind the ear. Works in SET.basement.
+const SOLTAN = {
+  shirt: '#d8d2c0', pants: '#5a5048', shoe: '#3a2e26',
+  headX: `<path d="M-94 ${HY - 20} Q-110 ${HY - 70} -80 ${HY - 92} L-70 ${HY - 120} L-44 ${HY - 98} L-30 ${HY - 128} L-6 ${HY - 102} L14 ${HY - 130} L30 ${HY - 100} L58 ${HY - 122} L64 ${HY - 92} Q104 ${HY - 80} 96 ${HY - 22} Q80 ${HY - 66} 0 ${HY - 70} Q-76 ${HY - 66} -94 ${HY - 20}Z" fill="#2b2b33" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/>
+ ${[[-60, 58], [-48, 70], [-34, 78], [-18, 84], [0, 86], [18, 84], [34, 78], [48, 70], [60, 58], [-40, 60], [40, 60], [-24, 72], [24, 72], [-70, 40], [70, 40]].map(([x, y]) => `<circle cx="${x}" cy="${HY + y}" r="3" fill="#6b6b70"/>`).join('')}
+ <g transform="rotate(-62 96 ${HY - 40})"><rect x="60" y="${HY - 48}" width="80" height="14" rx="3" fill="#e0b43a" stroke="${OL}" stroke-width="5"/><path d="M140 ${HY - 48} L156 ${HY - 41} L140 ${HY - 34}Z" fill="#f0c9b8" stroke="${OL}" stroke-width="4"/></g>`,
+  torso: `<path d="M-40 -168 L-6 -118 L-6 0 M40 -168 L6 -118 L6 0" fill="none" stroke="#b8b09a" stroke-width="6"/>
+ <path d="M-6 -118 L6 -118 L6 -96 L-6 -96Z M-6 -70 L6 -70 L14 -40 L-14 -40Z" fill="#4a4a50" stroke="${OL}" stroke-width="4"/>
+ <path d="M-6 -96 Q8 -84 -6 -70" fill="none" stroke="${OL}" stroke-width="4"/>
+ <circle cx="0" cy="-108" r="6" fill="#efe9d8" stroke="${OL}" stroke-width="3"/><circle cx="0" cy="-84" r="6" fill="#efe9d8" stroke="${OL}" stroke-width="3"/>
+ <circle cx="20" cy="-52" r="6" fill="#efe9d8" stroke="${OL}" stroke-width="3"/><circle cx="0" cy="-20" r="6" fill="#efe9d8" stroke="${OL}" stroke-width="3"/>
+ <path d="M-46 -60 Q-34 -70 -28 -56 Q-36 -46 -46 -52Z M26 -140 Q38 -146 42 -132 Q32 -126 26 -132Z M-30 -20 Q-18 -28 -12 -16 Q-22 -8 -30 -14Z" fill="#a08a5c" opacity=".75"/>
+ <rect x="-50" y="-150" width="30" height="34" rx="3" fill="none" stroke="#b8b09a" stroke-width="4"/>`
+};
 // صغرا (secretary): chubby, round belly, dark navy maghnae, pink cheeks, bulbous nose, joined brows, hairy mole, double chin, mauve manteau
 const SOGHRA = {
   shirt: '#9a6b8f', pants: '#3a3a44', shoe: '#2e2b2b',
@@ -285,6 +300,28 @@ const SET = {
  ${[...Array(8)].map((_,i)=>`<path d="M${1930+i*75} 900 L${2005+i*75} 900 L${2005+i*75} 950 Q${1967+i*75} 980 ${1930+i*75} 950Z" fill="${i%2?'#f4f4f2':'#d9534f'}" stroke="${OL}" stroke-width="6"/>`).join('')}
  <rect x="2040" y="800" width="380" height="90" rx="12" fill="#2f2f36" stroke="${OL}" stroke-width="7"/><text x="2230" y="865" font-size="60" fill="#f2d27a" text-anchor="middle">کافه</text>
  <path d="M2080 1240 L2110 1140 L2170 1140 L2200 1240Z" fill="#f4f4f2" stroke="${OL}" stroke-width="5"/>`;
+ return s;},
+  // سلطان's basement, x 0..1080: damp brick wall, cobwebs in the top corners, bare hanging bulb (id p+'bulb'),
+  // small barred window, rusty pipe, crack and water stain; old ripped chair at x 640 (sit: place(id,640,1095),
+  // legs(id,80)); rusty tool tray at x 330 on a crate; bucket at x 900.
+  basement: (p = '') => {let s=`<rect x="0" y="0" width="1080" height="${FLOOR_Y}" fill="#3b3a36"/>`;
+ for(let y=0,r=0;y<FLOOR_Y;y+=60,r++)for(let x=(r%2)*-60;x<1080;x+=120)s+=`<rect x="${x+3}" y="${y+3}" width="114" height="54" rx="4" fill="#45433e" stroke="#33322e" stroke-width="4"/>`;
+ s+=`<path d="M690 200 Q760 330 720 470 Q800 520 760 640 Q700 600 650 520 Q620 380 690 200Z" fill="#2f3a2e" opacity=".55"/>
+ <path d="M300 120 L330 210 L300 260 L340 360" fill="none" stroke="#1d1b22" stroke-width="6" stroke-linecap="round"/>
+ <rect x="0" y="150" width="1080" height="30" fill="#7a4a2e" stroke="${OL}" stroke-width="6"/><circle cx="420" cy="165" r="18" fill="#6b3e26" stroke="${OL}" stroke-width="5"/><path d="M416 182 Q414 200 418 214" stroke="#6aa0b8" stroke-width="6" fill="none" stroke-linecap="round"/>
+ <rect x="820" y="250" width="200" height="110" fill="#5a6a72" stroke="${OL}" stroke-width="8"/>${[860,900,940,980].map(x=>`<line x1="${x}" y1="250" x2="${x}" y2="360" stroke="${OL}" stroke-width="8"/>`).join('')}
+ <line x1="540" y1="0" x2="540" y2="400" stroke="${OL}" stroke-width="5"/><g id="${p}bulb"><circle cx="540" cy="430" r="80" fill="#fff6c8" opacity=".18"/><rect x="528" y="396" width="24" height="18" fill="#55565e" stroke="${OL}" stroke-width="4"/><circle cx="540" cy="432" r="22" fill="#fff6c8" stroke="${OL}" stroke-width="5"/></g>`;
+ const web=(cx,cy,sx,sy)=>{let w='';const R=[60,110,160];for(let i=0;i<=6;i++){const a=i/6*Math.PI/2;w+=`<line x1="${cx}" y1="${cy}" x2="${cx+sx*Math.cos(a)*190}" y2="${cy+sy*Math.sin(a)*190}"/>`;}
+  for(const r of R){let d='';for(let i=0;i<=6;i++){const a=i/6*Math.PI/2,k=i%2?.86:1;d+=(i?' L':'M')+(cx+sx*Math.cos(a)*r*k).toFixed(0)+' '+(cy+sy*Math.sin(a)*r*k).toFixed(0);}w+=`<path d="${d}" fill="none"/>`;}
+  return `<g stroke="#cfcfd4" stroke-width="3" opacity=".8">${w}</g>`;};
+ s+=web(0,0,1,1)+web(1080,0,-1,1)+`<circle cx="120" cy="120" r="9" fill="#1d1b22"/><line x1="120" y1="0" x2="120" y2="110" stroke="#cfcfd4" stroke-width="2"/>`;
+ s+=`<rect x="0" y="${FLOOR_Y}" width="1080" height="700" fill="#4a4842"/><rect x="0" y="${FLOOR_Y}" width="1080" height="14" fill="${OL}" opacity=".7"/>
+ <ellipse cx="260" cy="${FLOOR_Y+120}" rx="140" ry="22" fill="#3a4a52" opacity=".7"/><path d="M600 ${FLOOR_Y+60} L640 ${FLOOR_Y+90} L700 ${FLOOR_Y+80}" stroke="#3a3833" stroke-width="5" fill="none"/>
+ <rect x="230" y="1170" width="200" height="210" fill="#8a6a42" stroke="${OL}" stroke-width="8"/><line x1="230" y1="1240" x2="430" y2="1240" stroke="${OL}" stroke-width="5"/><line x1="230" y1="1310" x2="430" y2="1310" stroke="${OL}" stroke-width="5"/>
+ <rect x="240" y="1146" width="180" height="26" rx="4" fill="#8a7a6a" stroke="${OL}" stroke-width="6"/><path d="M262 1146 L300 1120 M320 1146 L330 1112 M360 1146 L392 1124" stroke="#9a5a3a" stroke-width="8" stroke-linecap="round"/>
+ <path d="M860 1290 L940 1290 L930 1380 L870 1380Z" fill="#6b7a80" stroke="${OL}" stroke-width="7"/><path d="M856 1290 Q900 1250 944 1290" fill="none" stroke="${OL}" stroke-width="6"/>
+ <rect x="530" y="960" width="220" height="150" rx="14" fill="#6b4a3a" stroke="${OL}" stroke-width="8"/><path d="M580 990 L620 1010 L600 1040" stroke="#d9c39a" stroke-width="6" fill="none"/>
+ <rect x="530" y="1110" width="220" height="40" rx="10" fill="#6b4a3a" stroke="${OL}" stroke-width="8"/><line x1="550" y1="1150" x2="540" y2="1380" stroke="${OL}" stroke-width="14"/><line x1="730" y1="1150" x2="742" y2="1380" stroke="${OL}" stroke-width="14"/>`;
  return s;},
   // café, x 0..1080: wood wall, «کافه» sign, two pendant lamps, «دستشویی» door at x 900..1070, chair backs at x 330 and 750.
   // Sit: place(id+'root', 330|750, 1095) with legs(id,80), then draw SET.cafeTable() AFTER the sitters.
