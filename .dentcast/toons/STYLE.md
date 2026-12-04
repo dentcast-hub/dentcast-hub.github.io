@@ -47,7 +47,8 @@ A request as short as "I want to make a Dr Asghar clip" («می‌خوام کل�
   confused bite proud. Lip sync swaps the mouth with an ellipse driven by voice loudness.
 - Fixed cast (never redesigned between clips): Dr Asghar `DR_ASGHAR`, Mahmoud `MAHMOUD`, Soghra `SOGHRA`,
   Abbas Agha `ABBAS`, Soltan `SOLTAN` (always 2 or 3 flies around him while he works), Arsham `ARSHAM` (drawn at scale
-  1.15), blogger «سامی بلاگر» (Sami the Blogger) `SAMI` (usually with `selfieStick()`), Captain DentCast `CAPTAIN`. Fixed sets: `SET.operatory`, `reception`, `waiting`, `home`, `plain`, `street`,
+  1.15), blogger «سامی بلاگر» (Sami the Blogger) `SAMI` (usually with `selfieStick()`), Captain DentCast `CAPTAIN` (as a small floating narrator: `narrator()`; sub-state inside a soap bubble with
+  yellow stars circling it: `captainBubble()` + `bubbleNarrator()`). Fixed sets: `SET.operatory`, `reception`, `waiting`, `home`, `plain`, `street`,
   `cafe`, `basement`, `soltanOutside`.
 
 ## Caption (fixed slot)

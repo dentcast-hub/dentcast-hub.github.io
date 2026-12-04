@@ -490,6 +490,24 @@ function narrator(id, t, x, y, tx, ty, mouth = '', mood = 'neutral', s = .42) {
   const hy = y - 265 * s; F(id, mood, cl((tx - x) / 220, -1, 1), cl((ty - hy) / 220, -1, 1), mouth);
 }
 
+// sub-state of the narrator captain: he floats inside a soap bubble with stars circling it. Markup once per clip:
+// captainBubble('CPb'); each frame bubbleNarrator('CPb', t, x, y, lookX, lookY, speak(...), mood, s, [tIn, tOut]):
+// same arguments as narrator(); the window pops the bubble in (0.45 s) and shrinks it out (0.3 s). Hide with op('CPbN',0).
+const _star = r => { let d = ''; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? r * .45 : r; d += (i ? 'L' : 'M') + (Math.cos(a) * q).toFixed(1) + ' ' + (Math.sin(a) * q).toFixed(1); } return d + 'Z'; };
+const captainBubble = (id, n = 6) => `<g id="${id}N" opacity="0"><g id="${id}bw"><circle cx="0" cy="-100" r="340" fill="#bfe6f5" fill-opacity=".3"/></g>
+ <g id="${id}root"><path id="${id}fl" d="" fill="#f4f4f2" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/>${person(id, CAPTAIN)}</g>
+ <g id="${id}bf"><circle cx="0" cy="-100" r="340" fill="none" stroke="#e6f7fd" stroke-width="12"/><circle cx="0" cy="-100" r="346" fill="none" stroke="${OL}" stroke-width="5" opacity=".6"/>
+ <path d="M-250 -270 Q-190 -370 -90 -398" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round" opacity=".85"/><circle cx="-282" cy="-196" r="13" fill="#fff" opacity=".85"/></g>
+ ${[...Array(n)].map((_, i) => `<path id="${id}s${i}" d="${_star(54)}" fill="#f2d27a" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/>`).join('')}</g>`;
+function bubbleNarrator(id, t, x, y, tx, ty, mouth = '', mood = 'neutral', s = .42, win = null, n = 6) {
+  let k = 1;
+  if (win) { if (t < win[0] || t > win[1]) { op(id + 'N', 0); return; } k = t < win[0] + .45 ? back(P(t, win[0], win[0] + .45)) : 1 - eo(P(t, win[1] - .3, win[1])); }
+  narrator(id, t, x, y, tx, ty, mouth, mood, s * Math.max(k, .001));
+  const w = Math.sin(t * 3) * .025, sq = `translate(0 -100) scale(${(1 + w).toFixed(3)} ${(1 - w).toFixed(3)}) translate(0 100)`;
+  tf(id + 'bw', sq); tf(id + 'bf', sq);
+  for (let i = 0; i < n; i++) { const a = t * .9 + i * Math.PI * 2 / n; place(id + 's' + i, Math.cos(a) * 400, -100 + Math.sin(a) * 380, .65 + .35 * Math.abs(Math.sin(t * 4 + i * 1.3)), t * 70 + i * 25); }
+}
+
 // props
 // complete denture (front view). id is the outer group, so tf/place can move it.
 const denture = (id, s = 1, x = 0, y = 0, r = 0) => `<g id="${id}" transform="translate(${x} ${y}) rotate(${r})"><g transform="scale(${s})">${[-3, -2, -1, 0, 1, 2, 3].map(i => `<rect x="${i * 17 - 8}" y="${-16 + Math.abs(i) * 2}" width="16" height="${30 - Math.abs(i) * 3}" rx="5" fill="#fff" stroke="${OL}" stroke-width="4"/>`).join('')}<path d="M-68 -6 Q-72 -42 -40 -46 Q0 -54 40 -46 Q72 -42 68 -6 Q34 -12 0 -10 Q-34 -12 -68 -6Z" fill="#e58a9a" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/></g></g>`;
