@@ -3,7 +3,7 @@
   "sources": [
     {
       "path": ".dentcast/workflows/global/repo-conventions.md",
-      "sha256": "ae49a6598d2762ecfc6ed2539fefa311ce861987f3921d2d531c9630c965955d",
+      "sha256": "d05a49275176ae185e06621c06c76247344df919dd981f0f0ece1243bdfc8522",
       "sections": [
         {
           "id": "repo-sections",

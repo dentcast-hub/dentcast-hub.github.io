@@ -332,6 +332,13 @@ def draft(item, from_files=False):
 
     # 07 — hashtags, pillar, pulse (each a known one-line pattern; the line is the origin)
     l07 = lines_of(item, "07-ورودی‌ها.md") or []
+    # 07 — Share Hub only: whose piece the landing row names, «(مطلبی از <name>)»
+    # (an editorial choice per item: the founder, or the source's author). No line:
+    # publish day uses the founder (queue_apply.SHAREHUB_DEFAULT_CREDIT), never the previous row.
+    if d["category"]["value"] == "sharehub":
+        lc = next(((k, m.group(1)) for k, l in enumerate(l07, 1)
+                   for m in [re.match(r"^\s*-\s*فهرست مرور منابع:\s*مطلبی از\s*«([^»]+)»\s*$", l)] if m), None)
+        d["landing_credit"] = V(lc[1], f"07-ورودی‌ها.md:{lc[0]}") if lc else V(None, "default: the founder")
     title = d["title_fa"]["value"]
     tags, pillar, sub, pulse = None, None, None, None
     in_pulse = in_pillar = False
@@ -850,7 +857,8 @@ REQUIRED_BY_CATEGORY = {
 # the agent writes no text on publish day (queue-route.md).
 PAGE_TEXT = {"title_fa", "caption_fa", "title_en", "caption_en", "body_en", "pulse", "keywords", "hashtags",
              "credit", "explore_49", "backlinks_47", "links_48", "alt_fa", "alt_en", "caption_fa", "caption_en",
-             "alt_headline_fa", "alt_headline_en", "article_section", "keywords_fa", "keywords_en"}
+             "alt_headline_fa", "alt_headline_en", "article_section", "keywords_fa", "keywords_en",
+             "landing_credit"}
 # Structural keys: a fixed vocabulary of the manifest, never words on a line.
 STRUCTURAL = {"from", "mode", "n"}
 

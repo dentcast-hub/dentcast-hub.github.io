@@ -8,7 +8,7 @@ import { pool } from '../src/db.js';
 import { config } from '../src/config.js';
 import {
   QP_TYPES, signV4, renderBody, renderPage, brainEntry, appendBrainEntry, replaceBrainEntry, setSiteStore,
-  setEnabled, faNumberWords, faOrdinalWords, landingFor, pulseFor, applyPulse, PULSE_LINES, BRAIN_KEY, LEDGER_KEY, TEMPLATE_KEY, type SiteStore, type QpType,
+  setEnabled, faNumberWords, faOrdinalWords, faDigits, landingFor, applyLanding, NUM_SLOT, pulseFor, applyPulse, PULSE_LINES, BRAIN_KEY, LEDGER_KEY, TEMPLATE_KEY, type SiteStore, type QpType,
 } from '../src/services/quick-publish.js';
 
 const repo = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -130,8 +130,25 @@ describe('quick publish — pure parts', () => {
     expect(landingFor('chairside', 47, 'Chairside 9 — عنوان').line).toBe('<li><a href="chairside-47.html">ویزیت ۴۷ — عنوان</a></li>');
     expect(landingFor('chairside', 47, 'ویزیت ۹ — عنوان').line).toBe('<li><a href="chairside-47.html">ویزیت ۴۷ — عنوان</a></li>');
     expect(landingFor('chairside', 47, 'عنوان ساده').line).toContain('>ویزیت ۴۷ — عنوان ساده<');
-    expect(landingFor('meta', 23, 'متانوت آزمایشی: عنوان').line).toBe('<li><a href="meta-23.html">ایدهٔ بیست\u200cوسوم: عنوان</a></li>');
-    expect(landingFor('meta', 23, 'عنوان').line).toContain('>ایدهٔ بیست\u200cوسوم: عنوان<');
+    expect(landingFor('meta', 23, 'متانوت آزمایشی: عنوان').line).toBe('<li><a href="meta-23.html">ایدهٔ ۲۳ — عنوان</a></li>');
+    expect(landingFor('meta', 23, 'ایدهٔ ۹ — عنوان').line).toBe('<li><a href="meta-23.html">ایدهٔ ۲۳ — عنوان</a></li>');
+    expect(landingFor('meta', 23, 'عنوان').line).toContain('>ایدهٔ ۲۳ — عنوان<');
+    expect(landingFor('chairside', 7, 'عنوان').line).toContain('>ویزیت ۷ — عنوان<');
+    expect(landingFor('clinical', 124, 'عنوان').line).toBe('<li><a href="insight-124.html">نکتهٔ کلینیکی ۱۲۴ — عنوان</a></li>');
+    expect(landingFor('sharehub', 68, 'عنوان').line).toBe(`<li><a href="share-68.html">مرور منابع ${NUM_SLOT} — عنوان (مطلبی از دکتر فواد شهابیان)</a></li>`);
+  });
+
+  it('numbers a landing line against its list: a page keeps its number, Share Hub takes the next place, old ledger lines are rebuilt', () => {
+    const share = '<ul>\n  <li><a href="share-2.html">مرور منابع ۳ — دوم</a></li>\n  <li><a href="/dentai/dentai-9.html">مرور منابع ۲ — قدیمی</a></li>\n'
+      + '  <li><a href="share-1.html">مرور منابع ۱ — اول</a></li>\n</ul>\n';
+    const added = applyLanding(share, landingFor('sharehub', 3, 'سوم'))!;
+    expect(added).toBe(share.replace('<ul>\n', '<ul>\n  <li><a href="share-3.html">مرور منابع ۴ — سوم (مطلبی از دکتر فواد شهابیان)</a></li>\n'));
+    const edited = applyLanding(added, { file: 'sharehub/index.html', href: 'share-3.html', order: 'top', line: '<li><a href="share-3.html">سوم، ویرایش‌شده</a></li>' })!;
+    expect(edited).toBe(added.replace('— سوم (مطلبی از دکتر فواد شهابیان)<', '— سوم، ویرایش‌شده<'));
+    const meta = '<ul>\n  <li><a href="meta-2.html">ایدهٔ ۲ — دو</a></li>\n  <li><a href="meta-1.html">ایدهٔ ۱ — یک</a></li>\n</ul>\n';
+    // a MetaNote line stored in the old ordinal form, with the old «bottom» order, still goes on top, numbered
+    expect(applyLanding(meta, { file: 'metanotes/index.html', href: 'meta-3.html', order: 'bottom', line: '<li><a href="meta-3.html">ایدهٔ سوم: سه</a></li>' }))
+      .toBe(meta.replace('<ul>\n', '<ul>\n  <li><a href="meta-3.html">ایدهٔ ۳ — سه</a></li>\n'));
   });
 
   it('appends at the absolute tail of the real brain without touching a byte before it', () => {
@@ -440,7 +457,7 @@ describe('quick publish — admin routes', () => {
     expect(r.json().restored).toEqual([]);
     expect(store.files.get(item.path.slice(1))!.toString()).toMatch(/<h1>[^]*?نکتهٔ نیمه‌کاره<\/h1>/);
     expect(brainOf().filter(e => e.id === item.id)).toHaveLength(1);
-    expect(store.files.get('insight/index.html')!.toString()).toContain(`<a href="insight-${item.n}.html">نکتهٔ نیمه‌کاره</a>`);
+    expect(store.files.get('insight/index.html')!.toString()).toContain(`<a href="insight-${item.n}.html">نکتهٔ کلینیکی ${faDigits(item.n)} — نکتهٔ نیمه‌کاره</a>`);
     expect((await restoreOf(item.id)).json().restored).toEqual([]);
   });
 
@@ -737,9 +754,10 @@ describe('quick publish — admin routes', () => {
       const { item } = (await post(input('نکتهٔ تازهٔ فهرست'))).json();
       expect(item.n).toBe(topN + 1);
       const href = `insight-${item.n}.html`;
-      expect(item.landing).toMatchObject({ file: 'insight/index.html', href, order: 'top', line: `<li><a href="${href}">نکتهٔ تازهٔ فهرست</a></li>` });
+      const label = `نکتهٔ کلینیکی ${faDigits(item.n)} — نکتهٔ تازهٔ فهرست`;
+      expect(item.landing).toMatchObject({ file: 'insight/index.html', href, order: 'top', line: `<li><a href="${href}">${label}</a></li>` });
       const after = store.files.get('insight/index.html')!.toString();
-      const newLine = `${indent}<li><a href="${href}">نکتهٔ تازهٔ فهرست</a></li>${eol}`;
+      const newLine = `${indent}<li><a href="${href}">${label}</a></li>${eol}`;
       expect(after).toContain(newLine + topLine.replace(/\r$/, '') + (eol === '\r\n' ? '\r' : ''));
       expect(after.replace(newLine, '')).toBe(original);
 
@@ -796,7 +814,7 @@ describe('quick publish — admin routes', () => {
       expect(store.files.get('index.html')!.toString()).toBe('<html>no pulse</html>');
     });
 
-    it('appends a meta item after the highest meta line, labelled «ایدهٔ <ordinal>: …»', async () => {
+    it('puts a meta item directly above the highest meta line, labelled «ایدهٔ <number> — …»', async () => {
       const original = landingFile('metanotes');
       store.files.set('metanotes/index.html', Buffer.from(original));
       const topN = Math.max(...[...original.matchAll(/<li><a href="meta-(\d+)\.html">/g)].map(m => Number(m[1])));
@@ -804,17 +822,33 @@ describe('quick publish — admin routes', () => {
       expect(r.statusCode).toBe(200);
       const { item } = r.json();
       expect(item.n).toBe(topN + 1);
-      expect(item.landing.order).toBe('bottom');
-      expect(item.landing.line).toBe(`<li><a href="meta-${item.n}.html">ایدهٔ ${faOrdinalWords(item.n)}: عنوان متا</a></li>`);
-      if (item.n === 23) expect(item.landing.line).toContain('ایدهٔ بیست‌وسوم: عنوان متا');
+      expect(item.landing.order).toBe('top');
+      expect(item.landing.line).toBe(`<li><a href="meta-${item.n}.html">ایدهٔ ${faDigits(item.n)} — عنوان متا</a></li>`);
       const after = store.files.get('metanotes/index.html')!.toString();
       const prevLine = lineOf(original, `meta-${topN}.html`);
       const indent = prevLine.match(/^[ \t]*/)![0];
       const eol = prevLine.endsWith('\r') ? '\r\n' : '\n';
-      const idx = after.indexOf(prevLine);
-      expect(after.slice(idx + prevLine.length - (eol === '\r\n' ? 1 : 0))).toMatch(
-        new RegExp('^' + eol.replace(/\r/g, '\\r').replace(/\n/g, '\\n') + indent + '<li><a href="meta-' + item.n + '\\.html">'));
-      expect(after.replace(`${indent}${item.landing.line}${eol}`, '')).toBe(original);
+      const newLine = `${indent}${item.landing.line}${eol}`;
+      expect(after).toContain(newLine + prevLine);
+      expect(after.replace(newLine, '')).toBe(original);
+    });
+
+    it('stores the Share Hub line as written (numbered), never the {#} slot, and edits keep the number', async () => {
+      const original = landingFile('sharehub');
+      store.files.set('sharehub/index.html', Buffer.from(original));
+      const toN = (s: string) => Number(s.replace(/[۰-۹]/g, d => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d))));
+      const top = Math.max(...[...original.matchAll(/<li><a href="[^"]*">مرور منابع ([۰-۹]+) — /g)].map(m => toN(m[1])));
+      const r = await post({ type: 'sharehub', title: 'خوانش تازه', caption: 'کپشن کوتاه برای خوانش', body });
+      expect(r.statusCode).toBe(200);
+      const { item } = r.json();
+      expect(item.landing.line).toBe(`<li><a href="share-${item.n}.html">مرور منابع ${faDigits(top + 1)} — خوانش تازه (مطلبی از دکتر فواد شهابیان)</a></li>`);
+      expect(JSON.stringify(item)).not.toContain(NUM_SLOT);
+      expect(store.files.get('quick-publish/ledger.json')!.toString()).not.toContain(NUM_SLOT);
+      const ed = await app.inject({ method: 'PUT', url: `/admin/quick-publish/${item.id}`, headers, payload: { type: 'sharehub', title: 'خوانش ویرایش', caption: 'کپشن کوتاه برای خوانش', body } });
+      expect(ed.statusCode).toBe(200);
+      expect(ed.json().item.landing.line).toContain(`مرور منابع ${faDigits(top + 1)} — خوانش ویرایش`);
+      const after = store.files.get('sharehub/index.html')!.toString();
+      expect(after.split(`href="share-${item.n}.html"`)).toHaveLength(2);
     });
 
     it('publishes fine without a landing file, with item.landing null', async () => {

@@ -128,10 +128,45 @@ def replace_entry(text: str, before: dict, after: dict):
     return out
 
 
+NUM_SLOT = '{#}'
+# Each section's row label, by file stem: «<label> <Persian digits> — <title>».
+ROW_LABELS = {'insight-': 'نکتهٔ کلینیکی', 'chairside-': 'ویزیت', 'meta-': 'ایدهٔ', 'share-': 'مرور منابع'}
+FA_DIGITS = str.maketrans('0123456789', '۰۱۲۳۴۵۶۷۸۹')
+FA_TO_ASCII = str.maketrans('۰۱۲۳۴۵۶۷۸۹', '0123456789')
+
+
+def numbered_line(text: str, landing: dict) -> str:
+    """Same rule as numberedLine in plus-api/src/services/quick-publish.ts: whatever
+    label a ledger line carries (the current form, a line stored before every row was
+    numbered, or NUM_SLOT), it is rebuilt as «<label> <number> — <title>». A page
+    already in the list keeps the number its line has there; a new page gets its own
+    number, or on Share Hub the highest number in the list plus one."""
+    hm = re.fullmatch(r'(.*?)(\d+)\.html', landing['href'])
+    label = ROW_LABELS.get(hm.group(1)) if hm else None
+    lm = re.fullmatch(r'(<li><a href="[^"]*">)(.*)(</a></li>)', landing['line'], re.S)
+    if not (hm and label and lm):
+        return landing['line']
+    body = re.sub(r'^' + re.escape(label) + r'\s*(?:[0-9۰-۹]+|' + re.escape(NUM_SLOT) + r')?\s*[—–:-]\s*', '', lm.group(2), count=1)
+    if hm.group(1) == 'meta-':
+        body = re.sub(r'^(?:ایدهٔ|متانوت)[^:<—]*:\s*', '', body, count=1)
+    own = re.search(r'<li><a href="' + re.escape(landing['href']) + r'">' + re.escape(label) + r' ([۰-۹]+) — ', text)
+    if own:
+        num = own.group(1)
+    elif hm.group(1) == 'share-':
+        nums = [int(m.group(1).translate(FA_TO_ASCII))
+                for m in re.finditer(r'<li><a href="[^"]*">' + re.escape(label) + r' ([۰-۹]+) — ', text)]
+        num = str(max(nums) + 1 if nums else 1).translate(FA_DIGITS)
+    else:
+        num = hm.group(2).translate(FA_DIGITS)
+    return f'{lm.group(1)}{label} {num} — {body}{lm.group(3)}'
+
+
 def apply_landing(text: str, landing: dict):
-    """Same rule as applyLanding in plus-api/src/services/quick-publish.ts: replace the
-    page's own line, else place it next to the section's highest-numbered page (above
-    for newest-first lists, below for MetaNote), keeping that line's indent and ending."""
+    """Same rule as applyLanding in plus-api/src/services/quick-publish.ts: number the
+    line (numbered_line), then replace the page's own line, else place it directly above
+    the section's highest-numbered page (every list is newest first, whatever `order` an
+    older ledger line carries), keeping that line's indent and ending."""
+    landing = dict(landing, line=numbered_line(text, landing))
     own = re.compile(r'<li><a href="' + re.escape(landing['href']) + r'">[^\n]*?</li>')
     if own.search(text):
         return own.sub(lambda _m: landing['line'], text, count=1)
@@ -145,11 +180,9 @@ def apply_landing(text: str, landing: dict):
     at = best[1]
     start = text.rfind('\n', 0, at) + 1
     nl = text.find('\n', at)
-    end = len(text) if nl < 0 else nl + 1
     eol = '\r\n' if nl > 0 and text[nl - 1] == '\r' else '\n'
     indent = re.match(r'[ \t]*', text[start:at]).group(0)
-    line = indent + landing['line'] + eol
-    return text[:start] + line + text[start:] if landing['order'] == 'top' else text[:end] + line + text[end:]
+    return text[:start] + indent + landing['line'] + eol + text[start:]
 
 
 def apply_pulse(text: str, pulse: dict, is_new: bool):
