@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<!-- Starter clip: copy this file and toon-engine.js to the agent's scratch folder, edit LINES, SCENES and render(). -->
+<style>
+@font-face{font-family:V;src:url(../../fonts/Vazirmatn-Medium.woff2);font-weight:500}
+@font-face{font-family:V;src:url(../../fonts/Vazirmatn-Bold.woff2);font-weight:700}
+@font-face{font-family:V;src:url(../../fonts/Vazirmatn-Black.woff2);font-weight:900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1d1b22;font-family:V,sans-serif}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden}
+svg#v{position:absolute;left:0;top:0}
+svg text{font-family:V;font-weight:900}
+/* caption: inside the Instagram safe zone (top 1180, right edge clear of the icon column) */
+#cap{position:absolute;left:60px;right:140px;top:1180px;text-align:center}
+#cap span.box{display:inline-block;max-width:800px;background:rgba(24,22,28,.93);color:#f2f2f2;border-radius:26px;padding:14px 36px 20px;font-size:58px;font-weight:900;line-height:1.45}
+#cap b{color:#5fc9a4;font-weight:900}
+#chip{position:absolute;left:50%;top:250px;transform:translateX(-50%);background:#23212a;border:5px solid #d9534f;border-radius:22px;
+ color:#f2f2f2;font-size:46px;font-weight:900;padding:10px 34px 14px;white-space:nowrap;box-shadow:0 8px 0 rgba(0,0,0,.25)}
+#chip b{color:#e0524d;font-size:54px;margin-right:14px}
+#fade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="st">
+<svg id="v" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<div id="chip"></div>
+<div id="cap"></div>
+<div id="fade"></div>
+</div>
+<script src="toon-engine.js"></script>
+<script>
+// ===== timeline: times come from the retimed voice (README.md, «صدا») =====
+const LINES=[
+ [0,  [["دکتر اصغر مطمئنه.","مطمئنه"],["همیشه مطمئنه.","همیشه",1.4]]],
+ [3,  [["صغرا خانم هم مطمئنه","صغرا"],["که اسم رو درست نوشته.","درست",4.3]]],
+ [6,  [["آقا مخمود؟","مخمود"]]],
+];
+const END=9;
+
+// ===== scenes: one <g> per scene, each with its own camera group =====
+let S=SVG_DEFS;
+S+=`<g id="s0"><g id="c0">${SET.operatory()}<g id="DRroot">${person('DR',DR_ASGHAR)}</g>${chairPatient('PL')}</g></g>`;
+S+=`<g id="s1" opacity="0"><g id="c1">${SET.reception()}<g id="SEroot">${person('SE',SOGHRA)}</g>${SET.receptionDesk('r','نام بیمار:','مخمود')}</g></g>`;
+S+=`<g id="s2" opacity="0"><g id="c2">${SET.waiting()}<g id="PAroot">${person('PA',MAHMOUD)}</g>${bubble('bw','آقای مخمود؟',30,560,62,60)}</g></g>`;
+$('v').innerHTML=S;
+
+function render(t){
+ const k=caption(LINES,END,t), lt=t-LINES[k][0];
+ chip('');                                  // or chip(`سرنخ:<b>${FA(k)}</b>`)
+ for(let i=0;i<LINES.length;i++)op('s'+i,i===k?1:0);
+ cutFlash(lt);
+ if(k===0){
+  place('DRroot',560,1100);F('DR','proud',-.6,.4);
+  arm('DR','L',-150,-50,1);arm('DR','R',lerp(70,120,eo(P(lt,1.2,1.6))),lerp(-30,-200,eo(P(lt,1.2,1.6))),-1);
+  place('PLroot',560,1150);reclinePatient('PL',-70);F('PL','worried',.6,-.4);arm('PL','L',-40,-60,1);arm('PL','R',40,-40,-1);
+  cam('c0',450,1000,1.3);
+ }
+ if(k===1){
+  place('SEroot',500,1190);F('SE',lt>1.3?'proud':'neutral',.5,.4);
+  const fr=t*12;arm('SE','L',-50+Math.sin(fr)*4,-60,1);arm('SE','R',60+Math.cos(fr)*4,-60,-1);
+  cam('c1',560,960,1.3);
+ }
+ if(k===2){
+  const w=P(lt,.4,2.2);place('PAroot',lerp(-100,540,w),1190);legs('PA',170,w>0&&w<1?Math.sin(t*12)*.35:0,w>0?t*12:0);
+  F('PA',lt>.2?'confused':'neutral',.8,0);arm('PA','L',-70,-30,1);arm('PA','R',70,-30,-1);
+  op('bw',lt>.05&&lt<2?1:0);fitBubble('bw');
+  cam('c2',540,920,1.12);
+ }
+}
+window.render=render;window.END=END;
+document.fonts.ready.then(()=>render(0));
+</script>
+</body>
+</html>
