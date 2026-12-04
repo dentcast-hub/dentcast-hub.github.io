@@ -1003,6 +1003,36 @@ class MetaNoteGoldenReplayTests(unittest.TestCase):
         qa.landing_row(w, "metanote", 22, 21, self.m["title_fa"], "رابردم موقع تراش فضای پست؛ سؤالی که کسی درست اندازه‌اش نگرفته")
         self.assertEqual(w.files["metanotes/index.html"].decode("utf-8"), before)
 
+    def test_landing_rows_newest_first_numbered_and_quote_safe(self):
+        """Every feed: the new row goes on top as «<label> <number> — <title>», a second
+        publish chains, and a title with " & < > survives (MetaNote ItemList JSON too)."""
+        class W:
+            files = {}
+            def __init__(s): s.files = {}
+            def text(s, rel): return s.files.get(rel) or (ROOT / rel).read_bytes().decode("utf-8")
+            def put(s, rel, x): s.files[rel] = x
+        import re as _r
+        for cat, c in qa.CATEGORIES.items():
+            doc = (ROOT / c["landing"]).read_bytes().decode("utf-8")
+            m0 = _r.search(r'<li><a href="%s(\d+)\.html">%s ([۰-۹]+) — ([^<]*)</a></li>' % (c["stem"], c["row_label"]), doc)
+            n, num, tail = int(m0.group(1)), m0.group(2), m0.group(3)
+            prev_title = _r.sub(r" \(مطلبی از[^)]*\)$", "", tail)
+            w = W()
+            t1 = 'الف "ب" & <ج>'
+            qa.landing_row(w, cat, n + 1, n, t1, prev_title)
+            qa.landing_row(w, cat, n + 2, n + 1, "دوم", t1)
+            new = w.files[c["landing"]]
+            rows = _r.findall(r'<li><a href="%s(\d+)\.html">([^<]*)</a></li>' % c["stem"], new)
+            self.assertEqual([int(r[0]) for r in rows[:3]], [n + 2, n + 1, n], cat)
+            base = qa.fa_digits(int(num.translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹", "0123456789"))))
+            self.assertTrue(rows[2][1].startswith(f"{c['row_label']} {base} — "), cat)
+            self.assertTrue(rows[1][1].startswith(f"{c['row_label']} "), cat)
+            self.assertIn("&amp; &lt;ج&gt;", rows[1][1])
+            self.assertEqual(len(new.replace("\r\n", "\n").split("\n")), len(doc.replace("\r\n", "\n").split("\n")) + 2
+                             + (12 if cat == "metanote" else 0), cat)
+            if cat == "metanote":
+                self.assertIn('"numberOfItems": %d,' % (n + 2), new)
+
 
 class QueueRefTests(unittest.TestCase):
     def test_unpublished_sibling_is_not_linked(self):

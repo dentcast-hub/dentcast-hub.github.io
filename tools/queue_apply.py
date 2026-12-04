@@ -1397,14 +1397,14 @@ def metanote_itemlist(w, n, prev_n, title):
     c = CATEGORIES["metanote"]
     rel = c["landing"]
     doc = w.text(rel)
-    mm = re.search(r'(\{(\r?\n)([ \t]*)"@type": "ListItem",\r?\n[ \t]*"position": %d,\r?\n[ \t]*"name": "[^"]*",\r?\n'
+    mm = re.search(r'(\{(\r?\n)([ \t]*)"@type": "ListItem",\r?\n[ \t]*"position": %d,\r?\n[ \t]*"name": "(?:[^"\\]|\\.)*",\r?\n'
                    r'[ \t]*"url": "https://dentcast\.org/metanotes/meta-%d\.html"\r?\n[ \t]*\})' % (prev_n, prev_n), doc)
     if not mm:
         refuse("LANDING_ROW", f"{rel}: ItemList entry for meta-{prev_n} not found")
     blk = mm.group(1)
     name = json.dumps(f"{c['row_label']} {fa_digits(n)} — {title}", ensure_ascii=False)
     new = re.sub(r'"position": %d,' % prev_n, f'"position": {n},', blk)
-    new = re.sub(r'"name": "[^"]*",', lambda _: f'"name": {name},', new)
+    new = re.sub(r'"name": "(?:[^"\\]|\\.)*",', lambda _: f'"name": {name},', new)
     new = new.replace(f"meta-{prev_n}.html", f"meta-{n}.html")
     k = mm.end()
     lead = re.search(r"(\r?\n[ \t]*)\{$", doc[:mm.start() + 1])
