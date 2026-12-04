@@ -6,9 +6,9 @@
 // things depending on where you found it.
 //
 // Everything here is presentational + one inline editor. No page owns a copy.
-import { el, renderNoteLines } from './util.js?v=268';
-import { api } from './api.js?v=268';
-import { LABELS, PALETTE } from './config.js?v=268';
+import { el, renderNoteLines } from './util.js?v=269';
+import { api } from './api.js?v=269';
+import { LABELS, PALETTE } from './config.js?v=269';
 
 export const labelFa = (k) => (LABELS.find((l) => l.key === k) || {}).fa || '';
 

@@ -12,8 +12,8 @@
     "hash": "6cddfb4bade90d11"
   },
   "/dc-nav.js": {
-    "v": 370,
-    "hash": "cf5d8d69e8957c87"
+    "v": 371,
+    "hash": "883d3aa0b40dba10"
   },
   "/dc-theme.css": {
     "v": 28,
@@ -64,28 +64,28 @@
     "hash": "4c84f002f6560161"
   },
   "/plus/js/dashboard-page.js": {
-    "v": 127,
-    "hash": "c479445452c93a1a"
+    "v": 128,
+    "hash": "8ae8dafb18aa0e22"
   },
   "/plus/js/desboard-page.js": {
     "v": 49,
     "hash": "ad64042fcfd0f2c8"
   },
   "/plus/js/exam-page.js": {
-    "v": 59,
-    "hash": "af4632ccc25fb4b1"
+    "v": 60,
+    "hash": "1c32072577f361b6"
   },
   "/plus/js/highlights-page.js": {
     "v": 97,
     "hash": "52d65b3971fbb873"
   },
   "/plus/js/pathway-page.js": {
-    "v": 97,
-    "hash": "a2bbf06964e6bc80"
+    "v": 98,
+    "hash": "1d7d6cf51f25c540"
   },
   "/plus/js/pathways-page.js": {
-    "v": 97,
-    "hash": "efb41465ec5cd076"
+    "v": 98,
+    "hash": "478f94e3edecb3bc"
   },
   "/plus/js/pay-result-page.js": {
     "v": 70,
@@ -132,12 +132,12 @@
     "hash": "b10a5a624e723b24"
   },
   "dc-nav.js:V": {
-    "v": 329,
-    "hash": "e5ecf0f47da4e9d7"
+    "v": 330,
+    "hash": "a5931118ff2182fa"
   },
   "modules:M": {
-    "v": 268,
-    "hash": "882cc1dee7695f8d"
+    "v": 269,
+    "hash": "ffe59c100e94fae7"
   },
   "spot.js:SPOT_V": {
     "v": 100,
