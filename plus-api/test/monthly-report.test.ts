@@ -344,12 +344,15 @@ describe('GET /report/monthly', () => {
     const uid = await userId();
     await pool.query(
       `insert into achievement_announcements (user_id, badge_key, level, announced_at) values
-         ($1, $2, 2, $3), ($1, $4, 1, $5), ($1, 'no-such-badge', 1, $3)`,
+         ($1, $2, 1, $3), ($1, $4, 0, $5), ($1, 'no-such-badge', 1, $3)`,
       [uid, LEVELED_BADGE.key, inside(W, 4), ONESHOT_BADGE.key, inside(W, 6)],
     );
     const body = (await get(`/report/monthly?month=${PREV}`)).json();
     expect(body.badges).toHaveLength(2);
-    expect(body.badges[0]).toMatchObject({ key: LEVELED_BADGE.key, level: 2, metal: LEVELED_BADGE.levels![1].tier, title_fa: LEVELED_BADGE.title_fa });
+    // `level` is the ledger's 0-based index (achievement-sync.ts stores
+    // evaluateBadge's level), so 1 is the catalog's second level, and a
+    // one-shot badge is filed at 0.
+    expect(body.badges[0]).toMatchObject({ key: LEVELED_BADGE.key, level: 1, metal: LEVELED_BADGE.levels![1].tier, title_fa: LEVELED_BADGE.title_fa });
     expect(body.badges[1]).toMatchObject({ key: ONESHOT_BADGE.key, metal: null });
   });
 });

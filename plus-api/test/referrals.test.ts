@@ -1,9 +1,11 @@
 // کد معرف (services/referrals.ts). Design ledger: .dentcast/referral-handoff.md.
 // These tests pin the decisions the handoff locks: the code format, the
 // first-purchase-only claim window, the referrer's credit existing ONLY once
-// the referred account has actually paid, the flat ٪۱۰/٪۵ split, and that the
-// per-purchase cap (CREDIT_CAP_PERCENT) still governs referral credits the
-// same as every other source.
+// the referred account has actually paid, the ٪۲۰/٪۱۰ split (founder,
+// 2026-12-04: the referred side a WHOLE credit on its first purchase, the
+// referrer's an ordinary box credit), and that the per-purchase cap
+// (CREDIT_CAP_PERCENT) still governs the referrer's credits the same as every
+// other box credit.
 import crypto from 'node:crypto';
 import { describe, it, expect, beforeEach, afterAll, vi, afterEach } from 'vitest';
 import type { FastifyInstance } from 'fastify';
@@ -199,11 +201,11 @@ describe('GET /referral/check — checkClaim', () => {
     const buyerCookie = await loginAs(app, REFERRED_PHONE);
     const buyerId = await userId(buyerCookie);
 
-    // Month one: the code works and takes ٪۱۰ off.
+    // Month one: the code works and takes ٪۲۰ off.
     const track = nextRequestOk();
     gatewayReplies(track);
     const first = await startPayment({ userId: buyerId, months: 6, referralCode: code });
-    expect(first.payment!.amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 10));
+    expect(first.payment!.amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 20));
     gatewayReplies(verifyOk(track.trackId, first.payment!.amount_rial));
     expect((await settlePayment(first.payment!.ref_id!)).outcome).toBe('activated');
 
@@ -278,7 +280,7 @@ describe('GET /referral/check — checkClaim', () => {
 /* -------------------------------------------------------- the till (payment) */
 
 describe('startPayment with a referral code', () => {
-  it('discounts the referred account’s first purchase by ٪۱۰, and stamps the row', async () => {
+  it('discounts the referred account’s first purchase by ٪۲۰, whole, and stamps the row', async () => {
     const referrerCookie = await loginAs(app, REFERRER_PHONE);
     const code = await mintCodeVia(referrerCookie, 'dentmaster');
     const referredCookie = await loginAs(app, REFERRED_PHONE);
@@ -287,12 +289,47 @@ describe('startPayment with a referral code', () => {
     gatewayReplies(nextRequestOk());
     const r = await startPayment({ userId: referredId, months: 6, referralCode: code });
     expect(r.ok).toBe(true);
-    expect(r.payment!.amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 10));
+    expect(r.payment!.amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 20));
 
     const row = (await pool.query(
       'select referred_percent, referrer_percent from referrals where referred_user_id = $1', [referredId],
     )).rows[0];
-    expect(row).toEqual({ referred_percent: 10, referrer_percent: 5 });
+    expect(row).toEqual({ referred_percent: 20, referrer_percent: 10 });
+  });
+
+  // Whole = outside the cap: the box still gives its ٪۱۰ beside it.
+  it('takes the referred ٪۲۰ outside the cap, beside a full box', async () => {
+    const code = await mintCodeVia(await loginAs(app, REFERRER_PHONE), 'dentmaster');
+    const referredId = await userId(await loginAs(app, REFERRED_PHONE));
+    await pool.query(
+      `insert into discount_grants (user_id, percent, label_fa) values ($1, 12, 'عیدی')`, [referredId],
+    );
+    gatewayReplies(nextRequestOk());
+    const r = await startPayment({ userId: referredId, months: 6, referralCode: code });
+    expect(r.payment!.amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 30));
+    // ...and the gift's ٪۲ waits for a later purchase.
+    expect(creditPercent(await availableCredits(referredId))).toBe(2);
+  });
+
+  // One whole credit per purchase: a larger one (here a ٪۳۰ first-purchase
+  // certificate grant) takes the slot, and the referral falls into the box —
+  // ٪۱۰ now, ٪۱۰ later, never lost.
+  it('falls into the box when a larger whole credit takes the purchase', async () => {
+    const code = await mintCodeVia(await loginAs(app, REFERRER_PHONE), 'dentmaster');
+    const referredId = await userId(await loginAs(app, REFERRED_PHONE));
+    await pool.query(
+      `insert into discount_grants (user_id, percent, kind, label_fa) values ($1, 30, 'certificate_first', 'گواهی')`,
+      [referredId],
+    );
+    const track = nextRequestOk();
+    gatewayReplies(track);
+    const r = await startPayment({ userId: referredId, months: 6, referralCode: code });
+    expect(r.payment!.amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 40));
+    gatewayReplies(verifyOk(track.trackId, r.payment!.amount_rial));
+    expect((await settlePayment(r.payment!.ref_id!)).outcome).toBe('activated');
+    const left = await availableCredits(referredId);
+    expect(left).toEqual([expect.objectContaining({ kind: 'referral', percent: 10 })]);
+    expect(left[0].outside_cap).toBeUndefined(); // no longer a first purchase: a box credit
   });
 
   it('rejects an invalid referral code as a 400, before touching the gateway', async () => {
@@ -306,7 +343,7 @@ describe('startPayment with a referral code', () => {
     expect(fetchMock).not.toHaveBeenCalled();
   });
 
-  it('gives the referrer nothing until the referred account actually pays, then ٪۵', async () => {
+  it('gives the referrer nothing until the referred account actually pays, then ٪۱۰', async () => {
     const referrerCookie = await loginAs(app, REFERRER_PHONE);
     const referrerId = await userId(referrerCookie);
     const code = await mintCodeVia(referrerCookie, 'dentmaster');
@@ -318,7 +355,7 @@ describe('startPayment with a referral code', () => {
     const start = await startPayment({ userId: referredId, months: 6, referralCode: code });
     expect(start.ok).toBe(true);
 
-    // Claimed, but not yet paid: the referrer's ٪۵ does not exist yet
+    // Claimed, but not yet paid: the referrer's ٪۱۰ does not exist yet
     // (decision 2.4 — the sole anti-farming rule).
     expect(await availableCredits(referrerId)).toHaveLength(0);
 
@@ -326,12 +363,21 @@ describe('startPayment with a referral code', () => {
     const settled = await settlePayment(start.payment!.ref_id!);
     expect(settled.outcome).toBe('activated');
 
+    // The referrer is told, with the percent stamped on THEIR referral row.
+    const { drainReferralNotifies } = await import('../src/services/referral-notify.js');
+    await drainReferralNotifies();
+    const note = await pool.query(
+      "select body from notification_log where user_id = $1 and kind = 'referral_bonus'", [referrerId],
+    );
+    expect(note.rows[0].body).toContain('٪۱۰ اعتبار');
+
     const referrerCredits = await availableCredits(referrerId);
     expect(referrerCredits).toHaveLength(1);
-    expect(referrerCredits[0]).toMatchObject({ percent: 5, kind: 'referral' });
+    expect(referrerCredits[0]).toMatchObject({ percent: 10, kind: 'referral' });
+    expect(referrerCredits[0].outside_cap).toBeUndefined(); // the referrer's side is a box credit
   });
 
-  it('banks ٪۱۵ across three settled referrals, but one purchase only spends the ٪۱۰ cap', async () => {
+  it('banks ٪۳۰ across three settled referrals, but one purchase only spends the ٪۱۰ cap', async () => {
     const referrerCookie = await loginAs(app, REFERRER_PHONE);
     const referrerId = await userId(referrerCookie);
     const code = await mintCodeVia(referrerCookie, 'dentmaster');
@@ -347,18 +393,17 @@ describe('startPayment with a referral code', () => {
       expect((await settlePayment(start.payment!.ref_id!)).outcome).toBe('activated');
     }
 
-    // All three banked: ٪۱۵ ready.
-    expect(creditPercent(await availableCredits(referrerId))).toBe(15);
+    // All three banked: ٪۳۰ ready.
+    expect(creditPercent(await availableCredits(referrerId))).toBe(30);
 
-    // The referrer buys for themself: only ٪۱۰ of it (two of the three ٪۵
-    // credits) prices this purchase — atomic, never sliced.
+    // The referrer buys for themself: only the cap of it prices this purchase.
     const track = nextRequestOk();
     gatewayReplies(track);
     const own = await startPayment({ userId: referrerId, months: 6 });
     expect(own.payment!.amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 10));
 
-    // The third ٪۵ survives, untouched, for next time.
-    expect(creditPercent(await availableCredits(referrerId))).toBe(5);
+    // The other ٪۲۰ survives for later purchases.
+    expect(creditPercent(await availableCredits(referrerId))).toBe(20);
   });
 
   it('stacks a «ستون» seat’s ٪۲۰ ON TOP of the referral credit cap: ٪۳۰', async () => {
@@ -377,7 +422,7 @@ describe('startPayment with a referral code', () => {
       gatewayReplies(verifyOk(track.trackId, start.payment!.amount_rial));
       expect((await settlePayment(start.payment!.ref_id!)).outcome).toBe('activated');
     }
-    expect(creditPercent(await availableCredits(referrerId))).toBe(10); // exactly the cap
+    expect(creditPercent(await availableCredits(referrerId))).toBe(20); // twice the cap
 
     const track = nextRequestOk();
     gatewayReplies(track);
@@ -408,7 +453,7 @@ describe('startPayment with a referral code', () => {
     gatewayReplies(nextRequestOk());
     const r2 = await startPayment({ userId: referredId, months: 6 });
     expect(r2.ok).toBe(true);
-    expect(r2.payment!.amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 10));
+    expect(r2.payment!.amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 20));
   });
 });
 
@@ -424,9 +469,11 @@ describe('GET /pay/plans?ref=', () => {
       method: 'GET', url: `/pay/plans?ref=${code}`, headers: { cookie: referredCookie },
     });
     const body = res.json();
-    expect(body.referral).toEqual({ code, percent: 10 });
+    expect(body.referral).toEqual({ code, percent: 20, applied_percent: 20, whole: true });
     const six = body.plans.find((p: { months: number }) => p.months === 6);
-    expect(six.amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 10));
+    expect(six.amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 20));
+    // The code is reported in `referral`, never folded into the account's own credits.
+    expect(body.onetime_discount).toBeNull();
 
     const count = await pool.query('select count(*)::int as n from referrals');
     expect(count.rows[0].n).toBe(0);
@@ -467,8 +514,9 @@ describe('next_purchase_percent parity', () => {
 // Founder's call, 2026-08-13: there is no gateway on this rail to apply a
 // percentage later, so the figure the buyer is told to transfer has to BE the
 // discounted one — a buyer who sends the list price has simply overpaid, and
-// getting it back is a conversation. The referrer collects their ٪۵ on
-// approval, same as the gateway.
+// getting it back is a conversation. The referred percent applies WHOLE here
+// too (it is a first purchase by definition), and the referrer collects their
+// ٪۱۰ on approval, same as the gateway.
 describe('POST /pay/bank-transfer with a referral code', () => {
   const claimBank = (cookie: string, body: Record<string, unknown>) => app.inject({
     method: 'POST', url: '/pay/bank-transfer', headers: { cookie }, payload: { months: 6, ...body },
@@ -486,7 +534,7 @@ describe('POST /pay/bank-transfer with a referral code', () => {
     const res = await claimBank(buyerCookie, { referral_code: code });
     expect(res.statusCode).toBe(200);
     expect(res.json()).toMatchObject({
-      amount_rial: discountedRial(SIX_MONTH_RIAL, 10),
+      amount_rial: discountedRial(SIX_MONTH_RIAL, 20),
       list_amount_rial: SIX_MONTH_RIAL,
       referral_applied: true,
     });
@@ -496,7 +544,7 @@ describe('POST /pay/bank-transfer with a referral code', () => {
       method: 'GET', url: '/pay/bank-transfer', headers: { cookie: buyerCookie },
     });
     expect(back.json().redemption).toMatchObject({
-      amount_rial: discountedRial(SIX_MONTH_RIAL, 10), referral_applied: true,
+      amount_rial: discountedRial(SIX_MONTH_RIAL, 20), referral_applied: true,
     });
   });
 
@@ -514,7 +562,7 @@ describe('POST /pay/bank-transfer with a referral code', () => {
     expect(rows.rows[0].n).toBe(0);
   });
 
-  it('pays the referrer their ٪۵ once the transfer is APPROVED, and not before', async () => {
+  it('pays the referrer their ٪۱۰ once the transfer is APPROVED, and not before', async () => {
     const referrerCookie = await loginAs(app, REFERRER_PHONE);
     const referrerId = await userId(referrerCookie);
     const code = await mintCodeVia(referrerCookie, 'dentmaster');
@@ -524,14 +572,14 @@ describe('POST /pay/bank-transfer with a referral code', () => {
     expect(creditPercent(await availableCredits(referrerId))).toBe(0);
 
     await approve(res.json().reference);
-    expect(creditPercent(await availableCredits(referrerId))).toBe(5);
+    expect(creditPercent(await availableCredits(referrerId))).toBe(10);
   });
 
   // The double-dip this rail could not otherwise close: discount_redemptions
   // needs a payments row, and a bank transfer never writes one, so without
-  // gift_redemptions.referral_id the ٪۱۰ would come off the transfer AND still
+  // gift_redemptions.referral_id the ٪۲۰ would come off the transfer AND still
   // be sitting unspent for the buyer's next gateway purchase.
-  it('holds the ٪۱۰ while the claim lives, and releases it if the claim is rejected', async () => {
+  it('holds the ٪۲۰ while the claim lives, and releases it if the claim is rejected', async () => {
     const code = await mintCodeVia(await loginAs(app, REFERRER_PHONE), 'dentmaster');
     const buyerCookie = await loginAs(app, REFERRED_PHONE);
     const buyerId = await userId(buyerCookie);
@@ -546,8 +594,10 @@ describe('POST /pay/bank-transfer with a referral code', () => {
       "update gift_redemptions set status = 'rejected' where reference = $1",
       [res.json().reference],
     );
-    // A sale that never happened must not cost the buyer their one-time ٪۱۰.
-    expect(creditPercent(await availableCredits(buyerId))).toBe(10);
+    // A sale that never happened must not cost the buyer their one-time ٪۲۰ —
+    // still whole, since they have still never paid.
+    expect(creditPercent(await availableCredits(buyerId))).toBe(20);
+    expect((await availableCredits(buyerId))[0].outside_cap).toBe(true);
   });
 });
 
@@ -559,7 +609,7 @@ describe('POST /pay/bank-transfer with a referral code', () => {
 // while /pay/plans read through availableCredits()' `spentSources` filter and
 // quoted the truth. Two screens, two numbers, one account.
 describe('GET /referral — earned vs spent vs available', () => {
-  /** Give `code`'s owner one settled ٪۵ by having `phone` buy with it. */
+  /** Give `code`'s owner one settled credit by having `phone` buy with it. */
   async function referAndBuy(phone: string, code: string): Promise<void> {
     const cookie = await loginAs(app, phone);
     const uid = await userId(cookie);
@@ -579,14 +629,17 @@ describe('GET /referral — earned vs spent vs available', () => {
 
     await referAndBuy(REFERRED_PHONE, code);
     await referAndBuy(REFERRED2_PHONE, code);
+    // Stamped at ٪۷ each (as a re-tune between claims could leave them), so
+    // the purchase below has to take one of them in part.
+    await pool.query('update referrals set referrer_percent = 7 where referrer_user_id = $1', [referrerId]);
 
     const before = await stats(referrerCookie);
     expect(before).toMatchObject({
       used_count: 2, purchased_count: 2,
-      earned_percent: 10, spent_percent: 0, available_percent: 10, next_purchase_percent: 10,
+      earned_percent: 14, spent_percent: 0, available_percent: 14, next_purchase_percent: 10,
     });
 
-    // The referrer now buys, consuming both ٪۵ credits.
+    // The referrer now buys: the cap, ٪۷ + ٪۳ of the second credit.
     const track = nextRequestOk();
     gatewayReplies(track);
     const own = await startPayment({ userId: referrerId, months: 6 });
@@ -596,14 +649,16 @@ describe('GET /referral — earned vs spent vs available', () => {
 
     const after = await stats(referrerCookie);
     expect(after).toMatchObject({
-      earned_percent: 10,        // what the code has ever been worth — never walks back
-      spent_percent: 10,         // ...and all of it is now gone
-      available_percent: 0,
-      next_purchase_percent: 0,  // the bug: this used to still say ٪۱۰
+      earned_percent: 14,        // what the code has ever been worth — never walks back
+      spent_percent: 10,         // ...the part a purchase took
+      available_percent: 4,      // ...and the rest of the partly spent credit
+      next_purchase_percent: 4,  // the old bug: this used to still say the full figure
     });
-    // And it agrees with the till, which is the whole point.
+    // And it agrees with the till, which is the whole point. (The purchase
+    // above minted a «ستون» seat in this empty database; the one-time part is
+    // what is compared.)
     const plans = await app.inject({ method: 'GET', url: '/pay/plans', headers: { cookie: referrerCookie } });
-    expect(plans.json().onetime_discount).toBeNull();
+    expect(plans.json().onetime_discount).toMatchObject({ percent: 4, box_percent: 4 });
   });
 
   it('a referral that never paid earns nothing (decision 2.4)', async () => {
@@ -623,9 +678,9 @@ describe('GET /referral — earned vs spent vs available', () => {
     const referrerId = await userId(referrerCookie);
     const code = await mintCodeVia(referrerCookie, 'dentmaster');
     await referAndBuy(REFERRED_PHONE, code);
-    expect((await stats(referrerCookie)).available_percent).toBe(5);
+    expect((await stats(referrerCookie)).available_percent).toBe(10);
 
-    // Open a payment of their own: the ٪۵ is now held by a pending row, so it
+    // Open a payment of their own: the ٪۱۰ is now held by a pending row, so it
     // must read as spent — the same definition availableCredits() uses, which
     // is what keeps this page and the pricing page from disagreeing.
     const track = nextRequestOk();
@@ -637,7 +692,7 @@ describe('GET /referral — earned vs spent vs available', () => {
     // back with no cleanup path to forget.
     await pool.query("update payments set status = 'failed' where id = $1", [own.payment!.id]);
     expect(await stats(referrerCookie)).toMatchObject({
-      spent_percent: 0, available_percent: 5, next_purchase_percent: 5,
+      spent_percent: 0, available_percent: 10, next_purchase_percent: 10,
     });
   });
 });

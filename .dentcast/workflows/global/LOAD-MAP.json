@@ -3,7 +3,7 @@
   "sources": [
     {
       "path": ".dentcast/workflows/global/repo-conventions.md",
-      "sha256": "89afa9b633d19b723435618abc547ea9576f5caf998256755c6b998e53a0211b",
+      "sha256": "fb30e65051fb2d8ca1c82953608844274c0f055e169d4566e9c56e146cf83909",
       "sections": [
         {
           "id": "repo-sections",
@@ -76,39 +76,39 @@
           "id": "pathway-certificate",
           "lines": [
             395,
-            573
+            572
           ],
           "core": false
         },
         {
           "id": "pathway-exam",
           "lines": [
-            574,
-            833
+            573,
+            832
           ],
           "core": false
         },
         {
           "id": "premium-shell",
           "lines": [
-            834,
-            890
+            833,
+            889
           ],
           "core": false
         },
         {
           "id": "audio-hub",
           "lines": [
-            891,
-            893
+            890,
+            892
           ],
           "core": false
         },
         {
           "id": "google-auth",
           "lines": [
-            894,
-            898
+            893,
+            897
           ],
           "core": false
         }
@@ -116,7 +116,7 @@
     },
     {
       "path": ".dentcast/workflows/global/plus-premium.md",
-      "sha256": "6276b6043b359801180511c1898ba9113811c56f79f9e96a1c5fa813cc194562",
+      "sha256": "1e1ece501f7c8ce1aec9d34cc43988bc0a51976bc6fcc8b4a28f9c8d84802d84",
       "sections": [
         {
           "id": "publication-surfaces",

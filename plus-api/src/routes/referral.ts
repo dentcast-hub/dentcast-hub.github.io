@@ -11,7 +11,7 @@ import {
  * .dentcast/referral-handoff.md.
  *
  * `requirePremium` is used NOWHERE here (decision 2.10's own reasoning): a
- * free reader can both mint a code and refer others, and its ٪۵ sits waiting
+ * free reader can both mint a code and refer others, and its credit sits waiting
  * for the day they buy themselves — the same posture POST /pay/gift takes.
  */
 export async function referralRoutes(app: FastifyInstance): Promise<void> {

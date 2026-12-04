@@ -4,10 +4,13 @@
 // certificate mints ٪۲۰ (`certificate_discount_percent`). Everybody who earns it
 // gets the whole ٪۲۰; what differs is WHEN:
 //
-//   · a first purchase takes it whole, outside the ٪۱۰ badge cap (with a
-//     referral code: ٪۳۰);
-//   · somebody who has paid before takes it as ٪۱۰ + ٪۱۰ over two purchases,
-//     inside the cap — so a «ستون» seat-holder never passes ٪۲۰ + ٪۱۰.
+//   · a first purchase takes it whole, outside the ٪۱۰ box cap. With a referral
+//     code (also a whole ٪۲۰ since 2026-12-04) only one of the two can be the
+//     purchase's whole credit: the code takes it and the certificate falls into
+//     the box — ٪۳۰ now, the certificate's other ٪۱۰ later;
+//   · somebody who has paid before has it as a box credit: ٪۱۰ + ٪۱۰ over two
+//     purchases, inside the cap — so a «ستون» seat-holder never passes
+//     ٪۲۰ + ٪۱۰ with it.
 //
 // Every step goes through the surfaces a person uses (the pathway, the exam,
 // /pay/plans, /achievements, the purchase and its settlement) and asserts what
@@ -217,6 +220,11 @@ describe('1 · a free reader, first purchase', () => {
     const preview = (await as(cookie).get(`/pay/plans?ref=${refCode}`)).json();
     expect(preview.plans.find((p: { months: number }) => p.months === 6).amount_rial).toBe(discountedRial(SIX_MONTH_RIAL, 30));
     expect(await buy(phone, refCode)).toBe(discountedRial(SIX_MONTH_RIAL, 30));
+    // The code was the whole credit; the certificate gave ٪۱۰ through the box
+    // and keeps the other ٪۱۰, now an ordinary box credit.
+    const left = await availableCredits(await uidOf(phone));
+    expect(left).toEqual([expect.objectContaining({ kind: 'grant', percent: 10 })]);
+    expect(left[0].outside_cap).toBeUndefined();
   });
 
   it('a refused first payment gives the ٪۲۰ back whole', async () => {
@@ -233,7 +241,7 @@ describe('1 · a free reader, first purchase', () => {
 });
 
 describe('2 · somebody who has paid before (no «ستون» seat)', () => {
-  it('gets the whole ٪۲۰ too, as ٪۱۰ + ٪۱۰ over two purchases, inside the cap', async () => {
+  it('gets the whole ٪۲۰ too, from the box: ٪۱۰ + ٪۱۰ over two purchases, inside the cap', async () => {
     await fillPillarSeats();
     await openExam();
     const phone = '09121300004';
@@ -243,18 +251,23 @@ describe('2 · somebody who has paid before (no «ستون» seat)', () => {
 
     await earnCertificate(phone, cookie);
     const note = await pool.query(`select body from notification_log where user_id = $1 and title like '%قبول شدی%'`, [await uidOf(phone)]);
-    expect(note.rows[0].body).toContain('هر بار ۱۰٪');
+    expect(note.rows[0].body).toContain('صندوقچهٔ تخفیفت');
+    expect(note.rows[0].body).toContain('هر خرید تا ۱۰٪ از صندوقچه');
 
     let s = await screens(cookie);
     expect(s.plans.onetime_discount).toMatchObject({ percent: 10, first_purchase_percent: 0 });
     expect(s.discount).toMatchObject({ ready_percent: 20, first_purchase_percent: 0, next_purchase_percent: 10 });
-    const labels = (s.discount.items as { label_fa: string }[]).map((i) => i.label_fa);
-    expect(labels.some((l) => l.includes('قسط ۱ از ۲'))).toBe(true);
-    expect(labels.some((l) => l.includes('قسط ۲ از ۲'))).toBe(true);
+    // One credit in the box, not two instalments.
+    expect(s.discount.items).toEqual([expect.objectContaining({
+      state: 'ready', percent: 20, total_percent: 20, mode: 'box', partly_spent: false,
+    })]);
 
     expect(pctOff(await buy(phone))).toBe(10);
     s = await screens(cookie);
     expect(s.discount).toMatchObject({ ready_percent: 10, spent_percent: 10, next_purchase_percent: 10 });
+    expect(s.discount.items).toEqual([expect.objectContaining({
+      state: 'ready', percent: 10, remaining_percent: 10, spent_percent: 10, partly_spent: true,
+    })]);
     expect(pctOff(await buy(phone))).toBe(10);
     s = await screens(cookie);
     expect(s.plans.onetime_discount).toBeNull();
@@ -262,7 +275,7 @@ describe('2 · somebody who has paid before (no «ستون» seat)', () => {
     expect(pctOff(await buy(phone))).toBe(0);
   });
 
-  it('a badge credit beside it waits its turn; the cap still holds at ٪۱۰', async () => {
+  it('a credit beside it shares the box; the cap still holds at ٪۱۰', async () => {
     await fillPillarSeats();
     await openExam();
     const phone = '09121300005';
@@ -271,15 +284,16 @@ describe('2 · somebody who has paid before (no «ستون» seat)', () => {
     await pool.query(`insert into discount_grants (user_id, percent, label_fa) values ($1, 5, 'تولد')`, [await uidOf(phone)]);
     await earnCertificate(phone, cookie);
 
-    expect(pctOff(await buy(phone))).toBe(10); // one instalment; the ٪۵ waits
-    expect(pctOff(await buy(phone))).toBe(10); // the second
-    expect(pctOff(await buy(phone))).toBe(5);  // then the birthday
+    // The box takes the smallest first and the last one in part:
+    expect(pctOff(await buy(phone))).toBe(10); // the ٪۵ + ٪۵ of the certificate
+    expect(pctOff(await buy(phone))).toBe(10); // ٪۱۰ more of the certificate
+    expect(pctOff(await buy(phone))).toBe(5);  // its last ٪۵
     expect(pctOff(await buy(phone))).toBe(0);
   });
 });
 
 describe('3 · a «ستون» seat-holder', () => {
-  it('never passes ٪۳۰ on one purchase: ٪۲۰ seat + ٪۱۰ instalment, twice, then ٪۲۰', async () => {
+  it('never passes ٪۳۰ on one purchase: ٪۲۰ seat + ٪۱۰ from the box, twice, then ٪۲۰', async () => {
     await openExam();
     const phone = '09121300006';
     const cookie = await loginAs(app, phone);

@@ -106,11 +106,12 @@ export async function grantBadge(
 
     let discountIds: string[] = [];
     if (typeof opts.discountPercent === 'number' && opts.discountPercent > 0) {
-      // The same rows POST /admin/discounts/grant writes, under the same cap
+      // The same rows POST /admin/discounts/grant writes: ordinary credits in
+      // the reader's discount box, spent through the same per-purchase cap
       // and the same spent-by-join rules. `label_fa` is the badge's own name,
       // so the credit and the badge read as one gift on every reader surface.
-      // Above the cap it splits into one credit per purchase, exactly as the
-      // admin endpoint does — the thank-you is conventionally ٪۵, so in
+      // Above the cap it is written as cap-sized rows, exactly as the admin
+      // endpoint does (insertGrant); the thank-you is conventionally ٪۵, so in
       // practice this is a single row.
       const rows = await insertGrant(userId, {
         percent: opts.discountPercent,

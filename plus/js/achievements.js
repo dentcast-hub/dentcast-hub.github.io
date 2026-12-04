@@ -1,6 +1,6 @@
-import { el, faNum } from './util.js?v=266';
-import { api } from './api.js?v=266';
-import { openSheet, closeSheet } from './sheet.js?v=266';
+import { el, faNum } from './util.js?v=268';
+import { api } from './api.js?v=268';
+import { openSheet, closeSheet } from './sheet.js?v=268';
 
 /**
  * The profile's «افتخارات» section: two league medals and the badge wall.
@@ -17,7 +17,10 @@ import { openSheet, closeSheet } from './sheet.js?v=266';
  *     only the medal row does, and there it never stands alone («طلای
  *     کامپوزیت»). Two metal scales share this section — the league's seven
  *     dental materials and the badges' bronze/silver/gold — and the word is
- *     what would collide, so the word stays on one side of the line.
+ *     what would collide, so the word stays on one side of the line. The
+ *     fourth rung, platinum, follows the same rule: its own ring and pip,
+ *     never its name. It only exists on a few badges, and the server leaves it
+ *     out of the response entirely until the reader holds gold.
  *
  *   · Dark and lit differ by a class, not by an asset. Every badge is one
  *     24×24 monoline icon drawn from ICONS below; unearned is the same icon at
@@ -97,7 +100,36 @@ const ICONS = {
   anniversary7: '<path d="M1 21H13V16H1Z"/><path d="M4 16V13"/><path d="M7 16V12"/><path d="M10 16V13"/><circle cx="4" cy="11.4" r="1.1" fill="currentColor" stroke="none"/><circle cx="7" cy="10.4" r="1.1" fill="currentColor" stroke="none"/><circle cx="10" cy="11.4" r="1.1" fill="currentColor" stroke="none"/><path d="M14 4H22L15.5 21"/>',
 };
 
-const METAL_PIP = { bronze: 'b', silver: 's', gold: 'g' };
+const METAL_PIP = { bronze: 'b', silver: 's', gold: 'g', platinum: 'p' };
+
+/** The pip class for a tier, or a bare pip for a tier this file does not know. */
+function pipClass(tier) {
+  return 'dcp-ach-pip' + (METAL_PIP[tier] ? ' is-' + METAL_PIP[tier] : '');
+}
+
+/**
+ * The ring a lit disc wears. The server names it in `metal`; when that is
+ * missing (an API that predates the fourth rung, reading a catalog that has
+ * one, sends no metal for it) the reached level's own tier says the same thing,
+ * so a platinum holder never gets a ring-less disc.
+ */
+function metalOf(b) {
+  if (b.metal) return b.metal;
+  const lv = Array.isArray(b.levels) && b.level >= 0 ? b.levels[b.level] : null;
+  return (lv && lv.tier) || 'plain';
+}
+
+/**
+ * The levels this reader may see. The server already cuts platinum until gold
+ * is held (badges.ts, revealedLevelCount); this repeats the cut so an older
+ * API that does not know the rule still cannot put a fourth pip on a wall
+ * that has not reached gold. A copy of the rule, not its home.
+ */
+function shownLevels(b) {
+  if (!Array.isArray(b.levels)) return null;
+  const p = b.levels.findIndex((lv) => lv && lv.tier === 'platinum');
+  return p > 0 && b.level < p - 1 ? b.levels.slice(0, p) : b.levels;
+}
 
 /** The badge's own face, from the wall's private sprite. Exported for the
  *  monthly report (report.js), which shows the month's badges and must draw
@@ -154,13 +186,16 @@ function medalCard(m) {
 function disc(b, size) {
   if (b.hidden) return el('span', { class: `dcp-bg-disc is-mystery ${size}` }, '؟');
   return el('span', {
-    class: `dcp-bg-disc ${size} ` + (b.earned ? 'is-on is-' + b.metal : 'is-off'),
+    class: `dcp-bg-disc ${size} ` + (b.earned ? 'is-on is-' + metalOf(b) : 'is-off'),
   }, [icon(b.icon, 'dcp-bg-ico')]);
 }
 
 /**
- * The value tag on a wall disc: what this badge's unspent levels are still
- * worth («٪۲»), or a plain check once everything it minted has been spent.
+ * The value tag on a wall disc: what this badge's levels still hold («٪۵»),
+ * or a plain check once everything it minted has been spent. A level the box
+ * has taken part of counts by what is LEFT on it (discount_remaining_percent),
+ * so a disc never advertises money a purchase already took; an API before the
+ * box sends no remainder, and the level's full value is all there is to say.
  * Bronzes, one-shot badges and the mysteries have no discount levels at all
  * (that is the catalog's rule, not a filter here), so they render nothing —
  * which also keeps a «؟» tile leaking nothing.
@@ -169,14 +204,20 @@ function valuePip(b) {
   if (!b.earned || !b.levels) return null;
   let ready = 0;
   let spent = 0;
-  for (const lv of b.levels) {
+  for (const lv of shownLevels(b)) {
     if (!lv.discount_percent) continue;
-    if (lv.discount_state === 'ready') ready += lv.discount_percent;
+    if (lv.discount_state === 'ready') ready += levelLeft(lv);
     if (lv.discount_state === 'spent') spent += lv.discount_percent;
   }
   if (ready > 0) return el('span', { class: 'dcp-bg-val' }, '٪' + faNum(ready));
   if (spent > 0) return el('span', { class: 'dcp-bg-val is-spent' }, '✓');
   return null;
+}
+
+/** What is left on one reached level: the box's remainder when the API says it, else its value. */
+function levelLeft(lv) {
+  const r = lv.discount_remaining_percent;
+  return typeof r === 'number' && Number.isFinite(r) ? r : lv.discount_percent;
 }
 
 function badgeTile(b) {
@@ -212,19 +253,33 @@ function closeRow() {
 /**
  * The money chip on one level of the sheet. Three states, always the percent
  * and never the metal's name — a level stays a ring colour, not a word:
- * ready («٪۱ · آمادهٔ استفاده»), spent («٪۱ · استفاده شد»), and future
- * («٪۲ با کسب این سطح») under the next climb.
+ * ready («٪۵ · آمادهٔ استفاده»), spent («٪۵ · استفاده شد»), and future
+ * («٪۱۰ با کسب این سطح») under the next climb. A ready level a purchase has
+ * taken part of says what is left of what («٪۲ از ٪۵ مانده»), not its full
+ * value.
+ *
+ * A `discount_mode: 'whole'` level (platinum) is not a box credit: it is spent
+ * in one purchase, outside the cap. The chip says so, because a reader who
+ * reads «٪۵۰» as fifty percent trickling through a ten-percent cap would be
+ * told the opposite of what happens.
  */
 function levelValueChip(lv) {
   if (!lv.discount_percent || !lv.discount_state) return null;
   const pct = '٪' + faNum(lv.discount_percent);
+  const whole = lv.discount_mode === 'whole';
   if (lv.discount_state === 'ready') {
-    return el('span', { class: 'dcp-ach-lv-val' }, pct + ' · آمادهٔ استفاده');
+    const left = levelLeft(lv);
+    if (!whole && lv.discount_partly_spent && left < lv.discount_percent) {
+      return el('span', { class: 'dcp-ach-lv-val' }, '٪' + faNum(left) + ' از ' + pct + ' مانده');
+    }
+    return el('span', { class: 'dcp-ach-lv-val' },
+      '٪' + faNum(left) + (whole ? ' · آماده، یک‌جا روی یک خرید' : ' · آمادهٔ استفاده'));
   }
   if (lv.discount_state === 'spent') {
     return el('span', { class: 'dcp-ach-lv-val is-spent' }, pct + ' · استفاده شد');
   }
-  return el('span', { class: 'dcp-ach-lv-val is-future' }, pct + ' با کسب این سطح');
+  return el('span', { class: 'dcp-ach-lv-val is-future' },
+    pct + (whole ? ' یک‌جا روی یک خرید، با کسب این سطح' : ' با کسب این سطح'));
 }
 
 function levelRow(lv, i, badge) {
@@ -232,7 +287,7 @@ function levelRow(lv, i, badge) {
   return el('li', {
     class: 'dcp-ach-lv' + (lv.done ? ' is-done' : ' is-pending') + (isNext ? ' is-next' : ''),
   }, [
-    el('span', { class: 'dcp-ach-pip is-' + METAL_PIP[lv.tier] }),
+    el('span', { class: pipClass(lv.tier) }),
     el('span', { class: 'dcp-ach-lv-txt' }, lv.unlock_fa),
     el('span', { class: 'dcp-ach-lv-side' }, [
       lv.done
@@ -246,7 +301,9 @@ function levelRow(lv, i, badge) {
 
 function progressBlock(b) {
   // At the top level the bar is replaced by a statement. A full bar says
-  // "nothing left"; naming the level says "you finished this one".
+  // "nothing left"; naming the level says "you finished this one". "Top" is
+  // the badge's LAST level, which the server marks with a null target: a gold
+  // with a platinum still above it keeps its bar, toward platinum.
   if (b.earned && b.target === null) {
     return el('div', { class: 'dcp-ach-prog' }, [
       el('div', { class: 'dcp-ach-prog-lbl' }, [el('span', {}, 'بالاترین سطح')]),
@@ -287,7 +344,7 @@ function badgeCard(b) {
     el('p', { class: 'dcp-ach-lead' + (b.earned ? '' : ' is-locked') }, b.lead_fa),
     el('p', { class: 'dcp-ach-detail' }, b.detail_fa),
     b.levels
-      ? el('ul', { class: 'dcp-ach-lv-list' }, b.levels.map((lv, i) => levelRow(lv, i, b)))
+      ? el('ul', { class: 'dcp-ach-lv-list' }, shownLevels(b).map((lv, i) => levelRow(lv, i, b)))
       : null,
     progressBlock(b),
     closeRow(),
@@ -298,119 +355,167 @@ function badgeCard(b) {
 
 function tally(s) {
   const kids = [el('span', {}, [el('b', {}, faNum(s.earned)), ' از ' + faNum(s.total) + ' نشان'])];
-  for (const [metal, n] of [['gold', s.gold], ['silver', s.silver], ['bronze', s.bronze]]) {
+  // Strongest first. `platinum` is absent from an API that predates it, which
+  // reads as zero and is skipped like any metal nobody holds.
+  for (const [metal, n] of [['platinum', s.platinum], ['gold', s.gold], ['silver', s.silver], ['bronze', s.bronze]]) {
     if (!n) continue;
     kids.push(el('span', { class: 'dcp-ach-dot' }));
     kids.push(el('span', { class: 'dcp-ach-metal' }, [
-      el('span', { class: 'dcp-ach-pip is-' + METAL_PIP[metal] }), faNum(n),
+      el('span', { class: pipClass(metal) }), faNum(n),
     ]));
   }
   return el('div', { class: 'dcp-ach-tally' }, kids);
 }
 
 /**
- * «تخفیف‌های من» — the account's whole discount position, as its OWN section.
+ * «صندوقچهٔ تخفیف» — the account's whole discount position, as its OWN
+ * section beside «پلن» (profile.js), never under «افتخارات»: a trophy heading
+ * over a price announced one subject and showed another.
  *
- * It used to be a strip inside achievementsBody(), which put a money box under
- * the heading «افتخارات» — so the profile announced a trophy shelf and then
- * showed a price (founder report, 2026-08-13). The two are different subjects
- * and now have one heading each; profile.js renders this one beside «پلن»,
- * where money belongs, and «افتخارات» keeps only the tally, the medals and
- * the wall.
+ * The engine (plus-api/src/services/discount-credits.ts) has two shapes of
+ * credit, and this box has to say both without the reader knowing the words:
  *
- * All figures come from GET /achievements' `discount` block and are derived
- * there — this only phrases them. Two shapes: a «ستون» seat-holder sees the
- * SUM their next renewal gets (permanent + one-time, e.g. ٪۲۶) with a chip
- * per part; everyone else sees their ready one-time percent.
+ *   · BOX credits are a balance. Each purchase takes up to `cap_percent` from
+ *     the box in total; a credit that does not fully fit is taken in part and
+ *     the rest stays («٪۲ از ٪۷ مانده»). So the box states the balance, what
+ *     the next purchase takes from it, and what is left after that.
+ *   · WHOLE credits (platinum levels, a certificate or a referral code on a
+ *     first purchase) are taken in one purchase, outside the cap, one per
+ *     purchase. The one the next purchase takes is named; any others wait.
  *
- * It renders for a SPENT-OUT account too (next = 0, spent > 0). Hiding that
- * case was the same mistake in miniature: somebody who has used their credit
- * saw the identical blank as somebody who never had any, so the one question
- * this box exists to answer — «چقدرش را استفاده کرده‌ام؟» — had no answer
- * exactly when it was being asked. Only a genuinely empty position (nothing
- * earned, nothing spent, no seat) renders nothing.
+ * «ستون»'s permanent percent sits on top of both and is never spent.
+ *
+ * Every figure is the API's (GET /achievements `discount`, contract in
+ * routes/achievements.ts); this only phrases them. The site and the API are
+ * deployed apart, so an API that predates the box (no box_percent,
+ * whole_next, whole_waiting, remaining_percent…) must still render: the old
+ * fields give the same balance by subtraction, and a missing number is a
+ * zero, never «undefined» or NaN on screen.
+ *
+ * It renders for a SPENT-OUT account too (nothing left, something spent):
+ * hiding that case made somebody who used their credit look identical to
+ * somebody who never had any, exactly when they ask «چقدرش را استفاده
+ * کرده‌ام؟». Only a genuinely empty position renders nothing.
  */
+const num = (v) => (typeof v === 'number' && Number.isFinite(v) ? v : null);
+const pctFa = (n) => '٪' + faNum(Math.max(0, Math.round(n)));
+
+/** How a credit is named inside a sentence: a badge by «its name», the rest by their own label. */
+function creditName(c) {
+  if (!c) return '';
+  if (c.kind === 'badge' && c.label_fa) return `نشان «${c.label_fa}»`;
+  if (c.kind === 'referral') return 'کد معرف';
+  return c.label_fa || '';
+}
+
+/** The pill on one ledger row: what is left of it, honestly, or that it is spent. */
+function itemPill(it) {
+  const spent = it.state === 'spent';
+  const left = num(it.remaining_percent) ?? num(it.percent) ?? 0;
+  const total = num(it.total_percent);
+  let text;
+  if (spent) text = pctFa(num(it.percent) ?? num(it.spent_percent) ?? 0) + ' · مصرف شد';
+  else if (it.partly_spent && total !== null && total > left) text = `${pctFa(left)} از ${pctFa(total)} مانده`;
+  else text = pctFa(left) + (it.mode === 'whole' ? ' · یک‌جا' : '');
+  return el('span', { class: 'dcp-ach-lv-val' + (spent ? ' is-spent' : '') }, text);
+}
+
 export function discountBody(data) {
   const d = data && data.discount;
   if (!d) return null;
-  const ready = d.ready_percent || 0;
-  const pillar = d.pillar_percent || 0;
-  const next = d.next_purchase_percent || 0;
-  const used = d.spent_percent || 0;
-  // A certificate's first-purchase discount: taken whole on the next purchase,
-  // outside the badge cap — so it is left out of the cap arithmetic below.
-  const first = d.first_purchase_percent || 0;
-  if (next <= 0 && ready <= 0 && used <= 0) return null;
+  const ready = num(d.ready_percent) ?? 0;
+  const pillar = num(d.pillar_percent) ?? 0;
+  const used = num(d.spent_percent) ?? 0;
+  const cap = num(d.cap_percent);
+  // The whole credit the next purchase takes. An API before the box only
+  // knew the certificate one, as `first_purchase_percent`, with no name.
+  const wholeNext = d.whole_next && num(d.whole_next.percent)
+    ? d.whole_next
+    : (num(d.first_purchase_percent) ?? 0) > 0 ? { percent: d.first_purchase_percent } : null;
+  const whole = wholeNext ? wholeNext.percent : 0;
+  const waiting = (Array.isArray(d.whole_waiting) ? d.whole_waiting : [])
+    .filter((w) => w && (num(w.percent) ?? 0) > 0);
+  // Before the box the same two figures came by subtraction: everything
+  // unspent minus the whole credit, and the next purchase minus what sits
+  // outside the cap.
+  const box = num(d.box_percent) ?? Math.max(0, ready - whole);
+  const next = num(d.next_purchase_percent) ?? pillar + whole + Math.min(box, cap ?? box);
+  const boxNext = num(d.box_next_percent) ?? Math.max(0, Math.min(box, next - pillar - whole));
+  if (next <= 0 && ready <= 0 && used <= 0 && box <= 0 && !waiting.length) return null;
 
   const kids = [
     el('div', { class: 'dcp-disc-top' }, [
-      el('span', { class: 'dcp-disc-pct' + (pillar > 0 ? ' is-big' : '') }, '٪' + faNum(next)),
+      el('span', { class: 'dcp-disc-pct' + (pillar > 0 || whole > 0 ? ' is-big' : '') }, pctFa(next)),
       el('div', { class: 'dcp-disc-t' }, [
-        el('h3', {}, next <= 0
-          ? 'الان تخفیف آماده‌ای نداری'
-          : pillar > 0
-            ? `تمدید بعدی تو ٪${faNum(next)} ارزان‌تر است`
-            : `٪${faNum(next)} تخفیف آمادهٔ توست`),
+        el('h3', {}, next <= 0 ? 'الان تخفیف آماده‌ای نداری' : `خرید بعدی‌ات ${pctFa(next)} ارزان‌تر است`),
         el('p', {}, next <= 0
-          ? 'تخفیف‌هایی که داشتی مصرف شده‌اند. نشان تازه یا معرفیِ تازه، دوباره پرش می‌کند.'
-          : pillar > 0
-            ? 'قدردانیِ همیشگی ستون، به‌اضافهٔ تخفیف یک‌بارمصرفِ نشان‌ها و معرفی‌هایت.'
-            : 'نشان‌های سطح دوم و سوم و هر معرفیِ موفق، یک تخفیف یک‌بارمصرف دارند. در خرید بعدی خودکار کم می‌شود.'),
+          ? 'صندوقچه‌ات خالی است. با نشان تازه یا معرفی تازه دوباره پر می‌شود.'
+          : 'تخفیف‌هایی که از نشان‌ها، معرفی‌ها و هدیه‌ها می‌گیری در این صندوقچه جمع می‌شوند و خودکار از خریدهایت کم می‌شوند.'),
       ]),
     ]),
-    // The position itself, and the reason this box is not just a teaser: what
-    // is left, what is gone, and what the next purchase actually takes.
+    // The position in three numbers the reader compares: what the box holds,
+    // what the next purchase gets in all, what purchases have already taken.
     el('div', { class: 'dcp-disc-ledger' }, [
-      el('div', {}, [el('b', {}, '٪' + faNum(ready)), el('span', {}, 'مصرف‌نشده')]),
-      el('div', {}, [el('b', {}, '٪' + faNum(used)), el('span', {}, 'مصرف‌شده')]),
-      el('div', {}, [el('b', {}, '٪' + faNum(next)), el('span', {}, 'روی خرید بعدی')]),
+      el('div', {}, [el('b', {}, pctFa(box)), el('span', {}, 'موجودی صندوقچه')]),
+      el('div', {}, [el('b', {}, pctFa(next)), el('span', {}, 'روی خرید بعدی')]),
+      el('div', {}, [el('b', {}, pctFa(used)), el('span', {}, 'مصرف‌شده')]),
     ]),
   ];
 
-  if (pillar > 0 && ready > 0) {
-    kids.push(el('div', { class: 'dcp-disc-parts' }, [
-      el('span', { class: 'dcp-disc-chip' }, `ستون · ٪${faNum(pillar)} همیشگی`),
-      el('span', { class: 'dcp-disc-op' }, '+'),
-      el('span', { class: 'dcp-disc-chip' }, `نشان‌ها · ٪${faNum(next - pillar)} یک‌بارمصرف`),
-    ]));
+  // What the next purchase is made of, when it is made of more than one thing.
+  const parts = [
+    pillar > 0 ? `ستون · ${pctFa(pillar)}` : null,
+    whole > 0 ? `یک‌جا · ${pctFa(whole)}` : null,
+    boxNext > 0 ? `صندوقچه · ${pctFa(boxNext)}` : null,
+  ].filter(Boolean);
+  if (parts.length > 1) {
+    const row = [];
+    parts.forEach((p, i) => {
+      if (i) row.push(el('span', { class: 'dcp-disc-op' }, '+'));
+      row.push(el('span', { class: 'dcp-disc-chip' }, p));
+    });
+    kids.push(el('div', { class: 'dcp-disc-parts' }, row));
   }
 
-  // The itemized position — every credit this account holds, by name. The
-  // ledger above answers "how much"; this answers "from what": a badge
-  // (leveled or founder-granted), a گیفت founder gave, or a کد معرف. Without
-  // it a founder-granted badge like «همراه» minted real money that never
-  // showed up as its own line anywhere a reader could see.
+  // One plain sentence per fact. The cap is always said with its subject
+  // (the box), because an unowned «سقف ٪۱۰» reads to a seat-holder as a
+  // ceiling on their permanent ٪۲۰ and to a platinum holder as a ceiling on
+  // their whole credit, and it is neither.
+  const notes = [];
+  if (box > 0) {
+    if (cap !== null) notes.push(`هر خرید تا ${pctFa(cap)} از صندوقچه برمی‌دارد.`);
+    notes.push(box > boxNext
+      ? `خرید بعدی ${pctFa(boxNext)} برمی‌دارد و ${pctFa(box - boxNext)} برای خریدهای بعد می‌ماند.`
+      : `همهٔ ${pctFa(box)} موجودی صندوقچه روی خرید بعدی کم می‌شود.`);
+  }
+  if (whole > 0) {
+    const name = creditName(wholeNext);
+    notes.push(`تخفیف ${pctFa(whole)}${name ? ' ' + name : ''} جدا از سقف صندوقچه، یک‌جا روی خرید بعدی کم می‌شود.`);
+  }
+  if (waiting.length) {
+    notes.push('در هر خرید فقط یک تخفیف یک‌جا کم می‌شود.');
+    for (const w of waiting) {
+      const name = creditName(w);
+      notes.push(`تخفیف ${pctFa(w.percent)}${name ? ' ' + name : ''} برای یکی از خریدهای بعدی می‌ماند و همان‌جا یک‌جا کم می‌شود.`);
+    }
+  }
+  if (pillar > 0) notes.push(`تخفیف ${pctFa(pillar)} ستون همیشگی است و جدا از صندوقچه روی هر خرید کم می‌شود.`);
+  if (notes.length) {
+    kids.push(el('div', { class: 'dcp-disc-foot' }, notes.map((n) => el('p', {}, n))));
+  }
+
+  // The ledger by name: every credit this account holds or has spent, from a
+  // badge level, a founder grant, a certificate or a کد معرف. Without it a
+  // founder-granted badge like «همراه» minted real money that never showed up
+  // as its own line anywhere a reader could see.
   if (Array.isArray(d.items) && d.items.length) {
+    kids.push(el('div', { class: 'dcp-disc-sub' }, 'ریز تخفیف‌ها'));
     kids.push(el('div', { class: 'dcp-disc-items' }, d.items.map((it) => el('div', {
-      class: 'dcp-disc-item',
+      class: 'dcp-disc-item' + (it.partly_spent ? ' is-partial' : ''),
     }, [
-      el('span', { class: 'dcp-disc-item-label' }, it.label_fa),
-      el('span', {
-        class: 'dcp-ach-lv-val' + (it.state === 'spent' ? ' is-spent' : ''),
-      }, '٪' + faNum(it.percent)),
+      el('span', { class: 'dcp-disc-item-label' }, it.label_fa || ''),
+      itemPill(it),
     ]))));
-  }
-
-  if (ready > 0) {
-    // The cap belongs to the BADGE credits and to nothing else — payment.ts adds
-    // the «ستون» percent on top of it (`pillar + creditPercent(credits)`), so a
-    // seat-holder's permanent ٪۲۰ is never trimmed to fit. Both branches have to
-    // name that subject: an unowned «تا سقف ٪۱۰ اعمال می‌شود» reads to a
-    // seat-holder as a ceiling on their own discount, which is the opposite of
-    // what they were promised. The under-cap branch also used to claim a
-    // remainder that cannot exist — under the cap, everything applies.
-    const capped = ready - first;
-    const cappedNext = next - pillar - first;
-    const capLine = capped > (d.cap_percent || 0)
-      ? `سهم نشان‌ها در هر خرید تا سقف ٪${faNum(d.cap_percent)} است؛ `
-        + `٪${faNum(capped - cappedNext)} باقی‌مانده برای خریدهای بعد می‌ماند.`
-      : `سهم نشان‌ها در هر خرید تا سقف ٪${faNum(d.cap_percent)} است.`;
-    const firstLine = first > 0
-      ? ` تخفیف ٪${faNum(first)} گواهی‌نامه ویژهٔ اولین خرید است و جدا از این سقف، یک‌جا کم می‌شود.`
-      : '';
-    kids.push(el('p', { class: 'dcp-disc-foot' }, ((capped > 0 ? capLine : '') + firstLine + (pillar > 0
-      ? ` تخفیف ٪${faNum(pillar)} ستون جدا از این سقف است و همیشه می‌ماند.`
-      : '')).trim()));
   }
 
   kids.push(el('a', { class: 'dcp-disc-link', href: '/plus/pricing.html?from=achievements' },
@@ -490,9 +595,12 @@ function celebrationCard(items, onDone, onAck) {
       // The money, AFTER the catalog's own words: the discount is the badge's
       // companion, never its reason — and this line is where a reader first
       // learns the wall carries value at all.
+      // A 'whole' discount (platinum) is spent in one purchase, not dripped
+      // through the box under the cap, and the line says which one this is.
       item.discount_percent
-        ? el('span', { class: 'dcp-cel-val' },
-          `این نشان ٪${faNum(item.discount_percent)} تخفیف اشتراک با خودش آورد`)
+        ? el('span', { class: 'dcp-cel-val' }, item.discount_mode === 'whole'
+          ? `این نشان ٪${faNum(item.discount_percent)} تخفیف اشتراک با خودش آورد که یک‌جا روی یک خرید کم می‌شود`
+          : `این نشان ٪${faNum(item.discount_percent)} تخفیف اشتراک به صندوقچهٔ تخفیفت اضافه کرد`)
         : null,
       // Several at once is common — a first session can light three — and three
       // overlays in a row is a punishment, not a reward. One card, paged.

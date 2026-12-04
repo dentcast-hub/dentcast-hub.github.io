@@ -7,7 +7,8 @@ import {
   pillarSeat, isPillarSeat, PILLAR_DISCOUNT_PERCENT,
 } from '../services/pillar.js';
 import {
-  availableCredits, pickCredits, creditPercent, discountedRial, CREDIT_CAP_PERCENT, firstPurchasePercent,
+  availableCredits, planPurchase, describePlan, creditPercent, discountedRial, CREDIT_CAP_PERCENT,
+  type DiscountCredit,
 } from '../services/discount-credits.js';
 import { readCallback } from '../services/zibal.js';
 import {
@@ -63,32 +64,61 @@ export async function payRoutes(app: FastifyInstance): Promise<void> {
     // now — the same pick /pay/start will make, so the page never quotes a
     // figure the till would then change. Guarded like the seat lookup: the one
     // thing this route must never do is take the price list down.
-    const credits = user
-      ? await availableCredits(user.id).then(pickCredits).catch(() => [])
+    const available: DiscountCredit[] = user
+      ? await availableCredits(user.id).catch(() => [])
       : [];
-    const creditPct = creditPercent(credits);
 
     // کد معرف preview: PREVIEW only — nothing is written (checkClaim(), never
     // claimReferral()) — and only for a SIGNED-IN request (decision 2.15: a
     // guest is ignored rather than checked, so this route can never be used
-    // to enumerate the code space by an anonymous script). A valid code adds
-    // its flat ٪۱۰ straight onto totalPct, same as the pillar/credit
-    // percentages above; the real, cap-combined figure is only decided once
-    // the code is actually claimed at POST /pay/start.
+    // to enumerate the code space by an anonymous script). A valid code joins
+    // the pick as the whole credit claimReferral() would write — checkClaim()
+    // only passes an account with no paid purchase, which is exactly when the
+    // referred side is whole — so it competes for the one whole slot and falls
+    // into the box when it loses, the same as at POST /pay/start.
     const refParam = (request.query as { ref?: string }).ref;
-    let referral: { code: string; percent: number } | { code: string; error: string } | null = null;
-    let referralPct = 0;
+    let referral:
+      | { code: string; percent: number; applied_percent: number; whole: boolean }
+      | { code: string; error: string }
+      | null = null;
+    let preview: DiscountCredit | null = null;
+    let previewCode = '';
     if (user && refParam) {
       const claim = await checkClaim(user.id, refParam).catch(() => null);
       if (claim?.ok) {
-        referralPct = REFERRED_DISCOUNT_PERCENT;
-        referral = { code: claim.code, percent: REFERRED_DISCOUNT_PERCENT };
+        previewCode = claim.code;
+        preview = {
+          source: 'referral:preview', percent: REFERRED_DISCOUNT_PERCENT,
+          label_fa: 'تخفیف معرفی', kind: 'referral', outside_cap: true,
+        };
       } else if (claim) {
         referral = { code: normalizeCode(refParam), error: claim.reason };
       }
     }
 
-    const totalPct = (pillar ? PILLAR_DISCOUNT_PERCENT : 0) + creditPct + referralPct;
+    const plan = planPurchase(preview ? [...available, preview] : available);
+    const picked = plan.whole ? [plan.whole, ...plan.box] : plan.box;
+    const fromPreview = picked.filter((c) => c.source === preview?.source);
+    // The account's OWN credits, without the previewed code — what the
+    // pre-box `onetime_discount.percent` always meant (the code is reported in
+    // `referral`, never folded into the badge notice).
+    const own = picked.filter((c) => !fromPreview.includes(c));
+    const creditPct = creditPercent(picked);
+    if (preview) {
+      referral = {
+        code: previewCode,
+        // The code's value — kept under its old name, because the pricing page
+        // sends the code to /pay/start only while this is truthy.
+        percent: REFERRED_DISCOUNT_PERCENT,
+        // What the code actually takes off THIS purchase: all of it when it is
+        // the purchase's whole credit, else the part the box gives it (the rest
+        // waits for a later purchase).
+        applied_percent: creditPercent(fromPreview),
+        whole: fromPreview.some((c) => c.outside_cap),
+      };
+    }
+
+    const totalPct = (pillar ? PILLAR_DISCOUNT_PERCENT : 0) + creditPct;
     const plans = totalPct > 0
       ? capacity.plans.map((p) => ({
         ...p,
@@ -133,12 +163,29 @@ export async function payRoutes(app: FastifyInstance): Promise<void> {
       pillar_discount: pillar ? { percent: PILLAR_DISCOUNT_PERCENT } : null,
       // Same job for the one-time credits: how much of the personalised price
       // is credits this purchase will CONSUME, so the page can say so before
-      // the pay button rather than after. Null when there is nothing to spend.
-      // `first_purchase_percent` is the part of `percent` that sits OUTSIDE the
-      // cap (a certificate's first-purchase discount), so the page can name it
-      // apart instead of printing ٪۲۰ beside «سقف ٪۱۰».
-      onetime_discount: creditPct > 0
-        ? { percent: creditPct, cap_percent: CREDIT_CAP_PERCENT, first_purchase_percent: firstPurchasePercent(credits) }
+      // the pay button rather than after. Null when the account has nothing
+      // of its own to spend (a previewed code alone is `referral`'s business).
+      //
+      //   percent                — the account's own credits this purchase
+      //                            takes (whole + box), the previewed کد معرف
+      //                            NOT included (it is reported in `referral`);
+      //   cap_percent            — CREDIT_CAP_PERCENT, the box's per-purchase cap;
+      //   first_purchase_percent — of `percent`, the part OUTSIDE the cap: the
+      //                            purchase's whole credit when it is one of the
+      //                            account's own (certificate, platinum badge,
+      //                            a referral claimed earlier); 0 otherwise.
+      //
+      // and, for a page that shows the box (same meanings as the
+      // GET /achievements `discount` block, which documents them in full —
+      // here they describe THIS purchase, previewed code included):
+      //   box_percent, box_next_percent, whole_next, whole_waiting.
+      onetime_discount: creditPercent(own) > 0
+        ? {
+          percent: creditPercent(own),
+          cap_percent: CREDIT_CAP_PERCENT,
+          first_purchase_percent: creditPercent(own.filter((c) => c.outside_cap)),
+          ...describePlan(plan),
+        }
         : null,
       // The کد معرف preview — echoed back so the pricing page can pre-fill and
       // confirm the code from a `?ref=` link, without this route ever writing
@@ -368,6 +415,12 @@ export async function payRoutes(app: FastifyInstance): Promise<void> {
     // buyer is told to transfer must ALREADY be the discounted one — there is
     // no gateway here to apply a percentage later, and a buyer who transfers
     // the list price has simply overpaid.
+    //
+    // The referred percent applies WHOLE, the same shape it takes on a first
+    // gateway purchase (services/discount-credits.ts: the referred side is a
+    // whole credit while the account has never paid — and checkClaim() below
+    // only passes such an account). It is held whole by the claim
+    // (REFERRAL_HELD_BY_CLAIM_SQL), so it cannot also be spent at the gateway.
     //
     // Only the referral credit applies. Badge credits and «ستون» deliberately
     // stay out: on this rail the amount is what the founder announces and can
