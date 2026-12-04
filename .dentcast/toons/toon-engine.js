@@ -194,7 +194,7 @@ const SAMI = {
 // place it at the hand: place(gid, rootX + hx, rootY + hy, scale, rotation).
 const selfieStick = id => `<g id="${id}"><line x1="0" y1="0" x2="0" y2="-230" stroke="${OL}" stroke-width="14" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-230" stroke="#9aa3ab" stroke-width="6" stroke-linecap="round"/>
  <rect x="-34" y="-300" width="68" height="110" rx="12" fill="#2b2b33" stroke="${OL}" stroke-width="6"/><rect x="-26" y="-290" width="52" height="88" rx="6" fill="#5fa8c9"/><circle cx="14" cy="-280" r="7" fill="#d9534f"/></g>`;
-// مژی (blogger, always called «مژی»): lip filler (big glossy pink lips), a tiny nose, long lashes, drawn arched brows, rouge,
+// مژی (a narcissist, always called «مژی»; keeps checking herself in a hand mirror()): lip filler (big glossy pink lips), a tiny nose, long lashes, drawn arched brows, rouge,
 // long brown hair with blond ends, a pale pink shawl pushed far back on the head, gold earrings, tight purple top with a
 // very narrow belted waist and a big bust, black leggings, pink stiletto heels. Her lips cover the face mouth, so lip sync
 // uses lipsAt(id, voiceLevel(T, [[start,end],...])) every frame instead of speak(); lipsAt(id, 1) shows the mouth wide open.
