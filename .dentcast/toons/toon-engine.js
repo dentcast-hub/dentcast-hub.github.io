@@ -547,26 +547,27 @@ function dentwoodAt(p, t) {
   op(p + 'c', P(t, 2.2, 2.6));
 }
 
-// ---------- call to action (just before the Dentiwood card) ----------
-// ctaCard(p, [line1, line2], who, whoId): full-screen card, yellow background, paper-plane (send) icon, the text and
-// optionally a waving character (e.g. ABBAS for the crowns clip). Each clip gets its own text, e.g.
-// ['اینو بفرست برای اون دوستت', 'که دنبال تخفیفه']. ctaAt(p, t, whoId) animates from t=0 (about 2.6 s).
-function ctaCard(p = 'cta', lines = ['اینو بفرست', 'برای دوستت'], who = null, whoId = 'ctaW') {
-  const plane = `<path d="M-120 10 L130 -100 L40 120 L10 40Z" fill="#ffffff" stroke="${OL}" stroke-width="10" stroke-linejoin="round"/><path d="M10 40 L130 -100" stroke="${OL}" stroke-width="8"/>`;
-  return `<g id="${p}"><rect x="0" y="0" width="1080" height="1920" fill="#f2d27a"/>
- ${[...Array(10)].map((_, i) => `<circle cx="${(i * 173) % 1080}" cy="${120 + ((i * 311) % 1500)}" r="${10 + (i % 3) * 6}" fill="#ffffff" opacity=".35"/>`).join('')}
- <g id="${p}pl"><g id="${p}pt" stroke="${OL}" stroke-width="7" stroke-dasharray="4 26" stroke-linecap="round"><path d="M-260 140 Q-160 260 -60 120" fill="none"/></g>${plane}</g>
- ${lines.map((l, i) => `<g id="${p}x${i}"><text x="540" y="${780 + i * 120}" font-size="${i ? 76 : 88}" fill="${i ? '#b0302a' : OL}" stroke="#fff6e0" stroke-width="10" paint-order="stroke" text-anchor="middle" style="font-weight:900">${l}</text></g>`).join('')}
- ${who ? `<g id="${whoId}root">${person(whoId, who)}</g>` : ''}</g>`;
+// ---------- call to action banner (during the clip, not at the end) ----------
+// ctaBanner(p, [line1, line2]): screen-space banner under the caption (y 1390..1530), white pill, paper-plane (send)
+// icon, line 1 dark, line 2 red; long lines shrink to fit. Each clip gets its own text, e.g.
+// ['اینو بفرست برای اون دوستت', 'که دنبال تخفیفه']. Put it last in the svg.
+// ctaBannerAt(p, t, [[t0, t1], ...]): slides up at t0, holds, slides down at t1. Show it once soon after the premise
+// is clear (about 3 s; not in the first seconds, which are the hook) and once again near the end, because many
+// viewers leave before the end.
+function ctaBanner(p = 'cta', lines = ['اینو بفرست', 'برای دوستت']) {
+  const plane = `<path d="M-46 4 L50 -38 L16 46 L4 16Z" fill="#ffffff" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/><path d="M4 16 L50 -38" stroke="${OL}" stroke-width="5"/>`;
+  return `<g id="${p}" opacity="0"><g id="${p}m"><rect x="70" y="1390" width="940" height="146" rx="40" fill="#fff6e0" stroke="${OL}" stroke-width="8"/>
+ <circle cx="930" cy="1463" r="50" fill="#f2d27a" stroke="${OL}" stroke-width="6"/><g id="${p}pl" transform="translate(930 1463)">${plane}</g>
+ <g id="${p}x0"><text x="500" y="1452" font-size="54" fill="${OL}" text-anchor="middle" style="font-weight:900">${lines[0]}</text></g>
+ <g id="${p}x1"><text x="500" y="1512" font-size="50" fill="#b0302a" text-anchor="middle" style="font-weight:900">${lines[1] || ''}</text></g></g></g>`;
 }
-function ctaAt(p, t, whoId = 'ctaW') {
-  const f = eo(P(t, 0, .7));
-  tf(p + 'pl', `translate(${lerp(-200, 540, f)} ${lerp(560, 420, f) + Math.sin(t * 5) * 10}) rotate(${lerp(20, -8, f)})`);
-  op(p + 'pt', P(t, .3, .7));
-  [0, 1].forEach(i => { const g = back(P(t, .5 + i * .3, .8 + i * .3)); const e = $(p + 'x' + i); if (e) { if (e.dataset.k === undefined) { const w = e.getBBox().width; e.dataset.k = Math.min(1, 980 / (w || 1)); }   // shrink a long line to fit
-    op(p + 'x' + i, g > 0 ? 1 : 0); e.setAttribute('transform', `translate(540 ${780 + i * 120}) scale(${Math.max(.001, g * e.dataset.k)}) translate(-540 ${-(780 + i * 120)})`); } });
-  if ($(whoId + 'root')) {
-    place(whoId + 'root', 540, lerp(1900, 1420, eo(P(t, .9, 1.4))), 1.2); legs(whoId, 170);
-    F(whoId, 'happy', 0, -.2); arm(whoId, 'L', -70, -30, 1); arm(whoId, 'R', 120 + Math.sin(t * 12) * 30, -330, -1);
-  }
+function ctaBannerAt(p, t, win) {
+  const w = win.find(([a, b]) => t >= a && t <= b + .4);
+  if (!w) { op(p, 0); return; }
+  op(p, 1);
+  const g = eo(P(t, w[0], w[0] + .35)) * (1 - eo(P(t, w[1], w[1] + .35)));
+  tf(p + 'm', `translate(0 ${lerp(420, 0, g)})`);
+  tf(p + 'pl', `translate(930 1463) rotate(${Math.sin(t * 6) * 8})`);
+  [0, 1].forEach(i => { const e = $(p + 'x' + i); if (e && e.dataset.k === undefined) { const bw = e.getBBox().width; e.dataset.k = Math.min(1, 780 / (bw || 1)); const y = i ? 1494 : 1438;
+    e.setAttribute('transform', `translate(500 ${y}) scale(${e.dataset.k}) translate(-500 ${-y})`); } });
 }
