@@ -514,17 +514,17 @@ function implantPanelAt(p, t, T) {
   (T.rows || []).forEach((s, i) => op(p + 'row' + i, P(t, s, s + .15) > 0 ? 1 : 0));
 }
 
-// ---------- Dentwood studio card (end of clips: «ساخته شده در استودیوی دنت‌وود") ----------
-// Screen-space markup for 1080x1920: dusk sky, a molar rising as the sun, white DENTWOOD letters on posts along a hill,
-// «دنت‌وود» title and the credit line. dentwoodAt(p, t) animates it from t=0 (about 3.5 s; letters pop one by one).
+// ---------- Dentiwood studio card (end of clips: «ساخته شده در استودیوی دنتی‌وود") ----------
+// Screen-space markup for 1080x1920: dusk sky, a molar rising as the sun, white DENTIWOOD letters on posts along a hill,
+// «دنتی‌وود» title and the credit line. dentwoodAt(p, t) animates it from t=0 (about 3.5 s; letters pop one by one).
 // Put it last in the svg so it covers the scene; op(p, 0) hides it.
-const DW_LETTERS = 'DENTWOOD';
+const DW_LETTERS = 'DENTIWOOD';
 function dentwoodCard(p = 'dw', credit = true) {
   const molar = `<path d="M-120 -40 Q-130 -150 -60 -150 Q-30 -150 0 -125 Q30 -150 60 -150 Q130 -150 120 -40 Q112 30 80 70 L70 160 Q62 190 44 160 L22 80 Q0 66 -22 80 L-44 160 Q-62 190 -70 160 L-80 70 Q-112 30 -120 -40Z" fill="#fff6e0" stroke="${OL}" stroke-width="10" stroke-linejoin="round"/>
  <path d="M-70 -110 Q-90 -60 -76 -20" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>`;
   let L = '';
   [...DW_LETTERS].forEach((c, i) => {
-    const x = [120, 232, 344, 450, 568, 700, 820, 940][i], y = 1060 - Math.sin(i / 7 * Math.PI) * 70, r = [-6, 3, -3, 5, -4, 2, -5, 4][i];
+    const x = [112, 216, 318, 418, 494, 592, 718, 832, 948][i], y = 1060 - Math.sin(i / 8 * Math.PI) * 70, r = [-6, 3, -3, 5, -2, 2, -5, 4, -3][i];
     L += `<g id="${p}L${i}" transform="translate(${x} ${y})"><g transform="rotate(${r})">
  <line x1="-22" y1="0" x2="-26" y2="76" stroke="${OL}" stroke-width="11"/><line x1="22" y1="0" x2="26" y2="76" stroke="${OL}" stroke-width="12"/>
  <text x="0" y="0" font-size="124" fill="#ffffff" stroke="${OL}" stroke-width="10" paint-order="stroke" text-anchor="middle" style="font-weight:900">${c}</text></g></g>`;
@@ -536,8 +536,8 @@ function dentwoodCard(p = 'dw', credit = true) {
  <path d="M-40 1160 Q200 920 540 970 Q860 930 1120 1140 L1120 1920 L-40 1920Z" fill="#3f6b4a" stroke="${OL}" stroke-width="10"/>
  <path d="M-40 1300 Q300 1180 640 1250 Q900 1220 1120 1310 L1120 1920 L-40 1920Z" fill="#335a3e"/>
  ${L}
- <g id="${p}t"><text x="540" y="1470" font-size="160" fill="#f2d27a" stroke="${OL}" stroke-width="12" paint-order="stroke" text-anchor="middle" style="font-weight:900">دنت‌وود</text></g>
- ${credit ? `<g id="${p}c"><text x="540" y="1600" font-size="58" fill="#ffffff" stroke="${OL}" stroke-width="9" paint-order="stroke" text-anchor="middle" style="font-weight:900">ساخته شده در استودیوی دنت‌وود</text></g>` : ''}
+ <g id="${p}t"><text x="540" y="1470" font-size="160" fill="#f2d27a" stroke="${OL}" stroke-width="12" paint-order="stroke" text-anchor="middle" style="font-weight:900">دنتی‌وود</text></g>
+ ${credit ? `<g id="${p}c"><text x="540" y="1600" font-size="58" fill="#ffffff" stroke="${OL}" stroke-width="9" paint-order="stroke" text-anchor="middle" style="font-weight:900">ساخته شده در استودیوی دنتی‌وود</text></g>` : ''}
 </g>`;
 }
 function dentwoodAt(p, t) {
