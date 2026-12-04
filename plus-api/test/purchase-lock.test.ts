@@ -27,9 +27,9 @@ describe('startPayment — one purchase at a time per account', () => {
       `insert into discount_grants (user_id, percent, label_fa, kind) values ($1, 10, 'x', 'grant')`,
       [u.id],
     );
-    // Different `now` only so the two order ids differ; the calls still overlap.
+    // The SAME instant on purpose: the two order ids must still differ.
     const t0 = Date.now();
-    const results = await Promise.all([0, 5000].map((d) => startPayment({
+    const results = await Promise.all([0, 0].map((d) => startPayment({
       userId: u.id, months: 6, mobile: '09120000001', now: new Date(t0 + d),
     } as Parameters<typeof startPayment>[0])));
     expect(results.every((r) => r.ok)).toBe(true);
