@@ -5,6 +5,16 @@ AI assistant, can produce code that matches the existing clips. The code that im
 `toon-style.css` (page, fonts, caption, chip, colors) and `toon-engine.js` (characters, sets, props, animation helpers).
 When in doubt, reuse those two files instead of re-creating anything.
 
+## Starting a clip
+A request as short as "I want to make a Dr Asghar clip" («می‌خوام کلیپ دکتر اصغر بسازم») starts this sequence:
+1. Ask for the story (or take it from the request). Write the voice script per character, in Persian with full
+   diacritics, one copy box per character with all of that character's lines in order. In the same message ask for
+   the call-to-action sentence and style, with one ready proposal.
+2. The founder sends one voice file per character. Cut each file at its silences, join the lines with short gaps,
+   level them to the same loudness, and build lip sync from the loudness per frame.
+3. Build the scenes from the fixed cast, sets and props only, link `toon-style.css`, add the CTA banner, end with the
+   Dentiwood card, render, mux the audio and deliver the mp4.
+
 ## Canvas and rendering
 - Vertical 1080 x 1920 px, 30 fps, H.264 (yuv420p), AAC audio 192 kbps.
 - One HTML page per clip: an `<svg id="v" width="1080" height="1920">` for all drawing, plus HTML overlays
