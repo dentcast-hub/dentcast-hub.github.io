@@ -171,7 +171,7 @@ const ARSHAM = {
  <path d="M-20 -168 q4 -8 8 0 q4 -8 8 0 q4 -8 8 0 q4 -8 8 0" fill="none" stroke="${OL}" stroke-width="4"/>
  <path d="M-60 -60 Q-40 -50 -30 -70 M40 -40 Q56 -30 66 -50" fill="none" stroke="#2e3036" stroke-width="5"/>`
 };
-// سامی: a male blogger who takes money for fake ads; tall glossy quiff with a blond streak, sunglasses pushed up on the
+// سامی بلاگر (always called by this full name): a male blogger who takes money for fake ads; tall glossy quiff with a blond streak, sunglasses pushed up on the
 // hair, hot-pink shirt with an open collar, white sneakers. Usually holds selfieStick() in one hand.
 const SAMI = {
   shirt: '#e0679a', pants: '#2f3e5c', shoe: '#ffffff',
