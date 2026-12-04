@@ -322,7 +322,7 @@ const SET = {
  <rect x="2040" y="800" width="380" height="90" rx="12" fill="#2f2f36" stroke="${OL}" stroke-width="7"/><text x="2230" y="865" font-size="60" fill="#f2d27a" text-anchor="middle">کافه</text>
  <path d="M2080 1240 L2110 1140 L2170 1140 L2200 1240Z" fill="#f4f4f2" stroke="${OL}" stroke-width="5"/>`;
  return s;},
-  // سلطان's basement, x 0..1080: damp brick wall, cobwebs in the top corners, bare hanging bulb (id p+'bulb'),
+  // سلطان's basement, x 0..1080: cardboard sign on the left wall «کارتو تحویل گرفتی، دیگه برنگرد! چون بقیه‌شو نمی‌دونم», damp brick wall, cobwebs in the top corners, bare hanging bulb (id p+'bulb'),
   // small barred window, rusty pipe, crack and water stain; old ripped chair at x 640 (sit: place(id,640,1095),
   // legs(id,80)); rusty tool tray at x 330 on a crate; bucket at x 900.
   basement: (p = '') => {let s=`<rect x="-300" y="0" width="1680" height="${FLOOR_Y}" fill="#3b3a36"/>`;
@@ -333,6 +333,10 @@ const SET = {
  <rect x="-300" y="210" width="1680" height="30" fill="#7a4a2e" stroke="${OL}" stroke-width="6"/><circle cx="420" cy="225" r="18" fill="#6b3e26" stroke="${OL}" stroke-width="5"/><path d="M416 242 Q414 260 418 274" stroke="#6aa0b8" stroke-width="6" fill="none" stroke-linecap="round"/>
  <rect x="820" y="250" width="200" height="110" fill="#5a6a72" stroke="${OL}" stroke-width="8"/>${[860,900,940,980].map(x=>`<line x1="${x}" y1="250" x2="${x}" y2="360" stroke="${OL}" stroke-width="8"/>`).join('')}
  <line x1="540" y1="146" x2="540" y2="400" stroke="${OL}" stroke-width="5"/><g id="${p}bulb"><circle cx="540" cy="430" r="80" fill="#fff6c8" opacity=".18"/><rect x="528" y="396" width="24" height="18" fill="#55565e" stroke="${OL}" stroke-width="4"/><circle cx="540" cy="432" r="22" fill="#fff6c8" stroke="${OL}" stroke-width="5"/></g>`;
+ s+=`<g transform="rotate(-4 180 500)"><rect x="24" y="396" width="312" height="210" fill="#c9a96e" stroke="${OL}" stroke-width="7"/>
+ <path d="M30 560 Q90 548 120 600 M300 410 Q320 440 330 430" stroke="#a88a52" stroke-width="5" fill="none"/>
+ <rect x="10" y="386" width="46" height="18" fill="#d8d2b8" opacity=".9" transform="rotate(-30 33 395)"/><rect x="306" y="386" width="46" height="18" fill="#d8d2b8" opacity=".9" transform="rotate(30 329 395)"/>
+ ${['کارتو تحویل گرفتی،','دیگه برنگرد!','چون بقیه‌شو نمی‌دونم'].map((l,i)=>`<text x="180" y="${458+i*54}" font-size="${i===1?40:31}" fill="${i===1?'#b0302a':OL}" text-anchor="middle">${l}</text>`).join('')}</g>`;
  const web=(cx,cy,sx,sy)=>{let w='';const R=[60,110,160];for(let i=0;i<=6;i++){const a=i/6*Math.PI/2;w+=`<line x1="${cx}" y1="${cy}" x2="${cx+sx*Math.cos(a)*190}" y2="${cy+sy*Math.sin(a)*190}"/>`;}
   for(const r of R){let d='';for(let i=0;i<=6;i++){const a=i/6*Math.PI/2,k=i%2?.86:1;d+=(i?' L':'M')+(cx+sx*Math.cos(a)*r*k).toFixed(0)+' '+(cy+sy*Math.sin(a)*r*k).toFixed(0);}w+=`<path d="${d}" fill="none"/>`;}
   return `<g stroke="#cfcfd4" stroke-width="3" opacity=".8">${w}</g>`;};
