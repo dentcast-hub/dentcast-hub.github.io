@@ -28,7 +28,7 @@ MODULES = WORKFLOW + 'modules/'
 # reason for each re-pin belongs in the commit message, not here.
 PINNED_BLOBS = {
     '03-litecast-and-page.md': 'd3251ff28c2e238dd6b1ef374f09a4e594d469b9',
-    '04-taxonomy-and-navigation.md': 'b6366cddd2989ef18aa542d7b9ae22b76fd9b639',
+    '04-taxonomy-and-navigation.md': 'a4d8f39d59e6cec61b2552e337fd3755f5caabbe',
     '05-semantic-linking.md': '477bb8dcba36adc36ded151e2c48c7bf9f78e59c',
     '06-paper-ingestion.md': 'ce9ff376c0a10d83be94ce18fa8d1d72c999d612',
     '08-des-fidelity.md': '9a2ff1d1a388c21deddbe0f92760276129b0d7aa',
