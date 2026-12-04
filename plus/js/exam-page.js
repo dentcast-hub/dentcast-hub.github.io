@@ -86,7 +86,8 @@ export function contract(rules, s) {
     + (rules.retry_days ? ' با فاصلهٔ دست‌کم ' + faNum(rules.retry_days) + ' روز' : '')
     + (s.attempts_used ? ' — ' + faNum(s.attempts_used) + ' تلاش استفاده شده' : '') + '.');
   // The figure THIS pathway mints (s.discount), never a hard-coded ٪۱۰: the
-  // pathway open to everybody mints ٪۲۰, whole on a first purchase. The
+  // pathway open to everybody mints ٪۳۰, the others ٪۱۵ or ٪۲۰, each whole
+  // on a first purchase. The
   // box's cap comes with it; an API before `cap_percent` meant ten.
   const d = s.discount || { percent: 10, first_purchase: false };
   const cap = typeof d.cap_percent === 'number' ? d.cap_percent : 10;

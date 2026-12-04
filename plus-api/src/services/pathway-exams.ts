@@ -1903,7 +1903,8 @@ async function notifyReaderSettled(a: ExamAttempt, cert: Certificate | null, dis
       title: 'در آزمون مسیر قبول شدی 🎓',
       // What was actually minted, worded by the one sentence certificates.ts
       // owns — never the config default, which is wrong for a pathway with
-      // its own percent (٪۲۰ on the open pathway) and for a re-issue (nothing).
+      // its own percent (every certifiable pathway since 2026-12-04) and for a
+      // re-issue (nothing).
       body: `آزمون «${title}» را گذراندی و گواهی‌نامه‌ات به نام ${a.holder_name} صادر شد. کد: ${cert.verify_code}`
         + discount,
       url: `/plus/certificate.html?c=${cert.verify_code}`,
