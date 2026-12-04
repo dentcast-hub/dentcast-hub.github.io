@@ -490,22 +490,21 @@ function narrator(id, t, x, y, tx, ty, mouth = '', mood = 'neutral', s = .42) {
   const hy = y - 265 * s; F(id, mood, cl((tx - x) / 220, -1, 1), cl((ty - hy) / 220, -1, 1), mouth);
 }
 
-// sub-state of the narrator captain: he floats inside a soap bubble with stars circling it. Markup once per clip:
-// captainBubble('CPb'); each frame bubbleNarrator('CPb', t, x, y, lookX, lookY, speak(...), mood, s, [tIn, tOut]):
-// same arguments as narrator(); the window pops the bubble in (0.45 s) and shrinks it out (0.3 s). Hide with op('CPbN',0).
-const _star = r => { let d = ''; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? r * .45 : r; d += (i ? 'L' : 'M') + (Math.cos(a) * q).toFixed(1) + ' ' + (Math.sin(a) * q).toFixed(1); } return d + 'Z'; };
-const captainBubble = (id, n = 6) => `<g id="${id}N" opacity="0"><g id="${id}bw"><circle cx="0" cy="-100" r="340" fill="#bfe6f5" fill-opacity=".3"/></g>
- <g id="${id}root"><path id="${id}fl" d="" fill="#f4f4f2" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/>${person(id, CAPTAIN)}</g>
- <g id="${id}bf"><circle cx="0" cy="-100" r="340" fill="none" stroke="#e6f7fd" stroke-width="12"/><circle cx="0" cy="-100" r="346" fill="none" stroke="${OL}" stroke-width="5" opacity=".6"/>
- <path d="M-250 -270 Q-190 -370 -90 -398" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round" opacity=".85"/><circle cx="-282" cy="-196" r="13" fill="#fff" opacity=".85"/></g>
- ${[...Array(n)].map((_, i) => `<path id="${id}s${i}" d="${_star(54)}" fill="#f2d27a" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/>`).join('')}</g>`;
-function bubbleNarrator(id, t, x, y, tx, ty, mouth = '', mood = 'neutral', s = .42, win = null, n = 6) {
-  let k = 1;
-  if (win) { if (t < win[0] || t > win[1]) { op(id + 'N', 0); return; } k = t < win[0] + .45 ? back(P(t, win[0], win[0] + .45)) : 1 - eo(P(t, win[1] - .3, win[1])); }
-  narrator(id, t, x, y, tx, ty, mouth, mood, s * Math.max(k, .001));
-  const w = Math.sin(t * 3) * .025, sq = `translate(0 -100) scale(${(1 + w).toFixed(3)} ${(1 - w).toFixed(3)}) translate(0 100)`;
-  tf(id + 'bw', sq); tf(id + 'bf', sq);
-  for (let i = 0; i < n; i++) { const a = t * .9 + i * Math.PI * 2 / n; place(id + 's' + i, Math.cos(a) * 400, -100 + Math.sin(a) * 380, .65 + .35 * Math.abs(Math.sin(t * 4 + i * 1.3)), t * 70 + i * 25); }
+// sub-state of the narrator captain, as in the published clips: the small captain appears beside someone to guide
+// them, inside a soft yellow glow (the bubble), with a hero flash on entry, sparkles twinkling around him and his name
+// tag «کاپیتان دنت‌کست» under him. Markup once per clip: captainBubble('CPb'). Each frame while he is on screen:
+// bubbleNarrator('CPb', t, x, y, lookX, lookY, speak(...), mood, tIn) (tIn = the moment he pops in); otherwise
+// bubbleOff('CPb', t). Same arguments as narrator(); s = scale (.42), stars = false stops the sparkles.
+const captainBubble = id => `<g id="${id}G" opacity="0"><circle r="95" fill="#fff6c8" opacity=".45"/><circle r="140" fill="#fff6c8" opacity=".18"/></g>${heroFlash(id + 'hf')}${captainNarrator(id)}<g id="${id}Nm" opacity="0">${nameTag('کاپیتان دنت‌کست', 0, 0, 40)}</g>${sparkles(id + 'sp', 6)}`;
+function bubbleOff(id, t = 0) { ['G', 'hf', 'N', 'Nm'].forEach(k => op(id + k, 0)); twinkle(id + 'sp', 6, 0, 0, 1, t, false); }
+function bubbleNarrator(id, t, x, y, tx, ty, mouth = '', mood = 'neutral', tIn = 0, s = .42, stars = true) {
+  if (t < tIn) { bubbleOff(id, t); return; }
+  const ap = back(P(t, tIn, tIn + .4)), k = s / .42;
+  op(id + 'hf', t < tIn + .6 ? 1 - P(t, tIn + .2, tIn + .6) : 0); place(id + 'hf', x, y - 110 * k, (.25 + P(t, tIn, tIn + .4) * .4) * k);
+  op(id + 'G', .9); place(id + 'G', x, y - 90 * k + Math.sin(t * 2.4) * 10, ap * k * (1 + .05 * Math.sin(t * 4)) + .001);
+  twinkle(id + 'sp', 6, x, y - 100 * k, 120 * k, t, stars);
+  op(id + 'Nm', 1); place(id + 'Nm', x, y + 130 * k);
+  narrator(id, t, x, y, tx, ty, mouth, mood, s * ap + .001);
 }
 
 // props
