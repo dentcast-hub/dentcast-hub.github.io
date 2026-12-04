@@ -571,3 +571,16 @@ function ctaBannerAt(p, t, win) {
   [0, 1].forEach(i => { const e = $(p + 'x' + i); if (!e) return; const t0 = e.firstChild, bw = t0.getBBox().width, k = Math.min(1, 740 / (bw || 1)), y = i ? 1455 : 1398;
     e.setAttribute('transform', `translate(480 ${y}) scale(${k}) translate(-480 ${-y})`); });   // measured on the text itself, every frame
 }
+
+// ---------- flies around سلطان (always while he works) ----------
+// Put the markup inside his root group so they follow him: `<g id="SOroot">${person('SO',SOLTAN)}${flies('SOfx')}</g>`,
+// then every frame fliesAt('SOfx', t). Local coords: they circle his head (0, HY) with a little jitter; wings flap.
+const flies = (p, n = 3) => `<g id="${p}">${[...Array(n)].map((_, i) => `<g id="${p}${i}"><g id="${p}${i}w"><ellipse cx="-7" cy="-8" rx="8" ry="4.5" fill="#ffffff" stroke="${OL}" stroke-width="2"/><ellipse cx="7" cy="-8" rx="8" ry="4.5" fill="#ffffff" stroke="${OL}" stroke-width="2"/></g><circle r="7" fill="${OL}" stroke="#8a8a92" stroke-width="2"/></g>`).join('')}</g>`;
+function fliesAt(p, t, n = 3, cx = 0, cy = HY, R = 150) {
+  for (let i = 0; i < n; i++) {
+    const a = t * (2.2 + i * .8) + i * 2.1, r = R * (.75 + .25 * Math.sin(t * 2.7 + i * 1.7));
+    const x = cx + Math.cos(a) * r + Math.sin(t * 23 + i * 5) * 7, y = cy - 20 + Math.sin(a * 1.4) * r * .55 + Math.cos(t * 19 + i * 3) * 7;
+    tf(p + i, `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+    tf(p + i + 'w', `scale(1 ${Math.sin(t * 90 + i) > 0 ? 1 : .3})`);
+  }
+}

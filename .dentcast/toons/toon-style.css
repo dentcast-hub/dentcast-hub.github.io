@@ -1,0 +1,28 @@
+/* DentCast / Dentiwood toon clips: the one fixed style class. Every clip page links this file and adds no style of its own
+   for these parts. Spec for other tools (including other AI assistants): STYLE.md. Fonts: repo /fonts (Vazirmatn). */
+@font-face{font-family:V;src:url(../../fonts/Vazirmatn-Medium.woff2);font-weight:500}
+@font-face{font-family:V;src:url(../../fonts/Vazirmatn-Bold.woff2);font-weight:700}
+@font-face{font-family:V;src:url(../../fonts/Vazirmatn-Black.woff2);font-weight:900}
+:root{
+  --ol:#1d1b22;          /* outline, all strokes */
+  --skin:#f4f4f2;        /* heads and hands */
+  --stage-bg:#1d1b22;
+  --cap-bg:rgba(24,22,28,.93); --cap-fg:#f2f2f2; --cap-key:#5fc9a4;   /* caption box, text, key word */
+  --chip-bg:#23212a; --chip-edge:#d9534f;
+  --cta-bg:#fff6e0; --cta-icon:#f2d27a; --cta-line2:#b0302a;
+  --title-yellow:#f2d27a;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--stage-bg);font-family:V,sans-serif}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden}
+svg#v{position:absolute;left:0;top:0}
+svg text{font-family:V;font-weight:900}
+/* caption: fixed slot, top 1225, clear of the right icon column; one key word in green (<b>) */
+#cap{position:absolute;left:60px;right:140px;top:1225px;text-align:center}
+#cap span.box{display:inline-block;max-width:820px;background:var(--cap-bg);color:var(--cap-fg);border-radius:26px;padding:14px 36px 20px;font-size:56px;font-weight:900;line-height:1.45}
+#cap b{color:var(--cap-key);font-weight:900}
+/* optional top chip (counter or short title), inside the top safe zone */
+#chip{position:absolute;left:50%;top:250px;transform:translateX(-50%);background:var(--chip-bg);border:5px solid var(--chip-edge);border-radius:22px;
+ color:#f2f2f2;font-size:46px;font-weight:900;padding:10px 34px 14px;white-space:nowrap;box-shadow:0 8px 0 rgba(0,0,0,.25)}
+#chip b{color:#e0524d;font-size:54px;margin-right:14px}
+#fade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
