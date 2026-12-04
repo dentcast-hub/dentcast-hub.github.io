@@ -194,7 +194,7 @@ const SAMI = {
 // place it at the hand: place(gid, rootX + hx, rootY + hy, scale, rotation).
 const selfieStick = id => `<g id="${id}"><line x1="0" y1="0" x2="0" y2="-230" stroke="${OL}" stroke-width="14" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-230" stroke="#9aa3ab" stroke-width="6" stroke-linecap="round"/>
  <rect x="-34" y="-300" width="68" height="110" rx="12" fill="#2b2b33" stroke="${OL}" stroke-width="6"/><rect x="-26" y="-290" width="52" height="88" rx="6" fill="#5fa8c9"/><circle cx="14" cy="-280" r="7" fill="#d9534f"/></g>`;
-// مژی (a narcissist, always called «مژی»; keeps checking herself in handMirror()): lip filler (big glossy pink lips), a tiny nose, long lashes, drawn arched brows, rouge,
+// مژی (a narcissist, always called «مژی»): lip filler (big glossy pink lips), a tiny nose, long lashes, drawn arched brows, rouge,
 // long brown hair with blond ends, a pale pink shawl pushed far back on the head, gold earrings, tight purple top with a
 // belted waist, black leggings, pink stiletto heels. Her lips cover the face mouth, so lip sync
 // uses lipsAt(id, voiceLevel(T, [[start,end],...])) every frame instead of speak(); lipsAt(id, 1) shows the mouth wide open.
@@ -262,12 +262,6 @@ const EXTRA_WAITER = {...EXTRA_PLAIN,shirt:'#2f2f36',pants:'#2f2f36',torso:`<pat
 
 // ---------- props ----------
 const mirror = (id, s = 1) => `<g id="${id}"><g transform="scale(${s})"><line x1="0" y1="0" x2="0" y2="70" stroke="${OL}" stroke-width="16" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="70" stroke="#b8c2c8" stroke-width="7" stroke-linecap="round"/><circle cx="0" cy="-18" r="22" fill="#dfeaf0" stroke="${OL}" stroke-width="7"/><path d="M-10 -26 L-2 -32" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g></g>`;
-// مژی's hand mirror: pink oval frame, gold handle, a white glint and a tiny reflection of her pink lips in the glass.
-// Same origin as mirror(): (0,0) is the top of the handle, the handle goes down, the glass sits above.
-const handMirror = (id, s = 1) => `<g id="${id}"><g transform="scale(${s})"><rect x="-6" y="-4" width="12" height="48" rx="6" fill="#e0b43a" stroke="${OL}" stroke-width="5"/>
- <ellipse cx="0" cy="-36" rx="27" ry="34" fill="#f08cb4" stroke="${OL}" stroke-width="6"/><ellipse cx="0" cy="-36" rx="19" ry="25" fill="#dff1f8" stroke="${OL}" stroke-width="3"/>
- <path d="M-9 -38 Q-5 -45 -1 -41 Q0 -43 1 -41 Q5 -45 9 -38 Q0 -39 -9 -38Z M-9 -38 Q0 -37 9 -38 Q6 -30 0 -29 Q-6 -30 -9 -38Z" fill="#e0507a" stroke="${OL}" stroke-width="1.6" stroke-linejoin="round"/>
- <path d="M-14 -46 L-6 -56 M-15 -38 L-1 -55" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></g></g>`;
 const turbine = `<g><path d="M-80 -10 L40 -10 Q52 -10 52 2 L52 6 Q52 18 40 18 L-80 18Z" fill="#c9d0d6" stroke="${OL}" stroke-width="7"/><rect x="36" y="-26" width="30" height="40" rx="10" fill="#aab3bb" stroke="${OL}" stroke-width="7"/><line x1="51" y1="14" x2="51" y2="40" stroke="${OL}" stroke-width="6"/><rect x="-96" y="-14" width="20" height="36" rx="5" fill="#8a949c" stroke="${OL}" stroke-width="6"/></g>`;
 const sprayCan = `<g><rect x="-26" y="-40" width="52" height="96" rx="10" fill="#d9534f" stroke="${OL}" stroke-width="7"/><rect x="-14" y="-62" width="28" height="22" rx="4" fill="#c9d0d6" stroke="${OL}" stroke-width="6"/><rect x="-18" y="-10" width="36" height="34" rx="4" fill="#f2d27a" stroke="${OL}" stroke-width="5"/></g>`;
 const articPaper = `<rect x="-70" y="-10" width="120" height="22" rx="4" fill="#3b7dd8" stroke="${OL}" stroke-width="5"/>`;
