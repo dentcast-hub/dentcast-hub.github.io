@@ -4,7 +4,7 @@ Semantic progress and evidence; current Git facts are read from Git.
 - Schema: publish-handoff-v3
 - Content: "plak-sefr/plak1-15"
 - Status: in_progress
-- Next canonical step: "C.4.7"
+- Next canonical step: "C.8"
 - Blocker: null
 
 The structured record preserves semantic decisions, approvals, scientific results, step outcomes and external actions.
@@ -18,7 +18,24 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
     "category": "plak_sefr",
     "content_id": "plak-sefr/plak1-15",
     "context": {
-      "approvals": [],
+      "approvals": [
+        {
+          "decision": "\u067e\u0644\u0627\u06a9 \u0635\u0641\u0631 \u2014 \u0633\u0631\u0686 \u06a9\u0646\u0633\u0648\u0644\u060c \u067e\u0631\u0648\u0646\u062f\u0647\u200c\u0627\u06cc \u06a9\u0647 \u06af\u0648\u06af\u0644 \u0627\u0632 \u0633\u0627\u06cc\u062a \u0634\u0645\u0627 \u062f\u0627\u0631\u062f",
+          "evidence": [
+            "agent proposal under standing acceptance (Hard Rule 14)"
+          ],
+          "scope": "title",
+          "status": "confirmed"
+        },
+        {
+          "decision": "\u0642\u0633\u0645\u062a \u06f1\u06f5: \u0633\u0627\u06cc\u062a \u0631\u0648\u06cc \u062f\u0627\u0645\u0646\u0647\u200c\u06cc \u062e\u0648\u062f\u062a \u0628\u0627\u0632 \u0645\u06cc\u200c\u0634\u0648\u062f\u060c \u0648\u0644\u06cc \u06af\u0648\u06af\u0644 \u0622\u0646 \u0631\u0627 \u0645\u06cc\u200c\u0634\u0646\u0627\u0633\u062f\u061f \u062f\u0631 \u0627\u06cc\u0646 \u0642\u0633\u0645\u062a \u0633\u0627\u06cc\u062a \u0631\u0627 \u0628\u0647 \u0633\u0631\u0686 \u06a9\u0646\u0633\u0648\u0644 \u0645\u0639\u0631\u0641\u06cc \u0645\u06cc\u200c\u06a9\u0646\u06cc\u060c \u0628\u0627 \u06cc\u06a9 \u062e\u0637 TXT \u062f\u0631 \u0622\u0631\u0648\u0627\u0646 \u062b\u0627\u0628\u062a \u0645\u06cc\u200c\u06a9\u0646\u06cc \u06a9\u0647 \u0633\u0627\u06cc\u062a \u0645\u0627\u0644 \u062a\u0648\u0633\u062a \u0648 \u06cc\u0627\u062f \u0645\u06cc\u200c\u06af\u06cc\u0631\u06cc \u0633\u0647 \u06af\u0632\u0627\u0631\u0634 \u0645\u0647\u0645 \u0622\u0646 \u0631\u0627 \u0628\u062e\u0648\u0627\u0646\u06cc. \u0628\u0627 \u0633\u0647 \u0646\u0634\u0627\u0646\u0647 \u0628\u0631\u0627\u06cc \u0627\u06cc\u0646\u06a9\u0647 \u0628\u0641\u0647\u0645\u06cc \u062f\u0631\u0633\u062a \u0627\u0646\u062c\u0627\u0645 \u062f\u0627\u062f\u0647\u200c\u0627\u06cc.",
+          "evidence": [
+            "agent proposal under standing acceptance (Hard Rule 14)"
+          ],
+          "scope": "caption",
+          "status": "confirmed"
+        }
+      ],
       "decisions": [
         {
           "attached_paper": "no",
@@ -47,6 +64,102 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
             "git diff plak-sefr/plak1-14.html: one slot span->a"
           ],
           "kind": "series_nav_wiring"
+        },
+        {
+          "evidence": [
+            "first paragraph of plak-sefr/plak1-15.html"
+          ],
+          "kind": "first_cut_lead_provenance_v1",
+          "origin": "author_original",
+          "source_ref": "the founder's own first paragraph (intake text)"
+        },
+        {
+          "english": {
+            "evidence": [
+              "no English page (Hard Rule 12)"
+            ],
+            "path": null,
+            "status": "exempt"
+          },
+          "evidence": [
+            "built by `close` from the ledger evidence of the steps through C.5.6-b"
+          ],
+          "kind": "second_cut_editorial_lock_v1",
+          "scopes": [
+            {
+              "evidence": [
+                "C.4.13: DES COMMENTARY: claude -p isolated empty dir, system prompt .dentcast/des-v3.7-knowledge.md sha256 709be964f19c1d5c12fada54fe3827d112d729150368dcddc3108d343a94e2e9, tools none, model reported claude-opus-5-5; des_repair usable, 0 repairs, 0 unverified; verify_publish --des-text ok; Part 3(6) interpretation_fa 3 sentences checked, supported; score 12 band E provisional false; stored plus/des-scores.json plak-sefr/plak1-15 (56 lines added); no fidelity (basket 1)"
+              ],
+              "scope": "scientific",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.4.14 skipped: ordinary post, not a Challenge (Question 4.9)"
+              ],
+              "scope": "challenge",
+              "status": "not_applicable"
+            },
+            {
+              "evidence": [
+                "C.2.4: pillar practice-infrastructure / subtopic site-ownership: clear fit, same as every plak_sefr part"
+              ],
+              "scope": "taxonomy",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.4.7: 4.7: related_cap --glossary-room lists 44 term pages with room, all dental materials/adhesion/ceramics terms; 0 qualifying candidates (topic is Search Console/DNS)",
+                "C.4.8: 4.8 applied (strong, first occurrence, body refers back to that part): \u00ab\u062f\u0641\u0639\u0647\u200c\u06cc \u0642\u0628\u0644\u00bb->/plak-sefr/plak1-14.html; \u00ab\u0641\u0647\u0631\u0633\u062a \u0633\u0624\u0627\u0644\u200c\u0647\u0627\u06cc \u0628\u06cc\u0645\u0627\u0631\u00bb->/plak-sefr/plak1-5.html (the patient-question list of part 5); \u00ab\u0635\u0641\u062d\u0647\u200c\u06cc \u0627\u0637\u0644\u0627\u0639\u0627\u062a \u0645\u0637\u0628\u00bb->/plak-sefr/plak1-12.html (card page built in part 12). Skipped borderline: \u00ab\u0631\u06a9\u0648\u0631\u062f\u0647\u0627\u06cc DNS\u00bb->plak1-13 (concept mention, no back-reference); second \u00ab\u062f\u0641\u0639\u0647\u200c\u06cc \u0642\u0628\u0644\u00bb (same target). Glossary: 0 terms match",
+                "C.4.9: 4.9: 3 free slots after 2 capsules; added siblings plak1-14 (DNS records, direct prerequisite), plak1-4 (how Google decides; search visibility), plak1-9 (domain; carries #\u0633\u0631\u0686_\u06a9\u0646\u0633\u0648\u0644). Borderline skipped: plak1-13, plak1-5, plak1-12 (linked inline). related_cap 5/5"
+              ],
+              "scope": "links",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.5.0: 5.0 questions: \u00ab\u0633\u0627\u06cc\u062a\u0645 \u0631\u0648 \u0686\u0637\u0648\u0631 \u0628\u0647 \u0633\u0631\u0686 \u06a9\u0646\u0633\u0648\u0644 \u06af\u0648\u06af\u0644 \u0648\u0635\u0644 \u06a9\u0646\u0645\u061f\u00bb, \u00ab\u0645\u0627\u0644\u06a9\u06cc\u062a \u062f\u0627\u0645\u0646\u0647 \u0631\u0648 \u0628\u0631\u0627\u06cc \u06af\u0648\u06af\u0644 \u0686\u0637\u0648\u0631 \u062a\u0627\u06cc\u06cc\u062f \u06a9\u0646\u0645\u061f \u0631\u06a9\u0648\u0631\u062f TXT \u06a9\u062c\u0627 \u0628\u0632\u0646\u0645\u061f\u00bb, \u00ab\u0686\u0631\u0627 \u0633\u0627\u06cc\u062a \u0645\u0637\u0628\u0645 \u062a\u0648\u06cc \u06af\u0648\u06af\u0644 \u0646\u0645\u06cc\u0627\u062f\u061f\u00bb, \u00abrequest indexing \u0686\u06cc\u06a9\u0627\u0631 \u0645\u06cc\u06a9\u0646\u0647\u061f\u00bb. Reused canonical, 0 minted: #\u067e\u0644\u0627\u06a9_\u0635\u0641\u0631 (series), #\u0633\u0627\u06cc\u062a_\u0645\u0637\u0628 (umbrella-ish 13), #\u0633\u0631\u0686_\u06a9\u0646\u0633\u0648\u0644 (specific, 1 page; resolves: \u00ab\u06af\u0648\u06af\u0644 \u0628\u0631\u0627\u06cc \u062c\u0648\u0627\u0628 \u0627\u06cc\u0646 \u0633\u0624\u0627\u0644 \u06cc\u06a9 \u0627\u0628\u0632\u0627\u0631 \u0631\u0627\u06cc\u06af\u0627\u0646 \u062f\u0627\u0631\u062f \u0628\u0647 \u0627\u0633\u0645 \u0633\u0631\u0686 \u06a9\u0646\u0633\u0648\u0644 ... \u062f\u0631 \u0627\u06cc\u0646 \u0642\u0633\u0645\u062a \u0633\u0627\u06cc\u062a\u062a\u0627\u0646 \u0631\u0627 \u0628\u0647 \u0633\u0631\u0686 \u06a9\u0646\u0633\u0648\u0644 \u0645\u0639\u0631\u0641\u06cc \u0645\u06cc\u200c\u06a9\u0646\u06cc\u062f\u00bb), #\u062f\u0627\u0645\u0646\u0647_\u0633\u0627\u06cc\u062a (3; \u00ab\u0628\u0647 \u06af\u0648\u06af\u0644 \u062b\u0627\u0628\u062a \u06a9\u0646\u06cc\u062f \u0633\u0627\u06cc\u062a \u0645\u0627\u0644 \u0634\u0645\u0627\u0633\u062a\u00bb via TXT in domain DNS), #\u062c\u0633\u062a\u062c\u0648\u067e\u0630\u06cc\u0631\u06cc_\u0645\u062d\u062a\u0648\u0627 (6; \u00ab\u0641\u0642\u0637 \u0647\u0645\u06cc\u0646 \u0635\u0641\u062d\u0647\u200c\u0647\u0627 \u0645\u06cc\u200c\u062a\u0648\u0627\u0646\u0646\u062f \u062f\u0631 \u0646\u062a\u06cc\u062c\u0647\u200c\u0647\u0627\u06cc \u06af\u0648\u06af\u0644 \u0628\u06cc\u0627\u06cc\u0646\u062f\u00bb + REQUEST INDEXING). --sync, --check OK, build_cabinet_papers --check OK; --reach REACHABLE (#\u0633\u0631\u0686_\u06a9\u0646\u0633\u0648\u0644 #2/2, #\u062f\u0627\u0645\u0646\u0647_\u0633\u0627\u06cc\u062a #4/4)"
+              ],
+              "scope": "hashtags",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.5: brain entry plak1-15 appended at end of array, key set identical to plak1-14, hashtags = 5.0 list = page chip row, pillar practice-infrastructure/site-ownership; 28 lines"
+              ],
+              "scope": "content_record",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.5.6: 5.6: pathway_place STRONG ai-dentistry (series siblings plak1-1..14 already there) -> --insert after plak-sefr/plak1-14 (index 38, no milestone). Others ASK (score<=11), not placed. Coverage: plak1-15 covered; full pathways 1.53 per item (baseline 1.38, unchanged by this single in-series placement). 4.12-\u0628: 3 M2-approved MCQs written to plus/exam-questions.json (ids r-<sha1(plak-sefr/plak1-15|publish-n)>), validate_exam_questions 0 errors",
+                "C.5.6-b: \u0628\u0627\u0646\u062f\u0644: \u0628\u062f\u0648\u0646 \u06a9\u0627\u0646\u062f\u06cc\u062f (no bundle continues ai-dentistry); GATE \u06f1 would also fail (folder plak-sefr/)"
+              ],
+              "scope": "pathways",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "first Pulse line of index.html links /plak-sefr/plak1-15.html"
+              ],
+              "scope": "pulse",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "no English page (Hard Rule 12)"
+              ],
+              "scope": "english",
+              "status": "not_applicable"
+            },
+            {
+              "evidence": [
+                "pending_questions empty; founder answers recorded as decisions"
+              ],
+              "scope": "author_approvals",
+              "status": "resolved"
+            }
+          ]
         }
       ],
       "delivery": [],
@@ -328,9 +441,125 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
         "module": "08-des-fidelity.md",
         "reason": null,
         "status": "completed"
+      },
+      {
+        "evidence": [
+          "4.7: related_cap --glossary-room lists 44 term pages with room, all dental materials/adhesion/ceramics terms; 0 qualifying candidates (topic is Search Console/DNS)"
+        ],
+        "id": "C.4.7",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.7-b",
+        "module": "05-semantic-linking.md",
+        "reason": "glossary-publish-only back-link step",
+        "status": "skipped"
+      },
+      {
+        "evidence": [
+          "4.8 applied (strong, first occurrence, body refers back to that part): \u00ab\u062f\u0641\u0639\u0647\u200c\u06cc \u0642\u0628\u0644\u00bb->/plak-sefr/plak1-14.html; \u00ab\u0641\u0647\u0631\u0633\u062a \u0633\u0624\u0627\u0644\u200c\u0647\u0627\u06cc \u0628\u06cc\u0645\u0627\u0631\u00bb->/plak-sefr/plak1-5.html (the patient-question list of part 5); \u00ab\u0635\u0641\u062d\u0647\u200c\u06cc \u0627\u0637\u0644\u0627\u0639\u0627\u062a \u0645\u0637\u0628\u00bb->/plak-sefr/plak1-12.html (card page built in part 12). Skipped borderline: \u00ab\u0631\u06a9\u0648\u0631\u062f\u0647\u0627\u06cc DNS\u00bb->plak1-13 (concept mention, no back-reference); second \u00ab\u062f\u0641\u0639\u0647\u200c\u06cc \u0642\u0628\u0644\u00bb (same target). Glossary: 0 terms match"
+        ],
+        "id": "C.4.8",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "4.9: 3 free slots after 2 capsules; added siblings plak1-14 (DNS records, direct prerequisite), plak1-4 (how Google decides; search visibility), plak1-9 (domain; carries #\u0633\u0631\u0686_\u06a9\u0646\u0633\u0648\u0644). Borderline skipped: plak1-13, plak1-5, plak1-12 (linked inline). related_cap 5/5"
+        ],
+        "id": "C.4.9",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "4.11: DefinedTermSet plak-sefr/plak1-15#flashcards, 7 terms c1..c7 all source faq (sourceFaqIndex 0,1,2,5,5,6,7), each rewritten as standalone concept definition, not FAQ near-copy; comparison/decision pairs skipped: idx 3,4,8 (procedural/yes-no)"
+        ],
+        "id": "C.4.11",
+        "module": "07-flashcards-and-quiz.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "4.12: FAQPage 9 questions, no deixis; binary yes/no: 5 (idx 1 \u0628\u0644\u0647\u060c 3,4,7,8 \u062e\u06cc\u0631) all open with verdict; idx 3 reworded from conditional to \u0622\u06cc\u0627 form before writing. 4.12-\u0628: written at 5.6"
+        ],
+        "id": "C.4.12",
+        "module": "07-flashcards-and-quiz.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.14",
+        "module": "09-challenge.md",
+        "reason": "ordinary post, not a Challenge (Question 4.9)",
+        "status": "skipped"
+      },
+      {
+        "evidence": [
+          "5.0 questions: \u00ab\u0633\u0627\u06cc\u062a\u0645 \u0631\u0648 \u0686\u0637\u0648\u0631 \u0628\u0647 \u0633\u0631\u0686 \u06a9\u0646\u0633\u0648\u0644 \u06af\u0648\u06af\u0644 \u0648\u0635\u0644 \u06a9\u0646\u0645\u061f\u00bb, \u00ab\u0645\u0627\u0644\u06a9\u06cc\u062a \u062f\u0627\u0645\u0646\u0647 \u0631\u0648 \u0628\u0631\u0627\u06cc \u06af\u0648\u06af\u0644 \u0686\u0637\u0648\u0631 \u062a\u0627\u06cc\u06cc\u062f \u06a9\u0646\u0645\u061f \u0631\u06a9\u0648\u0631\u062f TXT \u06a9\u062c\u0627 \u0628\u0632\u0646\u0645\u061f\u00bb, \u00ab\u0686\u0631\u0627 \u0633\u0627\u06cc\u062a \u0645\u0637\u0628\u0645 \u062a\u0648\u06cc \u06af\u0648\u06af\u0644 \u0646\u0645\u06cc\u0627\u062f\u061f\u00bb, \u00abrequest indexing \u0686\u06cc\u06a9\u0627\u0631 \u0645\u06cc\u06a9\u0646\u0647\u061f\u00bb. Reused canonical, 0 minted: #\u067e\u0644\u0627\u06a9_\u0635\u0641\u0631 (series), #\u0633\u0627\u06cc\u062a_\u0645\u0637\u0628 (umbrella-ish 13), #\u0633\u0631\u0686_\u06a9\u0646\u0633\u0648\u0644 (specific, 1 page; resolves: \u00ab\u06af\u0648\u06af\u0644 \u0628\u0631\u0627\u06cc \u062c\u0648\u0627\u0628 \u0627\u06cc\u0646 \u0633\u0624\u0627\u0644 \u06cc\u06a9 \u0627\u0628\u0632\u0627\u0631 \u0631\u0627\u06cc\u06af\u0627\u0646 \u062f\u0627\u0631\u062f \u0628\u0647 \u0627\u0633\u0645 \u0633\u0631\u0686 \u06a9\u0646\u0633\u0648\u0644 ... \u062f\u0631 \u0627\u06cc\u0646 \u0642\u0633\u0645\u062a \u0633\u0627\u06cc\u062a\u062a\u0627\u0646 \u0631\u0627 \u0628\u0647 \u0633\u0631\u0686 \u06a9\u0646\u0633\u0648\u0644 \u0645\u0639\u0631\u0641\u06cc \u0645\u06cc\u200c\u06a9\u0646\u06cc\u062f\u00bb), #\u062f\u0627\u0645\u0646\u0647_\u0633\u0627\u06cc\u062a (3; \u00ab\u0628\u0647 \u06af\u0648\u06af\u0644 \u062b\u0627\u0628\u062a \u06a9\u0646\u06cc\u062f \u0633\u0627\u06cc\u062a \u0645\u0627\u0644 \u0634\u0645\u0627\u0633\u062a\u00bb via TXT in domain DNS), #\u062c\u0633\u062a\u062c\u0648\u067e\u0630\u06cc\u0631\u06cc_\u0645\u062d\u062a\u0648\u0627 (6; \u00ab\u0641\u0642\u0637 \u0647\u0645\u06cc\u0646 \u0635\u0641\u062d\u0647\u200c\u0647\u0627 \u0645\u06cc\u200c\u062a\u0648\u0627\u0646\u0646\u062f \u062f\u0631 \u0646\u062a\u06cc\u062c\u0647\u200c\u0647\u0627\u06cc \u06af\u0648\u06af\u0644 \u0628\u06cc\u0627\u06cc\u0646\u062f\u00bb + REQUEST INDEXING). --sync, --check OK, build_cabinet_papers --check OK; --reach REACHABLE (#\u0633\u0631\u0686_\u06a9\u0646\u0633\u0648\u0644 #2/2, #\u062f\u0627\u0645\u0646\u0647_\u0633\u0627\u06cc\u062a #4/4)"
+        ],
+        "id": "C.5.0",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "brain entry plak1-15 appended at end of array, key set identical to plak1-14, hashtags = 5.0 list = page chip row, pillar practice-infrastructure/site-ownership; 28 lines"
+        ],
+        "id": "C.5",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "pillar verified against live PILLARS, no new subtopic; capsule /pillar/practice-infrastructure/ matches"
+        ],
+        "id": "C.5.5",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "5.6: pathway_place STRONG ai-dentistry (series siblings plak1-1..14 already there) -> --insert after plak-sefr/plak1-14 (index 38, no milestone). Others ASK (score<=11), not placed. Coverage: plak1-15 covered; full pathways 1.53 per item (baseline 1.38, unchanged by this single in-series placement). 4.12-\u0628: 3 M2-approved MCQs written to plus/exam-questions.json (ids r-<sha1(plak-sefr/plak1-15|publish-n)>), validate_exam_questions 0 errors"
+        ],
+        "id": "C.5.6",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "\u0628\u0627\u0646\u062f\u0644: \u0628\u062f\u0648\u0646 \u06a9\u0627\u0646\u062f\u06cc\u062f (no bundle continues ai-dentistry); GATE \u06f1 would also fail (folder plak-sefr/)"
+        ],
+        "id": "C.5.6-b",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "C.6: Pulse line and the ten-scope lock (built by close)"
+        ],
+        "id": "C.6",
+        "module": "11-build-and-version.md",
+        "reason": null,
+        "status": "completed"
       }
     ],
     "target_paths": [
+      "dentcast-brain.json",
+      "dentcast-hashtag-reference.json",
+      "index.html",
       "plak-sefr/arvan-txt-record.webp",
       "plak-sefr/gsc-add-property.webp",
       "plak-sefr/gsc-add-website.webp",
@@ -347,11 +576,14 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       "plak-sefr/index.html",
       "plak-sefr/plak1-14.html",
       "plak-sefr/plak1-15.html",
-      "plus/des-scores.json"
+      "plus/des-scores.json",
+      "plus/exam-questions.json",
+      "plus/faq-corpus.json",
+      "plus/pathways.json"
     ]
   },
   "reconciliation": {
-    "note": "Index-only refresh after staging delivery paths: plak-sefr/arvan-txt-record.webp, plak-sefr/gsc-add-property.webp, plak-sefr/gsc-add-website.webp, plak-sefr/gsc-domain-tab.webp, plak-sefr/gsc-indexing-requested.webp, plak-sefr/gsc-menu.webp, plak-sefr/gsc-overview.webp, plak-sefr/gsc-page-indexing.webp, plak-sefr/gsc-performance.webp, plak-sefr/gsc-start-now.webp, plak-sefr/gsc-url-not-on-google.webp, plak-sefr/gsc-url-on-google.webp, plak-sefr/gsc-verify-dns.webp, plak-sefr/index.html, plak-sefr/plak1-14.html, plak-sefr/plak1-15.html, plus/des-scores.json"
+    "note": "Index-only refresh after staging delivery paths: dentcast-brain.json, dentcast-hashtag-reference.json, index.html, plak-sefr/arvan-txt-record.webp, plak-sefr/gsc-add-property.webp, plak-sefr/gsc-add-website.webp, plak-sefr/gsc-domain-tab.webp, plak-sefr/gsc-indexing-requested.webp, plak-sefr/gsc-menu.webp, plak-sefr/gsc-overview.webp, plak-sefr/gsc-page-indexing.webp, plak-sefr/gsc-performance.webp, plak-sefr/gsc-start-now.webp, plak-sefr/gsc-url-not-on-google.webp, plak-sefr/gsc-url-on-google.webp, plak-sefr/gsc-verify-dns.webp, plak-sefr/index.html, plak-sefr/plak1-14.html, plak-sefr/plak1-15.html, plus/des-scores.json, plus/exam-questions.json, plus/faq-corpus.json, plus/pathways.json"
   },
   "schema": "publish-handoff-v3"
 }

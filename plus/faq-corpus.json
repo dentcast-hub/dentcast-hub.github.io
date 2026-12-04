@@ -47720,6 +47720,153 @@
           ]
         }
       ]
+    },
+    "plak-sefr/plak1-15": {
+      "faqPages": [
+        {
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/plak-sefr/plak1-15.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "سرچ کنسول (Search Console) گوگل چیست و به صاحب سایت چه نشان می‌دهد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ابزار رایگان گوگل است که پرونده‌ی گوگل از یک سایت را نشان می‌دهد: کدام صفحه‌های سایت را دیده، کدام‌ها را در فهرست خودش نگه داشته، و سایت چند بار در نتیجه‌های جست‌وجو نشان داده شده است. گوگل این پرونده را فقط به کسی نشان می‌دهد که ثابت کند صاحب سایت است."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا گزینه‌ی DOMAIN در سرچ کنسول هر دو شکل آدرس سایت، با www و بدون www، را با هم پوشش می‌دهد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله؛ گزینه‌ی DOMAIN همه‌ی شکل‌های آدرس سایت را با هم می‌گیرد، مثلاً هم drsamadi.ir و هم www.drsamadi.ir. در کادرش فقط اسم دامنه بدون www و بدون https نوشته می‌شود."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "مالکیت یک دامنه در سرچ کنسول چطور به گوگل ثابت می‌شود؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "گوگل یک متن مخصوص همان سایت می‌دهد که با google-site-verification شروع می‌شود. این متن در دفتر DNS دامنه، مثلاً در پنل آروان، به شکل یک رکورد TXT با عنوان @ نوشته می‌شود، و بعد با زدن VERIFY گوگل سراغ دفتر می‌آید و آن را پیدا می‌کند."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا پیدا نشدن رکورد TXT در اولین VERIFY سرچ کنسول همیشه یعنی رکورد اشتباه ساخته شده است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ اول باید دید عنوان رکورد @ است و مقدارش کامل و بدون فاصله یا گیومه‌ی اضافه همان متن گوگل است. اگر درست بود، فقط باید صبر کرد، چون گوگل خط تازه‌ی دفتر را معمولاً بعد از چند دقیقه تا چند ساعت و گاهی تا یک روز بعد می‌بیند."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا بعد از تأیید مالکیت در سرچ کنسول می‌شود رکورد TXT تأیید را از دفتر DNS پاک کرد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ گوگل هر از گاهی دوباره سراغ این خط می‌آید و اگر نباشد، دسترسی به پرونده‌ی سایت را پس می‌گیرد. پس این خط باید در دفتر بماند."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "در گزارش Performance سرچ کنسول، Total impressions و Total clicks چه چیزی را می‌شمارند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Total impressions می‌شمارد که سایت چند بار در نتیجه‌های گوگل جلوی چشم جست‌وجوکننده آمده، چه رویش زده باشد چه نه؛ Total clicks می‌شمارد که از این دفعه‌ها چند بار روی سایت زده و واردش شده‌اند."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "صفحه‌ی ایندکس‌شده (Indexed) در گوگل یعنی چه؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "صفحه‌ای که گوگل در فهرست خودش نگه داشته است. گوگل همه‌ی صفحه‌هایی را که می‌بیند در فهرست نمی‌گذارد، و فقط صفحه‌های ایندکس‌شده می‌توانند در نتیجه‌های جست‌وجو بیایند."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا چند بار زدن دکمه‌ی REQUEST INDEXING در سرچ کنسول، صفحه را زودتر وارد فهرست گوگل می‌کند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ با یک بار زدن، صفحه در صف بررسی گوگل قرار می‌گیرد و چند بار زدن جای آن را در صف جلو نمی‌برد. این درخواست هم تضمین نمی‌کند که صفحه حتماً و زود ایندکس شود؛ برای سایت تازه گاهی یکی دو هفته طول می‌کشد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا خالی بودن گزارش‌های سرچ کنسول در روزهای اول یک سایت تازه نشانه‌ی خرابی است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ صفحه‌های سایت تازه هنوز در فهرست گوگل نیستند و سرچ کنسول عددها را هم با چند روز تأخیر نشان می‌دهد، پس خالی یا صفر بودن گزارش‌ها تا مدتی، گاهی چند هفته، طبیعی است."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/plak-sefr/plak1-15.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/plak-sefr/plak1-15.html#flashcards-c1",
+              "name": "سرچ کنسول (Search Console)",
+              "description": "ابزار رایگان گوگل برای دیدن پرونده‌ای که گوگل از یک سایت دارد: صفحه‌های دیده‌شده، صفحه‌های نگه‌داشته‌شده در فهرست، و دفعه‌های نمایش در نتیجه‌ها؛ فقط به صاحب ثابت‌شده‌ی سایت نشان داده می‌شود.",
+              "source": "faq",
+              "sourceFaqIndex": 0
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/plak-sefr/plak1-15.html#flashcards-c2",
+              "name": "property با نوع DOMAIN در سرچ کنسول",
+              "description": "شکلی از اضافه کردن سایت به سرچ کنسول که با اسم خالی دامنه ساخته می‌شود و همه‌ی شکل‌های آدرس، با www و بدون www، را یک‌جا در بر می‌گیرد.",
+              "source": "faq",
+              "sourceFaqIndex": 1
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/plak-sefr/plak1-15.html#flashcards-c3",
+              "name": "رکورد TXT تأیید گوگل",
+              "description": "خطی در دفتر DNS با عنوان @ که مقدارش متن مخصوص سایت از گوگل است و با google-site-verification شروع می‌شود؛ مالکیت دامنه را به گوگل ثابت می‌کند و باید همیشه در دفتر بماند.",
+              "source": "faq",
+              "sourceFaqIndex": 2
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/plak-sefr/plak1-15.html#flashcards-c4",
+              "name": "Total impressions",
+              "description": "شمار دفعه‌هایی که سایت در نتیجه‌های گوگل نشان داده شده است، جدا از اینکه کسی رویش زده باشد یا نه.",
+              "source": "faq",
+              "sourceFaqIndex": 5
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/plak-sefr/plak1-15.html#flashcards-c5",
+              "name": "Total clicks",
+              "description": "شمار دفعه‌هایی که جست‌وجوکننده از نتیجه‌های گوگل روی سایت زده و واردش شده است.",
+              "source": "faq",
+              "sourceFaqIndex": 5
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/plak-sefr/plak1-15.html#flashcards-c6",
+              "name": "صفحه‌ی ایندکس‌شده (Indexed)",
+              "description": "صفحه‌ای که گوگل در فهرست خودش نگه داشته و فقط به همین دلیل اجازه دارد در نتیجه‌های جست‌وجو دیده شود.",
+              "source": "faq",
+              "sourceFaqIndex": 6
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/plak-sefr/plak1-15.html#flashcards-c7",
+              "name": "REQUEST INDEXING",
+              "description": "دکمه‌ای در URL inspection سرچ کنسول که یک صفحه را مستقیم در صف بررسی گوگل می‌گذارد؛ تکرارش جای صفحه را جلو نمی‌برد و ایندکس شدن را تضمین نمی‌کند.",
+              "source": "faq",
+              "sourceFaqIndex": 7
+            }
+          ]
+        }
+      ]
     }
   }
 }
