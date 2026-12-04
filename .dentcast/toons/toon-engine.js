@@ -140,7 +140,7 @@ const ABBAS = {
   torso: `<path d="M-30 -170 L0 -128 L30 -170" fill="#e8dcc6" stroke="${OL}" stroke-width="6"/><line x1="0" y1="-128" x2="0" y2="-10" stroke="${OL}" stroke-width="5"/><rect x="18" y="-110" width="30" height="24" rx="4" fill="#45603f" stroke="${OL}" stroke-width="4"/>`
 };
 // سلطان: a fake dentist with no licence ("نادندانپزشک"), more confident than anyone; dirty white coat buttoned
-// every other button, messy hair, stubble, pencil behind the ear. Works in SET.basement.
+// every other button, bald with a thin comb-over, stubble, pencil behind the ear. Works in SET.basement.
 const SOLTAN = {
   shirt: '#d8d2c0', pants: '#5a5048',
   // dirty blue slippers over white socks
@@ -149,7 +149,7 @@ const SOLTAN = {
  <path d="M-64 179 Q-64 156 -40 158 L-14 160 Q-8 170 -12 179Z" fill="#f2f2ee" stroke="${OL}" stroke-width="6"/>
  <path d="M-66 180 Q-64 160 -48 158 L-38 159 Q-32 168 -30 180Z" fill="#4f78a0" stroke="${OL}" stroke-width="6"/>
  <circle cx="-50" cy="186" r="3" fill="#5e5540"/><circle cx="-24" cy="186" r="3" fill="#5e5540"/><circle cx="-54" cy="170" r="3" fill="#5e5540"/>`,
-  headX: `<path d="M-94 ${HY - 20} Q-110 ${HY - 70} -80 ${HY - 92} L-70 ${HY - 120} L-44 ${HY - 98} L-30 ${HY - 128} L-6 ${HY - 102} L14 ${HY - 130} L30 ${HY - 100} L58 ${HY - 122} L64 ${HY - 92} Q104 ${HY - 80} 96 ${HY - 22} Q80 ${HY - 66} 0 ${HY - 70} Q-76 ${HY - 66} -94 ${HY - 20}Z" fill="#2b2b33" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/>
+  headX: `<path d="M-98 ${HY + 14} Q-108 ${HY - 20} -90 ${HY - 44} Q-82 ${HY - 16} -88 ${HY + 18}Z M98 ${HY + 14} Q108 ${HY - 20} 90 ${HY - 44} Q82 ${HY - 16} 88 ${HY + 18}Z" fill="#2b2b33" stroke="${OL}" stroke-width="5"/><g fill="none" stroke="#2b2b33" stroke-width="4" stroke-linecap="round"><path d="M-92 ${HY - 30} Q-40 ${HY - 90} 50 ${HY - 80} Q74 ${HY - 74} 88 ${HY - 48}"/><path d="M-94 ${HY - 20} Q-36 ${HY - 76} 46 ${HY - 66} Q70 ${HY - 60} 80 ${HY - 40}"/><path d="M-90 ${HY - 36} Q-50 ${HY - 92} 20 ${HY - 88}"/></g>
  ${[[-60, 58], [-48, 70], [-34, 78], [-18, 84], [0, 86], [18, 84], [34, 78], [48, 70], [60, 58], [-40, 60], [40, 60], [-24, 72], [24, 72], [-70, 40], [70, 40]].map(([x, y]) => `<circle cx="${x}" cy="${HY + y}" r="3" fill="#6b6b70"/>`).join('')}
  <g transform="rotate(-62 96 ${HY - 40})"><rect x="60" y="${HY - 48}" width="80" height="14" rx="3" fill="#e0b43a" stroke="${OL}" stroke-width="5"/><path d="M140 ${HY - 48} L156 ${HY - 41} L140 ${HY - 34}Z" fill="#f0c9b8" stroke="${OL}" stroke-width="4"/></g>`,
   torso: `<path d="M-40 -168 L-6 -118 L-6 0 M40 -168 L6 -118 L6 0" fill="none" stroke="#b8b09a" stroke-width="6"/>
