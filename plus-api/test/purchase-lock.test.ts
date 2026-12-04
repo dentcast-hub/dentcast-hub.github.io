@@ -105,3 +105,56 @@ describe('settlePayment — a closed order whose credit was spent again', () => 
     expect(spent.rows.map((x) => x.percent)).toEqual([10]);
   });
 });
+
+/**
+ * The gateway is told the discounted figure, and it is the same figure the
+ * payment row stores: one variable feeds both. Checked for the two shapes of
+ * discount a purchase can carry (a whole credit outside the cap, and the box).
+ */
+describe('startPayment — the amount handed to the gateway', () => {
+  const sent: number[] = [];
+  beforeEach(async () => {
+    await resetDb();
+    sent.length = 0;
+    let n = 0;
+    vi.stubGlobal('fetch', vi.fn(async (_url: unknown, init?: { body?: string }) => {
+      sent.push(Number(JSON.parse(init?.body ?? '{}').amount));
+      return { status: 200, json: async () => ({ result: 100, trackId: `TRK-${(n += 1)}` }) } as unknown as Response;
+    }));
+  });
+  afterEach(() => vi.unstubAllGlobals());
+
+  const buy = async (userId: string) => {
+    const r = await startPayment({
+      userId, months: 6, mobile: '09120000003', now: new Date(),
+    } as Parameters<typeof startPayment>[0]);
+    expect(r.ok).toBe(true);
+    const row = (await one<{ amount_rial: string }>(
+      'select amount_rial from payments where user_id = $1 order by created_at desc limit 1', [userId],
+    ))!;
+    return Number(row.amount_rial);
+  };
+
+  it('a 365-day flame: half price goes to the gateway, and the row says the same', async () => {
+    const u = (await one<{ id: string }>(
+      `insert into profiles (phone, display_name, longest_streak) values ('09120000003', 'x', 365) returning id`,
+    ))!;
+    const stored = await buy(u.id);
+    // flame platinum 50 whole, plus up to 10 from the box (flame silver and gold).
+    expect(stored).toBe(24_000_000);
+    expect(sent).toEqual([24_000_000]);
+  });
+
+  it('a box credit: the capped figure goes to the gateway, and the row says the same', async () => {
+    const u = (await one<{ id: string }>(
+      `insert into profiles (phone, display_name) values ('09120000003', 'x') returning id`,
+    ))!;
+    await query(
+      `insert into discount_grants (user_id, percent, label_fa, kind) values ($1, 10, 'x', 'grant'), ($1, 7, 'y', 'grant')`,
+      [u.id],
+    );
+    const stored = await buy(u.id);
+    expect(stored).toBe(54_000_000);
+    expect(sent).toEqual([54_000_000]);
+  });
+});
