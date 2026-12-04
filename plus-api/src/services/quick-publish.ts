@@ -59,8 +59,8 @@ export function faNumberWords(n: number): string {
   return String(n);
 }
 
-/** 1–99 as ordinal words, the way metanotes/index.html writes them since 1405/08/17
- *  («ایدهٔ بیست‌ودوم», «ایدهٔ سی‌ام»); the same rule as fa_ordinal in tools/queue_apply.py. */
+/** 1–99 as ordinal words («بیست‌ودوم», «سی‌ام»); the same rule as fa_ordinal in
+ *  tools/queue_apply.py. Landing rows no longer use it: they carry digits (numberedLine). */
 export function faOrdinalWords(n: number): string {
   const special: Record<number, string> = { 1: 'یکم', 2: 'دوم', 3: 'سوم', 30: 'سی\u200cام' };
   if (special[n]) return special[n];
