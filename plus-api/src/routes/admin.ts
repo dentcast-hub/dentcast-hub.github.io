@@ -3060,7 +3060,7 @@ ${renderQuickPublish()}
   })();
   </script>
 
-  <h3 style="margin-top:26px">صف واریز به حساب</h3>
+  <h3 style="margin-top:26px">صف واریز به حساب <span id="btWaiting" class="pill"></span></h3>
   <div class="muted">
     <b>این‌ها واریز نیستند — درخواست‌اند.</b> ردیف همان لحظه‌ای ساخته می‌شود که خریدار «دریافت کد پیگیری»
     را می‌زند، یعنی <b>قبل از</b> جابه‌جایی پول. پس «پولی نیامده» حالتِ عادیِ هر ردیفِ تازه است.
@@ -3081,6 +3081,9 @@ ${renderQuickPublish()}
   <script>
   (function () {
     var list = document.getElementById('btList');
+    // Counts only the rows waiting on a person (needsMe): an ordinary row
+    // waits on money, and a pill that counted it would bury the student row.
+    var waiting = document.getElementById('btWaiting');
     if (!list) return;
     // The announced terms, from config — so retuning ٪۱۵ stays a config change
     // rather than an edit to arithmetic buried in this page.
@@ -3193,6 +3196,8 @@ ${renderQuickPublish()}
     }
 
     function render(rows) {
+      var mine = rows.filter(needsMe).length;
+      if (waiting) waiting.textContent = mine ? mine + ' منتظر' : '';
       if (!rows.length) { list.innerHTML = '<div class="muted">صف خالی است.</div>'; return; }
       // Whoever is waiting on a person comes first; the sort is stable, so
       // oldest-first still holds inside each group.
@@ -4190,7 +4195,7 @@ ${renderQuickPublish()}
     var GROUPS = [
       { id: 'inbox', name: 'صندوق‌ها', icon: '📥', tint: 't-inbox', items: [
         ['support', 'صندوق پشتیبانی', 'صندوق پشتیبانی', 'tkWaiting', 1, 'تیکت سوال گفتگو زیر مطلب مرجع'],
-        ['bank', 'صف واریز به حساب', 'صف واریز', '', 0, 'شبا بانک واریز دانشجو مبلغ کارت هدیه'],
+        ['bank', 'صف واریز به حساب', 'صف واریز', 'btWaiting', 1, 'شبا بانک واریز دانشجو مبلغ کارت هدیه'],
         ['challenge', 'صندوق چالش', 'صندوق چالش', 'chWaiting', 1, 'چالش جواب حکم'],
         ['des', 'ارزیاب DES', 'ارزیاب DES', 'dsWaiting', 1, 'des امتیاز مقاله خواننده'],
         ['exam-queue', 'صندوق آزمون', 'صندوق آزمون', 'exqWaiting', 1, 'حکم آزمون تشریحی تلاش'],
