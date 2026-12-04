@@ -259,9 +259,11 @@ class QuickPublishToolTest(unittest.TestCase):
         self.publish_to_bucket([dict(item(), landing=landing)], [ENTRY])
         code, out = self.run_tool('import', '--from-dir', str(self.bucket))
         self.assertEqual(code, 0, out)
-        # Directly above the highest-numbered neighbour (900), with its indent and CRLF.
+        # Directly above the highest-numbered neighbour (900), with its indent and CRLF,
+        # and numbered the way every feed row is («نکتهٔ کلینیکی ۹۰۱ — …»), even though
+        # this ledger line was stored with the bare title.
         want = ('<ul>\r\n    <li><a href="insight-899.html">old</a></li>\r\n'
-                '    <li><a href="insight-901.html">عنوان «تست»</a></li>\r\n'
+                '    <li><a href="insight-901.html">نکتهٔ کلینیکی ۹۰۱ — عنوان «تست»</a></li>\r\n'
                 '    <li><a href="insight-900.html">top</a></li>\r\n'
                 '    <li><a href="insight-898.html">older</a></li>\r\n</ul>\r\n')
         self.assertEqual(raw(index), want)
@@ -273,6 +275,22 @@ class QuickPublishToolTest(unittest.TestCase):
         code, out = self.run_tool('import', '--from-dir', str(self.bucket))
         self.assertEqual(code, 0, out)
         self.assertEqual(raw(index), want.replace('عنوان «تست»', 'عنوان تازه'))
+
+    def test_share_hub_line_takes_the_next_place_number_and_keeps_it_on_edit(self):
+        index = self.repo / 'sharehub' / 'index.html'
+        index.parent.mkdir(exist_ok=True)
+        index.write_bytes(('<ul>\n    <li><a href="share-2.html">مرور منابع ۳ — دوم</a></li>\n'
+                           '    <li><a href="/dentai/dentai-9.html">مرور منابع ۲ — قدیمی</a></li>\n'
+                           '    <li><a href="share-1.html">مرور منابع ۱ — اول</a></li>\n</ul>\n').encode('utf-8'))
+        apply_landing = qp.apply_landing
+        text = raw(index)
+        new = apply_landing(text, {'file': 'sharehub/index.html', 'href': 'share-3.html', 'order': 'top',
+                                   'line': '<li><a href="share-3.html">مرور منابع {#} — سوم</a></li>'})
+        self.assertEqual(new, text.replace('<ul>\n', '<ul>\n    <li><a href="share-3.html">مرور منابع ۴ — سوم</a></li>\n'))
+        # an edit, even from a ledger line stored before the rows were numbered, keeps the place
+        again = apply_landing(new, {'file': 'sharehub/index.html', 'href': 'share-3.html', 'order': 'top',
+                                    'line': '<li><a href="share-3.html">سوم، ویرایش‌شده</a></li>'})
+        self.assertEqual(again, new.replace('— سوم<', '— سوم، ویرایش‌شده<'))
 
     PULSE_HREF = '/insight/insight-901.html'
 

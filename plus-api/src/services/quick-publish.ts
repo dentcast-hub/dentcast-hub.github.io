@@ -17,23 +17,29 @@ const ICON_BOOKMARK = SVG + '<path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0
 const ICON_BRAIN = SVG + '<path d="M9 4a3 3 0 0 0-3 3v1a3 3 0 0 0-2 5.2A3.5 3.5 0 0 0 8 19h1"/><path d="M15 4a3 3 0 0 1 3 3v1a3 3 0 0 1 2 5.2A3.5 3.5 0 0 1 16 19h-1"/>'
   + '<path d="M12 4v17"/><path d="M8 9h2"/><path d="M14 9h2"/><path d="M8 14h2"/><path d="M14 14h2"/></svg>';
 
+/** The slot a Share Hub line carries until applyLanding knows the list it goes into. */
+export const NUM_SLOT = '{#}';
+const reEsc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
 export const QP_TYPES = {
-  // `landing`: how each section's hand-kept index.html lists its pages — newest
-  // on top, or (MetaNote) numbered in order at the bottom — and the label form
-  // its existing lines use.
+  // `landing`: every section's hand-kept index.html lists its pages newest on
+  // top, one line per page in the form «<section> <number> — <title>» (see
+  // ROW_LABELS and applyLanding below, which own the number).
   // `kicker`/`h1Prefix`: the section label each section's pages carry above or
   // inside the title (insight-100, chairside-46, meta-22, share-42).
   clinical: { label: 'نکات کلینیکی — Insight', folder: 'insight', stem: 'insight-', id: (n: number) => `clinical-${n}`, urlKey: 'page_url', section: 'نکات کلینیکی',
-    landing: 'top', landingLabel: (_n: number, title: string) => title,
+    landing: 'top', landingLabel: (n: number, title: string) => `نکتهٔ کلینیکی ${faDigits(n)} — ${title.replace(/^نکتهٔ کلینیکی\s*[\d۰-۹]*\s*[—–:-]\s*/, '') || title}`,
     kicker: (_n: number) => '', h1Prefix: (n: number) => `${ICON_BOOKMARK} نکتهٔ کلینیکی ${faDigits(n)} — `, pulseLead: 'یک نکتهٔ کلینیکی' },
   chairside: { label: 'ویزیت — کیس و تصمیم بالینی', folder: 'chairside', stem: 'chairside-', id: (n: number) => `chairside-${n}`, urlKey: 'page_url', section: 'ویزیت',
-    landing: 'top', landingLabel: (n: number, title: string) => `ویزیت ${faDigits(String(n).padStart(2, '0'))} — ${title.replace(/^(?:chairside|ویزیت)\s*[\d۰-۹]*\s*[—–:-]?\s*/i, '') || title}`,
+    landing: 'top', landingLabel: (n: number, title: string) => `ویزیت ${faDigits(n)} — ${title.replace(/^(?:chairside|ویزیت)\s*[\d۰-۹]*\s*[—–:-]?\s*/i, '') || title}`,
     kicker: (n: number) => `  <h2>ویزیت ${faDigits(n)}</h2>\n  `, h1Prefix: (_n: number) => '', pulseLead: 'یک ویزیت' },
   meta: { label: 'ایده‌ها — MetaNote', folder: 'metanotes', stem: 'meta-', id: (n: number) => `meta-${n}`, urlKey: 'page_url', section: 'ایده‌ها',
-    landing: 'bottom', landingLabel: (n: number, title: string) => `ایدهٔ ${faOrdinalWords(n)}: ${title.replace(/^(?:متانوت|ایدهٔ)[^:：]*[:：]\s*/, '') || title}`,
+    landing: 'top', landingLabel: (n: number, title: string) => `ایدهٔ ${faDigits(n)} — ${title.replace(/^ایدهٔ\s*[\d۰-۹]+\s*[—–:-]\s*/, '').replace(/^(?:متانوت|ایدهٔ)[^:：]*[:：]\s*/, '') || title}`,
     kicker: (n: number) => ` <h2>${ICON_BRAIN} ایدهٔ ${faDigits(n)}</h2>\n`, h1Prefix: (_n: number) => '', pulseLead: 'یک ایده' },
   sharehub: { label: 'مرور منابع — خوانش مقاله', folder: 'sharehub', stem: 'share-', id: (n: number) => String(n), urlKey: 'url', section: 'مرور منابع',
-    landing: 'top', landingLabel: (_n: number, title: string) => `${title} (مطلبی از دکتر فواد شهابیان)`,
+    // Share Hub's number is the line's place in its one date-ordered list (the closed
+    // DentAI/PhotoCast pages sit in it too), so applyLanding fills NUM_SLOT, not the page number.
+    landing: 'top', landingLabel: (_n: number, title: string) => `مرور منابع ${NUM_SLOT} — ${title} (مطلبی از دکتر فواد شهابیان)`,
     kicker: (_n: number) => `<div class="sh-kicker">${ICON_BOOKMARK} مرور منابع</div>\n`, h1Prefix: (_n: number) => '', pulseLead: 'یک مطلب در مرور منابع' },
 } as const;
 export type QpType = keyof typeof QP_TYPES;
@@ -305,21 +311,52 @@ export function applyPulse(text: string, p: Pulse, isNew: boolean): string | nul
 
 export interface Landing { file: string; href: string; line: string; order: 'top' | 'bottom' }
 
+/** Each section's row label, by file stem: «<label> <Persian digits> — <title>». */
+export const ROW_LABELS: Record<string, string> = {
+  'insight-': 'نکتهٔ کلینیکی', 'chairside-': 'ویزیت', 'meta-': 'ایدهٔ', 'share-': 'مرور منابع',
+};
+const FA_TO_N = (s: string) => Number(s.replace(/[۰-۹]/g, (d) => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d))));
+
+/**
+ * The line as it must stand in `text`: whatever label a stored line carries (the
+ * current form, a ledger line from before every row was numbered, or NUM_SLOT), it
+ * is rebuilt as «<label> <number> — <title>». A page already in the list keeps the
+ * number its line has there; a new page gets its own number, or on Share Hub the
+ * highest number in the list plus one. tools/quick_publish.py applies the same rule.
+ */
+export function numberedLine(text: string, l: Landing): string {
+  const hm = l.href.match(/^(.*?)(\d+)\.html$/);
+  const label = hm ? ROW_LABELS[hm[1]] : undefined;
+  const lm = l.line.match(/^(<li><a href="[^"]*">)([\s\S]*)(<\/a><\/li>)$/);
+  if (!hm || !label || !lm) return l.line;
+  let body = lm[2].replace(new RegExp(`^${reEsc(label)}\\s*(?:[0-9۰-۹]+|${reEsc(NUM_SLOT)})?\\s*[—–:-]\\s*`), '');
+  if (hm[1] === 'meta-') body = body.replace(/^(?:ایدهٔ|متانوت)[^:<—]*:\s*/, '');
+  const own = text.match(new RegExp(`<li><a href="${reEsc(l.href)}">${reEsc(label)} ([۰-۹]+) — `));
+  let num: string;
+  if (own) num = own[1];
+  else if (hm[1] === 'share-') {
+    const nums = [...text.matchAll(new RegExp(`<li><a href="[^"]*">${reEsc(label)} ([۰-۹]+) — `, 'g'))].map(m => FA_TO_N(m[1]));
+    num = faDigits(nums.length ? Math.max(...nums) + 1 : 1);
+  } else num = faDigits(Number(hm[2]));
+  return `${lm[1]}${label} ${num} — ${body}${lm[3]}`;
+}
+
 export function landingFor(type: QpType, n: number, title: string): Landing {
   const t = QP_TYPES[type];
   const href = `${t.stem}${n}.html`;
   return { file: `${t.folder}/index.html`, href, line: `<li><a href="${href}">${esc(t.landingLabel(n, title))}</a></li>`, order: t.landing };
 }
 
-const reEsc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 /**
  * Put the page's line into its section's list: replace it if the page is
- * already listed, otherwise next to the highest-numbered page of the section
- * (above it for newest-first lists, below it for MetaNote's numbered list),
- * with that line's indentation and line ending. null when no such list exists.
+ * already listed, otherwise directly above the highest-numbered page of the
+ * section (every list is newest first, whatever `order` an older ledger line
+ * carries), with that line's indentation and line ending; the line is numbered
+ * by numberedLine first. null when no such list exists.
  * tools/quick_publish.py applies the same rule to git's copy at import.
  */
-export function applyLanding(text: string, l: Landing): string | null {
+export function applyLanding(text: string, landing: Landing): string | null {
+  const l = { ...landing, line: numberedLine(text, landing) };
   const own = new RegExp(`<li><a href="${reEsc(l.href)}">[^\n]*?</li>`);
   if (own.test(text)) return text.replace(own, () => l.line);
   const stem = l.href.replace(/\d+\.html$/, '');
@@ -330,11 +367,10 @@ export function applyLanding(text: string, l: Landing): string | null {
   if (!best) return null;
   const start = text.lastIndexOf('\n', best.at) + 1;
   const nl = text.indexOf('\n', best.at);
-  const end = nl < 0 ? text.length : nl + 1;
   const eol = nl > 0 && text[nl - 1] === '\r' ? '\r\n' : '\n';
   const indent = text.slice(start, best.at).match(/^[ \t]*/)![0];
   const line = indent + l.line + eol;
-  return l.order === 'top' ? text.slice(0, start) + line + text.slice(start) : text.slice(0, end) + line + text.slice(end);
+  return text.slice(0, start) + line + text.slice(start);
 }
 
 export interface QpItem {
