@@ -175,7 +175,7 @@ const ARSHAM = {
  <path d="M-60 -60 Q-40 -50 -30 -70 M40 -40 Q56 -30 66 -50" fill="none" stroke="#2e3036" stroke-width="5"/>`
 };
 // سامی بلاگر (always called by this full name): a male blogger who takes money for fake ads; tall glossy quiff with a blond streak, sunglasses pushed up on the
-// hair, thin groomed chin-strap beard, hot-pink shirt unbuttoned low with chest hair showing, hairy arms, a shiny gold ring on each hand (twinkle with
+// hair, thin groomed chin-strap beard, hot-pink shirt unbuttoned low with chest hair and a shiny gold chain on it, hairy arms, a shiny gold ring on each hand (twinkle with
 // bling(id, t)), white sneakers. Usually holds selfieStick() in one hand.
 const SAMI = {
   shirt: '#e0679a', pants: '#2f3e5c', shoe: '#ffffff', hairyArms: true, rings: true,
@@ -186,6 +186,9 @@ const SAMI = {
   torso: `<path d="M-34 -170 L0 -88 L34 -170Z" fill="${SK}" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/>
  <path d="M-14 -144 Q-13 -149 -12 -151 M0 -162 Q-5 -169 -4 -169 M11 -137 Q11 -137 8 -144 M-3 -127 Q2 -131 1 -133 M-18 -156 Q-22 -161 -21 -166 M-3 -123 Q-6 -129 -3 -130 M-2 -120 Q-3 -126 -4 -129 M3 -112 Q2 -113 1 -121 M-4 -116 Q-3 -117 0 -122 M-1 -156 Q-1 -159 -6 -164 M-2 -106 Q-1 -111 0 -115 M7 -109 Q3 -112 6 -119 M12 -122 Q13 -124 15 -129 M-2 -164 Q-7 -166 -5 -171 M-12 -157 Q-16 -163 -14 -168 M11 -129 Q11 -134 15 -138 M15 -142 Q14 -147 19 -148 M-1 -150 Q-4 -155 0 -158 M2 -141 Q5 -144 8 -149 M-10 -120 Q-4 -122 -5 -129 M-4 -139 Q-9 -147 -8 -148 M-15 -152 Q-20 -158 -17 -159 M-7 -159 Q-9 -166 -13 -168 M-7 -149 Q-4 -149 -8 -156 M-1 -134 Q-4 -139 -4 -141 M-5 -110 Q-8 -117 -11 -119" fill="none" stroke="#3a2a22" stroke-width="3" stroke-linecap="round"/>
  <path d="M-34 -170 L-56 -132 L-16 -146Z M34 -170 L56 -132 L16 -146Z" fill="#f08cb4" stroke="${OL}" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M-28 -168 Q0 -78 28 -168" fill="none" stroke="${OL}" stroke-width="11" stroke-linecap="round"/><path d="M-28 -168 Q0 -78 28 -168" fill="none" stroke="#e0b43a" stroke-width="6" stroke-dasharray="7 3" stroke-linecap="round"/>
+ <path d="M-9 -124 L9 -124 L0 -106Z" fill="#e0b43a" stroke="${OL}" stroke-width="3" stroke-linejoin="round"/>
+ <path class="blingC" d="M16 -128 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#fff6c8" stroke="#e0b43a" stroke-width="2"/>
  <circle cx="0" cy="-66" r="5" fill="#fff" stroke="${OL}" stroke-width="3"/><circle cx="0" cy="-30" r="5" fill="#fff" stroke="${OL}" stroke-width="3"/>`};
 // selfie stick with a phone recording (red dot); local coords, origin at the hand, pointing up. Put it in a group and
 // place it at the hand: place(gid, rootX + hx, rootY + hy, scale, rotation).
@@ -606,4 +609,5 @@ function fliesAt(p, t, n = 3, cx = 0, cy = HY, R = 150) {
 }
 
 // twinkle of the gold rings (characters with rings: true, e.g. SAMI): call every frame.
-function bling(id, t) { ['L', 'R'].forEach((sd, i) => { const k = .55 + .45 * Math.abs(Math.sin(t * 5 + i * 1.7)); tf(id + '_sp' + sd, `translate(22 -17) scale(${k.toFixed(2)}) translate(-22 17)`); }); }
+function bling(id, t) { ['L', 'R'].forEach((sd, i) => { const k = .55 + .45 * Math.abs(Math.sin(t * 5 + i * 1.7)); tf(id + '_sp' + sd, `translate(22 -17) scale(${k.toFixed(2)}) translate(-22 17)`); }); 
+  document.querySelectorAll('#' + id + ' .blingC').forEach(e => { const k = .5 + .5 * Math.abs(Math.sin(t * 4 + 2.3)); e.setAttribute('transform', `translate(16 -120) scale(${k.toFixed(2)}) translate(-16 120)`); }); }
