@@ -7453,6 +7453,36 @@
    ]
   },
   {
+   "key": "کانتکت_پروگزیمال",
+   "tag": "#کانتکت_پروگزیمال",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "خودِ تماس بین دو دندان مجاور، به‌عنوان یک ساختار.",
+   "use_when": "مقاله درباره‌ی شکل، محل یا شدتِ کانتکت پروگزیمال باشد.",
+   "aliases": [
+    "تماس پروگزیمالی",
+    "کنتاکت مجاور",
+    "proximal contact",
+    "پروگزیمال کانتکت",
+    "interproximal contact",
+    "تماس بین دندانی",
+    "کانتکت اینترپروگزیمال",
+    "کانتکت بین دندانی",
+    "کنتاکت پروگزیمال"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "metanotes/meta-12",
+    "episodes/episode-159",
+    "insight/insight-73",
+    "episodes/episode-163",
+    "episodes/episode-164",
+    "metanotes/meta-25"
+   ]
+  },
+  {
    "key": "گایدلاین",
    "tag": "#گایدلاین",
    "domain": "clinical",
@@ -7590,6 +7620,40 @@
     "episodes/episode-11",
     "episodes/episode-16",
     "episodes/episode-136"
+   ]
+  },
+  {
+   "key": "از_دست_رفتن_کانتکت",
+   "tag": "#از_دست_رفتن_کانتکت",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "باز شدنِ تدریجیِ کانتکت با گذشت زمان.",
+   "use_when": "مقاله باز شدنِ کانتکت در طول زمان را پیش‌بینی یا مدیریت کند.",
+   "aliases": [
+    "ICL",
+    "interproximal contact loss",
+    "باز شدن کانتکت",
+    "از دست رفتن تماس",
+    "proximal contact loss",
+    "contact loss",
+    "کانتکت لاس",
+    "آی سی ال"
+   ],
+   "variants": [
+    "#Open_Contact",
+    "#Proximal_Contact",
+    "#Interproximal_Contact_Loss"
+   ],
+   "co_tags": [
+    "#Interproximal_Contact_Loss"
+   ],
+   "count": 5,
+   "content_ids": [
+    "episodes/episode-121-1",
+    "insight/insight-29",
+    "metanotes/meta-12",
+    "episodes/episode-159",
+    "metanotes/meta-25"
    ]
   },
   {
@@ -8504,35 +8568,6 @@
    ]
   },
   {
-   "key": "کانتکت_پروگزیمال",
-   "tag": "#کانتکت_پروگزیمال",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "خودِ تماس بین دو دندان مجاور، به‌عنوان یک ساختار.",
-   "use_when": "مقاله درباره‌ی شکل، محل یا شدتِ کانتکت پروگزیمال باشد.",
-   "aliases": [
-    "تماس پروگزیمالی",
-    "کنتاکت مجاور",
-    "proximal contact",
-    "پروگزیمال کانتکت",
-    "interproximal contact",
-    "تماس بین دندانی",
-    "کانتکت اینترپروگزیمال",
-    "کانتکت بین دندانی",
-    "کنتاکت پروگزیمال"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "metanotes/meta-12",
-    "episodes/episode-159",
-    "insight/insight-73",
-    "episodes/episode-163",
-    "episodes/episode-164"
-   ]
-  },
-  {
    "key": "کانکشن_ایمپلنت",
    "tag": "#کانکشن_ایمپلنت",
    "domain": "clinical",
@@ -8951,39 +8986,6 @@
     "insight/insight-61",
     "insight/insight-72",
     "insight/insight-101"
-   ]
-  },
-  {
-   "key": "از_دست_رفتن_کانتکت",
-   "tag": "#از_دست_رفتن_کانتکت",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "باز شدنِ تدریجیِ کانتکت با گذشت زمان.",
-   "use_when": "مقاله باز شدنِ کانتکت در طول زمان را پیش‌بینی یا مدیریت کند.",
-   "aliases": [
-    "ICL",
-    "interproximal contact loss",
-    "باز شدن کانتکت",
-    "از دست رفتن تماس",
-    "proximal contact loss",
-    "contact loss",
-    "کانتکت لاس",
-    "آی سی ال"
-   ],
-   "variants": [
-    "#Open_Contact",
-    "#Proximal_Contact",
-    "#Interproximal_Contact_Loss"
-   ],
-   "co_tags": [
-    "#Interproximal_Contact_Loss"
-   ],
-   "count": 4,
-   "content_ids": [
-    "episodes/episode-121-1",
-    "insight/insight-29",
-    "metanotes/meta-12",
-    "episodes/episode-159"
    ]
   },
   {

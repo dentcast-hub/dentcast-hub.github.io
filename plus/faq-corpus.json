@@ -47685,6 +47685,41 @@
           ]
         }
       ]
+    },
+    "metanotes/meta-25": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/metanotes/meta-25.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا باز شدن کانتکت بین دو پرمولر الزاماً به معنی افزایش طول قوس است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. از نظر هندسی، با تغییر جهت یا موقعیت سه‌بعدی دندان‌ها ممکن است رابطهٔ سطوح تماس عوض شود و بدون تغییر قابل‌توجه در طول قوس فاصله ایجاد شود."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/metanotes/meta-25.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/metanotes/meta-25.html#flashcards-c1",
+              "name": "چرخش دندان حول محور طولی",
+              "description": "تغییر جهت دندان به دور محور طولی خودش که می‌تواند محل روبه‌رویی سطوح پروگزیمال مجاور را تغییر دهد.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }
