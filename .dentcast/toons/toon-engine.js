@@ -171,6 +171,21 @@ const ARSHAM = {
  <path d="M-20 -168 q4 -8 8 0 q4 -8 8 0 q4 -8 8 0 q4 -8 8 0" fill="none" stroke="${OL}" stroke-width="4"/>
  <path d="M-60 -60 Q-40 -50 -30 -70 M40 -40 Q56 -30 66 -50" fill="none" stroke="#2e3036" stroke-width="5"/>`
 };
+// سامی: a male blogger who takes money for fake ads; tall glossy quiff with a blond streak, sunglasses pushed up on the
+// hair, hot-pink shirt with an open collar, white sneakers. Usually holds selfieStick() in one hand.
+const SAMI = {
+  shirt: '#e0679a', pants: '#2f3e5c', shoe: '#ffffff',
+  headX: `<path d="M-92 ${HY - 22} Q-104 ${HY - 92} -40 ${HY - 112} Q10 ${HY - 170} 86 ${HY - 140} Q60 ${HY - 128} 70 ${HY - 110} Q100 ${HY - 80} 94 ${HY - 24} Q78 ${HY - 70} 0 ${HY - 74} Q-70 ${HY - 70} -92 ${HY - 22}Z" fill="#3a2a22" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M-30 ${HY - 116} Q20 ${HY - 160} 74 ${HY - 136}" fill="none" stroke="#e8c86a" stroke-width="12" stroke-linecap="round"/>
+ <g><rect x="-74" y="${HY - 98}" width="62" height="30" rx="12" fill="${OL}"/><rect x="12" y="${HY - 98}" width="62" height="30" rx="12" fill="${OL}"/><line x1="-12" y1="${HY - 86}" x2="12" y2="${HY - 86}" stroke="${OL}" stroke-width="6"/><path d="M-62 ${HY - 90} L-40 ${HY - 90}" stroke="#6a7a8a" stroke-width="4"/></g>`,
+  torso: `<path d="M-30 -168 L0 -120 L30 -168" fill="${SK}" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/>
+ <path d="M-30 -168 L-48 -140 L-14 -150Z M30 -168 L48 -140 L14 -150Z" fill="#f08cb4" stroke="${OL}" stroke-width="5" stroke-linejoin="round"/>
+ <circle cx="0" cy="-96" r="5" fill="#fff" stroke="${OL}" stroke-width="3"/><circle cx="0" cy="-60" r="5" fill="#fff" stroke="${OL}" stroke-width="3"/><circle cx="0" cy="-24" r="5" fill="#fff" stroke="${OL}" stroke-width="3"/>`
+};
+// selfie stick with a phone recording (red dot); local coords, origin at the hand, pointing up. Put it in a group and
+// place it at the hand: place(gid, rootX + hx, rootY + hy, scale, rotation).
+const selfieStick = id => `<g id="${id}"><line x1="0" y1="0" x2="0" y2="-230" stroke="${OL}" stroke-width="14" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-230" stroke="#9aa3ab" stroke-width="6" stroke-linecap="round"/>
+ <rect x="-34" y="-300" width="68" height="110" rx="12" fill="#2b2b33" stroke="${OL}" stroke-width="6"/><rect x="-26" y="-290" width="52" height="88" rx="6" fill="#5fa8c9"/><circle cx="14" cy="-280" r="7" fill="#d9534f"/></g>`;
 // صغرا (secretary): chubby, round belly, dark navy maghnae, pink cheeks, bulbous nose, joined brows, hairy mole, double chin, mauve manteau
 const SOGHRA = {
   shirt: '#9a6b8f', pants: '#3a3a44', shoe: '#2e2b2b',
