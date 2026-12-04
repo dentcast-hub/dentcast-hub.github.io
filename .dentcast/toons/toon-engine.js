@@ -546,3 +546,27 @@ function dentwoodAt(p, t) {
   op(p + 't', P(t, 1.7, 2.1)); tf(p + 't', `translate(0 ${lerp(30, 0, eo(P(t, 1.7, 2.1)))})`);
   op(p + 'c', P(t, 2.2, 2.6));
 }
+
+// ---------- call to action (just before the Dentiwood card) ----------
+// ctaCard(p, [line1, line2], who, whoId): full-screen card, yellow background, paper-plane (send) icon, the text and
+// optionally a waving character (e.g. ABBAS for the crowns clip). Each clip gets its own text, e.g.
+// ['اینو بفرست برای اون دوستت', 'که دنبال تخفیفه']. ctaAt(p, t, whoId) animates from t=0 (about 2.6 s).
+function ctaCard(p = 'cta', lines = ['اینو بفرست', 'برای دوستت'], who = null, whoId = 'ctaW') {
+  const plane = `<path d="M-120 10 L130 -100 L40 120 L10 40Z" fill="#ffffff" stroke="${OL}" stroke-width="10" stroke-linejoin="round"/><path d="M10 40 L130 -100" stroke="${OL}" stroke-width="8"/>`;
+  return `<g id="${p}"><rect x="0" y="0" width="1080" height="1920" fill="#f2d27a"/>
+ ${[...Array(10)].map((_, i) => `<circle cx="${(i * 173) % 1080}" cy="${120 + ((i * 311) % 1500)}" r="${10 + (i % 3) * 6}" fill="#ffffff" opacity=".35"/>`).join('')}
+ <g id="${p}pl"><g id="${p}pt" stroke="${OL}" stroke-width="7" stroke-dasharray="4 26" stroke-linecap="round"><path d="M-260 140 Q-160 260 -60 120" fill="none"/></g>${plane}</g>
+ ${lines.map((l, i) => `<g id="${p}x${i}"><text x="540" y="${780 + i * 120}" font-size="${i ? 76 : 88}" fill="${i ? '#b0302a' : OL}" stroke="#fff6e0" stroke-width="10" paint-order="stroke" text-anchor="middle" style="font-weight:900">${l}</text></g>`).join('')}
+ ${who ? `<g id="${whoId}root">${person(whoId, who)}</g>` : ''}</g>`;
+}
+function ctaAt(p, t, whoId = 'ctaW') {
+  const f = eo(P(t, 0, .7));
+  tf(p + 'pl', `translate(${lerp(-200, 540, f)} ${lerp(560, 420, f) + Math.sin(t * 5) * 10}) rotate(${lerp(20, -8, f)})`);
+  op(p + 'pt', P(t, .3, .7));
+  [0, 1].forEach(i => { const g = back(P(t, .5 + i * .3, .8 + i * .3)); const e = $(p + 'x' + i); if (e) { if (e.dataset.k === undefined) { const w = e.getBBox().width; e.dataset.k = Math.min(1, 980 / (w || 1)); }   // shrink a long line to fit
+    op(p + 'x' + i, g > 0 ? 1 : 0); e.setAttribute('transform', `translate(540 ${780 + i * 120}) scale(${Math.max(.001, g * e.dataset.k)}) translate(-540 ${-(780 + i * 120)})`); } });
+  if ($(whoId + 'root')) {
+    place(whoId + 'root', 540, lerp(1900, 1420, eo(P(t, .9, 1.4))), 1.2); legs(whoId, 170);
+    F(whoId, 'happy', 0, -.2); arm(whoId, 'L', -70, -30, 1); arm(whoId, 'R', 120 + Math.sin(t * 12) * 30, -330, -1);
+  }
+}
