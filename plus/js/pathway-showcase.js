@@ -30,8 +30,8 @@
 //     A locked pathway leads to the catalog, never to the pricing page.
 //   - A subscriber never sees it (every pathway is theirs); the callers decide
 //     that, this module only draws.
-import { el, faNum, icon } from './util.js?v=268';
-import { api } from './api.js?v=268';
+import { el, faNum, icon } from './util.js?v=269';
+import { api } from './api.js?v=269';
 
 const CATALOG_HREF = '/plus/pathways.html';
 /** How many locked discs the collapsed strip shows before «+N». */
@@ -115,7 +115,8 @@ function discountOf(v) {
  * else on the card. While the certificate is not open the whole line stays
  * grey and ends in «به‌زودی» — a discount nobody can earn yet is not
  * announced loudly. Once open it turns certificate green, never amber: the
- * discount is earned, not bought. «٪۲۰» is true for every reader who can see
+ * discount is earned, not bought. The figure (٪۳۰ on the open pathway, ٪۱۵ or
+ * ٪۲۰ on the others since 2026-12-04) is true for every reader who can see
  * the card (a first purchase takes it whole; otherwise it goes into the
  * discount box and each purchase takes up to the cap from there), which is
  * why the card never says «یک‌جا».

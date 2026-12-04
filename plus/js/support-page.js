@@ -8,12 +8,12 @@
 // «پشتیبانی و مشاوره» left the form (services/support.ts FORM_KINDS — the
 // premium question path is now «گفت‌وگوی زیر مطلب», under an article), no kind
 // this form offers is ever locked, so there is nothing left to grey out here.
-import { el, faNum } from './util.js?v=268';
-import { currentUser, meStatus, api } from './api.js?v=268';
-import { unreachableGate } from './premium-cta.js?v=268';
-import { openLoginModal } from './login-modal.js?v=268';
-import { registerSW } from './pwa.js?v=268';
-import { wirePageBack } from './page-back.js?v=268';
+import { el, faNum } from './util.js?v=269';
+import { currentUser, meStatus, api } from './api.js?v=269';
+import { unreachableGate } from './premium-cta.js?v=269';
+import { openLoginModal } from './login-modal.js?v=269';
+import { registerSW } from './pwa.js?v=269';
+import { wirePageBack } from './page-back.js?v=269';
 
 // The session can end under an open page — a logout in another tab, an expiry.
 // The API then answers 401, and the page used to print «ورود لازم است.» under

@@ -6,6 +6,7 @@
     "short_fa": "اکلوژن",
     "description_fa": "مسیر جامع اکلوژن — از ابزارهای تحلیل و تنظیم اکلوزال و طرح اکلوزال بازسازی‌ها تا بعد عمودی، مدیریت سایش با کانسپت دال و اختلالات مفصل و پارافانکشن؛ از پایه تا پیشرفته.",
     "premium": true,
+    "certificate_discount_percent": 20,
     "steps": [
       {
         "content_id": "insight/insight-1",
@@ -225,6 +226,7 @@
     "short_fa": "بیومکانیک ایمپلنت",
     "description_fa": "نیمه‌ی بیومکانیکی و بیولوژیکِ ایمپلنتولوژی از نگاه پروتز — از زمان بارگذاری و تحلیل استخوان و نسبت تاج به ایمپلنت تا ریسک بیمار، اکلوژن و شکست‌های پری‌ایمپلنت؛ از پایه تا پیشرفته.",
     "premium": true,
+    "certificate_discount_percent": 20,
     "steps": [
       {
         "content_id": "episodes/episode-25",
@@ -440,6 +442,7 @@
     "short_fa": "دیجیتال",
     "description_fa": "مسیر دیجیتال (به‌جز هوش مصنوعی) — از اسکن داخل‌دهانی و ثبت دقیق تا متریال CAD/CAM و ورک‌فلوی کامل دیجیتال؛ از پایه تا پیشرفته.",
     "premium": true,
+    "certificate_discount_percent": 15,
     "steps": [
       {
         "content_id": "episodes/episode-106-2",
@@ -547,6 +550,7 @@
     "short_fa": "هوش مصنوعی",
     "description_fa": "چهار قسمتِ مقدماتی درباره‌ی اینکه هوش مصنوعی در دندانپزشکی چه می‌کند، و بعد کلِ دوره‌ی پرامپتولوژیست — از مبانی مدل‌های زبانی و توهمِ مدل تا پرامپت‌نویسی، مرزِ کاربردِ بالینی و شناختِ ابزارها.",
     "premium": true,
+    "certificate_discount_percent": 15,
     "steps": [
       {
         "content_id": "episodes/episode-109",
@@ -714,6 +718,7 @@
     "short_fa": "عیب‌یابی",
     "description_fa": "مسیر مسئله‌محور — شناخت، تحلیل و مدیریت شکست‌های ترمیمی و پروتزی: از افتادن و لق‌شدن روکش و درد بعد از درمان تا پروگنوز نامشخص و تصمیم بازسازی‌پذیری. عرضی از چند پیلار.",
     "premium": true,
+    "certificate_discount_percent": 15,
     "steps": [
       {
         "content_id": "photocast/episode-1",
@@ -829,7 +834,7 @@
     "short_fa": "ارزیابی شواهد",
     "description_fa": "مسیر قضاوت درباره‌ی شواهد و تصمیم بالینی — از متد تصمیم و سندرم بیمار آشنا تا مفهوم Success/Survival، توهم بقا در دندانپزشکی ادهزیو، معیار قضاوت ایمپلنت در برابر دندان، و اینکه یک قاعده تا کجا به موقعیت دیگری منتقل می‌شود.",
     "premium": false,
-    "certificate_discount_percent": 20,
+    "certificate_discount_percent": 30,
     "steps": [
       {
         "content_id": "taraz/taraz1-1",
@@ -917,6 +922,7 @@
     "short_fa": "کاریولوژی",
     "description_fa": "مسیر پوسیدگی و ترمیم مستقیم — از تشخیص و مدیریت پوسیدگی و پیشگیری تا برداشت مبتنی بر PSZ/CRE، ترمیم مستقیم کامپوزیت و مواد، و تشخیص ترک دندان؛ از پایه تا پیشرفته.",
     "premium": true,
+    "certificate_discount_percent": 15,
     "steps": [
       {
         "content_id": "dentai/dentai-3",
@@ -1028,6 +1034,7 @@
     "short_fa": "پست و کور",
     "description_fa": "مسیر بازسازی دندان اندوشده — از مبانی پست و فایبرپست و فرول تا باند به عاج ریشه و تصمیم‌ها و عیب‌یابی؛ از پایه تا پیشرفته.",
     "premium": true,
+    "certificate_discount_percent": 20,
     "steps": [
       {
         "content_id": "episodes/episode-128",
@@ -1243,6 +1250,7 @@
     "short_fa": "ایمپلنت پروتزی",
     "description_fa": "نیمه‌ی پروتزیِ ایمپلنتولوژی — از کانکشن‌ها و اباتمنت‌ها و اسکن دیجیتال دقیق تا اکلوژنِ ایمپلنت، عیب‌یابی پیچ، مدیریت سمان و طراحی رستوریشن با کانسپت Zero Bone Loss؛ از پایه تا پیشرفته.",
     "premium": true,
+    "certificate_discount_percent": 20,
     "steps": [
       {
         "content_id": "episodes/episode-80",
@@ -1698,6 +1706,7 @@
     "short_fa": "پروتز ثابت",
     "description_fa": "نیمه‌ی روکش و رستوریشنِ پروتز ثابت — از اصول تراش و آماده‌سازی و قالب‌گیری تا مبانی چسبندگی و سمان، اکلوژنِ بازسازی، روکش/انله/اندوکراون و مدیریت شکست؛ از پایه تا پیشرفته.",
     "premium": true,
+    "certificate_discount_percent": 20,
     "steps": [
       {
         "content_id": "episodes/episode-113",
@@ -2425,6 +2434,7 @@
     "short_fa": "طراحی لبخند",
     "description_fa": "مسیر زیبایی — از اصول طراحی لبخند و رنگ تا مبانی چسبندگی، اکلوژن و گاید قدامی، ونیر و لمینیت سرامیکی و انتخاب سرامیکِ زیبایی؛ از پایه تا پیشرفته.",
     "premium": true,
+    "certificate_discount_percent": 20,
     "steps": [
       {
         "content_id": "episodes/episode-28",
@@ -2740,6 +2750,7 @@
     "short_fa": "طرح درمان",
     "description_fa": "مسیر تصمیم‌گیری — از چارچوب تشخیص جامع و بعد عمودی تا افتراقیِ درد، کشیدن یا نگه‌داشتن، جایگزینی دندانِ از دست‌رفته و کیس‌های پیچیده؛ ستونِ فقراتش کیس‌های واقعیِ چیرساید است.",
     "premium": true,
+    "certificate_discount_percent": 20,
     "steps": [
       {
         "content_id": "episodes/episode-116",
@@ -3143,6 +3154,7 @@
     "short_fa": "پروتز متحرک",
     "description_fa": "مسیر پروتز متحرک — از بعد عمودی و ثبت رابطه و دنچر کامل تا اوردنچرهای متکی بر ایمپلنت و اپلاینس‌های اسنپ‌آن اسمایل.",
     "premium": true,
+    "certificate_discount_percent": 15,
     "steps": [
       {
         "content_id": "episodes/episode-14",
@@ -3234,6 +3246,7 @@
     "short_fa": "سرامیک دندانی",
     "description_fa": "مسیر مواد سرامیکی — از دسته‌بندی و انواع و علمِ زیرکونیا تا اندیکاسیون‌ها و سایشِ دندانِ مقابل، چسبندگیِ سمتِ دندان، آماده‌سازی سطح و سمان ادهزیو و شکست‌ها؛ از پایه تا پیشرفته.",
     "premium": true,
+    "certificate_discount_percent": 20,
     "steps": [
       {
         "content_id": "episodes/episode-8",
@@ -3529,6 +3542,7 @@
     "short_fa": "بیومیمتیک",
     "description_fa": "مسیری کامل از فلسفه و مبانی چسبندگی تا تکنیک‌های حفظ نسج، برداشت پوسیدگی، ترمیم مستقیم و غیرمستقیم ادهزیو، اکلوژن بازسازی، سمان‌کردن سرامیک و بازسازی دندان‌های اندوشده — از پیش‌نیاز تا پیشرفته.",
     "premium": true,
+    "certificate_discount_percent": 20,
     "steps": [
       {
         "content_id": "episodes/episode-53",
