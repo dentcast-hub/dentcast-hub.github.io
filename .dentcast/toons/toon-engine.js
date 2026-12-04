@@ -30,6 +30,7 @@ function setStk(id, pts) { const s = pts.map(p => p[0].toFixed(1) + ',' + p[1].t
 
 // ---------- body ----------
 const HY = -265, HR = 100, SHY = -150;
+const SHX = {};
 function person(id, o) {
   let s = `<g id="${id}">` + (o.cape || '');   // cape: drawn behind the legs
   if (o.legs !== false) {
@@ -45,7 +46,7 @@ function person(id, o) {
   s += o.torso || '';
   s += `<g id="${id}_head"><g>${o.headBack || ''}</g><circle cx="0" cy="${HY}" r="${HR}" fill="${SK}" stroke="${OL}" stroke-width="8"/><g>${o.headSkin || ''}</g><g id="${id}_f"></g><g>${o.headX || ''}</g></g>`;
   for (const sd of ['L', 'R']) {
-    const x = sd == 'L' ? -56 : 56;
+    SHX[id] = o.shoulder || 56; const x = sd == 'L' ? -SHX[id] : SHX[id];   // o.shoulder: wider frame (default 56)
     s += `<g id="${id}_arm${sd}">` + stk(id + '_a' + sd, [[x, SHY], [x, -60], [x, -20]], o.arm || SK, 12) +
       `<circle id="${id}_hd${sd}" cx="${x}" cy="-20" r="20" fill="${o.hand || SK}" stroke="${OL}" stroke-width="7"/></g>`;
   }
@@ -54,7 +55,7 @@ function person(id, o) {
 }
 // arm: shoulder -> hand target (local coords) with an elbow; bend 1 or -1 picks the elbow side
 function arm(id, sd, hx, hy, bend = 1, L = 135) {
-  const sx = sd == 'L' ? -56 : 56, sy = SHY, dx = hx - sx, dy = hy - sy, d = Math.hypot(dx, dy) || 1;
+  const sw = SHX[id] || 56, sx = sd == 'L' ? -sw : sw, sy = SHY, dx = hx - sx, dy = hy - sy, d = Math.hypot(dx, dy) || 1;
   let ex, ey;
   if (d >= L) { ex = sx + dx / 2; ey = sy + dy / 2; }
   else { const h = Math.sqrt((L / 2) ** 2 - (d / 2) ** 2); ex = sx + dx / 2 - dy / d * h * bend; ey = sy + dy / 2 + dx / d * h * bend; }
@@ -143,11 +144,11 @@ const ABBAS = {
 const SOLTAN = {
   shirt: '#d8d2c0', pants: '#5a5048',
   // dirty blue slippers over white socks
-  foot: `<path d="M-40 138 L-16 138 L-14 166 L-42 166Z" fill="#f2f2ee" stroke="${OL}" stroke-width="6"/>
- <path d="M-62 172 Q-62 156 -38 158 L-14 160 Q-10 172 -16 178 L-58 178Z" fill="#f2f2ee" stroke="${OL}" stroke-width="6"/>
- <path d="M-70 180 Q-70 172 -56 172 L-10 172 Q-2 180 -10 190 L-62 190 Q-72 188 -70 180Z" fill="#4f78a0" stroke="${OL}" stroke-width="6"/>
- <path d="M-60 174 Q-46 150 -26 170" fill="none" stroke="${OL}" stroke-width="16" stroke-linecap="round"/><path d="M-60 174 Q-46 150 -26 170" fill="none" stroke="#4f78a0" stroke-width="8" stroke-linecap="round"/>
- <circle cx="-48" cy="184" r="4" fill="#5e5540"/><circle cx="-26" cy="182" r="3" fill="#5e5540"/><path d="M-66 186 L-54 186" stroke="#5e5540" stroke-width="4"/>`,
+  foot: `<path d="M-40 136 L-16 136 L-14 166 L-42 166Z" fill="#f2f2ee" stroke="${OL}" stroke-width="6"/>
+ <path d="M-70 185 Q-70 178 -60 178 L-8 178 Q-2 185 -8 192 L-62 192 Q-72 190 -70 185Z" fill="#4f78a0" stroke="${OL}" stroke-width="6"/>
+ <path d="M-64 179 Q-64 156 -40 158 L-14 160 Q-8 170 -12 179Z" fill="#f2f2ee" stroke="${OL}" stroke-width="6"/>
+ <path d="M-66 180 Q-64 160 -48 158 L-38 159 Q-32 168 -30 180Z" fill="#4f78a0" stroke="${OL}" stroke-width="6"/>
+ <circle cx="-50" cy="186" r="3" fill="#5e5540"/><circle cx="-24" cy="186" r="3" fill="#5e5540"/><circle cx="-54" cy="170" r="3" fill="#5e5540"/>`,
   headX: `<path d="M-94 ${HY - 20} Q-110 ${HY - 70} -80 ${HY - 92} L-70 ${HY - 120} L-44 ${HY - 98} L-30 ${HY - 128} L-6 ${HY - 102} L14 ${HY - 130} L30 ${HY - 100} L58 ${HY - 122} L64 ${HY - 92} Q104 ${HY - 80} 96 ${HY - 22} Q80 ${HY - 66} 0 ${HY - 70} Q-76 ${HY - 66} -94 ${HY - 20}Z" fill="#2b2b33" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/>
  ${[[-60, 58], [-48, 70], [-34, 78], [-18, 84], [0, 86], [18, 84], [34, 78], [48, 70], [60, 58], [-40, 60], [40, 60], [-24, 72], [24, 72], [-70, 40], [70, 40]].map(([x, y]) => `<circle cx="${x}" cy="${HY + y}" r="3" fill="#6b6b70"/>`).join('')}
  <g transform="rotate(-62 96 ${HY - 40})"><rect x="60" y="${HY - 48}" width="80" height="14" rx="3" fill="#e0b43a" stroke="${OL}" stroke-width="5"/><path d="M140 ${HY - 48} L156 ${HY - 41} L140 ${HY - 34}Z" fill="#f0c9b8" stroke="${OL}" stroke-width="4"/></g>`,
@@ -158,6 +159,17 @@ const SOLTAN = {
  <circle cx="20" cy="-52" r="6" fill="#efe9d8" stroke="${OL}" stroke-width="3"/><circle cx="0" cy="-20" r="6" fill="#efe9d8" stroke="${OL}" stroke-width="3"/>
  <path d="M-46 -60 Q-34 -70 -28 -56 Q-36 -46 -46 -52Z M26 -140 Q38 -146 42 -132 Q32 -126 26 -132Z M-30 -20 Q-18 -28 -12 -16 Q-22 -8 -30 -14Z" fill="#a08a5c" opacity=".75"/>
  <rect x="-50" y="-150" width="30" height="34" rx="3" fill="none" stroke="#b8b09a" stroke-width="4"/>`
+};
+// آرشام: سلطان's secretary in the basement; a huge man (place him at scale 1.15) with a giant curled black mustache,
+// buzz-cut head, tight dark T-shirt with a gold chain. Wider frame: shoulder 84.
+const ARSHAM = {
+  shirt: '#3d3f46', pants: '#2f2f36', shoe: '#1f1f24', shoulder: 84,
+  body: 'M-74 -174 Q0 -186 74 -174 Q108 -164 114 -124 L92 -112 L94 0 L-94 0 L-92 -112 L-114 -124 Q-108 -164 -74 -174Z',
+  headX: `<path d="M-94 ${HY - 26} Q-84 ${HY - 98} 0 ${HY - 102} Q84 ${HY - 98} 94 ${HY - 26} Q62 ${HY - 70} 0 ${HY - 72} Q-62 ${HY - 70} -94 ${HY - 26}Z" fill="#8f8f98" opacity=".6"/>
+ <path d="M0 ${HY + 28} Q-40 ${HY + 14} -72 ${HY + 30} Q-98 ${HY + 44} -102 ${HY + 18} Q-118 ${HY + 62} -72 ${HY + 60} Q-30 ${HY + 58} 0 ${HY + 46} Q30 ${HY + 58} 72 ${HY + 60} Q118 ${HY + 62} 102 ${HY + 18} Q98 ${HY + 44} 72 ${HY + 30} Q40 ${HY + 14} 0 ${HY + 28}Z" fill="#1f1f26" stroke="${OL}" stroke-width="5"/>`,
+  torso: `<path d="M-36 -176 Q0 -112 36 -176" fill="none" stroke="#e0b43a" stroke-width="7"/><circle cx="0" cy="-138" r="9" fill="#e0b43a" stroke="${OL}" stroke-width="4"/>
+ <path d="M-20 -168 q4 -8 8 0 q4 -8 8 0 q4 -8 8 0 q4 -8 8 0" fill="none" stroke="${OL}" stroke-width="4"/>
+ <path d="M-60 -60 Q-40 -50 -30 -70 M40 -40 Q56 -30 66 -50" fill="none" stroke="#2e3036" stroke-width="5"/>`
 };
 // صغرا (secretary): chubby, round belly, dark navy maghnae, pink cheeks, bulbous nose, joined brows, hairy mole, double chin, mauve manteau
 const SOGHRA = {
@@ -313,18 +325,19 @@ const SET = {
   // سلطان's basement, x 0..1080: damp brick wall, cobwebs in the top corners, bare hanging bulb (id p+'bulb'),
   // small barred window, rusty pipe, crack and water stain; old ripped chair at x 640 (sit: place(id,640,1095),
   // legs(id,80)); rusty tool tray at x 330 on a crate; bucket at x 900.
-  basement: (p = '') => {let s=`<rect x="0" y="0" width="1080" height="${FLOOR_Y}" fill="#3b3a36"/>`;
- for(let y=0,r=0;y<FLOOR_Y;y+=60,r++)for(let x=(r%2)*-60;x<1080;x+=120)s+=`<rect x="${x+3}" y="${y+3}" width="114" height="54" rx="4" fill="#45433e" stroke="#33322e" stroke-width="4"/>`;
+  basement: (p = '') => {let s=`<rect x="-300" y="0" width="1680" height="${FLOOR_Y}" fill="#3b3a36"/>`;
+ for(let y=0,r=0;y<FLOOR_Y;y+=60,r++)for(let x=-300+(r%2)*-60;x<1380;x+=120)s+=`<rect x="${x+3}" y="${y+3}" width="114" height="54" rx="4" fill="#45433e" stroke="#33322e" stroke-width="4"/>`;
  s+=`<path d="M690 200 Q760 330 720 470 Q800 520 760 640 Q700 600 650 520 Q620 380 690 200Z" fill="#2f3a2e" opacity=".55"/>
  <path d="M300 120 L330 210 L300 260 L340 360" fill="none" stroke="#1d1b22" stroke-width="6" stroke-linecap="round"/>
- <rect x="0" y="150" width="1080" height="30" fill="#7a4a2e" stroke="${OL}" stroke-width="6"/><circle cx="420" cy="165" r="18" fill="#6b3e26" stroke="${OL}" stroke-width="5"/><path d="M416 182 Q414 200 418 214" stroke="#6aa0b8" stroke-width="6" fill="none" stroke-linecap="round"/>
+ <rect x="-300" y="0" width="1680" height="130" fill="#2a2724"/><rect x="-300" y="120" width="1680" height="26" fill="#4a3a2c" stroke="${OL}" stroke-width="6"/>
+ <rect x="-300" y="210" width="1680" height="30" fill="#7a4a2e" stroke="${OL}" stroke-width="6"/><circle cx="420" cy="225" r="18" fill="#6b3e26" stroke="${OL}" stroke-width="5"/><path d="M416 242 Q414 260 418 274" stroke="#6aa0b8" stroke-width="6" fill="none" stroke-linecap="round"/>
  <rect x="820" y="250" width="200" height="110" fill="#5a6a72" stroke="${OL}" stroke-width="8"/>${[860,900,940,980].map(x=>`<line x1="${x}" y1="250" x2="${x}" y2="360" stroke="${OL}" stroke-width="8"/>`).join('')}
- <line x1="540" y1="0" x2="540" y2="400" stroke="${OL}" stroke-width="5"/><g id="${p}bulb"><circle cx="540" cy="430" r="80" fill="#fff6c8" opacity=".18"/><rect x="528" y="396" width="24" height="18" fill="#55565e" stroke="${OL}" stroke-width="4"/><circle cx="540" cy="432" r="22" fill="#fff6c8" stroke="${OL}" stroke-width="5"/></g>`;
+ <line x1="540" y1="146" x2="540" y2="400" stroke="${OL}" stroke-width="5"/><g id="${p}bulb"><circle cx="540" cy="430" r="80" fill="#fff6c8" opacity=".18"/><rect x="528" y="396" width="24" height="18" fill="#55565e" stroke="${OL}" stroke-width="4"/><circle cx="540" cy="432" r="22" fill="#fff6c8" stroke="${OL}" stroke-width="5"/></g>`;
  const web=(cx,cy,sx,sy)=>{let w='';const R=[60,110,160];for(let i=0;i<=6;i++){const a=i/6*Math.PI/2;w+=`<line x1="${cx}" y1="${cy}" x2="${cx+sx*Math.cos(a)*190}" y2="${cy+sy*Math.sin(a)*190}"/>`;}
   for(const r of R){let d='';for(let i=0;i<=6;i++){const a=i/6*Math.PI/2,k=i%2?.86:1;d+=(i?' L':'M')+(cx+sx*Math.cos(a)*r*k).toFixed(0)+' '+(cy+sy*Math.sin(a)*r*k).toFixed(0);}w+=`<path d="${d}" fill="none"/>`;}
   return `<g stroke="#cfcfd4" stroke-width="3" opacity=".8">${w}</g>`;};
- s+=web(0,0,1,1)+web(1080,0,-1,1)+`<circle cx="120" cy="120" r="9" fill="#1d1b22"/><line x1="120" y1="0" x2="120" y2="110" stroke="#cfcfd4" stroke-width="2"/>`;
- s+=`<rect x="0" y="${FLOOR_Y}" width="1080" height="700" fill="#4a4842"/><rect x="0" y="${FLOOR_Y}" width="1080" height="14" fill="${OL}" opacity=".7"/>
+ s+=web(0,146,1,1)+web(1080,146,-1,1)+`<circle cx="120" cy="266" r="9" fill="#1d1b22"/><line x1="120" y1="146" x2="120" y2="256" stroke="#cfcfd4" stroke-width="2"/>`;
+ s+=`<rect x="-300" y="${FLOOR_Y}" width="1680" height="700" fill="#4a4842"/><rect x="-300" y="${FLOOR_Y}" width="1680" height="14" fill="${OL}" opacity=".7"/>
  <ellipse cx="260" cy="${FLOOR_Y+120}" rx="140" ry="22" fill="#3a4a52" opacity=".7"/><path d="M600 ${FLOOR_Y+60} L640 ${FLOOR_Y+90} L700 ${FLOOR_Y+80}" stroke="#3a3833" stroke-width="5" fill="none"/>
  <rect x="230" y="1170" width="200" height="210" fill="#8a6a42" stroke="${OL}" stroke-width="8"/><line x1="230" y1="1240" x2="430" y2="1240" stroke="${OL}" stroke-width="5"/><line x1="230" y1="1310" x2="430" y2="1310" stroke="${OL}" stroke-width="5"/>
  <rect x="240" y="1146" width="180" height="26" rx="4" fill="#8a7a6a" stroke="${OL}" stroke-width="6"/><path d="M262 1146 L300 1120 M320 1146 L330 1112 M360 1146 L392 1124" stroke="#9a5a3a" stroke-width="8" stroke-linecap="round"/>
