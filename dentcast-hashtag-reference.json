@@ -2003,7 +2003,7 @@
    ],
    "variants": [],
    "co_tags": [],
-   "count": 25,
+   "count": 26,
    "content_ids": [
     "episodes/episode-80",
     "episodes/episode-81",
@@ -2029,7 +2029,8 @@
     "insight/insight-85",
     "chairside/chairside-46",
     "chairside/chairside-48",
-    "insight/insight-117"
+    "insight/insight-117",
+    "metanotes/meta-26"
    ]
   },
   {
@@ -4709,6 +4710,40 @@
    ]
   },
   {
+   "key": "اسکن_بادی",
+   "tag": "#اسکن_بادی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "قطعه‌ی اسکن‌بادی روی ایمپلنت.",
+   "use_when": "مقاله انتخاب یا رفتار اسکن‌بادی را دخیل بداند.",
+   "aliases": [
+    "scanbody",
+    "اسکن بادی ایمپلنت",
+    "scan body",
+    "اسکن‌بادی",
+    "scan abutment"
+   ],
+   "variants": [
+    "#Scan_Body"
+   ],
+   "co_tags": [
+    "#Scan_Body"
+   ],
+   "count": 10,
+   "content_ids": [
+    "episodes/episode-133",
+    "sharehub/share-2",
+    "insight/insight-26",
+    "insight/insight-31",
+    "insight/insight-35",
+    "sharehub/share-38",
+    "chairside/chairside-48",
+    "insight/insight-112",
+    "sharehub/share-61",
+    "metanotes/meta-26"
+   ]
+  },
+  {
    "key": "ایزولاسیون",
    "tag": "#ایزولاسیون",
    "domain": "clinical",
@@ -4990,36 +5025,35 @@
    ]
   },
   {
-   "key": "اسکن_بادی",
-   "tag": "#اسکن_بادی",
+   "key": "ارتباط_با_لابراتوار",
+   "tag": "#ارتباط_با_لابراتوار",
    "domain": "clinical",
    "words": 2,
-   "definition": "قطعه‌ی اسکن‌بادی روی ایمپلنت.",
-   "use_when": "مقاله انتخاب یا رفتار اسکن‌بادی را دخیل بداند.",
+   "definition": "انتقال اطلاعاتی که تکنسین برای ساخت کار لازم دارد و خودش نمی‌تواند در بیمار ببیند، مثل رنگ، شفافیت، لکه‌ها و ویژگی‌های سطح دندان، از طریق عکس، نوشته یا مرجع مشترک.",
+   "use_when": "مقاله توضیح دهد چه اطلاعاتی و چطور باید از مطب به لابراتوار برسد.",
    "aliases": [
-    "scanbody",
-    "اسکن بادی ایمپلنت",
-    "scan body",
-    "اسکن‌بادی",
-    "scan abutment"
+    "lab communication",
+    "laboratory communication",
+    "shade communication",
+    "ارتباط با تکنسین",
+    "ارسال رنگ به لابراتوار",
+    "dentist technician communication",
+    "ارتباط دندانپزشک و لابراتوار",
+    "ارتباط با لابراتور"
    ],
-   "variants": [
-    "#Scan_Body"
-   ],
-   "co_tags": [
-    "#Scan_Body"
-   ],
+   "variants": [],
+   "co_tags": [],
    "count": 9,
    "content_ids": [
-    "episodes/episode-133",
-    "sharehub/share-2",
-    "insight/insight-26",
-    "insight/insight-31",
-    "insight/insight-35",
-    "sharehub/share-38",
-    "chairside/chairside-48",
-    "insight/insight-112",
-    "sharehub/share-61"
+    "sharehub/share-26",
+    "insight/insight-101",
+    "insight/insight-103",
+    "sharehub/share-47",
+    "insight/insight-108",
+    "insight/insight-113",
+    "sharehub/share-55",
+    "sharehub/share-65",
+    "metanotes/meta-26"
    ]
   },
   {
@@ -5378,37 +5412,6 @@
     "dentai/dentai-20",
     "dentai/dentai-30",
     "sharehub/share-22"
-   ]
-  },
-  {
-   "key": "ارتباط_با_لابراتوار",
-   "tag": "#ارتباط_با_لابراتوار",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "انتقال اطلاعاتی که تکنسین برای ساخت کار لازم دارد و خودش نمی‌تواند در بیمار ببیند، مثل رنگ، شفافیت، لکه‌ها و ویژگی‌های سطح دندان، از طریق عکس، نوشته یا مرجع مشترک.",
-   "use_when": "مقاله توضیح دهد چه اطلاعاتی و چطور باید از مطب به لابراتوار برسد.",
-   "aliases": [
-    "lab communication",
-    "laboratory communication",
-    "shade communication",
-    "ارتباط با تکنسین",
-    "ارسال رنگ به لابراتوار",
-    "dentist technician communication",
-    "ارتباط دندانپزشک و لابراتوار",
-    "ارتباط با لابراتور"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 8,
-   "content_ids": [
-    "sharehub/share-26",
-    "insight/insight-101",
-    "insight/insight-103",
-    "sharehub/share-47",
-    "insight/insight-108",
-    "insight/insight-113",
-    "sharehub/share-55",
-    "sharehub/share-65"
    ]
   },
   {
@@ -9045,6 +9048,44 @@
    ]
   },
   {
+   "key": "انتخاب_اباتمنت",
+   "tag": "#انتخاب_اباتمنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "انتخابِ اباتمنتِ ایمپلنت — نوع (پیش‌ساخته/استوک، کاستوم یا Ti-Base) و متریال (تیتانیوم یا زیرکونیا) — بر پایه‌ی معیارهای بالینی و اثرِ این انتخاب بر بافتِ نرم و سختِ اطرافِ ایمپلنت.",
+   "use_when": "مقاله معیارِ انتخابِ نوع یا متریالِ اباتمنتِ ایمپلنت را بدهد یا گزینه‌ها را با هم مقایسه کند. انتخابِ دندانِ پایه‌ی بریج/پارسیل #انتخاب_پایه است.",
+   "aliases": [
+    "abutment selection",
+    "implant abutment selection",
+    "abutment choice",
+    "انتخاب اباتمنت ایمپلنت",
+    "انتخاب اباتمنت پایه",
+    "انتخاب نوع اباتمنت",
+    "انتخاب ابوتمنت",
+    "انتخاب آباتمنت",
+    "اباتمنت سلکشن",
+    "کدوم اباتمنت",
+    "کدام اباتمنت",
+    "کاستوم یا استوک",
+    "استوک یا کاستوم",
+    "custom or stock abutment",
+    "stock or custom abutment",
+    "اباتمنت زیرکونیا یا تیتانیوم",
+    "اباتمنت تیتانیوم یا زیرکونیا",
+    "zirconia or titanium abutment",
+    "titanium or zirconia abutment"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "episodes/episode-102",
+    "episodes/episode-103",
+    "episodes/episode-115",
+    "metanotes/meta-26"
+   ]
+  },
+  {
    "key": "اندیکاسیون_پست",
    "tag": "#اندیکاسیون_پست",
    "domain": "clinical",
@@ -9982,6 +10023,33 @@
    ]
   },
   {
+   "key": "فوتوگرامتری",
+   "tag": "#فوتوگرامتری",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "Photogrammetry — ثبتِ دقیقِ موقعیتِ سه‌بعدیِ ایمپلنت‌های فول‌آرچ با عکاسیِ کالیبره، جایگزینِ اسکنِ مستقیمِ کم‌دقت‌تر.",
+   "use_when": "مقاله فوتوگرامتری را روشِ ثبتِ موقعیتِ ایمپلنت بداند.",
+   "aliases": [
+    "photogrammetry",
+    "فوتوگرامتری",
+    "pic system",
+    "فتوگرامتری",
+    "stereophotogrammetry",
+    "iCam4D",
+    "MicronMapper",
+    "PIC camera"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "episodes/episode-144-2",
+    "insight/insight-112",
+    "sharehub/share-61",
+    "metanotes/meta-26"
+   ]
+  },
+  {
    "key": "قالبگیری_دو_مرحله_ای",
    "tag": "#قالبگیری_دو_مرحله_ای",
    "domain": null,
@@ -10119,6 +10187,32 @@
     "dentai/promptologist/prompt7-1",
     "dentai/promptologist/prompt7-2",
     "chairside/chairside-59"
+   ]
+  },
+  {
+   "key": "مولتی_یونیت_اباتمنت",
+   "tag": "#مولتی_یونیت_اباتمنت",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "Multi-Unit Abutment — اباتمنتِ واسطه که پروتزِ پیچ‌شونده‌ی چندواحدی را از سطحِ لثه می‌گیرد و زاویه‌ی فیکسچرها را جبران می‌کند.",
+   "use_when": "مقاله MUA را انتخاب یا کاربردش را موضوع داشته باشد.",
+   "aliases": [
+    "multi unit",
+    "مولتی یونیت",
+    "MUA",
+    "multi-unit abutment",
+    "مالتی یونیت",
+    "اباتمنت مولتی یونیت",
+    "ام یو ای"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "episodes/episode-108",
+    "insight/insight-57",
+    "insight/insight-110",
+    "metanotes/meta-26"
    ]
   },
   {
@@ -10836,43 +10930,6 @@
     "plak-sefr/plak1-7",
     "plak-sefr/plak1-8",
     "plak-sefr/plak1-12"
-   ]
-  },
-  {
-   "key": "انتخاب_اباتمنت",
-   "tag": "#انتخاب_اباتمنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "انتخابِ اباتمنتِ ایمپلنت — نوع (پیش‌ساخته/استوک، کاستوم یا Ti-Base) و متریال (تیتانیوم یا زیرکونیا) — بر پایه‌ی معیارهای بالینی و اثرِ این انتخاب بر بافتِ نرم و سختِ اطرافِ ایمپلنت.",
-   "use_when": "مقاله معیارِ انتخابِ نوع یا متریالِ اباتمنتِ ایمپلنت را بدهد یا گزینه‌ها را با هم مقایسه کند. انتخابِ دندانِ پایه‌ی بریج/پارسیل #انتخاب_پایه است.",
-   "aliases": [
-    "abutment selection",
-    "implant abutment selection",
-    "abutment choice",
-    "انتخاب اباتمنت ایمپلنت",
-    "انتخاب اباتمنت پایه",
-    "انتخاب نوع اباتمنت",
-    "انتخاب ابوتمنت",
-    "انتخاب آباتمنت",
-    "اباتمنت سلکشن",
-    "کدوم اباتمنت",
-    "کدام اباتمنت",
-    "کاستوم یا استوک",
-    "استوک یا کاستوم",
-    "custom or stock abutment",
-    "stock or custom abutment",
-    "اباتمنت زیرکونیا یا تیتانیوم",
-    "اباتمنت تیتانیوم یا زیرکونیا",
-    "zirconia or titanium abutment",
-    "titanium or zirconia abutment"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "episodes/episode-102",
-    "episodes/episode-103",
-    "episodes/episode-115"
    ]
   },
   {
@@ -12052,32 +12109,6 @@
    ]
   },
   {
-   "key": "فوتوگرامتری",
-   "tag": "#فوتوگرامتری",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "Photogrammetry — ثبتِ دقیقِ موقعیتِ سه‌بعدیِ ایمپلنت‌های فول‌آرچ با عکاسیِ کالیبره، جایگزینِ اسکنِ مستقیمِ کم‌دقت‌تر.",
-   "use_when": "مقاله فوتوگرامتری را روشِ ثبتِ موقعیتِ ایمپلنت بداند.",
-   "aliases": [
-    "photogrammetry",
-    "فوتوگرامتری",
-    "pic system",
-    "فتوگرامتری",
-    "stereophotogrammetry",
-    "iCam4D",
-    "MicronMapper",
-    "PIC camera"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "episodes/episode-144-2",
-    "insight/insight-112",
-    "sharehub/share-61"
-   ]
-  },
-  {
    "key": "قالبگیری_اوپن_تری",
    "tag": "#قالبگیری_اوپن_تری",
    "domain": "clinical",
@@ -12199,31 +12230,6 @@
     "episodes/episode-128-2",
     "dentai/dentai-27",
     "sharehub/share-52"
-   ]
-  },
-  {
-   "key": "مولتی_یونیت_اباتمنت",
-   "tag": "#مولتی_یونیت_اباتمنت",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "Multi-Unit Abutment — اباتمنتِ واسطه که پروتزِ پیچ‌شونده‌ی چندواحدی را از سطحِ لثه می‌گیرد و زاویه‌ی فیکسچرها را جبران می‌کند.",
-   "use_when": "مقاله MUA را انتخاب یا کاربردش را موضوع داشته باشد.",
-   "aliases": [
-    "multi unit",
-    "مولتی یونیت",
-    "MUA",
-    "multi-unit abutment",
-    "مالتی یونیت",
-    "اباتمنت مولتی یونیت",
-    "ام یو ای"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "episodes/episode-108",
-    "insight/insight-57",
-    "insight/insight-110"
    ]
   },
   {
@@ -13150,6 +13156,31 @@
    "content_ids": [
     "insight/insight-24",
     "chairside/chairside-45"
+   ]
+  },
+  {
+   "key": "اباتمنت_زاویه_دار",
+   "tag": "#اباتمنت_زاویه_دار",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "اباتمنتی که مسیرِ خروج را اصلاح می‌کند.",
+   "use_when": "مقاله اباتمنت زاویه‌دار را راه‌حل یا ناکافی بداند.",
+   "aliases": [
+    "angled abutment",
+    "اباتمنت انگل",
+    "اباتمنت زاویه دار",
+    "angulated abutment",
+    "انگلد اباتمنت",
+    "اباتمنت انگلد",
+    "اباتمنت انگولیتد",
+    "اباتمنت زاویه ای"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "insight/insight-47",
+    "metanotes/meta-26"
    ]
   },
   {
@@ -17095,30 +17126,6 @@
    "count": 1,
    "content_ids": [
     "insight/insight-8"
-   ]
-  },
-  {
-   "key": "اباتمنت_زاویه_دار",
-   "tag": "#اباتمنت_زاویه_دار",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "اباتمنتی که مسیرِ خروج را اصلاح می‌کند.",
-   "use_when": "مقاله اباتمنت زاویه‌دار را راه‌حل یا ناکافی بداند.",
-   "aliases": [
-    "angled abutment",
-    "اباتمنت انگل",
-    "اباتمنت زاویه دار",
-    "angulated abutment",
-    "انگلد اباتمنت",
-    "اباتمنت انگلد",
-    "اباتمنت انگولیتد",
-    "اباتمنت زاویه ای"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "insight/insight-47"
    ]
   },
   {
