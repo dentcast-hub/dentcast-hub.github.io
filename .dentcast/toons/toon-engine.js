@@ -126,6 +126,15 @@ const MAHMOUD = {
  <path d="M-46 ${HY + 34} Q-30 ${HY + 16} 0 ${HY + 26} Q30 ${HY + 16} 46 ${HY + 34} Q40 ${HY + 44} 0 ${HY + 38} Q-40 ${HY + 44} -46 ${HY + 34}Z" fill="#9a9a9a" stroke="${OL}" stroke-width="6"/><path d="M-40 ${HY - 82} Q-20 ${HY - 92} 0 ${HY - 90}" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"/>`,
   torso: `<path d="M-6 -168 L-26 -120 L0 -96 L26 -120 L6 -168Z" fill="#e8dcc6" stroke="${OL}" stroke-width="6"/><line x1="-40" y1="-166" x2="50" y2="-10" stroke="#5a3a26" stroke-width="10"/>`
 };
+// عباس آقا: آقا محمود's brother, a recurring side character who makes irrelevant or wrong requests; flat cap,
+// thick black mustache, black sideburns, olive jacket. The main patient stays آقا محمود.
+const ABBAS = {
+  shirt: '#4e6b4a', pants: '#3a3a44', shoe: '#2e2b2b',
+  headX: `<path d="M-100 ${HY + 4} Q-106 ${HY - 26} -90 ${HY - 40} Q-82 ${HY - 16} -94 ${HY + 10}Z" fill="#2b2b33" stroke="${OL}" stroke-width="5"/><path d="M100 ${HY + 4} Q106 ${HY - 26} 90 ${HY - 40} Q82 ${HY - 16} 94 ${HY + 10}Z" fill="#2b2b33" stroke="${OL}" stroke-width="5"/>
+ <path d="M-98 ${HY - 34} Q-100 ${HY - 106} 0 ${HY - 108} Q92 ${HY - 106} 100 ${HY - 46} L156 ${HY - 34} Q158 ${HY - 18} 98 ${HY - 24} Q0 ${HY - 44} -98 ${HY - 34}Z" fill="#6b5f55" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/><path d="M-60 ${HY - 72} Q0 ${HY - 90} 70 ${HY - 70}" fill="none" stroke="#5a5048" stroke-width="6"/>
+ <path d="M-58 ${HY + 36} Q-34 ${HY + 10} 0 ${HY + 24} Q34 ${HY + 10} 58 ${HY + 36} Q48 ${HY + 54} 0 ${HY + 42} Q-48 ${HY + 54} -58 ${HY + 36}Z" fill="#2b2b33" stroke="${OL}" stroke-width="5"/>`,
+  torso: `<path d="M-30 -170 L0 -128 L30 -170" fill="#e8dcc6" stroke="${OL}" stroke-width="6"/><line x1="0" y1="-128" x2="0" y2="-10" stroke="${OL}" stroke-width="5"/><rect x="18" y="-110" width="30" height="24" rx="4" fill="#45603f" stroke="${OL}" stroke-width="4"/>`
+};
 // صغرا (secretary): chubby, round belly, dark navy maghnae, pink cheeks, bulbous nose, joined brows, hairy mole, double chin, mauve manteau
 const SOGHRA = {
   shirt: '#9a6b8f', pants: '#3a3a44', shoe: '#2e2b2b',
