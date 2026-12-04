@@ -3733,6 +3733,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://dentcast.org/metanotes/meta-26.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://dentcast.org/metanotes/meta-3.html</loc>
     <lastmod>2025-12-11</lastmod>
     <changefreq>monthly</changefreq>
@@ -4106,7 +4112,7 @@
   </url>
   <url>
     <loc>https://dentcast.org/pillar/implantology/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
