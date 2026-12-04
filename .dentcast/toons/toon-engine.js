@@ -194,6 +194,35 @@ const SAMI = {
 // place it at the hand: place(gid, rootX + hx, rootY + hy, scale, rotation).
 const selfieStick = id => `<g id="${id}"><line x1="0" y1="0" x2="0" y2="-230" stroke="${OL}" stroke-width="14" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-230" stroke="#9aa3ab" stroke-width="6" stroke-linecap="round"/>
  <rect x="-34" y="-300" width="68" height="110" rx="12" fill="#2b2b33" stroke="${OL}" stroke-width="6"/><rect x="-26" y="-290" width="52" height="88" rx="6" fill="#5fa8c9"/><circle cx="14" cy="-280" r="7" fill="#d9534f"/></g>`;
+// مژی (a narcissist, always called «مژی»): lip filler (big glossy pink lips), a tiny nose, long lashes, drawn arched brows, rouge,
+// long brown hair with blond ends, a pale pink shawl pushed far back on the head, gold earrings, tight purple top with a
+// belted waist, black leggings, pink stiletto heels. Her lips cover the face mouth, so lip sync
+// uses lipsAt(id, voiceLevel(T, [[start,end],...])) every frame instead of speak(); lipsAt(id, 1) shows the mouth wide open.
+const _mzLash = x => { const s = x < 0 ? -1 : 1, ey = HY - 12; return `<path d="M${x - 14 * s} ${ey - 17} l${-15 * s} -21 M${x - 2 * s} ${ey - 21} l${-3 * s} -25 M${x + 10 * s} ${ey - 19} l${7 * s} -23 M${x + 19 * s} ${ey - 12} l${18 * s} -16" stroke="${OL}" stroke-width="5" stroke-linecap="round"/>`; };
+const _mzLips = `<g transform="translate(0 ${HY + 66}) scale(1.32) translate(0 ${-HY - 64})"><g class="mzG" opacity="0"><ellipse cx="0" cy="${HY + 60}" rx="30" ry="6" fill="${OL}"/><ellipse cx="0" cy="${HY + 74}" rx="14" ry="6" fill="#d9534f"/></g>
+ <path d="M-46 ${HY + 58} Q-34 ${HY + 28} -9 ${HY + 38} Q0 ${HY + 31} 9 ${HY + 38} Q34 ${HY + 28} 46 ${HY + 58} Q0 ${HY + 52} -46 ${HY + 58}Z" fill="#e0507a" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/>
+ <path d="M-22 ${HY + 42} Q-14 ${HY + 38} -8 ${HY + 44}" fill="none" stroke="#ffd0de" stroke-width="5" stroke-linecap="round"/>
+ <g class="mzL"><path d="M-46 ${HY + 58} Q0 ${HY + 64} 46 ${HY + 58} Q36 ${HY + 98} 0 ${HY + 100} Q-36 ${HY + 98} -46 ${HY + 58}Z" fill="#e0507a" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/>
+ <path d="M-16 ${HY + 80} Q0 ${HY + 76} 14 ${HY + 80}" fill="none" stroke="#ffd0de" stroke-width="7" stroke-linecap="round"/></g></g>`;
+const MOZHI = {
+  shirt:'#a54bd0', pants:'#2b2633', shoulder:62,
+  foot:`<path d="M-66 168 Q-60 150 -36 152 L-16 156 Q-10 170 -20 176 Q-38 170 -52 180 Q-68 180 -66 168Z" fill="#e0507a" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/><line x1="-20" y1="176" x2="-18" y2="198" stroke="${OL}" stroke-width="7" stroke-linecap="round"/>`,
+  body:'M-46 -170 Q0 -180 46 -170 Q66 -164 70 -146 Q78 -126 74 -104 Q70 -86 58 -76 Q48 -64 48 -46 Q48 -26 56 -12 Q64 0 62 6 L-62 6 Q-64 0 -56 -12 Q-48 -26 -48 -46 Q-48 -64 -58 -76 Q-70 -86 -74 -104 Q-78 -126 -70 -146 Q-66 -164 -46 -170Z',
+  torso:`<path d="M-32 -171 Q0 -138 32 -171" fill="${SK}" stroke="${OL}" stroke-width="6"/><path d="M-62 -100 Q-34 -86 -6 -102 M62 -100 Q34 -86 6 -102" fill="none" stroke="${OL}" stroke-width="6" stroke-linecap="round"/><path d="M-48 -48 L48 -48" stroke="#e0b43a" stroke-width="8"/>`,
+  behind:`<path d="M-104 ${HY-20} Q-118 ${HY-120} 0 ${HY-122} Q118 ${HY-120} 104 ${HY-20} Q120 ${HY+90} 128 ${HY+170} Q90 ${HY+190} 60 ${HY+160} L-60 ${HY+160} Q-90 ${HY+190} -128 ${HY+170} Q-120 ${HY+90} -104 ${HY-20}Z" fill="#6b4226" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/><path d="M-118 ${HY+110} Q-124 ${HY+150} -128 ${HY+170} Q-90 ${HY+190} -66 ${HY+166} Q-80 ${HY+130} -112 ${HY+100}Z M118 ${HY+110} Q124 ${HY+150} 128 ${HY+170} Q90 ${HY+190} 66 ${HY+166} Q80 ${HY+130} 112 ${HY+100}Z" fill="#e4c47a"/><path d="M-104 ${HY-24} Q-124 ${HY+80} -150 ${HY+200} L-112 ${HY+206} Q-96 ${HY+90} -84 ${HY+40}Z M104 ${HY-24} Q124 ${HY+80} 146 ${HY+190} L110 ${HY+196} Q96 ${HY+90} 84 ${HY+40}Z" fill="#f2b8cf" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/>`,
+  headX:`<path d="M-98 ${HY+6} Q-112 ${HY-110} 10 ${HY-108} Q104 ${HY-104} 98 ${HY-10} Q74 ${HY-70} 20 ${HY-78} Q-40 ${HY-60} -98 ${HY+6}Z" fill="#6b4226" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/><path d="M-60 ${HY-50} Q-10 ${HY-96} 60 ${HY-86}" fill="none" stroke="#e4c47a" stroke-width="10" stroke-linecap="round"/>
+ <path d="M-104 ${HY-24} Q-116 ${HY-136} 0 ${HY-138} Q116 ${HY-136} 104 ${HY-24} Q86 ${HY-92} 0 ${HY-96} Q-86 ${HY-92} -104 ${HY-24}Z" fill="#f2b8cf" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/><path d="M-70 ${HY-104} Q0 ${HY-128} 70 ${HY-104}" fill="none" stroke="#e48fb0" stroke-width="5" stroke-linecap="round"/>
+ ${_mzLash(-36)}${_mzLash(36)}<path d="M-60 ${(HY-12)-40} Q-40 ${(HY-12)-62} -14 ${(HY-12)-46} M60 ${(HY-12)-40} Q40 ${(HY-12)-62} 14 ${(HY-12)-46}" fill="none" stroke="${OL}" stroke-width="8" stroke-linecap="round"/>
+ <ellipse cx="-64" cy="${HY+28}" rx="17" ry="10" fill="#f08cb4" opacity=".7"/><ellipse cx="64" cy="${HY+28}" rx="17" ry="10" fill="#f08cb4" opacity=".7"/>
+ <path d="M-3 ${HY+2} Q6 ${HY+10} 0 ${HY+14}" fill="none" stroke="${OL}" stroke-width="5" stroke-linecap="round"/>
+ ${_mzLips}<circle cx="-100" cy="${HY+30}" r="8" fill="#e0b43a" stroke="${OL}" stroke-width="3"/><circle cx="100" cy="${HY+30}" r="8" fill="#e0b43a" stroke="${OL}" stroke-width="3"/>`
+};
+// lips of MOZHI: e = 0 closed .. 1 wide open (lower lip drops, dark mouth shows between the lips)
+function lipsAt(id, e) {
+  e = Math.round(cl(e) * 4) / 4; const r = document.querySelector('#' + id + ' .mzL'), g = document.querySelector('#' + id + ' .mzG');
+  if (!r) return; r.setAttribute('transform', `translate(0 ${26 * e})`); g.setAttribute('opacity', e > 0 ? 1 : 0);
+  g.firstElementChild.setAttribute('ry', 4 + 16 * e); g.firstElementChild.setAttribute('cy', HY + 60 + 12 * e); g.lastElementChild.setAttribute('cy', HY + 66 + 20 * e);
+}
 // صغرا (secretary): chubby, round belly, dark navy maghnae, pink cheeks, bulbous nose, joined brows, hairy mole, double chin, mauve manteau
 const SOGHRA = {
   shirt: '#9a6b8f', pants: '#3a3a44', shoe: '#2e2b2b',
@@ -472,6 +501,11 @@ function sit(id, x, y = 1095) { place(id + 'root', x, y); legs(id, 80); }
 // speak(T, [[start,end],...]) returns a mouth overlay for F(..., extra) while that character's lines play, '' otherwise.
 // T is the time in the final audio (if render() remaps time for a hold, pass the original time).
 function mouthOpen(e) { e = Math.round(e * 4) / 4; return e <= 0 ? '' : `<rect x="-36" y="${HY + 32}" width="72" height="54" fill="${SK}"/><ellipse cx="0" cy="${HY + 56}" rx="${11 + 6 * e}" ry="${3 + 17 * e}" fill="${OL}"/>`; }
+// voice loudness 0..1 at time T while one of the intervals plays, 0 otherwise (for lipsAt)
+function voiceLevel(T, iv) {
+  if (typeof ENV === 'undefined' || !iv.some(([a, b]) => T >= a - .05 && T <= b + .05)) return 0;
+  const i = Math.round(T * 30); return Math.max(ENV[i] || 0, (ENV[i - 1] || 0) * .6);
+}
 function speak(T, iv) {
   if (typeof ENV === 'undefined' || !iv.some(([a, b]) => T >= a - .05 && T <= b + .05)) return '';
   const i = Math.round(T * 30); return mouthOpen(Math.max(ENV[i] || 0, (ENV[i - 1] || 0) * .6));
