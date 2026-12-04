@@ -533,7 +533,9 @@ async function withLanding(store: SiteStore, item: QpItem): Promise<string | nul
   const l = landingFor(item.type, item.n, item.title);
   const current = await store.get(l.file);
   const next = current ? applyLanding(current.toString('utf8'), l) : null;
-  item.landing = next === null ? null : l;
+  // Keep the line as written (numbered), never the NUM_SLOT draft: the ledger, the API
+  // answer and the git import all show the founder's row, not a placeholder.
+  item.landing = next === null || !current ? null : { ...l, line: numberedLine(current.toString('utf8'), l) };
   return next;
 }
 

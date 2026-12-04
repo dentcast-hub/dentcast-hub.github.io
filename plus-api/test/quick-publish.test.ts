@@ -833,6 +833,24 @@ describe('quick publish — admin routes', () => {
       expect(after.replace(newLine, '')).toBe(original);
     });
 
+    it('stores the Share Hub line as written (numbered), never the {#} slot, and edits keep the number', async () => {
+      const original = landingFile('sharehub');
+      store.files.set('sharehub/index.html', Buffer.from(original));
+      const toN = (s: string) => Number(s.replace(/[۰-۹]/g, d => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d))));
+      const top = Math.max(...[...original.matchAll(/<li><a href="[^"]*">مرور منابع ([۰-۹]+) — /g)].map(m => toN(m[1])));
+      const r = await post({ type: 'sharehub', title: 'خوانش تازه', caption: 'کپشن کوتاه برای خوانش', body });
+      expect(r.statusCode).toBe(200);
+      const { item } = r.json();
+      expect(item.landing.line).toBe(`<li><a href="share-${item.n}.html">مرور منابع ${faDigits(top + 1)} — خوانش تازه (مطلبی از دکتر فواد شهابیان)</a></li>`);
+      expect(JSON.stringify(item)).not.toContain(NUM_SLOT);
+      expect(store.files.get('quick-publish/ledger.json')!.toString()).not.toContain(NUM_SLOT);
+      const ed = await app.inject({ method: 'PUT', url: `/admin/quick-publish/${item.id}`, headers, payload: { type: 'sharehub', title: 'خوانش ویرایش', caption: 'کپشن کوتاه برای خوانش', body } });
+      expect(ed.statusCode).toBe(200);
+      expect(ed.json().item.landing.line).toContain(`مرور منابع ${faDigits(top + 1)} — خوانش ویرایش`);
+      const after = store.files.get('sharehub/index.html')!.toString();
+      expect(after.split(`href="share-${item.n}.html"`)).toHaveLength(2);
+    });
+
     it('publishes fine without a landing file, with item.landing null', async () => {
       const r = await post(input('بدون فهرست'));
       expect(r.statusCode).toBe(200);
