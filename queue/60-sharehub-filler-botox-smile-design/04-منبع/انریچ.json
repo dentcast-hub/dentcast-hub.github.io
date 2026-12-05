@@ -1,0 +1,93 @@
+[
+ {
+  "doi": "10.1155/ijod/2797836",
+  "ft_tags": [
+   "facial-esthetics"
+  ],
+  "new_tags": [],
+  "doc_class": "primary_research",
+  "off_topic": false,
+  "off_topic_reason": null,
+  "catalog_type_ok": true,
+  "suggested_type": null,
+  "text_quality": "good",
+  "facts": {
+   "doi": "10.1155/ijod/2797836",
+   "authors": [
+    "Ameer Biadsee",
+    "Ameen Biadsee",
+    "Haya Milhem",
+    "Matityahou Ormianer",
+    "Zeev Ormianer"
+   ],
+   "year": 2026,
+   "journal": "International Journal of Dentistry",
+   "population": "25 women (mean age 26.2 years) planning non-surgical lip augmentation with HA filler",
+   "intervention": "1.0 mL HA lip filler (0.5 mL upper lip, 0.5 mL lower lip), STYLAGE Special Lips",
+   "comparison": "Each patient's own pre-treatment (T0) measurements",
+   "outcomes": [
+    "maxillary left central incisor exposure while smiling",
+    "maxillary left canine exposure while smiling",
+    "upper lip volume"
+   ],
+   "main_result": "At 4 weeks, central incisor and canine exposure each decreased by 0.1 mm and upper lip volume increased by 0.79 mm3 versus pre-treatment; greater lip volume correlated with less central incisor exposure (r = -0.35).",
+   "sample_size": "25 women",
+   "follow_up": "4 weeks (mean 28.8 days)",
+   "materials_brands": [
+    "STYLAGE Special Lips (Vivacy) HA filler",
+    "MetiSmile 3D scanner (Shining 3D)"
+   ],
+   "funding_coi": "No financial support; no conflicts of interest declared",
+   "limitations": "Authors call for long-term studies and a broader population sample.",
+   "key_finding": "In 25 young women, 1 mL of HA lip filler slightly reduced upper central incisor and canine exposure during smiling (about 0.1 mm at 4 weeks) and increased upper lip volume. Greater lip volume was linked to less central incisor display.",
+   "clinical_bottom_line": "Lip volume changes can alter tooth display, so lip augmentation should be considered when planning esthetic and restorative treatment."
+  },
+  "cites_dois": []
+ },
+ {
+  "doi": "10.14740/jocmr5202",
+  "ft_tags": [
+   "tmd",
+   "masseter-muscle",
+   "facial-esthetics"
+  ],
+  "new_tags": [
+   "botulinum-toxin"
+  ],
+  "doc_class": "systematic_review",
+  "off_topic": false,
+  "off_topic_reason": null,
+  "catalog_type_ok": true,
+  "suggested_type": null,
+  "text_quality": "good",
+  "facts": {
+   "doi": "10.14740/jocmr5202",
+   "authors": [
+    "Marta Maci",
+    "Carlotta Fanelli",
+    "Mauro Lorusso",
+    "Donatella Ferrara",
+    "Marino Caroprese",
+    "Michele Laurenziello",
+    "Michele Tepedino",
+    "Domenico Ciavarella"
+   ],
+   "year": 2024,
+   "journal": "Journal of Clinical Medicine Research",
+   "population": "Human participants of any age in 25 included studies (12 RCTs, 13 non-RCTs), sample sizes 14 to 143",
+   "intervention": "BoNT-A and HA dermal fillers used for dental therapeutic and esthetic indications",
+   "outcomes": [
+    "efficacy",
+    "safety and adverse effects",
+    "clinical indications"
+   ],
+   "main_result": "BoNT-A showed promising efficacy for orofacial pain, gummy smile and lower third muscle neuromodulation, HA for several uses including lip augmentation, and safety profiles varied with some dose-related concerns.",
+   "sample_size": "25 studies (12 RCTs and 13 non-RCTs), 14 to 143 participants each",
+   "funding_coi": "No financial assistance; no conflict of interest",
+   "limitations": "Authors state further research is needed to address existing limitations and safety concerns.",
+   "key_finding": "This systematic review of 25 studies found that BoNT-A and HA dermal fillers have a range of dental uses, from pain and TMD management and gummy smile treatment to lip augmentation, bone repair and periodontal defects. Safety varied between studies, with some dose-related adverse effects of BoNT-A.",
+   "clinical_bottom_line": "Both agents can be used for therapeutic and esthetic indications in dentistry, but safety outcomes need careful monitoring."
+  },
+  "cites_dois": []
+ }
+]

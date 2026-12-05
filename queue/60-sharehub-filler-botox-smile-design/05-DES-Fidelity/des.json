@@ -1,0 +1,897 @@
+{
+ "scored_at": "2026-12-05",
+ "sources": [
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "Influence of Hyaluronic Acid Lip Filler Augmentation on Smile Design Parameters in Young Female Population: An Observational Study",
+    "authors": "Biadsee A, Biadsee A, Milhem H, Ormianer M, Ormianer Z",
+    "year": 2026,
+    "journal": "International Journal of Dentistry",
+    "doi": "10.1155/ijod/2797836"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 65,
+    "anchor": "prospective single-arm before-after intervention study, 25 participants, power analysis before recruitment (THERAPY prospective cohort / non-randomized trial row, 65)",
+    "evidence_quote": "3D facial scans were obtained before treatment, immediately after injection, and at a 4-week follow-up."
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "some_concerns",
+      "evidence_quote": "and a history of lip ﬁllers within the previous year",
+      "note": "Restriction by eligibility criteria is present, so the 3b-i threshold does not apply. There is no comparison group and no adjustment for change over time. Critical flaw (no control group where the question requires one) fires: the study claims an effect of HA augmentation on tooth exposure from a single arm, and its limitations state that the absence of a control group makes it difficult to distinguish treatment effects from natural variability in posed smiling over time."
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "low",
+      "evidence_quote": "Eligible patients for the study were women over the age of 18 who",
+      "note": ""
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "low",
+      "evidence_quote": "All injections were performed by the same experienced clinician,",
+      "note": ""
+     },
+     {
+      "domain": "missing data",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "Sections read: Methods (eligibility, injection, scans, measurements, power analysis, statistics), Results, Table 1 and Discussion/limitations. None of them sets the 25 enrolled against the number analysed at T1 and T2, mentions losses, withdrawals or exclusions (not even to say there were none), describes handling of missing data, or gives a flow diagram. 'Twenty-five female patients were included in the study' is the sample size alone. The follow-up range and the Table 1 means report results and are not a statement about missing data."
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "some_concerns",
+      "evidence_quote": "All scans were performed under identical conditions",
+      "note": "Standardized scanning and software measurement are described. Assessor blinding is not mentioned, and the limitations state that reliability testing was not performed: a described domain with recognised elements absent."
+     }
+    ],
+    "multiplier": 0.3
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "The authors declare no conﬂicts of interest.",
+     "note": "CoI declared and no financial support reported"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "applies to RCTs only; this is a non-randomized single-arm study"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "A power analysis was conducted prior to recruitment",
+     "note": "power analysis reported"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 2,
+     "evidence_quote": "Finally, the 4-week follow-up reﬂects only early post-treatment",
+     "note": "A 4-week follow-up was used for claims about a lasting tissue alteration and about relevance to esthetic dental planning of a filler effect that persists for months. Scaled: max(1, round_half_up(3 × 65 ÷ 100)) = 2."
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 18,
+   "band": "E",
+   "provisional": false,
+   "fact_fa": "امتیاز DES این مقاله ۱۸ و در باند E است، با نوع سؤال THERAPY.",
+   "interpretation_fa": "این مطالعه تک‌گروهی و از نوع قبل و بعد است و گروه کنترل ندارد. به همین دلیل تغییر حدود 0.1 میلی‌متری در نمایش دندان را نمی‌توان از نوسان طبیعی لبخند ژست‌گرفته جدا کرد. پیگیری آن فقط چهار هفته است. ارزش بالینی‌اش در حد طرح این فرضیه است که فیلر لب می‌تواند نمایش دندان‌های قدامی را اندکی تغییر دهد."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "Botulinum Toxin Type A and Hyaluronic Acid Dermal Fillers in Dentistry: A Systematic Review of Clinical Application and Indications",
+    "authors": "Maci M, Fanelli C, Lorusso M, Ferrara D, Caroprese M, Laurenziello M, Tepedino M, Ciavarella D",
+    "year": 2024,
+    "journal": "Journal of Clinical Medicine Research",
+    "doi": "10.14740/jocmr5202"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "Systematic review of RCTs and non-randomized studies with narrative synthesis and no meta-analysis (THERAPY SR/MA row, 100, via Step 2 routing)",
+    "evidence_quote": "After the full-text screening, 12 RCT and 13 non-RCT"
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "Absence. Read Abstract Methods, Methods (search strategy, study selection criteria, study selection process and data extraction, data synthesis and analysis, ethical considerations), Strengths and limitations, and the end-matter declarations. No protocol, registration, PROSPERO or a priori plan wording appears anywhere in the text. PRISMA adherence is stated, but that is a reporting guideline and not a registered protocol."
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "high",
+      "evidence_quote": "A systematic search was conducted in PubMed/MEDLINE",
+      "note": "Present but fails the 3b-i threshold of fewer than 2 bibliographic databases. PubMed/MEDLINE is the only database named, in both the Abstract and the Methods. Results refer to 'electronic databases' and to grey literature and hand searches, but no second database is named anywhere, and hand searches never count toward the database total."
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "some_concerns",
+      "evidence_quote": "these, 542 were excluded during title and abstract screening,",
+      "note": "No list of excluded full-text studies with reasons. Both halves of 3b-iii line 2 are present: (a) a screening account with counts and a PRISMA flowchart (Fig. 1), and (b) explicit inclusion and exclusion criteria in Methods. The internal inconsistency of the counts (857+73-542 does not equal 374) is a quality matter and is out of scope."
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "some_concerns",
+      "evidence_quote": "such as the Cochrane risk of bias tool for RCTs",
+      "note": "Appraisal is described and reported (Risk of bias assessment section, domains D1-D5, Fig. 2), but only for the RCTs. No tool or result is given for the 13 non-RCTs, so the domain is addressed only partially."
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "low",
+      "evidence_quote": "Data synthesis involved a narrative summary",
+      "note": "No meta-analysis was performed. The synthesis method is affirmatively described as narrative, so no pooling method exists that could be inappropriate."
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "Absence. Read Methods (data synthesis and analysis), Results (including the risk of bias section), Discussion, and Strengths and limitations. No publication bias, small-study effect, funnel plot or reporting bias assessment wording appears anywhere in the text."
+     }
+    ],
+    "multiplier": 0.3
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding of tested product",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "The authors declare that they have no conflict of interest.",
+     "note": "CoI statement present. Funding is declared as none."
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "applies to RCTs only; not applicable to a systematic review"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 3,
+     "evidence_quote": "short study durations, lack of control groups",
+     "note": "The review's own limitations section states that its included studies had short durations, yet it draws efficacy and long-lasting relief conclusions from them. Scaled 3 x 100 / 100 = 3."
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 27,
+   "band": "D",
+   "provisional": false,
+   "fact_fa": "امتیاز DES این مقاله ۲۷ از ۱۰۰ است: باند D (شواهد ضعیف) در نوع سؤال THERAPY.",
+   "interpretation_fa": "این systematic review بدون meta-analysis است. جست‌وجو فقط در PubMed/MEDLINE انجام شده، protocol آن ثبت نشده و publication bias بررسی نشده است؛ همین سه نقص ضریب روش را به 0.30 رسانده است. ارزش بالینی آن در حد مروری بر کاربردهای BoNT-A و HA در دندانپزشکی است، نه شاهدی محکم برای اثربخشی یا ایمنی آن‌ها."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Dose and injection site of botulinum toxin type A for gummy smile management: A systematic review and bibliometric analysis",
+    "authors": "Wang X, Zou Y, Yuan M, Huang H, Han X, Gong X",
+    "year": 2024,
+    "journal": "Toxicon",
+    "doi": "10.1016/j.toxicon.2024.108058"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR of 13 prospective controlled clinical trials, randomization not stated in the abstract (THERAPY SR/MA row, 100, via Step 2 routing)",
+    "evidence_quote": "The review included 13 prospective, controlled clinical trials."
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "low",
+      "evidence_quote": "This study was preregistered in the Prospective Register of Systematic Reviews (CRD42024509183)."
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "low",
+      "evidence_quote": "Four electronic databases were searched for relevant literature, generating 1106 references."
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract gives no screening flow, eligibility criteria or list of excluded studies; silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not mention any quality or risk-of-bias appraisal of the 13 trials; silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract reports no pooling model or heterogeneity assessment; only a bibliometric analysis is named"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not mention publication bias; silence under ABSTRACT_ONLY is NR"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "applies to RCTs only; this is a systematic review, and it was registered in PROSPERO"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "the claimed outcome is short-term effect and its duration (12-24 weeks), which the reported follow-up addresses; the abstract does not affirmatively show a follow-up too short for the claim"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 55,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۵۵ از ۱۰۰ و در باند C (شواهد محدود) برای سؤال THERAPY است و چون فقط بر چکیده تکیه دارد مقدماتی است.",
+   "interpretation_fa": "این systematic review پروتکل ثبت‌شده در PROSPERO و جستجو در چهار database دارد، اما چکیده درباره‌ی ارزیابی risk of bias مطالعات، غربالگری و publication bias چیزی نمی‌گوید. یافته‌ها کاهش بارز نمایش لثه با BoNT/A در gummy smile با منشأ عضلانی را نشان می‌دهد. این اثر موقت است و حدود ۱۲ تا ۲۴ هفته دوام دارد. چکیده ایمنی بالا را بدون گزارش ارزیابی کیفیت مطالعات ادعا می‌کند."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "DIAGNOSTIC",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Lip augmentation and orthodontics: the impact of dermal fillers on clinical assessment and treatment planning",
+    "authors": "Quach H, Olding J, Davenport-Jones L",
+    "year": 2026,
+    "journal": "British Dental Journal",
+    "doi": "10.1038/s41415-026-0010-3"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 15,
+    "anchor": "literature review with no reported systematic method (DIAGNOSTIC narrative review row, 15)",
+    "evidence_quote": "This literature review explores the impact of lip fillers on orthodontic practices"
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in abstract; silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no search strategy or databases named in abstract"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no screening account or criteria in abstract"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no appraisal step mentioned in abstract"
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no synthesis method described in abstract"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in abstract"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "source text makes no survival or success claim and does not address follow-up duration"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 8,
+   "band": "E",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۸ از ۱۰۰ و در باند E (سطح پس‌زمینه و نظر) برای سؤال DIAGNOSTIC است و چون فقط چکیده در دسترس بود مقدماتی است.",
+   "interpretation_fa": "این یک literature review بدون روش سیستماتیک گزارش‌شده است و در جدول DIAGNOSTIC پایین‌ترین جایگاه طراحی را دارد. از چکیده هیچ روش جستجو یا ارزیابی کیفیت مطالعات قابل بررسی نیست. ارزش بالینی آن یادآوری این نکته است که lip filler کانتور لب و ارزیابی soft tissue در ارتودنسی را تغییر می‌دهد."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "The role of botulinum toxin A in the management of different types of excessive gingival display: a systematic review",
+    "authors": "Lam F, Chan MYS",
+    "year": 2022,
+    "journal": "British Dental Journal",
+    "doi": "10.1038/s41415-022-4511-4"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR of prospective non-randomized studies (THERAPY SR/MA row, 100, via Step 2 routing)",
+    "evidence_quote": "A systematic search of the literature dating from 1980 onwards was conducted"
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not mention a protocol or registration; silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "low",
+      "evidence_quote": "using electronic databases (Medline, Scopus and Web of Science)",
+      "note": "three bibliographic databases searched, above the 2-database threshold"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no list of excluded studies, screening flow or eligibility criteria in the abstract; not assessable under ABSTRACT_ONLY"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "low",
+      "evidence_quote": "The Fowkes and Fulton quality assessment was undertaken to review the level of bias.",
+      "note": "a named appraisal tool was applied to the included studies"
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract describes no pooling or synthesis method; not assessable under ABSTRACT_ONLY"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not mention publication bias; not assessable under ABSTRACT_ONLY"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "applies to RCTs only; not applicable to a systematic review"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract; the abstract states no follow-up duration for the included studies"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 55,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۵۵ از ۱۰۰ و در باند C (شواهد محدود) با نوع سؤال THERAPY است و چون فقط چکیده در دست بود، نتیجه مقدماتی است.",
+   "interpretation_fa": "این systematic review نه مطالعه‌ی prospective را درباره‌ی botulinum toxin A برای gummy smile ناشی از عضلات hyperactive مرور کرده است. جستجو در سه پایگاه و ارزیابی کیفیت با Fowkes and Fulton گزارش شده، اما ثبت پروتکل، مطالعات حذف‌شده و روش ترکیب داده‌ها از چکیده قابل ارزیابی نیست. ارزش بالینی آن بیشتر در جمع‌بندی دوز و محل تزریق است تا اثبات قطعی اثربخشی."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Duration of effectiveness of Botulinum toxin type A in excessive gingival display: a systematic review and meta-analysis",
+    "authors": "Chagas TF, Almeida NV, Lisboa CO, Ferreira DMTP, Mattos CT, Mucha JN",
+    "year": 2018,
+    "journal": "Brazilian Oral Research",
+    "doi": "10.1590/1807-3107bor-2018.vol32.0030"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR/meta-analysis of prospective non-randomized studies (THERAPY SR/MA row, 100, via Step 2 routing)",
+    "evidence_quote": "Of 2181 full texts, 71 were obtained, with 3 prospective studies meeting the selection criteria."
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not mention a registered protocol; silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "low",
+      "evidence_quote": "A systematic search was conducted using Medline (PubMed), Scopus, and Web of Science electronic databases",
+      "note": "three bibliographic databases (Medline and PubMed counted as one), plus OpenGrey and a clinical trial registry; meets the threshold of at least 2"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "some_concerns",
+      "evidence_quote": "Of 2181 full texts, 71 were obtained, with 3 prospective studies meeting the selection criteria.",
+      "note": "screening counts and selection criteria are reported; no list of excluded studies with reasons in the abstract"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "low",
+      "evidence_quote": "Quality assessment was applied to determine the level of evidence and bias",
+      "note": "appraisal of included studies affirmatively reported"
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "some_concerns",
+      "evidence_quote": "a meta-analysis was performed",
+      "note": "meta-analysis stated but model and heterogeneity handling not described in the abstract"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not mention publication bias assessment; silence under ABSTRACT_ONLY is NR"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "applies to RCTs only; this is a systematic review"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 3,
+     "evidence_quote": "the gingival exposure may not return to baseline within 12 weeks of follow-up",
+     "note": "the outcome is duration of effect, yet pooled follow-up ends before the effect returns to baseline; the authors themselves call for a minimum of 6 months of follow-up"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 52,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۵۲ از ۱۰۰ است و در باند C (شواهد محدود) برای سؤال THERAPY قرار می‌گیرد؛ این امتیاز چون فقط بر پایه‌ی abstract است موقت است.",
+   "interpretation_fa": "این systematic review و meta-analysis فقط سه مطالعه‌ی prospective را ترکیب کرده و بیشتر جزئیات روش در abstract گزارش نشده است. پیگیری حدود ۱۲ هفته است و نمایش لثه ممکن است تا آن زمان به baseline برنگردد، پس مدت واقعی اثر نامعلوم می‌ماند. ارزش بالینی آن نشان دادن کاهش موقت gummy smile دست‌کم تا ۸ هفته است، نه تعیین ماندگاری درمان."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Botulinum Toxin and Smile Design",
+    "authors": "Polo M",
+    "year": 2022,
+    "journal": "Dental Clinics of North America",
+    "doi": "10.1016/j.cden.2022.03.003"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 15,
+    "anchor": "narrative review / technique article on BTX-A for excessive gingival display (THERAPY narrative review row, 15)",
+    "evidence_quote": "This article explains how this is accomplished."
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in the abstract; under ABSTRACT_ONLY silence is NR"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no search strategy or databases mentioned in the abstract; NR under ABSTRACT_ONLY"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no screening account or eligibility criteria in the abstract; NR under ABSTRACT_ONLY"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no appraisal of included studies mentioned in the abstract; NR under ABSTRACT_ONLY"
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no synthesis method mentioned in the abstract; NR under ABSTRACT_ONLY"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in the abstract; NR under ABSTRACT_ONLY"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract: no follow-up duration stated"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 8,
+   "band": "E",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۸ از ۱۰۰ و در باند E (سطح پس‌زمینه یا نظر) برای پرسش از نوع THERAPY است و چون فقط abstract در دست بود، مقدماتی است.",
+   "interpretation_fa": "این متن یک narrative review است که درمان gummy smile با BTX-A را از دید تجربه‌ی نویسنده شرح می‌دهد. ادعای اثربخشی در abstract به داده‌ی گزارش‌شده تکیه ندارد و روش جست‌وجو یا ارزیابی شواهد دیده نمی‌شود. ارزش بالینی آن در آشنایی با منطق تکنیک و مکانیسم اثر BTX-A است، نه در اثبات اثر آن."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Contemporary treatment techniques for excessive gingival display caused by altered passive eruption or lip hypermobility",
+    "authors": "Tatakis DN, Silva CO",
+    "year": 2023,
+    "journal": "Journal of Dentistry",
+    "doi": "10.1016/j.jdent.2023.104711"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 15,
+    "anchor": "narrative review of APE/HUL treatment (THERAPY narrative review row, 15)",
+    "evidence_quote": "This state-of-the art narrative review explores current concepts regarding soft tissue EGD etiologies and the contemporary modalities available for APE or HUL treatment."
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in abstract"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "some_concerns",
+      "evidence_quote": "Searching for articles was carried out in PubMed and Google Scholar.",
+      "note": "two sources named (PubMed, Google Scholar), so the 3b-i threshold of fewer than 2 databases is not met; search strategy, keywords and date limits not described"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in abstract"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in abstract; retrieval of published systematic reviews is not an appraisal step by the authors"
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in abstract"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in abstract"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "conflict of interest / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "source text does not address follow-up duration; not assessable in abstract"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 8,
+   "band": "E",
+   "provisional": true,
+   "fact_fa": "این منبع امتیاز ۸ و باند E (background / opinion level) را در نوع سؤال THERAPY گرفته است.",
+   "interpretation_fa": "این مقاله یک narrative review است که فقط بر اساس abstract ارزیابی شد و جستجوی آن تنها در PubMed و Google Scholar گزارش شده است. روش ارزیابی کیفیت مطالعات و انتخاب آن‌ها در abstract نیامده است. ارزش بالینی آن مرور جامع گزینه‌های درمان gummy smile ناشی از APE و HUL است، در حالی که شواهد بسیاری از تکنیک‌های جدید به case report محدود است."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Efficacy and Safety of Botulinum Toxin in the Management of Temporomandibular Symptoms Associated with Sleep Bruxism: A Systematic Review",
+    "authors": "Buzatu R, Luca MM, Castiglione L, Sinescu C",
+    "year": 2024,
+    "journal": "Dentistry Journal (Basel)",
+    "doi": "10.3390/dj12060156"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "Systematic review of RCTs (THERAPY SR/MA row, 100)",
+    "evidence_quote": "Nine randomized clinical trials (RCTs) involving 137 participants were analyzed for efficacy and safety outcomes."
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract does not mention protocol registration. Under ABSTRACT_ONLY, silence is NR."
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "low",
+      "evidence_quote": "An exhaustive search was conducted across PubMed, Scopus, and Embase databases up to January 2024, adhering to the PRISMA guidelines.",
+      "note": "Three distinct bibliographic databases were searched, which meets the 3b-i threshold of at least 2."
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract has no list of excluded studies and no screening account. Under ABSTRACT_ONLY, silence is NR."
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract does not mention quality or risk-of-bias appraisal of the included RCTs. Under ABSTRACT_ONLY, silence is NR."
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "some_concerns",
+      "evidence_quote": "However, these findings are preliminary due to variability in study designs and the absence of detailed statistical analysis.",
+      "note": "The synthesis is addressed only ambiguously. The abstract does not say whether the missing statistical analysis belongs to the review or to the included studies, and no pooling method is described. Because of that ambiguity this is not rated high."
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract does not mention publication bias. Under ABSTRACT_ONLY, silence is NR."
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "This penalty applies to RCTs only and is not applicable to a systematic review."
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "The abstract reports follow-up of up to 1 year for pain and bruxism-event outcomes and makes no survival claim. It does not affirmatively show that follow-up was too short for the stated outcomes, so the penalty does not fire under ABSTRACT_ONLY."
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 55,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۵۵ و در باند C (شواهد محدود) برای سؤال THERAPY است. این امتیاز چون فقط بر پایه‌ی abstract است مقدماتی است.",
+   "interpretation_fa": "طراحی systematic review از RCTها سقف بالایی دارد، اما abstract درباره‌ی ثبت پروتکل، ارزیابی risk of bias و publication bias چیزی نمی‌گوید و همین multiplier را پایین می‌آورد. نُه RCT با مجموع ۱۳۷ شرکت‌کننده حجم کمی است و خود نویسندگان یافته‌ها را مقدماتی می‌دانند. ارزش بالینی این مقاله در حد نشانه‌ای اولیه از اثر BoNT-A بر درد و تعداد اپیزودهای sleep bruxism است، نه شاهدی قطعی."
+  }
+ ]
+}

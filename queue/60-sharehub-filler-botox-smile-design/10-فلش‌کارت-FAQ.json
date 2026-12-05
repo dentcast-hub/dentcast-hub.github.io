@@ -1,0 +1,100 @@
+{
+ "definedTermSets": [
+  {
+   "@context": "https://schema.org",
+   "@type": "DefinedTermSet",
+   "@id": "{{PAGE_URL}}#flashcards",
+   "hasDefinedTerm": [
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c1",
+     "name": "فیلر لب و نمایش دندان",
+     "description": "لبِ حجیم‌تر بخش بیشتری از دندان را می‌پوشاند.",
+     "source": "authored"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c2",
+     "name": "نمایش سانترال بلافاصله بعد از فیلر لب",
+     "description": "میانگین نمایش سانترال در لبخند بلافاصله بعد از تزریق از 8.5 به 7.4 میلی‌متر رسید.",
+     "source": "authored"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c3",
+     "name": "نمایش سانترال چهار هفته بعد از فیلر لب",
+     "description": "چهار هفته بعد نمایش سانترال به 8.4 میلی‌متر برگشت، یعنی فقط 0.1 میلی‌متر کمتر از قبل از تزریق.",
+     "source": "authored"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c4",
+     "name": "ماندگاری فیلر لب",
+     "description": "ماندگاری فیلر لب 6 تا 8 ماه ذکر شده است.",
+     "source": "authored"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c5",
+     "name": "اثر بوتاکس بر لب",
+     "description": "بوتاکس حجم لب را تغییر نمی‌دهد؛ لب بالا در لبخند کمتر بالا می‌رود و لثه‌ی کمتری دیده می‌شود.",
+     "source": "authored"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c6",
+     "name": "ماندگاری بوتاکس لب",
+     "description": "اثر بوتاکس در ماه اول به حداکثر می‌رسد و در مجموع حدود سه تا شش ماه باقی می‌ماند.",
+     "source": "authored"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c7",
+     "name": "علت‌های نمایش زیاد لثه",
+     "description": "پرکاری عضلات بالابرنده‌ی لب، رشد عمودی زیاد ماگزیلا یا رویش غیرفعال تغییریافته (Altered Passive Eruption).",
+     "source": "authored"
+    },
+    {
+     "@type": "DefinedTerm",
+     "@id": "{{PAGE_URL}}#flashcards-c8",
+     "name": "بوتاکس و رویش غیرفعال تغییریافته",
+     "description": "بوتاکس لثه را می‌پوشاند ولی کوتاهی تاج بالینی را اصلاح نمی‌کند؛ درمان آن افزایش طول تاج است.",
+     "source": "authored"
+    }
+   ]
+  }
+ ],
+ "faqPages": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "@id": "{{PAGE_URL}}#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "چرا فیلر و بوتاکس لب در طراحی لبخند مهم‌اند؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "چون بلندی دندان‌ها و محل مارجین لثه از روی لب تعیین می‌شود و هر دو لب را به‌طور موقت تغییر می‌دهند؛ ممکن است طرح برای لبی تنظیم شود که چند ماه بعد عوض می‌شود."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "آیا می‌شود رکورد طراحی لبخند را بلافاصله بعد از فیلر لب گرفت؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "بهتر است نه؛ در روزهای اول بعد از فیلر، نمایش دندان‌ها حدود یک میلی‌متر کمتر از واقع دیده می‌شود."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "در بیمار با بوتاکس لب، مارجین لثه برای کدام وضعیت لب طراحی شود؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "برای حالتی که لب دوباره بالا می‌رود، مگر اینکه بیمار تزریق را به طور منظم ادامه دهد."
+     }
+    }
+   ]
+  }
+ ]
+}

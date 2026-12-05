@@ -1,0 +1,74 @@
+{
+ "S1": {
+  "markers": [
+   "[1]",
+   "[1،",
+   " 1]"
+  ],
+  "disambiguators": []
+ },
+ "S2": {
+  "markers": [
+   "[2]",
+   "[2،",
+   " 2]"
+  ],
+  "disambiguators": []
+ },
+ "S3": {
+  "markers": [
+   "[3]",
+   "[3،",
+   " 3]"
+  ],
+  "disambiguators": []
+ },
+ "S4": {
+  "markers": [
+   "[4]",
+   "[4،",
+   " 4]"
+  ],
+  "disambiguators": []
+ },
+ "S5": {
+  "markers": [
+   "[5]",
+   "[5،",
+   " 5]"
+  ],
+  "disambiguators": []
+ },
+ "S6": {
+  "markers": [
+   "[6]",
+   "[6،",
+   " 6]"
+  ],
+  "disambiguators": []
+ },
+ "S7": {
+  "markers": [
+   "[7]",
+   "[7،",
+   " 7]"
+  ],
+  "disambiguators": []
+ },
+ "S8": {
+  "markers": [
+   "[8]",
+   "[8،",
+   " 8]"
+  ],
+  "disambiguators": []
+ },
+ "S9": {
+  "markers": [
+   "[9]",
+   "[9،",
+   " 9]"
+  ],
+  "disambiguators": []
+ }
+}
