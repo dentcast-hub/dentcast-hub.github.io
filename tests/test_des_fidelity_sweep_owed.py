@@ -68,6 +68,14 @@ class SweepOwedTests(Tmp):
             self.assertFalse(f(s), s)
         self.assertFalse(units.numbered_page([{'id': 'u1', 'text': 'تیتر [1]', 'heading': True}]))
 
+    def test_declared_number_matches_mid_group_and_range(self):
+        mk = {CID: {'S1': {'markers': ['[1]']}, 'S2': {'markers': ['[2]']}, 'S3': {'markers': ['[3]']}}}
+        self.mf.write_text(json.dumps(mk, ensure_ascii=False), encoding='utf-8')
+        page = [u(1, 'Title', 1, True), u(2, 'الف [1، 2، 3].', 2), u(3, 'ب [2-3].', 3), u(4, 'ج [۱].', 4)]
+        mode, plan = units.assign(page, SOURCES, CID)
+        self.assertEqual(mode, 'SOURCE')
+        self.assertEqual(plan, {0: ['u2', 'u4'], 1: ['u2', 'u3'], 2: ['u2', 'u3']})
+
     def run_main(self, *argv):
         with patch.object(units, 'split_page', lambda *a, **k: UNITS), \
              patch.object(units, 'is_audio_episode', lambda c: False), \
