@@ -490,7 +490,11 @@ function cutFlash(lt) { $('fade').style.opacity = lt < .12 ? (1 - lt / .12) * .6
 // ---------- reusable pieces from finished clips ----------
 // name under a character: put it inside the root group (y 236 = under the feet), or in world coords with x,y.
 // Hide in close-ups: showNames('s3', false) hides every .nm inside that scene group.
-const nameTag = (t, x = 0, y = 236, fs = 52) => `<text class="nm" x="${x}" y="${y}" font-size="${fs}" fill="#fff" stroke="${OL}" stroke-width="10" paint-order="stroke" text-anchor="middle">${t}</text>`;
+// Characters whose role the audience cannot guess from the name get a small role line in brackets under it,
+// added automatically by nameTag (always on, the same in every clip).
+const ROLES = { 'سلطان': 'نادندانپزشک', 'آرشام': 'سرمایه‌گذار سلطان', 'مژی': 'زیباجو', 'عباس آقا': 'برادر آقا محمود' };
+const nameTag = (t, x = 0, y = 236, fs = 52) => `<text class="nm" x="${x}" y="${y}" font-size="${fs}" fill="#fff" stroke="${OL}" stroke-width="10" paint-order="stroke" text-anchor="middle">${t}</text>` +
+  (ROLES[t] ? `<text class="nm" x="${x}" y="${y + fs * .78}" font-size="${Math.round(fs * .56)}" fill="#ffe9a8" stroke="${OL}" stroke-width="7" paint-order="stroke" text-anchor="middle">(${ROLES[t]})</text>` : '');
 function showNames(sceneId, on) { document.querySelectorAll('#' + sceneId + ' .nm').forEach(e => e.style.opacity = on ? 1 : 0); }
 // camera move between two shots A,B = [fx, fy, zoom, screenY] with progress p
 function camL(id, A, B, p) { const q = eio(cl(p)); cam(id, lerp(A[0], B[0], q), lerp(A[1], B[1], q), lerp(A[2], B[2], q), 540, lerp(A[3], B[3], q)); }
