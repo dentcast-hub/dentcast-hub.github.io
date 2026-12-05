@@ -57,4 +57,19 @@ describe('the panel it actually ships', () => {
       }
     }
   });
+
+  /**
+   * One page, one id. Every block finds its form with getElementById, which
+   * returns the FIRST match: a second block reusing an id silently wires its
+   * buttons to the other form. (2026-12-05: «ترمیم استریک شکسته» shared
+   * srUser/srOut with «کم‌کردن روزهای اشتراک», so «بررسی» read an empty box and
+   * wrote its answer into a hidden section — the button looked dead.)
+   */
+  it('never ships the same element id twice', async () => {
+    const page = await app.inject({ method: 'GET', url: '/admin', headers: { authorization: basic } });
+    const seen = new Map<string, number>();
+    for (const m of page.body.matchAll(/\sid="([^"$]+)"/g)) seen.set(m[1], (seen.get(m[1]) ?? 0) + 1);
+    const dup = Array.from(seen).filter(([, n]) => n > 1).map(([id]) => id);
+    expect(dup).toEqual([]);
+  });
 });

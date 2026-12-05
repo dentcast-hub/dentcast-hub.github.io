@@ -2774,19 +2774,19 @@ ${renderQuickPublish()}
 
   <h3 style="margin-top:26px">ترمیم استریک شکسته</h3>
   <div class="muted">دورهٔ فعلیِ خواننده را با دوره‌ای که <b>خودت انتخاب می‌کنی</b> جمع می‌کند، تا شکستن استریک چیزی از او نگیرد. دوره‌ها هیچ‌جا ذخیره نشده‌اند — از فعالیتِ خودِ کاربر حساب می‌شوند، پس اول «بررسی» را بزن. <b>انتخاب دست توست چون «دورهٔ قبلِ شکست» فقط برای کسی یک‌معنا دارد که یک بار شکسته باشد</b>؛ کسی که سه بار شکسته، دورهٔ بلافاصله‌قبلش شاید یک دورهٔ ۵ روزهٔ بی‌اهمیت باشد و آن دورهٔ بلندی که منظور توست چند تا عقب‌تر. رکورد هرگز پایین نمی‌آید (<code>max</code> گرفته می‌شود) و دوباره زدنِ دکمه بی‌اثر است. توجه: این دو عدد cache‌اند و <code>rebuild-streaks</code> از روی فعالیت بازمی‌سازدشان و این را برمی‌گرداند؛ تقویمِ روزهای «گزارش ماهانه» عوض نمی‌شود، چون log دست‌نخورده می‌ماند.</div>
-  <form class="bc" id="srForm" onsubmit="return false">
-    <div><label for="srUser">کاربر (موبایل، نام کاربری یا شناسه)</label><input id="srUser" type="text"></div>
+  <form class="bc" id="skrForm" onsubmit="return false">
+    <div><label for="skrUser">کاربر (موبایل، نام کاربری یا شناسه)</label><input id="skrUser" type="text"></div>
     <div class="row">
-      <button id="srCheck" type="button">بررسی</button>
-      <button id="srApply" type="button" disabled>ترمیم</button>
+      <button id="skrCheck" type="button">بررسی</button>
+      <button id="skrApply" type="button" disabled>ترمیم</button>
     </div>
-    <div id="srOut"></div>
+    <div id="skrOut"></div>
   </form>
   <script>
   (function () {
-    var check = document.getElementById('srCheck');
-    var apply = document.getElementById('srApply');
-    var out = document.getElementById('srOut');
+    var check = document.getElementById('skrCheck');
+    var apply = document.getElementById('skrApply');
+    var out = document.getElementById('skrOut');
     if (!check) return;
     var pending = null;
 
@@ -2805,7 +2805,7 @@ ${renderQuickPublish()}
             + esc(r.start) + ' تا ' + esc(r.end) + ')</div>';
         }
         // A radio per older run: the founder picks which break to undo.
-        return '<label style="display:block"><input type="radio" name="srRun" value="'
+        return '<label style="display:block"><input type="radio" name="skrRun" value="'
           + esc(r.start) + '" data-len="' + r.length + '"' + (i === 1 ? ' checked' : '') + '> '
           + '<b>' + r.length + '</b> روز (' + esc(r.start) + ' تا ' + esc(r.end) + ')'
           + (i === 1 ? ' — بلافاصله قبل' : '') + '</label>';
@@ -2826,13 +2826,13 @@ ${renderQuickPublish()}
         : '';
       return head
         + '<div style="margin-top:6px">کدام دوره به دورهٔ فعلی اضافه شود؟</div>'
-        + rows + more + '<div id="srSum" style="margin-top:6px"></div>';
+        + rows + more + '<div id="skrSum" style="margin-top:6px"></div>';
     }
 
     /** The sum for whichever run is selected, recomputed on every change. */
     function sum() {
       if (!pending) return null;
-      var sel = document.querySelector('input[name="srRun"]:checked');
+      var sel = document.querySelector('input[name="skrRun"]:checked');
       if (!sel) return null;
       var len = parseInt(sel.getAttribute('data-len'), 10);
       var cur = pending.current_run.length;
@@ -2843,7 +2843,7 @@ ${renderQuickPublish()}
     }
 
     function showSum() {
-      var box = document.getElementById('srSum');
+      var box = document.getElementById('skrSum');
       var s = sum();
       if (!box) return;
       if (!s) { box.textContent = ''; apply.disabled = true; return; }
@@ -2853,7 +2853,7 @@ ${renderQuickPublish()}
     }
 
     check.addEventListener('click', function () {
-      var user = document.getElementById('srUser').value.trim();
+      var user = document.getElementById('skrUser').value.trim();
       if (!user) { out.textContent = 'کاربر را مشخص کن.'; return; }
       check.disabled = true; apply.disabled = true; pending = null;
       out.textContent = 'در حال خواندن...';
@@ -2865,7 +2865,7 @@ ${renderQuickPublish()}
           out.innerHTML = render(res.j);
           if (!res.j.blocked) {
             pending = res.j;
-            var radios = document.querySelectorAll('input[name="srRun"]');
+            var radios = document.querySelectorAll('input[name="skrRun"]');
             for (var i = 0; i < radios.length; i += 1) radios[i].addEventListener('change', showSum);
             showSum();
           }
