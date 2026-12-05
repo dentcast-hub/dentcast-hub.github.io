@@ -625,9 +625,9 @@ function dentwoodAt(p, t) {
 // ctaBanner(p, [line1, line2]): fixed CTA slot under the caption (y 1356..1496, above the bottom safe zone), white pill, paper-plane (send)
 // icon, line 1 dark, line 2 red; long lines shrink to fit. Each clip gets its own text, e.g.
 // ['اینو بفرست برای اون دوستت', 'که دنبال تخفیفه']. Put it last in the svg.
-// ctaStay(p, t, tIn, tCard): THE standard use, every clip. Slides up at tIn (once the premise is clear, e.g. on the
-// first line of the second character, never in the first seconds, which are the hook), then stays fixed in the same
-// slot to the end and slides down just before the Dentiwood card starts at tCard.
+// ctaStay(p, t, tIn, tCard): THE standard use, every clip. Slides up at tIn = the end of the clip's first spoken line
+// (about 3-5 s: the topic is clear and most viewers are still there; never from the first frame, which is the hook and
+// the reel cover), then stays fixed in the same slot and slides down just before the Dentiwood card starts at tCard.
 // ctaBannerAt(p, t, [[t0, t1], ...]): the low-level form ctaStay uses (slide up at t0, hold, slide down at t1).
 const ctaStay = (p, t, tIn, tCard) => ctaBannerAt(p, t, [[tIn, tCard - .4]]);
 function ctaBanner(p = 'cta', lines = ['اینو بفرست', 'برای دوستت']) {
