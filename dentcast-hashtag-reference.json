@@ -264,7 +264,7 @@
     "#اینسایت"
    ],
    "co_tags": [],
-   "count": 139,
+   "count": 140,
    "content_ids": [
     "episodes/episode-122-1",
     "episodes/episode-122-2",
@@ -404,7 +404,8 @@
     "insight/insight-120",
     "insight/insight-121",
     "insight/insight-122",
-    "insight/insight-123"
+    "insight/insight-123",
+    "insight/insight-124"
    ]
   },
   {
@@ -1345,6 +1346,88 @@
    ]
   },
   {
+   "key": "لمینیت_سرامیکی",
+   "tag": "#لمینیت_سرامیکی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "ونیر/لمینیتِ سرامیکی — رستوریشنِ نازکِ باندشونده‌ی زیبایی.",
+   "use_when": "مقاله لمینیتِ سرامیکی را موضوع داشته باشد.",
+   "aliases": [
+    "ceramic laminate",
+    "لامینیت",
+    "لمینت",
+    "لامینیت سرامیکی",
+    "veneer laminate",
+    "Laminate Veneer",
+    "laminate veneer",
+    "ونیر سرامیکی",
+    "ceramic veneer",
+    "ونیر سرامیک",
+    "ونیر پرسلن",
+    "veneer",
+    "ونیر دندان",
+    "روکش ونیر",
+    "لامینت",
+    "لمینیت",
+    "لمینیت دندان",
+    "laminate",
+    "porcelain veneer",
+    "porcelain laminate veneer",
+    "لمینیت سرامیک",
+    "پرسلن لمینیت",
+    "لمینیت پرسلن"
+   ],
+   "variants": [
+    "#لمینیت",
+    "#LaminateVeneer",
+    "#Laminate_Veneer",
+    "#ونیر",
+    "#ونیر_سرامیکی"
+   ],
+   "co_tags": [
+    "#Laminate_Veneer"
+   ],
+   "count": 36,
+   "content_ids": [
+    "episodes/episode-9",
+    "episodes/episode-19",
+    "episodes/episode-37",
+    "episodes/episode-38",
+    "episodes/episode-39",
+    "episodes/episode-122-3",
+    "episodes/episode-124-1",
+    "episodes/episode-148",
+    "episodes/episode-149",
+    "litecast/lite-CAST7",
+    "notecast/episode-19",
+    "metanotes/meta-1",
+    "dentai/dentai-10",
+    "chairside/chairside-1",
+    "insight/insight-36",
+    "insight/insight-37",
+    "sharehub/share-6",
+    "sharehub/share-8",
+    "notecast/episode-37",
+    "notecast/episode-38",
+    "chairside/chairside-32",
+    "dentai/dentai-29",
+    "dentai/dentai-30",
+    "chairside/chairside-35",
+    "sharehub/share-22",
+    "insight/insight-79",
+    "sharehub/share-27",
+    "insight/insight-92",
+    "sharehub/share-40",
+    "chairside/chairside-45",
+    "insight/insight-107",
+    "dentcast-plus/video-15",
+    "insight/insight-120",
+    "insight/insight-121",
+    "sharehub/share-60",
+    "insight/insight-124"
+   ]
+  },
+  {
    "key": "dentai",
    "tag": "#DentAI",
    "domain": "brand",
@@ -1450,87 +1533,6 @@
     "chairside/chairside-43",
     "insight/insight-100",
     "insight/insight-104"
-   ]
-  },
-  {
-   "key": "لمینیت_سرامیکی",
-   "tag": "#لمینیت_سرامیکی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "ونیر/لمینیتِ سرامیکی — رستوریشنِ نازکِ باندشونده‌ی زیبایی.",
-   "use_when": "مقاله لمینیتِ سرامیکی را موضوع داشته باشد.",
-   "aliases": [
-    "ceramic laminate",
-    "لامینیت",
-    "لمینت",
-    "لامینیت سرامیکی",
-    "veneer laminate",
-    "Laminate Veneer",
-    "laminate veneer",
-    "ونیر سرامیکی",
-    "ceramic veneer",
-    "ونیر سرامیک",
-    "ونیر پرسلن",
-    "veneer",
-    "ونیر دندان",
-    "روکش ونیر",
-    "لامینت",
-    "لمینیت",
-    "لمینیت دندان",
-    "laminate",
-    "porcelain veneer",
-    "porcelain laminate veneer",
-    "لمینیت سرامیک",
-    "پرسلن لمینیت",
-    "لمینیت پرسلن"
-   ],
-   "variants": [
-    "#لمینیت",
-    "#LaminateVeneer",
-    "#Laminate_Veneer",
-    "#ونیر",
-    "#ونیر_سرامیکی"
-   ],
-   "co_tags": [
-    "#Laminate_Veneer"
-   ],
-   "count": 35,
-   "content_ids": [
-    "episodes/episode-9",
-    "episodes/episode-19",
-    "episodes/episode-37",
-    "episodes/episode-38",
-    "episodes/episode-39",
-    "episodes/episode-122-3",
-    "episodes/episode-124-1",
-    "episodes/episode-148",
-    "episodes/episode-149",
-    "litecast/lite-CAST7",
-    "notecast/episode-19",
-    "metanotes/meta-1",
-    "dentai/dentai-10",
-    "chairside/chairside-1",
-    "insight/insight-36",
-    "insight/insight-37",
-    "sharehub/share-6",
-    "sharehub/share-8",
-    "notecast/episode-37",
-    "notecast/episode-38",
-    "chairside/chairside-32",
-    "dentai/dentai-29",
-    "dentai/dentai-30",
-    "chairside/chairside-35",
-    "sharehub/share-22",
-    "insight/insight-79",
-    "sharehub/share-27",
-    "insight/insight-92",
-    "sharehub/share-40",
-    "chairside/chairside-45",
-    "insight/insight-107",
-    "dentcast-plus/video-15",
-    "insight/insight-120",
-    "insight/insight-121",
-    "sharehub/share-60"
    ]
   },
   {
@@ -5150,6 +5152,39 @@
    ]
   },
   {
+   "key": "تراش_لمینیت",
+   "tag": "#تراش_لمینیت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "آماده‌سازی دندان برای لمینت — حفظ مینا، فضا، مسیر نشست.",
+   "use_when": "مقاله اصولِ تراش لمینت را بدهد.",
+   "aliases": [
+    "تراش ونیر",
+    "veneer preparation",
+    "پرپ لمینت",
+    "تراش برای لمینت",
+    "تراش لمینت",
+    "laminate preparation",
+    "veneer prep",
+    "پرپ ونیر",
+    "تراش لامینیت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 9,
+   "content_ids": [
+    "episodes/episode-37",
+    "episodes/episode-38",
+    "dentai/dentai-10",
+    "sharehub/share-8",
+    "notecast/episode-37",
+    "notecast/episode-38",
+    "chairside/chairside-35",
+    "sharehub/share-27",
+    "insight/insight-124"
+   ]
+  },
+  {
    "key": "توالی_درمان",
    "tag": "#توالی_درمان",
    "domain": "clinical",
@@ -5649,38 +5684,6 @@
     "sharehub/share-18",
     "insight/insight-81",
     "insight/insight-99"
-   ]
-  },
-  {
-   "key": "تراش_لمینیت",
-   "tag": "#تراش_لمینیت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "آماده‌سازی دندان برای لمینت — حفظ مینا، فضا، مسیر نشست.",
-   "use_when": "مقاله اصولِ تراش لمینت را بدهد.",
-   "aliases": [
-    "تراش ونیر",
-    "veneer preparation",
-    "پرپ لمینت",
-    "تراش برای لمینت",
-    "تراش لمینت",
-    "laminate preparation",
-    "veneer prep",
-    "پرپ ونیر",
-    "تراش لامینیت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 8,
-   "content_ids": [
-    "episodes/episode-37",
-    "episodes/episode-38",
-    "dentai/dentai-10",
-    "sharehub/share-8",
-    "notecast/episode-37",
-    "notecast/episode-38",
-    "chairside/chairside-35",
-    "sharehub/share-27"
    ]
   },
   {
@@ -6880,6 +6883,30 @@
    ]
   },
   {
+   "key": "بقای_رستوریشن",
+   "tag": "#بقای_رستوریشن",
+   "domain": null,
+   "words": 2,
+   "definition": "نرخِ ماندگاریِ ترمیم در طول زمان.",
+   "use_when": "مقاله بقا را کمّی گزارش کند.",
+   "aliases": [
+    "طول عمر ترمیم",
+    "restoration survival",
+    "ماندگاری رستوریشن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "notecast/episode-15",
+    "sharehub/share-22",
+    "dentcast-plus/video-15",
+    "sharehub/share-60",
+    "chairside/chairside-65",
+    "insight/insight-124"
+   ]
+  },
+  {
    "key": "بیمار_بی_دندان",
    "tag": "#بیمار_بی_دندان",
    "domain": "clinical",
@@ -7228,6 +7255,30 @@
     "chairside/chairside-23",
     "chairside/chairside-46",
     "sharehub/share-44"
+   ]
+  },
+  {
+   "key": "عاج",
+   "tag": "#عاج",
+   "domain": null,
+   "words": 1,
+   "definition": "عاج دندان به‌عنوان بستر باند.",
+   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
+   "aliases": [
+    "dentin",
+    "عاج دندان",
+    "dentine"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "dentai/dentai-4",
+    "notecast/episode-6",
+    "dentai/dentai-17",
+    "sharehub/share-22",
+    "sharehub/share-23",
+    "insight/insight-124"
    ]
   },
   {
@@ -7956,29 +8007,6 @@
    ]
   },
   {
-   "key": "بقای_رستوریشن",
-   "tag": "#بقای_رستوریشن",
-   "domain": null,
-   "words": 2,
-   "definition": "نرخِ ماندگاریِ ترمیم در طول زمان.",
-   "use_when": "مقاله بقا را کمّی گزارش کند.",
-   "aliases": [
-    "طول عمر ترمیم",
-    "restoration survival",
-    "ماندگاری رستوریشن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "notecast/episode-15",
-    "sharehub/share-22",
-    "dentcast-plus/video-15",
-    "sharehub/share-60",
-    "chairside/chairside-65"
-   ]
-  },
-  {
    "key": "ترمیم_خلفی",
    "tag": "#ترمیم_خلفی",
    "domain": "clinical",
@@ -8322,29 +8350,6 @@
     "insight/insight-53",
     "insight/insight-101",
     "insight/insight-108"
-   ]
-  },
-  {
-   "key": "عاج",
-   "tag": "#عاج",
-   "domain": null,
-   "words": 1,
-   "definition": "عاج دندان به‌عنوان بستر باند.",
-   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
-   "aliases": [
-    "dentin",
-    "عاج دندان",
-    "dentine"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "dentai/dentai-4",
-    "notecast/episode-6",
-    "dentai/dentai-17",
-    "sharehub/share-22",
-    "sharehub/share-23"
    ]
   },
   {
@@ -9160,6 +9165,35 @@
     "insight/insight-37",
     "chairside/chairside-34",
     "insight/insight-70"
+   ]
+  },
+  {
+   "key": "باز_کردن_کانتکت",
+   "tag": "#باز_کردن_کانتکت",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "جدا کردنِ عمدیِ کانتکت پروگزیمال در تراش، برخلافِ #بستن_کانتکت که مفهوم معکوس است.",
+   "use_when": "مقاله اندیکاسیونِ باز کردن کانتکت را تعیین کند.",
+   "aliases": [
+    "بازکردن کانتکت",
+    "جدا کردن کانتکت",
+    "break contact",
+    "breaking contact",
+    "breaking the contact",
+    "contact opening",
+    "برک کانتکت",
+    "بریک کردن کانتکت",
+    "باز کردن تماس",
+    "شکستن کانتکت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "episodes/episode-37",
+    "notecast/episode-37",
+    "insight/insight-79",
+    "insight/insight-124"
    ]
   },
   {
@@ -10241,6 +10275,28 @@
    ]
   },
   {
+   "key": "مینای_دندان",
+   "tag": "#مینای_دندان",
+   "domain": null,
+   "words": 2,
+   "definition": "مینا و آسیب‌های ساختاری‌اش.",
+   "use_when": "مقاله درباره‌ی خودِ مینا تصمیم بگیرد.",
+   "aliases": [
+    "enamel",
+    "مینا",
+    "انامل"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "dentai/dentai-1",
+    "dentai/dentai-2",
+    "sharehub/share-22",
+    "insight/insight-124"
+   ]
+  },
+  {
    "key": "نوع_ریتنشن",
    "tag": "#نوع_ریتنشن",
    "domain": "clinical",
@@ -11012,34 +11068,6 @@
     "sharehub/share-8",
     "sharehub/share-18",
     "notecast/episode-40"
-   ]
-  },
-  {
-   "key": "باز_کردن_کانتکت",
-   "tag": "#باز_کردن_کانتکت",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "جدا کردنِ عمدیِ کانتکت پروگزیمال در تراش، برخلافِ #بستن_کانتکت که مفهوم معکوس است.",
-   "use_when": "مقاله اندیکاسیونِ باز کردن کانتکت را تعیین کند.",
-   "aliases": [
-    "بازکردن کانتکت",
-    "جدا کردن کانتکت",
-    "break contact",
-    "breaking contact",
-    "breaking the contact",
-    "contact opening",
-    "برک کانتکت",
-    "بریک کردن کانتکت",
-    "باز کردن تماس",
-    "شکستن کانتکت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "episodes/episode-37",
-    "notecast/episode-37",
-    "insight/insight-79"
    ]
   },
   {
@@ -12280,27 +12308,6 @@
     "sharehub/share-5",
     "insight/insight-38",
     "notecast/episode-46"
-   ]
-  },
-  {
-   "key": "مینای_دندان",
-   "tag": "#مینای_دندان",
-   "domain": null,
-   "words": 2,
-   "definition": "مینا و آسیب‌های ساختاری‌اش.",
-   "use_when": "مقاله درباره‌ی خودِ مینا تصمیم بگیرد.",
-   "aliases": [
-    "enamel",
-    "مینا",
-    "انامل"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "dentai/dentai-1",
-    "dentai/dentai-2",
-    "sharehub/share-22"
    ]
   },
   {
