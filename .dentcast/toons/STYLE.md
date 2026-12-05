@@ -61,6 +61,12 @@ A request as short as "I want to make a Dr Asghar clip" («می‌خوام کل�
 - White Vazirmatn 900, 52 px, with a 10 px outline in `#1d1b22` (paint-order stroke), centered under the feet
   (y +236 from the standing root). Shown in wide shots only, hidden in close-ups, always above the caption box.
 
+## Soltan drilling (fixed)
+- Whenever Soltan drills or preps a tooth: the whole screen shakes (`drillShake()` on the scene camera), the basement
+  bulb flickers (`bulbFlicker()`), his brown drill buzzes in his hand (`soltanDrill()` + `drillAt()`), the drill whine
+  is mixed into the audio (`drill_whine.py`) and the caption reads «ویییییززززز…». He stands beside the chair and works
+  from the front, never behind the patient.
+
 ## Call to action (fixed slot)
 - Banner under the caption: x 70..1010, y 1356..1496, radius 40, fill `#fff6e0`, 8 px outline. Paper-plane icon in a
   yellow circle on the right. Line 1 dark 54 px, line 2 red 50 px; a long line shrinks to fit.
