@@ -606,6 +606,13 @@ no source would be judged by no call and would silently drop out of the grade. S
   refuse until the sweep is recorded in `.dentcast/des-fidelity-plans/`.
   `tools/queue_fidelity_prep.py` starts the sweep by itself in that case
   (`--sweep-first` forces it on a page that does not owe it).
+- **A numbered page.** When the page cites with numbers
+  («[3]», «[1، 4]», «[2-5]»), the author has numbered every sentence taken from a
+  source: a numbered sentence is judged only against the source(s) its number names
+  (declared markers, below), and a body sentence with no number is the author's own
+  view — no sweep, and it is not reported to the founder. **Fail-safe:** a page with
+  no numbered citation at all keeps the sweep exactly as above
+  (`des_fidelity_units.py`, `numbered_page`).
 - Never owed: a one-source page, a `POOLED` page (every unit goes to every source),
   a recorded founder plan, records stamped before 3.5, a sentence that names a cited
   source with no text (it is about that source), and the Part 3b / caption re-checks

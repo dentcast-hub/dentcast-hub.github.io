@@ -47,6 +47,27 @@ class SweepOwedTests(Tmp):
         page = UNITS[:5] + [u(6, 'به گفتهٔ روزنشتیل این قاعده عمومی است.', 5)]
         self.assertEqual(self.owed(page, SOURCES + [book]), [])
 
+    def test_numbered_page_owes_no_sweep(self):
+        # founder 2026-12-05: on a page that cites with numbers, a sentence with no
+        # number is the author's own view
+        self.mf.write_text(json.dumps(MARKERS, ensure_ascii=False), encoding='utf-8')
+        page = UNITS + [u(7, 'در مطالعهٔ کونتی درد زودتر کم شد [3].', 6)]
+        self.assertEqual(self.owed(page), [])
+
+    def test_page_with_no_numbered_citation_keeps_the_sweep(self):
+        # fail-safe: no number anywhere on the page -> the sweep is still owed
+        self.mf.write_text(json.dumps(MARKERS, ensure_ascii=False), encoding='utf-8')
+        self.assertFalse(units.numbered_page(UNITS))
+        self.assertEqual(self.owed(), ['u6'])
+
+    def test_numbered_citation_forms(self):
+        f = lambda s: units.numbered_page([{'id': 'u1', 'text': s}])
+        for s in ('الف [3].', 'ب [1، 2، 4].', 'ج [۲].', 'د [2-5].', 'ه [1, 3].'):
+            self.assertTrue(f(s), s)
+        for s in ('بی شماره.', 'Okeson 1988.', 'شکل [a].'):
+            self.assertFalse(f(s), s)
+        self.assertFalse(units.numbered_page([{'id': 'u1', 'text': 'تیتر [1]', 'heading': True}]))
+
     def run_main(self, *argv):
         with patch.object(units, 'split_page', lambda *a, **k: UNITS), \
              patch.object(units, 'is_audio_episode', lambda c: False), \
