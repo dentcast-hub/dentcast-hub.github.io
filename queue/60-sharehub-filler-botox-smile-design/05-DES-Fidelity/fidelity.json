@@ -1,0 +1,587 @@
+[
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "FULL_TEXT",
+  "claims": [
+   {
+    "id": "u4",
+    "claim_quote": "در بیماری که فیلر یا بوتولینوم توکسین (بوتاکس) تزریق کرده، لب در وضعیت طبیعی خودش نیست و چند ماه بعد هم به همین شکل نمی‌ماند [1، 2، 4].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Upper lip volume increased by\n0.79 mm 3 at follow-up (p <0:001).",
+    "source_ref": null,
+    "note": "F3 precedence: the half that the lip is changed after filler is stated by this source (upper lip volume increased at follow-up). Three parts of the unit are silent and do not decide the verdict. (1) Botulinum toxin: this study tested only HA filler, so that half belongs to the unit's other cited sources and is silence here. (2) Months later: the source says the 4-week follow-up does not capture longer-term behavior of HA fillers, so 'months later' is silence (NOT_IN_SOURCE). (3) The lip not staying the same: the partial decrease of volume over the first month is noted but not compared."
+   },
+   {
+    "id": "u5",
+    "claim_quote": "در نتیجه ممکن است طرح برای لبی تنظیم شود که موقتی است.",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "inference conclusion (در نتیجه); read Abstract conclusion, Discussion clinical paragraph and Conclusions: the source says lip volume should be considered in treatment planning but never says a design may be fitted to a temporary lip"
+   },
+   {
+    "id": "u7",
+    "claim_quote": "فیلر حجم لب را زیاد می‌کند و لبِ حجیم‌تر بخش بیشتری از دندان را می‌پوشاند.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "An inverse correlation was observed between lip volume and central incisor exposure, indicat-\ning reduced tooth display with increased lip volume.",
+    "source_ref": null,
+    "note": "volume increase also stated plainly in the abstract results"
+   },
+   {
+    "id": "u8",
+    "claim_quote": "در مطالعه‌ای که این اثر را با اسکن سه‌بعدی صورت اندازه گرفته، میانگین نمایش سانترال در لبخند بلافاصله بعد از تزریق از 8.5 به 7.4 میلی‌متر رسید [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Left maxillary central 8.5 Æ 1.7 7.4 Æ 1.7",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u9",
+    "claim_quote": "بخشی از این افت به تورم بافت و اثر لیدوکائین داخل فیلر نسبت داده شده است [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The immediate\ndecrease in tooth exposure could also be attributed to soft tissue\nswelling and the anesthetic effect of lidocaine in the syringe.",
+    "source_ref": null,
+    "note": "the unit reports the attribution as a possible partial explanation, as the source does"
+   },
+   {
+    "id": "u10",
+    "claim_quote": "چهار هفته بعد این عدد به 8.4 میلی‌متر برگشت، یعنی فقط 0.1 میلی‌متر کمتر از قبل از تزریق [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "At follow-up, maxillary central\nincisor and canine exposure decreased by 0.1 mm compared to pre-treatment values (p <0:001).",
+    "source_ref": null,
+    "note": "8.4 mm at T2 is in Table 1; «فقط» qualifies the stated size and does not make the finding exclusive or universal"
+   },
+   {
+    "id": "u11",
+    "claim_quote": "تصویر ۱. نمونه‌ی یک بیمار از همین مطالعه: (a) قبل از تزریق، (b) بلافاصله بعد، (c) چهار هفته بعد.",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "figure caption"
+   },
+   {
+    "id": "u13",
+    "claim_quote": "منبع: Biadsee و همکاران ۲۰۲۶، شکل ۱",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "figure source label"
+   },
+   {
+    "id": "u14",
+    "claim_quote": "معنی این اعداد آن است که فیلر در روزهای اول دندان‌ها را به شکل محسوسی کوتاه‌تر نشان می‌دهد، ولی بعد از فروکش کردن تورم، اثر باقی‌مانده بسیار کوچک است.",
+    "verdict": "ALTERED",
+    "change_kind": "HEDGE_REMOVED",
+    "source_quote": "The immediate\ndecrease in tooth exposure could also be attributed to soft tissue\nswelling and the anesthetic effect of lidocaine in the syringe.",
+    "source_ref": null,
+    "note": "the unit presents the early drop as swelling that subsides, which the source offers only as a possible explanation (could); the small residual effect agrees with the source's modest-magnitude finding"
+   },
+   {
+    "id": "u15",
+    "claim_quote": "نویسندگان همین مطالعه هم نتیجه گرفته‌اند که تغییر حجم لب احتمالاً اثر ظریفی بر پارامترهای لبخند دارد، نه اثر بالینی بارز [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "These ﬁndings suggest that changes in lip volume may subtly\ninﬂuence smile-related dental parameters rather than producing\npronounced clinical effects.",
+    "source_ref": null,
+    "note": "Same hedge level: the claim's «احتمالاً» corresponds to the source's suggest/may."
+   },
+   {
+    "id": "u16",
+    "claim_quote": "این یافته از زنان جوان با تزریق 1 میلی‌لیتر و پیگیری چهار هفته‌ای به دست آمده و مطالعه گروه کنترل نداشته است، بنابراین درباره‌ی حجم‌های بیشتر یا تزریق‌های مکرر چیزی نمی‌گوید [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Additionally, further studies with\ndifferent HA concentrations and quantities are required to eval-\nuate the effect on teeth exposure.",
+    "source_ref": null,
+    "note": "inference conclusion judged; repeated injections are not addressed by the source (silent half)"
+   }
+  ],
+  "counts": {
+   "matches": 7,
+   "altered": 1,
+   "reversed": 0,
+   "not_in_source": 1,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 2
+  },
+  "assessable": 8,
+  "fidelity_score": 94,
+  "level": "HIGH",
+  "provisional": false,
+  "source_conclusion": "Larger, controlled, and longer-term studies are needed to conﬁrm these observations and to better deﬁne their clinical relevance in esthetic dental planning.",
+  "fact_fa": "از ۸ ادعایی که منبع به آن پرداخته‌اند، ۷ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+  "interpretation_fa": "موارد تغییریافته یا برعکس: «معنی این اعداد آن است که فیلر در روزهای اول دندان‌…» (قاطع‌تر از منبع)."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "FULL_TEXT",
+  "claims": [
+   {
+    "id": "u4",
+    "claim_quote": "در بیماری که فیلر یا بوتولینوم توکسین (بوتاکس) تزریق کرده، لب در وضعیت طبیعی خودش نیست و چند ماه بعد هم به همین شکل نمی‌ماند [1، 2، 4].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "By temporarily paralyzing these muscles, BoNT-A can smooth out facial lines and enhance overall facial aesthetics [28, 29].",
+    "source_ref": null,
+    "note": "The source states that BoNT-A injected into the orbicularis and mentalis muscles alters the perioral area, and only temporarily. Table 1 also gives limited durations: lip volume with hyaluronic acid lasts 6 - 8 months and orbicularis oris relaxation with BoNT-A lasts 4 - 6 months. The words 'natural state' add no absolute from the closed list."
+   },
+   {
+    "id": "u17",
+    "claim_quote": "ماندگاری فیلر لب 6 تا 8 ماه ذکر شده است [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Increase lip volume and hydration Upper and lower lips Hyaluronic acid 6 - 8 months",
+    "source_ref": null,
+    "note": "Table 1 row (a table cell is a sentence, F2-v)."
+   },
+   {
+    "id": "u18",
+    "claim_quote": "فیلر لب بالا و چانه برای جبران پروفایل کلاس III و کلاس II هم به کار می‌رود [2]، بنابراین ساپورت لب و پروفایلی که در معاینه دیده می‌شود ممکن است تا حدی حاصل فیلر باشد.",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "Inference after «بنابراین»; judged on its conclusion (F1). The conclusion is that lip support and the profile seen at examination may partly result from filler. The source does not address this in the Discussion, the HA application sections or Table 1. The premise is stated: «upper lip fillers can be used to compensate for class III skeletal orthodontics, while chin fillers can help balance class II skeletal orthodontics»."
+   },
+   {
+    "id": "u20",
+    "claim_quote": "بوتاکس حجم لب را تغییر نمی‌دهد و اثرش بر حرکت لب است.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "BoNT-A, a neurotoxic protein derived from Clostridium\nbotulinum, acts by inhibiting the release of acetylcholine at\nneuromuscular junctions, leading to temporary muscle pa-\nralysis.",
+    "source_ref": null,
+    "note": "The half about the effect on movement is stated as muscle paralysis; narrowing it to the lip is not a change. The half saying volume is unchanged is silent in the source (F3)."
+   },
+   {
+    "id": "u21",
+    "claim_quote": "با تزریق در عضلات بالابرنده‌ی لب، لب بالا در لبخند کمتر بالا می‌رود و لثه‌ی کمتری دیده می‌شود [2، 3].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "By inhibiting the hyperactiv-\nity of the upper lip elevator muscles, BoNT-A can achieve a\nbalanced smile by reducing the visibility of the gums.",
+    "source_ref": null,
+    "note": "This sentence names the claim's own condition (upper lip elevator muscles), so it outranks the general gummy-smile sentences (F2-v step 2)."
+   },
+   {
+    "id": "u26",
+    "claim_quote": "اثر بوتاکس در ماه اول بعد از تزریق به حداکثر می‌رسد و در مجموع حدود سه تا شش ماه [3] (در مرور [2]، چهار تا شش ماه) باقی می‌ماند.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Bruxism, facial pain and TMD Masseter and temporal muscles BoNT-A 4 - 6 months",
+    "source_ref": null,
+    "note": "The duration the unit gives for the review (4 to 6 months) matches Table 1 of this source. The unit attributes the 3 to 6 months figure to another source [3], so that figure is silence for this call. The claim that the effect peaks in the first month after injection is not addressed in this source (silent half, NOT_IN_SOURCE)."
+   },
+   {
+    "id": "u27",
+    "claim_quote": "بعد از آن لب به حرکت قبلی برمی‌گردد.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "BoNT-A, a neurotoxic protein derived from Clostridium\nbotulinum, acts by inhibiting the release of acetylcholine at\nneuromuscular junctions, leading to temporary muscle pa-\nralysis.",
+    "source_ref": null,
+    "note": "The pointing word «بعد از آن» reads through to the duration in u26. The source states the paralysis is temporary."
+   },
+   {
+    "id": "u28",
+    "claim_quote": "بنابراین خط لبخندی که در این چند ماه دیده می‌شود، وضعیت دائمی بیمار نیست.",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "Inference after «بنابراین»; judged on its conclusion (F1). The conclusion is about the smile line seen during the months of effect. The source says nothing about the smile line at examination in the Introduction, the BoNT-A sections, Table 1 or the Discussion."
+   },
+   {
+    "id": "u41",
+    "claim_quote": "تزریق بوتاکس همیشه در عضلات لب نیست.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Bruxism, facial pain and TMD Masseter and temporal muscles BoNT-A 4 - 6 months",
+    "source_ref": null,
+    "note": "«همیشه» here is a negated use, so the unit is judged by its proposition (F2-i). The source names non-lip injection sites, the masseter and temporal muscles."
+   }
+  ],
+  "counts": {
+   "matches": 7,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 2,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 7,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": false,
+  "source_conclusion": "Continued interdisciplinary collaboration and evidence-based practice are crucial to fully realize the potential benefits of these treatments, meeting the evolving needs of patients and advancing dental care standards.",
+  "fact_fa": "از ۷ ادعایی که منبع به آن پرداخته‌اند، ۷ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۲ جمله‌ی دیگر در منبع نیامده است.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u21",
+    "claim_quote": "با تزریق در عضلات بالابرنده‌ی لب، لب بالا در لبخند کمتر بالا می‌رود و لثه‌ی کمتری دیده می‌شود [2، 3].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Most studies indicated complete improvement in gingival exposure post-injection, with gingival exposure reduced to ≤3 mm.",
+    "source_ref": null,
+    "note": "F3 precedence: the reduced gingival display half matches; the half that the upper lip rises less in smiling is not addressed by the abstract (NOT_ASSESSABLE); the targeted lip-elevator muscles (LLSAN, LLS, ZMi) are named in the abstract"
+   },
+   {
+    "id": "u23",
+    "claim_quote": "در کارآزمایی‌ها نمایش لثه قبل از تزریق به طور میانگین بین 3.5 تا 6.8 میلی‌متر بوده و در بیشتر آن‌ها بعد از تزریق به 3 میلی‌متر یا کمتر رسیده است [3].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The mean pre-injection anterior gingival exposure ranged from 3.5 mm to 6.8 mm, reaching maximum effect at 2-4 weeks post-injection.",
+    "source_ref": null,
+    "note": "second half (most studies reduced to ≤3 mm) also matches: 'Most studies indicated complete improvement in gingival exposure post-injection, with gingival exposure reduced to ≤3 mm.'"
+   },
+   {
+    "id": "u26",
+    "claim_quote": "اثر بوتاکس در ماه اول بعد از تزریق به حداکثر می‌رسد و در مجموع حدود سه تا شش ماه [3] (در مرور [2]، چهار تا شش ماه) باقی می‌ماند.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The mean pre-injection anterior gingival exposure ranged from 3.5 mm to 6.8 mm, reaching maximum effect at 2-4 weeks post-injection.",
+    "source_ref": null,
+    "note": "Two claims are checked against this source. The peak in the first month matches «reaching maximum effect at 2-4 weeks», which is the earliest supporting sentence. The duration of about three to six months matches «with effects lasting up to 12-24 weeks». The parenthetical figure of four to six months is attributed to another review [2] and is a finding about another source, so it is silent here and is not scored (F3, F6)."
+   },
+   {
+    "id": "u27",
+    "claim_quote": "بعد از آن لب به حرکت قبلی برمی‌گردد.",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "abstract reports how long the effect lasts but never states that lip movement returns to baseline afterwards"
+   },
+   {
+    "id": "u28",
+    "claim_quote": "بنابراین خط لبخندی که در این چند ماه دیده می‌شود، وضعیت دائمی بیمار نیست.",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "inference (بنابراین): conclusion that the smile line during treatment is not the permanent state is not stated in the abstract"
+   }
+  ],
+  "counts": {
+   "matches": 3,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 2,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 3,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "CLINICAL SIGNIFICANCE: This study systematically reviewed and compared previous results on efficacy, duration, patient satisfaction, and adverse effects of different botulinum toxin type A doses and injection sites, laying a solid foundation for further studies that use BoNT/A in the management of gummy smiles.",
+  "fact_fa": "از ۳ ادعایی که منبع به آن پرداخته‌اند، ۳ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u4",
+    "claim_quote": "در بیماری که فیلر یا بوتولینوم توکسین (بوتاکس) تزریق کرده، لب در وضعیت طبیعی خودش نیست و چند ماه بعد هم به همین شکل نمی‌ماند [1، 2، 4].",
+    "verdict": "ALTERED",
+    "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+    "source_quote": "The presence of lip fillers can alter the natural lip contour, affecting smile aesthetics and the overall facial profile.",
+    "source_ref": null,
+    "note": "Two claims in one unit (F3). The first claim is that the lip is not in its natural state. The source states this for lip fillers only, and the unit extends it to botulinum toxin, which the source does not mention. «can» is not a hedge under F2-ii, so the change is scope, not hedge. The second claim is that the lip will not keep this shape months later. The abstract only says the paper gives recommendations on «timing of assessments relative to filler placement», which is a topic sentence. That half is silent (NOT_ASSESSABLE) and does not decide the verdict."
+   },
+   {
+    "id": "u5",
+    "claim_quote": "در نتیجه ممکن است طرح برای لبی تنظیم شود که موقتی است.",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "Inference after «در نتیجه», judged on its conclusion (F1). The abstract does not say that a treatment plan may be set for a temporary lip."
+   },
+   {
+    "id": "u46",
+    "claim_quote": "از بیمار پرسیده شود که چه ماده‌ای، در کجا و چه زمانی تزریق کرده و آیا قصد تکرار دارد.",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "The abstract only says the paper provides recommendations for identifying patients with lip augmentation. That is a topic sentence with no content (F2 item 1). Asking about the material, site, time and intent to repeat is not stated in the abstract."
+   },
+   {
+    "id": "u47",
+    "claim_quote": "رکورد و موکاپ در روزهای اول بعد از فیلر گرفته نشود، چون نمایش دندان‌ها حدود یک میلی‌متر کمتر از واقع دیده می‌شود.",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "The abstract names «timing of assessments relative to filler placement» only as a topic and gives no timing (F2 item 1). The reason clause (tooth display about 1 mm less) is also not addressed in the abstract."
+   }
+  ],
+  "counts": {
+   "matches": 0,
+   "altered": 1,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 3,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 1,
+  "fidelity_score": 50,
+  "level": "LOW",
+  "provisional": true,
+  "source_conclusion": "The paper provides practical clinical recommendations for identifying patients with lip augmentation, timing of assessments relative to filler placement, and strategies for interdisciplinary communication.",
+  "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۰ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق پایین.",
+  "interpretation_fa": "موارد تغییریافته یا برعکس: «در بیماری که فیلر یا بوتولینوم توکسین (بوتاکس) تزر…» (دامنه گسترده‌تر از منبع)."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u34",
+    "claim_quote": "بوتاکس فقط علت عضلانی را اصلاح می‌کند.",
+    "verdict": "ALTERED",
+    "change_kind": "HEDGE_REMOVED",
+    "source_quote": "The data from this study elucidated that botulinum toxin is an effective treatment for all types of EGD caused by hyperfunctional smile muscles.",
+    "source_ref": null,
+    "note": "The unit adds the absolute «فقط» (F2-i). The source reports effectiveness for EGD caused by hyperfunctional muscles. It says nothing about other causes, so it states no exclusion. Its «all» ranges over the types within the muscular cause, not over the causes."
+   },
+   {
+    "id": "u38",
+    "claim_quote": "بوتاکس می‌تواند به تشخیص کمک کند.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Botulinum toxin was confirmed to be useful as a diagnostic tool and palliative treatment, as well as an adjunctive therapy in the treatment of a gummy smile.",
+    "source_ref": null,
+    "note": "Here «می‌تواند» states a capability (can), not a possibility (may), so it is not a hedge."
+   },
+   {
+    "id": "u39",
+    "claim_quote": "چون اثر آن برگشت‌پذیر است، به‌عنوان ابزار تشخیصی و درمان کمکی هم مطرح شده است [5].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Botulinum toxin was confirmed to be useful as a diagnostic tool and palliative treatment, as well as an adjunctive therapy in the treatment of a gummy smile.",
+    "source_ref": null,
+    "note": "F3 applies. The main claim (diagnostic tool and adjunctive therapy) matches. For the reason clause, the source states reversibility ('reversibly improves facial aesthetics'), but the abstract never links reversibility to the diagnostic or adjunctive use. That causal link is silent, NOT_ASSESSABLE."
+   },
+   {
+    "id": "u40",
+    "claim_quote": "در عمل، بیمار و دندانپزشک می‌توانند پیش از تصمیم‌های برگشت‌ناپذیر ببینند که با پایین آمدن خط لبخند چه مقدار از مشکل برطرف می‌شود.",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "The abstract does not describe using the temporary result to preview the outcome before irreversible treatment. It says only 'useful as a diagnostic tool'. Background, Methods, Results and Conclusions were read."
+   }
+  ],
+  "counts": {
+   "matches": 2,
+   "altered": 1,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 1,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 3,
+  "fidelity_score": 83,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "Botulinum toxin was confirmed to be useful as a diagnostic tool and palliative treatment, as well as an adjunctive therapy in the treatment of a gummy smile.",
+  "fact_fa": "از ۳ ادعایی که منبع به آن پرداخته‌اند، ۲ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "موارد تغییریافته یا برعکس: «بوتاکس فقط علت عضلانی را اصلاح می‌کند.…» (قاطع‌تر از منبع)."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u24",
+    "claim_quote": "یک متاآنالیز کاهش نمایش لثه در هفته‌ی دوم را 4.44 میلی‌متر گزارش کرده است [6].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The gingival display considerably reduced at the baseline-2-week comparison (-4.44 mm using raw data and-4.05 mm using the standard difference) and increased throughout the weeks of follow-up.",
+    "source_ref": null,
+    "note": "shared figure 4.44 mm at the baseline-2-week comparison; same direction and magnitude"
+   },
+   {
+    "id": "u25",
+    "claim_quote": "یعنی فیلر خط لب را در حد دهم میلی‌متر جابه‌جا می‌کند و بوتاکس در حد چند میلی‌متر.",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "inference after «یعنی», judged on its conclusion as one claim (F1): a comparison of filler with botulinum toxin; the abstract never mentions filler or compares the two, so the conclusion is silence under ABSTRACT_ONLY; the premise (several mm for the toxin) agrees with the -4.44 mm figure but is not compared"
+   },
+   {
+    "id": "u27",
+    "claim_quote": "بعد از آن لب به حرکت قبلی برمی‌گردد.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Botulinum toxin type A is effective in reducing excessive gingival display caused by hyperfunctional upper lip elevator muscles; however, this effect is transient.",
+    "source_ref": null,
+    "note": "the source states plainly that the effect is transient, which matches the claim that the lip returns to its previous movement; the hedged sentence that gingival exposure may not return to baseline within 12 weeks gives a timing, and the claim states none"
+   }
+  ],
+  "counts": {
+   "matches": 2,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 1,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 2,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "Well-designed randomized clinical trials with a minimum of 6 months of follow-up are necessary to strengthen the evidence.",
+  "fact_fa": "از ۲ ادعایی که منبع به آن پرداخته‌اند، ۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u35",
+    "claim_quote": "نمایش زیاد لثه در بیشتر موارد از پرکاری عضلات بالابرنده‌ی لب است، ولی علت می‌تواند رشد عمودی زیاد ماگزیلا یا رویش غیرفعال تغییریافته (Altered Passive Eruption) هم باشد [7].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Excessive muscular contraction of lip elevator muscles is the etiology in most cases, and other factors, such as excessive vertical dimension of the maxilla and altered passive dental eruption resulting in the presence of excessive gingival tissue, account for the etiologic factors in others.",
+    "source_ref": null,
+    "note": "both halves stated in the same source sentence; «می‌تواند … هم باشد» reads as «in some cases it is», which the source states for the other cases, so it is not HEDGE_ADDED"
+   }
+  ],
+  "counts": {
+   "matches": 1,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 1,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "This article explains how this is accomplished.",
+  "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u36",
+    "claim_quote": "در حالت اخیر تاج بالینی کوتاه است و درمان آن افزایش طول تاج است [8]، که بلندی و تناسب دندان‌ها را تغییر می‌دهد.",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "«حالت اخیر» points to a preceding unit that is not in this call, so the condition the claim is about cannot be read through. The abstract never mentions a short clinical crown. It names aesthetic crown lengthening only as the treatment for APE, and tying APE to a short crown would need outside knowledge. The claim that crown lengthening changes tooth height and proportion is not addressed either. Every half is silence in the abstract."
+   },
+   {
+    "id": "u37",
+    "claim_quote": "بنابراین پیش از طراحی باید علت نمایش لثه مشخص شود، چون بوتاکس می‌تواند لثه را بپوشاند بدون اینکه کوتاهی تاج اصلاح شده باشد.",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "This is an inference judged on its conclusion, an instruction to identify the cause of gingival display before design. The abstract only says that etiology and diagnosis are reviewed, which is a topic sentence (F2 item 1) and states no such recommendation. The reason clause about Botox covering the gingiva without correcting crown shortness is also not addressed, because the abstract never mentions Botox."
+   }
+  ],
+  "counts": {
+   "matches": 0,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 2,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 0,
+  "fidelity_score": null,
+  "level": "INSUFFICIENT_CLAIMS",
+  "provisional": true,
+  "source_conclusion": "A wide range of newly introduced approaches promises to further facilitate gummy smile treatment and improve outcomes.",
+  "fact_fa": "از ۰ ادعایی که منبع به آن پرداخته‌اند، ۰ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق ادعای کافی ندارد.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u42",
+    "claim_quote": "در یک مرور درباره‌ی بوتاکس برای براکسیسم، یکی از مطالعه‌ها تغییر ظاهری لبخند را در 15.4 درصد بیماران گزارش کرده است [9].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Adverse effects varied but were generally mild and transient, including injection site pain in 20% of participants in one study and cosmetic changes in smile in 15.4% of patients in another.",
+    "source_ref": null,
+    "note": "same finding, same figure (15.4%), attributed to one included study as in the source"
+   },
+   {
+    "id": "u43",
+    "claim_quote": "بنابراین سابقه‌ی تزریق در عضله‌ی ماستر هم باید پرسیده شود.",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "inference opened by «بنابراین» (F1): judged on its conclusion, that a history of masseter injection should be asked; the abstract names no masseter injection site and gives no advice on history-taking, so the conclusion is silent in the text in hand"
+   }
+  ],
+  "counts": {
+   "matches": 1,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 1,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 1,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "However, these findings are preliminary due to variability in study designs and the absence of detailed statistical analysis.",
+  "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ }
+]
