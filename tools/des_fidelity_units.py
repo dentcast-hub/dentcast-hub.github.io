@@ -1266,6 +1266,17 @@ def orphan_units(units, plan, voted):
     return out
 
 
+NUMBERED_CITE = re.compile(r"\[\s*[0-9۰-۹]+(?:\s*[-–،,]\s*[0-9۰-۹]+)*\s*\]")
+
+
+def numbered_page(units):
+    """Founder 2026-12-05 (module 08 Part 2c): a page that cites with numbers
+    («[3]», «[1، 4]», «[2-5]») marks every sentence it takes from a source, so a
+    body sentence with no number is the author's own view and is not swept.
+    Fail-safe: a page with no numbered citation at all keeps the sweep."""
+    return any(NUMBERED_CITE.search(u["text"]) for u in units if not u.get("heading"))
+
+
 def unswept(content_id, units, sources, mode, plan):
     """Module 08 Part 2c (founder 2026-11-09): the body sentences of a multi-source
     v3.5+ page that the assignment gives to no source — no source named, none carried
@@ -1276,6 +1287,10 @@ def unswept(content_id, units, sources, mode, plan):
     if mode != "SOURCE" or not is_v35(sources) or sum(1 for s in sources if scorable(s)) < 2:
         return []
     if plan_path(content_id).exists():
+        return []
+    if numbered_page(units):
+        # founder 2026-12-05: the author numbers every sentence taken from a source,
+        # so a body sentence with no number is the author's own view — no sweep
         return []
     taken = {i for ids in plan.values() for i in ids}
     decl = declared_for(content_id)
