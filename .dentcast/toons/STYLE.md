@@ -60,6 +60,9 @@ A request as short as "I want to make a Dr Asghar clip" («می‌خوام کل�
 ## Name tags
 - White Vazirmatn 900, 52 px, with a 10 px outline in `#1d1b22` (paint-order stroke), centered under the feet
   (y +236 from the standing root). Shown in wide shots only, hidden in close-ups, always above the caption box.
+- Role line: characters whose role the audience cannot guess from the name get a small yellow `#ffe9a8` line in
+  brackets under the name (56% size): سلطان (نادندانپزشک), آرشام (سرمایه‌گذار سلطان), مژی (زیباجو), عباس آقا
+  (برادر آقا محمود). `nameTag` adds it from `ROLES`; always on.
 
 ## Soltan drilling (fixed)
 - Whenever Soltan drills or preps a tooth: the whole screen shakes (`drillShake()` on the scene camera), the basement
