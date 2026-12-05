@@ -64,8 +64,8 @@ A request as short as "I want to make a Dr Asghar clip" («می‌خوام کل�
 ## Call to action (fixed slot)
 - Banner under the caption: x 70..1010, y 1356..1496, radius 40, fill `#fff6e0`, 8 px outline. Paper-plane icon in a
   yellow circle on the right. Line 1 dark 54 px, line 2 red 50 px; a long line shrinks to fit.
-- Always the same timing (`ctaStay()`): slides up from below (0.35 s) once, when the premise is clear (e.g. on the
-  second character's first line, never in the first seconds), then stays fixed in place and slides down just before
+- Always the same timing (`ctaStay()`): slides up from below (0.35 s) once, at the end of the clip's first spoken
+  line (about 3-5 s; never from the first frame, which is the hook and the reel cover), then stays fixed in place and slides down just before
   the Dentiwood card.
 - The sentence is different for every clip and names a specific person, e.g. «اینو بفرست برای اون دوستت / که دنبال تخفیفه».
 
