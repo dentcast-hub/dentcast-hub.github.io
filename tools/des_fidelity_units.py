@@ -180,6 +180,30 @@ def names_v35(unit_text, marks):
     return False
 
 
+_BRACKET = re.compile(r"\[([0-9۰-۹\s،,\-–]+)\]")
+
+
+def cited_numbers(text):
+    """Every source number a unit cites in brackets, in any position of the
+    group: «[1، 2، 4]» → {1, 2, 4}, «[2-4]» → {2, 3, 4}; Persian digits too."""
+    out = set()
+    for g in _BRACKET.findall(text.translate(FA_DIGITS)):
+        for part in re.split(r"[،,]", g):
+            r = [int(x) for x in re.findall(r"\d+", part)]
+            if len(r) == 2 and re.search(r"[-–]", part) and r[0] <= r[1] <= r[0] + 50:
+                out.update(range(r[0], r[1] + 1))
+            else:
+                out.update(r)
+    return out
+
+
+def declared_numbers(marks):
+    """The source number(s) a page declared as a whole bracket marker «[k]»:
+    the number then also matches mid-group («[1، 2، 4]») and in a range."""
+    return {int(m.translate(FA_DIGITS)[1:-1]) for m in marks
+            if re.fullmatch(r"\[[0-9۰-۹]+\]", m)}
+
+
 def is_v35(sources):
     return any(vp.des_ge((s or {}).get("des_version"), (3, 5)) for s in sources)
 
@@ -449,8 +473,11 @@ def assign(units, sources, content_id=None):
             year = (sources[i].get("citation") or {}).get("year")
             dis[i] = set(decl.get(i, {}).get("disambiguators", [])) | ({str(year)} if year else set())
 
+        nums = {i: declared_numbers(marks[i]) for i in cited}
+
         def hits(text):
-            h = [i for i in cited if names_v35(text, marks[i])]
+            inline = cited_numbers(text)
+            h = [i for i in cited if names_v35(text, marks[i]) or (nums[i] & inline)]
             if len(h) > 1:
                 keep = [i for i in h if dis[i] and names_v35(text, dis[i])]
                 if keep:
