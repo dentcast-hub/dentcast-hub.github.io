@@ -661,6 +661,16 @@ function fliesAt(p, t, n = 3, cx = 0, cy = HY, R = 150) {
   }
 }
 
+// ---------- سلطان drilling (always this way whenever he drills or preps a tooth) ----------
+// The whole screen shakes, the basement bulb flickers and the drill whines (drill_whine.py adds the sound to the
+// voice track over the same seconds). Markup: soltanDrill('drS') in the scene, after the patient. Each frame while he drills:
+// drillAt('drS', t, x, y, rot) (x, y world point of the handle in his hand, rot points the bur at the mouth),
+// c = drillShake(c, t) on the scene camera [fx, fy, zoom, sy], bulbFlicker('b', t) for SET.basement('b').
+const soltanDrill = id => `<g id="${id}" opacity="0"><path d="M-6 10 Q-40 40 -50 90" stroke="#55565e" stroke-width="7" fill="none"/><rect x="-10" y="-14" width="80" height="28" rx="12" fill="#8a6a50" stroke="${OL}" stroke-width="6"/><rect x="66" y="-8" width="24" height="16" fill="#6b7279" stroke="${OL}" stroke-width="5"/><line x1="90" y1="0" x2="114" y2="0" stroke="${OL}" stroke-width="5"/></g>`;
+function drillAt(id, t, x, y, rot, s = .8) { op(id, 1); place(id, x + Math.sin(t * 120) * 3, y, s, rot); }
+const drillShake = (c, t) => [c[0] + Math.sin(t * 90) * 6, c[1] + Math.cos(t * 70) * 5, c[2], c[3]];
+function bulbFlicker(p, t) { op(p + 'bulb', Math.sin(t * 37) > -.2 ? 1 : .25); }
+
 // twinkle of the gold rings (characters with rings: true, e.g. SAMI): call every frame.
 function bling(id, t) { ['L', 'R'].forEach((sd, i) => { const k = .55 + .45 * Math.abs(Math.sin(t * 5 + i * 1.7)); tf(id + '_sp' + sd, `translate(22 -17) scale(${k.toFixed(2)}) translate(-22 17)`); }); 
   document.querySelectorAll('#' + id + ' .blingC').forEach(e => { const k = .5 + .5 * Math.abs(Math.sin(t * 4 + 2.3)); e.setAttribute('transform', `translate(16 -120) scale(${k.toFixed(2)}) translate(-16 120)`); }); }
