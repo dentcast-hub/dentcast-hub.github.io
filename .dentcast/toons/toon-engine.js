@@ -163,7 +163,7 @@ const SOLTAN = {
  <path d="M-46 -60 Q-34 -70 -28 -56 Q-36 -46 -46 -52Z M26 -140 Q38 -146 42 -132 Q32 -126 26 -132Z M-30 -20 Q-18 -28 -12 -16 Q-22 -8 -30 -14Z" fill="#a08a5c" opacity=".75"/>
  <rect x="-50" y="-150" width="30" height="34" rx="3" fill="none" stroke="#b8b09a" stroke-width="4"/>`
 };
-// آرشام: سلطان's secretary in the basement; a huge man (place him at scale 1.15) with a giant curled black mustache,
+// آرشام: سلطان's investor, who pushes him into needless treatment so his money comes back (never deals with دکتر اصغر); a huge man (place him at scale 1.15) with a giant curled black mustache,
 // buzz-cut head, tight dark T-shirt with a gold chain. Wider frame: shoulder 84.
 const ARSHAM = {
   shirt: '#3d3f46', pants: '#2f2f36', shoe: '#1f1f24', shoulder: 84,
@@ -194,7 +194,7 @@ const SAMI = {
 // place it at the hand: place(gid, rootX + hx, rootY + hy, scale, rotation).
 const selfieStick = id => `<g id="${id}"><line x1="0" y1="0" x2="0" y2="-230" stroke="${OL}" stroke-width="14" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="-230" stroke="#9aa3ab" stroke-width="6" stroke-linecap="round"/>
  <rect x="-34" y="-300" width="68" height="110" rx="12" fill="#2b2b33" stroke="${OL}" stroke-width="6"/><rect x="-26" y="-290" width="52" height="88" rx="6" fill="#5fa8c9"/><circle cx="14" cy="-280" r="7" fill="#d9534f"/></g>`;
-// مژی (a narcissist, always called «مژی»): lip filler (big glossy pink lips), a tiny nose, long lashes, drawn arched brows, rouge,
+// مژی (a beauty seeker, always called «مژی»): lip filler (big glossy pink lips), a tiny nose, long lashes, drawn arched brows, rouge,
 // long brown hair with blond ends, a pale pink shawl pushed far back on the head, gold earrings, tight purple top with a
 // belted waist, black leggings, pink stiletto heels. Her lips cover the face mouth, so lip sync
 // uses lipsAt(id, voiceLevel(T, [[start,end],...])) every frame instead of speak(); lipsAt(id, 1) shows the mouth wide open.

@@ -14,7 +14,7 @@ svg text{font-family:V;font-weight:900}
 <svg id="v" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
 <script src="toon-engine.js"></script>
 <script>
-const CAST=[['DR',DR_ASGHAR,'دکتر اصغر','دندانپزشک'],['PA',MAHMOUD,'آقا محمود','بیمار'],['SE',SOGHRA,'صغرا','منشی'],['AB',ABBAS,'عباس آقا','برادر آقا محمود'],['SO',SOLTAN,'سلطان','نادندانپزشک'],['AR',ARSHAM,'آرشام','منشی سلطان'],['SM',SAMI,'سامی بلاگر','بلاگر'],['MZ',MOZHI,'مژی','خودشیفته'],['CP',CAPTAIN,'کاپیتان دنت‌کست','قهرمان']];
+const CAST=[['DR',DR_ASGHAR,'دکتر اصغر','دندانپزشک'],['PA',MAHMOUD,'آقا محمود','بیمار'],['SE',SOGHRA,'صغرا','منشی'],['AB',ABBAS,'عباس آقا','برادر آقا محمود'],['SO',SOLTAN,'سلطان','نادندانپزشک'],['AR',ARSHAM,'آرشام','سرمایه‌گذار سلطان'],['SM',SAMI,'سامی بلاگر','بلاگر'],['MZ',MOZHI,'مژی','زیباجو'],['CP',CAPTAIN,'کاپیتان دنت‌کست','قهرمان']];
 let S=SET.plain();
 S+=`<text x="540" y="200" font-size="84" fill="#f2d27a" stroke="${OL}" stroke-width="10" paint-order="stroke" text-anchor="middle">کاراکترهای ثابت</text>`;
 CAST.forEach(([id,o,name,role],i)=>{const r1=i<5, x=r1?108+i*216:150+(i-5)*260, w=r1?520:1030, k=r1?.56:.62;
