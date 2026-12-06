@@ -43061,7 +43061,9 @@
       "file_size": 3798988,
       "key_finding": "Meta-analyses of 5 RCTs (124 participants, 449 implants): flapless static computer-aided placement had less angular deviation (MD -3.88°), less pain and shorter surgery than flapped freehand/partially guided placement, but a 12% intraoperative complication rate and 7% inability to place.",
       "clinical_bottom_line": "Flapless static guided surgery can be considered when minimal invasiveness is the goal, with careful case selection and a safety margin; evidence on survival, prognosis and costs is scarce.",
-      "linked_episodes": [],
+      "linked_episodes": [
+        "sharehub/share-68"
+      ],
       "drive_link": "",
       "status": "linked",
       "drive_download": "https://drive.google.com/uc?export=download&id=1viB4BxQHL_exEiVngl6FzrAecP22u2sb",
@@ -52204,7 +52206,9 @@
       "file_size": 2548627,
       "key_finding": "Systematic review of 10 RCTs: static computer-aided placement had lower angular (MD 4.41°), coronal (MD 0.65 mm) and apical (MD 1.13 mm) deviations than freehand (8 studies, 878 implants); survival up to 12 months was >98% and comparable.",
       "clinical_bottom_line": "Static computer-aided implant placement is more accurate than partially guided or freehand placement, with similar short-term survival and patient discomfort (low-quality evidence for these).",
-      "linked_episodes": [],
+      "linked_episodes": [
+        "sharehub/share-68"
+      ],
       "drive_link": "",
       "status": "linked",
       "drive_download": "https://drive.google.com/uc?export=download&id=1HykkxvDdA6fhcTn0ur-SiAEBLnh2IFBa",
@@ -61539,7 +61543,9 @@
       "file_size": 3454118,
       "key_finding": "RCT of 60 partially edentulous patients randomized to dynamic navigation or freehand placement: angular deviation was 4.02° vs 7.97° (p < .001) and most linear deviations were lower with navigation, which took 14 minutes longer; pain and satisfaction were similar.",
       "clinical_bottom_line": "Dynamic navigation improves implant placement accuracy over freehand but lengthens surgery and does not improve patient satisfaction or postoperative pain.",
-      "linked_episodes": [],
+      "linked_episodes": [
+        "sharehub/share-68"
+      ],
       "drive_link": "",
       "status": "linked",
       "drive_download": "https://drive.google.com/uc?export=download&id=1lXQPHogd6qozaHeCo0ClLmD5EadIUn0_",
@@ -131699,6 +131705,55 @@
         "Keyvan Moharamzadeh",
         "Haitham Elbishari"
       ]
+    },
+    {
+      "id": "P2974",
+      "title": "Clinical applications and effectiveness of guided implant surgery: a critical review based on randomized controlled trials",
+      "file_name": "Clinical applications and effectiveness of guided implant surgery a critical review based on randomized controlled trials.pdf",
+      "topic": "fresh socket",
+      "topic_path": "fresh socket/Guide",
+      "type": "critical review",
+      "local_path": "",
+      "file_size": 617641,
+      "key_finding": "This critical review of RCTs found only two eligible trials comparing computer-guided with conventional implant placement. Implant survival and patient outcomes did not differ significantly, with less pain and swelling reported in the guided group of one trial.",
+      "clinical_bottom_line": "Guided surgery performs similarly to free-hand placement in survival; it may be justified for flapless surgery, optimal positioning and immediate loading, but firm recommendations cannot be given.",
+      "linked_episodes": [
+        "sharehub/share-68"
+      ],
+      "drive_link": "https://drive.google.com/file/d/1x3iwwojI0xXexyJXlRXMGFXHy5m1i0Fe/view",
+      "status": "linked",
+      "drive_download": "https://drive.google.com/uc?export=download&id=1x3iwwojI0xXexyJXlRXMGFXHy5m1i0Fe",
+      "drive_view": "https://drive.google.com/file/d/1x3iwwojI0xXexyJXlRXMGFXHy5m1i0Fe/view",
+      "drive_id": "1x3iwwojI0xXexyJXlRXMGFXHy5m1i0Fe",
+      "tags": [
+        "guided-surgery",
+        "flapless-surgery",
+        "flap-surgery",
+        "dental-implant",
+        "patient-morbidity",
+        "critical-review",
+        "systematic-review",
+        "topic:fresh-socket",
+        "topic:guide",
+        "clinical-applications-effectiveness-guided-implant-surgery-critical-review"
+      ],
+      "name_bucket": "meaningful",
+      "semantic_tagged": true,
+      "real_title": "Clinical applications and effectiveness of guided implant surgery: a critical review based on randomized controlled trials",
+      "doi": "10.1186/s12903-017-0441-y",
+      "journal": "BMC Oral Health",
+      "crossref_year": 2017,
+      "subjects": [],
+      "abstract": "Nowadays implant placement protocols are widespread among clinicians all over the world. However, available literature, only partially analyses what can be potential benefits for the clinicians and patients, often focusing just on specific aspects, such as accuracy. The purpose of this review is to compare computer guided implant placement with conventional treatment protocols. A search strategy according to the P-I-C-O format was developed and executed using an electronic MEDLINE plus manual search from 2000 up to December 2016. This review included only randomized controlled trials (RCTs) focusing on subjects treated with digital workflow for oral implant placement compared to conventional procedures. Data were extracted from eligible papers and analysed. All kinds of outcomes were considered, even patient-related and economical outcomes. The search strategy revealed 16 articles; additional manual searches selected further 21 publications. Afterwards the evaluation of articles, only two studies could be selected for subsequent data extraction. The two identified RCTs analysed primary outcomes as prosthesis failure, implant failure, biological or prosthetic complications, and secondary outcomes as periimplant marginal bone loss. One RCT evaluated also the duration of treatment, post-surgical progress, additional treatment costs and patient satisfaction. The other RCT focused instead on evaluating eventual improvement of patient’s quality of life. In both selected studies, were not observed by the authors statistically significant differences between clinical cases treated with digital protocols and those treated with conventional ones. In one RCT, however post-surgical progress evaluation showed more patients’ self-reported pain and swelling in conventional group. Within the limitation of this review, based on only two RCTs, the only evidence was that implant survival rate and effectiveness are similar for conventional and digital implant placement procedures. This is also confirmed by many other studies with however minor scientific evidence levels. Reduction of post-operative pain, surgical time and overall costs are discussed. Authors believe that scientific research should focus more in identifying which clinical situations can get greatest benefits from implant guided surgery. This should be done with research protocols such as RCT that assess comprehensively the advantages and disadvantages of fully digital surgical protocols.",
+      "display_title": "Clinical applications and effectiveness of guided implant surgery: a critical review based on randomized controlled trials",
+      "authors": [
+        "Marco Colombo",
+        "Carlo Mangano",
+        "Eitan Mijiritsky",
+        "Mischa Krebs",
+        "Uli Hauschild",
+        "Thomas Fortin"
+      ]
     }
   ],
   "drive_matched": 2849,
@@ -131742,13 +131797,13 @@
     "zirconia/flexural strength/Mechanical Properties of Translucent Zirconia An In Vitro Study.pdf"
   ],
   "tag_index": {
-    "dental-implant": 1012,
+    "dental-implant": 1013,
     "narrative-review": 392,
     "in-vitro": 357,
     "prosthodontics": 314,
     "zirconia": 264,
-    "systematic-review": 262,
-    "topic:fresh-socket": 224,
+    "systematic-review": 263,
+    "topic:fresh-socket": 225,
     "topic:zirconia": 216,
     "peri-implant-tissue": 205,
     "randomized-controlled-trial": 198,
@@ -131813,7 +131868,7 @@
     "xenograft": 57,
     "material-selection": 55,
     "histology": 55,
-    "flap-surgery": 55,
+    "flap-surgery": 56,
     "accuracy": 56,
     "immediate-loading": 55,
     "topic:connective-tissue-graft": 53,
@@ -131880,7 +131935,7 @@
     "topic:overdenture": 33,
     "2017": 32,
     "all-ceramic": 32,
-    "flapless-surgery": 32,
+    "flapless-surgery": 33,
     "sinus-augmentation": 32,
     "topic:bonding-layering": 31,
     "full-arch-implant-prosthesis": 31,
@@ -131927,7 +131982,7 @@
     "guideline": 23,
     "topic:change-after-extraction": 23,
     "horizontal-augmentation": 23,
-    "guided-surgery": 23,
+    "guided-surgery": 24,
     "finite-element-analysis": 23,
     "topic:treatment-plan": 23,
     "metal-ceramic": 22,
@@ -132165,7 +132220,7 @@
     "class-ii-restoration": 8,
     "2013": 8,
     "topic:ids": 8,
-    "critical-review": 8,
+    "critical-review": 9,
     "case-control": 8,
     "topic:corrosion": 8,
     "gummy-smile": 8,
@@ -132241,7 +132296,7 @@
     "submerged-healing": 6,
     "eao-consensus": 6,
     "implant-timing": 6,
-    "patient-morbidity": 6,
+    "patient-morbidity": 7,
     "platelet-concentrates": 6,
     "topic:early-implantation": 6,
     "topic:molar-teeth": 6,
@@ -132369,7 +132424,7 @@
     "infected-socket": 4,
     "cadaver-study": 4,
     "tunnel-technique": 4,
-    "topic:guide": 4,
+    "topic:guide": 5,
     "ios-accuracy": 4,
     "vasoconstrictor": 4,
     "double-cord-technique": 4,
@@ -133815,7 +133870,8 @@
     "shimstock": 1,
     "t-scan": 1,
     "intraoral-scanning": 1,
-    "jaw-tracking": 1
+    "jaw-tracking": 1,
+    "clinical-applications-effectiveness-guided-implant-surgery-critical-review": 1
   },
   "semantic_pass": {
     "ontology_concepts": 204,
@@ -133829,7 +133885,7 @@
     "note": "682 content-unidentified papers moved to private quarantine file",
     "quarantined_unidentified": 682
   },
-  "total_papers": 2138,
+  "total_papers": 2139,
   "tag_aliases": {
     "additive-manufacturing": "3d-printing",
     "adhesion": "bonding",
