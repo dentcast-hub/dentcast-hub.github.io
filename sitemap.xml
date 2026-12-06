@@ -2882,7 +2882,7 @@
   </url>
   <url>
     <loc>https://dentcast.org/insight/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -3057,6 +3057,12 @@
   <url>
     <loc>https://dentcast.org/insight/insight-124.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dentcast.org/insight/insight-125.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4118,7 +4124,7 @@
   </url>
   <url>
     <loc>https://dentcast.org/pillar/fixed-pros/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
