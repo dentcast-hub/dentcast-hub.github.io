@@ -1,0 +1,92 @@
+[
+ {
+  "doi": "10.3390/jcm10051074",
+  "ft_tags": [
+   "porcelain-laminate-veneer",
+   "feldspathic-porcelain",
+   "debonding",
+   "secondary-caries",
+   "cumulative-survival-rate"
+  ],
+  "new_tags": [],
+  "doc_class": "systematic_review",
+  "off_topic": false,
+  "off_topic_reason": null,
+  "catalog_type_ok": true,
+  "suggested_type": null,
+  "text_quality": "partial",
+  "facts": {
+   "doi": "10.3390/jcm10051074",
+   "authors": [
+    "Ali Alenezi",
+    "Mohammad Alsweed",
+    "Saleh Alsidrani",
+    "Bruno R. Chrcanovic"
+   ],
+   "year": 2021,
+   "journal": "Journal of Clinical Medicine",
+   "population": "25 clinical studies of patients rehabilitated with porcelain laminate veneers (6500 PLVs, 1646 patients)",
+   "intervention": "Porcelain laminate veneers",
+   "comparison": "With vs without incisal coverage; feldspathic vs non-feldspathic porcelain",
+   "outcomes": [
+    "cumulative survival rate",
+    "fracture",
+    "debonding",
+    "secondary caries",
+    "need for endodontic treatment"
+   ],
+   "main_result": "10-year estimated cumulative survival rate of PLVs was 95.5%; fracture was the most common complication, followed by debonding.",
+   "sample_size": "25 studies, 6500 PLVs",
+   "follow_up": "minimum 3 years (10-year CSR estimated)",
+   "funding_coi": "No external funding; no conflict of interest"
+  },
+  "cites_dois": []
+ },
+ {
+  "doi": "10.1111/jerd.70016",
+  "ft_tags": [
+   "lithium-disilicate",
+   "resin-cement",
+   "preparation-design",
+   "etch-and-rinse-adhesive"
+  ],
+  "new_tags": [],
+  "doc_class": "primary_research",
+  "off_topic": false,
+  "off_topic_reason": null,
+  "catalog_type_ok": true,
+  "suggested_type": null,
+  "text_quality": "partial",
+  "facts": {
+   "doi": "10.1111/jerd.70016",
+   "authors": [
+    "Olivier Etienne",
+    "Caroline Jiamiao Wang",
+    "Rim Bourgi",
+    "Dominique Watzki",
+    "Tatiana Roman"
+   ],
+   "year": 2025,
+   "journal": "Journal of Esthetic and Restorative Dentistry",
+   "population": "Ceramic laminate veneers on incisors and canines in adult patients, grouped by dentin exposure",
+   "intervention": "Lithium disilicate ceramic laminate veneers bonded with dual-cure resin cement, classified by extent of dentin exposure",
+   "comparison": "GA1 (enamel only) vs GA2 vs GA3; vital vs endodontically treated teeth",
+   "outcomes": [
+    "veneer survival (Kaplan-Meier)",
+    "failures",
+    "odds ratio of failure"
+   ],
+   "main_result": "Estimated survival was 96.7% (GA1), 95.3% (GA2) and 93.9% (GA3); GA1 vs GA3 differed significantly (p = 0.033).",
+   "sample_size": "672 veneers in 189 patients",
+   "follow_up": "1 to 15 years (mean 5.98 years)",
+   "materials_brands": [
+    "IPS e.max Press",
+    "Variolink II",
+    "G-CEM LinkForce"
+   ],
+   "funding_coi": "No conflicts of interest declared",
+   "limitations": "Retrospective design with attrition bias and 2D photographs limiting standardization."
+  },
+  "cites_dois": []
+ }
+]

@@ -1,0 +1,498 @@
+{
+ "scored_at": "2026-12-06",
+ "sources": [
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "MATERIAL",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "A Meta-Analysis of the Most Indicated Preparation Design for Porcelain Laminate Veneers",
+    "authors": "da Costa DC, Coutinho M, de Sousa AS, Ennes JP",
+    "year": 2013,
+    "journal": "Journal of Adhesive Dentistry",
+    "doi": "10.3290/j.jad.a29587"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR/meta-analysis of in-vitro studies (MATERIAL SR/MA row, 100)",
+    "evidence_quote": "observed, by means of a meta-analysis of published in vitro studies."
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "Methods read in full (Method of Searching and Selecting Articles, then Data Analysis), along with the Introduction aim paragraph and the Discussion. There is no protocol, no registration, no PROSPERO entry and no a priori plan wording anywhere in the text."
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "low",
+      "evidence_quote": "of Pubmed, Web of Science and Cochrane databases,"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "some_concerns",
+      "evidence_quote": "articles being identified, of which 1254 remained after",
+      "note": "There is no per-study list of excluded full texts. The review does give a screening account with counts (2347 identified, 1254 after duplicates, 83 read in full, 8 included) and explicit inclusion/exclusion criteria (Table 1), so the 3b-iii tier 2 rating applies."
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "There is no quality or risk-of-bias appraisal step in Methods (search, then selection, then relevance test, then data extraction, then RevMan analysis). The relevance test in Table 1 checks eligibility only. Results and Discussion describe features of the included studies but report no appraisal tool and no appraisal judgement. No quality, bias or appraisal wording applied to the included studies appears anywhere."
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "some_concerns",
+      "evidence_quote": "The random effect meta-analysis model was selected",
+      "note": "The random-effects model and the handling of continuous and dichotomous data are described and justified. No heterogeneity assessment is reported."
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "Methods, Results and Discussion were read. There is no funnel plot, Egger test, publication-bias or small-study-effect wording anywhere in the text."
+     }
+    ],
+    "multiplier": 0.3
+   },
+   "penalties": [
+    {
+     "item": "conflict-of-interest statement",
+     "base_points": 8,
+     "points": 8,
+     "evidence_quote": "",
+     "note": "No conflict-of-interest or funding statement appears anywhere. The author affiliation and contribution footnotes, the correspondence block and the end matter were read."
+    },
+    {
+     "item": "prospective trial registration",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: RCTs only"
+    },
+    {
+     "item": "sample size justification",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up duration",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "The outcomes are in-vitro static-load fracture strength and failure mode. No survival claim is pooled, and follow-up duration does not apply to these outcomes."
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 22,
+   "band": "D",
+   "provisional": false,
+   "fact_fa": "امتیاز DES این مقاله ۲۲ و در باند D (شواهد ضعیف) برای سؤال MATERIAL است.",
+   "interpretation_fa": "این متاآنالیز هشت مطالعه‌ی in vitro با بار استاتیک را ترکیب کرده است. اما پروتکل ثبت‌شده، ارزیابی risk of bias مطالعات و بررسی publication bias ندارد و conflict of interest هم اعلام نشده است. یافته‌ی اصلی، یعنی اثر کم butt joint بر fracture strength دندان، یک سیگنال آزمایشگاهی است و به‌تنهایی پشتوانه‌ی قابل اتکایی برای بقای بالینی ونیر نیست."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "Incisal preparation design for ceramic veneers: a critical review",
+    "authors": "Chai SY, Bennani V, Aarts JM, Lyons K",
+    "year": 2018,
+    "journal": "Journal of the American Dental Association",
+    "doi": "10.1016/j.adaj.2017.08.031"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "Critical review with a documented systematic search (PRISMA-adapted, flow diagram, eligibility criteria) of non-randomized clinical, in-vitro and anecdotal studies, with no meta-analysis (THERAPY SR/MA row, 100, via Step 2 routing)",
+    "evidence_quote": "We adapted the review methodology outlined in the Preferred Reporting Items for Systematic"
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "Absence protocol: read Methods in order (search strategy, study selection criteria, review methods and categories). The Results, Discussion and declarations were also read. No a priori protocol, registration number, PROSPERO or protocol wording appears anywhere in the text."
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "high",
+      "evidence_quote": "The authors searched MEDLINE with PubMed and Ovid to",
+      "note": "3b-i threshold: fewer than 2 bibliographic databases. MEDLINE accessed through PubMed and through Ovid counts as one database, because these are access routes and not separate databases."
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "some_concerns",
+      "evidence_quote": "Full-text article studies\nexcluded\nn = 142",
+      "note": "3b-iii line 2: there is no list of excluded full-text studies with reasons. The review does report (a) a screening account with counts in the Figure 2 flow diagram (342 to 322 to 182 to 40) and (b) explicit inclusion and exclusion criteria in Box 1."
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "some_concerns",
+      "evidence_quote": "Assessmentof risk of bias using Cochrane Collaboration’s tool",
+      "note": "Appraisal is present but partial. The 8 clinical studies in Table 1 were appraised with the Cochrane tool. No appraisal is described for the 16 in-vitro studies, the surveys or the anecdotal reports."
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "some_concerns",
+      "evidence_quote": "Our review results are organized according to the different types of incisal preparation designs",
+      "note": "No statistical pooling was done; the text describes a narrative synthesis organized by preparation design. DES has no not-applicable rating under FULL_TEXT, so the described synthesis is rated some_concerns. This rating does not change the multiplier, because 3 other domains are already high."
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "Absence protocol: read Methods, Results, Discussion and Conclusion. There is no publication-bias or small-study-effect assessment, no funnel plot, and no 'publication bias' wording anywhere in the text."
+     }
+    ],
+    "multiplier": 0.3
+   },
+   "penalties": [
+    {
+     "item": "conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "Disclosure. None of the authors reported any disclosures.",
+     "note": "A disclosure statement is present and no manufacturer funding is reported."
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "Not applicable: RCTs only, and this is a review."
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "Not applicable to a secondary study."
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 3,
+     "evidence_quote": "Most of the clinical studies were short to medium term, and were retrospective in nature.",
+     "note": "The review draws survival and fracture conclusions from mostly short-to-medium-term studies. It also states that fracture risk increases with time. Scaled penalty: max(1, round_half_up(3 × 100 ÷ 100)) = 3."
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 27,
+   "band": "D",
+   "provisional": false,
+   "fact_fa": "امتیاز DES این مقاله ۲۷ از ۱۰۰ است و در باند D (شواهد ضعیف) برای سؤال THERAPY قرار می‌گیرد.",
+   "interpretation_fa": "این critical review جستجوی ساختاریافته، flow diagram و معیارهای ورود دارد. اما فقط MEDLINE جستجو شده، protocol ثبت نشده، publication bias سنجیده نشده و کیفیت مطالعات in vitro ارزیابی نشده است. بیشتر داده‌های بالینی آن retrospective و کوتاه‌مدت‌اند. ارزش مقاله در جمع‌بندی منظم طرح‌های تراش انسیزال است، نه در اثبات برتری بالینی butt joint. بخش in vitro آن پرسش MATERIAL را هم پوشش می‌دهد."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "Minimally invasive veneers: current state of the art",
+    "authors": "Burçin Akoğlu Vanlıoğlu, Yasemin Kulak-Özkan",
+    "year": 2014,
+    "journal": "Clinical, Cosmetic and Investigational Dentistry",
+    "doi": "10.2147/ccide.s53209"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 15,
+    "anchor": "narrative review (THERAPY narrative review row, 15)",
+    "evidence_quote": "The current literature was reviewed to search"
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "no protocol or registration (PROSPERO or other) in Abstract, Introduction or anywhere in the body; the text has no Methods section; no protocol/registration/register wording anywhere"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "high",
+      "evidence_quote": "The current literature was reviewed to search",
+      "note": "3b-i threshold: fewer than 2 bibliographic databases; the only description of the search names no database, search terms or dates"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "3b-iii: both (a) and (b) missing; no screening account with counts and no flow diagram, and no inclusion/exclusion criteria, in Abstract, Introduction or any body section (Incisal preparation through Conclusion); no list of excluded studies"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "no appraisal step anywhere: no Methods section; body sections (Introduction, preparation sections, Material selection, Cementation, Clinical studies, Conclusion) cite studies without any quality, bias or appraisal wording"
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "no statistical synthesis described anywhere; Clinical studies section only quotes a range of reported success rates (75%-100%) without pooling method, model or heterogeneity assessment"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "no publication bias, funnel plot or small-study wording anywhere in the text; no Methods or statistics section"
+     }
+    ],
+    "multiplier": 0.3
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "The authors report no conflicts of interest in this work.",
+     "note": "disclosure present; no manufacturer funding reported"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "the review reports success rates from studies ranging from 18 months up to 20 years and states no short-follow-up limitation for its survival statements; no short follow-up flaw quotable"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 5,
+   "band": "E",
+   "provisional": false,
+   "fact_fa": "این مقاله با امتیاز ۵ در باند E (سطح زمینه و نظر) برای سؤال THERAPY قرار می‌گیرد.",
+   "interpretation_fa": "این متن یک narrative review بدون بخش Methods است: نه جستجوی سیستماتیک دارد و نه ارزیابی کیفیت مطالعات. ارزشش در جمع‌بندی آموزشی پارامترهای تراش، انتخاب ceramic و cementation در veneerهای کم‌تهاجمی است، نه در اثبات برتری یک روش. اعداد آن، مثل عمق تراش و نرخ موفقیت ۷۵ تا ۱۰۰ درصد، از منابع دیگر نقل شده‌اند."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "Long-Term Survival and Complication Rates of Porcelain Laminate Veneers in Clinical Studies: A Systematic Review",
+    "authors": "Alenezi A, Alsweed M, Alsidrani S, Chrcanovic BR",
+    "year": 2021,
+    "journal": "Journal of Clinical Medicine",
+    "doi": "10.3390/jcm10051074"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "Systematic review with pooled survival analysis of retrospective and prospective clinical case series, including one RCT (THERAPY SR/MA row, 100, via Step 2 routing)",
+    "evidence_quote": "Seventeen studies (68.0%) were retrospective, seven prospective, and one a\nrandomized controlled trial."
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "Read all of Methods (PRISMA statement → 2.1 Objective → 2.2 Search Strategies → 2.3 Inclusion and Exclusion Criteria → 2.4 Study Selection → 2.5 Data Extraction → 2.6 Quality Assessment → 2.7 Analyses), the front matter and the end declarations. No PROSPERO entry, registration number or a priori protocol wording anywhere. Following PRISMA is a reporting guideline, not a registered protocol."
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "low",
+      "evidence_quote": "in the following databases: PubMed/Medline,\nWeb of Science, and Scopus",
+      "note": "Three bibliographic databases, with PubMed/Medline counted once. The search was supplemented by reference-list screening and hand-searching, which do not count toward the database total."
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "some_concerns",
+      "evidence_quote": "The full-text reports of the remaining 103 articles led to\nthe exclusion of 78 because they did not meet the inclusion criteria (Table S1).",
+      "note": "Table S1 (list of excluded studies) is not part of source_text. The text itself gives only one generic reason for all 78 exclusions, so no per-study exclusion can be checked. Under 3b-iii line 2 both halves are present: (a) a screening account with counts (2192 records → 161 duplicates → 2031 screened → 1880 excluded → 103 full texts → 78 excluded → 25 included, Figure 1) and (b) explicit criteria in section 2.3."
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "low",
+      "evidence_quote": "Quality assessment of the case series was executed according to the Quality Assess-\nment Tool for Case Series Studies of the National Institutes of Health (NIH) [11].",
+      "note": "Every study was appraised with the NIH case-series tool (nine criteria), and the per-study scores are reported in Table 1."
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "some_concerns",
+      "evidence_quote": "The interval survival rate (ISR) of PLVs was calculated using the information\nfor the period of failure extracted from the included studies",
+      "note": "Pooling is described: life-table analysis of veneers aggregated across studies, plus a log-rank comparison. No weighting by study and no heterogeneity assessment are described, so the domain is addressed but incomplete. Separately, the analysis is also a unit-of-analysis case: 6500 veneers from 1646 patients are analysed as independent units, with no clustering adjustment described anywhere. This does not change the multiplier, which is already 0.30 from two high domains."
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "Read Methods 2.7 Analyses, Results 3.1–3.3 and the Discussion limitations paragraph. No funnel plot, no Egger or Begg test, and no publication-bias or small-study-effect wording appears. The only bias named in the limitations is language bias, which is a different domain."
+     }
+    ],
+    "multiplier": 0.3
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding of tested product",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "Conflicts of Interest: The authors declare no conflict of interest.",
+     "note": "CoI is declared, and the paper reports that it received no external funding."
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "Applies to RCTs only; this is a systematic review."
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 3,
+     "evidence_quote": "Third, much of the research in the field is limited by small cohort size and short\nfollow-up periods",
+     "note": "The review makes a 10-year survival claim, but its inclusion threshold is a 3-year minimum follow-up. Its own limitations section acknowledges short follow-up in the underlying studies, and its Discussion reports few veneers at risk and heavy censoring from year 10–11. Points = max(1, round_half_up(3 × 100 ÷ 100)) = 3."
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 27,
+   "band": "D",
+   "provisional": false,
+   "fact_fa": "امتیاز DES این مرور سیستماتیک ۲۷ از ۱۰۰ است و در سؤال THERAPY در باند D (شواهد ضعیف) قرار می‌گیرد.",
+   "interpretation_fa": "این مرور ۲۵ مطالعه‌ی بالینی را که بیشترشان گذشته‌نگرند در یک تحلیل life-table ادغام کرده و بقای ده‌ساله‌ی ۹۵.۵ درصدی برای لمینیت پرسلنی گزارش می‌کند. پروتکل ثبت‌شده و بررسی publication bias ندارد. ونیرها هم بدون تعدیل برای clustering به‌عنوان واحدهای مستقل تحلیل شده‌اند. عدد بقا یک برآورد توصیفی تقریبی است و مقایسه‌ی پوشش اینسیزال و نوع پرسلن در حد نشانه می‌ماند."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "Survival of Ceramic Veneers: Impact of Dentin Exposure and Tooth Vitality After 1 to 15 Years of Follow-Up",
+    "authors": "Etienne O, Wang CJ, Bourgi R, Watzki D, Roman T",
+    "year": 2025,
+    "journal": "Journal of Esthetic and Restorative Dentistry",
+    "doi": "10.1111/jerd.70016"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 50,
+    "anchor": "single-centre retrospective cohort (THERAPY retrospective cohort row, 50)",
+    "evidence_quote": "This retrospective clinical study aimed to evaluate the survival rates of ceramic laminate veneers in relation to dentin"
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "some_concerns",
+      "evidence_quote": "patients exhibiting persistent onychophagia",
+      "note": "Confounders are addressed only by restriction through the eligibility criteria, plus a single operator. Survival curves, log-rank tests and ORs are all unadjusted. The Discussion concedes that the cement groups differ by era: VL veneers were placed earlier. The 3b-i threshold does not apply because restriction is present. CRITICAL FLAW (Step 3c), unit-of-analysis error: 'A total of 672 veneers were placed in 189 patients and followed for 1 to 15 years.' Veneers are analysed as independent units in Kaplan-Meier, log-rank and OR calculations. No mixed model, GEE, cluster-corrected variance or patient-level analysis appears anywhere. Failures cluster within patients: 4 chippings in one patient and 2 esthetic failures in another."
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "some_concerns",
+      "evidence_quote": "Of the 890 veneers initially selected, 650 have been included in",
+      "note": "240 veneers were excluded for missing or uninterpretable post-etching photographs, so inclusion depended on documentation. The analysed count is reported inconsistently: 650 here, 672 elsewhere."
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "some_concerns",
+      "evidence_quote": "examiner (CW) to visually analyze the photography for each tooth",
+      "note": "Exposure was classified by ImageJ freehand measurement on treatment-time post-etching photographs by a blinded examiner. The authors acknowledge potential inaccuracies and reduced reproducibility. The palatal aspect was not evaluated."
+     },
+     {
+      "domain": "missing data",
+      "rating": "some_concerns",
+      "evidence_quote": "to follow-u p were labeled as censuring events, with last known",
+      "note": "Handling of losses (censoring) is stated, but the number of patients or veneers lost to follow-up is never reported. Attrition bias is acknowledged in the limitations."
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "some_concerns",
+      "evidence_quote": "examiner blind to the studied factors.",
+      "note": "The outcome is defined objectively (restoration in situ; rebonding or replacement counts as failure), and data were evaluated by a blinded examiner. However, the clinical follow-up was performed by the treating practitioner, who knew the substrate."
+     }
+    ],
+    "multiplier": 0.3
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "The authors declare no conflicts of interest.",
+     "note": "CoI statement present; no manufacturer funding reported"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 3,
+     "evidence_quote": "the relatively small sample size of",
+     "note": "no sample size or power calculation anywhere in Methods; the authors attribute non-significant subgroup results to small samples. Scaled: 5 × 50 ÷ 100 = 2.5, rounded half up to 3"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "follow-u p ranging from 1 to 15 years and a mean follow- up of",
+     "note": "mean follow-up 5.98 years (up to 15) is adequate for the survival claims made; penalty not fired"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 12,
+   "band": "E",
+   "provisional": false,
+   "fact_fa": "امتیاز DES این مقاله ۱۲ از ۱۰۰ و در باند E (سطح پیش‌زمینه) برای سؤال THERAPY است.",
+   "interpretation_fa": "این retrospective cohort با ۶۷۲ veneer از ۱۸۹ بیمار، هر veneer را واحد مستقل تحلیل کرده و خطای unit-of-analysis دارد. همین نقص، همراه تحلیل بدون تعدیل confounder، ضریب روش را به 0.30 رسانده است. نبود توجیه sample size هم کسر شده است. یافته‌ی کاهش بقا با dentin exposure بالای ۳۰٪ هم‌جهت با مطالعات قبلی است، اما اندازه‌ی اثر آن قابل اتکا نیست."
+  }
+ ]
+}
