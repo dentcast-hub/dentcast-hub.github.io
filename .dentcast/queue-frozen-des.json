@@ -892,5 +892,23 @@
       ],
       "dropped": []
     }
+  },
+  "chairside/chairside-67": {
+    "queue_ref": "queue/44-chairside-crown-lengthening-adjacent-implant",
+    "record_sha256": "a70799dcc603032089b1843667eacd41b5dc68eb5af4099f874e7f445872ad7e",
+    "installed_at": "2026-12-06",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }

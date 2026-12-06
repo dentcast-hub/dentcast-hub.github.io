@@ -541,7 +541,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 62,
+   "count": 63,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -604,7 +604,8 @@
     "chairside/chairside-63",
     "chairside/chairside-64",
     "chairside/chairside-65",
-    "chairside/chairside-66"
+    "chairside/chairside-66",
+    "chairside/chairside-67"
    ]
   },
   {
@@ -1018,7 +1019,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 51,
+   "count": 52,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -1070,7 +1071,8 @@
     "chairside/chairside-50",
     "chairside/chairside-51",
     "chairside/chairside-52",
-    "chairside/chairside-66"
+    "chairside/chairside-66",
+    "chairside/chairside-67"
    ]
   },
   {
@@ -1647,6 +1649,62 @@
    ]
   },
   {
+   "key": "تصمیم_درمانی",
+   "tag": "#تصمیم_درمانی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "انتخاب بین مسیرهای درمانی در یک شرایط بالینی مشخص.",
+   "use_when": "مقاله خودِ تصمیم را موضوع کند، نه اجرای آن.",
+   "aliases": [
+    "تصمیم گیری درمانی",
+    "تصمیم بالینی",
+    "تصمیم گیری بالینی",
+    "تصمیم پروتزی",
+    "decision making",
+    "clinical decision making",
+    "treatment decision"
+   ],
+   "variants": [
+    "#تصمیم_بالینی",
+    "#تصمیم_گیری_درمان"
+   ],
+   "co_tags": [],
+   "count": 31,
+   "content_ids": [
+    "insight/insight-13",
+    "insight/insight-14",
+    "metanotes/meta-1",
+    "metanotes/meta-2",
+    "metanotes/meta-3",
+    "metanotes/meta-4",
+    "metanotes/meta-5",
+    "metanotes/meta-6",
+    "litecast/lite-CAST11",
+    "insight/insight-20",
+    "metanotes/meta-8",
+    "chairside/chairside-1",
+    "chairside/chairside-2",
+    "chairside/chairside-3",
+    "chairside/chairside-4",
+    "metanotes/meta-9",
+    "chairside/chairside-5",
+    "chairside/chairside-9",
+    "chairside/chairside-13",
+    "chairside/chairside-14",
+    "insight/insight-39",
+    "chairside/chairside-16",
+    "chairside/chairside-17",
+    "metanotes/meta-13",
+    "chairside/chairside-21",
+    "insight/insight-89",
+    "chairside/chairside-54",
+    "chairside/chairside-56",
+    "chairside/chairside-59",
+    "sharehub/share-63",
+    "chairside/chairside-67"
+   ]
+  },
+  {
    "key": "زیبایی",
    "tag": "#زیبایی",
    "domain": "clinical",
@@ -1702,58 +1760,52 @@
    ]
   },
   {
-   "key": "تصمیم_درمانی",
-   "tag": "#تصمیم_درمانی",
+   "key": "فرول",
+   "tag": "#فرول",
    "domain": "clinical",
-   "words": 2,
-   "definition": "انتخاب بین مسیرهای درمانی در یک شرایط بالینی مشخص.",
-   "use_when": "مقاله خودِ تصمیم را موضوع کند، نه اجرای آن.",
+   "words": 1,
+   "definition": "حلقه‌ی دیواره‌ی سالمِ دندان که روکش رویش می‌نشیند.",
+   "use_when": "مقاله فرول را شرطِ تصمیم بداند.",
    "aliases": [
-    "تصمیم گیری درمانی",
-    "تصمیم بالینی",
-    "تصمیم گیری بالینی",
-    "تصمیم پروتزی",
-    "decision making",
-    "clinical decision making",
-    "treatment decision"
+    "ferrule",
+    "فرول افکت",
+    "ferrule effect",
+    "فرال"
    ],
-   "variants": [
-    "#تصمیم_بالینی",
-    "#تصمیم_گیری_درمان"
-   ],
+   "variants": [],
    "co_tags": [],
    "count": 30,
    "content_ids": [
+    "episodes/episode-47",
+    "episodes/episode-48",
+    "episodes/episode-49",
+    "episodes/episode-147-7",
+    "insight/insight-4",
+    "insight/insight-7",
     "insight/insight-13",
-    "insight/insight-14",
-    "metanotes/meta-1",
-    "metanotes/meta-2",
-    "metanotes/meta-3",
-    "metanotes/meta-4",
-    "metanotes/meta-5",
-    "metanotes/meta-6",
-    "litecast/lite-CAST11",
-    "insight/insight-20",
-    "metanotes/meta-8",
-    "chairside/chairside-1",
-    "chairside/chairside-2",
-    "chairside/chairside-3",
-    "chairside/chairside-4",
-    "metanotes/meta-9",
     "chairside/chairside-5",
+    "chairside/chairside-6",
     "chairside/chairside-9",
-    "chairside/chairside-13",
-    "chairside/chairside-14",
-    "insight/insight-39",
-    "chairside/chairside-16",
-    "chairside/chairside-17",
-    "metanotes/meta-13",
-    "chairside/chairside-21",
-    "insight/insight-89",
-    "chairside/chairside-54",
-    "chairside/chairside-56",
-    "chairside/chairside-59",
-    "sharehub/share-63"
+    "dentai/dentai-27",
+    "metanotes/meta-15",
+    "metanotes/meta-19",
+    "insight/insight-58",
+    "chairside/chairside-27",
+    "chairside/chairside-28",
+    "insight/insight-64",
+    "chairside/chairside-30",
+    "sharehub/share-18",
+    "dentai/dentai-33",
+    "insight/insight-76",
+    "sharehub/share-20",
+    "insight/insight-84",
+    "insight/insight-93",
+    "insight/insight-97",
+    "chairside/chairside-44",
+    "sharehub/share-43",
+    "insight/insight-105",
+    "metanotes/meta-23",
+    "chairside/chairside-67"
    ]
   },
   {
@@ -1799,54 +1851,6 @@
     "episodes/episode-150-1",
     "episodes/episode-150-2",
     "episodes/episode-159-1"
-   ]
-  },
-  {
-   "key": "فرول",
-   "tag": "#فرول",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "حلقه‌ی دیواره‌ی سالمِ دندان که روکش رویش می‌نشیند.",
-   "use_when": "مقاله فرول را شرطِ تصمیم بداند.",
-   "aliases": [
-    "ferrule",
-    "فرول افکت",
-    "ferrule effect",
-    "فرال"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 29,
-   "content_ids": [
-    "episodes/episode-47",
-    "episodes/episode-48",
-    "episodes/episode-49",
-    "episodes/episode-147-7",
-    "insight/insight-4",
-    "insight/insight-7",
-    "insight/insight-13",
-    "chairside/chairside-5",
-    "chairside/chairside-6",
-    "chairside/chairside-9",
-    "dentai/dentai-27",
-    "metanotes/meta-15",
-    "metanotes/meta-19",
-    "insight/insight-58",
-    "chairside/chairside-27",
-    "chairside/chairside-28",
-    "insight/insight-64",
-    "chairside/chairside-30",
-    "sharehub/share-18",
-    "dentai/dentai-33",
-    "insight/insight-76",
-    "sharehub/share-20",
-    "insight/insight-84",
-    "insight/insight-93",
-    "insight/insight-97",
-    "chairside/chairside-44",
-    "sharehub/share-43",
-    "insight/insight-105",
-    "metanotes/meta-23"
    ]
   },
   {
@@ -2264,6 +2268,52 @@
    ]
   },
   {
+   "key": "افزایش_طول_تاج",
+   "tag": "#افزایش_طول_تاج",
+   "domain": null,
+   "words": 3,
+   "definition": "crown lengthening — به‌دست آوردن ساختار با جابه‌جایی لثه و استخوان.",
+   "use_when": "مقاله این جراحی را تجویز، رد، یا هزینه‌اش را بسنجد.",
+   "aliases": [
+    "کراون لنتنینگ",
+    "crown lengthening",
+    "لنتنینگ",
+    "کراون لنتنینگ زیبایی",
+    "esthetic crown lengthening",
+    "کراون لنگتنینگ",
+    "clinical crown lengthening",
+    "جراحی افزایش طول تاج",
+    "کراون لنت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 22,
+   "content_ids": [
+    "episodes/episode-75",
+    "episodes/episode-76",
+    "episodes/episode-77",
+    "episodes/episode-78",
+    "insight/insight-7",
+    "chairside/chairside-6",
+    "chairside/chairside-16",
+    "chairside/chairside-21",
+    "insight/insight-55",
+    "insight/insight-64",
+    "chairside/chairside-30",
+    "sharehub/share-14",
+    "sharehub/share-19",
+    "sharehub/share-24",
+    "insight/insight-93",
+    "sharehub/share-43",
+    "insight/insight-106",
+    "metanotes/meta-23",
+    "chairside/chairside-52",
+    "sharehub/share-49",
+    "chairside/chairside-62",
+    "chairside/chairside-67"
+   ]
+  },
+  {
    "key": "دکتر_شهابیان",
    "tag": "#دکتر_شهابیان",
    "domain": "brand",
@@ -2354,51 +2404,6 @@
     "sharehub/share-22",
     "sharehub/share-32",
     "sharehub/share-34"
-   ]
-  },
-  {
-   "key": "افزایش_طول_تاج",
-   "tag": "#افزایش_طول_تاج",
-   "domain": null,
-   "words": 3,
-   "definition": "crown lengthening — به‌دست آوردن ساختار با جابه‌جایی لثه و استخوان.",
-   "use_when": "مقاله این جراحی را تجویز، رد، یا هزینه‌اش را بسنجد.",
-   "aliases": [
-    "کراون لنتنینگ",
-    "crown lengthening",
-    "لنتنینگ",
-    "کراون لنتنینگ زیبایی",
-    "esthetic crown lengthening",
-    "کراون لنگتنینگ",
-    "clinical crown lengthening",
-    "جراحی افزایش طول تاج",
-    "کراون لنت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 21,
-   "content_ids": [
-    "episodes/episode-75",
-    "episodes/episode-76",
-    "episodes/episode-77",
-    "episodes/episode-78",
-    "insight/insight-7",
-    "chairside/chairside-6",
-    "chairside/chairside-16",
-    "chairside/chairside-21",
-    "insight/insight-55",
-    "insight/insight-64",
-    "chairside/chairside-30",
-    "sharehub/share-14",
-    "sharehub/share-19",
-    "sharehub/share-24",
-    "insight/insight-93",
-    "sharehub/share-43",
-    "insight/insight-106",
-    "metanotes/meta-23",
-    "chairside/chairside-52",
-    "sharehub/share-49",
-    "chairside/chairside-62"
    ]
   },
   {
@@ -15323,6 +15328,30 @@
    ]
   },
   {
+   "key": "معماری_استخوان",
+   "tag": "#معماری_استخوان",
+   "domain": null,
+   "words": 2,
+   "definition": "فرمِ استخوانِ اطراف و هزینه‌ی از دست دادنش.",
+   "use_when": "مقاله حفظ یا تخریبِ فرم استخوان را در تصمیم دخیل کند.",
+   "aliases": [
+    "فرم استخوان",
+    "آناتومی استخوان",
+    "بون آرکیتکچر",
+    "bone architecture",
+    "bony architecture",
+    "osseous architecture",
+    "آرکیتکچر استخوان"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "chairside/chairside-16",
+    "chairside/chairside-67"
+   ]
+  },
+  {
    "key": "موقتی_به_عنوان_مرجع",
    "tag": "#موقتی_به‌عنوان_مرجع",
    "domain": "clinical",
@@ -22330,29 +22359,6 @@
    "count": 1,
    "content_ids": [
     "taraz/taraz1-4"
-   ]
-  },
-  {
-   "key": "معماری_استخوان",
-   "tag": "#معماری_استخوان",
-   "domain": null,
-   "words": 2,
-   "definition": "فرمِ استخوانِ اطراف و هزینه‌ی از دست دادنش.",
-   "use_when": "مقاله حفظ یا تخریبِ فرم استخوان را در تصمیم دخیل کند.",
-   "aliases": [
-    "فرم استخوان",
-    "آناتومی استخوان",
-    "بون آرکیتکچر",
-    "bone architecture",
-    "bony architecture",
-    "osseous architecture",
-    "آرکیتکچر استخوان"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "chairside/chairside-16"
    ]
   },
   {
