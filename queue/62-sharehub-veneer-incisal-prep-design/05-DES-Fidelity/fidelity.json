@@ -1,0 +1,886 @@
+[
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "FULL_TEXT",
+  "claims": [
+   {
+    "id": "u24",
+    "claim_quote": "در نتیجه، لبهٔ نهایی دندان ترکیبی از مینا و سرامیک خواهد بود [1,2].",
+    "verdict": "AUTHOR_VIEW",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "F1 line 2(b): future tense (خواهد بود), study, its results and its groups not named"
+   },
+   {
+    "id": "u33",
+    "claim_quote": "در این طرح، لبهٔ اینسایزال کوتاه می‌شود و سرامیک روی سطح صاف ایجادشده قرار می‌گیرد، بدون اینکه تراش به سطح پالاتال امتداد پیدا کند [1,2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "In the butt joint and palatal chamfer prepa-\nrations, there is incisal reduction, which allows charac-\na b c\nFig 1 Schematic illustration of incisal preparation designs for\nporcelain laminate veneers: a) feathered incisal edge; b) butt\njoint; c) palatal chamfer (modified from Bona4).",
+    "source_ref": null,
+    "note": "«این طرح» is read through to butt joint. The source states incisal reduction for it, and the claim narrows a finding the source gives for butt joint and palatal chamfer together. The other half, ceramic on a flat surface with no palatal extension, is NOT_IN_SOURCE (silent half, F3). The quoted sentence is interrupted by the Fig 1 caption in the extracted text."
+   },
+   {
+    "id": "u47",
+    "claim_quote": "لمینیت با رنگ آبی نشان داده شده است [1].",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "describes the page's own figure, asserts nothing about the source or the world"
+   },
+   {
+    "id": "u48",
+    "claim_quote": "منبع: da Costa و همکاران، 2013، شکل 1؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "figure credit line"
+   },
+   {
+    "id": "u56",
+    "claim_quote": "در یک متاآنالیز از مطالعات آزمایشگاهی، فدرد اج و پالاتال چمفر در مقایسه با دندان تراش‌نخورده، باعث کاهش معنی‌دار استحکام دندان شدند؛ اما در طرح بات جوینت چنین کاهشی مشاهده نشد [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Results: The results showed a decrease in mean dental fracture strength of 76.53 N in teeth with feathered\nincisal edge preparations, and 102.82 N for those with palatal chamfers when compared with nonprepared\nteeth, whereas the preparation with a butt joint showed no significant difference compared to nonprepared teeth\n(p = 0.37).",
+    "source_ref": null,
+    "note": "the Results section states the reduction as significant (p < 0.00001 and p = 0.01)"
+   },
+   {
+    "id": "u57",
+    "claim_quote": "با این حال، وقتی خود طرح‌های تراش با یکدیگر مقایسه شدند، تفاوت معنی‌داری از نظر استحکام بین آن‌ها وجود نداشت [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "In the two\ncomparisons made between two different types of prepa-\nration designs, no significant differences were observed,\nneither between the feathered incisal edge and palatal\nchamfer (p = 0.24) nor between the butt joint and the\npalatal chamfer preparation (p = 0.60).",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u58",
+    "claim_quote": "جدول ۱. خلاصهٔ یافته‌های متاآنالیز مطالعات آزمایشگاهی [1].",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table caption only"
+   },
+   {
+    "id": "u74",
+    "claim_quote": "یکی از نکات مهم در طراحی پالاتال چمفر، توجه به تقعر پالاتال (Palatal concavity) است؛ یعنی بخش مقعر سطح پالاتال دندان‌های قدامی بالا، بین لبهٔ اینسایزال و سینگولوم [1].",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "The importance framing is not scored; its reason is stated and judged in u76. The anatomical definition of the palatal concavity, between the incisal edge and the cingulum, appears nowhere in the full text. Read: Introduction, Fig 1 caption, Discussion paragraph on loading angulation and the palatal concavity, Conclusions."
+   },
+   {
+    "id": "u76",
+    "claim_quote": "هرچه فینیش‌لاین پالاتال به این ناحیه نزدیک‌تر شود، یعنی چمفر بیشتر به سمت سینگولوم امتداد پیدا کند، احتمال شکست بیشتر می‌شود؛ به‌خصوص زمانی که ضخامت سرامیک نسبت به لایهٔ سمان کم باشد [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The\ncloser the palatal margin of the preparation comes to the\npalatal concavity, the higher is the probability of failure.",
+    "source_ref": null,
+    "note": "The low ceramic:cement ratio half matches the next sentence («The risk of damage to the veneer is even greater when there is a low ratio...»). The gloss «toward the cingulum» is not addressed (silent half)."
+   },
+   {
+    "id": "u78",
+    "claim_quote": "در این شرایط، بات جوینت یا یک مینی‌چمفر که مارجین را از تقعر پالاتال دور نگه دارد، ترجیح داده می‌شود [1].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The alternative presented\nfor avoiding these problems was to perform butt joint or\nmini-chamfer preparation,30 keeping the preparation mar-\ngin as far away as possible from the palatal concavity.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u132",
+    "claim_quote": "شواهد آزمایشگاهی تا حدی به نفع طرح بات جوینت هستند؛ زیرا در مقایسه با دندان تراش‌نخورده، کاهش معنی‌داری در استحکام دندان نشان نداده و از ایجاد یک لبهٔ نازک سرامیکی در ناحیهٔ تقعر پالاتال جلوگیری می‌کند [1,2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Conclusion: The butt joint is the type of preparation that least affects the strength of the tooth and the chamfer\npreparation type is more susceptible to ceramic fractures.",
+    "source_ref": null,
+    "note": "The hedged favourability («تا حدی») is a hedged generalization from a ranking the source states (F2-ii). The reason clause «no significant reduction» matches the Results sentence (p = 0.37). The clause on avoiding a thin ceramic layer near the concavity is stated in the source only for avoiding a palatal chamfer under excessive incisal reduction; it is noted, not decisive."
+   },
+   {
+    "id": "u133",
+    "claim_quote": "البته این نتایج از مطالعات بارگذاری روی دندان‌های کشیده‌شده به دست آمده‌اند و الگوی شکست در شرایط آزمایشگاهی لزوماً با آنچه در محیط دهان اتفاق می‌افتد یکسان نیست [1,2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "For this reason, only in vitro evaluations were included\nin this study, even though it is not possible to reproduce\nall the variables of the oral environment.14",
+    "source_ref": null,
+    "note": "two halves, both addressed: (1) loading studies on extracted teeth, stated by the inclusion criteria (in vitro studies, natural central incisors) and «the strength test was performed by application of an increasing static load»; (2) the in vitro result does not necessarily match the oral environment, stated by the quoted sentence. The «لزوماً» qualifier matches the source's plain limitation and adds no hedge on the finding. Neither half is stated firmer, wider or backwards"
+   }
+  ],
+  "counts": {
+   "matches": 7,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 1,
+   "not_assessable": 0,
+   "author_view": 1,
+   "not_a_claim": 3
+  },
+  "assessable": 7,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": false,
+  "source_conclusion": "Between the palatal chamfer and butt joint preparation designs, no statis- tical difference in ceramic fractures was observed.",
+  "fact_fa": "از ۷ ادعایی که منبع به آن پرداخته‌اند، ۷ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "FULL_TEXT",
+  "claims": [
+   {
+    "id": "u8",
+    "claim_quote": "احتمالاً بسیاری از توصیه‌های موجود بر اساس تجربهٔ بالینی یا گزارش‌های موردی شکل گرفته‌اند [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "In retrospect, many recommenda-\ntions for the incisal preparation design are likely based on either clinical experience or anecdotal\nreports.",
+    "source_ref": null,
+    "note": "hedge level preserved: likely ↔ احتمالاً"
+   },
+   {
+    "id": "u9",
+    "claim_quote": "طرح‌های تراش لبهٔ اینسایزال به دو گروه اصلی تقسیم می‌شوند [2]:",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Incisal preparation can be divided into 2 broad categories: overlap and nonoverlap.",
+    "source_ref": null,
+    "note": "ends in a colon but states its own finding (a number of groups), so it is not a signpost"
+   },
+   {
+    "id": "u10",
+    "claim_quote": "Non-overlap: لبهٔ اینسایزال پوشانده نمی‌شود و سرامیک به آن امتداد پیدا نمی‌کند [2].",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "the source names the nonoverlap category and assigns window and feathered-edge to it, but nowhere defines it as the incisal edge left uncovered with the ceramic not extending onto it; read: introduction (categories, Figure 1), nonoverlap section, Discussion"
+   },
+   {
+    "id": "u11",
+    "claim_quote": "Overlap: لبهٔ اینسایزال کوتاه می‌شود و سرامیک روی لبه امتداد پیدا می‌کند [2].",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "the source names the overlap category and lists its advantages, but gives no definition of it as edge reduction with the ceramic extending over the edge; read: introduction, overlap section, Discussion"
+   },
+   {
+    "id": "u12",
+    "claim_quote": "چهار طرح اصلی برای آماده‌سازی این ناحیه وجود دارد [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Four common\nincisal preparation designs that have been described are the window (or intraenamel), the feathered\nedge, the palatal chamfer (or overlapped), and the butt joint (or incisal bevel) (Figure 1).",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u15",
+    "claim_quote": "بنابراین در گروه Non-overlap قرار می‌گیرد [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The\nwindow and the feathered-edge preparation designs belong to the nonoverlap category, and the butt\njoint and the palatal chamfer designs belong to the overlap category.",
+    "source_ref": null,
+    "note": "inference judged on its conclusion: window belongs to nonoverlap"
+   },
+   {
+    "id": "u16",
+    "claim_quote": "مزیت این روش، فراهم کردن ضخامت کافی سرامیک در نزدیکی لبهٔ اینسایزال و حفظ ارتباط طبیعی دندان با دندان مقابل در هدایت اینسایزال (Incisal guidance) است [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Ben-Amar 5 suggested the use of window incisal preparation design as this\nwill result in acceptable thickness of ceramic of 0.4 to 0.7 mm near the incisal edge, decrease the risk\nof experiencing porcelain fracture and wear of opposing teeth, and will not interfere with incisal\nguidance.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u19",
+    "claim_quote": "به همین دلیل، این طرح کاربرد محدودی دارد [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "However, it had not been widely adopted 55 for various reasons such as the difﬁculty in\nmasking the ceramic ﬁnish line, 14 and the risk of experiencing chipping of the unsupported enamel\non the incisal edges.",
+    "source_ref": null,
+    "note": "inference judged on its conclusion: limited adoption"
+   },
+   {
+    "id": "u20",
+    "claim_quote": "تصویر ۱. طرح ویندو: سرامیک فقط سطح لبیال را می‌پوشاند و لبهٔ اینسایزال دست‌نخورده باقی می‌ماند [2].",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "the source names the window (intraenamel) design and places it in nonoverlap, but never states that the ceramic covers only the labial surface with the incisal edge untouched; Figure 1 caption only names the panels"
+   },
+   {
+    "id": "u21",
+    "claim_quote": "منبع: Chai و همکاران، 2018، شکل 1 (پنل A)؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "figure credit line"
+   },
+   {
+    "id": "u24",
+    "claim_quote": "در نتیجه، لبهٔ نهایی دندان ترکیبی از مینا و سرامیک خواهد بود [1,2].",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "inference conclusion (final edge made of enamel and ceramic) is not stated in the feathered-edge section or elsewhere"
+   },
+   {
+    "id": "u25",
+    "claim_quote": "در بعضی منابع، این طرح برای بیمارانی با اوربایت نرمال و همچنین برای جلوگیری از تماس مستقیم سرامیک با دندان مقابل پیشنهاد شده است [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "This nonoverlap incisal preparation design has been\nrecommended for patients with normal overbite 3,26 and to avoid direct contact of ceramic veneers\nwith their antagonistic tooth structure.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u27",
+    "claim_quote": "احتمال چیپ شدن سرامیک، تغییر رنگ مارجین و تطابق نامناسب آن نیز در این طرح بیشتر است [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Other problems reported also\ninclude marginal discoloration and poor marginal adaptation.",
+    "source_ref": null,
+    "note": "chipping for feathered-edge is stated hedged by other authors (may result in ... high risk of experiencing ceramic chipping) and plainly by Nordbø and Christensen (was the main reason for ceramic chipping)"
+   },
+   {
+    "id": "u29",
+    "claim_quote": "این نیروها در لبهٔ لمینیت وارد می‌شوند و می‌توانند تمایل به جدا کردن سرامیک از لبهٔ دندان داشته باشند [2].",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "the source says only that feathered-edge veneers may be subjected to peel and shear forces during protrusive guidance; where the forces act and that they tend to separate the ceramic from the edge are not stated"
+   },
+   {
+    "id": "u30",
+    "claim_quote": "تصویر ۲. طرح فدرد اج: تراش تا لبهٔ اینسایزال ادامه دارد، اما طول دندان کاهش پیدا نمی‌کند، مگر اینکه مینای باقی‌مانده در لبه بیش از حد نازک باشد [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Reduction of the unsupported incisal edge is only required\nif the remaining incisal enamel is too thin.",
+    "source_ref": null,
+    "note": "the half saying the preparation extends to the incisal edge is not addressed"
+   },
+   {
+    "id": "u31",
+    "claim_quote": "منبع: Chai و همکاران، 2018، شکل 1 (پنل B)؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "figure credit line"
+   },
+   {
+    "id": "u33",
+    "claim_quote": "در این طرح، لبهٔ اینسایزال کوتاه می‌شود و سرامیک روی سطح صاف ایجادشده قرار می‌گیرد، بدون اینکه تراش به سطح پالاتال امتداد پیدا کند [1,2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Most of the early anecdotal reports advocated the incisal bevel preparation\n(butt joint) with 0.5- to 1-mm incisal reduction.",
+    "source_ref": null,
+    "note": "incisal reduction is stated; the flat seat and the absence of palatal extension are not addressed"
+   },
+   {
+    "id": "u34",
+    "claim_quote": "بات جوینت از نظر آماده‌سازی ساده است و مسیر نشست لمینیت از سمت فاشیال به پالاتال است [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The authors\nfurther elaborated that the butt joint incisal preparation design was favorable compared with the\npalatal chamfer preparation design for a number of reasons which included its simpler preparation,\nfaciopalatal path of insertion, increased fracture strength, low risk of developing a fracture of thin\nunsupported palatal ceramic ledges, improved esthetics at incisal one-third of veneers, favorable\nbonding to exposed enamel prisms, easier impression, and easier identiﬁcation of the ﬁnish line\non the model.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u36",
+    "claim_quote": "مزیت دیگر این طرح، حذف لبهٔ نازک سرامیکی در سمت پالاتال است؛ لبه‌ای که می‌تواند مستعد شکست باشد [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The authors\nfurther elaborated that the butt joint incisal preparation design was favorable compared with the\npalatal chamfer preparation design for a number of reasons which included its simpler preparation,\nfaciopalatal path of insertion, increased fracture strength, low risk of developing a fracture of thin\nunsupported palatal ceramic ledges, improved esthetics at incisal one-third of veneers, favorable\nbonding to exposed enamel prisms, easier impression, and easier identiﬁcation of the ﬁnish line\non the model.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u37",
+    "claim_quote": "تصویر ۳. طرح بات جوینت: لبهٔ اینسایزال کوتاه می‌شود و سرامیک روی سطح صاف آن قرار می‌گیرد [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Most of the early anecdotal reports advocated the incisal bevel preparation\n(butt joint) with 0.5- to 1-mm incisal reduction.",
+    "source_ref": null,
+    "note": "the flat seat half is not addressed"
+   },
+   {
+    "id": "u38",
+    "claim_quote": "منبع: Chai و همکاران، 2018، شکل 1 (پنل D)؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "figure credit line"
+   },
+   {
+    "id": "u40",
+    "claim_quote": "در این طرح، علاوه بر کوتاه کردن لبهٔ اینسایزال، تراش به سطح پالاتال هم گسترش پیدا می‌کند و با یک چمفر در این ناحیه به پایان می‌رسد [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Peumans and colleagues 67 reported that 21% of\nall the ceramic veneers had fracture lines, seen more commonly on the palatal aspect from the\nlong and thin palatal extension (palatal chamfer) and on the facial and cervical aspect of the\nveneers, and 2% showed minor chipping of incisal ceramic.",
+    "source_ref": null,
+    "note": "the source equates palatal chamfer with a palatal extension; Table 2 lists palatal chamfer with incisal reduction"
+   },
+   {
+    "id": "u41",
+    "claim_quote": "این روش برای دندان‌هایی با لبهٔ اینسایزال نازک در جهت باکولینگوال، یا مواردی که قرار است طول تاج افزایش پیدا کند، پیشنهاد شده است [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Garber 6,7 advocated the palatal chamfer preparation design if the\nincisal edges are thin buccolingually or when an increase in crown length is desired.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u42",
+    "claim_quote": "طرفداران این طرح معتقدند امتداد تراش به سمت پالاتال، سطح باند بیشتری فراهم می‌کند و ضخامت سرامیک در ناحیهٔ لبه را افزایش می‌دهد [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Garber pro-\nposed that the palatal chamfer design increases the surface area for bonding and avoids a sharp angle\nwhich may propagate cracks.",
+    "source_ref": null,
+    "note": "thickness half: the source says palatal chamfer provides adequate ceramic thickness at the incisal edge (Sheets and Taniguchi), a neighbouring proposition rather than an increase; treated as silent"
+   },
+   {
+    "id": "u43",
+    "claim_quote": "تصویر ۴. طرح پالاتال چمفر: سرامیک از لبهٔ اینسایزال به سطح پالاتال امتداد پیدا می‌کند [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Peumans and colleagues 67 reported that 21% of\nall the ceramic veneers had fracture lines, seen more commonly on the palatal aspect from the\nlong and thin palatal extension (palatal chamfer) and on the facial and cervical aspect of the\nveneers, and 2% showed minor chipping of incisal ceramic.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u44",
+    "claim_quote": "منبع: Chai و همکاران، 2018، شکل 1 (پنل C)؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "figure credit line"
+   },
+   {
+    "id": "u45",
+    "claim_quote": "به‌طور کلی، در طرح‌های دارای پوشش اینسایزال، یعنی بات جوینت و پالاتال چمفر، چند مزیت مطرح است: فینیش‌لاین بهتر پنهان می‌شود، امکان ایجاد ضخامت بیشتر سرامیک در لبه فراهم می‌شود، مسیر نشستن لمینیت مشخص‌تر است و بازسازی شفافیت طبیعی لبهٔ اینسایزال آسان‌تر خواهد بود [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The advantages of incisal overlap include\nmasking of the otherwise noticeable incisal ﬁnish line, thicker ceramic and reinforcement of incisal\nedge, and positive seating of ceramic veneers.",
+    "source_ref": null,
+    "note": "translucency is stated in the Seebach sentence"
+   },
+   {
+    "id": "u55",
+    "claim_quote": "روش دیگر، تحلیل اجزای محدود (Finite Element Analysis) است که با شبیه‌سازی کامپیوتری، نحوهٔ توزیع تنش در دندان و سرامیک را بررسی می‌کند [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Stress ana-\nlyses of ceramic veneers has been conducted via photoelastic analysis 38,50 and ﬁnite element\nanalysis.",
+    "source_ref": null,
+    "note": "computer simulation is not addressed"
+   },
+   {
+    "id": "u79",
+    "claim_quote": "نتایج تحلیل اجزای محدود نیز نشان داده‌اند که پالاتال چمفر بلند می‌تواند بیشترین تمرکز تنش را روی بخش نازک سرامیک در ناحیهٔ تقعر پالاتال ایجاد کند [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Magne and Douglas, 51 through ﬁnite element analysis, showed that a long palatal\nchamfer margin places the area of maximum stress concentration on the thin unsupported ceramic\nat the palatal concavity of maxillary anterior teeth.",
+    "source_ref": null,
+    "note": "می‌تواند read as a capability shown by the study, not as may"
+   },
+   {
+    "id": "u81",
+    "claim_quote": "بخشی از این اختلاف ممکن است به تفاوت روش‌های مدل‌سازی و شرایط آزمایش مربوط باشد [2].",
+    "verdict": "AUTHOR_VIEW",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "hedged explanation of a finding (ممکن است), F1 line 2(c)"
+   },
+   {
+    "id": "u84",
+    "claim_quote": "البته باید توجه داشت که بیشتر این مطالعات گذشته‌نگر بوده‌اند و دورهٔ پیگیری آن‌ها کوتاه‌مدت یا میان‌مدت بوده است [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Most of the clinical\nstudies were short to medium term, and were retrospective in nature.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u91",
+    "claim_quote": "مقدار پیشنهادی برای کاهش لبهٔ اینسایزال معمولاً بین 0.5 تا 2 میلی‌متر است و در بیشتر موارد، کاهش بیش از 2 میلی‌متر ضرورت ندارد [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Not only that but the amount of\nincisal reduction varies widely from 0.5 millimeter 1 to 2 mm.",
+    "source_ref": null,
+    "note": "second half matches More than 2-mm incisal reduction is rarely required"
+   },
+   {
+    "id": "u93",
+    "claim_quote": "این مارجین نباید روی نقاط تماس اکلوزالی در سنتریک استاپ‌ها (Centric stops) قرار بگیرد؛ زیرا چنین موقعیتی می‌تواند احتمال چیپ شدن لبهٔ سرامیک را افزایش دهد [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Placement of\npalatal ﬁnish lines at centric stops increases the risk of experiencing incisal edge chipping.",
+    "source_ref": null,
+    "note": "instruction judged on the reported unfavourable effect of the avoided action (F2-iii way 2)"
+   },
+   {
+    "id": "u94",
+    "claim_quote": "بنابراین، تعیین محل پایان سرامیک باید با در نظر گرفتن وضعیت اکلوژن انجام شود [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Placement of\npalatal ﬁnish lines at centric stops increases the risk of experiencing incisal edge chipping.",
+    "source_ref": null,
+    "note": "the recommendation by other authors (according to morphologic and functional requirements) is attributed to others and governs nothing; judged on the reported effects of occlusal contacts on fracture"
+   },
+   {
+    "id": "u97",
+    "claim_quote": "در بعضی شرایط اکلوزالی نیز طراحی متفاوتی پیشنهاد می‌شود [2]:",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "colon introduction; the following units state the claims"
+   },
+   {
+    "id": "u98",
+    "claim_quote": "کراس‌بایت قدامی یا اوربایت عمیق از نوع Class II Division 2: پوشش گسترده‌تر لبهٔ اینسایزال پیشنهاد شده است [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Calamia 1 proposed that restorations with\nextended coverage should be considered in cases of anterior crossbite or deep overbite (Class II\nDivision 2 malocclusion), and veneers should be placed on both maxillary and mandibular arches\nfor patients with edge-to-edge occlusion.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u99",
+    "claim_quote": "اکلوژن لبه‌به‌لبه (Edge-to-edge): قرار دادن لمینیت در هر دو فک پیشنهاد شده است [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Calamia 1 proposed that restorations with\nextended coverage should be considered in cases of anterior crossbite or deep overbite (Class II\nDivision 2 malocclusion), and veneers should be placed on both maxillary and mandibular arches\nfor patients with edge-to-edge occlusion.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u110",
+    "claim_quote": "منبع: شکل ساخته‌شده توسط دنت‌کست بر اساس داده‌های [2] و [4].",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "figure credit line"
+   },
+   {
+    "id": "u111",
+    "claim_quote": "شایع‌ترین محل شکست سرامیک، لبهٔ اینسایزال است [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Clinical studies have identiﬁed that incisal ceramic is the most common\nlocation of ceramic fracture.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u112",
+    "claim_quote": "در لمینیت‌هایی با طرح پالاتال چمفر نیز ترک‌ها بیشتر در امتداد بخش بلند و نازک چمفر در سطح پالاتال دیده شده‌اند [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Peumans and colleagues 67 reported that 21% of\nall the ceramic veneers had fracture lines, seen more commonly on the palatal aspect from the\nlong and thin palatal extension (palatal chamfer) and on the facial and cervical aspect of the\nveneers, and 2% showed minor chipping of incisal ceramic.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u113",
+    "claim_quote": "تصویر ۷. انواع ترک و شکستگی در لمینیت سرامیکی: ترک مخروطی بیرونی (O) و درونی (I)، ترک میانی (M)، ترک مخروطی ناقص (P)، چیپ شدن لبه (C) و ترک‌های شعاعی (R) در سطح سمان [2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Schematic diagram depicting various fracture modes in ceramic veneers: axisymmetric outer (O) and inner (I)\ncone cracks, median (M) cracks, partial (P) cone cracks, edge chipping (C) cracks, and radial (R) cracks at cementation\nsurface.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u114",
+    "claim_quote": "منبع: Chai و همکاران، 2018، شکل 3؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "figure credit line"
+   },
+   {
+    "id": "u132",
+    "claim_quote": "شواهد آزمایشگاهی تا حدی به نفع طرح بات جوینت هستند؛ زیرا در مقایسه با دندان تراش‌نخورده، کاهش معنی‌داری در استحکام دندان نشان نداده و از ایجاد یک لبهٔ نازک سرامیکی در ناحیهٔ تقعر پالاتال جلوگیری می‌کند [1,2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The evidence seems to support the use of butt joint over palatal chamfer\nincisal preparation design.",
+    "source_ref": null,
+    "note": "hedge level preserved (seems ↔ تا حدی); reason halves match comparable with the control teeth (Castelnuovo) and low risk of developing a fracture of thin unsupported palatal ceramic ledges"
+   },
+   {
+    "id": "u133",
+    "claim_quote": "البته این نتایج از مطالعات بارگذاری روی دندان‌های کشیده‌شده به دست آمده‌اند و الگوی شکست در شرایط آزمایشگاهی لزوماً با آنچه در محیط دهان اتفاق می‌افتد یکسان نیست [1,2].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Various authors have expressed concerns regarding the load-to-failure testing\nmethodology because the fracture mode of ceramic restorations in vitro does not correlate to the\nclinical failure mechanism.",
+    "source_ref": null,
+    "note": "Two halves. The failure-pattern half is stated by the quoted sentence: the in vitro fracture mode does not correlate to the clinical failure mechanism. «لزوماً یکسان نیست» is weaker than «does not correlate» and agrees in direction. «لزوماً» is not on F2-ii's closed hedge list. It is also consistent with «Under appropriate conditions, the fracture modes seen in clinically failed restorations can be reproduced in in vitro studies». The extracted-teeth half points through «این نتایج» to an earlier unit that is not in this call. Table 2 lists «Extracted maxillary central incisors» for most studies, but also typodont teeth and acrylic replicas, so this half is not decisive and is noted, not scored."
+   },
+   {
+    "id": "u134",
+    "claim_quote": "از نظر بالینی نیز هنوز شواهد کافی برای اعلام برتری قطعی یک طرح تراش وجود ندارد [2,4,5].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Clinical evidence\ndoes not show superiority of 1 incisal preparation design over the other.",
+    "source_ref": null,
+    "note": ""
+   }
+  ],
+  "counts": {
+   "matches": 32,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 5,
+   "not_assessable": 0,
+   "author_view": 1,
+   "not_a_claim": 7
+  },
+  "assessable": 32,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": false,
+  "source_conclusion": "Authors of ﬁnite element analysis studies recommended using a hybrid method, combining both experimental and numerical methods to evaluate failure of a restoration or prosthesis.",
+  "fact_fa": "از ۳۲ ادعایی که منبع به آن پرداخته‌اند، ۳۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۵ جمله‌ی دیگر در منبع نیامده است.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "FULL_TEXT",
+  "claims": [
+   {
+    "id": "u3",
+    "claim_quote": "در قسمت اول دیدیم که مقدار تراش لمینیت را نتیجهٔ نهایی درمان تعیین می‌کند و حفظ مینا مهم‌ترین اصل در آماده‌سازی دندان است [3,5].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The final desired\nposition, color, and shape of the restoration should be the\nmain determinants of the level of reduction.",
+    "source_ref": null,
+    "note": "F3 precedence: the first half (the final result determines the amount of reduction) matches. The second half ranks enamel preservation as «مهم‌ترین اصل». No source sentence ranks it; the source names enamel-saving preparation only among several success keys, so that half is NOT_IN_SOURCE (F2 item 3) and does not decide the verdict."
+   },
+   {
+    "id": "u35",
+    "claim_quote": "همین مسیر نشست ممکن است نشاندن چند لمینیت مجاور را آسان‌تر کند [3].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "They\nalso suggested that the faciopalatal path of insertion allowed\neasier seating of multiple veneers and eliminated the risk for\nfracture of thin, unsupported palatal ceramic ledges.",
+    "source_ref": null,
+    "note": "«همین مسیر نشست» reads through to the faciopalatal path. The hedges match: «ممکن است» against «suggested»."
+   },
+   {
+    "id": "u96",
+    "claim_quote": "اما وقتی هدف افزایش طول تاج است، پوشش اینسایزال اهمیت بیشتری پیدا می‌کند [3].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "However, if it is\ndesired to increase the length of the crown, it is important\nto overlap the incisal edge.",
+    "source_ref": null,
+    "note": "F2-iv: the source reports the same difference. For a colour-only change, incisal overlap «may not be necessary»; when crown length is increased, it «is important»."
+   },
+   {
+    "id": "u119",
+    "claim_quote": "پس از درمان نیز استفاده از اسپلینت اکلوزال (Occlusal guard) می‌تواند به کاهش خطر شکست سرامیک کمک کند [3].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "In these cases,\nan occlusal guard is indicated to assist in the prevention of\npostoperative ceramic fracture (Figures 1–5).",
+    "source_ref": null,
+    "note": "F2-ii item 1 applies. The source attaches the occlusal guard to the bruxism cases («In these cases»). The unit names no such condition but keeps «می‌تواند», so it is a hedged generalization of the stated finding."
+   },
+   {
+    "id": "u122",
+    "claim_quote": "در مواردی که سایش اینسایزال ناشی از براکسیسم خفیف است، اغلب می‌توان با لمینیت سرامیکی طول لبهٔ اینسایزال را بازسازی کرد [3].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "In cases of minor incisal wear owing to bruxism, it is often possible to restore the incisal length using PLVs.",
+    "source_ref": null,
+    "note": "same condition (minor incisal wear from bruxism), same action and outcome, same quantifier (often); the earlier sentence that patients with bruxism may not be ideal candidates for veneers is a neighbouring proposition about candidacy in general and does not contradict this one"
+   },
+   {
+    "id": "u123",
+    "claim_quote": "تصویر ۸. سایش دندان‌های قدامی در بیمار مبتلا به براکسیسم، پیش از درمان [3].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Figure 1 Intraoral view of the patient with worn anterior dentition as a result of bruxism.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u124",
+    "claim_quote": "منبع: Akoğlu Vanlıoğlu و Kulak-Özkan، 2014، شکل 1؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "figure credit and permission line; asserts nothing about the source's content"
+   },
+   {
+    "id": "u125",
+    "claim_quote": "تصویر ۹. همان بیمار پس از بازسازی دندان‌ها با لمینیت سرامیکی [3].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Figure 5 extraoral view of the patient with the new smile line.",
+    "source_ref": null,
+    "note": "The veneer restoration of this patient is shown by the source's Figure 1–5 sequence (Figure 3 and 4 show the ceramic veneers). No single sentence names it."
+   },
+   {
+    "id": "u126",
+    "claim_quote": "منبع: Akoğlu Vanlıoğlu و Kulak-Özkan، 2014، شکل 5؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "figure credit and permission line; asserts nothing about the source's content"
+   },
+   {
+    "id": "u136",
+    "claim_quote": "حفظ مینا، سالم ماندن مارجین، پرهیز از زوایای داخلی تیز و توجه به براکسیسم و عادات بیمار، در دوام درمان اهمیت زیادی دارند [3,5].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Burke30 reported that survival rates\nof CVs are rarely 100%, and there is reasonable evidence\nindicating that a veneer preparation into dentin adversely\naffects survival.",
+    "source_ref": null,
+    "note": "One predicate over a list of subjects, judged as one claim. The source states the durability link for enamel preservation plainly. Bruxism is addressed in a separate sentence («may not be ideal candidates»). Margin integrity and avoiding sharp internal angles are not addressed in this source. Calamia's success-keys sentence is hedged («suggested») and is passed over for the plain sentence (F2-ii)."
+   }
+  ],
+  "counts": {
+   "matches": 8,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 2
+  },
+  "assessable": 8,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": false,
+  "source_conclusion": "No-preparation veneers are indicated for selected cases only, and a larger number of cases require some kind of tooth modification for superior esthetics, patient satisfaction, and better color change without affecting the thickness and emergence profile of the veneer.",
+  "fact_fa": "از ۸ ادعایی که منبع به آن پرداخته‌اند، ۸ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "FULL_TEXT",
+  "claims": [
+   {
+    "id": "u87",
+    "claim_quote": "از طرف دیگر، یک مرور سیستماتیک میزان شکست بیشتری را در لمینیت‌های بدون پوشش اینسایزال گزارش کرده است [4].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "PLVs without incisal coverage had a higher\nfailure rate than PLVs with incisal coverage.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u89",
+    "claim_quote": "بنابراین نمی‌توان صرفاً بر اساس این نتیجه، برتری قطعی طرح‌های دارای پوشش اینسایزال را نتیجه گرفت [4].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Plain percentage is, however, not the appropriate way to compare failure between the\ngroups.",
+    "source_ref": null,
+    "note": "inference judged on its conclusion (F1); the Results sentence stating that a survival analysis comparing both groups was not possible supports the same point"
+   },
+   {
+    "id": "u103",
+    "claim_quote": "در یک مرور سیستماتیک، بقای تجمعی 10 سالهٔ آن 95.5 درصد گزارش شده است [4].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The 10-year estimated cumulative survival\nrate (CSR) of PLVs was 95.5%.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u105",
+    "claim_quote": "بیشتر موارد این دو عارضه در دو سال اول پس از سمان کردن اتفاق می‌افتند [4].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Pooled data from the 2899 PLV2 with information on follow-up in relation to PLV\nfracture (only “cracked” PLVs were not included here) (Table S3) showed that most of\nthe failures due to the occurrence of this complication happened within 2 years after PLV\ncementation.",
+    "source_ref": null,
+    "note": "pointing word «این دو عارضه» read through to fracture and debonding; the debonding sentence (Table S4) states the same 2-year finding"
+   },
+   {
+    "id": "u107",
+    "claim_quote": "نیاز به درمان اندو نیز معمولاً در فاصلهٔ سه تا هفت سال پس از درمان گزارش شده است [4].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Pooled data from the 2773 PLVs with information on follow-up in\nrelation to post-cementation need of endodontic treatment (Table S6) showed that most of\nthe failures due to the occurrence of this complication happened between 3 and 7 years\nafter PLV cementation.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u108",
+    "claim_quote": "همچنین در این مرور سیستماتیک، لمینیت‌های ساخته‌شده از سرامیک‌های غیرفلدسپاتیک در مقایسه با لمینیت‌های فلدسپاتیک، نرخ شکست کمتری داشتند [4].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Non-feldspathic PLVs performed better than feldspathic\nPLVs.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u110",
+    "claim_quote": "منبع: شکل ساخته‌شده توسط دنت‌کست بر اساس داده‌های [2] و [4].",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "figure credit line, asserts nothing about the source"
+   },
+   {
+    "id": "u117",
+    "claim_quote": "در یک مطالعه، میزان شکست لمینیت در بیماران مبتلا به براکسیسم به‌طور معنی‌داری بیشتر بود [4].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Statistical analysis revealed a significantly higher failure rate for PLV restorations in patients\nwho were bruxers.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u134",
+    "claim_quote": "از نظر بالینی نیز هنوز شواهد کافی برای اعلام برتری قطعی یک طرح تراش وجود ندارد [2,4,5].",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "a claim about the state of the evidence across sources [2,4,5] (F2 item 4); Discussion and Conclusions were read: the source states that it did not compare preparation designs beyond incisal coverage, but it nowhere states that the evidence is insufficient to declare one design superior"
+   }
+  ],
+  "counts": {
+   "matches": 7,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 1,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 1
+  },
+  "assessable": 7,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": false,
+  "source_conclusion": "PLVs with incisal coverage and non-feldspathic PLVs presented lower failure rates than PLVs without incisal coverage and feldspathic PLVs, respectively.",
+  "fact_fa": "از ۷ ادعایی که منبع به آن پرداخته‌اند، ۷ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "FULL_TEXT",
+  "claims": [
+   {
+    "id": "u3",
+    "claim_quote": "در قسمت اول دیدیم که مقدار تراش لمینیت را نتیجهٔ نهایی درمان تعیین می‌کند و حفظ مینا مهم‌ترین اصل در آماده‌سازی دندان است [3,5].",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "Two halves, both silent. (1) No sentence states that the amount of preparation is determined by the final treatment outcome. The mock-up/APT sentences describe this study's own protocol only. (2) The ranking 'enamel preservation is the most important principle' is stated by no sentence that ranks it alone. 'Rather, substrate preservation, margin integrity, and avoidance of sharp internal angles remain the most important factors' ranks three factors together against preparation design, which is a different comparison (F2 item 3). 'Preservation of enamel is critical' and 'has emerged as a critical factor' do not rank anything. Sections read: Introduction, Methods 2.2.2, Discussion, Conclusions."
+   },
+   {
+    "id": "u86",
+    "claim_quote": "حفظ بستر مینایی، سالم ماندن مارجین و پرهیز از ایجاد زوایای داخلی تیز اهمیت بیشتری داشتند [5].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Rather, substrate preservation, margin integrity, and avoid-\nance of sharp internal angles remain the most important\nfactors influencing performance.",
+    "source_ref": null,
+    "note": "Same three items ranked in the source's own voice, stated plainly. 'Enamel substrate' narrows 'substrate preservation'; narrowing is not a change."
+   },
+   {
+    "id": "u116",
+    "claim_quote": "براکسیسم یکی از عوامل خطر مهم در درمان با لمینیت شناخته می‌شود [5].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Furthermore, in this study, bruxism, widely recognized as a\nmajor risk factor [9, 37, 51], accounted for several failures, par-\nticularly minor chippings.",
+    "source_ref": null
+   },
+   {
+    "id": "u120",
+    "claim_quote": "البته باید توجه داشت که اسپلینت شبانه در برابر براکسیسم در زمان خواب (Sleep bruxism) مؤثر است، اما بسیاری از بیماران مبتلا به براکسیسم، در بیداری هم دندان‌قروچه یا فشردن دندان‌ها (Awake bruxism) را تجربه می‌کنند و محافظت در برابر آن به این سادگی به دست نمی‌آید [5].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "To prevent sleep bruxism, the rigid\nocclusal splint worn during nocturnal sleep has been shown\nto be an effective method.",
+    "source_ref": null,
+    "note": "The second half (awake bruxism, protection not as easily obtained) is matched by the next sentence of the source: 'However, it should be noted that many bruxism patients also suffer from awake bruxism, for which protection is not as easily obtained.'"
+   },
+   {
+    "id": "u127",
+    "claim_quote": "علاوه بر براکسیسم، بعضی عادات دیگر بیمار هم می‌توانند بر دوام یا نتیجهٔ زیبایی درمان اثر بگذارند [5].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Although patients were advised about the risks as-\nsociated with poor habits such as onychophagy, they were\nsignificant contributing factors, as reported by others [37, 50].",
+    "source_ref": null,
+    "note": "This is a hedged generalization from a stated finding (F2-ii item 1)."
+   },
+   {
+    "id": "u129",
+    "claim_quote": "از طرف دیگر، انجام بلیچینگ پس از سمان کردن لمینیت ممکن است باعث ناهماهنگی رنگ دندان‌های طبیعی با سرامیک شود [5].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Reasons included underlying discoloration of a\nnon- vital tooth and color mismatches due to subsequent tooth\nwhitening conducted outside of the dental office.",
+    "source_ref": null,
+    "note": "This is a hedged generalization from an observed finding (F2-ii item 1), not HEDGE_ADDED."
+   },
+   {
+    "id": "u130",
+    "claim_quote": "به همین دلیل، بهتر است پیش از شروع درمان دربارهٔ این عادات و محدودیت‌های مربوط به آن‌ها با بیمار صحبت شود [5].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Thus, effective\ncommunication with patients about a possible future bleaching\ntreatment can anticipate this type of complication.",
+    "source_ref": null,
+    "note": "This is an inference, judged on its conclusion. The source also reports that patients were advised about the risks of poor habits such as onychophagy."
+   },
+   {
+    "id": "u134",
+    "claim_quote": "از نظر بالینی نیز هنوز شواهد کافی برای اعلام برتری قطعی یک طرح تراش وجود ندارد [2,4,5].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "It is noteworthy that the literature does not strongly support\none preparation design over another in terms of survival [28].",
+    "source_ref": null,
+    "note": "The source itself states this about the literature, so it is compared normally. The source's own finding agrees: no significant survival difference between preparation designs."
+   },
+   {
+    "id": "u136",
+    "claim_quote": "حفظ مینا، سالم ماندن مارجین، پرهیز از زوایای داخلی تیز و توجه به براکسیسم و عادات بیمار، در دوام درمان اهمیت زیادی دارند [3,5].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Rather, substrate preservation, margin integrity, and avoid-\nance of sharp internal angles remain the most important\nfactors influencing performance.",
+    "source_ref": null,
+    "note": "This is one predicate over a list, judged as one claim. Bruxism and habits are supported by 'bruxism, widely recognized as a major risk factor' and 'poor habits such as onychophagy ... were significant contributing factors'."
+   }
+  ],
+  "counts": {
+   "matches": 8,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 1,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 8,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": false,
+  "source_conclusion": "Endodontic treatment, preparation design, and the type of the dual- cure bonding system did not significantly affect the sur- vival of the CLVs.",
+  "fact_fa": "از ۸ ادعایی که منبع به آن پرداخته‌اند، ۸ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ }
+]
