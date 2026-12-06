@@ -1,0 +1,359 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "sharehub",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "آماده‌سازی دندان برای لمینیت سرامیکی | قسمت اول",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "مقدار تراش لمینیت را نتیجهٔ نهایی مورد انتظار تعیین می‌کند، نه یک عدد ثابت. تکنیک APT، عمق تراش لبیال در یک‌سوم جینجیوال، اثر عاج اکسپوزشده بر بقای لمینیت، IDS و آماده‌سازی نواحی سرویکال و پروگزیمال.",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-apt-mockup-guided-preparation.webp",
+     "from": "03-تصاویر/تصاویر.md:10"
+    },
+    "alt_fa": {
+     "value": "تراش لمینیت با تکنیک APT",
+     "from": "03-تصاویر/تصاویر.md:11"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۱. مراحل تکنیک APT: وضعیت اولیه (a)، وکس‌آپ روی کست گچی (b)، ماک‌آپ رزینی در دهان (c)، تراش با فرز دپت‌گیج از روی ماک‌آپ (d)، علامت‌گذاری عمق تراش با مداد پس از برداشتن ماک‌آپ (e) و تراش نهایی (f) [5]. منبع: Etienne و همکاران، 2025، شکل 1؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+     "from": "03-تصاویر/تصاویر.md:12"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "02",
+    "file": {
+     "value": "03-تصاویر/02-diagnostic-mockup.webp",
+     "from": "03-تصاویر/تصاویر.md:20"
+    },
+    "alt_fa": {
+     "value": "ماک‌آپ در دهان",
+     "from": "03-تصاویر/تصاویر.md:21"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۲. ماک‌آپ در دهان برای ارزیابی نتیجهٔ درمان پیش از ساخت لمینیت [3]. منبع: Akoğlu Vanlıoğlu و Kulak-Özkan، 2014، شکل 2؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+     "from": "03-تصاویر/تصاویر.md:22"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "03",
+    "file": {
+     "value": "03-تصاویر/03-gingival-third-depth-dilemma.webp",
+     "from": "03-تصاویر/تصاویر.md:30"
+    },
+    "alt_fa": {
+     "value": "دوراهی تراش در یک‌سوم جینجیوال",
+     "from": "03-تصاویر/تصاویر.md:31"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۳. دوراهی تراش در یک‌سوم جینجیوال انسیزورها (بدون مقیاس دقیق): تراش 0.5 میلی‌متری می‌تواند به عاج برسد (الف)، در حالی که تراش کمتر ممکن است به اورکانتور شدن رستوریشن منجر شود (ب). منبع: شکل ساختهٔ دنت‌کست بر اساس [3].",
+     "from": "03-تصاویر/تصاویر.md:32"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "04",
+    "file": {
+     "value": "03-تصاویر/04-enamel-dentin-after-etching.webp",
+     "from": "03-تصاویر/تصاویر.md:40"
+    },
+    "alt_fa": {
+     "value": "مینا و عاج اکسپوزشده بعد از اچ",
+     "from": "03-تصاویر/تصاویر.md:41"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۴. سطح تراش پس از اچ کردن، شست‌وشو و خشک کردن: مینا (E) و عاج (D) [5]. منبع: Etienne و همکاران، 2025، شکل 3؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+     "from": "03-تصاویر/تصاویر.md:42"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "references",
+   "items": [
+    {
+     "label_fa": "da Costa و همکاران، J Adhes Dent، 2013",
+     "label_en": "",
+     "href": "https://doi.org/10.3290/j.jad.a29587",
+     "from": "04-منبع/منابع.md:35"
+    },
+    {
+     "label_fa": "Chai و همکاران، J Am Dent Assoc، 2018",
+     "label_en": "",
+     "href": "https://doi.org/10.1016/j.adaj.2017.08.031",
+     "from": "04-منبع/منابع.md:36"
+    },
+    {
+     "label_fa": "Akoğlu Vanlıoğlu و Kulak-Özkan، Clin Cosmet Investig Dent، 2014",
+     "label_en": "",
+     "href": "https://doi.org/10.2147/CCIDE.S53209",
+     "from": "04-منبع/منابع.md:37"
+    },
+    {
+     "label_fa": "Alenezi و همکاران، J Clin Med، 2021",
+     "label_en": "",
+     "href": "https://doi.org/10.3390/jcm10051074",
+     "from": "04-منبع/منابع.md:38"
+    },
+    {
+     "label_fa": "Etienne و همکاران، J Esthet Restor Dent، 2025",
+     "label_en": "",
+     "href": "https://doi.org/10.1111/jerd.70016",
+     "from": "04-منبع/منابع.md:39"
+    }
+   ]
+  },
+  "from": "04-منبع/منابع.md:31"
+ },
+ "catalog": {
+  "value": [
+   {
+    "doi": "10.3290/j.jad.a29587",
+    "link_existing": true
+   },
+   {
+    "doi": "10.1016/j.adaj.2017.08.031",
+    "link_existing": true
+   },
+   {
+    "doi": "10.2147/ccide.s53209",
+    "link_existing": true
+   },
+   {
+    "title": "Long-Term Survival and Complication Rates of Porcelain Laminate Veneers in Clinical Studies: A Systematic Review",
+    "file_name": "Long-term survival and complication rates of porcelain laminate veneers in clinical studies - A systematic review.pdf",
+    "topic": "laminate",
+    "topic_path": "laminate",
+    "type": "systematic review",
+    "local_path": "",
+    "file_size": 661268,
+    "key_finding": "Systematic review with survival analysis of 25 clinical studies (6500 porcelain laminate veneers, minimum follow-up 3 years). The 10-year estimated cumulative survival rate was 95.5%; fracture was the most common complication, followed by debonding, both mostly in the first years after cementation.",
+    "clinical_bottom_line": "Porcelain laminate veneers show high 10-year survival; plan for fracture and debonding as the main risks, and note that veneers with incisal coverage and non-feldspathic veneers had lower failure rates in this review.",
+    "drive_link": "https://drive.google.com/file/d/1OLLvyGscMOsBRcZvLYsMgoSG4iy73e0n/view",
+    "status": "linked",
+    "drive_download": "https://drive.google.com/uc?export=download&id=1OLLvyGscMOsBRcZvLYsMgoSG4iy73e0n",
+    "drive_view": "https://drive.google.com/file/d/1OLLvyGscMOsBRcZvLYsMgoSG4iy73e0n/view",
+    "drive_id": "1OLLvyGscMOsBRcZvLYsMgoSG4iy73e0n",
+    "tags": [
+     "topic:laminate",
+     "veneer",
+     "porcelain",
+     "ceramic",
+     "systematic-review",
+     "survival",
+     "complications",
+     "fracture",
+     "esthetic-dentistry",
+     "anterior-region"
+    ],
+    "name_bucket": "meaningful",
+    "semantic_tagged": true,
+    "real_title": "Long-Term Survival and Complication Rates of Porcelain Laminate Veneers in Clinical Studies: A Systematic Review",
+    "doi": "10.3390/jcm10051074",
+    "journal": "Journal of Clinical Medicine",
+    "crossref_year": 2021,
+    "subjects": [],
+    "abstract": "The presented study aimed to assess the survival rate of porcelain laminate veneers (PLV) based on a systematic review of the literature. An electronic search was last updated in February 2021. Eligibility criteria included clinical series of patients rehabilitated with PLVs published in the last 25 years, with a minimum follow-up of 3 years. Survival analysis methods were applied. Twenty-five studies were included, with 6500 PLVs. The 10-year estimated cumulative survival rate (CSR) of PLVs was 95.5%. The 10-year CSR of PLVs when fracture, debonding, occurrence of secondary caries, and need of endodontic treatment were considered as isolated reasons for failure were 96.3%, 99.2%, 99.3%, and 99.0%, respectively. PLVs without incisal coverage had a higher failure rate than PLVs with incisal coverage. Non-feldspathic PLVs performed better than feldspathic PLVs. As a conclusion, the 10-year CSR of PLVs was 95.5%, when fracture, debonding, occurrence of secondary caries, and need of endodontic treatment were considered as reasons for restoration failure. Fracture seems to be most common complication of PLVs, followed by debonding, with both more commonly happening within the first years after PLV cementation. PLVs with incisal coverage and non-feldspathic PLVs presented lower failure rates than PLVs without incisal coverage and feldspathic PLVs.",
+    "display_title": "Long-Term Survival and Complication Rates of Porcelain Laminate Veneers in Clinical Studies: A Systematic Review",
+    "authors": [
+     "Ali Alenezi",
+     "Mohammad Alsweed",
+     "Saleh Alsidrani",
+     "Bruno R. Chrcanovic"
+    ]
+   },
+   {
+    "title": "Survival of Ceramic Veneers: Impact of Dentin Exposure and Tooth Vitality After 1 to 15 Years of Follow-Up",
+    "file_name": "Survival of ceramic veneers - Impact of dentin exposure and tooth vitality after 1 to 15 years of follow-up.pdf",
+    "topic": "laminate",
+    "topic_path": "laminate",
+    "type": "retrospective cohort",
+    "local_path": "",
+    "file_size": 1769627,
+    "key_finding": "Retrospective study of 672 ceramic laminate veneers in 189 patients followed 1 to 15 years: estimated survival was 96.7% on enamel only, 95.3% with less than 30% dentin and 93.9% with more than 30% dentin (GA1 vs GA3 p = 0.033); endodontic treatment, preparation design and resin cement type did not significantly affect survival.",
+    "clinical_bottom_line": "Keep veneer preparations in enamel wherever possible; extensive dentin exposure lowers survival, while endodontic treatment did not significantly affect survival in this cohort.",
+    "drive_link": "https://drive.google.com/file/d/1_4Y7sZXyJcxGpH2_z25uHdVKKP17yDjk/view",
+    "status": "linked",
+    "drive_download": "https://drive.google.com/uc?export=download&id=1_4Y7sZXyJcxGpH2_z25uHdVKKP17yDjk",
+    "drive_view": "https://drive.google.com/file/d/1_4Y7sZXyJcxGpH2_z25uHdVKKP17yDjk/view",
+    "drive_id": "1_4Y7sZXyJcxGpH2_z25uHdVKKP17yDjk",
+    "tags": [
+     "topic:laminate",
+     "veneer",
+     "ceramic",
+     "retrospective",
+     "survival",
+     "dentin-exposure",
+     "enamel-preservation",
+     "immediate-dentin-sealing",
+     "endodontically-treated-teeth",
+     "tooth-preparation"
+    ],
+    "name_bucket": "meaningful",
+    "semantic_tagged": true,
+    "real_title": "Survival of Ceramic Veneers: Impact of Dentin Exposure and Tooth Vitality After 1 to 15 Years of Follow-Up",
+    "doi": "10.1111/jerd.70016",
+    "journal": "Journal of Esthetic and Restorative Dentistry",
+    "crossref_year": 2025,
+    "subjects": [],
+    "abstract": "Objective: This retrospective clinical study aimed to evaluate the survival rates of ceramic laminate veneers in relation to dentin exposure, endodontic treatment, preparation design, and the type of dual-cure resin cement used. Materials and Methods: A total of 672 veneers were placed in 189 patients and followed for 1 to 15 years. Veneer supporting teeth were categorized after etching based on the degree of dentin exposure into three groups: GA1 (enamel only), GA2 (< 30% dentin), and GA3 (> 30% dentin). Additional variables included endodontic treatment, preparation design, and the resin cement system used. Kaplan–Meier survival analysis, Log-Rank tests (α = 0.05), and Odds Ratios (ORs) were computed. All procedures were performed by a single clinician, veneers were fabricated by a single ceramist, and the study was performed by a different, single examiner. Results: The cumulative 15-year estimated survival rate was 96%, mean survival 5.98 years. Veneers in the GA1 group showed an estimated survival rate of 96.7%, compared to 95.3% in GA2 and 93.9% in GA3. A statistically significant difference was found between GA1 and GA3 (p = 0.033). Endodontically treated teeth and those with dentin exposure exhibited higher risks of failure (OR = 1.68 and 3.47, respectively). Endodontic treatment, preparation design, and resin cement type did not significantly affect survival (p > 0.05). Conclusions: The extent of dentin exposure significantly impacts the survival of bonded ceramic veneers after 1 to 15 years of follow-up. Preservation of enamel is critical for optimizing outcomes. Clinical Significance: These findings suggest that meticulous patient selection, preparation techniques, optimal bonding protocols, and bonding exclusively to enamel, whenever possible, are essential for ensuring the clinical success of CLV bonded with dual-cured resin.",
+    "display_title": "Survival of Ceramic Veneers: Impact of Dentin Exposure and Tooth Vitality After 1 to 15 Years of Follow-Up",
+    "authors": [
+     "Olivier Etienne",
+     "Caroline Jiamiao Wang",
+     "Rim Bourgi",
+     "Dominique Watzki",
+     "Tatiana Roman"
+    ]
+   }
+  ],
+  "from": "04-منبع/کاتالوگ.json"
+ },
+ "landing_credit": {
+  "value": null,
+  "from": "default: the founder"
+ },
+ "hashtags": {
+  "value": [
+   "#مرور_منابع",
+   "#لمینیت_سرامیکی",
+   "#تراش_لمینیت",
+   "#حفظ_مینا",
+   "#موک_آپ",
+   "#کنترل_عمق",
+   "#IDS",
+   "#دندان_اندوشده"
+  ],
+  "from": "07-ورودی‌ها.md:14"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "esthetic",
+   "subtopic": "veneers-laminates",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:11"
+ },
+ "pulse": {
+  "value": {
+   "text": null,
+   "link_phrase": "آماده‌سازی دندان برای لمینیت سرامیکی | قسمت اول"
+  },
+  "from": "07-ورودی‌ها.md:19"
+ },
+ "keywords": {
+  "value": [
+   "تراش لمینیت سرامیکی",
+   "عمق تراش لبیال",
+   "تکنیک APT",
+   "ماک‌آپ و وکس‌آپ",
+   "ایندکس سیلیکونی",
+   "فرز دپت‌گیج",
+   "ضخامت مینا در یک‌سوم جینجیوال",
+   "عاج اکسپوزشده",
+   "Immediate Dentin Sealing",
+   "لمینیت روی دندان اندو شده",
+   "آماده‌سازی سرویکال لمینیت",
+   "آماده‌سازی پروگزیمال لمینیت"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "لمینیت سرامیکی",
+    "href": "/glossary/laminate-veneer.html",
+    "from": "11-لینک‌های-گلاسری.md:12"
+   },
+   {
+    "phrase": "امرجنس پروفایل",
+    "href": "/glossary/emergence-profile.html",
+    "from": "11-لینک‌های-گلاسری.md:13"
+   },
+   {
+    "phrase": "IDS",
+    "href": "/glossary/immediate-dentin-sealing.html",
+    "from": "11-لینک‌های-گلاسری.md:14"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:8"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [],
+  "from": "default: no frozen 4.9 selection — nothing is added (queue-route: 4.9 only a frozen choice)"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
