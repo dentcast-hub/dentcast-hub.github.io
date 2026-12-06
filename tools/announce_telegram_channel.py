@@ -155,7 +155,7 @@ def first_added_sha(path):
 
 def build_message(title, description, url, footer=None):
     """Title (bold) + one-line description + link, then the optional footer:
-    sentence on one line, its link on the next — the raw URL, or, when the
+    sentence (bold) on one line, its link on the next — the raw URL, or, when the
     founder set a display name, that name as a clickable link. HTML parse mode with
     everything escaped: a Persian title containing & or < would otherwise make
     Telegram reject the whole send with a 400 and the item would vanish."""
@@ -169,7 +169,7 @@ def build_message(title, description, url, footer=None):
                     f'{html.escape(footer["label"])}</a>')
         else:
             link = html.escape(footer["url"])
-        lines.append(f"{html.escape(footer['text'])}\n{link}")
+        lines.append(f"<b>{html.escape(footer['text'])}</b>\n{link}")
     return "\n\n".join(lines)
 
 
