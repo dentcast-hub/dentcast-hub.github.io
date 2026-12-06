@@ -427,7 +427,7 @@
     "#Implant"
    ],
    "co_tags": [],
-   "count": 97,
+   "count": 98,
    "content_ids": [
     "episodes/episode-23",
     "episodes/episode-24",
@@ -525,7 +525,8 @@
     "sharehub/share-35",
     "chairside/chairside-42",
     "chairside/chairside-44",
-    "notecast/episode-45"
+    "notecast/episode-45",
+    "sharehub/share-68"
    ]
   },
   {
@@ -623,7 +624,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 58,
+   "count": 59,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -682,7 +683,8 @@
     "sharehub/share-64",
     "sharehub/share-65",
     "sharehub/share-66",
-    "sharehub/share-67"
+    "sharehub/share-67",
+    "sharehub/share-68"
    ]
   },
   {
@@ -6224,6 +6226,34 @@
    ]
   },
   {
+   "key": "جراحی_ایمپلنت",
+   "tag": "#جراحی_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "مرحله‌ی جراحیِ کاشت.",
+   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
+   "aliases": [
+    "implant surgery",
+    "جراحی کاشت",
+    "کاشت ایمپلنت",
+    "سرجری ایمپلنت",
+    "implant placement",
+    "کاشت فیکسچر"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "episodes/episode-130-1",
+    "episodes/episode-147-8",
+    "episodes/episode-150",
+    "litecast/lite-CAST8",
+    "litecast/lite-CAST13",
+    "sharehub/share-9",
+    "sharehub/share-68"
+   ]
+  },
+  {
    "key": "جستجوپذیری_محتوا",
    "tag": "#جستجوپذیری_محتوا",
    "domain": "web",
@@ -6883,6 +6913,33 @@
    ]
   },
   {
+   "key": "ایمپلنت_دیجیتال",
+   "tag": "#ایمپلنت_دیجیتال",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "جریانِ کارِ دیجیتالِ ایمپلنت، از اسکن تا طراحی.",
+   "use_when": "مقاله در همین جریان کار تصمیم بگیرد.",
+   "aliases": [
+    "digital implant",
+    "ایمپلنت دیجیتالی",
+    "دیجیتال ایمپلنت",
+    "digital implant workflow",
+    "ایمپلنتولوژی دیجیتال",
+    "digital implantology"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "episodes/episode-104",
+    "episodes/episode-133",
+    "litecast/lite-CAST9",
+    "sharehub/share-2",
+    "litecast/lite-CAST14",
+    "sharehub/share-68"
+   ]
+  },
+  {
    "key": "بقای_رستوریشن",
    "tag": "#بقای_رستوریشن",
    "domain": null,
@@ -7023,33 +7080,6 @@
     "dentai/dentai-31",
     "insight/insight-82",
     "notecast/episode-45"
-   ]
-  },
-  {
-   "key": "جراحی_ایمپلنت",
-   "tag": "#جراحی_ایمپلنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "مرحله‌ی جراحیِ کاشت.",
-   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
-   "aliases": [
-    "implant surgery",
-    "جراحی کاشت",
-    "کاشت ایمپلنت",
-    "سرجری ایمپلنت",
-    "implant placement",
-    "کاشت فیکسچر"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "episodes/episode-130-1",
-    "episodes/episode-147-8",
-    "episodes/episode-150",
-    "litecast/lite-CAST8",
-    "litecast/lite-CAST13",
-    "sharehub/share-9"
    ]
   },
   {
@@ -7911,32 +7941,6 @@
     "notecast/episode-5",
     "sharehub/share-23",
     "sharehub/share-66"
-   ]
-  },
-  {
-   "key": "ایمپلنت_دیجیتال",
-   "tag": "#ایمپلنت_دیجیتال",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "جریانِ کارِ دیجیتالِ ایمپلنت، از اسکن تا طراحی.",
-   "use_when": "مقاله در همین جریان کار تصمیم بگیرد.",
-   "aliases": [
-    "digital implant",
-    "ایمپلنت دیجیتالی",
-    "دیجیتال ایمپلنت",
-    "digital implant workflow",
-    "ایمپلنتولوژی دیجیتال",
-    "digital implantology"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "episodes/episode-104",
-    "episodes/episode-133",
-    "litecast/lite-CAST9",
-    "sharehub/share-2",
-    "litecast/lite-CAST14"
    ]
   },
   {
@@ -19272,6 +19276,27 @@
    ]
   },
   {
+   "key": "جراحی_فلپ_لس",
+   "tag": "#جراحی_فلپ‌لس",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "کاشت ایمپلنت بدون کنار زدن فلپ مخاطی‌پریوستی، از راه پانچ یا برش کوچک بافت نرم، معمولاً با برنامه‌ریزی سه‌بعدی و گاید.",
+   "use_when": "مطلب تصمیم میان باز کردن فلپ و کاشت فلپ‌لس، یا پیامد این انتخاب (درد، تورم، شرایط کاندید بودن) را بحث می‌کند.",
+   "aliases": [
+    "flapless surgery",
+    "flapless implant placement",
+    "فلپ لس",
+    "فلپلس",
+    "جراحی بدون فلپ"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 1,
+   "content_ids": [
+    "sharehub/share-68"
+   ]
+  },
+  {
    "key": "جستجوی_محلی",
    "tag": "#جستجوی_محلی",
    "domain": "web",
@@ -24493,6 +24518,7 @@
   "esthetic crown lengthening": "افزایش طول تاج",
   "excessive gingival display": "لبخند لثه ای",
   "extraction and replacement": "کشیدن و ایمپلنت",
+  "flapless implant placement": "جراحی فلپ لس",
   "high translucency zirconia": "نسل زیرکونیا",
   "implant abutment interface": "کانکشن ایمپلنت",
   "implant abutment selection": "انتخاب اباتمنت",
@@ -25805,6 +25831,7 @@
   "familiar patient": "بیمار آشنا",
   "fixed detachable": "پروتز هیبرید",
   "fixed prosthesis": "پروتز ثابت",
+  "flapless surgery": "جراحی فلپ لس",
   "flexible denture": "دندان مصنوعی ژله ای",
   "framework design": "طراحی فریم ورک",
   "generalisability": "تعمیم پذیری",
@@ -26822,6 +26849,7 @@
   "جابه جایی دیسک": "داخل کپسولی",
   "جای خالی دندان": "جایگزینی دندان",
   "جایگاه در گوگل": "رتبه بندی گوگل",
+  "جراحی بدون فلپ": "جراحی فلپ لس",
   "جعبه پروگزیمال": "باکس پروگزیمال",
   "جنریشن باندینگ": "نسل باندینگ",
   "حرکات اکسنتریک": "حرکات اکسکورسیو",
@@ -30106,6 +30134,7 @@
   "سیگار": "دخانیات",
   "شولدر": "فینیش لاین",
   "فلوبل": "کامپوزیت فلو",
+  "فلپلس": "جراحی فلپ لس",
   "قاشقک": "تری قالبگیری",
   "قلیان": "دخانیات",
   "لمینت": "لمینیت سرامیکی",

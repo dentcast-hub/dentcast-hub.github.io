@@ -843,5 +843,54 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "sharehub/share-68": {
+    "queue_ref": "queue/39-sharehub-digital-guided-implant-pain-swelling",
+    "record_sha256": "1dd883bd300914c4e154c53952a18cad551a44b0a3a8bb2ee3d80069504e7536",
+    "installed_at": "2026-12-06",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [
+        "u1",
+        "u2",
+        "u3",
+        "u4",
+        "u5",
+        "u6",
+        "u7",
+        "u8",
+        "u9",
+        "u10",
+        "u11",
+        "u17",
+        "u18",
+        "u23",
+        "u31",
+        "u32",
+        "u33",
+        "u34",
+        "u35",
+        "u36",
+        "u58",
+        "u59",
+        "u60",
+        "u62",
+        "u63",
+        "u64",
+        "u65",
+        "u67",
+        "u68",
+        "u69"
+      ],
+      "dropped": []
+    }
   }
 }
