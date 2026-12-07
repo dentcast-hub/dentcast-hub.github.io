@@ -542,7 +542,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 65,
+   "count": 66,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -608,7 +608,8 @@
     "chairside/chairside-66",
     "chairside/chairside-67",
     "chairside/chairside-68",
-    "chairside/chairside-69"
+    "chairside/chairside-69",
+    "chairside/chairside-70"
    ]
   },
   {
@@ -927,6 +928,84 @@
    ]
   },
   {
+   "key": "کیس_بالینی",
+   "tag": "#کیس_بالینی",
+   "domain": "brand",
+   "words": 2,
+   "definition": "گزارش یک کیس واقعی، از شرح مراجعه تا تصمیم.",
+   "use_when": "روی مدخل‌هایی که ساختارشان گزارش کیس است.",
+   "aliases": [
+    "ویزیت کلینیکی",
+    "گزارش کیس",
+    "clinical case",
+    "کیس کلینیکی",
+    "مورد بالینی"
+   ],
+   "variants": [
+    "#ویزیت_کلینیکی",
+    "#گزارش_کیس"
+   ],
+   "co_tags": [],
+   "count": 55,
+   "content_ids": [
+    "chairside/chairside-1",
+    "chairside/chairside-2",
+    "chairside/chairside-3",
+    "chairside/chairside-4",
+    "chairside/chairside-5",
+    "chairside/chairside-6",
+    "chairside/chairside-7",
+    "chairside/chairside-8",
+    "chairside/chairside-9",
+    "chairside/chairside-10",
+    "chairside/chairside-11",
+    "chairside/chairside-12",
+    "chairside/chairside-13",
+    "chairside/chairside-14",
+    "chairside/chairside-15",
+    "chairside/chairside-16",
+    "chairside/chairside-17",
+    "chairside/chairside-18",
+    "chairside/chairside-19",
+    "chairside/chairside-20",
+    "chairside/chairside-21",
+    "chairside/chairside-22",
+    "chairside/chairside-23",
+    "chairside/chairside-24",
+    "chairside/chairside-25",
+    "chairside/chairside-26",
+    "chairside/chairside-27",
+    "chairside/chairside-28",
+    "chairside/chairside-29",
+    "chairside/chairside-30",
+    "chairside/chairside-31",
+    "chairside/chairside-32",
+    "chairside/chairside-33",
+    "chairside/chairside-34",
+    "chairside/chairside-35",
+    "chairside/chairside-36",
+    "chairside/chairside-37",
+    "chairside/chairside-38",
+    "chairside/chairside-39",
+    "chairside/chairside-40",
+    "chairside/chairside-41",
+    "chairside/chairside-42",
+    "chairside/chairside-44",
+    "chairside/chairside-45",
+    "chairside/chairside-47",
+    "chairside/chairside-48",
+    "chairside/chairside-49",
+    "chairside/chairside-50",
+    "chairside/chairside-51",
+    "chairside/chairside-52",
+    "chairside/chairside-66",
+    "chairside/chairside-67",
+    "chairside/chairside-68",
+    "chairside/chairside-69",
+    "chairside/chairside-70"
+   ]
+  },
+  {
    "key": "بیومیمتیک",
    "tag": "#بیومیمتیک",
    "domain": "clinical",
@@ -1006,83 +1085,6 @@
    ]
   },
   {
-   "key": "کیس_بالینی",
-   "tag": "#کیس_بالینی",
-   "domain": "brand",
-   "words": 2,
-   "definition": "گزارش یک کیس واقعی، از شرح مراجعه تا تصمیم.",
-   "use_when": "روی مدخل‌هایی که ساختارشان گزارش کیس است.",
-   "aliases": [
-    "ویزیت کلینیکی",
-    "گزارش کیس",
-    "clinical case",
-    "کیس کلینیکی",
-    "مورد بالینی"
-   ],
-   "variants": [
-    "#ویزیت_کلینیکی",
-    "#گزارش_کیس"
-   ],
-   "co_tags": [],
-   "count": 54,
-   "content_ids": [
-    "chairside/chairside-1",
-    "chairside/chairside-2",
-    "chairside/chairside-3",
-    "chairside/chairside-4",
-    "chairside/chairside-5",
-    "chairside/chairside-6",
-    "chairside/chairside-7",
-    "chairside/chairside-8",
-    "chairside/chairside-9",
-    "chairside/chairside-10",
-    "chairside/chairside-11",
-    "chairside/chairside-12",
-    "chairside/chairside-13",
-    "chairside/chairside-14",
-    "chairside/chairside-15",
-    "chairside/chairside-16",
-    "chairside/chairside-17",
-    "chairside/chairside-18",
-    "chairside/chairside-19",
-    "chairside/chairside-20",
-    "chairside/chairside-21",
-    "chairside/chairside-22",
-    "chairside/chairside-23",
-    "chairside/chairside-24",
-    "chairside/chairside-25",
-    "chairside/chairside-26",
-    "chairside/chairside-27",
-    "chairside/chairside-28",
-    "chairside/chairside-29",
-    "chairside/chairside-30",
-    "chairside/chairside-31",
-    "chairside/chairside-32",
-    "chairside/chairside-33",
-    "chairside/chairside-34",
-    "chairside/chairside-35",
-    "chairside/chairside-36",
-    "chairside/chairside-37",
-    "chairside/chairside-38",
-    "chairside/chairside-39",
-    "chairside/chairside-40",
-    "chairside/chairside-41",
-    "chairside/chairside-42",
-    "chairside/chairside-44",
-    "chairside/chairside-45",
-    "chairside/chairside-47",
-    "chairside/chairside-48",
-    "chairside/chairside-49",
-    "chairside/chairside-50",
-    "chairside/chairside-51",
-    "chairside/chairside-52",
-    "chairside/chairside-66",
-    "chairside/chairside-67",
-    "chairside/chairside-68",
-    "chairside/chairside-69"
-   ]
-  },
-  {
    "key": "پست_و_کور",
    "tag": "#پست_و_کور",
    "domain": "clinical",
@@ -1107,7 +1109,7 @@
     "#پست_و_روکش"
    ],
    "co_tags": [],
-   "count": 47,
+   "count": 48,
    "content_ids": [
     "episodes/episode-36",
     "episodes/episode-42",
@@ -1155,7 +1157,8 @@
     "sharehub/share-34",
     "dentcast-plus/video-14",
     "insight/insight-97",
-    "sharehub/share-52"
+    "sharehub/share-52",
+    "chairside/chairside-70"
    ]
   },
   {
@@ -1781,7 +1784,7 @@
    ],
    "variants": [],
    "co_tags": [],
-   "count": 30,
+   "count": 31,
    "content_ids": [
     "episodes/episode-47",
     "episodes/episode-48",
@@ -1812,7 +1815,8 @@
     "sharehub/share-43",
     "insight/insight-105",
     "metanotes/meta-23",
-    "chairside/chairside-67"
+    "chairside/chairside-67",
+    "chairside/chairside-70"
    ]
   },
   {
@@ -2872,6 +2876,44 @@
    ]
   },
   {
+   "key": "دندان_اندوشده",
+   "tag": "#دندان_اندوشده",
+   "domain": null,
+   "words": 2,
+   "definition": "دندانی که درمان ریشه شده و بازسازی می‌خواهد.",
+   "use_when": "مقاله بازسازیِ دندان اندوشده را تعیین کند.",
+   "aliases": [
+    "endodontically treated teeth",
+    "دندان اندو شده",
+    "دندان عصب کشی شده",
+    "endodontically treated tooth",
+    "ett",
+    "دندان درمان ریشه شده"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 17,
+   "content_ids": [
+    "episodes/episode-40",
+    "episodes/episode-41",
+    "episodes/episode-47",
+    "episodes/episode-122-3",
+    "insight/insight-4",
+    "insight/insight-39",
+    "dentai/dentai-27",
+    "chairside/chairside-28",
+    "insight/insight-64",
+    "sharehub/share-18",
+    "dentai/dentai-33",
+    "notecast/episode-41",
+    "insight/insight-76",
+    "insight/insight-84",
+    "sharehub/share-30",
+    "chairside/chairside-68",
+    "chairside/chairside-70"
+   ]
+  },
+  {
    "key": "قالب_گیری_دیجیتال",
    "tag": "#قالب‌گیری_دیجیتال",
    "domain": "clinical",
@@ -3069,43 +3111,6 @@
     "sharehub/share-47",
     "chairside/chairside-51",
     "sharehub/share-53"
-   ]
-  },
-  {
-   "key": "دندان_اندوشده",
-   "tag": "#دندان_اندوشده",
-   "domain": null,
-   "words": 2,
-   "definition": "دندانی که درمان ریشه شده و بازسازی می‌خواهد.",
-   "use_when": "مقاله بازسازیِ دندان اندوشده را تعیین کند.",
-   "aliases": [
-    "endodontically treated teeth",
-    "دندان اندو شده",
-    "دندان عصب کشی شده",
-    "endodontically treated tooth",
-    "ett",
-    "دندان درمان ریشه شده"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 16,
-   "content_ids": [
-    "episodes/episode-40",
-    "episodes/episode-41",
-    "episodes/episode-47",
-    "episodes/episode-122-3",
-    "insight/insight-4",
-    "insight/insight-39",
-    "dentai/dentai-27",
-    "chairside/chairside-28",
-    "insight/insight-64",
-    "sharehub/share-18",
-    "dentai/dentai-33",
-    "notecast/episode-41",
-    "insight/insight-76",
-    "insight/insight-84",
-    "sharehub/share-30",
-    "chairside/chairside-68"
    ]
   },
   {
@@ -9306,6 +9311,30 @@
    ]
   },
   {
+   "key": "بایوبیس",
+   "tag": "#بایوبیس",
+   "domain": null,
+   "words": 1,
+   "definition": "بازسازیِ لایه‌لایه‌ی زیرساخت پیش از ترمیم نهایی.",
+   "use_when": "مقاله بایوبیس را مرحله‌ای از پروتکل بداند.",
+   "aliases": [
+    "biobase",
+    "بایو بیس",
+    "بیوبیس"
+   ],
+   "variants": [
+    "#biobase"
+   ],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "dentai/dentai-17",
+    "dentai/dentai-18",
+    "dentai/dentai-20",
+    "chairside/chairside-70"
+   ]
+  },
+  {
    "key": "بقای_ایمپلنت",
    "tag": "#بقای_ایمپلنت",
    "domain": null,
@@ -11156,29 +11185,6 @@
     "taraz/taraz1-2",
     "taraz/taraz1-8",
     "taraz/taraz1-9"
-   ]
-  },
-  {
-   "key": "بایوبیس",
-   "tag": "#بایوبیس",
-   "domain": null,
-   "words": 1,
-   "definition": "بازسازیِ لایه‌لایه‌ی زیرساخت پیش از ترمیم نهایی.",
-   "use_when": "مقاله بایوبیس را مرحله‌ای از پروتکل بداند.",
-   "aliases": [
-    "biobase",
-    "بایو بیس",
-    "بیوبیس"
-   ],
-   "variants": [
-    "#biobase"
-   ],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "dentai/dentai-17",
-    "dentai/dentai-18",
-    "dentai/dentai-20"
    ]
   },
   {
@@ -14566,6 +14572,28 @@
    "content_ids": [
     "episodes/episode-99",
     "dentai/dentai-2"
+   ]
+  },
+  {
+   "key": "رستوریشن_همکار_قبلی",
+   "tag": "#رستوریشن_همکار_قبلی",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "رستوریشنی که درمانگرِ دیگری ساخته است و بیمار برای سمان کردن یا اصلاحِ آن مراجعه می‌کند؛ پذیرفتنِ آن در عمل پذیرشِ مسئولیتِ همهٔ خطاهای زیرینِ آن (بیومکانیک، تراش، وضعیتِ پریودنتال) است.",
+   "use_when": "مقاله‌ای که تصمیم دربارهٔ ادامه دادن یا نپذیرفتنِ کارِ درمانگرِ قبلی و انتقالِ مسئولیتِ آن را بررسی می‌کند.",
+   "aliases": [
+    "previous dentist restoration",
+    "another dentist work",
+    "کار همکار قبلی",
+    "رستوریشن پزشک قبلی",
+    "کار دندانپزشک قبلی"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "chairside/chairside-32",
+    "chairside/chairside-70"
    ]
   },
   {
@@ -20146,27 +20174,6 @@
    "count": 1,
    "content_ids": [
     "insight/insight-58"
-   ]
-  },
-  {
-   "key": "رستوریشن_همکار_قبلی",
-   "tag": "#رستوریشن_همکار_قبلی",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "رستوریشنی که درمانگرِ دیگری ساخته است و بیمار برای سمان کردن یا اصلاحِ آن مراجعه می‌کند؛ پذیرفتنِ آن در عمل پذیرشِ مسئولیتِ همهٔ خطاهای زیرینِ آن (بیومکانیک، تراش، وضعیتِ پریودنتال) است.",
-   "use_when": "مقاله‌ای که تصمیم دربارهٔ ادامه دادن یا نپذیرفتنِ کارِ درمانگرِ قبلی و انتقالِ مسئولیتِ آن را بررسی می‌کند.",
-   "aliases": [
-    "previous dentist restoration",
-    "another dentist work",
-    "کار همکار قبلی",
-    "رستوریشن پزشک قبلی",
-    "کار دندانپزشک قبلی"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "chairside/chairside-32"
    ]
   },
   {
