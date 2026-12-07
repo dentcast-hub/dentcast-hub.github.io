@@ -1,0 +1,10 @@
+{"type": "chairside",
+ "note": "Questions: «فک بالا بریج ثابت داره، برای فک پایین دنچر بدون ایمپلنت میشه؟» «برای اوردنچر پایین چند تا ایمپلنت لازمه؟» «دو ایمپلنت زیر اوردنچر کافیه یا چهار تا؟» «اوردنچر پایین مقابل پروتز ثابت بالا چه عوارضی داره؟». Decision concept minted: #تعداد_ایمپلنت_اوردنچر (how many implants under an overdenture). Resolving sentence (chairside-69): «به همین دلیل در چنین بیماری به دو ایمپلنت اکتفا نمی‌کنم و چهار ایمپلنت را برای پروتز فک پایین در نظر می‌گیرم.» Corroborating page: episodes/episode-147-6 (caption: «تعداد ایمپلنت لازم»), retagged here. Alias checklist: english = number of implants overdenture / implant number overdenture; finglish = none (dentists type the Persian phrase); misspelling = تعداد ایمپلنت اوردنچور; colloquial = چند تا ایمپلنت برای اوردنچر. Bridge: map row «تعداد ایمپلنت اوردنچر» -> mandibular-overdenture, implant-overdenture (catalog tags searched; no implant-number tag exists).",
+ "concepts": [{
+   "tag": "#تعداد_ایمپلنت_اوردنچر",
+   "domain": "clinical",
+   "definition": "تصمیم درباره‌ی تعداد ایمپلنت لازم زیر اوردنچر، با توجه به فک، نوع اتچمنت و وضعیت فک مقابل.",
+   "use_when": "مطلب درباره‌ی انتخاب تعداد ایمپلنت برای اوردنچر (مثلاً دو یا چهار ایمپلنت) تصمیم می‌گیرد یا راهنمایی می‌دهد.",
+   "aliases": ["number of implants overdenture", "implant number overdenture", "تعداد ایمپلنت اوردنچور", "چند تا ایمپلنت برای اوردنچر"]
+ }],
+ "articles": {"episodes/episode-147-6": ["#دنتکست", "#دنتوپدیا", "#اوردنچر", "#اتچمنت_اوردنچر", "#ایمپلنت", "#تعداد_ایمپلنت_اوردنچر"]}}

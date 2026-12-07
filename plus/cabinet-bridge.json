@@ -1628,6 +1628,10 @@
   "جراحی فلپ‌لس": [
    "flapless-surgery",
    "guided-surgery"
+  ],
+  "تعداد ایمپلنت اوردنچر": [
+   "mandibular-overdenture",
+   "implant-overdenture"
   ]
  },
  "exclude": {
