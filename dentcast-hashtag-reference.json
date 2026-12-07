@@ -542,7 +542,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 64,
+   "count": 65,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -607,7 +607,8 @@
     "chairside/chairside-65",
     "chairside/chairside-66",
     "chairside/chairside-67",
-    "chairside/chairside-68"
+    "chairside/chairside-68",
+    "chairside/chairside-69"
    ]
   },
   {
@@ -688,6 +689,87 @@
     "sharehub/share-66",
     "sharehub/share-67",
     "sharehub/share-68"
+   ]
+  },
+  {
+   "key": "طرح_درمان",
+   "tag": "#طرح_درمان",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "انتخاب مسیر درمان در سطح کل کیس.",
+   "use_when": "مقاله بین مسیرهای درمانی تصمیم بگیرد.",
+   "aliases": [
+    "treatment plan",
+    "پلن درمان",
+    "پلن درمانی",
+    "تریتمنت پلن",
+    "treatment planning",
+    "تریتمنت پلنینگ",
+    "طرح ریزی درمان",
+    "برنامه درمان",
+    "پلان درمان"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 57,
+   "content_ids": [
+    "episodes/episode-14",
+    "episodes/episode-25",
+    "episodes/episode-64",
+    "episodes/episode-78",
+    "episodes/episode-116",
+    "episodes/episode-117",
+    "episodes/episode-119",
+    "episodes/episode-119-1",
+    "episodes/episode-120",
+    "episodes/episode-121",
+    "episodes/episode-123-5",
+    "episodes/episode-124",
+    "episodes/episode-150-2",
+    "episodes/episode-151",
+    "insight/insight-13",
+    "insight/insight-14",
+    "insight/insight-19",
+    "episodes/episode-152",
+    "episodes/episode-153",
+    "sharehub/share-5",
+    "chairside/chairside-6",
+    "chairside/chairside-11",
+    "episodes/episode-156",
+    "insight/insight-38",
+    "chairside/chairside-19",
+    "chairside/chairside-20",
+    "chairside/chairside-21",
+    "chairside/chairside-22",
+    "episodes/episode-160",
+    "chairside/chairside-24",
+    "chairside/chairside-26",
+    "chairside/chairside-28",
+    "chairside/chairside-29",
+    "insight/insight-64",
+    "chairside/chairside-31",
+    "episodes/episode-161",
+    "chairside/chairside-33",
+    "dentai/promptologist/prompt5-1",
+    "chairside/chairside-34",
+    "chairside/chairside-36",
+    "dentai/promptologist/prompt5-2",
+    "insight/insight-71",
+    "episodes/episode-162",
+    "sharehub/share-19",
+    "chairside/chairside-38",
+    "insight/insight-84",
+    "insight/insight-89",
+    "chairside/chairside-41",
+    "insight/insight-95",
+    "sharehub/share-36",
+    "chairside/chairside-42",
+    "chairside/chairside-43",
+    "chairside/chairside-44",
+    "chairside/chairside-53",
+    "chairside/chairside-54",
+    "dentcast-plus/video-17",
+    "chairside/chairside-69"
    ]
   },
   {
@@ -845,86 +927,6 @@
    ]
   },
   {
-   "key": "طرح_درمان",
-   "tag": "#طرح_درمان",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "انتخاب مسیر درمان در سطح کل کیس.",
-   "use_when": "مقاله بین مسیرهای درمانی تصمیم بگیرد.",
-   "aliases": [
-    "treatment plan",
-    "پلن درمان",
-    "پلن درمانی",
-    "تریتمنت پلن",
-    "treatment planning",
-    "تریتمنت پلنینگ",
-    "طرح ریزی درمان",
-    "برنامه درمان",
-    "پلان درمان"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 56,
-   "content_ids": [
-    "episodes/episode-14",
-    "episodes/episode-25",
-    "episodes/episode-64",
-    "episodes/episode-78",
-    "episodes/episode-116",
-    "episodes/episode-117",
-    "episodes/episode-119",
-    "episodes/episode-119-1",
-    "episodes/episode-120",
-    "episodes/episode-121",
-    "episodes/episode-123-5",
-    "episodes/episode-124",
-    "episodes/episode-150-2",
-    "episodes/episode-151",
-    "insight/insight-13",
-    "insight/insight-14",
-    "insight/insight-19",
-    "episodes/episode-152",
-    "episodes/episode-153",
-    "sharehub/share-5",
-    "chairside/chairside-6",
-    "chairside/chairside-11",
-    "episodes/episode-156",
-    "insight/insight-38",
-    "chairside/chairside-19",
-    "chairside/chairside-20",
-    "chairside/chairside-21",
-    "chairside/chairside-22",
-    "episodes/episode-160",
-    "chairside/chairside-24",
-    "chairside/chairside-26",
-    "chairside/chairside-28",
-    "chairside/chairside-29",
-    "insight/insight-64",
-    "chairside/chairside-31",
-    "episodes/episode-161",
-    "chairside/chairside-33",
-    "dentai/promptologist/prompt5-1",
-    "chairside/chairside-34",
-    "chairside/chairside-36",
-    "dentai/promptologist/prompt5-2",
-    "insight/insight-71",
-    "episodes/episode-162",
-    "sharehub/share-19",
-    "chairside/chairside-38",
-    "insight/insight-84",
-    "insight/insight-89",
-    "chairside/chairside-41",
-    "insight/insight-95",
-    "sharehub/share-36",
-    "chairside/chairside-42",
-    "chairside/chairside-43",
-    "chairside/chairside-44",
-    "chairside/chairside-53",
-    "chairside/chairside-54",
-    "dentcast-plus/video-17"
-   ]
-  },
-  {
    "key": "بیومیمتیک",
    "tag": "#بیومیمتیک",
    "domain": "clinical",
@@ -1022,7 +1024,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 53,
+   "count": 54,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -1076,7 +1078,8 @@
     "chairside/chairside-52",
     "chairside/chairside-66",
     "chairside/chairside-67",
-    "chairside/chairside-68"
+    "chairside/chairside-68",
+    "chairside/chairside-69"
    ]
   },
   {
@@ -2944,6 +2947,44 @@
    ]
   },
   {
+   "key": "اوردنچر",
+   "tag": "#اوردنچر",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "پروتزِ متحرکِ کاملِ متکی بر ایمپلنت یا ریشه با اتچمنت.",
+   "use_when": "مقاله اوردنچر را موضوع داشته باشد.",
+   "aliases": [
+    "overdenture",
+    "اوردنچور",
+    "over denture",
+    "ایمپلنت متحرک",
+    "دنچر متکی بر ایمپلنت",
+    "اووردنچر",
+    "اور دنچر"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 16,
+   "content_ids": [
+    "episodes/episode-27",
+    "episodes/episode-50",
+    "episodes/episode-51",
+    "episodes/episode-52",
+    "episodes/episode-144-1",
+    "episodes/episode-147-6",
+    "litecast/lite-CAST2",
+    "litecast/lite-CAST4",
+    "notecast/episode-27",
+    "chairside/chairside-8",
+    "chairside/chairside-11",
+    "dentai/dentai-34",
+    "chairside/chairside-38",
+    "sharehub/share-50",
+    "chairside/chairside-66",
+    "chairside/chairside-69"
+   ]
+  },
+  {
    "key": "بعد_عمودی",
    "tag": "#بعد_عمودی",
    "domain": "clinical",
@@ -3220,43 +3261,6 @@
    ]
   },
   {
-   "key": "اوردنچر",
-   "tag": "#اوردنچر",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "پروتزِ متحرکِ کاملِ متکی بر ایمپلنت یا ریشه با اتچمنت.",
-   "use_when": "مقاله اوردنچر را موضوع داشته باشد.",
-   "aliases": [
-    "overdenture",
-    "اوردنچور",
-    "over denture",
-    "ایمپلنت متحرک",
-    "دنچر متکی بر ایمپلنت",
-    "اووردنچر",
-    "اور دنچر"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 15,
-   "content_ids": [
-    "episodes/episode-27",
-    "episodes/episode-50",
-    "episodes/episode-51",
-    "episodes/episode-52",
-    "episodes/episode-144-1",
-    "episodes/episode-147-6",
-    "litecast/lite-CAST2",
-    "litecast/lite-CAST4",
-    "notecast/episode-27",
-    "chairside/chairside-8",
-    "chairside/chairside-11",
-    "dentai/dentai-34",
-    "chairside/chairside-38",
-    "sharehub/share-50",
-    "chairside/chairside-66"
-   ]
-  },
-  {
    "key": "تحلیل_استخوان",
    "tag": "#تحلیل_استخوان",
    "domain": "clinical",
@@ -3375,6 +3379,47 @@
     "insight/insight-85",
     "insight/insight-119",
     "chairside/chairside-60"
+   ]
+  },
+  {
+   "key": "پروتز_متحرک",
+   "tag": "#پروتز_متحرک",
+   "domain": null,
+   "words": 2,
+   "definition": "دنچر و پروتزهای برداشتنی.",
+   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
+   "aliases": [
+    "دنچر",
+    "denture",
+    "پروتز کامل",
+    "دست دندان",
+    "removable prosthesis",
+    "removable denture",
+    "complete denture",
+    "دنچر کامل",
+    "removable prosthodontics"
+   ],
+   "variants": [
+    "#دنچر"
+   ],
+   "co_tags": [],
+   "count": 15,
+   "content_ids": [
+    "episodes/episode-118-1",
+    "episodes/episode-147-1",
+    "litecast/lite-CAST2",
+    "notecast/episode-32",
+    "chairside/chairside-8",
+    "notecast/episode-33",
+    "episodes/episode-160",
+    "dentai/dentai-34",
+    "sharehub/share-19",
+    "dentai/dentai-35",
+    "sharehub/share-54",
+    "sharehub/share-55",
+    "sharehub/share-57",
+    "sharehub/share-63",
+    "chairside/chairside-69"
    ]
   },
   {
@@ -3667,46 +3712,6 @@
     "insight/insight-92",
     "sharehub/share-40",
     "sharehub/share-60"
-   ]
-  },
-  {
-   "key": "پروتز_متحرک",
-   "tag": "#پروتز_متحرک",
-   "domain": null,
-   "words": 2,
-   "definition": "دنچر و پروتزهای برداشتنی.",
-   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
-   "aliases": [
-    "دنچر",
-    "denture",
-    "پروتز کامل",
-    "دست دندان",
-    "removable prosthesis",
-    "removable denture",
-    "complete denture",
-    "دنچر کامل",
-    "removable prosthodontics"
-   ],
-   "variants": [
-    "#دنچر"
-   ],
-   "co_tags": [],
-   "count": 14,
-   "content_ids": [
-    "episodes/episode-118-1",
-    "episodes/episode-147-1",
-    "litecast/lite-CAST2",
-    "notecast/episode-32",
-    "chairside/chairside-8",
-    "notecast/episode-33",
-    "episodes/episode-160",
-    "dentai/dentai-34",
-    "sharehub/share-19",
-    "dentai/dentai-35",
-    "sharehub/share-54",
-    "sharehub/share-55",
-    "sharehub/share-57",
-    "sharehub/share-63"
    ]
   },
   {
@@ -6713,6 +6718,40 @@
    ]
   },
   {
+   "key": "پلنینگ_ایمپلنت",
+   "tag": "#پلنینگ_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "مرحله‌ی طراحی درمان ایمپلنت پیش از جراحی.",
+   "use_when": "مقاله تصمیمی از جنس پلنینگ بگیرد.",
+   "aliases": [
+    "طراحی درمان ایمپلنت",
+    "پلن ایمپلنت",
+    "برنامه ریزی ایمپلنت",
+    "Implant Planning",
+    "implant treatment planning",
+    "طرح درمان ایمپلنت",
+    "ایمپلنت پلنینگ"
+   ],
+   "variants": [
+    "#ImplantPlanning",
+    "#Implant_Planning"
+   ],
+   "co_tags": [
+    "#Implant_Planning"
+   ],
+   "count": 7,
+   "content_ids": [
+    "metanotes/meta-5",
+    "episodes/episode-156",
+    "episodes/episode-157",
+    "episodes/episode-158",
+    "chairside/chairside-24",
+    "sharehub/share-62",
+    "chairside/chairside-69"
+   ]
+  },
+  {
    "key": "کتاب_لینکویچیوس",
    "tag": "#کتاب_لینکویچیوس",
    "domain": "clinical",
@@ -7493,39 +7532,6 @@
     "dentai/promptologist/prompt1-4",
     "dentai/promptologist/prompt3-1",
     "dentai/dentai-28"
-   ]
-  },
-  {
-   "key": "پلنینگ_ایمپلنت",
-   "tag": "#پلنینگ_ایمپلنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "مرحله‌ی طراحی درمان ایمپلنت پیش از جراحی.",
-   "use_when": "مقاله تصمیمی از جنس پلنینگ بگیرد.",
-   "aliases": [
-    "طراحی درمان ایمپلنت",
-    "پلن ایمپلنت",
-    "برنامه ریزی ایمپلنت",
-    "Implant Planning",
-    "implant treatment planning",
-    "طرح درمان ایمپلنت",
-    "ایمپلنت پلنینگ"
-   ],
-   "variants": [
-    "#ImplantPlanning",
-    "#Implant_Planning"
-   ],
-   "co_tags": [
-    "#Implant_Planning"
-   ],
-   "count": 6,
-   "content_ids": [
-    "metanotes/meta-5",
-    "episodes/episode-156",
-    "episodes/episode-157",
-    "episodes/episode-158",
-    "chairside/chairside-24",
-    "sharehub/share-62"
    ]
   },
   {
@@ -14047,6 +14053,27 @@
    "content_ids": [
     "notecast/episode-14",
     "episodes/episode-155"
+   ]
+  },
+  {
+   "key": "تعداد_ایمپلنت_اوردنچر",
+   "tag": "#تعداد_ایمپلنت_اوردنچر",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "تصمیم درباره‌ی تعداد ایمپلنت لازم زیر اوردنچر، با توجه به فک، نوع اتچمنت و وضعیت فک مقابل.",
+   "use_when": "مطلب درباره‌ی انتخاب تعداد ایمپلنت برای اوردنچر (مثلاً دو یا چهار ایمپلنت) تصمیم می‌گیرد یا راهنمایی می‌دهد.",
+   "aliases": [
+    "number of implants overdenture",
+    "implant number overdenture",
+    "تعداد ایمپلنت اوردنچور",
+    "چند تا ایمپلنت برای اوردنچر"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "episodes/episode-147-6",
+    "chairside/chairside-69"
    ]
   },
   {
@@ -24474,6 +24501,7 @@
   "computer controlled anesthesia": "تزریق بی درد",
   "interdisciplinary consultation": "مشاوره تیمی",
   "intra alveolar transplantation": "اکستروژن جراحی",
+  "number of implants overdenture": "تعداد ایمپلنت اوردنچر",
   "peri implant mucosal thickness": "فنوتیپ پری ایمپلنت",
   "prosthetically driven planning": "پلنینگ پروتز محور",
   "retrieval augmented generation": "rag",
@@ -24527,6 +24555,7 @@
   "repair of fractured ceramic": "ریپر سرامیک",
   "restoration decontamination": "پاکسازی سرامیک",
   "supportive periodontal care": "spt",
+  "چند تا ایمپلنت برای اوردنچر": "تعداد ایمپلنت اوردنچر",
   "airborne particle abrasion": "سندبلاست",
   "buccal upper lower lingual": "قانون bull",
   "canine protected occlusion": "کانین رایز",
@@ -24542,6 +24571,7 @@
   "high translucency zirconia": "نسل زیرکونیا",
   "implant abutment interface": "کانکشن ایمپلنت",
   "implant abutment selection": "انتخاب اباتمنت",
+  "implant number overdenture": "تعداد ایمپلنت اوردنچر",
   "implant treatment planning": "پلنینگ ایمپلنت",
   "injectable hyaluronic acid": "اسید هیالورونیک",
   "intentional reimplantation": "ری پلنتیشن عمدی",
@@ -24794,6 +24824,7 @@
   "تحلیل استخوان مارجینال": "تحلیل استخوان کرستال",
   "تحلیل استخوان مارژینال": "تحلیل استخوان کرستال",
   "تشخیص زودهنگام پوسیدگی": "تشخیص پوسیدگی",
+  "تعداد ایمپلنت اوردنچور": "تعداد ایمپلنت اوردنچر",
   "تولید مبتنی بر بازیابی": "rag",
   "حفظ اکلوژن موجود بیمار": "رویکرد کانفورمتیو",
   "خرید اشتراک هوش مصنوعی": "اشتراک هوش مصنوعی",
