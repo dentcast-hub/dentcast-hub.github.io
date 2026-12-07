@@ -4007,6 +4007,10 @@
       {
         "content_id": "sharehub/share-18",
         "milestone": true
+      },
+      {
+        "content_id": "chairside/chairside-68",
+        "milestone": false
       }
     ],
     "reserved": {}
