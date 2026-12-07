@@ -59,6 +59,157 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
           "kind": "exam_questions_m2"
         },
         {
+          "from_step": "C.4.11",
+          "kind": "dependency_invalidation_v1",
+          "reason": "Phase F run 47753410771 failed: 4.11/4.12 found no corpus entry; entry was appended at plus/faq-corpus.json top level instead of byContent",
+          "superseded": {
+            "approvals": [
+              {
+                "decision": "\u0622\u06cc\u0627 \u0627\u06cc\u0646 \u062f\u0646\u062f\u0627\u0646 \u0648\u0627\u0642\u0639\u0627\u064b \u0628\u0647 \u0631\u0648\u06a9\u0634 \u0646\u06cc\u0627\u0632 \u062f\u0627\u0631\u062f\u061f",
+                "evidence": [
+                  "founder-supplied, copied verbatim (Hard Rule 16)"
+                ],
+                "scope": "title",
+                "status": "confirmed"
+              },
+              {
+                "decision": "\u0628\u06cc\u0645\u0627\u0631 \u0628\u0631\u0627\u06cc \u062f\u0646\u062f\u0627\u0646 \u06f6 \u06a9\u0647 \u062f\u0631\u0645\u0627\u0646 \u0631\u06cc\u0634\u0647 \u0634\u062f\u0647 \u0628\u0648\u062f \u0648 \u062a\u0631\u0645\u06cc\u0645 \u0622\u0645\u0627\u0644\u06af\u0627\u0645 \u0648\u0633\u06cc\u0639\u06cc \u062f\u0627\u0634\u062a\u060c \u062f\u0631\u062e\u0648\u0627\u0633\u062a \u0631\u0648\u06a9\u0634 \u062f\u0627\u0634\u062a. \u0622\u06cc\u0627 \u062f\u0631\u0645\u0627\u0646 \u0631\u06cc\u0634\u0647 \u0648 \u062a\u0631\u0645\u06cc\u0645 \u0648\u0633\u06cc\u0639 \u0628\u0647 \u062a\u0646\u0647\u0627\u06cc\u06cc \u062f\u0644\u06cc\u0644 \u0631\u0648\u06a9\u0634 \u06a9\u0627\u0645\u0644 \u0647\u0633\u062a\u0646\u062f\u061f",
+                "evidence": [
+                  "agent proposal under standing acceptance (Hard Rule 14)"
+                ],
+                "scope": "caption",
+                "status": "confirmed"
+              }
+            ],
+            "delivery": [],
+            "inputs": [],
+            "steps": [
+              {
+                "evidence": [
+                  "3 DefinedTerms #flashcards-c1..c3 in plus/faq-corpus.json (c1 faq0, c2 authored, c3 faq2), rewritten not near-copy"
+                ],
+                "id": "C.4.11",
+                "module": "07-flashcards-and-quiz.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [
+                  "FAQPage 3 Qs: 2 binary (\u062e\u06cc\u0631 verdicts) for quiz bank, 1 why-question (excluded from bank); no deixis. 4.12-\u0628: written at 5.6"
+                ],
+                "id": "C.4.12",
+                "module": "07-flashcards-and-quiz.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [],
+                "id": "C.4.14",
+                "module": "09-challenge.md",
+                "reason": "ordinary post, not a Challenge (Question 4.9)",
+                "status": "skipped"
+              },
+              {
+                "evidence": [
+                  "questions: \u062f\u0646\u062f\u0627\u0646 \u0627\u0646\u062f\u0648 \u0634\u062f\u0647 \u062d\u062a\u0645\u0627 \u0631\u0648\u06a9\u0634 \u0645\u06cc\u062e\u0648\u0627\u062f\u061f / \u0622\u0645\u0627\u0644\u06af\u0627\u0645 \u0628\u0627 \u067e\u0648\u0634\u0634 \u06a9\u0627\u0633\u067e \u0631\u0648 \u0628\u0627\u06cc\u062f \u0631\u0648\u06a9\u0634 \u06a9\u0631\u062f\u061f / \u06a9\u0648\u0631 \u0622\u0645\u0627\u0644\u06af\u0627\u0645 \u062f\u06cc\u0648\u0627\u0631\u0647 \u0644\u0627\u0632\u0645 \u062f\u0627\u0631\u0647\u061f; tags reused (no mint): #\u0648\u06cc\u0632\u06cc\u062a #\u06a9\u06cc\u0633_\u0628\u0627\u0644\u06cc\u0646\u06cc (series), #\u0627\u0646\u062f\u06cc\u06a9\u0627\u0633\u06cc\u0648\u0646_\u0631\u0648\u06a9\u0634(8, decision: \u00ab\u062f\u0631\u0645\u0627\u0646 \u0631\u06cc\u0634\u0647 \u0628\u0647 \u062a\u0646\u0647\u0627\u06cc\u06cc \u0627\u0646\u062f\u06cc\u06a9\u0627\u0633\u06cc\u0648\u0646 \u0631\u0648\u06a9\u0634 \u06a9\u0627\u0645\u0644 \u0646\u06cc\u0633\u062a\u00bb), #\u062f\u0646\u062f\u0627\u0646_\u0627\u0646\u062f\u0648\u0634\u062f\u0647(15), #\u067e\u0648\u0634\u0634_\u06a9\u0627\u0633\u067e(4: \u00ab\u06a9\u0627\u0633\u067e\u200c\u0647\u0627 \u0642\u0628\u0644\u0627\u064b \u067e\u0648\u0634\u0634 \u062f\u0627\u062f\u0647 \u0634\u062f\u0647 \u0628\u0648\u062f\u0646\u062f\u2026\u00bb), #\u0627\u0648\u0631\u0644\u06cc(8), #\u0622\u0645\u0627\u0644\u06af\u0627\u0645(3: \u00ab\u0645\u062d\u062a\u0645\u0644\u200c\u062a\u0631 \u0627\u0633\u062a \u06a9\u0647 \u062e\u0648\u062f \u062a\u0631\u0645\u06cc\u0645 \u0622\u0645\u0627\u0644\u06af\u0627\u0645 \u0622\u0633\u06cc\u0628 \u0628\u0628\u06cc\u0646\u062f\u00bb), #\u06a9\u0648\u0631_\u0628\u06cc\u0644\u062f\u0622\u067e(4: core note); reach REACHABLE via #\u0622\u0645\u0627\u0644\u06af\u0627\u0645; --sync, --check OK, cabinet --check OK; template has no chip row"
+                ],
+                "id": "C.5.0",
+                "module": "10-brain-and-pathways.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [
+                  "brain entry chairside-68 appended at array end, key set identical to chairside-67, JSON valid (30-line diff)"
+                ],
+                "id": "C.5",
+                "module": "10-brain-and-pathways.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [
+                  "pillar fixed-pros/crowns-onlays from 2.4; capsule /pillar/fixed-pros/ matches; no new subtopic"
+                ],
+                "id": "C.5.5",
+                "module": "10-brain-and-pathways.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [
+                  "5.6: placed biomimetic after sharehub/share-18 (STRONG, frozen core cluster); skipped ASK: fixed-pros (55), post-and-core (28), treatment-planning (20) \u2014 borderline; coverage 1.53/item (baseline 1.38). 4.12-\u0628: 1 question written r-a921020e (M2: Q2 approved, Q1 rejected); validate_exam_questions 0 errors"
+                ],
+                "id": "C.5.6",
+                "module": "10-brain-and-pathways.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [
+                  "bundle: candidate biomimetic bundles -> \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1: chairside folder)"
+                ],
+                "id": "C.5.6-b",
+                "module": "10-brain-and-pathways.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [
+                  "C.6: Pulse line and the ten-scope lock (built by close)"
+                ],
+                "id": "C.6",
+                "module": "11-build-and-version.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [],
+                "id": "C.8",
+                "module": "11-build-and-version.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "C.7",
+                "module": "11-build-and-version.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "D",
+                "module": "12-english-notify-verify.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "E",
+                "module": "12-english-notify-verify.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "F",
+                "module": "12-english-notify-verify.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "G",
+                "module": "12-english-notify-verify.md",
+                "reason": null,
+                "status": "pending"
+              }
+            ],
+            "validation": []
+          }
+        },
+        {
           "evidence": [
             "first paragraph of chairside/chairside-68.html"
           ],
@@ -111,22 +262,22 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
             },
             {
               "evidence": [
-                "C.5.0: questions: \u062f\u0646\u062f\u0627\u0646 \u0627\u0646\u062f\u0648 \u0634\u062f\u0647 \u062d\u062a\u0645\u0627 \u0631\u0648\u06a9\u0634 \u0645\u06cc\u062e\u0648\u0627\u062f\u061f / \u0622\u0645\u0627\u0644\u06af\u0627\u0645 \u0628\u0627 \u067e\u0648\u0634\u0634 \u06a9\u0627\u0633\u067e \u0631\u0648 \u0628\u0627\u06cc\u062f \u0631\u0648\u06a9\u0634 \u06a9\u0631\u062f\u061f / \u06a9\u0648\u0631 \u0622\u0645\u0627\u0644\u06af\u0627\u0645 \u062f\u06cc\u0648\u0627\u0631\u0647 \u0644\u0627\u0632\u0645 \u062f\u0627\u0631\u0647\u061f; tags reused (no mint): #\u0648\u06cc\u0632\u06cc\u062a #\u06a9\u06cc\u0633_\u0628\u0627\u0644\u06cc\u0646\u06cc (series), #\u0627\u0646\u062f\u06cc\u06a9\u0627\u0633\u06cc\u0648\u0646_\u0631\u0648\u06a9\u0634(8, decision: \u00ab\u062f\u0631\u0645\u0627\u0646 \u0631\u06cc\u0634\u0647 \u0628\u0647 \u062a\u0646\u0647\u0627\u06cc\u06cc \u0627\u0646\u062f\u06cc\u06a9\u0627\u0633\u06cc\u0648\u0646 \u0631\u0648\u06a9\u0634 \u06a9\u0627\u0645\u0644 \u0646\u06cc\u0633\u062a\u00bb), #\u062f\u0646\u062f\u0627\u0646_\u0627\u0646\u062f\u0648\u0634\u062f\u0647(15), #\u067e\u0648\u0634\u0634_\u06a9\u0627\u0633\u067e(4: \u00ab\u06a9\u0627\u0633\u067e\u200c\u0647\u0627 \u0642\u0628\u0644\u0627\u064b \u067e\u0648\u0634\u0634 \u062f\u0627\u062f\u0647 \u0634\u062f\u0647 \u0628\u0648\u062f\u0646\u062f\u2026\u00bb), #\u0627\u0648\u0631\u0644\u06cc(8), #\u0622\u0645\u0627\u0644\u06af\u0627\u0645(3: \u00ab\u0645\u062d\u062a\u0645\u0644\u200c\u062a\u0631 \u0627\u0633\u062a \u06a9\u0647 \u062e\u0648\u062f \u062a\u0631\u0645\u06cc\u0645 \u0622\u0645\u0627\u0644\u06af\u0627\u0645 \u0622\u0633\u06cc\u0628 \u0628\u0628\u06cc\u0646\u062f\u00bb), #\u06a9\u0648\u0631_\u0628\u06cc\u0644\u062f\u0622\u067e(4: core note); reach REACHABLE via #\u0622\u0645\u0627\u0644\u06af\u0627\u0645; --sync, --check OK, cabinet --check OK; template has no chip row"
+                "C.5.0: re-verified unchanged: 8 canonical tags (no mint), hashtag_ref --check OK, reach REACHABLE via #\u0622\u0645\u0627\u0644\u06af\u0627\u0645"
               ],
               "scope": "hashtags",
               "status": "resolved"
             },
             {
               "evidence": [
-                "C.5: brain entry chairside-68 appended at array end, key set identical to chairside-67, JSON valid (30-line diff)"
+                "C.5: re-verified: brain entry chairside-68 at array end, unchanged since Push 2"
               ],
               "scope": "content_record",
               "status": "resolved"
             },
             {
               "evidence": [
-                "C.5.6: 5.6: placed biomimetic after sharehub/share-18 (STRONG, frozen core cluster); skipped ASK: fixed-pros (55), post-and-core (28), treatment-planning (20) \u2014 borderline; coverage 1.53/item (baseline 1.38). 4.12-\u0628: 1 question written r-a921020e (M2: Q2 approved, Q1 rejected); validate_exam_questions 0 errors",
-                "C.5.6-b: bundle: candidate biomimetic bundles -> \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1: chairside folder)"
+                "C.5.6: re-verified: biomimetic after sharehub/share-18 (unchanged); exam question r-a921020e unchanged, validator 0 errors",
+                "C.5.6-b: re-verified: bundles \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1 chairside)"
               ],
               "scope": "pathways",
               "status": "resolved"
@@ -471,7 +622,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       },
       {
         "evidence": [
-          "3 DefinedTerms #flashcards-c1..c3 in plus/faq-corpus.json (c1 faq0, c2 authored, c3 faq2), rewritten not near-copy"
+          "reconciliation: 3 DefinedTerms now under plus/faq-corpus.json byContent[chairside/chairside-68]; local verify_publish 4.11 cards ok (c1..c3, not FAQ copies)"
         ],
         "id": "C.4.11",
         "module": "07-flashcards-and-quiz.md",
@@ -480,7 +631,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       },
       {
         "evidence": [
-          "FAQPage 3 Qs: 2 binary (\u062e\u06cc\u0631 verdicts) for quiz bank, 1 why-question (excluded from bank); no deixis. 4.12-\u0628: written at 5.6"
+          "reconciliation: FAQPage 3 Qs under byContent; local verify 4.12 quiz ok (2 binary with verdict, all self-contained). 4.12-\u0628 written at 5.6"
         ],
         "id": "C.4.12",
         "module": "07-flashcards-and-quiz.md",
@@ -496,7 +647,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       },
       {
         "evidence": [
-          "questions: \u062f\u0646\u062f\u0627\u0646 \u0627\u0646\u062f\u0648 \u0634\u062f\u0647 \u062d\u062a\u0645\u0627 \u0631\u0648\u06a9\u0634 \u0645\u06cc\u062e\u0648\u0627\u062f\u061f / \u0622\u0645\u0627\u0644\u06af\u0627\u0645 \u0628\u0627 \u067e\u0648\u0634\u0634 \u06a9\u0627\u0633\u067e \u0631\u0648 \u0628\u0627\u06cc\u062f \u0631\u0648\u06a9\u0634 \u06a9\u0631\u062f\u061f / \u06a9\u0648\u0631 \u0622\u0645\u0627\u0644\u06af\u0627\u0645 \u062f\u06cc\u0648\u0627\u0631\u0647 \u0644\u0627\u0632\u0645 \u062f\u0627\u0631\u0647\u061f; tags reused (no mint): #\u0648\u06cc\u0632\u06cc\u062a #\u06a9\u06cc\u0633_\u0628\u0627\u0644\u06cc\u0646\u06cc (series), #\u0627\u0646\u062f\u06cc\u06a9\u0627\u0633\u06cc\u0648\u0646_\u0631\u0648\u06a9\u0634(8, decision: \u00ab\u062f\u0631\u0645\u0627\u0646 \u0631\u06cc\u0634\u0647 \u0628\u0647 \u062a\u0646\u0647\u0627\u06cc\u06cc \u0627\u0646\u062f\u06cc\u06a9\u0627\u0633\u06cc\u0648\u0646 \u0631\u0648\u06a9\u0634 \u06a9\u0627\u0645\u0644 \u0646\u06cc\u0633\u062a\u00bb), #\u062f\u0646\u062f\u0627\u0646_\u0627\u0646\u062f\u0648\u0634\u062f\u0647(15), #\u067e\u0648\u0634\u0634_\u06a9\u0627\u0633\u067e(4: \u00ab\u06a9\u0627\u0633\u067e\u200c\u0647\u0627 \u0642\u0628\u0644\u0627\u064b \u067e\u0648\u0634\u0634 \u062f\u0627\u062f\u0647 \u0634\u062f\u0647 \u0628\u0648\u062f\u0646\u062f\u2026\u00bb), #\u0627\u0648\u0631\u0644\u06cc(8), #\u0622\u0645\u0627\u0644\u06af\u0627\u0645(3: \u00ab\u0645\u062d\u062a\u0645\u0644\u200c\u062a\u0631 \u0627\u0633\u062a \u06a9\u0647 \u062e\u0648\u062f \u062a\u0631\u0645\u06cc\u0645 \u0622\u0645\u0627\u0644\u06af\u0627\u0645 \u0622\u0633\u06cc\u0628 \u0628\u0628\u06cc\u0646\u062f\u00bb), #\u06a9\u0648\u0631_\u0628\u06cc\u0644\u062f\u0622\u067e(4: core note); reach REACHABLE via #\u0622\u0645\u0627\u0644\u06af\u0627\u0645; --sync, --check OK, cabinet --check OK; template has no chip row"
+          "re-verified unchanged: 8 canonical tags (no mint), hashtag_ref --check OK, reach REACHABLE via #\u0622\u0645\u0627\u0644\u06af\u0627\u0645"
         ],
         "id": "C.5.0",
         "module": "10-brain-and-pathways.md",
@@ -505,7 +656,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       },
       {
         "evidence": [
-          "brain entry chairside-68 appended at array end, key set identical to chairside-67, JSON valid (30-line diff)"
+          "re-verified: brain entry chairside-68 at array end, unchanged since Push 2"
         ],
         "id": "C.5",
         "module": "10-brain-and-pathways.md",
@@ -514,7 +665,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       },
       {
         "evidence": [
-          "pillar fixed-pros/crowns-onlays from 2.4; capsule /pillar/fixed-pros/ matches; no new subtopic"
+          "re-verified: fixed-pros/crowns-onlays, capsule matches"
         ],
         "id": "C.5.5",
         "module": "10-brain-and-pathways.md",
@@ -523,7 +674,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       },
       {
         "evidence": [
-          "5.6: placed biomimetic after sharehub/share-18 (STRONG, frozen core cluster); skipped ASK: fixed-pros (55), post-and-core (28), treatment-planning (20) \u2014 borderline; coverage 1.53/item (baseline 1.38). 4.12-\u0628: 1 question written r-a921020e (M2: Q2 approved, Q1 rejected); validate_exam_questions 0 errors"
+          "re-verified: biomimetic after sharehub/share-18 (unchanged); exam question r-a921020e unchanged, validator 0 errors"
         ],
         "id": "C.5.6",
         "module": "10-brain-and-pathways.md",
@@ -532,7 +683,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       },
       {
         "evidence": [
-          "bundle: candidate biomimetic bundles -> \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1: chairside folder)"
+          "re-verified: bundles \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1 chairside)"
         ],
         "id": "C.5.6-b",
         "module": "10-brain-and-pathways.md",
