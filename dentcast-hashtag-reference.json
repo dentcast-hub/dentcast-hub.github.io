@@ -542,7 +542,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 63,
+   "count": 64,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -606,7 +606,8 @@
     "chairside/chairside-64",
     "chairside/chairside-65",
     "chairside/chairside-66",
-    "chairside/chairside-67"
+    "chairside/chairside-67",
+    "chairside/chairside-68"
    ]
   },
   {
@@ -1021,7 +1022,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 52,
+   "count": 53,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -1074,7 +1075,8 @@
     "chairside/chairside-51",
     "chairside/chairside-52",
     "chairside/chairside-66",
-    "chairside/chairside-67"
+    "chairside/chairside-67",
+    "chairside/chairside-68"
    ]
   },
   {
@@ -3029,6 +3031,43 @@
    ]
   },
   {
+   "key": "دندان_اندوشده",
+   "tag": "#دندان_اندوشده",
+   "domain": null,
+   "words": 2,
+   "definition": "دندانی که درمان ریشه شده و بازسازی می‌خواهد.",
+   "use_when": "مقاله بازسازیِ دندان اندوشده را تعیین کند.",
+   "aliases": [
+    "endodontically treated teeth",
+    "دندان اندو شده",
+    "دندان عصب کشی شده",
+    "endodontically treated tooth",
+    "ett",
+    "دندان درمان ریشه شده"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 16,
+   "content_ids": [
+    "episodes/episode-40",
+    "episodes/episode-41",
+    "episodes/episode-47",
+    "episodes/episode-122-3",
+    "insight/insight-4",
+    "insight/insight-39",
+    "dentai/dentai-27",
+    "chairside/chairside-28",
+    "insight/insight-64",
+    "sharehub/share-18",
+    "dentai/dentai-33",
+    "notecast/episode-41",
+    "insight/insight-76",
+    "insight/insight-84",
+    "sharehub/share-30",
+    "chairside/chairside-68"
+   ]
+  },
+  {
    "key": "سایش_دندان",
    "tag": "#سایش_دندان",
    "domain": "clinical",
@@ -3252,42 +3291,6 @@
     "insight/insight-72",
     "sharehub/share-28",
     "chairside/chairside-55"
-   ]
-  },
-  {
-   "key": "دندان_اندوشده",
-   "tag": "#دندان_اندوشده",
-   "domain": null,
-   "words": 2,
-   "definition": "دندانی که درمان ریشه شده و بازسازی می‌خواهد.",
-   "use_when": "مقاله بازسازیِ دندان اندوشده را تعیین کند.",
-   "aliases": [
-    "endodontically treated teeth",
-    "دندان اندو شده",
-    "دندان عصب کشی شده",
-    "endodontically treated tooth",
-    "ett",
-    "دندان درمان ریشه شده"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 15,
-   "content_ids": [
-    "episodes/episode-40",
-    "episodes/episode-41",
-    "episodes/episode-47",
-    "episodes/episode-122-3",
-    "insight/insight-4",
-    "insight/insight-39",
-    "dentai/dentai-27",
-    "chairside/chairside-28",
-    "insight/insight-64",
-    "sharehub/share-18",
-    "dentai/dentai-33",
-    "notecast/episode-41",
-    "insight/insight-76",
-    "insight/insight-84",
-    "sharehub/share-30"
    ]
   },
   {
@@ -5070,6 +5073,65 @@
    ]
   },
   {
+   "key": "اندیکاسیون_روکش",
+   "tag": "#اندیکاسیون_روکش",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "معیارهای عبور از ترمیم به روکش: ضخامت دیواره، وسعت تخریب، بار اکلوزالی، ضعف ساختاری پس از اندو.",
+   "use_when": "مقاله بگوید کِی باید روکش کرد و کِی ترمیم کافی است. این تگ جای تگ‌های تک‌عاملی (بروکسیسم، اندو، ...) را می‌گیرد وقتی مقاله آن‌ها را فقط به‌عنوان معیار فهرست می‌کند.",
+   "aliases": [
+    "crown indication",
+    "اندیکاسیون کراون",
+    "چه زمان روکش",
+    "نیاز به روکش",
+    "کی روکش لازمه",
+    "when to crown",
+    "crown or filling"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 9,
+   "content_ids": [
+    "episodes/episode-121",
+    "episodes/episode-123",
+    "episodes/episode-124",
+    "photocast/episode-3",
+    "chairside/chairside-22",
+    "chairside/chairside-27",
+    "chairside/chairside-29",
+    "sharehub/share-51",
+    "chairside/chairside-68"
+   ]
+  },
+  {
+   "key": "اورلی",
+   "tag": "#اورلی",
+   "domain": null,
+   "words": 1,
+   "definition": "پوششِ کاملِ سطح اکلوزال بدون درگیر کردن دیواره‌ها.",
+   "use_when": "مقاله اورلی را انتخاب یا ارزیابی کند.",
+   "aliases": [
+    "overlay",
+    "اورلای",
+    "اورله",
+    "اوورلی"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 9,
+   "content_ids": [
+    "episodes/episode-55",
+    "episodes/episode-56",
+    "episodes/episode-57",
+    "episodes/episode-58",
+    "dentai/dentai-25",
+    "episodes/episode-159-1",
+    "metanotes/meta-14",
+    "sharehub/share-18",
+    "chairside/chairside-68"
+   ]
+  },
+  {
    "key": "ایمپلنت_قدامی",
    "tag": "#ایمپلنت_قدامی",
    "domain": "clinical",
@@ -5544,63 +5606,6 @@
     "sharehub/share-18",
     "notecast/episode-40",
     "notecast/episode-41"
-   ]
-  },
-  {
-   "key": "اندیکاسیون_روکش",
-   "tag": "#اندیکاسیون_روکش",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "معیارهای عبور از ترمیم به روکش: ضخامت دیواره، وسعت تخریب، بار اکلوزالی، ضعف ساختاری پس از اندو.",
-   "use_when": "مقاله بگوید کِی باید روکش کرد و کِی ترمیم کافی است. این تگ جای تگ‌های تک‌عاملی (بروکسیسم، اندو، ...) را می‌گیرد وقتی مقاله آن‌ها را فقط به‌عنوان معیار فهرست می‌کند.",
-   "aliases": [
-    "crown indication",
-    "اندیکاسیون کراون",
-    "چه زمان روکش",
-    "نیاز به روکش",
-    "کی روکش لازمه",
-    "when to crown",
-    "crown or filling"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 8,
-   "content_ids": [
-    "episodes/episode-121",
-    "episodes/episode-123",
-    "episodes/episode-124",
-    "photocast/episode-3",
-    "chairside/chairside-22",
-    "chairside/chairside-27",
-    "chairside/chairside-29",
-    "sharehub/share-51"
-   ]
-  },
-  {
-   "key": "اورلی",
-   "tag": "#اورلی",
-   "domain": null,
-   "words": 1,
-   "definition": "پوششِ کاملِ سطح اکلوزال بدون درگیر کردن دیواره‌ها.",
-   "use_when": "مقاله اورلی را انتخاب یا ارزیابی کند.",
-   "aliases": [
-    "overlay",
-    "اورلای",
-    "اورله",
-    "اوورلی"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 8,
-   "content_ids": [
-    "episodes/episode-55",
-    "episodes/episode-56",
-    "episodes/episode-57",
-    "episodes/episode-58",
-    "dentai/dentai-25",
-    "episodes/episode-159-1",
-    "metanotes/meta-14",
-    "sharehub/share-18"
    ]
   },
   {
@@ -8593,6 +8598,38 @@
    ]
   },
   {
+   "key": "پوشش_کاسپ",
+   "tag": "#پوشش_کاسپ",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "پوشاندنِ کاسپ در ترمیمِ خلفیِ وسیع برای مهارِ شکست — تصمیمِ کلیدیِ اینله در برابر آنله/روکش.",
+   "use_when": "مقاله تصمیمِ پوششِ کاسپ را موضوع داشته باشد.",
+   "aliases": [
+    "cuspal coverage",
+    "پوشش کاسپ",
+    "کاور کاسپ",
+    "cusp coverage",
+    "cusp capping",
+    "کاسپ کاوریج",
+    "کاسپال کاوریج",
+    "کاسپ کپینگ",
+    "پوشاندن کاسپ",
+    "cuspal protection",
+    "cusp protection",
+    "کپ کردن کاسپ"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "episodes/episode-121",
+    "episodes/episode-122",
+    "sharehub/share-18",
+    "sharehub/share-51",
+    "chairside/chairside-68"
+   ]
+  },
+  {
    "key": "کانکشن_ایمپلنت",
    "tag": "#کانکشن_ایمپلنت",
    "domain": "clinical",
@@ -8716,6 +8753,33 @@
     "insight/insight-73",
     "sharehub/share-23",
     "insight/insight-119"
+   ]
+  },
+  {
+   "key": "کور_بیلدآپ",
+   "tag": "#کور_بیلدآپ",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "بازسازیِ تاجی بدون تکیه بر کانال.",
+   "use_when": "مقاله بیلدآپ را جایگزینِ پست بداند.",
+   "aliases": [
+    "core buildup",
+    "بیلدآپ",
+    "کور بیلد آپ",
+    "build up",
+    "بیلد آپ کور",
+    "foundation restoration",
+    "core restoration"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "insight/insight-39",
+    "insight/insight-41",
+    "insight/insight-49",
+    "insight/insight-76",
+    "chairside/chairside-68"
    ]
   },
   {
@@ -8986,6 +9050,31 @@
     "notecast/episode-12",
     "insight/insight-36",
     "sharehub/share-23"
+   ]
+  },
+  {
+   "key": "آمالگام",
+   "tag": "#آمالگام",
+   "domain": null,
+   "words": 1,
+   "definition": "ترمیم آمالگام و جایگاهش امروز.",
+   "use_when": "مقاله آمالگام را با گزینه‌ی دیگری مقایسه کند.",
+   "aliases": [
+    "amalgam",
+    "dental amalgam",
+    "امالگام",
+    "آمالگم",
+    "silver filling",
+    "پرکردگی نقره ای"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "insight/insight-49",
+    "dentai/dentai-22",
+    "insight/insight-67",
+    "chairside/chairside-68"
    ]
   },
   {
@@ -10558,37 +10647,6 @@
    ]
   },
   {
-   "key": "پوشش_کاسپ",
-   "tag": "#پوشش_کاسپ",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "پوشاندنِ کاسپ در ترمیمِ خلفیِ وسیع برای مهارِ شکست — تصمیمِ کلیدیِ اینله در برابر آنله/روکش.",
-   "use_when": "مقاله تصمیمِ پوششِ کاسپ را موضوع داشته باشد.",
-   "aliases": [
-    "cuspal coverage",
-    "پوشش کاسپ",
-    "کاور کاسپ",
-    "cusp coverage",
-    "cusp capping",
-    "کاسپ کاوریج",
-    "کاسپال کاوریج",
-    "کاسپ کپینگ",
-    "پوشاندن کاسپ",
-    "cuspal protection",
-    "cusp protection",
-    "کپ کردن کاسپ"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "episodes/episode-121",
-    "episodes/episode-122",
-    "sharehub/share-18",
-    "sharehub/share-51"
-   ]
-  },
-  {
    "key": "پیش_آگهی",
    "tag": "#پیش_آگهی",
    "domain": "clinical",
@@ -10684,32 +10742,6 @@
     "insight/insight-74",
     "sharehub/share-22",
     "insight/insight-119"
-   ]
-  },
-  {
-   "key": "کور_بیلدآپ",
-   "tag": "#کور_بیلدآپ",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "بازسازیِ تاجی بدون تکیه بر کانال.",
-   "use_when": "مقاله بیلدآپ را جایگزینِ پست بداند.",
-   "aliases": [
-    "core buildup",
-    "بیلدآپ",
-    "کور بیلد آپ",
-    "build up",
-    "بیلد آپ کور",
-    "foundation restoration",
-    "core restoration"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "insight/insight-39",
-    "insight/insight-41",
-    "insight/insight-49",
-    "insight/insight-76"
    ]
   },
   {
@@ -10864,30 +10896,6 @@
     "episodes/episode-96",
     "episodes/episode-97",
     "episodes/episode-98"
-   ]
-  },
-  {
-   "key": "آمالگام",
-   "tag": "#آمالگام",
-   "domain": null,
-   "words": 1,
-   "definition": "ترمیم آمالگام و جایگاهش امروز.",
-   "use_when": "مقاله آمالگام را با گزینه‌ی دیگری مقایسه کند.",
-   "aliases": [
-    "amalgam",
-    "dental amalgam",
-    "امالگام",
-    "آمالگم",
-    "silver filling",
-    "پرکردگی نقره ای"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "insight/insight-49",
-    "dentai/dentai-22",
-    "insight/insight-67"
    ]
   },
   {
