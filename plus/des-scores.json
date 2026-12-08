@@ -76832,16 +76832,16 @@
             "change_kind": null,
             "source_quote": "When applied adhesively,\nRibbond fibers help enhance the mechanical properties of the\ntooth, increasing its strength and resistance to fracture by\ndistributing forces uniformly and preventing crack propagation\n(48, 51, 71, 72).",
             "source_ref": null,
-            "note": "F3: the fracture-resistance half matches. The polymerization-shrinkage-stress half is NOT_IN_SOURCE: the source never mentions polymerization shrinkage."
+            "note": "F3: the half about the stated aim of increasing fracture resistance matches. The half about reducing polymerization shrinkage stress is NOT_IN_SOURCE: the source text never states it as a purpose; shrinkage appears only in the title of reference 15."
           },
           {
             "id": "u4",
             "claim_quote": "پاسخ کوتاه به سؤال عنوان این است: افزایش مقاومت خود دندان در برابر شکست در مطالعات آزمایشگاهی گزارش شده است [1]، اما مزیت بالینی آن هنوز در مطالعات روی بیماران به اثبات نرسیده است [2].",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "Results: The fracture resistance of polyethylene fiber-reinforced restorations\nwas higher compared to non-fiber reinforced composite restorations\n(p < 0.001).",
+            "source_quote": "The fracture resistance of polyethylene fiber-reinforced restorations\nwas higher compared to non-fiber reinforced composite restorations\n(p < 0.001).",
             "source_ref": null,
-            "note": "Both halves are addressed. The clinical half matches 'However, clinical performance outcomes are necessary to validate these in vitro results.'"
+            "note": "The clinical half also matches: 'However, clinical performance outcomes are necessary to validate these in vitro results.'"
           },
           {
             "id": "u6",
@@ -76866,18 +76866,18 @@
             "claim_quote": "در نهایت، نیروی لازم برای شکستن دندان و نوع شکست آن ثبت می‌شود [1].",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "These\ndata included the year of publication, author, polyethylene fibers\nused, substrate (cavity type or fiber post), composite resin used,\noutcomes evaluated (mean, SD, n), storing conditions, and type\nof failure.",
+            "source_quote": "The following PICOS framework used was: Population,\npermanent teeth requiring restorative treatment; Intervention, polyethylene\nor conventional fiber posts; Outcome, fracture resistance (in Newtons); Study\ndesign, in vitro studies.",
             "source_ref": null,
-            "note": ""
+            "note": "Failure type is also recorded in the source: data extraction lists 'type of failure', and Figures 4 and 5 analyse failures after the fracture resistance test."
           },
           {
             "id": "u16",
             "claim_quote": "نتایج تجمیعی این مطالعات نشان می‌دهد دندان‌های ترمیم‌شده با فایبر، به‌طور میانگین نیروی بیشتری را پیش از شکست تحمل می‌کنند و احتمال شکست غیرقابل ترمیم در آن‌ها کمتر است [1].",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "Results: The fracture resistance of polyethylene fiber-reinforced restorations\nwas higher compared to non-fiber reinforced composite restorations\n(p < 0.001).",
+            "source_quote": "The fracture resistance of polyethylene fiber-reinforced restorations\nwas higher compared to non-fiber reinforced composite restorations\n(p < 0.001).",
             "source_ref": null,
-            "note": "The unfavorable-fracture half matches the next abstract sentence, which reports significantly fewer unfavorable fractures with polyethylene fibers."
+            "note": "The failure half matches: 'Also, the number of unfavorable fractures were significant lower when polyethylene fibers were used (p < 0.001).'"
           },
           {
             "id": "u17",
@@ -76886,7 +76886,7 @@
             "change_kind": null,
             "source_quote": "",
             "source_ref": null,
-            "note": "Signpost: ends in a colon and only introduces the units that follow."
+            "note": "Signpost: the unit ends in a colon and only introduces the limitations stated in the units that follow."
           },
           {
             "id": "u20",
@@ -76895,7 +76895,7 @@
             "change_kind": null,
             "source_quote": "It is noteworthy that all\nincluded studies assessed fracture resistance using a monotonic\nstatic loading protocol; no studies utilizing cyclic fatigue tests\nmet the inclusion criteria for this review.",
             "source_ref": null,
-            "note": ""
+            "note": "The absolute word «هیچ‌یک» restates the source's own absolute ('no studies')."
           },
           {
             "id": "u21",
@@ -76913,7 +76913,7 @@
             "change_kind": null,
             "source_quote": "A noticeable gap was\nobserved in the lower-left quadrant, indicating a potential\nabsence of smaller studies reporting negative or null effects (i.e.,\nno benefit from fiber reinforcement).",
             "source_ref": null,
-            "note": ""
+            "note": "The source reports this asymmetry only for the composite-restoration analysis. The fiber-post funnel plot was symmetric. The unit's existential, hedged wording does not widen the finding."
           },
           {
             "id": "u24",
@@ -76922,7 +76922,7 @@
             "change_kind": null,
             "source_quote": "However, the empirical evidence\nsynthesized in this review reveals that this theoretical benefit is\nhighly contingent on technical execution.",
             "source_ref": null,
-            "note": "The placement and orientation half matches 'Some studies have reported that the way in which polyethylene fibers are placed is related to fracture resistance.'"
+            "note": ""
           },
           {
             "id": "u25",
@@ -76938,7 +76938,7 @@
             "claim_quote": "در مطالعات آزمایشگاهی، موضوع اصلی مقاومت خود دندان ترمیم‌شده در برابر شکست است [1].",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "In vitro studies examining the\nfracture resistance of permanent teeth restored with polyethylene fiber-\nreinforced resin composite restorations were included.",
+            "source_quote": "The following PICOS framework used was: Population,\npermanent teeth requiring restorative treatment; Intervention, polyethylene\nor conventional fiber posts; Outcome, fracture resistance (in Newtons); Study\ndesign, in vitro studies.",
             "source_ref": null,
             "note": ""
           },
@@ -76947,27 +76947,27 @@
             "claim_quote": "در مطالعات آزمایشگاهی، استفاده از فایبر پلی‌اتیلن مقاومت دندان ترمیم‌شده را در برابر شکست افزایش داده است [1].",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "Results: The fracture resistance of polyethylene fiber-reinforced restorations\nwas higher compared to non-fiber reinforced composite restorations\n(p < 0.001).",
+            "source_quote": "The fracture resistance of polyethylene fiber-reinforced restorations\nwas higher compared to non-fiber reinforced composite restorations\n(p < 0.001).",
             "source_ref": null,
             "note": ""
           },
           {
-            "id": "u64",
-            "claim_quote": "استفاده از فایبر زمان و هزینه ترمیم را افزایش می‌دهد [3-5] و نتیجه آن به تکنیک اجرا وابسته است [1، 3-5].",
+            "id": "u65",
+            "claim_quote": "همچنین نتیجه آن به تکنیک اجرا وابسته است [1، 3-5].",
             "verdict": "MATCHES",
             "change_kind": null,
             "source_quote": "However, the empirical evidence\nsynthesized in this review reveals that this theoretical benefit is\nhighly contingent on technical execution.",
             "source_ref": null,
-            "note": "F3: the technique-dependence half matches. The time-and-cost half is NOT_IN_SOURCE: the source never addresses chair time or cost."
+            "note": ""
           },
           {
-            "id": "u73",
+            "id": "u74",
             "claim_quote": "بنابراین، حتی مزیتی که برای فایبر در مطالعات آزمایشگاهی گزارش شده است نیز لزوماً به معنای اثربخشی مشابه آن در شرایط بالینی نیست [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
             "source_quote": "However, clinical\nperformance outcomes are necessary to validate these in vitro results.",
             "source_ref": null,
-            "note": "Inference judged on its conclusion. The limitations paragraph also says in vitro studies do not fully reproduce clinical conditions."
+            "note": "Inference judged on its conclusion. The source also states that in vitro studies 'do not fully reproduce the complex clinical conditions' and that this limits extrapolation to clinical performance."
           }
         ],
         "counts": {
@@ -77000,7 +77000,7 @@
             "change_kind": null,
             "source_quote": "These are\nintended to act as stress breakers and improve damage tolerance [6,7].",
             "source_ref": null,
-            "note": "judged only for what this source says; the shrinkage-stress aim is also stated later («The theoretical advantage of fibers in reducing polymerization shrinkage stresses…»)"
+            "note": "one predicate with a list of objects (F3). The source states fiber concepts as intended stress breakers that improve damage tolerance, in the context of polymerization shrinkage stress."
           },
           {
             "id": "u4",
@@ -77009,7 +77009,7 @@
             "change_kind": null,
             "source_quote": "Although numerous in vitro investigations have demon-\nstrated improvements in fracture toughness and flexural performance\nwhen composites are fiber-reinforced, it remains uncertain whether\nthese laboratory advantages translate into superior clinical outcomes\n[7].",
             "source_ref": null,
-            "note": "F3/F6: the in-vitro half is attributed to [1], another source, and is silent for this call; the verdict is the clinical half"
+            "note": "F3: the half about the clinical benefit not yet being proven matches. The laboratory half is attributed to the other source [1]; this source reports in vitro gains for the composite, not for the tooth itself, and the half is not scored here."
           },
           {
             "id": "u8",
@@ -77018,7 +77018,7 @@
             "change_kind": null,
             "source_quote": "Although numerous in vitro investigations have demon-\nstrated improvements in fracture toughness and flexural performance\nwhen composites are fiber-reinforced, it remains uncertain whether\nthese laboratory advantages translate into superior clinical outcomes\n[7].",
             "source_ref": null,
-            "note": "F3: the half judging the mechanism «قابل قبول» is NOT_IN_SOURCE (the source only says the mechanism is proposed); the verdict is the clinical half"
+            "note": "F3: the half saying the rationale cannot by itself prove clinical fracture reduction matches. The source calls the mechanism proposed or advocated but never judges it mechanically plausible, so that half is NOT_IN_SOURCE and does not decide the verdict."
           },
           {
             "id": "u29",
@@ -77027,7 +77027,7 @@
             "change_kind": null,
             "source_quote": "No statistically significant differences were found in any\nclinical performance parameter.",
             "source_ref": null,
-            "note": "the limited number of trials is also stated («The small number of studies…»)"
+            "note": "not a signpost because it states its own findings. The limited-number half also matches: four RCTs were included and the source refers to the small number of studies."
           },
           {
             "id": "u41",
@@ -77035,8 +77035,7 @@
             "verdict": "MATCHES",
             "change_kind": null,
             "source_quote": "Conclusions: Within the limited observation period of up to 24 months, UHMWPE fiber reinforce-\nment did not demonstrate a measurable clinical advantage over contemporary non-reinforced composite pro-\ntocols for posterior teeth.",
-            "source_ref": null,
-            "note": ""
+            "source_ref": null
           },
           {
             "id": "u45",
@@ -77044,35 +77043,33 @@
             "verdict": "MATCHES",
             "change_kind": null,
             "source_quote": "The primary outcome was restoration failure/survival, defined as the\nneed for repair or replacement due to any cause.",
-            "source_ref": null,
-            "note": ""
+            "source_ref": null
           },
           {
             "id": "u48",
             "claim_quote": "بنابراین، نتیجه این مطالعات را باید با دقت تفسیر کرد: استفاده از فایبر در دوره پیگیری حداکثر دو ساله، دوام ترمیم را بهبود نداده است [2].",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "All trials reported 100% restoration\nsurvival in both fiber-reinforced and control groups.",
+            "source_quote": "Conclusions: Within the limited observation period of up to 24 months, UHMWPE fiber reinforce-\nment did not demonstrate a measurable clinical advantage over contemporary non-reinforced composite pro-\ntocols for posterior teeth.",
             "source_ref": null,
-            "note": "inference judged on its conclusion"
+            "note": "the instruction to interpret with care also matches the source's own advice: 'the observation of zero failures must be interpreted with caution'."
           },
           {
             "id": "u49",
             "claim_quote": "اما هنوز نمی‌توان درباره تأثیر آن بر کاهش شکست کاسپ یا خود دندان، به‌ویژه در دندان‌های با تخریب ساختاری شدید، نتیجه‌گیری کرد [2].",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "Absence of observed benefit should not\nbe interpreted as equivalence; long-term RCTs are required to determine if fiber reinforcement mitigates late\ncomplications such as fracture in structurally compromised teeth.",
-            "source_ref": null,
-            "note": "cusp fracture is also named in the Discussion («the evidence does not yet clarify whether fiber reinforcement can reduce … cusp fracture»)"
+            "source_quote": "Because failure events were not observed, the evidence does not yet\nclarify whether fiber reinforcement can reduce the incidence of late\ncomplications, such as bulk fracture, cusp fracture in structurally\ncompromised teeth, or long-term debonding [27].",
+            "source_ref": null
           },
           {
             "id": "u51",
             "claim_quote": "مطالعات بالینی علاوه بر تعداد محدود و دوره پیگیری کوتاه، حتی در ارزیابی همان پیامد اصلی خود، یعنی دوام ترمیم، نیز با چند محدودیت روبه‌رو هستند [2]:",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "The current evidence is limited by a very short follow-up window\n(≤24 months) with zero events, that restricts the inferential power of the\nfindings.",
+            "source_quote": "The evidence was of moderate certainty for primary outcomes in adults but low\nto very low for secondary outcomes and pediatric/NCCL indications, limited by short follow-up, imprecision, and\nrisk of bias.",
             "source_ref": null,
-            "note": "the limitations it announces are stated by the following units"
+            "note": "not a signpost because it states its own findings (limited number, short follow-up, limitations on the primary outcome)."
           },
           {
             "id": "u53",
@@ -77081,7 +77078,7 @@
             "change_kind": null,
             "source_quote": "The current evidence is limited by a very short follow-up window\n(≤24 months) with zero events, that restricts the inferential power of the\nfindings.",
             "source_ref": null,
-            "note": "stated plainly here; a hedged restatement also appears («reinforces the likelihood that 2 years is insufficient to test longevity claims»)"
+            "note": "the plain limitation sentence states the conclusion. The hedged 'This reinforces the likelihood that 2 years is insufficient' does not make it HEDGE_REMOVED (F2-ii)."
           },
           {
             "id": "u55",
@@ -77089,8 +77086,7 @@
             "verdict": "MATCHES",
             "change_kind": null,
             "source_quote": "All procedures\nwere performed under ideal conditions by calibrated operators, which\nmay not reflect routine clinical settings.",
-            "source_ref": null,
-            "note": ""
+            "source_ref": null
           },
           {
             "id": "u57",
@@ -77098,8 +77094,7 @@
             "verdict": "MATCHES",
             "change_kind": null,
             "source_quote": "Because no restoration failures occurred in any study arm, the\ndata are subject to a ceiling effect: both groups show 100% survival, the\navailable evidence cannot robustly distinguish superiority, non-\ninferiority, or equivalence.",
-            "source_ref": null,
-            "note": ""
+            "source_ref": null
           },
           {
             "id": "u59",
@@ -77107,58 +77102,53 @@
             "verdict": "MATCHES",
             "change_kind": null,
             "source_quote": "Future randomized trials should prioritize ≥5-year follow-up, pre-\nspecified primary endpoints that are likely to occur (e.g., fracture/sur-\nvival using time-to-event methods), FDI-based calibrated assessments,\ntransparent reporting of attrition, and statistical approaches that ac-\ncount for clustered restorations within patients.",
-            "source_ref": null,
-            "note": ""
+            "source_ref": null
           },
           {
             "id": "u62",
             "claim_quote": "در مطالعات بالینی، فایبر طی دوره پیگیری حداکثر دو ساله، بهبود قابل اندازه‌گیری در دوام ترمیم نشان نداده است [2].",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "All trials reported 100% restoration\nsurvival in both fiber-reinforced and control groups.",
-            "source_ref": null,
-            "note": ""
+            "source_quote": "Conclusions: Within the limited observation period of up to 24 months, UHMWPE fiber reinforce-\nment did not demonstrate a measurable clinical advantage over contemporary non-reinforced composite pro-\ntocols for posterior teeth.",
+            "source_ref": null
           },
           {
             "id": "u63",
             "claim_quote": "تأثیر فایبر بر کاهش شکست دندان یا کاسپ در بیماران، هنوز در کارآزمایی‌های بالینی منتشرشده مشخص نشده است [2].",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "Absence of observed benefit should not\nbe interpreted as equivalence; long-term RCTs are required to determine if fiber reinforcement mitigates late\ncomplications such as fracture in structurally compromised teeth.",
-            "source_ref": null,
-            "note": ""
-          },
-          {
-            "id": "u65",
-            "claim_quote": "شواهد بالینی فعلی، استفاده روتین از فایبر را در ترمیم‌های معمول خلفی توجیه نمی‌کند؛ با این حال، برای رد قطعی مزایای احتمالی آن نیز کافی نیست [2].",
-            "verdict": "ALTERED",
-            "change_kind": "HEDGE_REMOVED",
-            "source_quote": "Within the limits of the available short-term clinical evidence, the\nroutine use of polyethylene ribbon reinforcement for posterior or cer-\nvical direct composites may not be justified solely on the basis of short-\nterm performance.",
-            "source_ref": null,
-            "note": "F3: the second half (not enough to rule out benefits) MATCHES («The data do not rule out clinically meaningful differences…»); the first half states as plain what the source hedges with «may not be justified», and drops «solely on the basis of short-term performance»"
+            "source_quote": "Because failure events were not observed, the evidence does not yet\nclarify whether fiber reinforcement can reduce the incidence of late\ncomplications, such as bulk fracture, cusp fracture in structurally\ncompromised teeth, or long-term debonding [27].",
+            "source_ref": null
           },
           {
             "id": "u66",
+            "claim_quote": "شواهد بالینی کوتاه‌مدت فعلی، به‌تنهایی احتمالاً استفاده روتین از فایبر را در ترمیم‌های معمول خلفی توجیه نمی‌کند؛ با این حال، برای رد قطعی مزایای احتمالی آن نیز کافی نیست [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Within the limits of the available short-term clinical evidence, the\nroutine use of polyethylene ribbon reinforcement for posterior or cer-\nvical direct composites may not be justified solely on the basis of short-\nterm performance.",
+            "source_ref": null,
+            "note": "both halves are hedged as in the source. The second half matches 'absence of observed benefit should not be interpreted as proof of equivalence or as evidence against long-term effects'."
+          },
+          {
+            "id": "u67",
             "claim_quote": "احتمال مفید بودن فایبر در دندان‌هایی با تخریب ساختاری شدید همچنان یک فرضیه است و هنوز در مطالعات بالینی بلندمدت بررسی نشده است [2].",
             "verdict": "MATCHES",
             "change_kind": null,
             "source_quote": "Its use may be reserved for selected, structurally\ndemanding cases where the clinical objective is improved damage\ntolerance and fracture control rather than early marginal outcomes;\nhowever, this remains a hypothesis requiring testing in long-term\ncomparative trials.",
-            "source_ref": null,
-            "note": ""
+            "source_ref": null
           },
           {
-            "id": "u73",
+            "id": "u74",
             "claim_quote": "بنابراین، حتی مزیتی که برای فایبر در مطالعات آزمایشگاهی گزارش شده است نیز لزوماً به معنای اثربخشی مشابه آن در شرایط بالینی نیست [1، 2].",
             "verdict": "MATCHES",
             "change_kind": null,
             "source_quote": "Although numerous in vitro investigations have demon-\nstrated improvements in fracture toughness and flexural performance\nwhen composites are fiber-reinforced, it remains uncertain whether\nthese laboratory advantages translate into superior clinical outcomes\n[7].",
-            "source_ref": null,
-            "note": "inference judged on its conclusion"
+            "source_ref": null
           }
         ],
         "counts": {
-          "matches": 17,
-          "altered": 1,
+          "matches": 18,
+          "altered": 0,
           "reversed": 0,
           "not_in_source": 0,
           "not_assessable": 0,
@@ -77166,12 +77156,12 @@
           "not_a_claim": 0
         },
         "assessable": 18,
-        "fidelity_score": 97,
+        "fidelity_score": 100,
         "level": "HIGH",
         "provisional": false,
         "source_conclusion": "Within the limitations of the available clinical evidence, poly- ethylene ribbon reinforcement did not demonstrate a measurable short- term clinical advantage over contemporary non-reinforced direct resin composite restorations.",
-        "fact_fa": "از ۱۸ ادعایی که منبع به آن پرداخته‌اند، ۱۷ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
-        "interpretation_fa": "موارد تغییریافته یا برعکس: «شواهد بالینی فعلی، استفاده روتین از فایبر را در تر…» (قاطع‌تر از منبع)."
+        "fact_fa": "از ۱۸ ادعایی که منبع به آن پرداخته‌اند، ۱۸ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       },
       {
         "des_version": "3.7",
@@ -77184,9 +77174,9 @@
             "claim_quote": "معیارهای بررسی شامل باقی ماندن ترمیم در جای خود، شکستگی یا از دست رفتن آن، تطابق مارجینال، تغییر رنگ لبه‌ها و ایجاد پوسیدگی ثانویه است [3-5].",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "Table 2 Revised criteria from the United States Public Health Service (USPHS)\nOutcome Criterion Score\nPrimary Retention and Alpha\noutcome Gross Fracture Bravo\nCharlie\nSecondary Marginal Alpha\noutcome adaptation\nSecondary Bravo\noutcome\nCharlie\nMarginal Alpha\nstaining\nBravo\nCharlie\nSecondary Alpha\ncaries Charlie",
+            "source_quote": "Two proficient experienced blinded assessors assessed the restorations using modified\nUSPHS criteria at baseline, 6, 12, and 24 months.",
             "source_ref": null,
-            "note": "one predicate with a list of objects, judged as one claim; Table 2 is the only passage listing all five criteria (retention/gross fracture, marginal adaptation, marginal staining, secondary caries)"
+            "note": "This is a single predicate with a list of objects, so it is judged as one claim. Tables 2 and 3 name the parameters behind the modified USPHS criteria: retention and gross fracture, marginal adaptation, marginal staining and secondary caries."
           },
           {
             "id": "u31",
@@ -77195,7 +77185,7 @@
             "change_kind": null,
             "source_quote": "All cases in both groups scored an alpha for retention,\ngross fracture, and secondary caries.",
             "source_ref": null,
-            "note": "the universal «هیچ‌یک» restates the source's own «All cases»; the abstract's «Alpha scores were present…» states no universal and is passed over"
+            "note": "The universal «هیچ» restates the source's own «All cases in both groups», so no absolute word was added."
           },
           {
             "id": "u40",
@@ -77204,7 +77194,7 @@
             "change_kind": null,
             "source_quote": "",
             "source_ref": null,
-            "note": "credit/link label only"
+            "note": "Credit and licence line only; it asserts nothing about the findings."
           },
           {
             "id": "u46",
@@ -77213,7 +77203,7 @@
             "change_kind": null,
             "source_quote": "",
             "source_ref": null,
-            "note": "read Methods (evaluation of clinical conditions), Table 2, Table 3, Results and Discussion: the source names its outcomes (restoration retention and gross fracture, marginal adaptation, marginal staining, secondary caries) but nowhere states that tooth or cusp fracture was not assessed; an absence inferred from the outcome list is not a statement of the source"
+            "note": "I read the Methods (evaluation of clinical conditions), Table 2, the Results, the Discussion and the Recommendations. The listed outcomes are all restoration-level, including retention and gross fracture of the restoration. No sentence says that tooth or cusp fracture was or was not assessed as a separate outcome. The claim about 'the clinical studies reviewed' is also a statement across several sources."
           },
           {
             "id": "u47",
@@ -77222,7 +77212,7 @@
             "change_kind": null,
             "source_quote": "",
             "source_ref": null,
-            "note": "inference after «بنابراین», judged on its conclusion; the source never states that laboratory and clinical results need care when related (Introduction mentions an in vitro systematic review and insufficient clinical data, which is a neighbouring proposition)"
+            "note": "This is an inference opened by «بنابراین», so it is judged on its conclusion. The source nowhere warns about comparing or relating in vitro and clinical results. The Introduction only notes that clinical data on this topic are insufficient."
           },
           {
             "id": "u54",
@@ -77231,23 +77221,32 @@
             "change_kind": null,
             "source_quote": "Patients with underlying medical issues, irreversible\npulpitis or necrosis, failed endodontic treatment, lack of\nopposing teeth, oral habits, severe periodontal diseases\nor joint issues were excluded from the study [10].",
             "source_ref": null,
-            "note": "the Discussion also names it plainly: «as well as the exclusion of patients with bruxism»"
+            "note": "The Discussion also names it directly: «as well as the exclusion of patients with bruxism»."
           },
           {
             "id": "u64",
-            "claim_quote": "استفاده از فایبر زمان و هزینه ترمیم را افزایش می‌دهد [3-5] و نتیجه آن به تکنیک اجرا وابسته است [1، 3-5].",
+            "claim_quote": "استفاده از فایبر پلی‌اتیلن زمان و هزینه ترمیم را افزایش می‌دهد [3، 4].",
             "verdict": "MATCHES",
             "change_kind": null,
             "source_quote": "Fiber reinforced resin composites like Ribbond demand\nincreased expertise from dental practitioners, additional\ncooperation from patients, extended time inside the\nmouth, and entail more procedural stages, resulting in\nreduced cost efficiency.",
             "source_ref": null,
-            "note": "F3: time-and-cost half matches this plain Discussion sentence (the Conclusion's hedged «could be expensive and time consuming» is outranked by it); the half that the result depends on technique is silent (NOT_IN_SOURCE): the source says Ribbond demands more expertise, not that its outcome depends on technique"
+            "note": "The Discussion states this plainly. The Conclusion hedges the same point («could be expensive and time consuming», from the authors' point of view), but the plain sentence governs under F2-ii."
+          },
+          {
+            "id": "u65",
+            "claim_quote": "همچنین نتیجه آن به تکنیک اجرا وابسته است [1، 3-5].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "«آن» refers to using polyethylene fiber. The source says fiber restorations «demand increased expertise», which is a different claim: it describes what the technique requires, not that the result depends on the technique. «operator technique» appears only as a general cause of marginal discoloration, not about fiber outcomes. No sentence says the fiber restoration's outcome depends on technique."
           }
         ],
         "counts": {
           "matches": 4,
           "altered": 0,
           "reversed": 0,
-          "not_in_source": 2,
+          "not_in_source": 3,
           "not_assessable": 0,
           "author_view": 0,
           "not_a_claim": 1
@@ -77257,7 +77256,7 @@
         "level": "HIGH",
         "provisional": false,
         "source_conclusion": "However, from the authors’ point of view applying direct polyethyl- ene fiber (Ribbond) reinforced resin composite restora- tions could be expensive and time consuming in cases of moderate tooth loss.",
-        "fact_fa": "از ۴ ادعایی که منبع به آن پرداخته‌اند، ۴ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۲ جمله‌ی دیگر در منبع نیامده است.",
+        "fact_fa": "از ۴ ادعایی که منبع به آن پرداخته‌اند، ۴ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۳ جمله‌ی دیگر در منبع نیامده است.",
         "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       },
       {
@@ -77273,7 +77272,7 @@
             "change_kind": null,
             "source_quote": "",
             "source_ref": null,
-            "note": "citation/attribution line only; asserts nothing about the source's findings"
+            "note": "citation line only: names the source and its licence, asserts nothing about its content"
           },
           {
             "id": "u28",
@@ -77282,7 +77281,7 @@
             "change_kind": null,
             "source_quote": "The primary outcome was marginal adapta-\ntion, whereas secondary outcomes were gross fracture,\nmarginal discoloration, color match and recurrent car-\nies.",
             "source_ref": null,
-            "note": "one claim with a list of objects; the unit cites several studies together and is judged on what this source says. Fracture, marginal adaptation, marginal discoloration and recurrent caries are this source's outcomes. Retention ('باقی ماندن ترمیم در جای خود') is not listed by this source and may come from the other cited studies; it is noted and not scored."
+            "note": "one predicate with a list of objects, judged as one claim on what this source says; fracture, marginal adaptation, marginal discoloration and recurrent caries are this study's criteria; retention (باقی ماندن ترمیم) is not among them here and may come from the other cited studies [3,5]; color match, also assessed here, is not listed"
           },
           {
             "id": "u32",
@@ -77291,7 +77290,7 @@
             "change_kind": null,
             "source_quote": "Conclusions Class II direct fiber-reinforced resin composite restorations can offer acceptable performance similar\nto the nanohybrid resin composite through 18-month of clinical service.",
             "source_ref": null,
-            "note": "the source states similar performance plainly here and again in the Discussion ('the proposed null hypothesis was accepted as fiber reinforced resin composite restorations ... showed similar clinical performance as conventional nanohybrid resin composite restorations after 18 months'). Per F2-v step 3, one faithful sentence is enough. Disagreeing gathered sentence: 'Intergroup comparisons revealed no statistically significant differences in any of the evaluated criteria except for color match' (short glass fiber group differed in color match). The vital-teeth condition matches the inclusion criteria. No supporting finding sentence contains the shared token 'MOD', so filter 2 removed nothing and the earliest supporting sentence is quoted."
+            "note": "F2-v step 3: this sentence states the claim unchanged; the narrowing to vital teeth is the study's own population (Table 1). Gathered sentence that disagrees: 'Intergroup comparisons revealed no statistically significant differences in any of the evaluated criteria except for color match', where the short glass fiber group differed significantly in color match"
           },
           {
             "id": "u46",
@@ -77300,7 +77299,7 @@
             "change_kind": null,
             "source_quote": "",
             "source_ref": null,
-            "note": "Read: Methods (outcome assessment), Results, Table 3, Discussion and limitations. The source lists its outcomes (marginal adaptation, gross fracture, marginal discoloration, color match, recurrent caries). It never states whether tooth or cusp fracture was or was not assessed as a separate outcome. 'Gross fracture' is reported for the restorations. The absence is the reader's inference, not a statement of the source."
+            "note": "Read the outcome assessment, results and discussion. The source lists its outcomes and reports gross fracture of the restorations. It nowhere states that tooth or cusp fracture was not assessed; the claim is an inference from the outcome list, which the source does not make"
           },
           {
             "id": "u47",
@@ -77309,7 +77308,7 @@
             "change_kind": null,
             "source_quote": "",
             "source_ref": null,
-            "note": "inference ('بنابراین') judged on its conclusion, a caution about relating laboratory to clinical results. Read: Introduction, Discussion, limitations, Conclusions, Recommendations. The source cites in vitro studies but nowhere states this caution."
+            "note": "inference after «بنابراین», judged on its conclusion. Read the introduction, discussion and limitations. The source cites in-vitro studies but never cautions about relating laboratory and clinical results"
           },
           {
             "id": "u54",
@@ -77318,34 +77317,43 @@
             "change_kind": null,
             "source_quote": "Furthermore, although patients with\nevidence of parafunctional habits were excluded, analy-\nsis of patients’ occlusion wasn’t a point of focus.",
             "source_ref": null,
-            "note": "also stated in Table 1 exclusion criteria ('Evidence of parafunctional habits'). 'مانند براکسیزم' is an illustrative example the source does not name, not a change of scope."
+            "note": "also Table 1 exclusion criterion 3 «Evidence of parafunctional habits»; bruxism is the page's illustrative example and is not named in the source"
           },
           {
             "id": "u64",
-            "claim_quote": "استفاده از فایبر زمان و هزینه ترمیم را افزایش می‌دهد [3-5] و نتیجه آن به تکنیک اجرا وابسته است [1، 3-5].",
-            "verdict": "ALTERED",
-            "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+            "claim_quote": "استفاده از فایبر پلی‌اتیلن زمان و هزینه ترمیم را افزایش می‌دهد [3، 4].",
+            "verdict": "MATCHES",
+            "change_kind": null,
             "source_quote": "Polyethylene fibers need more\ntime and experience for precise application, resulting in\ncost ineffectiveness.",
             "source_ref": null,
-            "note": "Both halves (time/cost and technique dependence) are governed by this sentence, which states them for polyethylene fibers only. The unit widens them to fiber reinforcement in general. The next sentence says the opposite for the other fiber type: 'Both short fiber reinforced and conventional resin composites are easier to apply and more time saving.'"
+            "note": ""
+          },
+          {
+            "id": "u65",
+            "claim_quote": "همچنین نتیجه آن به تکنیک اجرا وابسته است [1، 3-5].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Read the methods, discussion and conclusions. The source says polyethylene fibers need more time and experience for precise application, which concerns effort rather than outcome. It does not state that the clinical result of polyethylene fiber restorations depends on technique"
           }
         ],
         "counts": {
-          "matches": 3,
-          "altered": 1,
+          "matches": 4,
+          "altered": 0,
           "reversed": 0,
-          "not_in_source": 2,
+          "not_in_source": 3,
           "not_assessable": 0,
           "author_view": 0,
           "not_a_claim": 1
         },
         "assessable": 4,
-        "fidelity_score": 88,
+        "fidelity_score": 100,
         "level": "HIGH",
         "provisional": false,
         "source_conclusion": "Short glass fiber-reinforced restorations exhibited minor deviations in color match, emphasizing the need for careful aesthetic considerations.",
-        "fact_fa": "از ۴ ادعایی که منبع به آن پرداخته‌اند، ۳ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۲ جمله‌ی دیگر در منبع نیامده است.",
-        "interpretation_fa": "موارد تغییریافته یا برعکس: «استفاده از فایبر زمان و هزینه ترمیم را افزایش می‌د…» (دامنه گسترده‌تر از منبع)."
+        "fact_fa": "از ۴ ادعایی که منبع به آن پرداخته‌اند، ۴ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۳ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       },
       {
         "des_version": "3.7",
@@ -77360,16 +77368,16 @@
             "change_kind": null,
             "source_quote": "Clinical assessment was carried out\naccording to the World Dental Federation (FDI) by two calibrated evaluators at baseline and at 6, 12, and 18 months\nfor aesthetic properties (surface and marginal staining), functional properties (fracture and retention, marginal\nadaptation), and biological properties (postoperative sensitivity, secondary caries).",
             "source_ref": null,
-            "note": "one predicate with a list of objects, judged as one claim; postoperative sensitivity, also assessed, is not named in the unit, and «شامل» does not exclude it"
+            "note": "One predicate with a list of objects, judged as one claim. «شامل» lists some of the criteria and does not claim the list is complete, so leaving out postoperative sensitivity changes nothing."
           },
           {
             "id": "u34",
             "claim_quote": "پس از ۱۸ ماه، هر چهار روش نتایج بالینی مشابهی داشتند [5].",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "The intragroup\n(Friedman test) and intergroup (Kruskal-Wallis test) comparisons revealed no statistically significant differences among\nshort fiber reinforced composite, long fiber reinforced composite, resin-modified glass ionomer cement, and flowable\ncomposite for the assessed criteria over time (p > 0.05).",
+            "source_quote": "The scores of\nclinical assessments for the present study showed no sta-\ntistically significant differences between the tested groups\nat baseline and after 6, 12, and 18 months (p > 0.05) by the\nKruskal-Wallis test.",
             "source_ref": null,
-            "note": "also stated in the Conclusion (comparable short-term clinical performance); the earliest supporting sentence is quoted"
+            "note": "«پس از» means «after» here and is not an inference connective. F2-v step 2: this sentence names the claim's 18-month condition, so it outranks the abstract's sentence about differences over time."
           },
           {
             "id": "u46",
@@ -77378,16 +77386,16 @@
             "change_kind": null,
             "source_quote": "",
             "source_ref": null,
-            "note": "read Abstract, null hypothesis, Evaluation procedures, Table 2, Results, Discussion and Limitations: the outcomes are restoration fracture/retention, marginal adaptation, staining, postoperative sensitivity and secondary caries; tooth or cusp fracture is never mentioned, so the source neither states nor denies that it was not assessed"
+            "note": "The claim is about the reviewed clinical studies taken together, a cross-source statement (F2 item 4). Methods (evaluation procedures, Table 2), Results and Discussion were read. The source assesses fracture and retention of the restoration only, and never addresses tooth or cusp fracture as an outcome, or its absence as one."
           },
           {
             "id": "u47",
             "claim_quote": "بنابراین باید در مقایسه و ارتباط دادن نتایج آزمایشگاهی و بالینی به یکدیگر دقت کرد.",
-            "verdict": "NOT_IN_SOURCE",
+            "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "",
+            "source_quote": "There is an enormous variance between in\nvivo and in vitro circumstances, even in experiments that\nuse meticulously simulated clinical scenarios.",
             "source_ref": null,
-            "note": "inference judged on its conclusion (an instruction to be careful when linking laboratory and clinical results); the source states that in vivo and in vitro conditions differ and explains one discrepancy by laboratory methodology, but nowhere gives this advice; the premise is not compared"
+            "note": "The unit is an inference and is judged on its conclusion: care is needed when relating laboratory and clinical results. The Introduction states this caution directly, and adds that the oral environment cannot be replicated in a laboratory setting."
           },
           {
             "id": "u54",
@@ -77396,34 +77404,34 @@
             "change_kind": null,
             "source_quote": "Para functional habits such as tooth clenching or\ngrinding",
             "source_ref": null,
-            "note": "exclusion criterion in Patient selection; restated in Discussion (exclusion of participants with para-functional habits)"
+            "note": "Judged only for what it says about this source. The quote is the item from the source's exclusion-criteria list, which is the earliest place the exclusion is stated. The Discussion restates it as «the exclusion of participants with para-functional habits»."
           },
           {
-            "id": "u64",
-            "claim_quote": "استفاده از فایبر زمان و هزینه ترمیم را افزایش می‌دهد [3-5] و نتیجه آن به تکنیک اجرا وابسته است [1، 3-5].",
-            "verdict": "ALTERED",
-            "change_kind": "HEDGE_REMOVED",
-            "source_quote": "Fiber-rein-\nforced composites provide enhanced fracture resistance\npotential and stress distribution; however, they are more\ntechnique-sensitive, require additional chairside time,\nand may increase procedural cost.",
+            "id": "u65",
+            "claim_quote": "همچنین نتیجه آن به تکنیک اجرا وابسته است [1، 3-5].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In addition to advancements in adhesive\ntactics and restoration materials, the accuracy of proper\nmanipulation of restorative materials is extremely impor-\ntant.",
             "source_ref": null,
-            "note": "technique dependence and added chairside time match the source plainly; the cost increase is stated by the source only with «may», and no other sentence states it plainly"
+            "note": "The pointing word «آن» refers to something in a unit not supplied to this call. Whatever it refers to, the source states that technique matters: this sentence for restorative materials in general, and the Clinical consideration states that fiber-reinforced composites «are more technique-sensitive». Either sentence supports the claim."
           }
         ],
         "counts": {
-          "matches": 3,
-          "altered": 1,
+          "matches": 5,
+          "altered": 0,
           "reversed": 0,
-          "not_in_source": 2,
+          "not_in_source": 1,
           "not_assessable": 0,
           "author_view": 0,
           "not_a_claim": 0
         },
-        "assessable": 4,
-        "fidelity_score": 88,
+        "assessable": 5,
+        "fidelity_score": 100,
         "level": "HIGH",
         "provisional": false,
         "source_conclusion": "Reinforcing resin composites with either short glass or polyethylene fibers might be an effective method for restoring posterior cavities.",
-        "fact_fa": "از ۴ ادعایی که منبع به آن پرداخته‌اند، ۳ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۲ جمله‌ی دیگر در منبع نیامده است.",
-        "interpretation_fa": "موارد تغییریافته یا برعکس: «استفاده از فایبر زمان و هزینه ترمیم را افزایش می‌د…» (قاطع‌تر از منبع)."
+        "fact_fa": "از ۵ ادعایی که منبع به آن پرداخته‌اند، ۵ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       }
     ]
   }
