@@ -132051,6 +132051,50 @@
         "Arwa M Mubarak",
         "Mohammed Nasser Alhajj"
       ]
+    },
+    {
+      "id": "P2981",
+      "title": "Is additional silane application necessary for a new silane-containing universal adhesive to bond to glass ceramics?",
+      "file_name": "Is additional silane application necessary for a new silane-containing universal adhesive to bond to glass ceramics?.pdf",
+      "topic": "Bond & primer resin",
+      "topic_path": "Bond & primer resin",
+      "type": "in vitro study",
+      "local_path": "",
+      "file_size": 758784,
+      "key_finding": "On HF-etched lithium disilicate, applying a separate silane before Scotchbond Universal Plus did not raise microshear bond strength; adhesive alone gave the highest value at 24 h. Bond strength fell after 6 months of water storage with adhesive alone and with cement alone, with more adhesive failures.",
+      "clinical_bottom_line": "A separate silane step appears unnecessary with Scotchbond Universal Plus on glass ceramic, though the bond degrades over time either way.",
+      "linked_episodes": [],
+      "drive_link": "https://drive.google.com/file/d/1jmJf_9AJwivpBPvvC8bXgjDuYODFxMb-/view",
+      "status": "linked",
+      "drive_download": "https://drive.google.com/uc?export=download&id=1jmJf_9AJwivpBPvvC8bXgjDuYODFxMb-",
+      "drive_view": "https://drive.google.com/file/d/1jmJf_9AJwivpBPvvC8bXgjDuYODFxMb-/view",
+      "drive_id": "1jmJf_9AJwivpBPvvC8bXgjDuYODFxMb-",
+      "tags": [
+        "silane",
+        "universal-adhesive",
+        "glass-ceramic",
+        "lithium-disilicate",
+        "bond-strength",
+        "resin-cement",
+        "in-vitro",
+        "topic:bond-primer-resin",
+        "is-additional-silane-application-necessary-for-a-new-silane-containing-universal-adhesive-to-bond-to-glass-ceramics"
+      ],
+      "name_bucket": "meaningful",
+      "semantic_tagged": true,
+      "real_title": "Is additional silane application necessary for a new silane-containing universal adhesive to bond to glass ceramics?",
+      "doi": "10.1111/jerd.13283",
+      "journal": "Journal of Esthetic and Restorative Dentistry",
+      "crossref_year": 2024,
+      "subjects": [],
+      "abstract": "OBJECTIVE: To evaluate the in vitro influence of prior silane application on the microshear bond strength (μSBS) of Scotchbond Universal Plus to glass ceramic. MATERIALS AND METHODS: Thirty blocks of lithium disilicate ceramic were etched with hydrofluoric acid for 20 s and distributed into Group 1 (no silane and no adhesive), Group 2 (adhesive), Group 3 (silane + adhesive). Three cylinders of resin cement were made on each ceramic block. Five blocks (n = 15 cylinders) were subjected to the μSBS test after 24 h, and the other five blocks (n = 15 cylinders) were tested after 6 months of water storage. RESULTS: According to two-way ANOVA, followed by Tukey's test, the means of μSBS (MPa), denoted by different letters, show significant differences (p < 0.05): after 24 h-Group 1 (31.7)^B^, Group 2 (43.3)^A^, and Group 3 (31.3)^B^; after 6 months-Group 1 (14.8)^B^, Group 2 (33.6)^A^, and Group 3 (30.3)^A^. After 6 months of storage, there was a significant decrease in μSBS for Groups 1 and 2, along with an increase in adhesive failures across all groups. CONCLUSIONS: Prior application of silane did not increase the μSBS between Scotchbond Universal Plus and ceramic, and there was degradation at the bond interface over time. CLINICAL SIGNIFICANCE: Prior application of a silane agent is not necessary when using Scotchbond Universal Plus for bonding to glass ceramics. Regardless of the prior application of silane, there is degradation at the bond interface over time.",
+      "display_title": "Is additional silane application necessary for a new silane-containing universal adhesive to bond to glass ceramics?",
+      "authors": [
+        "Priscila Luciane da Silva",
+        "Hélio Radke Bittencourt",
+        "Luiz Henrique Burnett",
+        "Ana Maria Spohr"
+      ]
     }
   ],
   "drive_matched": 2849,
@@ -134183,7 +134227,7 @@
     "note": "682 content-unidentified papers moved to private quarantine file",
     "quarantined_unidentified": 682
   },
-  "total_papers": 2145,
+  "total_papers": 2146,
   "tag_aliases": {
     "additive-manufacturing": "3d-printing",
     "adhesion": "bonding",
