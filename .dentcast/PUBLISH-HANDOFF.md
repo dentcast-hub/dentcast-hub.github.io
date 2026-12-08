@@ -4,7 +4,7 @@ Semantic progress and evidence; current Git facts are read from Git.
 - Schema: publish-handoff-v3
 - Content: "sharehub/share-69"
 - Status: in_progress
-- Next canonical step: "C.4.7"
+- Next canonical step: "C.6"
 - Blocker: null
 
 The structured record preserves semantic decisions, approvals, scientific results, step outcomes and external actions.
@@ -45,7 +45,14 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       ],
       "delivery": [],
       "inputs": [],
-      "pending_questions": [],
+      "pending_questions": [
+        {
+          "answered": false,
+          "message": "M3b",
+          "question": "Fidelity below full match: u65 (HEDGE_REMOVED vs S2) and u64 (POPULATION_OR_CONDITION_CHANGED vs S4, HEDGE_REMOVED vs S5); founder answers \u0627\u0635\u0644\u0627\u062d \u06a9\u0646 / \u062e\u0648\u062f\u0645 \u0645\u06cc\u200c\u0646\u0648\u06cc\u0633\u0645 / \u0627\u062f\u0627\u0645\u0647 \u0628\u062f\u0647 per sentence",
+          "step": "C.6"
+        }
+      ],
       "unrelated_changes": [],
       "validation": []
     },
@@ -383,9 +390,113 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
         "status": "completed"
       },
       {
-        "evidence": [],
+        "evidence": [
+          "glossary candidates cuspal-coverage, biomimetic-dentistry, fiber-post: none in related_cap --glossary-room (at cap) -> 0 back-links; fiber-post unrelated (posts)"
+        ],
         "id": "C.4.7",
         "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.7-b",
+        "module": "05-semantic-linking.md",
+        "reason": "glossary-publish-only back-link step",
+        "status": "skipped"
+      },
+      {
+        "evidence": [
+          "1 inline link: \u00ab\u067e\u0648\u0634\u0634 \u06a9\u0627\u0633\u067e\u00bb (author's-view paragraph, technical sense) -> /glossary/cuspal-coverage.html, first occurrence; borderline/none else: \u00ab\u062f\u0631\u0645\u0627\u0646 \u0631\u06cc\u0634\u0647\u200c\u0634\u062f\u0647\u00bb generic (no glossary term); diff shows only the anchor; fidelity --accept still 86 passed"
+        ],
+        "id": "C.4.8",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "free 3 -> 3 capsules strongest first: /chairside/chairside-68.html \u00ab\u0645\u0648\u0644\u0631 \u0627\u0646\u062f\u0648\u0634\u062f\u0647\u061b \u0631\u0648\u06a9\u0634 \u0644\u0627\u0632\u0645 \u0627\u0633\u062a\u061f\u00bb (endo molar with extensive restoration: same decision), /metanotes/meta-14.html \u00ab\u062a\u0648\u0647\u0645 \u0648 \u0648\u0627\u0642\u0639\u06cc\u062a \u0628\u0642\u0627 \u062f\u0631 \u062a\u0631\u0645\u06cc\u0645 \u0627\u062f\u0647\u0632\u06cc\u0648\u00bb (complex biomimetic protocols vs survival evidence), /episodes/episode-121.html \u00ab\u06af\u0627\u06cc\u062f\u0644\u0627\u06cc\u0646 \u062a\u0631\u0645\u06cc\u0645\u200c\u0647\u0627\u06cc \u062e\u0644\u0641\u06cc\u00bb (choosing posterior restoration by destruction); borderline not added: /episodes/episode-123-3.html (direct vs indirect onlay), /dentai/dentai-27.html (endocrown vs post, in vitro). now 5/5"
+        ],
+        "id": "C.4.9",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "plus/faq-corpus.json byContent[sharehub/share-69].definedTermSets: 5 authored DefinedTerms #flashcards-c1..c5 (fiber's expected mechanical role; what in vitro studies measure; what clinical trials measure; cyclic vs load-to-failure; trial with no failures in any group); none is a FAQ near-copy"
+        ],
+        "id": "C.4.11",
+        "module": "07-flashcards-and-quiz.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "FAQPage 7 questions, standalone (no deixis); 6 binary with verdict first (2 \u0628\u0644\u0647, 4 \u062e\u06cc\u0631), 1 open (why 2-year follow-up is short); 4.12-\u0628: written at 5.6"
+        ],
+        "id": "C.4.12",
+        "module": "07-flashcards-and-quiz.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.14",
+        "module": "09-challenge.md",
+        "reason": "ordinary post, not a Challenge (Question 4.9)",
+        "status": "skipped"
+      },
+      {
+        "evidence": [
+          "questions: \u0631\u06cc\u0628\u0627\u0646\u062f \u0632\u06cc\u0631 \u06a9\u0627\u0645\u067e\u0648\u0632\u06cc\u062a \u0644\u0627\u0632\u0645\u0647\u061f / \u0641\u0627\u06cc\u0628\u0631 \u067e\u0644\u06cc\u200c\u0627\u062a\u06cc\u0644\u0646 \u0645\u0642\u0627\u0648\u0645\u062a \u062f\u0646\u062f\u0627\u0646 \u0631\u0648 \u0632\u06cc\u0627\u062f \u0645\u06cc\u200c\u06a9\u0646\u0647\u061f / Ribbond \u062a\u0648 MOD \u0641\u0627\u06cc\u062f\u0647 \u062f\u0627\u0631\u0647\u061f / \u0645\u0648\u0644\u0631 \u0627\u0646\u062f\u0648\u0634\u062f\u0647: \u0641\u0627\u06cc\u0628\u0631 \u06cc\u0627 \u06a9\u0627\u0645\u067e\u0648\u0632\u06cc\u062a \u0633\u0627\u062f\u0647\u061f. tags: #\u0645\u0631\u0648\u0631_\u0645\u0646\u0627\u0628\u0639 (series) #\u0641\u0627\u06cc\u0628\u0631_\u067e\u0644\u06cc_\u0627\u062a\u06cc\u0644\u0646 (minted, batch share-69-polyethylene-fiber, corroborated dentai/dentai-15; aliases polyethylene fiber/ribbond/\u0631\u06cc\u0628\u0627\u0646\u062f/\u0631\u06cc\u0628\u0648\u0646\u062f/\u0646\u0648\u0627\u0631 \u0641\u0627\u06cc\u0628\u0631 \u0632\u06cc\u0631 \u06a9\u0627\u0645\u067e\u0648\u0632\u06cc\u062a) #\u062a\u0631\u0645\u06cc\u0645_\u062e\u0644\u0641\u06cc #\u0645\u0642\u0627\u0648\u0645\u062a_\u0628\u0647_\u0634\u06a9\u0633\u062a #\u062f\u0646\u062f\u0627\u0646_\u0627\u0646\u062f\u0648\u0634\u062f\u0647 #\u06a9\u0627\u0645\u067e\u0648\u0632\u06cc\u062a; resolving sentences recorded in batch note and report; --reach REACHABLE (visible #\u0641\u0627\u06cc\u0628\u0631_\u067e\u0644\u06cc_\u0627\u062a\u06cc\u0644\u0646 2/2, #\u0645\u0642\u0627\u0648\u0645\u062a_\u0628\u0647_\u0634\u06a9\u0633\u062a 4/4); --sync, --check OK; bridge row \u00ab\u0641\u0627\u06cc\u0628\u0631 \u067e\u0644\u06cc \u0627\u062a\u06cc\u0644\u0646\u00bb -> polyethylene-fiber (minted library tag, tag_index +5), fiber-reinforced-composite, tooth_topics; temp build_plus_index: P2975-P2979 at byTag positions 1-5, restored after; build_cabinet_papers --check warns only on content-index (runner C.8)"
+        ],
+        "id": "C.5.0",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "brain entry type sharehub id 69 appended at array end, keys identical to id 68; hashtags = 5.0 canonical list; pillar operative/direct-restorations; keywords 10"
+        ],
+        "id": "C.5",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "pillar operative/direct-restorations recorded at 2.4, brain entry matches, subtopic exists in tools/build_pillar.py PILLARS (no new subtopic); step-2.5 capsule /pillar/operative/ matches"
+        ],
+        "id": "C.5.5",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "pathway_place: STRONG biomimetic (103), fixed-pros (73), operative-cariology (43); placed biomimetic after episodes/episode-128-2 (index 49) and operative-cariology after episodes/episode-128-2 (index 18), no milestone; fixed-pros not placed (third full pathway is founder's; reported); ASK not placed: post-and-core, treatment-planning, ceramics, implant-prosthetic; coverage 1.53 per item (baseline 1.38); 4.12-\u0628: 3 approved MCQs written byContent[sharehub/share-69] ids r-b966dd85, r-06e702a7, r-6f872d1a, validate_exam_questions 0 errors"
+        ],
+        "id": "C.5.6",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "candidates bundle-bonding, bundle-biomimetic (continue biomimetic): gate 1 sharehub yes; gate 2 NO for both, title is an evidence review of one technique (Ribbond), not a core beginner concept -> \u0631\u062f \u0634\u062f; no bundle edit"
+        ],
+        "id": "C.5.6-b",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.6",
+        "module": "11-build-and-version.md",
         "reason": null,
         "status": "started"
       }
@@ -398,10 +509,14 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       "dentcast-hashtag-reference.json",
       "dentcast_cabinet_enrichment.json",
       "dentcast_cabinet_full_catalog.json",
+      "index.html",
       "plus/cabinet-bridge.json",
       "plus/cabinet-papers.json",
       "plus/cabinet-search.json",
       "plus/des-scores.json",
+      "plus/exam-questions.json",
+      "plus/faq-corpus.json",
+      "plus/pathways.json",
       "sharehub/index.html",
       "sharehub/share-69.html",
       "sharehub/share69-fig1.webp",
@@ -409,7 +524,7 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
     ]
   },
   "reconciliation": {
-    "note": "Index-only refresh after staging delivery paths: .dentcast/cabinet-enrichment/results.jsonl, .dentcast/des-source-markers.json, .dentcast/hashtag-batches/share-69-polyethylene-fiber.json, dentcast-brain.json, dentcast-hashtag-reference.json, dentcast_cabinet_enrichment.json, dentcast_cabinet_full_catalog.json, plus/cabinet-bridge.json, plus/cabinet-papers.json, plus/cabinet-search.json, plus/des-scores.json, sharehub/index.html, sharehub/share-69.html, sharehub/share69-fig1.webp, sharehub/share69-fig2.webp"
+    "note": "Index-only refresh after staging delivery paths: .dentcast/cabinet-enrichment/results.jsonl, .dentcast/des-source-markers.json, .dentcast/hashtag-batches/share-69-polyethylene-fiber.json, dentcast-brain.json, dentcast-hashtag-reference.json, dentcast_cabinet_enrichment.json, dentcast_cabinet_full_catalog.json, index.html, plus/cabinet-bridge.json, plus/cabinet-papers.json, plus/cabinet-search.json, plus/des-scores.json, plus/exam-questions.json, plus/faq-corpus.json, plus/pathways.json, sharehub/index.html, sharehub/share-69.html, sharehub/share69-fig1.webp, sharehub/share69-fig2.webp"
   },
   "schema": "publish-handoff-v3"
 }
