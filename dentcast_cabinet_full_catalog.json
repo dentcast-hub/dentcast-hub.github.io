@@ -132095,6 +132095,51 @@
         "Luiz Henrique Burnett",
         "Ana Maria Spohr"
       ]
+    },
+    {
+      "id": "P2982",
+      "title": "Evaluation of the information provided in the instruction manuals of dental light-curing units",
+      "file_name": "Evaluation of the information provided in the instruction manuals of dental light-curing units.pdf",
+      "topic": "Lightcure instrument",
+      "topic_path": "Lightcure instrument",
+      "type": "cross-sectional study",
+      "local_path": "",
+      "file_size": 1231086,
+      "key_finding": "Instruction manuals of 40 light-curing units varied widely in completeness: leading manufacturers scored 46-86% and budget units 18-68%. Manuals from major makers were more comprehensive but complex, while budget manuals omitted crucial information.",
+      "clinical_bottom_line": "Do not rely on a light-curing unit's manual alone, especially for budget units, which often omit details such as heat, health precautions and certification.",
+      "linked_episodes": [],
+      "drive_link": "https://drive.google.com/file/d/1LKlPQfpGDHZlfvJUvD8A6mf1U9p9SFMf/view",
+      "status": "linked",
+      "drive_download": "https://drive.google.com/uc?export=download&id=1LKlPQfpGDHZlfvJUvD8A6mf1U9p9SFMf",
+      "drive_view": "https://drive.google.com/file/d/1LKlPQfpGDHZlfvJUvD8A6mf1U9p9SFMf/view",
+      "drive_id": "1LKlPQfpGDHZlfvJUvD8A6mf1U9p9SFMf",
+      "tags": [
+        "light-curing",
+        "instructions-for-use",
+        "patient-safety",
+        "cross-sectional",
+        "topic:lightcure-instrument",
+        "evaluation-of-the-information-provided-in-the-instruction-manuals-of-dental-light-curing-units"
+      ],
+      "name_bucket": "meaningful",
+      "semantic_tagged": true,
+      "real_title": "Evaluation of the information provided in the instruction manuals of dental light-curing units",
+      "doi": "10.1111/jerd.13280",
+      "journal": "Journal of Esthetic and Restorative Dentistry",
+      "crossref_year": 2024,
+      "subjects": [],
+      "abstract": "OBJECTIVE: This study evaluated the completeness and accuracy of information in LCU instruction manuals from 40 manufacturers. MATERIALS AND METHODS: Instruction manuals from 40 LCUs (20 from leading manufacturers and 20 budget units) were reviewed. Twenty-eight parameters across five categories were assessed using a binary scale (0=incorrect/missing, 1=correct). The categories and their respective evaluation scores were: LCU characteristics (43%), instructions for use (7%), safety precautions (14%), maintenance recommendations (29%), and regulatory certification (7%). These scores were combined to produce a final score. RESULTS: Scores from leading manufacturers ranged between 46-86%, while the budget category ranged from 18-68%. All manuals provided information about the wavelength/spectrum of the LCU. Only Valo X and Valo Cordless reported power values and used the term \"irradiance\" instead of \"intensity.\" Details such as LED type and active tip emission area were often missing. Instructions on how to use the LCU to photo-cure resins were frequently limited. Although most manuals addressed safety precautions, several lacked details on heat issues and general health precautions. All manuals included maintenance instructions, though information on replacement parts was often missing. Among the LCUs, 85% stated they were CE certified, 32% held both FDA and CE certification, and 63% claimed compliance with ISO and/or IEC standards. CONCLUSIONS: There were notable differences in the completeness and accuracy of the instruction manuals. Manuals from major manufacturers generally provided more comprehensive information than their budget counterparts. CLINICAL SIGNIFICANCE: Instruction manuals should contain accurate information to help clinicians deliver the highest standard of care. The lack of important information about the LCUs in the manuals is concerning.",
+      "display_title": "Evaluation of the information provided in the instruction manuals of dental light-curing units",
+      "authors": [
+        "Afnan O Al-Zain",
+        "Eman H Ismail",
+        "Abdulrahman A Balhaddad",
+        "Osamah Toras",
+        "Yousif Alharthy",
+        "Rafa Alsultan",
+        "Abeer Alrossais",
+        "Richard B Price"
+      ]
     }
   ],
   "drive_matched": 2849,
@@ -134227,7 +134272,7 @@
     "note": "682 content-unidentified papers moved to private quarantine file",
     "quarantined_unidentified": 682
   },
-  "total_papers": 2146,
+  "total_papers": 2147,
   "tag_aliases": {
     "additive-manufacturing": "3d-printing",
     "adhesion": "bonding",
