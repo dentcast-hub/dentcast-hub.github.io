@@ -629,7 +629,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 59,
+   "count": 60,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -689,7 +689,8 @@
     "sharehub/share-65",
     "sharehub/share-66",
     "sharehub/share-67",
-    "sharehub/share-68"
+    "sharehub/share-68",
+    "sharehub/share-69"
    ]
   },
   {
@@ -2740,6 +2741,45 @@
    ]
   },
   {
+   "key": "دندان_اندوشده",
+   "tag": "#دندان_اندوشده",
+   "domain": null,
+   "words": 2,
+   "definition": "دندانی که درمان ریشه شده و بازسازی می‌خواهد.",
+   "use_when": "مقاله بازسازیِ دندان اندوشده را تعیین کند.",
+   "aliases": [
+    "endodontically treated teeth",
+    "دندان اندو شده",
+    "دندان عصب کشی شده",
+    "endodontically treated tooth",
+    "ett",
+    "دندان درمان ریشه شده"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 18,
+   "content_ids": [
+    "episodes/episode-40",
+    "episodes/episode-41",
+    "episodes/episode-47",
+    "episodes/episode-122-3",
+    "insight/insight-4",
+    "insight/insight-39",
+    "dentai/dentai-27",
+    "chairside/chairside-28",
+    "insight/insight-64",
+    "sharehub/share-18",
+    "dentai/dentai-33",
+    "notecast/episode-41",
+    "insight/insight-76",
+    "insight/insight-84",
+    "sharehub/share-30",
+    "chairside/chairside-68",
+    "chairside/chairside-70",
+    "sharehub/share-69"
+   ]
+  },
+  {
    "key": "روکش_موقت",
    "tag": "#روکش_موقت",
    "domain": null,
@@ -2873,44 +2913,6 @@
     "sharehub/share-50",
     "sharehub/share-62",
     "chairside/chairside-66"
-   ]
-  },
-  {
-   "key": "دندان_اندوشده",
-   "tag": "#دندان_اندوشده",
-   "domain": null,
-   "words": 2,
-   "definition": "دندانی که درمان ریشه شده و بازسازی می‌خواهد.",
-   "use_when": "مقاله بازسازیِ دندان اندوشده را تعیین کند.",
-   "aliases": [
-    "endodontically treated teeth",
-    "دندان اندو شده",
-    "دندان عصب کشی شده",
-    "endodontically treated tooth",
-    "ett",
-    "دندان درمان ریشه شده"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 17,
-   "content_ids": [
-    "episodes/episode-40",
-    "episodes/episode-41",
-    "episodes/episode-47",
-    "episodes/episode-122-3",
-    "insight/insight-4",
-    "insight/insight-39",
-    "dentai/dentai-27",
-    "chairside/chairside-28",
-    "insight/insight-64",
-    "sharehub/share-18",
-    "dentai/dentai-33",
-    "notecast/episode-41",
-    "insight/insight-76",
-    "insight/insight-84",
-    "sharehub/share-30",
-    "chairside/chairside-68",
-    "chairside/chairside-70"
    ]
   },
   {
@@ -3182,6 +3184,46 @@
     "insight/insight-111",
     "insight/insight-123",
     "insight/insight-125"
+   ]
+  },
+  {
+   "key": "کامپوزیت",
+   "tag": "#کامپوزیت",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "کامپوزیت رزینی به‌عنوان متریال ترمیمی.",
+   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
+   "aliases": [
+    "composite",
+    "ترمیم کامپوزیتی",
+    "ترمیم با کامپوزیت",
+    "کامپازیت",
+    "کمپوزیت",
+    "کامپوزت",
+    "کامپوزیت رزین",
+    "composite resin",
+    "resin composite"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 16,
+   "content_ids": [
+    "episodes/episode-44",
+    "episodes/episode-122",
+    "episodes/episode-123-3",
+    "episodes/episode-128-2",
+    "episodes/episode-147-3",
+    "episodes/episode-147-4",
+    "dentai/dentai-6",
+    "litecast/lite-CAST7",
+    "dentai/dentai-8",
+    "dentai/dentai-9",
+    "insight/insight-23",
+    "dentai/dentai-22",
+    "sharehub/share-15",
+    "dentai/dentai-30",
+    "insight/insight-69",
+    "sharehub/share-69"
    ]
   },
   {
@@ -3458,45 +3500,6 @@
     "plak-sefr/plak1-13",
     "plak-sefr/plak1-14",
     "plak-sefr/plak1-15"
-   ]
-  },
-  {
-   "key": "کامپوزیت",
-   "tag": "#کامپوزیت",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "کامپوزیت رزینی به‌عنوان متریال ترمیمی.",
-   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
-   "aliases": [
-    "composite",
-    "ترمیم کامپوزیتی",
-    "ترمیم با کامپوزیت",
-    "کامپازیت",
-    "کمپوزیت",
-    "کامپوزت",
-    "کامپوزیت رزین",
-    "composite resin",
-    "resin composite"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 15,
-   "content_ids": [
-    "episodes/episode-44",
-    "episodes/episode-122",
-    "episodes/episode-123-3",
-    "episodes/episode-128-2",
-    "episodes/episode-147-3",
-    "episodes/episode-147-4",
-    "dentai/dentai-6",
-    "litecast/lite-CAST7",
-    "dentai/dentai-8",
-    "dentai/dentai-9",
-    "insight/insight-23",
-    "dentai/dentai-22",
-    "sharehub/share-15",
-    "dentai/dentai-30",
-    "insight/insight-69"
    ]
   },
   {
@@ -7051,6 +7054,33 @@
    ]
   },
   {
+   "key": "ترمیم_خلفی",
+   "tag": "#ترمیم_خلفی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "رستوریشنِ دندان‌های خلفی و انتخابِ نوعِ آن بر پایه‌ی میزانِ تخریب.",
+   "use_when": "مقاله انتخاب یا اجرای ترمیمِ خلفی را موضوع داشته باشد.",
+   "aliases": [
+    "posterior restoration",
+    "ترمیم خلفی",
+    "رستوریشن خلفی",
+    "ترمیم دندان خلفی",
+    "ترمیم دندان های خلفی",
+    "پوستریور رستوریشن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "episodes/episode-121",
+    "episodes/episode-122",
+    "episodes/episode-123",
+    "episodes/episode-124",
+    "episodes/episode-147-3",
+    "sharehub/share-69"
+   ]
+  },
+  {
    "key": "تورک_پیچ",
    "tag": "#تورک_پیچ",
    "domain": "clinical",
@@ -8066,32 +8096,6 @@
     "litecast/lite-CAST13",
     "litecast/lite-CAST15",
     "episodes/episode-157"
-   ]
-  },
-  {
-   "key": "ترمیم_خلفی",
-   "tag": "#ترمیم_خلفی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "رستوریشنِ دندان‌های خلفی و انتخابِ نوعِ آن بر پایه‌ی میزانِ تخریب.",
-   "use_when": "مقاله انتخاب یا اجرای ترمیمِ خلفی را موضوع داشته باشد.",
-   "aliases": [
-    "posterior restoration",
-    "ترمیم خلفی",
-    "رستوریشن خلفی",
-    "ترمیم دندان خلفی",
-    "ترمیم دندان های خلفی",
-    "پوستریور رستوریشن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "episodes/episode-121",
-    "episodes/episode-122",
-    "episodes/episode-123",
-    "episodes/episode-124",
-    "episodes/episode-147-3"
    ]
   },
   {
@@ -10362,6 +10366,32 @@
    ]
   },
   {
+   "key": "مقاومت_به_شکست",
+   "tag": "#مقاومت_به_شکست",
+   "domain": null,
+   "words": 2,
+   "definition": "بارِ لازم برای شکستنِ مجموعه‌ی دندان و ترمیم.",
+   "use_when": "مقاله این مقاومت را بسنجد یا مقایسه کند.",
+   "aliases": [
+    "fracture resistance",
+    "load to fracture",
+    "استحکام شکست",
+    "مقاومت شکست",
+    "فرکچر رزیستنس",
+    "fracture strength",
+    "fracture load"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "episodes/episode-128-2",
+    "dentai/dentai-27",
+    "sharehub/share-52",
+    "sharehub/share-69"
+   ]
+  },
+  {
    "key": "مولتی_یونیت_اباتمنت",
    "tag": "#مولتی_یونیت_اباتمنت",
    "domain": "clinical",
@@ -12267,31 +12297,6 @@
     "episodes/episode-86",
     "episodes/episode-144",
     "sharehub/share-21"
-   ]
-  },
-  {
-   "key": "مقاومت_به_شکست",
-   "tag": "#مقاومت_به_شکست",
-   "domain": null,
-   "words": 2,
-   "definition": "بارِ لازم برای شکستنِ مجموعه‌ی دندان و ترمیم.",
-   "use_when": "مقاله این مقاومت را بسنجد یا مقایسه کند.",
-   "aliases": [
-    "fracture resistance",
-    "load to fracture",
-    "استحکام شکست",
-    "مقاومت شکست",
-    "فرکچر رزیستنس",
-    "fracture strength",
-    "fracture load"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "episodes/episode-128-2",
-    "dentai/dentai-27",
-    "sharehub/share-52"
    ]
   },
   {
@@ -14981,6 +14986,28 @@
    "content_ids": [
     "sharehub/share-29",
     "insight/insight-98"
+   ]
+  },
+  {
+   "key": "فایبر_پلی_اتیلن",
+   "tag": "#فایبر_پلی_اتیلن",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "نوار فایبر پلی‌اتیلن (مانند Ribbond) که زیر یا داخل ترمیم کامپوزیت قرار می‌گیرد تا مقاومت دندان در برابر شکست و توزیع تنش بهتر شود.",
+   "use_when": "مقاله استفاده از فایبر پلی‌اتیلن در ترمیم کامپوزیت را توصیه، انتخاب یا ارزیابی کند.",
+   "aliases": [
+    "polyethylene fiber",
+    "ribbond",
+    "ریباند",
+    "ریبوند",
+    "نوار فایبر زیر کامپوزیت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "dentai/dentai-15",
+    "sharehub/share-69"
    ]
   },
   {
@@ -24746,6 +24773,7 @@
   "سندرم هایپرفانکشن قدامی": "کامبینیشن سندروم",
   "سیستم پایدار بدون علامت": "سیستم پایدار",
   "مسیر یادگیری هوش مصنوعی": "سواد هوش مصنوعی",
+  "نوار فایبر زیر کامپوزیت": "فایبر پلی اتیلن",
   "پرسیدن سوال قبل از پاسخ": "سؤال پیش از تولید",
   "پیچ شونده یا سمان شونده": "نوع ریتنشن",
   "کشیدن و برگرداندن دندان": "ری پلنتیشن عمدی",
@@ -25393,6 +25421,7 @@
   "platform ownership": "مالکیت پلتفرم",
   "platform switching": "پلتفرم سویچ",
   "polished vs glazed": "پالیش یا گلیز",
+  "polyethylene fiber": "فایبر پلی اتیلن",
   "porcelain chipping": "شکست پرسلن",
   "porcelain fracture": "شکست پرسلن",
   "post space bonding": "باند به عاج ریشه",
@@ -29861,6 +29890,7 @@
   "posselt": "انولوپ آو موشن",
   "premill": "اباتمنت پریمیل",
   "re endo": "ریتریتمنت",
+  "ribbond": "فایبر پلی اتیلن",
   "robbins": "کتاب رابینز",
   "rocatec": "سیلیکا کوتینگ",
   "shojaei": "شجاعی",
@@ -30094,6 +30124,8 @@
   "دورالی": "پترن رزین",
   "دیابتی": "دیابت",
   "راکینگ": "راک روکش",
+  "ریباند": "فایبر پلی اتیلن",
+  "ریبوند": "فایبر پلی اتیلن",
   "ریج لپ": "ridge lap",
   "ریزترک": "میکروترک",
   "ریفرال": "ارجاع تخصصی",

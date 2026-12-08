@@ -1632,6 +1632,10 @@
   "تعداد ایمپلنت اوردنچر": [
    "mandibular-overdenture",
    "implant-overdenture"
+  ],
+  "فایبر پلی اتیلن": [
+   "polyethylene-fiber",
+   "fiber-reinforced-composite"
   ]
  },
  "exclude": {
@@ -1735,6 +1739,7 @@
   "کانتکت سنگین",
   "کانتکت پروگزیمال",
   "کانتی لیور",
-  "گاید پلین"
+  "گاید پلین",
+  "فایبر پلی اتیلن"
  ]
 }

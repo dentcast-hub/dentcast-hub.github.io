@@ -76327,5 +76327,1112 @@
     "fidelity": [
       null
     ]
+  },
+  "sharehub/share-69": {
+    "scored_at": "2026-12-08",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "MATERIAL",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Fracture resistance of teeth restored with polyethylene fibers reinforced composite restorations: a systematic review and meta-analysis of in vitro studies",
+          "authors": "Alvarado-Orozco A, Bourgi R, Rodríguez-Vilchis LE, Cuevas-Suárez CE, Contreras-Bulnes R, Zamarripa-Calderón JE, Rivera-Gonzaga JA",
+          "year": 2026,
+          "journal": "Frontiers in Dental Medicine",
+          "doi": "10.3389/fdmed.2025.1733879"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 100,
+          "anchor": "SR/meta-analysis of in-vitro studies (MATERIAL SR/MA row, 100)",
+          "evidence_quote": "systematic review and meta-analysis of in vitro"
+        },
+        "q_method": {
+          "tool": "AMSTAR-2",
+          "domains": [
+            {
+              "domain": "protocol registered before commencement",
+              "rating": "low",
+              "evidence_quote": "The protocol was developed a priori",
+              "note": "a priori protocol on OSF (10.17605/OSF.IO/5K8XB)"
+            },
+            {
+              "domain": "adequacy of the literature search",
+              "rating": "low",
+              "evidence_quote": "among five electronic databases (PubMed, ISI Web",
+              "note": "five databases, search strategies tabulated, reference lists hand-searched"
+            },
+            {
+              "domain": "justification for excluding individual studies",
+              "rating": "low",
+              "evidence_quote": "34 studies were excluded due to the following",
+              "note": "each excluded full-text study identified by reference number with a specific reason, plus Supplementary Table S1 (3b-iii line 1)"
+            },
+            {
+              "domain": "risk of bias assessment of included studies",
+              "rating": "low",
+              "evidence_quote": "The methodological quality and risk of bias (RoB) of the",
+              "note": "two independent reviewers, nine-item in-vitro checklist, per-study results in Table 3"
+            },
+            {
+              "domain": "appropriateness of meta-analytical methods",
+              "rating": "low",
+              "evidence_quote": "A random-effects model was applied for the analyses",
+              "note": "random-effects SMD, separate analyses by restoration type, Cochran Q and I2"
+            },
+            {
+              "domain": "assessment of publication bias",
+              "rating": "low",
+              "evidence_quote": "bias was assessed visually through funnel plots.",
+              "note": "funnel plots for all four analyses, asymmetry reported for composite-restoration analysis"
+            }
+          ],
+          "multiplier": 1.0
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "The author(s) declared that this work was conducted in the",
+            "note": "CoI statement present; no funding received"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: RCTs only"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable to a secondary study"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "outcome is static in-vitro fracture load; the review makes no survival/success claim tied to a follow-up duration"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 100,
+        "band": "A",
+        "provisional": false,
+        "fact_fa": "این مرور سیستماتیک و متاآنالیز مطالعات in vitro امتیاز ۱۰۰ و باند A را در نوع سؤال MATERIAL گرفته است.",
+        "interpretation_fa": "امتیاز بالا کیفیت روش خود مرور را نشان می‌دهد، نه قطعیت بالینی. همه‌ی داده‌ها از بارگذاری استاتیک in vitro و تقریباً فقط برند Ribbond است، هتروژنیتی بسیار بالاست (I2 حدود ۸۹ تا ۹۳ درصد) و بیشتر مطالعات واردشده blinding و محاسبه‌ی حجم نمونه نداشتند. افزایش fracture resistance و کاهش شکست catastrophic در آزمایشگاه پشتوانه‌ی خوبی دارد، ولی ترجمه‌ی بالینی آن هنوز تأیید نشده است."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Polyethylene fiber reinforcement in resin composite restorations: A systematic review of clinical trials",
+          "authors": "Rim Bourgi, Ahmed A. Holiel, António HS Delgado, Abigailt Flores-Ledesma, Souheir Khafaja, Carlos Enrique Cuevas-Suárez",
+          "year": 2026,
+          "journal": "Dentistry Review",
+          "doi": "10.1016/j.dentre.2026.100422"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 100,
+          "anchor": "Systematic review of RCTs with narrative SWiM synthesis and no meta-analysis (THERAPY SR/MA row, 100)",
+          "evidence_quote": "To synthesize evidence from randomized controlled trials (RCTs) on the clinical performance of ultra-"
+        },
+        "q_method": {
+          "tool": "AMSTAR-2",
+          "domains": [
+            {
+              "domain": "protocol registered before commencement",
+              "rating": "low",
+              "evidence_quote": "prospectively in PROSPERO (CRD420251178877).",
+              "note": "Prospective PROSPERO registration is stated. The deviations from the protocol are reported in Section 3.6."
+            },
+            {
+              "domain": "adequacy of the literature search",
+              "rating": "some_concerns",
+              "evidence_quote": "Grey literature and trial registries were not searched, framing this as a restricted-source",
+              "note": "Five databases were searched (MEDLINE via PubMed, Embase, Scopus, Web of Science, SciELO), so the 3b-i threshold of fewer than 2 databases is not met. The search was restricted: no grey literature and no trial registries, so the search is only partially adequate."
+            },
+            {
+              "domain": "justification for excluding individual studies",
+              "rating": "low",
+              "evidence_quote": "Upon closer examination, 2 of these studies were excluded\nfor the following reasons: one article evaluated short-fiber resin-based\ncomposites [19], and the other one was a comment for an editor [20].",
+              "note": "Both excluded full-text studies are identified by reference number, each with a specific reason (3b-iii line 1)."
+            },
+            {
+              "domain": "risk of bias assessment of included studies",
+              "rating": "low",
+              "evidence_quote": "each randomized clinical trial was assessed using the revised Cochrane",
+              "note": "RoB 2 was applied across five domains, with results reported per trial (Fig. 2)."
+            },
+            {
+              "domain": "appropriateness of meta-analytical methods",
+              "rating": "low",
+              "evidence_quote": "a standard meta-analysis calculating pooled odds ratios or risk ratios",
+              "note": "No pooling was performed. The decision not to pool is justified by zero events in both arms and heterogeneous indications, and the narrative synthesis follows SWiM."
+            },
+            {
+              "domain": "assessment of publication bias",
+              "rating": "some_concerns",
+              "evidence_quote": "their uniformly positive results raise possible publication bias concerns.",
+              "note": "Publication bias is addressed qualitatively in the Discussion and within GRADE. No formal assessment was possible with four studies."
+            }
+          ],
+          "multiplier": 0.8
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "The authors declare that they have no known competing financial",
+            "note": "A competing-interest declaration is present. The funding statement reports no specific grant."
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: RCT-only row; this paper is a systematic review"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable to a secondary study"
+          },
+          {
+            "item": "follow-up shorter than the outcome plausibly requires",
+            "base_points": 3,
+            "points": 3,
+            "evidence_quote": "patients, 494 restorations) with 12–24 month follow-up were included.",
+            "note": "The review reports restoration survival with 12–24 months of follow-up, which is under 3 years for a survival claim. The review itself states that 2 years is insufficient to test longevity."
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 77,
+        "band": "B",
+        "provisional": false,
+        "fact_fa": "این مقاله امتیاز ۷۷ و باند B (شواهد متوسط) را در نوع سؤال THERAPY گرفته است.",
+        "interpretation_fa": "این مقاله یک systematic review ثبت‌شده از چهار RCT است که روش انتخاب مطالعات و ارزیابی risk of bias آن شفاف است. جستجوی آن محدود به منابع منتشرشده بوده و follow-up حداکثر ۲۴ ماه است، که امتیاز را پایین آورده است. نتیجه‌ی آن فقط برتری کوتاه‌مدت الیاف UHMWPE را رد می‌کند و درباره‌ی شکستگی‌های دیررس در دندان‌های ضعیف چیزی نمی‌گوید."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Clinical performance of polyethylenefiber reinforced resin composite restorations in endodontically treated teeth: (a randomized controlled clinical trial)",
+          "authors": "Ahmed Abdelsattar Metwaly, Amira Farid Elzoghby, Rawda Hesham Abd ElAziz",
+          "year": 2024,
+          "journal": "BMC Oral Health",
+          "doi": "10.1186/s12903-024-05009-8"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 85,
+          "anchor": "parallel-group RCT, 240 participants in two arms of 120 (THERAPY RCT row, 85)",
+          "evidence_quote": "executed as a randomized controlled clinical trial with"
+        },
+        "q_method": {
+          "tool": "RoB2",
+          "domains": [
+            {
+              "domain": "randomization process",
+              "rating": "low",
+              "evidence_quote": "were given out in sealed opaque envelopes.",
+              "note": "sequence generated with random.org; allocation concealed in sealed opaque envelopes opened only after the adhesive step; baseline sex, age and tooth not different between groups"
+            },
+            {
+              "domain": "deviations from intended interventions",
+              "rating": "some_concerns",
+              "evidence_quote": "Blinding the operator was not possible",
+              "note": "participants and assessors blinded and the adhesive protocol identical in both groups, but the single operator was not blinded"
+            },
+            {
+              "domain": "missing outcome data",
+              "rating": "low",
+              "evidence_quote": "comparator groups completed the study.",
+              "note": "all 240 participants completed the study; CONSORT flow diagram reported"
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "low",
+              "evidence_quote": "Two proficient experienced blinded assessors assessed the restorations using modified",
+              "note": "two blinded assessors, calibrated to kappa of at least 90% before the trial, disagreements resolved by discussion"
+            },
+            {
+              "domain": "selection of the reported result",
+              "rating": "low",
+              "evidence_quote": "the ID NCT05180903 with registration date (January",
+              "note": "trial registered on ClinicalTrials.gov; primary and secondary outcomes pre-defined in Table 2 and all reported in Table 3"
+            }
+          ],
+          "multiplier": 0.8
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement, or manufacturer funding of own tested product",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "The authors declare no competing interests.",
+            "note": "competing-interests declaration present; no funding received for the study"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "the ID NCT05180903 with registration date (January",
+            "note": "registered 6 January 2022 at the start of the January 2022 to May 2024 study period; the text does not show retrospective registration"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "power is 80%. The anticipated quantity of samples (n)",
+            "note": "G*Power calculation reported, inflated by 20% for dropouts"
+          },
+          {
+            "item": "follow-up shorter than the outcome plausibly requires",
+            "base_points": 3,
+            "points": 3,
+            "evidence_quote": "demonstrated satisfactory clinical outcomes during a 24-month follow-up period.",
+            "note": "retention and gross-fracture (survival-type) conclusions rest on 24 months, under 3 years; the authors themselves recommend extending the follow-up period; 3 × 85 ÷ 100 = 2.55, rounded to 3"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 65,
+        "band": "B",
+        "provisional": false,
+        "fact_fa": "این مقاله با امتیاز ۶۵ در باند B (شواهد متوسط) برای پرسش THERAPY قرار می‌گیرد.",
+        "interpretation_fa": "یک RCT نسبتاً بزرگ با تصادفی‌سازی پنهان، ارزیاب‌های کور و بدون ریزش است. تنها ضعف روشی کور نبودن اپراتور است و پیگیری ۲۴ ماهه برای نتیجه‌گیری درباره‌ی بقای ترمیم کوتاه است. در عمل نشان می‌دهد در مولرهای اندو شده با ساختار باقیمانده‌ی متوسط، افزودن Ribbond در دو سال برتری بالینی قابل‌اندازه‌گیری نسبت به bulk fill ندارد.",
+        "issuing_bodies": null,
+        "issuing_quote": null,
+        "evidence_basis": null,
+        "basis_quote": null
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Clinical performance of class II MOD fiber reinforced resin composite restorations: an 18-month randomized controlled clinical trial",
+          "authors": "Mohamed Hamdy Mohamed, Eman Ali Abouauf, Rania Sayed Mosallam",
+          "year": 2025,
+          "journal": "BMC Oral Health",
+          "doi": "10.1186/s12903-025-05521-5"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 85,
+          "anchor": "Three-arm parallel RCT (THERAPY RCT row, 85)",
+          "evidence_quote": "an 18-month randomized controlled clinical trial"
+        },
+        "q_method": {
+          "tool": "RoB2",
+          "domains": [
+            {
+              "domain": "randomization process",
+              "rating": "low",
+              "evidence_quote": "The envelopes were organized by a third party, ensuring",
+              "note": "computer-generated randomization list; sequentially numbered opaque sealed envelopes prepared by a third party; no significant baseline differences in gender, age or tooth distribution"
+            },
+            {
+              "domain": "deviations from intended interventions",
+              "rating": "some_concerns",
+              "evidence_quote": "not fully blinded because of the variation in packaging",
+              "note": "participants blinded, but the single operator (the principal investigator) was aware of the allocation"
+            },
+            {
+              "domain": "missing outcome data",
+              "rating": "low",
+              "evidence_quote": "After 18 months 44 participants completed the follow-up,",
+              "note": "one loss at 6 months (travel abroad), 97.7% retention, CONSORT flow diagram"
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "low",
+              "evidence_quote": "the examiners were blinded to the material allocation.",
+              "note": "two calibrated examiners, kappa of at least 90% targeted, standardized lighting"
+            },
+            {
+              "domain": "selection of the reported result",
+              "rating": "some_concerns",
+              "evidence_quote": "The trial was registered retrospectively on (19/05/2022)",
+              "note": "a registration exists but was made retrospectively, so pre-specification of outcomes cannot be confirmed"
+            }
+          ],
+          "multiplier": 0.8
+        },
+        "penalties": [
+          {
+            "item": "conflict of interest / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "The authors declare no competing interests.",
+            "note": "CoI statement present; open-access funding from STDF/EKB, which is a public body and not a manufacturer"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "The trial was registered retrospectively on (19/05/2022)",
+            "note": "covered in Q_method"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "A power analysis was performed to statistically test the",
+            "note": "power analysis reported, at 80% power and alpha 0.05"
+          },
+          {
+            "item": "follow-up shorter than the outcome plausibly requires",
+            "base_points": 3,
+            "points": 3,
+            "evidence_quote": "One of the limitations of this study was the short fol",
+            "note": "18-month follow-up for a claim of clinical performance and durability of restorations; the authors themselves state it as a limitation; 3 × 85 ÷ 100 = 2.55 → 3"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 65,
+        "band": "B",
+        "provisional": false,
+        "fact_fa": "این مقاله امتیاز DES برابر ۶۵ گرفته و در باند B (شواهد متوسط) برای سؤال THERAPY قرار دارد.",
+        "interpretation_fa": "این مقاله یک RCT سه‌بازویی با allocation concealment و ارزیاب‌های blind است. نقاط ضعف آن ثبت گذشته‌نگر کارآزمایی، blind نبودن اپراتور و پیگیری ۱۸ ماهه است. نتیجه نشان می‌دهد ترمیم‌های MOD تقویت‌شده با فایبر در کوتاه‌مدت عملکردی مشابه کامپوزیت نانوهیبرید داشته‌اند. در گروه EverX Posterior، عدم تطابق جزئی رنگ مشاهده شد. با این حجم نمونه و این مدت پیگیری، برتری مکانیکی فایبر در بالین هنوز اثبات نشده است."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Clinical evaluation of different bi-layer biomimetic strategies of composite resin in large class I cavities: an 18-month randomized clinical trial",
+          "authors": "Mohammed Abd El Ghany Mohammed, Mohammed Abdallah Hassan, Kholood El Sayed Morsy",
+          "year": 2026,
+          "journal": "BMC Oral Health",
+          "doi": "10.1186/s12903-026-08403-6"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 85,
+          "anchor": "RCT (split-mouth, four arms within each participant)",
+          "evidence_quote": "A randomized, comparative clinical trial using a split-\nmouth design"
+        },
+        "q_method": {
+          "tool": "RoB2",
+          "domains": [
+            {
+              "domain": "randomization process",
+              "rating": "low",
+              "evidence_quote": "Opaque sealed envelopes\ncontaining numbered cards were used to conceal the allo-\ncation.",
+              "note": "computer-generated list (randomization.com); opaque, foil-lined sealed envelopes handed out by a secretary unrelated to the procedure"
+            },
+            {
+              "domain": "deviations from intended interventions",
+              "rating": "some_concerns",
+              "evidence_quote": "however, the operator wasn’t blinded to either group.",
+              "note": "participants blinded, operator aware of allocation; restorative protocol standardized across groups"
+            },
+            {
+              "domain": "missing outcome data",
+              "rating": "low",
+              "evidence_quote": "100% recall rates",
+              "note": "all 40 patients and 160 restorations evaluated at 18 months"
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "low",
+              "evidence_quote": "Two calibrated investigators who were not involved in",
+              "note": "blinded evaluators calibrated to 100% agreement, disagreements resolved by consensus; patient-reported sensitivity from blinded participants"
+            },
+            {
+              "domain": "selection of the reported result",
+              "rating": "some_concerns",
+              "evidence_quote": "clinicaltrials.gov with the identification number NCT07285772 on 15/12/2025—‘retrospectively registered.’",
+              "note": "registration exists but was retrospective, so the pre-specified outcomes cannot be checked against a prior record"
+            }
+          ],
+          "multiplier": 0.8
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "The authors declare no competing interests.",
+            "note": "CoI declared; open-access funding by STDF/EKB, a public body, not a manufacturer"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "clinicaltrials.gov with the identification number NCT07285772 on 15/12/2025—‘retrospectively registered.’",
+            "note": "covered in Q_method"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "The sample size was computed using the G power version",
+            "note": "power analysis reported (alpha 0.05, power 80%, effect size 0.307)"
+          },
+          {
+            "item": "follow-up shorter than the outcome plausibly requires",
+            "base_points": 3,
+            "points": 3,
+            "evidence_quote": "Although the study time was considerably short, at 18",
+            "note": "18-month follow-up behind a 100% success/survival claim; fires, scaled 3 × 85 / 100 = 2.55 → 3"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 65,
+        "band": "B",
+        "provisional": false,
+        "fact_fa": "امتیاز DES این مقاله ۶۵ است، باند B (شواهد متوسط) در نوع سؤال THERAPY.",
+        "interpretation_fa": "یک RCT با طراحی split-mouth که randomization و allocation concealment آن روشن است و ارزیاب‌ها blind بودند. ثبت گذشته‌نگر کارآزمایی و blind نبودن operator اعتماد را کمی پایین می‌آورد. پیگیری ۱۸ ماهه برای قضاوت درباره‌ی survival کوتاه است. چهار بیس biomimetic در کوتاه‌مدت عملکرد مشابه داشتند، اما بدون گروه کامپوزیت تک‌لایه، سود افزوده‌ی لایه‌ی میانی نامعلوم می‌ماند."
+      }
+    ],
+    "fidelity": [
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u3",
+            "claim_quote": "هدف از این کار، افزایش مقاومت دندان در برابر شکست و کاهش استرس ناشی از انقباض پلیمریزاسیون عنوان می‌شود [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "When applied adhesively,\nRibbond fibers help enhance the mechanical properties of the\ntooth, increasing its strength and resistance to fracture by\ndistributing forces uniformly and preventing crack propagation\n(48, 51, 71, 72).",
+            "source_ref": null,
+            "note": "F3: the half about the stated aim of increasing fracture resistance matches. The half about reducing polymerization shrinkage stress is NOT_IN_SOURCE: the source text never states it as a purpose; shrinkage appears only in the title of reference 15."
+          },
+          {
+            "id": "u4",
+            "claim_quote": "پاسخ کوتاه به سؤال عنوان این است: افزایش مقاومت خود دندان در برابر شکست در مطالعات آزمایشگاهی گزارش شده است [1]، اما مزیت بالینی آن هنوز در مطالعات روی بیماران به اثبات نرسیده است [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The fracture resistance of polyethylene fiber-reinforced restorations\nwas higher compared to non-fiber reinforced composite restorations\n(p < 0.001).",
+            "source_ref": null,
+            "note": "The clinical half also matches: 'However, clinical performance outcomes are necessary to validate these in vitro results.'"
+          },
+          {
+            "id": "u6",
+            "claim_quote": "فایبر پلی‌اتیلن استحکام کششی بالایی دارد [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Among them,\npolyethylene fibers have gained attention due to their unique\nproperties, including high tensile strength, a low modulus of\nelasticity similar to dentin, and superior fracture toughness (3, 4).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u7",
+            "claim_quote": "انتظار می‌رود قرار گرفتن آن در داخل ترمیم کامپوزیتی به توزیع بهتر نیروهای اکلوزالی و جلوگیری از پیشروی ترک کمک کند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "When incorporated into a resin composite matrix, these fibers are\nproposed to act as a stress-bridging network, improving impact\nresistance, distributing occlusal forces more uniformly, and\nreducing crack propagation (4–6).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u15",
+            "claim_quote": "در نهایت، نیروی لازم برای شکستن دندان و نوع شکست آن ثبت می‌شود [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The following PICOS framework used was: Population,\npermanent teeth requiring restorative treatment; Intervention, polyethylene\nor conventional fiber posts; Outcome, fracture resistance (in Newtons); Study\ndesign, in vitro studies.",
+            "source_ref": null,
+            "note": "Failure type is also recorded in the source: data extraction lists 'type of failure', and Figures 4 and 5 analyse failures after the fracture resistance test."
+          },
+          {
+            "id": "u16",
+            "claim_quote": "نتایج تجمیعی این مطالعات نشان می‌دهد دندان‌های ترمیم‌شده با فایبر، به‌طور میانگین نیروی بیشتری را پیش از شکست تحمل می‌کنند و احتمال شکست غیرقابل ترمیم در آن‌ها کمتر است [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The fracture resistance of polyethylene fiber-reinforced restorations\nwas higher compared to non-fiber reinforced composite restorations\n(p < 0.001).",
+            "source_ref": null,
+            "note": "The failure half matches: 'Also, the number of unfavorable fractures were significant lower when polyethylene fibers were used (p < 0.001).'"
+          },
+          {
+            "id": "u17",
+            "claim_quote": "با این حال، تفسیر این نتایج با چند محدودیت همراه است [1]:",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Signpost: the unit ends in a colon and only introduces the limitations stated in the units that follow."
+          },
+          {
+            "id": "u20",
+            "claim_quote": "هیچ‌یک از مطالعات بررسی‌شده از بارگذاری سیکلیک استفاده نکرده‌اند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "It is noteworthy that all\nincluded studies assessed fracture resistance using a monotonic\nstatic loading protocol; no studies utilizing cyclic fatigue tests\nmet the inclusion criteria for this review.",
+            "source_ref": null,
+            "note": "The absolute word «هیچ‌یک» restates the source's own absolute ('no studies')."
+          },
+          {
+            "id": "u21",
+            "claim_quote": "ناهمگونی نتایج: یافته‌ها در همه مطالعات یکسان نبوده و در برخی از آن‌ها برتری فایبر نسبت به کامپوزیت معمولی دیده نشده است [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Several studies report a significant increase\nin fracture resistance for teeth restored with polyethylene fiber-\nreinforced composites or posts (7, 8), while others found no\nstatistically significant difference compared to non-reinforced\ncontrols (9, 10).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u23",
+            "claim_quote": "همچنین شواهدی وجود دارد که احتمالاً مطالعات کوچک با نتایج منفی کمتر منتشر شده‌اند [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "A noticeable gap was\nobserved in the lower-left quadrant, indicating a potential\nabsence of smaller studies reporting negative or null effects (i.e.,\nno benefit from fiber reinforcement).",
+            "source_ref": null,
+            "note": "The source reports this asymmetry only for the composite-restoration analysis. The fiber-post funnel plot was symmetric. The unit's existential, hedged wording does not widen the finding."
+          },
+          {
+            "id": "u24",
+            "claim_quote": "وابستگی به تکنیک: میزان تأثیر فایبر به نحوه استفاده از آن وابسته است و محل و جهت قرارگیری فایبر می‌تواند نتیجه را تغییر دهد [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "However, the empirical evidence\nsynthesized in this review reveals that this theoretical benefit is\nhighly contingent on technical execution.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u25",
+            "claim_quote": "نویسندگان این مرور نیز تأکید کرده‌اند که برای تأیید یافته‌های آزمایشگاهی، به مطالعات بالینی نیاز است [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "However, clinical\nperformance outcomes are necessary to validate these in vitro results.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u44",
+            "claim_quote": "در مطالعات آزمایشگاهی، موضوع اصلی مقاومت خود دندان ترمیم‌شده در برابر شکست است [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The following PICOS framework used was: Population,\npermanent teeth requiring restorative treatment; Intervention, polyethylene\nor conventional fiber posts; Outcome, fracture resistance (in Newtons); Study\ndesign, in vitro studies.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u61",
+            "claim_quote": "در مطالعات آزمایشگاهی، استفاده از فایبر پلی‌اتیلن مقاومت دندان ترمیم‌شده را در برابر شکست افزایش داده است [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The fracture resistance of polyethylene fiber-reinforced restorations\nwas higher compared to non-fiber reinforced composite restorations\n(p < 0.001).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u65",
+            "claim_quote": "همچنین نتیجه آن به تکنیک اجرا وابسته است [1، 3-5].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "However, the empirical evidence\nsynthesized in this review reveals that this theoretical benefit is\nhighly contingent on technical execution.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u74",
+            "claim_quote": "بنابراین، حتی مزیتی که برای فایبر در مطالعات آزمایشگاهی گزارش شده است نیز لزوماً به معنای اثربخشی مشابه آن در شرایط بالینی نیست [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "However, clinical\nperformance outcomes are necessary to validate these in vitro results.",
+            "source_ref": null,
+            "note": "Inference judged on its conclusion. The source also states that in vitro studies 'do not fully reproduce the complex clinical conditions' and that this limits extrapolation to clinical performance."
+          }
+        ],
+        "counts": {
+          "matches": 15,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 1
+        },
+        "assessable": 15,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "The clinical implications of this failure mode shift remain to be investigated.",
+        "fact_fa": "از ۱۵ ادعایی که منبع به آن پرداخته‌اند، ۱۵ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u3",
+            "claim_quote": "هدف از این کار، افزایش مقاومت دندان در برابر شکست و کاهش استرس ناشی از انقباض پلیمریزاسیون عنوان می‌شود [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "These are\nintended to act as stress breakers and improve damage tolerance [6,7].",
+            "source_ref": null,
+            "note": "one predicate with a list of objects (F3). The source states fiber concepts as intended stress breakers that improve damage tolerance, in the context of polymerization shrinkage stress."
+          },
+          {
+            "id": "u4",
+            "claim_quote": "پاسخ کوتاه به سؤال عنوان این است: افزایش مقاومت خود دندان در برابر شکست در مطالعات آزمایشگاهی گزارش شده است [1]، اما مزیت بالینی آن هنوز در مطالعات روی بیماران به اثبات نرسیده است [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Although numerous in vitro investigations have demon-\nstrated improvements in fracture toughness and flexural performance\nwhen composites are fiber-reinforced, it remains uncertain whether\nthese laboratory advantages translate into superior clinical outcomes\n[7].",
+            "source_ref": null,
+            "note": "F3: the half about the clinical benefit not yet being proven matches. The laboratory half is attributed to the other source [1]; this source reports in vitro gains for the composite, not for the tooth itself, and the half is not scored here."
+          },
+          {
+            "id": "u8",
+            "claim_quote": "این منطق از نظر مکانیکی قابل قبول است، اما به‌تنهایی نمی‌تواند اثبات‌کننده کاهش شکست دندان در شرایط بالینی باشد [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Although numerous in vitro investigations have demon-\nstrated improvements in fracture toughness and flexural performance\nwhen composites are fiber-reinforced, it remains uncertain whether\nthese laboratory advantages translate into superior clinical outcomes\n[7].",
+            "source_ref": null,
+            "note": "F3: the half saying the rationale cannot by itself prove clinical fracture reduction matches. The source calls the mechanism proposed or advocated but never judges it mechanically plausible, so that half is NOT_IN_SOURCE and does not decide the verdict."
+          },
+          {
+            "id": "u29",
+            "claim_quote": "تعداد کارآزمایی‌های بالینی تصادفی در این زمینه محدود است، اما نتایج مطالعات منتشرشده تاکنون تفاوت مشخصی به نفع فایبر نشان نداده‌اند [2]:",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "No statistically significant differences were found in any\nclinical performance parameter.",
+            "source_ref": null,
+            "note": "not a signpost because it states its own findings. The limited-number half also matches: four RCTs were included and the source refers to the small number of studies."
+          },
+          {
+            "id": "u41",
+            "claim_quote": "مرور سیستماتیک کارآزمایی‌های بالینی نیز همین نتیجه را تأیید می‌کند: در دوره پیگیری حداکثر ۲۴ ماهه، مزیت بالینی قابل اندازه‌گیری برای استفاده از فایبر گزارش نشده است [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Conclusions: Within the limited observation period of up to 24 months, UHMWPE fiber reinforce-\nment did not demonstrate a measurable clinical advantage over contemporary non-reinforced composite pro-\ntocols for posterior teeth.",
+            "source_ref": null
+          },
+          {
+            "id": "u45",
+            "claim_quote": "اما مطالعات بالینی عمدتاً دوام و سلامت ترمیم را بررسی کرده‌اند؛ یعنی اینکه ترمیم تا چه زمانی در جای خود باقی می‌ماند و آیا به تعمیر یا تعویض نیاز پیدا می‌کند یا نه [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The primary outcome was restoration failure/survival, defined as the\nneed for repair or replacement due to any cause.",
+            "source_ref": null
+          },
+          {
+            "id": "u48",
+            "claim_quote": "بنابراین، نتیجه این مطالعات را باید با دقت تفسیر کرد: استفاده از فایبر در دوره پیگیری حداکثر دو ساله، دوام ترمیم را بهبود نداده است [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Conclusions: Within the limited observation period of up to 24 months, UHMWPE fiber reinforce-\nment did not demonstrate a measurable clinical advantage over contemporary non-reinforced composite pro-\ntocols for posterior teeth.",
+            "source_ref": null,
+            "note": "the instruction to interpret with care also matches the source's own advice: 'the observation of zero failures must be interpreted with caution'."
+          },
+          {
+            "id": "u49",
+            "claim_quote": "اما هنوز نمی‌توان درباره تأثیر آن بر کاهش شکست کاسپ یا خود دندان، به‌ویژه در دندان‌های با تخریب ساختاری شدید، نتیجه‌گیری کرد [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Because failure events were not observed, the evidence does not yet\nclarify whether fiber reinforcement can reduce the incidence of late\ncomplications, such as bulk fracture, cusp fracture in structurally\ncompromised teeth, or long-term debonding [27].",
+            "source_ref": null
+          },
+          {
+            "id": "u51",
+            "claim_quote": "مطالعات بالینی علاوه بر تعداد محدود و دوره پیگیری کوتاه، حتی در ارزیابی همان پیامد اصلی خود، یعنی دوام ترمیم، نیز با چند محدودیت روبه‌رو هستند [2]:",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The evidence was of moderate certainty for primary outcomes in adults but low\nto very low for secondary outcomes and pediatric/NCCL indications, limited by short follow-up, imprecision, and\nrisk of bias.",
+            "source_ref": null,
+            "note": "not a signpost because it states its own findings (limited number, short follow-up, limitations on the primary outcome)."
+          },
+          {
+            "id": "u53",
+            "claim_quote": "بنابراین، دوره پیگیری دو ساله برای ارزیابی کامل این پیامد کافی نیست [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The current evidence is limited by a very short follow-up window\n(≤24 months) with zero events, that restricts the inferential power of the\nfindings.",
+            "source_ref": null,
+            "note": "the plain limitation sentence states the conclusion. The hedged 'This reinforces the likelihood that 2 years is insufficient' does not make it HEDGE_REMOVED (F2-ii)."
+          },
+          {
+            "id": "u55",
+            "claim_quote": "همچنین ترمیم‌ها در شرایط نسبتاً ایده‌آل انجام شده‌اند [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "All procedures\nwere performed under ideal conditions by calibrated operators, which\nmay not reflect routine clinical settings.",
+            "source_ref": null
+          },
+          {
+            "id": "u57",
+            "claim_quote": "وقتی در هر دو گروه نتیجه مطلوب و بدون شکست باشد، امکان تشخیص تفاوت واقعی بین دو روش محدود می‌شود [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Because no restoration failures occurred in any study arm, the\ndata are subject to a ceiling effect: both groups show 100% survival, the\navailable evidence cannot robustly distinguish superiority, non-\ninferiority, or equivalence.",
+            "source_ref": null
+          },
+          {
+            "id": "u59",
+            "claim_quote": "برای قضاوت دقیق‌تر، به مطالعات بالینی با دوره پیگیری حداقل پنج‌ساله نیاز است [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Future randomized trials should prioritize ≥5-year follow-up, pre-\nspecified primary endpoints that are likely to occur (e.g., fracture/sur-\nvival using time-to-event methods), FDI-based calibrated assessments,\ntransparent reporting of attrition, and statistical approaches that ac-\ncount for clustered restorations within patients.",
+            "source_ref": null
+          },
+          {
+            "id": "u62",
+            "claim_quote": "در مطالعات بالینی، فایبر طی دوره پیگیری حداکثر دو ساله، بهبود قابل اندازه‌گیری در دوام ترمیم نشان نداده است [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Conclusions: Within the limited observation period of up to 24 months, UHMWPE fiber reinforce-\nment did not demonstrate a measurable clinical advantage over contemporary non-reinforced composite pro-\ntocols for posterior teeth.",
+            "source_ref": null
+          },
+          {
+            "id": "u63",
+            "claim_quote": "تأثیر فایبر بر کاهش شکست دندان یا کاسپ در بیماران، هنوز در کارآزمایی‌های بالینی منتشرشده مشخص نشده است [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Because failure events were not observed, the evidence does not yet\nclarify whether fiber reinforcement can reduce the incidence of late\ncomplications, such as bulk fracture, cusp fracture in structurally\ncompromised teeth, or long-term debonding [27].",
+            "source_ref": null
+          },
+          {
+            "id": "u66",
+            "claim_quote": "شواهد بالینی کوتاه‌مدت فعلی، به‌تنهایی احتمالاً استفاده روتین از فایبر را در ترمیم‌های معمول خلفی توجیه نمی‌کند؛ با این حال، برای رد قطعی مزایای احتمالی آن نیز کافی نیست [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Within the limits of the available short-term clinical evidence, the\nroutine use of polyethylene ribbon reinforcement for posterior or cer-\nvical direct composites may not be justified solely on the basis of short-\nterm performance.",
+            "source_ref": null,
+            "note": "both halves are hedged as in the source. The second half matches 'absence of observed benefit should not be interpreted as proof of equivalence or as evidence against long-term effects'."
+          },
+          {
+            "id": "u67",
+            "claim_quote": "احتمال مفید بودن فایبر در دندان‌هایی با تخریب ساختاری شدید همچنان یک فرضیه است و هنوز در مطالعات بالینی بلندمدت بررسی نشده است [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Its use may be reserved for selected, structurally\ndemanding cases where the clinical objective is improved damage\ntolerance and fracture control rather than early marginal outcomes;\nhowever, this remains a hypothesis requiring testing in long-term\ncomparative trials.",
+            "source_ref": null
+          },
+          {
+            "id": "u74",
+            "claim_quote": "بنابراین، حتی مزیتی که برای فایبر در مطالعات آزمایشگاهی گزارش شده است نیز لزوماً به معنای اثربخشی مشابه آن در شرایط بالینی نیست [1، 2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Although numerous in vitro investigations have demon-\nstrated improvements in fracture toughness and flexural performance\nwhen composites are fiber-reinforced, it remains uncertain whether\nthese laboratory advantages translate into superior clinical outcomes\n[7].",
+            "source_ref": null
+          }
+        ],
+        "counts": {
+          "matches": 18,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 18,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "Within the limitations of the available clinical evidence, poly- ethylene ribbon reinforcement did not demonstrate a measurable short- term clinical advantage over contemporary non-reinforced direct resin composite restorations.",
+        "fact_fa": "از ۱۸ ادعایی که منبع به آن پرداخته‌اند، ۱۸ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u28",
+            "claim_quote": "معیارهای بررسی شامل باقی ماندن ترمیم در جای خود، شکستگی یا از دست رفتن آن، تطابق مارجینال، تغییر رنگ لبه‌ها و ایجاد پوسیدگی ثانویه است [3-5].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Two proficient experienced blinded assessors assessed the restorations using modified\nUSPHS criteria at baseline, 6, 12, and 24 months.",
+            "source_ref": null,
+            "note": "This is a single predicate with a list of objects, so it is judged as one claim. Tables 2 and 3 name the parameters behind the modified USPHS criteria: retention and gross fracture, marginal adaptation, marginal staining and secondary caries."
+          },
+          {
+            "id": "u31",
+            "claim_quote": "در هیچ‌یک از دو گروه نیز ترمیمی نشکست یا از دست نرفت [3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "All cases in both groups scored an alpha for retention,\ngross fracture, and secondary caries.",
+            "source_ref": null,
+            "note": "The universal «هیچ» restates the source's own «All cases in both groups», so no absolute word was added."
+          },
+          {
+            "id": "u40",
+            "claim_quote": "منبع: Metwaly و همکاران، BMC Oral Health، 2024 [3]، مجوز CC BY 4.0.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Credit and licence line only; it asserts nothing about the findings."
+          },
+          {
+            "id": "u46",
+            "claim_quote": "شکستن دندان یا کاسپ در مطالعات بالینی مورد بررسی، به‌عنوان یک پیامد مستقل ارزیابی نشده است [3-5].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "I read the Methods (evaluation of clinical conditions), Table 2, the Results, the Discussion and the Recommendations. The listed outcomes are all restoration-level, including retention and gross fracture of the restoration. No sentence says that tooth or cusp fracture was or was not assessed as a separate outcome. The claim about 'the clinical studies reviewed' is also a statement across several sources."
+          },
+          {
+            "id": "u47",
+            "claim_quote": "بنابراین باید در مقایسه و ارتباط دادن نتایج آزمایشگاهی و بالینی به یکدیگر دقت کرد.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "This is an inference opened by «بنابراین», so it is judged on its conclusion. The source nowhere warns about comparing or relating in vitro and clinical results. The Introduction only notes that clinical data on this topic are insufficient."
+          },
+          {
+            "id": "u54",
+            "claim_quote": "انتخاب بیماران: افرادی که عادات پارافانکشنال مانند براکسیزم دارند، از مطالعات کنار گذاشته شده‌اند [3-5].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Patients with underlying medical issues, irreversible\npulpitis or necrosis, failed endodontic treatment, lack of\nopposing teeth, oral habits, severe periodontal diseases\nor joint issues were excluded from the study [10].",
+            "source_ref": null,
+            "note": "The Discussion also names it directly: «as well as the exclusion of patients with bruxism»."
+          },
+          {
+            "id": "u64",
+            "claim_quote": "استفاده از فایبر پلی‌اتیلن زمان و هزینه ترمیم را افزایش می‌دهد [3، 4].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Fiber reinforced resin composites like Ribbond demand\nincreased expertise from dental practitioners, additional\ncooperation from patients, extended time inside the\nmouth, and entail more procedural stages, resulting in\nreduced cost efficiency.",
+            "source_ref": null,
+            "note": "The Discussion states this plainly. The Conclusion hedges the same point («could be expensive and time consuming», from the authors' point of view), but the plain sentence governs under F2-ii."
+          },
+          {
+            "id": "u65",
+            "claim_quote": "همچنین نتیجه آن به تکنیک اجرا وابسته است [1، 3-5].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "«آن» refers to using polyethylene fiber. The source says fiber restorations «demand increased expertise», which is a different claim: it describes what the technique requires, not that the result depends on the technique. «operator technique» appears only as a general cause of marginal discoloration, not about fiber outcomes. No sentence says the fiber restoration's outcome depends on technique."
+          }
+        ],
+        "counts": {
+          "matches": 4,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 3,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 1
+        },
+        "assessable": 4,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "However, from the authors’ point of view applying direct polyethyl- ene fiber (Ribbond) reinforced resin composite restora- tions could be expensive and time consuming in cases of moderate tooth loss.",
+        "fact_fa": "از ۴ ادعایی که منبع به آن پرداخته‌اند، ۴ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۳ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u12",
+            "claim_quote": "منبع: Mohamed و همکاران، BMC Oral Health، 2025 [4]، مجوز CC BY 4.0.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "citation line only: names the source and its licence, asserts nothing about its content"
+          },
+          {
+            "id": "u28",
+            "claim_quote": "معیارهای بررسی شامل باقی ماندن ترمیم در جای خود، شکستگی یا از دست رفتن آن، تطابق مارجینال، تغییر رنگ لبه‌ها و ایجاد پوسیدگی ثانویه است [3-5].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The primary outcome was marginal adapta-\ntion, whereas secondary outcomes were gross fracture,\nmarginal discoloration, color match and recurrent car-\nies.",
+            "source_ref": null,
+            "note": "one predicate with a list of objects, judged as one claim on what this source says; fracture, marginal adaptation, marginal discoloration and recurrent caries are this study's criteria; retention (باقی ماندن ترمیم) is not among them here and may come from the other cited studies [3,5]; color match, also assessed here, is not listed"
+          },
+          {
+            "id": "u32",
+            "claim_quote": "در حفره‌های MOD دندان‌های زنده، پس از ۱۸ ماه تفاوتی بین ترمیم‌های تقویت‌شده با فایبر و ترمیم‌های کامپوزیتی معمولی مشاهده نشد [4].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Conclusions Class II direct fiber-reinforced resin composite restorations can offer acceptable performance similar\nto the nanohybrid resin composite through 18-month of clinical service.",
+            "source_ref": null,
+            "note": "F2-v step 3: this sentence states the claim unchanged; the narrowing to vital teeth is the study's own population (Table 1). Gathered sentence that disagrees: 'Intergroup comparisons revealed no statistically significant differences in any of the evaluated criteria except for color match', where the short glass fiber group differed significantly in color match"
+          },
+          {
+            "id": "u46",
+            "claim_quote": "شکستن دندان یا کاسپ در مطالعات بالینی مورد بررسی، به‌عنوان یک پیامد مستقل ارزیابی نشده است [3-5].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Read the outcome assessment, results and discussion. The source lists its outcomes and reports gross fracture of the restorations. It nowhere states that tooth or cusp fracture was not assessed; the claim is an inference from the outcome list, which the source does not make"
+          },
+          {
+            "id": "u47",
+            "claim_quote": "بنابراین باید در مقایسه و ارتباط دادن نتایج آزمایشگاهی و بالینی به یکدیگر دقت کرد.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "inference after «بنابراین», judged on its conclusion. Read the introduction, discussion and limitations. The source cites in-vitro studies but never cautions about relating laboratory and clinical results"
+          },
+          {
+            "id": "u54",
+            "claim_quote": "انتخاب بیماران: افرادی که عادات پارافانکشنال مانند براکسیزم دارند، از مطالعات کنار گذاشته شده‌اند [3-5].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Furthermore, although patients with\nevidence of parafunctional habits were excluded, analy-\nsis of patients’ occlusion wasn’t a point of focus.",
+            "source_ref": null,
+            "note": "also Table 1 exclusion criterion 3 «Evidence of parafunctional habits»; bruxism is the page's illustrative example and is not named in the source"
+          },
+          {
+            "id": "u64",
+            "claim_quote": "استفاده از فایبر پلی‌اتیلن زمان و هزینه ترمیم را افزایش می‌دهد [3، 4].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Polyethylene fibers need more\ntime and experience for precise application, resulting in\ncost ineffectiveness.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u65",
+            "claim_quote": "همچنین نتیجه آن به تکنیک اجرا وابسته است [1، 3-5].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Read the methods, discussion and conclusions. The source says polyethylene fibers need more time and experience for precise application, which concerns effort rather than outcome. It does not state that the clinical result of polyethylene fiber restorations depends on technique"
+          }
+        ],
+        "counts": {
+          "matches": 4,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 3,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 1
+        },
+        "assessable": 4,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "Short glass fiber-reinforced restorations exhibited minor deviations in color match, emphasizing the need for careful aesthetic considerations.",
+        "fact_fa": "از ۴ ادعایی که منبع به آن پرداخته‌اند، ۴ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۳ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u28",
+            "claim_quote": "معیارهای بررسی شامل باقی ماندن ترمیم در جای خود، شکستگی یا از دست رفتن آن، تطابق مارجینال، تغییر رنگ لبه‌ها و ایجاد پوسیدگی ثانویه است [3-5].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Clinical assessment was carried out\naccording to the World Dental Federation (FDI) by two calibrated evaluators at baseline and at 6, 12, and 18 months\nfor aesthetic properties (surface and marginal staining), functional properties (fracture and retention, marginal\nadaptation), and biological properties (postoperative sensitivity, secondary caries).",
+            "source_ref": null,
+            "note": "One predicate with a list of objects, judged as one claim. «شامل» lists some of the criteria and does not claim the list is complete, so leaving out postoperative sensitivity changes nothing."
+          },
+          {
+            "id": "u34",
+            "claim_quote": "پس از ۱۸ ماه، هر چهار روش نتایج بالینی مشابهی داشتند [5].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The scores of\nclinical assessments for the present study showed no sta-\ntistically significant differences between the tested groups\nat baseline and after 6, 12, and 18 months (p > 0.05) by the\nKruskal-Wallis test.",
+            "source_ref": null,
+            "note": "«پس از» means «after» here and is not an inference connective. F2-v step 2: this sentence names the claim's 18-month condition, so it outranks the abstract's sentence about differences over time."
+          },
+          {
+            "id": "u46",
+            "claim_quote": "شکستن دندان یا کاسپ در مطالعات بالینی مورد بررسی، به‌عنوان یک پیامد مستقل ارزیابی نشده است [3-5].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "The claim is about the reviewed clinical studies taken together, a cross-source statement (F2 item 4). Methods (evaluation procedures, Table 2), Results and Discussion were read. The source assesses fracture and retention of the restoration only, and never addresses tooth or cusp fracture as an outcome, or its absence as one."
+          },
+          {
+            "id": "u47",
+            "claim_quote": "بنابراین باید در مقایسه و ارتباط دادن نتایج آزمایشگاهی و بالینی به یکدیگر دقت کرد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "There is an enormous variance between in\nvivo and in vitro circumstances, even in experiments that\nuse meticulously simulated clinical scenarios.",
+            "source_ref": null,
+            "note": "The unit is an inference and is judged on its conclusion: care is needed when relating laboratory and clinical results. The Introduction states this caution directly, and adds that the oral environment cannot be replicated in a laboratory setting."
+          },
+          {
+            "id": "u54",
+            "claim_quote": "انتخاب بیماران: افرادی که عادات پارافانکشنال مانند براکسیزم دارند، از مطالعات کنار گذاشته شده‌اند [3-5].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Para functional habits such as tooth clenching or\ngrinding",
+            "source_ref": null,
+            "note": "Judged only for what it says about this source. The quote is the item from the source's exclusion-criteria list, which is the earliest place the exclusion is stated. The Discussion restates it as «the exclusion of participants with para-functional habits»."
+          },
+          {
+            "id": "u65",
+            "claim_quote": "همچنین نتیجه آن به تکنیک اجرا وابسته است [1، 3-5].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In addition to advancements in adhesive\ntactics and restoration materials, the accuracy of proper\nmanipulation of restorative materials is extremely impor-\ntant.",
+            "source_ref": null,
+            "note": "The pointing word «آن» refers to something in a unit not supplied to this call. Whatever it refers to, the source states that technique matters: this sentence for restorative materials in general, and the Clinical consideration states that fiber-reinforced composites «are more technique-sensitive». Either sentence supports the claim."
+          }
+        ],
+        "counts": {
+          "matches": 5,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 1,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 5,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "Reinforcing resin composites with either short glass or polyethylene fibers might be an effective method for restoring posterior cavities.",
+        "fact_fa": "از ۵ ادعایی که منبع به آن پرداخته‌اند، ۵ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      }
+    ]
   }
 }
