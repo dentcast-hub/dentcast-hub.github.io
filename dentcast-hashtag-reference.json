@@ -542,7 +542,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 66,
+   "count": 67,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -609,7 +609,8 @@
     "chairside/chairside-67",
     "chairside/chairside-68",
     "chairside/chairside-69",
-    "chairside/chairside-70"
+    "chairside/chairside-70",
+    "chairside/chairside-71"
    ]
   },
   {
@@ -947,7 +948,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 55,
+   "count": 56,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -1003,7 +1004,8 @@
     "chairside/chairside-67",
     "chairside/chairside-68",
     "chairside/chairside-69",
-    "chairside/chairside-70"
+    "chairside/chairside-70",
+    "chairside/chairside-71"
    ]
   },
   {
@@ -1258,7 +1260,7 @@
     "#Implant_Prosthetics"
    ],
    "co_tags": [],
-   "count": 43,
+   "count": 44,
    "content_ids": [
     "episodes/episode-31",
     "episodes/episode-83",
@@ -1302,7 +1304,8 @@
     "insight/insight-110",
     "insight/insight-111",
     "insight/insight-112",
-    "insight/insight-113"
+    "insight/insight-113",
+    "chairside/chairside-71"
    ]
   },
   {
@@ -2704,6 +2707,107 @@
    ]
   },
   {
+   "key": "روکش_موقت",
+   "tag": "#روکش_موقت",
+   "domain": null,
+   "words": 2,
+   "definition": "پروویژنالی که فقط یک مرحله‌ی گذرا نیست، بلکه مرجعِ طراحیِ نهایی است.",
+   "use_when": "مقاله نقشِ موقتی را در تعیینِ کارِ نهایی جدی بگیرد.",
+   "aliases": [
+    "provisional",
+    "temporary crown",
+    "پروویژنال",
+    "تمپ",
+    "provisional crown",
+    "provisional restoration",
+    "روکش تمپ",
+    "temp crown",
+    "پرویژنال",
+    "temporary restoration",
+    "رستوریشن موقت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 19,
+   "content_ids": [
+    "episodes/episode-125-2",
+    "insight/insight-2",
+    "insight/insight-12",
+    "insight/insight-19",
+    "insight/insight-21",
+    "chairside/chairside-2",
+    "insight/insight-42",
+    "insight/insight-55",
+    "insight/insight-63",
+    "dentcast-plus/video-8",
+    "insight/insight-77",
+    "sharehub/share-21",
+    "insight/insight-81",
+    "chairside/chairside-39",
+    "insight/insight-88",
+    "insight/insight-95",
+    "sharehub/share-47",
+    "sharehub/share-59",
+    "chairside/chairside-71"
+   ]
+  },
+  {
+   "key": "ایمپلنت_فول_آرچ",
+   "tag": "#ایمپلنت_فول_آرچ",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "بازسازیِ تمامِ قوسِ فک روی ایمپلنت — از جمله پروتکل‌هایی مثل All-on-4/All-on-6.",
+   "use_when": "مقاله درمانِ فول‌آرچِ ایمپلنت را موضوع داشته باشد.",
+   "aliases": [
+    "all on 4",
+    "all-on-4",
+    "آل آن فور",
+    "allon4",
+    "ایمپلنت تمام فک",
+    "all on 6",
+    "all on four",
+    "all-on-four",
+    "allonfour",
+    "Full Arch Implant",
+    "ایمپلنت فول ماوس",
+    "full mouth implant",
+    "ایمپلنت تمام دهان",
+    "فول ماوس ایمپلنت",
+    "all on x",
+    "آل آن سیکس",
+    "all on six"
+   ],
+   "variants": [
+    "#AllOn4",
+    "#Full_Arch_Implant",
+    "#ایمپلنت_فول_ماوس"
+   ],
+   "co_tags": [
+    "#Full_Arch_Implant"
+   ],
+   "count": 18,
+   "content_ids": [
+    "episodes/episode-108",
+    "episodes/episode-123-4",
+    "episodes/episode-144-1",
+    "insight/insight-51",
+    "metanotes/meta-17",
+    "sharehub/share-11",
+    "insight/insight-60",
+    "dentai/dentai-31",
+    "insight/insight-80",
+    "insight/insight-82",
+    "sharehub/share-38",
+    "sharehub/share-46",
+    "insight/insight-113",
+    "sharehub/share-56",
+    "insight/insight-114",
+    "dentcast-plus/video-16",
+    "sharehub/share-61",
+    "chairside/chairside-71"
+   ]
+  },
+  {
    "key": "درمان_محافظه_کارانه",
    "tag": "#درمان_محافظه‌کارانه",
    "domain": "clinical",
@@ -2777,105 +2881,6 @@
     "chairside/chairside-68",
     "chairside/chairside-70",
     "sharehub/share-69"
-   ]
-  },
-  {
-   "key": "روکش_موقت",
-   "tag": "#روکش_موقت",
-   "domain": null,
-   "words": 2,
-   "definition": "پروویژنالی که فقط یک مرحله‌ی گذرا نیست، بلکه مرجعِ طراحیِ نهایی است.",
-   "use_when": "مقاله نقشِ موقتی را در تعیینِ کارِ نهایی جدی بگیرد.",
-   "aliases": [
-    "provisional",
-    "temporary crown",
-    "پروویژنال",
-    "تمپ",
-    "provisional crown",
-    "provisional restoration",
-    "روکش تمپ",
-    "temp crown",
-    "پرویژنال",
-    "temporary restoration",
-    "رستوریشن موقت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 18,
-   "content_ids": [
-    "episodes/episode-125-2",
-    "insight/insight-2",
-    "insight/insight-12",
-    "insight/insight-19",
-    "insight/insight-21",
-    "chairside/chairside-2",
-    "insight/insight-42",
-    "insight/insight-55",
-    "insight/insight-63",
-    "dentcast-plus/video-8",
-    "insight/insight-77",
-    "sharehub/share-21",
-    "insight/insight-81",
-    "chairside/chairside-39",
-    "insight/insight-88",
-    "insight/insight-95",
-    "sharehub/share-47",
-    "sharehub/share-59"
-   ]
-  },
-  {
-   "key": "ایمپلنت_فول_آرچ",
-   "tag": "#ایمپلنت_فول_آرچ",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "بازسازیِ تمامِ قوسِ فک روی ایمپلنت — از جمله پروتکل‌هایی مثل All-on-4/All-on-6.",
-   "use_when": "مقاله درمانِ فول‌آرچِ ایمپلنت را موضوع داشته باشد.",
-   "aliases": [
-    "all on 4",
-    "all-on-4",
-    "آل آن فور",
-    "allon4",
-    "ایمپلنت تمام فک",
-    "all on 6",
-    "all on four",
-    "all-on-four",
-    "allonfour",
-    "Full Arch Implant",
-    "ایمپلنت فول ماوس",
-    "full mouth implant",
-    "ایمپلنت تمام دهان",
-    "فول ماوس ایمپلنت",
-    "all on x",
-    "آل آن سیکس",
-    "all on six"
-   ],
-   "variants": [
-    "#AllOn4",
-    "#Full_Arch_Implant",
-    "#ایمپلنت_فول_ماوس"
-   ],
-   "co_tags": [
-    "#Full_Arch_Implant"
-   ],
-   "count": 17,
-   "content_ids": [
-    "episodes/episode-108",
-    "episodes/episode-123-4",
-    "episodes/episode-144-1",
-    "insight/insight-51",
-    "metanotes/meta-17",
-    "sharehub/share-11",
-    "insight/insight-60",
-    "dentai/dentai-31",
-    "insight/insight-80",
-    "insight/insight-82",
-    "sharehub/share-38",
-    "sharehub/share-46",
-    "insight/insight-113",
-    "sharehub/share-56",
-    "insight/insight-114",
-    "dentcast-plus/video-16",
-    "sharehub/share-61"
    ]
   },
   {
@@ -10035,6 +10040,31 @@
    ]
   },
   {
+   "key": "شکایت_اصلی",
+   "tag": "#شکایت_اصلی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "مسئله‌ای که بیمار برای آن آمده، نه ایرادی که دندان‌پزشک در معاینه می‌بیند. درمان فقط وقتی موجه است که همان شکایت را واقعاً بهتر کند؛ رفع یک نقصِ عینی که بیمار از آن ناراضی نیست، نارضایتیِ اصلی را حل نمی‌کند.",
+   "use_when": "مقاله‌ای که تطابقِ شکایت بیمار با توانِ درمان را می‌سنجد، یا تعویض/شروع درمان را به‌خاطر عدم تطابق با chief complaint رد یا مشروط می‌کند.",
+   "aliases": [
+    "chief complaint",
+    "شکایت بیمار",
+    "نارضایتی اصلی",
+    "علت مراجعه",
+    "چیف کامپلینت",
+    "main complaint"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "chairside/chairside-34",
+    "chairside/chairside-39",
+    "chairside/chairside-41",
+    "chairside/chairside-71"
+   ]
+  },
+  {
    "key": "شکست_سرامیک",
    "tag": "#شکست_سرامیک",
    "domain": "clinical",
@@ -12001,30 +12031,6 @@
    ]
   },
   {
-   "key": "شکایت_اصلی",
-   "tag": "#شکایت_اصلی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "مسئله‌ای که بیمار برای آن آمده، نه ایرادی که دندان‌پزشک در معاینه می‌بیند. درمان فقط وقتی موجه است که همان شکایت را واقعاً بهتر کند؛ رفع یک نقصِ عینی که بیمار از آن ناراضی نیست، نارضایتیِ اصلی را حل نمی‌کند.",
-   "use_when": "مقاله‌ای که تطابقِ شکایت بیمار با توانِ درمان را می‌سنجد، یا تعویض/شروع درمان را به‌خاطر عدم تطابق با chief complaint رد یا مشروط می‌کند.",
-   "aliases": [
-    "chief complaint",
-    "شکایت بیمار",
-    "نارضایتی اصلی",
-    "علت مراجعه",
-    "چیف کامپلینت",
-    "main complaint"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "chairside/chairside-34",
-    "chairside/chairside-39",
-    "chairside/chairside-41"
-   ]
-  },
-  {
    "key": "شکست_پرسلن",
    "tag": "#شکست_پرسلن",
    "domain": "clinical",
@@ -12297,6 +12303,30 @@
     "episodes/episode-86",
     "episodes/episode-144",
     "sharehub/share-21"
+   ]
+  },
+  {
+   "key": "موقتی_به_عنوان_مرجع",
+   "tag": "#موقتی_به‌عنوان_مرجع",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "روکش موقتِ طراحی‌شده به‌عنوان مدلِ سه‌بعدیِ نتیجه‌ی نهایی، برای تأیید پیش از درمان قطعی.",
+   "use_when": "مقاله موقتی را ابزارِ تصمیم و تأیید بداند، نه مرحله‌ی گذرا.",
+   "aliases": [
+    "موقتی مرجع",
+    "provisional as reference",
+    "مدل سه بعدی نتیجه",
+    "تست موقتی",
+    "diagnostic provisional",
+    "موقتی تشخیصی"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "insight/insight-19",
+    "insight/insight-38",
+    "chairside/chairside-71"
    ]
   },
   {
@@ -15155,6 +15185,29 @@
    ]
   },
   {
+   "key": "فونتیک",
+   "tag": "#فونتیک",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "ملاحظاتِ گفتاری/فونتیک در طراحیِ پروتز و دندان‌های قدامی.",
+   "use_when": "مقاله فونتیک را معیارِ طراحی قرار دهد.",
+   "aliases": [
+    "phonetics",
+    "فونتیک",
+    "گفتار",
+    "فونتیکس",
+    "تست فونتیک",
+    "phonetic test"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "episodes/episode-120-1",
+    "chairside/chairside-71"
+   ]
+  },
+  {
    "key": "فیشیال_فلو",
    "tag": "#فیشیال_فلو",
    "domain": "clinical",
@@ -15470,29 +15523,6 @@
    "content_ids": [
     "chairside/chairside-16",
     "chairside/chairside-67"
-   ]
-  },
-  {
-   "key": "موقتی_به_عنوان_مرجع",
-   "tag": "#موقتی_به‌عنوان_مرجع",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "روکش موقتِ طراحی‌شده به‌عنوان مدلِ سه‌بعدیِ نتیجه‌ی نهایی، برای تأیید پیش از درمان قطعی.",
-   "use_when": "مقاله موقتی را ابزارِ تصمیم و تأیید بداند، نه مرحله‌ی گذرا.",
-   "aliases": [
-    "موقتی مرجع",
-    "provisional as reference",
-    "مدل سه بعدی نتیجه",
-    "تست موقتی",
-    "diagnostic provisional",
-    "موقتی تشخیصی"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "insight/insight-19",
-    "insight/insight-38"
    ]
   },
   {
@@ -21719,28 +21749,6 @@
    "count": 1,
    "content_ids": [
     "episodes/episode-157"
-   ]
-  },
-  {
-   "key": "فونتیک",
-   "tag": "#فونتیک",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "ملاحظاتِ گفتاری/فونتیک در طراحیِ پروتز و دندان‌های قدامی.",
-   "use_when": "مقاله فونتیک را معیارِ طراحی قرار دهد.",
-   "aliases": [
-    "phonetics",
-    "فونتیک",
-    "گفتار",
-    "فونتیکس",
-    "تست فونتیک",
-    "phonetic test"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "episodes/episode-120-1"
    ]
   },
   {
