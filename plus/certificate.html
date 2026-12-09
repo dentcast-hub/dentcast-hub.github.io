@@ -49,16 +49,17 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="manifest" href="/plus/manifest.webmanifest">
   <meta name="theme-color" content="#f0f2f5">
+  <link rel="preload" as="font" href="/fonts/Vazirmatn[wght].woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/dc-theme.css">
   <link rel="stylesheet" href="/plus/plus.css?v=70">
-  <link rel="stylesheet" href="/plus/plus-pages.css?v=66">
+  <link rel="stylesheet" href="/plus/plus-pages.css?v=67">
   <link rel="stylesheet" href="/plus/plus-desktop.css?v=7">
   <style>
     /* Both faces self-hosted, like Vazirmatn everywhere else on the site.
        Amiri carries ONE line — the holder's name — the way Coursera sets the
        name in a serif on an otherwise sans certificate. Arabic subset only:
        the code and the URL are Vazirmatn. */
-    @font-face { font-family: 'Vazirmatn'; src: url('/fonts/Vazirmatn[wght].woff2') format('woff2'); font-display: swap; }
+    @font-face { font-family: 'Vazirmatn'; src: url('/fonts/Vazirmatn[wght].woff2') format('woff2'); font-display:optional; }
     @font-face { font-family: 'Amiri'; font-weight: 700; src: url('/fonts/Amiri-Bold-arabic.woff2') format('woff2'); font-display: swap; }
 
     /* ── The certificate. Approved design (2026-09-12): white, quiet,
