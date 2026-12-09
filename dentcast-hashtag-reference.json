@@ -542,7 +542,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 67,
+   "count": 68,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -610,7 +610,8 @@
     "chairside/chairside-68",
     "chairside/chairside-69",
     "chairside/chairside-70",
-    "chairside/chairside-71"
+    "chairside/chairside-71",
+    "chairside/chairside-72"
    ]
   },
   {
@@ -776,6 +777,86 @@
    ]
   },
   {
+   "key": "کیس_بالینی",
+   "tag": "#کیس_بالینی",
+   "domain": "brand",
+   "words": 2,
+   "definition": "گزارش یک کیس واقعی، از شرح مراجعه تا تصمیم.",
+   "use_when": "روی مدخل‌هایی که ساختارشان گزارش کیس است.",
+   "aliases": [
+    "ویزیت کلینیکی",
+    "گزارش کیس",
+    "clinical case",
+    "کیس کلینیکی",
+    "مورد بالینی"
+   ],
+   "variants": [
+    "#ویزیت_کلینیکی",
+    "#گزارش_کیس"
+   ],
+   "co_tags": [],
+   "count": 57,
+   "content_ids": [
+    "chairside/chairside-1",
+    "chairside/chairside-2",
+    "chairside/chairside-3",
+    "chairside/chairside-4",
+    "chairside/chairside-5",
+    "chairside/chairside-6",
+    "chairside/chairside-7",
+    "chairside/chairside-8",
+    "chairside/chairside-9",
+    "chairside/chairside-10",
+    "chairside/chairside-11",
+    "chairside/chairside-12",
+    "chairside/chairside-13",
+    "chairside/chairside-14",
+    "chairside/chairside-15",
+    "chairside/chairside-16",
+    "chairside/chairside-17",
+    "chairside/chairside-18",
+    "chairside/chairside-19",
+    "chairside/chairside-20",
+    "chairside/chairside-21",
+    "chairside/chairside-22",
+    "chairside/chairside-23",
+    "chairside/chairside-24",
+    "chairside/chairside-25",
+    "chairside/chairside-26",
+    "chairside/chairside-27",
+    "chairside/chairside-28",
+    "chairside/chairside-29",
+    "chairside/chairside-30",
+    "chairside/chairside-31",
+    "chairside/chairside-32",
+    "chairside/chairside-33",
+    "chairside/chairside-34",
+    "chairside/chairside-35",
+    "chairside/chairside-36",
+    "chairside/chairside-37",
+    "chairside/chairside-38",
+    "chairside/chairside-39",
+    "chairside/chairside-40",
+    "chairside/chairside-41",
+    "chairside/chairside-42",
+    "chairside/chairside-44",
+    "chairside/chairside-45",
+    "chairside/chairside-47",
+    "chairside/chairside-48",
+    "chairside/chairside-49",
+    "chairside/chairside-50",
+    "chairside/chairside-51",
+    "chairside/chairside-52",
+    "chairside/chairside-66",
+    "chairside/chairside-67",
+    "chairside/chairside-68",
+    "chairside/chairside-69",
+    "chairside/chairside-70",
+    "chairside/chairside-71",
+    "chairside/chairside-72"
+   ]
+  },
+  {
    "key": "curated_content",
    "tag": "#Curated_Content",
    "domain": "brand",
@@ -927,85 +1008,6 @@
     "episodes/episode-164",
     "sharehub/share-67",
     "insight/insight-125"
-   ]
-  },
-  {
-   "key": "کیس_بالینی",
-   "tag": "#کیس_بالینی",
-   "domain": "brand",
-   "words": 2,
-   "definition": "گزارش یک کیس واقعی، از شرح مراجعه تا تصمیم.",
-   "use_when": "روی مدخل‌هایی که ساختارشان گزارش کیس است.",
-   "aliases": [
-    "ویزیت کلینیکی",
-    "گزارش کیس",
-    "clinical case",
-    "کیس کلینیکی",
-    "مورد بالینی"
-   ],
-   "variants": [
-    "#ویزیت_کلینیکی",
-    "#گزارش_کیس"
-   ],
-   "co_tags": [],
-   "count": 56,
-   "content_ids": [
-    "chairside/chairside-1",
-    "chairside/chairside-2",
-    "chairside/chairside-3",
-    "chairside/chairside-4",
-    "chairside/chairside-5",
-    "chairside/chairside-6",
-    "chairside/chairside-7",
-    "chairside/chairside-8",
-    "chairside/chairside-9",
-    "chairside/chairside-10",
-    "chairside/chairside-11",
-    "chairside/chairside-12",
-    "chairside/chairside-13",
-    "chairside/chairside-14",
-    "chairside/chairside-15",
-    "chairside/chairside-16",
-    "chairside/chairside-17",
-    "chairside/chairside-18",
-    "chairside/chairside-19",
-    "chairside/chairside-20",
-    "chairside/chairside-21",
-    "chairside/chairside-22",
-    "chairside/chairside-23",
-    "chairside/chairside-24",
-    "chairside/chairside-25",
-    "chairside/chairside-26",
-    "chairside/chairside-27",
-    "chairside/chairside-28",
-    "chairside/chairside-29",
-    "chairside/chairside-30",
-    "chairside/chairside-31",
-    "chairside/chairside-32",
-    "chairside/chairside-33",
-    "chairside/chairside-34",
-    "chairside/chairside-35",
-    "chairside/chairside-36",
-    "chairside/chairside-37",
-    "chairside/chairside-38",
-    "chairside/chairside-39",
-    "chairside/chairside-40",
-    "chairside/chairside-41",
-    "chairside/chairside-42",
-    "chairside/chairside-44",
-    "chairside/chairside-45",
-    "chairside/chairside-47",
-    "chairside/chairside-48",
-    "chairside/chairside-49",
-    "chairside/chairside-50",
-    "chairside/chairside-51",
-    "chairside/chairside-52",
-    "chairside/chairside-66",
-    "chairside/chairside-67",
-    "chairside/chairside-68",
-    "chairside/chairside-69",
-    "chairside/chairside-70",
-    "chairside/chairside-71"
    ]
   },
   {
@@ -3685,6 +3687,54 @@
    ]
   },
   {
+   "key": "فضای_رستوریتیو",
+   "tag": "#فضای_رستوریتیو",
+   "domain": null,
+   "words": 2,
+   "definition": "فضای عمودیِ لازم برای بازسازی.",
+   "use_when": "مقاله کمبود یا اشغالِ این فضا را مسئله بداند.",
+   "aliases": [
+    "فضای بازسازی",
+    "restorative space",
+    "فضای پروتزی",
+    "فضای بین فکی",
+    "interocclusal space",
+    "کمبود فضای عمودی",
+    "فضای عمودی کم",
+    "فضای عمودی",
+    "فضای اینتراکلوزال",
+    "فضای بین اکلوزالی",
+    "فضای اکلوزالی",
+    "کمبود فضای بازسازی",
+    "interocclusal clearance",
+    "prosthetic space",
+    "crown height space",
+    "interarch space",
+    "فضای ترمیمی"
+   ],
+   "variants": [
+    "#کمبود_فضای_عمودی"
+   ],
+   "co_tags": [],
+   "count": 14,
+   "content_ids": [
+    "insight/insight-6",
+    "insight/insight-10",
+    "insight/insight-19",
+    "insight/insight-43",
+    "notecast/episode-34",
+    "insight/insight-46",
+    "chairside/chairside-19",
+    "insight/insight-57",
+    "chairside/chairside-31",
+    "insight/insight-78",
+    "sharehub/share-53",
+    "sharehub/share-58",
+    "chairside/chairside-64",
+    "chairside/chairside-72"
+   ]
+  },
+  {
    "key": "لیتیوم_دی_سیلیکات",
    "tag": "#لیتیوم_دی_سیلیکات",
    "domain": "clinical",
@@ -3849,50 +3899,40 @@
    ]
   },
   {
-   "key": "فضای_رستوریتیو",
-   "tag": "#فضای_رستوریتیو",
-   "domain": null,
-   "words": 2,
-   "definition": "فضای عمودیِ لازم برای بازسازی.",
-   "use_when": "مقاله کمبود یا اشغالِ این فضا را مسئله بداند.",
+   "key": "بریج",
+   "tag": "#بریج",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "پروتزِ ثابتِ چندواحدی که فضای بی‌دندانی را با اتکا به دندان‌های پایه پر می‌کند (FPD).",
+   "use_when": "مقاله بریج/پروتزِ ثابتِ چندواحدی را موضوع یا گزینه‌ی درمان قرار دهد.",
    "aliases": [
-    "فضای بازسازی",
-    "restorative space",
-    "فضای پروتزی",
-    "فضای بین فکی",
-    "interocclusal space",
-    "کمبود فضای عمودی",
-    "فضای عمودی کم",
-    "فضای عمودی",
-    "فضای اینتراکلوزال",
-    "فضای بین اکلوزالی",
-    "فضای اکلوزالی",
-    "کمبود فضای بازسازی",
-    "interocclusal clearance",
-    "prosthetic space",
-    "crown height space",
-    "interarch space",
-    "فضای ترمیمی"
+    "bridge",
+    "FPD",
+    "بریج دندانی",
+    "fixed partial denture",
+    "پروتز ثابت چند واحدی",
+    "بریج ثابت",
+    "پل دندانی",
+    "dental bridge",
+    "پروتز پارسیل ثابت"
    ],
-   "variants": [
-    "#کمبود_فضای_عمودی"
-   ],
+   "variants": [],
    "co_tags": [],
    "count": 13,
    "content_ids": [
-    "insight/insight-6",
-    "insight/insight-10",
-    "insight/insight-19",
-    "insight/insight-43",
-    "notecast/episode-34",
-    "insight/insight-46",
-    "chairside/chairside-19",
-    "insight/insight-57",
-    "chairside/chairside-31",
-    "insight/insight-78",
-    "sharehub/share-53",
-    "sharehub/share-58",
-    "chairside/chairside-64"
+    "episodes/episode-119-1",
+    "chairside/chairside-34",
+    "sharehub/share-17",
+    "insight/insight-72",
+    "chairside/chairside-38",
+    "sharehub/share-39",
+    "sharehub/share-40",
+    "chairside/chairside-47",
+    "chairside/chairside-51",
+    "sharehub/share-48",
+    "chairside/chairside-56",
+    "chairside/chairside-63",
+    "chairside/chairside-72"
    ]
   },
   {
@@ -4093,42 +4133,6 @@
     "insight/insight-49",
     "metanotes/meta-21",
     "insight/insight-118"
-   ]
-  },
-  {
-   "key": "بریج",
-   "tag": "#بریج",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "پروتزِ ثابتِ چندواحدی که فضای بی‌دندانی را با اتکا به دندان‌های پایه پر می‌کند (FPD).",
-   "use_when": "مقاله بریج/پروتزِ ثابتِ چندواحدی را موضوع یا گزینه‌ی درمان قرار دهد.",
-   "aliases": [
-    "bridge",
-    "FPD",
-    "بریج دندانی",
-    "fixed partial denture",
-    "پروتز ثابت چند واحدی",
-    "بریج ثابت",
-    "پل دندانی",
-    "dental bridge",
-    "پروتز پارسیل ثابت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 12,
-   "content_ids": [
-    "episodes/episode-119-1",
-    "chairside/chairside-34",
-    "sharehub/share-17",
-    "insight/insight-72",
-    "chairside/chairside-38",
-    "sharehub/share-39",
-    "sharehub/share-40",
-    "chairside/chairside-47",
-    "chairside/chairside-51",
-    "sharehub/share-48",
-    "chairside/chairside-56",
-    "chairside/chairside-63"
    ]
   },
   {
@@ -4996,6 +5000,44 @@
    ]
   },
   {
+   "key": "مارجین_روکش",
+   "tag": "#مارجین_روکش",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "لبه‌ی رستوریشن و انطباقش با خط ختم.",
+   "use_when": "مقاله دقت یا موقعیتِ مارجین را مسئله بداند.",
+   "aliases": [
+    "مرجین",
+    "مارژین",
+    "مرجین سرامیکی",
+    "مارژین دقیق",
+    "margin",
+    "لبه روکش",
+    "restoration margin",
+    "مارجین رستوریشن",
+    "مارجین ترمیم",
+    "margin placement",
+    "موقعیت مارجین",
+    "لبه رستوریشن",
+    "مارجین کراون"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 10,
+   "content_ids": [
+    "insight/insight-32",
+    "chairside/chairside-12",
+    "chairside/chairside-18",
+    "insight/insight-50",
+    "insight/insight-63",
+    "chairside/chairside-34",
+    "sharehub/share-31",
+    "insight/insight-106",
+    "chairside/chairside-60",
+    "chairside/chairside-72"
+   ]
+  },
+  {
    "key": "کانتکت_باز",
    "tag": "#کانتکت_باز",
    "domain": "clinical",
@@ -5370,43 +5412,6 @@
     "chairside/chairside-36",
     "sharehub/share-46",
     "insight/insight-116"
-   ]
-  },
-  {
-   "key": "مارجین_روکش",
-   "tag": "#مارجین_روکش",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "لبه‌ی رستوریشن و انطباقش با خط ختم.",
-   "use_when": "مقاله دقت یا موقعیتِ مارجین را مسئله بداند.",
-   "aliases": [
-    "مرجین",
-    "مارژین",
-    "مرجین سرامیکی",
-    "مارژین دقیق",
-    "margin",
-    "لبه روکش",
-    "restoration margin",
-    "مارجین رستوریشن",
-    "مارجین ترمیم",
-    "margin placement",
-    "موقعیت مارجین",
-    "لبه رستوریشن",
-    "مارجین کراون"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 9,
-   "content_ids": [
-    "insight/insight-32",
-    "chairside/chairside-12",
-    "chairside/chairside-18",
-    "insight/insight-50",
-    "insight/insight-63",
-    "chairside/chairside-34",
-    "sharehub/share-31",
-    "insight/insight-106",
-    "chairside/chairside-60"
    ]
   },
   {
@@ -6765,6 +6770,33 @@
    ]
   },
   {
+   "key": "کانتور_ترمیم",
+   "tag": "#کانتور_ترمیم",
+   "domain": null,
+   "words": 2,
+   "definition": "فرمِ بیرونیِ ترمیم و اثرش بر بافت اطراف.",
+   "use_when": "مقاله کانتور را عاملِ مشکل بداند.",
+   "aliases": [
+    "کانتور رستوریشن",
+    "restoration contour",
+    "crown contour",
+    "کانتور روکش",
+    "کانتور کراون"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "insight/insight-16",
+    "insight/insight-25",
+    "chairside/chairside-7",
+    "insight/insight-32",
+    "episodes/episode-163",
+    "episodes/episode-164",
+    "chairside/chairside-72"
+   ]
+  },
+  {
    "key": "کتاب_لینکویچیوس",
    "tag": "#کتاب_لینکویچیوس",
    "domain": "clinical",
@@ -7607,32 +7639,6 @@
    ]
   },
   {
-   "key": "کانتور_ترمیم",
-   "tag": "#کانتور_ترمیم",
-   "domain": null,
-   "words": 2,
-   "definition": "فرمِ بیرونیِ ترمیم و اثرش بر بافت اطراف.",
-   "use_when": "مقاله کانتور را عاملِ مشکل بداند.",
-   "aliases": [
-    "کانتور رستوریشن",
-    "restoration contour",
-    "crown contour",
-    "کانتور روکش",
-    "کانتور کراون"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "insight/insight-16",
-    "insight/insight-25",
-    "chairside/chairside-7",
-    "insight/insight-32",
-    "episodes/episode-163",
-    "episodes/episode-164"
-   ]
-  },
-  {
    "key": "کانتکت_پروگزیمال",
    "tag": "#کانتکت_پروگزیمال",
    "domain": "clinical",
@@ -8363,6 +8369,32 @@
     "insight/insight-65",
     "chairside/chairside-47",
     "insight/insight-120"
+   ]
+  },
+  {
+   "key": "شکایت_اصلی",
+   "tag": "#شکایت_اصلی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "مسئله‌ای که بیمار برای آن آمده، نه ایرادی که دندان‌پزشک در معاینه می‌بیند. درمان فقط وقتی موجه است که همان شکایت را واقعاً بهتر کند؛ رفع یک نقصِ عینی که بیمار از آن ناراضی نیست، نارضایتیِ اصلی را حل نمی‌کند.",
+   "use_when": "مقاله‌ای که تطابقِ شکایت بیمار با توانِ درمان را می‌سنجد، یا تعویض/شروع درمان را به‌خاطر عدم تطابق با chief complaint رد یا مشروط می‌کند.",
+   "aliases": [
+    "chief complaint",
+    "شکایت بیمار",
+    "نارضایتی اصلی",
+    "علت مراجعه",
+    "چیف کامپلینت",
+    "main complaint"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "chairside/chairside-34",
+    "chairside/chairside-39",
+    "chairside/chairside-41",
+    "chairside/chairside-71",
+    "chairside/chairside-72"
    ]
   },
   {
@@ -10037,31 +10069,6 @@
     "notecast/episode-18",
     "sharehub/share-20",
     "notecast/episode-43"
-   ]
-  },
-  {
-   "key": "شکایت_اصلی",
-   "tag": "#شکایت_اصلی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "مسئله‌ای که بیمار برای آن آمده، نه ایرادی که دندان‌پزشک در معاینه می‌بیند. درمان فقط وقتی موجه است که همان شکایت را واقعاً بهتر کند؛ رفع یک نقصِ عینی که بیمار از آن ناراضی نیست، نارضایتیِ اصلی را حل نمی‌کند.",
-   "use_when": "مقاله‌ای که تطابقِ شکایت بیمار با توانِ درمان را می‌سنجد، یا تعویض/شروع درمان را به‌خاطر عدم تطابق با chief complaint رد یا مشروط می‌کند.",
-   "aliases": [
-    "chief complaint",
-    "شکایت بیمار",
-    "نارضایتی اصلی",
-    "علت مراجعه",
-    "چیف کامپلینت",
-    "main complaint"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "chairside/chairside-34",
-    "chairside/chairside-39",
-    "chairside/chairside-41",
-    "chairside/chairside-71"
    ]
   },
   {
@@ -14160,6 +14167,29 @@
    "content_ids": [
     "insight/insight-39",
     "insight/insight-117"
+   ]
+  },
+  {
+   "key": "تکرار_کار",
+   "tag": "#تکرار_کار",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "پذیرش ساختِ دوباره‌ی کار به‌جای اصلاحِ ناکافی.",
+   "use_when": "مقاله تکرار را نتیجه‌ی منطقیِ یک عیب طراحی بداند.",
+   "aliases": [
+    "remake",
+    "ساخت دوباره",
+    "ریمیک کار",
+    "ریمیک",
+    "ساخت مجدد",
+    "دوباره کاری"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "dentcast-plus/video-5",
+    "chairside/chairside-72"
    ]
   },
   {
@@ -19286,28 +19316,6 @@
    "count": 1,
    "content_ids": [
     "sharehub/share-11"
-   ]
-  },
-  {
-   "key": "تکرار_کار",
-   "tag": "#تکرار_کار",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "پذیرش ساختِ دوباره‌ی کار به‌جای اصلاحِ ناکافی.",
-   "use_when": "مقاله تکرار را نتیجه‌ی منطقیِ یک عیب طراحی بداند.",
-   "aliases": [
-    "remake",
-    "ساخت دوباره",
-    "ریمیک کار",
-    "ریمیک",
-    "ساخت مجدد",
-    "دوباره کاری"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "dentcast-plus/video-5"
    ]
   },
   {
