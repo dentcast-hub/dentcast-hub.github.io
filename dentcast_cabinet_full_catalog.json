@@ -132190,6 +132190,52 @@
         "Atef Shaker",
         "Tarek Salah"
       ]
+    },
+    {
+      "id": "P2984",
+      "title": "Effect of preparation design and scan pattern on the accuracy of intraoral scans for complete arch laminate veneers under simulated intraoral variables",
+      "file_name": "Effect of preparation design and scan pattern on the accuracy of intraoral scans for complete arch laminate veneers under simulated intraoral variables.pdf",
+      "topic": "Scanning",
+      "topic_path": "Scanning",
+      "type": "in vitro study",
+      "local_path": "",
+      "file_size": 2621034,
+      "key_finding": "In an in vitro test of complete-arch laminate veneer preparations, both preparation design and scan pattern significantly affected intraoral scan trueness and precision. The beveled design scored best, and straight or combined scan motions gave better trueness.",
+      "clinical_bottom_line": "Choosing the scan motion to suit the veneer preparation design (straight or combined motion) may improve full-arch scan accuracy.",
+      "linked_episodes": [],
+      "drive_link": "https://drive.google.com/file/d/1GJ9aHgwgXO8ZgaoijdwJSIzmmlRJSRKG/view",
+      "status": "linked",
+      "drive_download": "https://drive.google.com/uc?export=download&id=1GJ9aHgwgXO8ZgaoijdwJSIzmmlRJSRKG",
+      "drive_view": "https://drive.google.com/file/d/1GJ9aHgwgXO8ZgaoijdwJSIzmmlRJSRKG/view",
+      "drive_id": "1GJ9aHgwgXO8ZgaoijdwJSIzmmlRJSRKG",
+      "tags": [
+        "intraoral-scanner",
+        "digital-impression",
+        "accuracy",
+        "trueness",
+        "precision",
+        "porcelain-laminate-veneer",
+        "preparation-design",
+        "scanning-strategy",
+        "full-arch",
+        "medit",
+        "in-vitro",
+        "topic:scanning",
+        "effect-of-preparation-design-and-scan-pattern-on-the-accuracy-of-intraoral-scans-for-complete-arch-laminate-veneers-under-simulated-intraoral-variables"
+      ],
+      "name_bucket": "meaningful",
+      "semantic_tagged": true,
+      "real_title": "Effect of preparation design and scan pattern on the accuracy of intraoral scans for complete arch laminate veneers under simulated intraoral variables",
+      "doi": "10.1111/jerd.13276",
+      "journal": "Journal of Esthetic and Restorative Dentistry",
+      "crossref_year": 2024,
+      "subjects": [],
+      "abstract": "PURPOSE: The purpose of the study was to investigate the influence of different preparation designs and scan patterns on the accuracy of intraoral scans for complete-arch maxillary laminate veneers. MATERIALS AND METHODS: Three maxillary typodonts were used to obtain reference models with three different laminate veneer preparation designs: windows (W), beveled (B), and incisal overlap (IO). Reference scans were obtained with a desktop scanner. A total of 90 complete arch intraoral scans were made with an intraoral scanner (Medit i700) following three different scan patterns: straight motion (SM), zigzag motion (ZM), and combined motion (CM). Ten scans were made in each subgroup and exported as standard tessellation language (STL) files. Assessment of accuracy was conducted with a 3D software analysis program (Geomagic Control X). Each STL file was individually aligned with the reference scan using the best fit algorithm tool, and 3D differences were calculated using the root mean square (RMS) value. Two-way analysis of variance (ANOVA) followed by post hoc comparison tests were applied to analyze precision and trueness data (α = 0.05). RESULTS: Two-way ANOVA and post hoc comparison tests revealed significant differences among different preparation designs and scan patterns (p < 0.05). Regarding trueness, the IO when scanned with SM presented higher mean RMS than the other preparation designs (W and B) scanned with the same scanning pattern (p < 0.05). Regarding precision, the groups of W and IO presented significantly higher mean RMS than the group of B when scanned with ZM (p < 0.05). CONCLUSIONS: Accuracy of intraoral scans for complete-arch laminate veneers was affected by different laminate veneer preparation designs and scan patterns. CLINICAL SIGNIFICANCE: Modifying scan pattern according to preparation design helps to improve scan accuracy for complete-arch laminate veneers.",
+      "display_title": "Effect of preparation design and scan pattern on the accuracy of intraoral scans for complete arch laminate veneers under simulated intraoral variables",
+      "authors": [
+        "Nazmiye Şen",
+        "Hatice Eroglu"
+      ]
     }
   ],
   "drive_matched": 2849,
@@ -134322,7 +134368,7 @@
     "note": "682 content-unidentified papers moved to private quarantine file",
     "quarantined_unidentified": 682
   },
-  "total_papers": 2148,
+  "total_papers": 2149,
   "tag_aliases": {
     "additive-manufacturing": "3d-printing",
     "adhesion": "bonding",
