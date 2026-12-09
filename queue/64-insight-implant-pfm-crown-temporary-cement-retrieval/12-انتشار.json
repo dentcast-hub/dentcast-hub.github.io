@@ -1,0 +1,136 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "insight",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "روکش PFM ایمپلنتی که با سمان موقت هم خارج نمی‌شود",
+  "from": "02-عنوان-کپشن.md:2"
+ },
+ "caption_fa": {
+  "value": "روکش PFM متکی بر ایمپلنت ممکن است با سمان موقت هم خارج نشود. رسیدن به پیچ از سطح اکلوزال در PFM دشوارتر است و مخلوط کردن وازلین با سمان موقت از قبل کمک می‌کند.",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [],
+  "from": "03-تصاویر: no image files"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#نکته_کلینیکی",
+   "#خارج_کردن_روکش",
+   "#سمان_موقت",
+   "#کنترل_گیر",
+   "#روکش_برگشت_پذیر",
+   "#روکش_PFM",
+   "#سمان_ایمپلنت",
+   "#روکش_ایمپلنت"
+  ],
+  "from": "07-ورودی‌ها.md:18"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "implantology",
+   "subtopic": "restoration-design",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:12"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک اینسایت بالینی با عنوانِ «روکش PFM ایمپلنتی که با سمان موقت هم خارج نمی‌شود» منتشر شد",
+   "link_phrase": "روکش PFM ایمپلنتی که با سمان موقت هم خارج نمی‌شود"
+  },
+  "from": "07-ورودی‌ها.md:27"
+ },
+ "keywords": {
+  "value": [
+   "روکش‌های متکی بر ایمپلنت",
+   "حفره‌ی دسترسی پیچ",
+   "سطح اکلوزال",
+   "فریم فلزی",
+   "اباتمنت فلزی",
+   "وازلین",
+   "روکش زیرکونیا"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "روکش‌های متکی بر ایمپلنت",
+    "href": "/glossary/implant-supported-crown.html",
+    "from": "11-لینک‌های-گلاسری.md:11"
+   },
+   {
+    "phrase": "اباتمنت",
+    "href": "/glossary/abutment.html",
+    "from": "11-لینک‌های-گلاسری.md:12"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/insight/insight-85.html",
+    "label": "روکش ایمپلنت که با سمان موقت مدام می‌افتد",
+    "from": "11-لینک‌های-گلاسری.md:38"
+   },
+   {
+    "href": "/insight/insight-86.html",
+    "label": "سمان موقت یک‌ساله یا سمان دائم",
+    "from": "11-لینک‌های-گلاسری.md:39"
+   },
+   {
+    "href": "/insight/insight-59.html",
+    "label": "زینک فسفات و کنترل گیر سمان",
+    "from": "11-لینک‌های-گلاسری.md:40"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:34"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
