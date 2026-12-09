@@ -4,7 +4,7 @@ Semantic progress and evidence; current Git facts are read from Git.
 - Schema: publish-handoff-v3
 - Content: "insight/insight-126"
 - Status: in_progress
-- Next canonical step: "C.4.7"
+- Next canonical step: "C.8"
 - Blocker: null
 
 The structured record preserves semantic decisions, approvals, scientific results, step outcomes and external actions.
@@ -18,7 +18,24 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
     "category": "clinical",
     "content_id": "insight/insight-126",
     "context": {
-      "approvals": [],
+      "approvals": [
+        {
+          "decision": "\u0641\u0631\u0645 \u06a9\u0627\u0646\u06cc\u0646 \u0631\u0648\u06cc \u0627\u06cc\u0645\u067e\u0644\u0646\u062a\u061b \u0627\u0647\u0645\u06cc\u062a \u062c\u0647\u062a \u0631\u06cc\u062c \u0644\u0628\u06cc\u0627\u0644",
+          "evidence": [
+            "founder-supplied, copied verbatim (Hard Rule 16)"
+          ],
+          "scope": "title",
+          "status": "confirmed"
+        },
+        {
+          "decision": "\u062f\u0631 \u0631\u0648\u06a9\u0634 \u067e\u062a\u0631\u0646 \u06a9\u0627\u0646\u06cc\u0646 \u0631\u0648\u06cc \u0627\u06cc\u0645\u067e\u0644\u0646\u062a\u060c \u0631\u06cc\u062c \u0644\u0628\u06cc\u0627\u0644 \u0639\u0645\u0648\u062f\u06cc \u062a\u0627\u062c \u0631\u0627 \u0628\u062f\u0648\u0646 \u0634\u06cc\u0628 \u0645\u0632\u06cc\u0627\u0644\u06cc \u0648 \u0646\u0627\u0647\u0645\u0627\u0647\u0646\u06af \u0628\u0627 \u0642\u0648\u0633 \u0646\u0634\u0627\u0646 \u0645\u06cc\u200c\u062f\u0647\u062f\u061b \u0645\u0639\u06cc\u0627\u0631 \u0627\u0635\u0644\u0627\u062d\u060c \u0634\u06cc\u0628 \u06a9\u0627\u0646\u06cc\u0646 \u062f\u0631 \u0686\u06cc\u062f\u0645\u0627\u0646 \u067e\u0631\u0648\u062a\u0632 \u06a9\u0627\u0645\u0644 \u0627\u0633\u062a.",
+          "evidence": [
+            "agent proposal under standing acceptance (Hard Rule 14)"
+          ],
+          "scope": "caption",
+          "status": "confirmed"
+        }
+      ],
       "decisions": [
         {
           "attached_paper": "no",
@@ -40,6 +57,102 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
             "founder chat reply to M2"
           ],
           "kind": "exam_questions_m2"
+        },
+        {
+          "evidence": [
+            "first paragraph of insight/insight-126.html"
+          ],
+          "kind": "first_cut_lead_provenance_v1",
+          "origin": "author_original",
+          "source_ref": "the founder's own first paragraph (intake text)"
+        },
+        {
+          "english": {
+            "evidence": [
+              "no English page (Hard Rule 12)"
+            ],
+            "path": null,
+            "status": "exempt"
+          },
+          "evidence": [
+            "built by `close` from the ledger evidence of the steps through C.5.6-b"
+          ],
+          "kind": "second_cut_editorial_lock_v1",
+          "scopes": [
+            {
+              "evidence": [
+                "C.4.13: DES COMMENTARY: des_commentary_block.py -> claude -p (empty dir, system prompt .dentcast/des-v3.7-knowledge.md sha256 709be964..., no tools, model claude-opus-5-5) -> des_repair.py (no repairs, no unverified quotes) -> verify_publish --des-text ok, des_record_guard ok; score 15 band E; interpretation_fa: \u00ab\u0627\u062f\u0628\u06cc\u0627\u062a\u00bb->\u00ab\u0645\u0646\u0627\u0628\u0639 \u0639\u0644\u0645\u06cc\u00bb fixed by agent (Part 3(6)); stored in plus/des-scores.json via json_append (56 lines)"
+              ],
+              "scope": "scientific",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.4.14 skipped: ordinary post, not a Challenge (Question 4.9)"
+              ],
+              "scope": "challenge",
+              "status": "not_applicable"
+            },
+            {
+              "evidence": [
+                "C.2.4: pillar implantology / subtopic restoration-design (implant crown form design); competing esthetic/smile-design rejected: topic is implant crown contour"
+              ],
+              "scope": "taxonomy",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.4.7: 4.7: related_cap --glossary-room reviewed (44 pages with room); 0 qualifying candidates (no canine/denture/implant-crown term among them; implant-supported-crown at cap)",
+                "C.4.8: 4.8 applied: \u00ab\u0631\u0648\u06a9\u0634\u200c\u0647\u0627\u06cc \u0627\u06cc\u0645\u067e\u0644\u0646\u062a\u06cc\u00bb -> /glossary/implant-supported-crown.html; skipped borderline: \u00ab\u0627\u06cc\u0645\u067e\u0644\u0646\u062a\u00bb -> dental-implant (umbrella), canine-guidance (not discussed)",
+                "C.4.9: 4.9: 2 free before; added /insight/insight-53.html \u00ab\u0641\u0631\u0645 \u0631\u0648\u06a9\u0634 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u067e\u0631\u0647\u200c\u0645\u0648\u0644\u0631 \u0628\u0627\u0644\u0627\u00bb (implant crown form vs adjacent teeth, canine-premolar transition); skipped borderline insight-94, insight-25, insight-61; now 3/5"
+              ],
+              "scope": "links",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.5.0: 5.0: questions (\u0631\u0648\u06a9\u0634 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u06a9\u0627\u0646\u06cc\u0646 \u0641\u0631\u0645\u0634 \u0637\u0628\u06cc\u0639\u06cc \u0646\u06cc\u0633\u062a\u061b \u06a9\u0627\u0646\u06cc\u0646 \u062f\u0631 \u067e\u0631\u0648\u062a\u0632 \u06a9\u0627\u0645\u0644 \u0686\u0647 \u0634\u06cc\u0628\u06cc \u062f\u0627\u0631\u062f\u061b \u0631\u0648\u06a9\u0634 \u067e\u062a\u0631\u0646 \u0631\u0632\u06cc\u0646 \u0628\u0631\u0627\u06cc \u0686\u06cc\u0633\u062a\u061b \u0627\u0635\u0644\u0627\u062d \u0641\u0631\u0645 \u0631\u0648\u06a9\u0634 \u0628\u0627 \u0644\u0627\u0628\u0631\u0627\u062a\u0648\u0627\u0631). reused canonical: #\u0646\u06a9\u062a\u0647_\u06a9\u0644\u06cc\u0646\u06cc\u06a9\u06cc #\u0637\u0631\u0627\u062d\u06cc_\u0631\u0648\u06a9\u0634 #\u0631\u0648\u06a9\u0634_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a #\u0627\u06cc\u0645\u067e\u0644\u0646\u062a_\u0642\u062f\u0627\u0645\u06cc #\u06a9\u0627\u0646\u062a\u0648\u0631_\u062a\u0631\u0645\u06cc\u0645 #\u0627\u0631\u062a\u0628\u0627\u0637_\u0628\u0627_\u0644\u0627\u0628\u0631\u0627\u062a\u0648\u0627\u0631 #\u0632\u06cc\u0628\u0627\u06cc\u06cc_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a; no mint; --reach REACHABLE (#\u0632\u06cc\u0628\u0627\u06cc\u06cc_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a rank 2); --sync, --check OK, cabinet --check OK; template has no chip row"
+              ],
+              "scope": "hashtags",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.5: brain entry clinical-126 appended at array end via json_append (30 lines), key parity with clinical-125; 7 keywords"
+              ],
+              "scope": "content_record",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.5.6: 5.6: placed fixed-pros after insight/insight-53 (STRONG); not placed (ASK, conservative): implant-prosthetic, esthetic, others; coverage: 1.53 per item (baseline 1.38). 4.12-\u0628: 1 approved question written (r-8ccb88f2), Q2 rejected by founder; validate_exam_questions 0 errors",
+                "C.5.6-b: bundles of fixed-pros: \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1\u060c insight/ folder)"
+              ],
+              "scope": "pathways",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "first Pulse line of index.html links /insight/insight-126.html"
+              ],
+              "scope": "pulse",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "no English page (Hard Rule 12)"
+              ],
+              "scope": "english",
+              "status": "not_applicable"
+            },
+            {
+              "evidence": [
+                "pending_questions empty; founder answers recorded as decisions"
+              ],
+              "scope": "author_approvals",
+              "status": "resolved"
+            }
+          ]
         }
       ],
       "delivery": [],
@@ -325,11 +438,117 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
         "status": "completed"
       },
       {
-        "evidence": [],
+        "evidence": [
+          "4.7: related_cap --glossary-room reviewed (44 pages with room); 0 qualifying candidates (no canine/denture/implant-crown term among them; implant-supported-crown at cap)"
+        ],
         "id": "C.4.7",
         "module": "05-semantic-linking.md",
         "reason": null,
-        "status": "started"
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.7-b",
+        "module": "05-semantic-linking.md",
+        "reason": "glossary-publish-only back-link step",
+        "status": "skipped"
+      },
+      {
+        "evidence": [
+          "4.8 applied: \u00ab\u0631\u0648\u06a9\u0634\u200c\u0647\u0627\u06cc \u0627\u06cc\u0645\u067e\u0644\u0646\u062a\u06cc\u00bb -> /glossary/implant-supported-crown.html; skipped borderline: \u00ab\u0627\u06cc\u0645\u067e\u0644\u0646\u062a\u00bb -> dental-implant (umbrella), canine-guidance (not discussed)"
+        ],
+        "id": "C.4.8",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "4.9: 2 free before; added /insight/insight-53.html \u00ab\u0641\u0631\u0645 \u0631\u0648\u06a9\u0634 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u067e\u0631\u0647\u200c\u0645\u0648\u0644\u0631 \u0628\u0627\u0644\u0627\u00bb (implant crown form vs adjacent teeth, canine-premolar transition); skipped borderline insight-94, insight-25, insight-61; now 3/5"
+        ],
+        "id": "C.4.9",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "4.11: 3 authored DefinedTerms (#flashcards-c1..c3) in plus/faq-corpus.json; no FAQ near-copy"
+        ],
+        "id": "C.4.11",
+        "module": "07-flashcards-and-quiz.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "4.12: FAQPage 3 yes/no standalone questions, verdict-first (\u0628\u0644\u0647/\u062e\u06cc\u0631/\u0628\u0644\u0647); 3 binary to quiz bank; 4.12-\u0628: written at 5.6"
+        ],
+        "id": "C.4.12",
+        "module": "07-flashcards-and-quiz.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.14",
+        "module": "09-challenge.md",
+        "reason": "ordinary post, not a Challenge (Question 4.9)",
+        "status": "skipped"
+      },
+      {
+        "evidence": [
+          "5.0: questions (\u0631\u0648\u06a9\u0634 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u06a9\u0627\u0646\u06cc\u0646 \u0641\u0631\u0645\u0634 \u0637\u0628\u06cc\u0639\u06cc \u0646\u06cc\u0633\u062a\u061b \u06a9\u0627\u0646\u06cc\u0646 \u062f\u0631 \u067e\u0631\u0648\u062a\u0632 \u06a9\u0627\u0645\u0644 \u0686\u0647 \u0634\u06cc\u0628\u06cc \u062f\u0627\u0631\u062f\u061b \u0631\u0648\u06a9\u0634 \u067e\u062a\u0631\u0646 \u0631\u0632\u06cc\u0646 \u0628\u0631\u0627\u06cc \u0686\u06cc\u0633\u062a\u061b \u0627\u0635\u0644\u0627\u062d \u0641\u0631\u0645 \u0631\u0648\u06a9\u0634 \u0628\u0627 \u0644\u0627\u0628\u0631\u0627\u062a\u0648\u0627\u0631). reused canonical: #\u0646\u06a9\u062a\u0647_\u06a9\u0644\u06cc\u0646\u06cc\u06a9\u06cc #\u0637\u0631\u0627\u062d\u06cc_\u0631\u0648\u06a9\u0634 #\u0631\u0648\u06a9\u0634_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a #\u0627\u06cc\u0645\u067e\u0644\u0646\u062a_\u0642\u062f\u0627\u0645\u06cc #\u06a9\u0627\u0646\u062a\u0648\u0631_\u062a\u0631\u0645\u06cc\u0645 #\u0627\u0631\u062a\u0628\u0627\u0637_\u0628\u0627_\u0644\u0627\u0628\u0631\u0627\u062a\u0648\u0627\u0631 #\u0632\u06cc\u0628\u0627\u06cc\u06cc_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a; no mint; --reach REACHABLE (#\u0632\u06cc\u0628\u0627\u06cc\u06cc_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a rank 2); --sync, --check OK, cabinet --check OK; template has no chip row"
+        ],
+        "id": "C.5.0",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "brain entry clinical-126 appended at array end via json_append (30 lines), key parity with clinical-125; 7 keywords"
+        ],
+        "id": "C.5",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "pillar implantology/restoration-design matches live PILLARS and capsule /pillar/implantology/"
+        ],
+        "id": "C.5.5",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "5.6: placed fixed-pros after insight/insight-53 (STRONG); not placed (ASK, conservative): implant-prosthetic, esthetic, others; coverage: 1.53 per item (baseline 1.38). 4.12-\u0628: 1 approved question written (r-8ccb88f2), Q2 rejected by founder; validate_exam_questions 0 errors"
+        ],
+        "id": "C.5.6",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "bundles of fixed-pros: \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1\u060c insight/ folder)"
+        ],
+        "id": "C.5.6-b",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "C.6: Pulse line and the ten-scope lock (built by close)"
+        ],
+        "id": "C.6",
+        "module": "11-build-and-version.md",
+        "reason": null,
+        "status": "completed"
       }
     ],
     "target_paths": [
