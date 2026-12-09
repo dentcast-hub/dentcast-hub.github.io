@@ -131998,6 +131998,59 @@
         "Mohammed Abdallah Hassan",
         "Kholood El Sayed Morsy"
       ]
+    },
+    {
+      "id": "P2980",
+      "title": "Failure and complication rates of different materials, designs, and bonding techniques of ceramic cantilever resin-bonded fixed dental prostheses for restoring missing anterior teeth: A systematic review and meta-analysis",
+      "file_name": "Failure and complication rates of different materials, designs, and bonding techniques of ceramic cantilever resin-bonded fixed dental prostheses for restoring missing anterior teeth: A systematic review and meta-analysis.pdf",
+      "topic": "Maryland bridge",
+      "topic_path": "Maryland bridge",
+      "type": "systematic review + meta-analysis",
+      "local_path": "",
+      "file_size": 3194726,
+      "key_finding": "Across 12 clinical studies (452 patients), ceramic cantilever resin-bonded bridges had fewer complications than double-retainer designs, with similar failure rates. Zirconia and glass-infiltrated alumina cantilevers performed well up to 10-15 years, while glass-ceramic ones declined after year 6.",
+      "clinical_bottom_line": "For a missing anterior tooth, a single-retainer ceramic resin-bonded bridge (preferably zirconia) bonded with a phosphate-monomer primer and resin is a reliable, minimally invasive option.",
+      "linked_episodes": [],
+      "drive_link": "https://drive.google.com/file/d/1ip7jodJEeuYhZ0JDtc_k1uJYmRS4TRis/view",
+      "status": "linked",
+      "drive_download": "https://drive.google.com/uc?export=download&id=1ip7jodJEeuYhZ0JDtc_k1uJYmRS4TRis",
+      "drive_view": "https://drive.google.com/file/d/1ip7jodJEeuYhZ0JDtc_k1uJYmRS4TRis/view",
+      "drive_id": "1ip7jodJEeuYhZ0JDtc_k1uJYmRS4TRis",
+      "tags": [
+        "resin-bonded-bridge",
+        "maryland-bridge",
+        "cantilever",
+        "single-retainer",
+        "ceramic",
+        "zirconia",
+        "ceramic-primer",
+        "fixed-dental-prosthesis",
+        "anterior-tooth-replacement",
+        "complications",
+        "survival",
+        "systematic-review",
+        "meta-analysis",
+        "topic:maryland-bridge",
+        "failure-and-complication-rates-of-different-materials-designs-and-bonding-techniques-of-ceramic-cantilever-resin-bonded-fixed-dental-prostheses-for-restoring-missing-anterior-teeth-a-systematic-review-and-meta-analysis"
+      ],
+      "name_bucket": "meaningful",
+      "semantic_tagged": true,
+      "real_title": "Failure and complication rates of different materials, designs, and bonding techniques of ceramic cantilever resin-bonded fixed dental prostheses for restoring missing anterior teeth: A systematic review and meta-analysis",
+      "doi": "10.1111/jerd.13238",
+      "journal": "Journal of Esthetic and Restorative Dentistry",
+      "crossref_year": 2024,
+      "subjects": [],
+      "abstract": "OBJECTIVES: The objective of this review was to assess clinical trials that have examined the materials, design, and bonding of ceramic cantilevered resin-bonded fixed dental prostheses (RBFDPs) as a potential option for replacing missing anterior teeth. The evaluation primarily focuses on the rate of restoration failure and clinical complications. MATERIALS AND METHODS: A thorough search of databases including PubMed/MEDLINE, Scopus, and the Cochrane Library, was conducted. The most recent search was performed in October 2023. Clinical studies that compared ceramic cantilevered RBFDPs with double retainers or cantilevered RBFDPs using different ceramic materials or bonding systems were included. The outcome measures considered were restoration failure and complication rates. RESULTS: Twelve studies met the eligibility criteria. The pooled data showed a statistically significant decrease in complication events when using cantilever designs compared with double retainer designs (p < 0.05); however, there were no differences found between the two designs in terms of restoration failure. The complication and failure rate of cantilever RBFDPs did not show a statistically significant difference with or without ceramic primer application before luting with phosphate monomer-containing luting resin (p > 0.05). CONCLUSIONS: Ceramic cantilevered RBFDPs have lower complication rates compared with those with double retainers. The use of a ceramic primer prior to luting composite resin for ceramic cantilevered RBFDPs decreases the occurrence of complications and failures, although this effect was not statistically significant. Additional research is required to confirm these findings. Glass ceramic cantilever RBFDPs showed a decrease in success after 6 years, requiring ongoing monitoring, but both zirconia and glass-infiltrated alumina cantilever RBFDPs have demonstrated durability with excellent long-term success and survival rates for up to 10 and 15 years. CLINICAL SIGNIFICANCE: Cantilever ceramic RBFDPs in the anterior region are a less invasive and valuable treatment option, providing good esthetic results.",
+      "display_title": "Failure and complication rates of different materials, designs, and bonding techniques of ceramic cantilever resin-bonded fixed dental prostheses for restoring missing anterior teeth: A systematic review and meta-analysis",
+      "authors": [
+        "Ahmed Yaseen Alqutaibi",
+        "Mohammed Ahmed Alghauli",
+        "Sarah A Almuzaini",
+        "Abdullah F Alharbi",
+        "Abdulrahman A Alsani",
+        "Arwa M Mubarak",
+        "Mohammed Nasser Alhajj"
+      ]
     }
   ],
   "drive_matched": 2849,
@@ -134130,7 +134183,7 @@
     "note": "682 content-unidentified papers moved to private quarantine file",
     "quarantined_unidentified": 682
   },
-  "total_papers": 2144,
+  "total_papers": 2145,
   "tag_aliases": {
     "additive-manufacturing": "3d-printing",
     "adhesion": "bonding",
