@@ -543,7 +543,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 68,
+   "count": 69,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -612,7 +612,8 @@
     "chairside/chairside-69",
     "chairside/chairside-70",
     "chairside/chairside-71",
-    "chairside/chairside-72"
+    "chairside/chairside-72",
+    "chairside/chairside-73"
    ]
   },
   {
@@ -716,7 +717,7 @@
    ],
    "variants": [],
    "co_tags": [],
-   "count": 57,
+   "count": 58,
    "content_ids": [
     "episodes/episode-14",
     "episodes/episode-25",
@@ -774,7 +775,8 @@
     "chairside/chairside-53",
     "chairside/chairside-54",
     "dentcast-plus/video-17",
-    "chairside/chairside-69"
+    "chairside/chairside-69",
+    "chairside/chairside-73"
    ]
   },
   {
@@ -796,7 +798,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 57,
+   "count": 58,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -854,7 +856,8 @@
     "chairside/chairside-69",
     "chairside/chairside-70",
     "chairside/chairside-71",
-    "chairside/chairside-72"
+    "chairside/chairside-72",
+    "chairside/chairside-73"
    ]
   },
   {
@@ -2888,6 +2891,50 @@
    ]
   },
   {
+   "key": "بعد_عمودی",
+   "tag": "#بعد_عمودی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "Vertical Dimension — ارتفاع عمودی صورت در اکلوژن؛ متغیری که تغییرش کل بازسازی را جابه‌جا می‌کند.",
+   "use_when": "مقاله بعد عمودی را بسنجد، تغییر بدهد، یا درباره‌ی تغییرش تصمیم بگیرد.",
+   "aliases": [
+    "ارتفاع عمودی",
+    "دایمنشن عمودی",
+    "بعد عمودی صورت",
+    "Vertical Dimension",
+    "ورتیکال دایمنشن",
+    "ورتیکال دیمنشن"
+   ],
+   "variants": [
+    "#VerticalDimension",
+    "#Vertical_Dimension"
+   ],
+   "co_tags": [
+    "#Vertical_Dimension",
+    "#VDO"
+   ],
+   "count": 17,
+   "content_ids": [
+    "episodes/episode-14",
+    "insight/insight-2",
+    "insight/insight-6",
+    "insight/insight-12",
+    "notecast/episode-14",
+    "episodes/episode-154",
+    "episodes/episode-155",
+    "insight/insight-43",
+    "notecast/episode-34",
+    "notecast/episode-35",
+    "insight/insight-51",
+    "insight/insight-60",
+    "metanotes/meta-22",
+    "sharehub/share-53",
+    "sharehub/share-58",
+    "sharehub/share-59",
+    "chairside/chairside-73"
+   ]
+  },
+  {
    "key": "حفظ_دندان",
    "tag": "#حفظ_دندان",
    "domain": "clinical",
@@ -3035,49 +3082,6 @@
     "sharehub/share-50",
     "chairside/chairside-66",
     "chairside/chairside-69"
-   ]
-  },
-  {
-   "key": "بعد_عمودی",
-   "tag": "#بعد_عمودی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "Vertical Dimension — ارتفاع عمودی صورت در اکلوژن؛ متغیری که تغییرش کل بازسازی را جابه‌جا می‌کند.",
-   "use_when": "مقاله بعد عمودی را بسنجد، تغییر بدهد، یا درباره‌ی تغییرش تصمیم بگیرد.",
-   "aliases": [
-    "ارتفاع عمودی",
-    "دایمنشن عمودی",
-    "بعد عمودی صورت",
-    "Vertical Dimension",
-    "ورتیکال دایمنشن",
-    "ورتیکال دیمنشن"
-   ],
-   "variants": [
-    "#VerticalDimension",
-    "#Vertical_Dimension"
-   ],
-   "co_tags": [
-    "#Vertical_Dimension",
-    "#VDO"
-   ],
-   "count": 16,
-   "content_ids": [
-    "episodes/episode-14",
-    "insight/insight-2",
-    "insight/insight-6",
-    "insight/insight-12",
-    "notecast/episode-14",
-    "episodes/episode-154",
-    "episodes/episode-155",
-    "insight/insight-43",
-    "notecast/episode-34",
-    "notecast/episode-35",
-    "insight/insight-51",
-    "insight/insight-60",
-    "metanotes/meta-22",
-    "sharehub/share-53",
-    "sharehub/share-58",
-    "sharehub/share-59"
    ]
   },
   {
@@ -4501,6 +4505,44 @@
    ]
   },
   {
+   "key": "بازسازی_کامل_دهان",
+   "tag": "#بازسازی_کامل_دهان",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "Full mouth rehabilitation — بازسازی همه‌ی دندان‌ها در یک طرح واحد.",
+   "use_when": "مقاله تصمیمش را در مقیاس کل دهان بگیرد، نه یک دندان.",
+   "aliases": [
+    "فول ماوس",
+    "ریهبیلیتیشن دهان",
+    "Full Mouth Rehabilitation",
+    "full mouth reconstruction",
+    "fmr",
+    "بازسازی کل دهان",
+    "بازسازی تمام دهان"
+   ],
+   "variants": [
+    "#FullMouthRehabilitation",
+    "#Full_Mouth_Rehabilitation"
+   ],
+   "co_tags": [
+    "#Full_Mouth_Rehabilitation"
+   ],
+   "count": 11,
+   "content_ids": [
+    "episodes/episode-131",
+    "insight/insight-2",
+    "insight/insight-21",
+    "episodes/episode-155",
+    "metanotes/meta-17",
+    "insight/insight-60",
+    "insight/insight-87",
+    "insight/insight-95",
+    "sharehub/share-36",
+    "chairside/chairside-64",
+    "chairside/chairside-73"
+   ]
+  },
+  {
    "key": "تراز_شواهد",
    "tag": "#تراز_شواهد",
    "domain": "brand",
@@ -4877,43 +4919,6 @@
     "sharehub/share-48",
     "chairside/chairside-65",
     "insight/insight-126"
-   ]
-  },
-  {
-   "key": "بازسازی_کامل_دهان",
-   "tag": "#بازسازی_کامل_دهان",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "Full mouth rehabilitation — بازسازی همه‌ی دندان‌ها در یک طرح واحد.",
-   "use_when": "مقاله تصمیمش را در مقیاس کل دهان بگیرد، نه یک دندان.",
-   "aliases": [
-    "فول ماوس",
-    "ریهبیلیتیشن دهان",
-    "Full Mouth Rehabilitation",
-    "full mouth reconstruction",
-    "fmr",
-    "بازسازی کل دهان",
-    "بازسازی تمام دهان"
-   ],
-   "variants": [
-    "#FullMouthRehabilitation",
-    "#Full_Mouth_Rehabilitation"
-   ],
-   "co_tags": [
-    "#Full_Mouth_Rehabilitation"
-   ],
-   "count": 10,
-   "content_ids": [
-    "episodes/episode-131",
-    "insight/insight-2",
-    "insight/insight-21",
-    "episodes/episode-155",
-    "metanotes/meta-17",
-    "insight/insight-60",
-    "insight/insight-87",
-    "insight/insight-95",
-    "sharehub/share-36",
-    "chairside/chairside-64"
    ]
   },
   {
@@ -8630,6 +8635,35 @@
    ]
   },
   {
+   "key": "پلان_اکلوژن",
+   "tag": "#پلان_اکلوژن",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "صفحه‌ی اکلوزال و جهت‌گیری‌اش در کل قوس.",
+   "use_when": "مقاله به‌هم‌ریختن یا اصلاحِ پلن اکلوزال را موضوع کند.",
+   "aliases": [
+    "occlusal plane",
+    "صفحه اکلوزال",
+    "پلن اکلوزال",
+    "plane of occlusion",
+    "پلن اکلوژن",
+    "پلین اکلوزال",
+    "اکلوزال پلن",
+    "صفحه اکلوژن",
+    "پلان اکلوزال"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "insight/insight-6",
+    "insight/insight-78",
+    "dentcast-plus/video-17",
+    "chairside/chairside-64",
+    "chairside/chairside-73"
+   ]
+  },
+  {
    "key": "پوسیدگی_عمیق",
    "tag": "#پوسیدگی_عمیق",
    "domain": null,
@@ -10693,34 +10727,6 @@
    ]
   },
   {
-   "key": "پلان_اکلوژن",
-   "tag": "#پلان_اکلوژن",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "صفحه‌ی اکلوزال و جهت‌گیری‌اش در کل قوس.",
-   "use_when": "مقاله به‌هم‌ریختن یا اصلاحِ پلن اکلوزال را موضوع کند.",
-   "aliases": [
-    "occlusal plane",
-    "صفحه اکلوزال",
-    "پلن اکلوزال",
-    "plane of occlusion",
-    "پلن اکلوژن",
-    "پلین اکلوزال",
-    "اکلوزال پلن",
-    "صفحه اکلوژن",
-    "پلان اکلوزال"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "insight/insight-6",
-    "insight/insight-78",
-    "dentcast-plus/video-17",
-    "chairside/chairside-64"
-   ]
-  },
-  {
    "key": "پوزیشن_ایمپلنت",
    "tag": "#پوزیشن_ایمپلنت",
    "domain": "clinical",
@@ -11608,6 +11614,30 @@
     "dentai/promptologist/prompt1-3",
     "dentai/promptologist/prompt1-4",
     "dentai/promptologist/prompt2-1"
+   ]
+  },
+  {
+   "key": "تکرار_کار",
+   "tag": "#تکرار_کار",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "پذیرش ساختِ دوباره‌ی کار به‌جای اصلاحِ ناکافی.",
+   "use_when": "مقاله تکرار را نتیجه‌ی منطقیِ یک عیب طراحی بداند.",
+   "aliases": [
+    "remake",
+    "ساخت دوباره",
+    "ریمیک کار",
+    "ریمیک",
+    "ساخت مجدد",
+    "دوباره کاری"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "dentcast-plus/video-5",
+    "chairside/chairside-72",
+    "chairside/chairside-73"
    ]
   },
   {
@@ -14173,29 +14203,6 @@
    "content_ids": [
     "insight/insight-39",
     "insight/insight-117"
-   ]
-  },
-  {
-   "key": "تکرار_کار",
-   "tag": "#تکرار_کار",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "پذیرش ساختِ دوباره‌ی کار به‌جای اصلاحِ ناکافی.",
-   "use_when": "مقاله تکرار را نتیجه‌ی منطقیِ یک عیب طراحی بداند.",
-   "aliases": [
-    "remake",
-    "ساخت دوباره",
-    "ریمیک کار",
-    "ریمیک",
-    "ساخت مجدد",
-    "دوباره کاری"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "dentcast-plus/video-5",
-    "chairside/chairside-72"
    ]
   },
   {

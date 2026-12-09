@@ -4,7 +4,7 @@ Semantic progress and evidence; current Git facts are read from Git.
 - Schema: publish-handoff-v3
 - Content: "chairside/chairside-73"
 - Status: in_progress
-- Next canonical step: "C.4.7"
+- Next canonical step: "C.5.6"
 - Blocker: null
 
 The structured record preserves semantic decisions, approvals, scientific results, step outcomes and external actions.
@@ -327,6 +327,99 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
         "module": "08-des-fidelity.md",
         "reason": null,
         "status": "completed"
+      },
+      {
+        "evidence": [
+          "4.7: 44 glossary pages with room reviewed; only bewe tangential (borderline, page does not discuss the BEWE index) -> skipped; 0 back-links"
+        ],
+        "id": "C.4.7",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.7-b",
+        "module": "05-semantic-linking.md",
+        "reason": "glossary-publish-only back-link step",
+        "status": "skipped"
+      },
+      {
+        "evidence": [
+          "4.8: applied \u00ab\u0633\u0627\u06cc\u0634\u06cc\u00bb -> /glossary/tooth-wear.html (tooth-wear case, technical sense); skipped borderline \u00ab\u0641\u0636\u0627\u06cc \u0639\u0645\u0648\u062f\u06cc\u00bb -> vertical-dimension-of-occlusion (could read as interocclusal space)"
+        ],
+        "id": "C.4.8",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "4.9: 3 free slots filled: episode-147-5 (tooth-implant splinting, panoramic finding), insight-95 (where to start full rehab), chairside-39 (patient wish vs solution); skipped borderline: episode-154/insight-12 VD, chairside-34; related_cap 5/5"
+        ],
+        "id": "C.4.9",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "4.11: 3 authored DefinedTerms #flashcards-c1..c3 in plus/faq-corpus.json; no FAQ pair compressed (both are decision-shaped)"
+        ],
+        "id": "C.4.11",
+        "module": "07-flashcards-and-quiz.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "4.12: FAQPage 2 binary questions (\u062e\u06cc\u0631/\u0628\u0644\u0647 verdicts), standalone, no deixis; 4.12-\u0628: founder chose \u0628\u062f\u0648\u0646 \u0633\u0624\u0627\u0644 (recorded at C.5.6)"
+        ],
+        "id": "C.4.12",
+        "module": "07-flashcards-and-quiz.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.14",
+        "module": "09-challenge.md",
+        "reason": "ordinary post, not a Challenge (Question 4.9)",
+        "status": "skipped"
+      },
+      {
+        "evidence": [
+          "5.0: questions: \u00ab\u067e\u0631\u0648\u062a\u0632 \u062b\u0627\u0628\u062a \u067e\u0627\u06cc\u06cc\u0646 \u067e\u0644\u0646\u0634 \u0628\u0627\u0644\u0627\u0633\u062a\u060c \u0641\u0642\u0637 \u0628\u0627\u0644\u0627 \u0631\u0648 \u062f\u0631\u0645\u0627\u0646 \u06a9\u0646\u0645\u061f\u00bb, \u00ab\u06a9\u0627\u0631 \u0642\u0628\u0644\u06cc \u0628\u06cc\u0645\u0627\u0631 \u0631\u0648 \u06a9\u06cc \u0628\u0627\u06cc\u062f \u062f\u0648\u0628\u0627\u0631\u0647 \u0628\u0633\u0627\u0632\u0645\u061f\u00bb, \u00abfull mouth rehab \u0631\u0648 \u0627\u0632 \u06a9\u062c\u0627 \u0634\u0631\u0648\u0639 \u06a9\u0646\u0645\u061f\u00bb, \u00abocclusal plane \u067e\u0627\u06cc\u06cc\u0646 \u0627\u0634\u062a\u0628\u0627\u0647\u0647 \u0686\u06cc \u06a9\u0627\u0631 \u06a9\u0646\u0645\u061f\u00bb. Reused canonical: #\u0648\u06cc\u0632\u06cc\u062a #\u06a9\u06cc\u0633_\u0628\u0627\u0644\u06cc\u0646\u06cc (series) #\u062a\u06a9\u0631\u0627\u0631_\u06a9\u0627\u0631 (\u00ab\u0628\u0627\u06cc\u062f \u067e\u0631\u0648\u062a\u0632 \u0641\u06a9 \u067e\u0627\u06cc\u06cc\u0646 \u0628\u0631\u062f\u0627\u0634\u062a\u0647 \u0634\u0648\u062f\u00bb) #\u067e\u0644\u0627\u0646_\u0627\u06a9\u0644\u0648\u0698\u0646 (\u00ab\u067e\u0644\u0646 \u0627\u06a9\u0644\u0648\u0632\u0627\u0644 \u0641\u06a9 \u067e\u0627\u06cc\u06cc\u0646 \u0646\u06cc\u0627\u0632 \u0628\u0647 \u0627\u0635\u0644\u0627\u062d \u062f\u0627\u0631\u062f\u00bb) #\u0628\u0627\u0632\u0633\u0627\u0632\u06cc_\u06a9\u0627\u0645\u0644_\u062f\u0647\u0627\u0646 (\u00ab\u067e\u06cc\u0634 \u0627\u0632 \u0634\u0631\u0648\u0639 \u0628\u0627\u0632\u0633\u0627\u0632\u06cc \u0627\u0635\u0644\u06cc\u060c \u0627\u0628\u062a\u062f\u0627 \u0628\u0627\u06cc\u062f \u0645\u0634\u06a9\u0644\u0627\u062a \u2026 \u0628\u0631\u0637\u0631\u0641 \u06a9\u0646\u06cc\u0645\u00bb) #\u0628\u0639\u062f_\u0639\u0645\u0648\u062f\u06cc (\u00ab\u0628\u062e\u0634\u06cc \u0627\u0632 \u0641\u0636\u0627\u06cc \u0639\u0645\u0648\u062f\u06cc \u0631\u0627 \u0627\u0634\u063a\u0627\u0644 \u06a9\u0631\u062f\u0647\u00bb as the reason for correction) #\u0637\u0631\u062d_\u062f\u0631\u0645\u0627\u0646 (\u00ab\u0646\u0645\u06cc\u200c\u062a\u0648\u0627\u0646 \u0641\u0642\u0637 \u0641\u06a9 \u0628\u0627\u0644\u0627 \u0631\u0627 \u062f\u0631\u0645\u0627\u0646 \u06a9\u0631\u062f\u00bb). No mint (no patient-expectation concept; singleton \u2192 keywords). Dropped as mentions: #\u0633\u0627\u06cc\u0634_\u062f\u0646\u062f\u0627\u0646 #\u0628\u0631\u06cc\u062c_\u062f\u0646\u062f\u0627\u0646_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a. --reach REACHABLE (#\u062a\u06a9\u0631\u0627\u0631_\u06a9\u0627\u0631 #3). Template has no chip row."
+        ],
+        "id": "C.5.0",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "brain entry chairside-73 appended at end of array, key set = chairside-72; read_raw/json_append/write_raw, +30 lines; hashtag_ref --sync, --check OK, build_cabinet_papers --check OK"
+        ],
+        "id": "C.5",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "pillar treatment-planning/comprehensive-diagnosis is live in PILLARS; capsule /pillar/treatment-planning/ matches; no new subtopic"
+        ],
+        "id": "C.5.5",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.5.6",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "started"
       }
     ],
     "target_paths": [
@@ -335,11 +428,15 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
       "chairside/cs73-2.webp",
       "chairside/cs73-3.webp",
       "chairside/index.html",
-      "plus/des-scores.json"
+      "dentcast-brain.json",
+      "dentcast-hashtag-reference.json",
+      "plus/des-scores.json",
+      "plus/faq-corpus.json",
+      "plus/pathways.json"
     ]
   },
   "reconciliation": {
-    "note": "Index-only refresh after staging delivery paths: chairside/chairside-73.html, chairside/cs73-1.webp, chairside/cs73-2.webp, chairside/cs73-3.webp, chairside/index.html, plus/des-scores.json"
+    "note": "Index-only refresh after staging delivery paths: chairside/chairside-73.html, chairside/cs73-1.webp, chairside/cs73-2.webp, chairside/cs73-3.webp, chairside/index.html, dentcast-brain.json, dentcast-hashtag-reference.json, plus/des-scores.json, plus/faq-corpus.json, plus/pathways.json"
   },
   "schema": "publish-handoff-v3"
 }
