@@ -48855,6 +48855,63 @@
           ]
         }
       ]
+    },
+    "chairside/chairside-73": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/chairside/chairside-73.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا در بیمار سایشی که پلن اکلوزال پروتز ثابت فک پایین بالا قرار گرفته و بخشی از فضای عمودی را اشغال کرده است، می‌توان فقط فک بالا را درمان کرد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. پلن اکلوزال فک پایین نیاز به اصلاح دارد و نمی‌توان پروتز فک پایین را دست‌نخورده باقی گذاشت؛ همین موضوع درمان را پیچیده‌تر می‌کند."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا کلمه‌ای که بیمار برای توصیف درمان قبلی‌اش انتخاب می‌کند، مثلاً «خوب»، برای دندانپزشک اطلاعات مفیدی دارد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله. کلماتی که بیمار انتخاب می‌کند می‌تواند اطلاعاتی درباره انتظارات و معیارهای او از درمان بدهد و در شکل‌گیری ارتباط با بیمار و توضیح طرح درمان اهمیت دارد."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/chairside/chairside-73.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-73.html#flashcards-c1",
+              "name": "یافته‌های پروتز ثابت فک پایین با پلن اکلوزال بالا",
+              "description": "پلن بخشی از فضای عمودی را اشغال می‌کند و در حالت استراحت لب‌ها حدود ۲ تا ۳ میلی‌متر از دندان‌های پایین و پره‌مولرها دیده می‌شود.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-73.html#flashcards-c2",
+              "name": "شروع درمان «از منفی تا صفر»",
+              "description": "یعنی پیش از شروع بازسازی اصلی، ابتدا مشکلات باقی‌مانده از درمان قبلی برطرف می‌شود.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-73.html#flashcards-c3",
+              "name": "قدم اول در فک پایین وقتی پروتز ثابت قبلی باید اصلاح شود",
+              "description": "برداشتن پروتز، تا وضعیت دندان‌ها و ایمپلنت‌ها دقیق‌تر بررسی شود؛ ممکن است بعضی دندان‌ها کشیدن، ایمپلنت یا درمان ریشه لازم داشته باشند.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }
