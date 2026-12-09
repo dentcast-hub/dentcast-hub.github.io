@@ -48790,6 +48790,71 @@
           ]
         }
       ]
+    },
+    "insight/insight-126": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/insight/insight-126.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا در چیدمان دندان‌ها در پروتز کامل، تاج کانین فک بالا با شیب مزیالی قرار داده می‌شود؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله؛ نوک کاسپ کمی به سمت مزیال و ناحیهٔ سرویکال کمی به سمت دیستال متمایل است و این الگو از فرم دندان‌های طبیعی گرفته شده است."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا در روکش پترن کانین فک بالا روی ایمپلنت، درست بودن ابعاد برای طبیعی دیده شدن دندان کافی است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ گاهی مشکل اصلی ابعاد دندان نیست، بلکه جهت قرارگیری و کانتور آن است. ریج لبیالی که تقریباً عمودی طراحی شود، در مقایسه با پرمولر مجاور باعث ناهماهنگی بصری در قوس می‌شود."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا زاویه‌های چیدمان دندان‌ها در پروتز کامل برای ارزیابی فرم روکش‌های ایمپلنتی و ثابت هم کاربرد دارند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله؛ همین زاویه‌ها مشخص می‌کنند دندان در قوس طبیعی دیده شود یا نه و برای ارزیابی فرم روکش‌های ایمپلنتی و ثابت هم معیار کاربردی‌اند."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/insight/insight-126.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/insight/insight-126.html#flashcards-c1",
+              "name": "شیب کانین بالا در چیدمان پروتز کامل",
+              "description": "تاج کانین فک بالا با کمی شیب مزیالی چیده می‌شود: نوک کاسپ اندکی به مزیال و سرویکال اندکی به دیستال؛ الگویی برگرفته از فرم دندان طبیعی.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/insight/insight-126.html#flashcards-c2",
+              "name": "ریج لبیال عمودی در روکش کانین",
+              "description": "طراحی تقریباً عمودی ریج لبیال، کانین را بدون شیب مزیالی نشان می‌دهد و کنار پرمولر مجاور ناهماهنگی بصری می‌سازد؛ اصلاحش ایجاد شیب مزیالی در تاج و تغییر جهت ریج است.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/insight/insight-126.html#flashcards-c3",
+              "name": "هدف روکش پترن رزین",
+              "description": "نمونه‌ای رزینی که پیش از ساخت روکش نهایی در دهان امتحان می‌شود تا فرم، جهت قرارگیری و کانتور دندان قبل از نهایی شدن کار ارزیابی شود.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }

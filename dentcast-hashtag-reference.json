@@ -264,7 +264,7 @@
     "#اینسایت"
    ],
    "co_tags": [],
-   "count": 141,
+   "count": 142,
    "content_ids": [
     "episodes/episode-122-1",
     "episodes/episode-122-2",
@@ -406,7 +406,8 @@
     "insight/insight-122",
     "insight/insight-123",
     "insight/insight-124",
-    "insight/insight-125"
+    "insight/insight-125",
+    "insight/insight-126"
    ]
   },
   {
@@ -1366,6 +1367,63 @@
    ]
   },
   {
+   "key": "روکش_ایمپلنت",
+   "tag": "#روکش_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "روکشِ متکی بر ایمپلنت، در تمایز با روکش روی دندان طبیعی.",
+   "use_when": "مقاله تصمیمش مختص روکش ایمپلنت باشد.",
+   "aliases": [
+    "implant crown",
+    "روکش روی ایمپلنت",
+    "روکش ایمپلنتی",
+    "کراون ایمپلنت",
+    "روکش متکی بر ایمپلنت",
+    "implant supported crown"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 36,
+   "content_ids": [
+    "episodes/episode-125-1",
+    "episodes/episode-139",
+    "episodes/episode-140",
+    "episodes/episode-141",
+    "episodes/episode-147",
+    "episodes/episode-148-2",
+    "insight/insight-9",
+    "insight/insight-10",
+    "litecast/lite-CAST10",
+    "litecast/lite-CAST12",
+    "litecast/lite-CAST16",
+    "litecast/lite-CAST18",
+    "dentcast-plus/video-4",
+    "sharehub/share-4",
+    "dentcast-plus/video-5",
+    "metanotes/meta-10",
+    "insight/insight-30",
+    "insight/insight-33",
+    "chairside/chairside-12",
+    "chairside/chairside-17",
+    "insight/insight-46",
+    "insight/insight-47",
+    "insight/insight-50",
+    "insight/insight-52",
+    "insight/insight-53",
+    "insight/insight-57",
+    "chairside/chairside-28",
+    "insight/insight-62",
+    "insight/insight-63",
+    "chairside/chairside-31",
+    "insight/insight-85",
+    "insight/insight-86",
+    "chairside/chairside-43",
+    "insight/insight-100",
+    "insight/insight-104",
+    "insight/insight-126"
+   ]
+  },
+  {
    "key": "لمینیت_سرامیکی",
    "tag": "#لمینیت_سرامیکی",
    "domain": "clinical",
@@ -1497,62 +1555,6 @@
     "dentai/dentai-33",
     "dentai/dentai-34",
     "dentai/dentai-35"
-   ]
-  },
-  {
-   "key": "روکش_ایمپلنت",
-   "tag": "#روکش_ایمپلنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "روکشِ متکی بر ایمپلنت، در تمایز با روکش روی دندان طبیعی.",
-   "use_when": "مقاله تصمیمش مختص روکش ایمپلنت باشد.",
-   "aliases": [
-    "implant crown",
-    "روکش روی ایمپلنت",
-    "روکش ایمپلنتی",
-    "کراون ایمپلنت",
-    "روکش متکی بر ایمپلنت",
-    "implant supported crown"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 35,
-   "content_ids": [
-    "episodes/episode-125-1",
-    "episodes/episode-139",
-    "episodes/episode-140",
-    "episodes/episode-141",
-    "episodes/episode-147",
-    "episodes/episode-148-2",
-    "insight/insight-9",
-    "insight/insight-10",
-    "litecast/lite-CAST10",
-    "litecast/lite-CAST12",
-    "litecast/lite-CAST16",
-    "litecast/lite-CAST18",
-    "dentcast-plus/video-4",
-    "sharehub/share-4",
-    "dentcast-plus/video-5",
-    "metanotes/meta-10",
-    "insight/insight-30",
-    "insight/insight-33",
-    "chairside/chairside-12",
-    "chairside/chairside-17",
-    "insight/insight-46",
-    "insight/insight-47",
-    "insight/insight-50",
-    "insight/insight-52",
-    "insight/insight-53",
-    "insight/insight-57",
-    "chairside/chairside-28",
-    "insight/insight-62",
-    "insight/insight-63",
-    "chairside/chairside-31",
-    "insight/insight-85",
-    "insight/insight-86",
-    "chairside/chairside-43",
-    "insight/insight-100",
-    "insight/insight-104"
    ]
   },
   {
@@ -4391,6 +4393,40 @@
    ]
   },
   {
+   "key": "ارتباط_با_لابراتوار",
+   "tag": "#ارتباط_با_لابراتوار",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "انتقال اطلاعاتی که تکنسین برای ساخت کار لازم دارد و خودش نمی‌تواند در بیمار ببیند، مثل رنگ، شفافیت، لکه‌ها و ویژگی‌های سطح دندان، از طریق عکس، نوشته یا مرجع مشترک.",
+   "use_when": "مقاله توضیح دهد چه اطلاعاتی و چطور باید از مطب به لابراتوار برسد.",
+   "aliases": [
+    "lab communication",
+    "laboratory communication",
+    "shade communication",
+    "ارتباط با تکنسین",
+    "ارسال رنگ به لابراتوار",
+    "dentist technician communication",
+    "ارتباط دندانپزشک و لابراتوار",
+    "ارتباط با لابراتور"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 11,
+   "content_ids": [
+    "sharehub/share-26",
+    "insight/insight-101",
+    "insight/insight-103",
+    "sharehub/share-47",
+    "insight/insight-108",
+    "insight/insight-113",
+    "sharehub/share-55",
+    "sharehub/share-65",
+    "metanotes/meta-26",
+    "insight/insight-125",
+    "insight/insight-126"
+   ]
+  },
+  {
    "key": "ارتودنسی",
    "tag": "#ارتودنسی",
    "domain": "clinical",
@@ -4747,39 +4783,6 @@
    ]
   },
   {
-   "key": "ارتباط_با_لابراتوار",
-   "tag": "#ارتباط_با_لابراتوار",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "انتقال اطلاعاتی که تکنسین برای ساخت کار لازم دارد و خودش نمی‌تواند در بیمار ببیند، مثل رنگ، شفافیت، لکه‌ها و ویژگی‌های سطح دندان، از طریق عکس، نوشته یا مرجع مشترک.",
-   "use_when": "مقاله توضیح دهد چه اطلاعاتی و چطور باید از مطب به لابراتوار برسد.",
-   "aliases": [
-    "lab communication",
-    "laboratory communication",
-    "shade communication",
-    "ارتباط با تکنسین",
-    "ارسال رنگ به لابراتوار",
-    "dentist technician communication",
-    "ارتباط دندانپزشک و لابراتوار",
-    "ارتباط با لابراتور"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 10,
-   "content_ids": [
-    "sharehub/share-26",
-    "insight/insight-101",
-    "insight/insight-103",
-    "sharehub/share-47",
-    "insight/insight-108",
-    "insight/insight-113",
-    "sharehub/share-55",
-    "sharehub/share-65",
-    "metanotes/meta-26",
-    "insight/insight-125"
-   ]
-  },
-  {
    "key": "اسکن_بادی",
    "tag": "#اسکن_بادی",
    "domain": "clinical",
@@ -4839,6 +4842,41 @@
     "sharehub/share-23",
     "metanotes/meta-21",
     "dentcast-plus/video-15"
+   ]
+  },
+  {
+   "key": "ایمپلنت_قدامی",
+   "tag": "#ایمپلنت_قدامی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "ایمپلنت در ناحیه‌ی قدام، با بارِ زیباییِ بالا.",
+   "use_when": "مقاله تصمیمش مختصِ ناحیه‌ی قدام باشد.",
+   "aliases": [
+    "ایمپلنت ناحیه قدام",
+    "ایمپلنت جلو",
+    "ایمپلنت زون زیبایی",
+    "Anterior Implant",
+    "ایمپلنت قدام",
+    "ایمپلنت ناحیه زیبایی"
+   ],
+   "variants": [
+    "#Anterior_Implant"
+   ],
+   "co_tags": [
+    "#Anterior_Implant"
+   ],
+   "count": 10,
+   "content_ids": [
+    "episodes/episode-125-2",
+    "episodes/episode-150",
+    "insight/insight-10",
+    "sharehub/share-3",
+    "insight/insight-72",
+    "chairside/chairside-42",
+    "chairside/chairside-43",
+    "sharehub/share-48",
+    "chairside/chairside-65",
+    "insight/insight-126"
    ]
   },
   {
@@ -5189,40 +5227,6 @@
     "metanotes/meta-14",
     "sharehub/share-18",
     "chairside/chairside-68"
-   ]
-  },
-  {
-   "key": "ایمپلنت_قدامی",
-   "tag": "#ایمپلنت_قدامی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "ایمپلنت در ناحیه‌ی قدام، با بارِ زیباییِ بالا.",
-   "use_when": "مقاله تصمیمش مختصِ ناحیه‌ی قدام باشد.",
-   "aliases": [
-    "ایمپلنت ناحیه قدام",
-    "ایمپلنت جلو",
-    "ایمپلنت زون زیبایی",
-    "Anterior Implant",
-    "ایمپلنت قدام",
-    "ایمپلنت ناحیه زیبایی"
-   ],
-   "variants": [
-    "#Anterior_Implant"
-   ],
-   "co_tags": [
-    "#Anterior_Implant"
-   ],
-   "count": 9,
-   "content_ids": [
-    "episodes/episode-125-2",
-    "episodes/episode-150",
-    "insight/insight-10",
-    "sharehub/share-3",
-    "insight/insight-72",
-    "chairside/chairside-42",
-    "chairside/chairside-43",
-    "sharehub/share-48",
-    "chairside/chairside-65"
    ]
   },
   {
@@ -5851,6 +5855,34 @@
     "sharehub/share-50",
     "insight/insight-118",
     "insight/insight-122"
+   ]
+  },
+  {
+   "key": "کانتور_ترمیم",
+   "tag": "#کانتور_ترمیم",
+   "domain": null,
+   "words": 2,
+   "definition": "فرمِ بیرونیِ ترمیم و اثرش بر بافت اطراف.",
+   "use_when": "مقاله کانتور را عاملِ مشکل بداند.",
+   "aliases": [
+    "کانتور رستوریشن",
+    "restoration contour",
+    "crown contour",
+    "کانتور روکش",
+    "کانتور کراون"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 8,
+   "content_ids": [
+    "insight/insight-16",
+    "insight/insight-25",
+    "chairside/chairside-7",
+    "insight/insight-32",
+    "episodes/episode-163",
+    "episodes/episode-164",
+    "chairside/chairside-72",
+    "insight/insight-126"
    ]
   },
   {
@@ -6770,33 +6802,6 @@
    ]
   },
   {
-   "key": "کانتور_ترمیم",
-   "tag": "#کانتور_ترمیم",
-   "domain": null,
-   "words": 2,
-   "definition": "فرمِ بیرونیِ ترمیم و اثرش بر بافت اطراف.",
-   "use_when": "مقاله کانتور را عاملِ مشکل بداند.",
-   "aliases": [
-    "کانتور رستوریشن",
-    "restoration contour",
-    "crown contour",
-    "کانتور روکش",
-    "کانتور کراون"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 7,
-   "content_ids": [
-    "insight/insight-16",
-    "insight/insight-25",
-    "chairside/chairside-7",
-    "insight/insight-32",
-    "episodes/episode-163",
-    "episodes/episode-164",
-    "chairside/chairside-72"
-   ]
-  },
-  {
    "key": "کتاب_لینکویچیوس",
    "tag": "#کتاب_لینکویچیوس",
    "domain": "clinical",
@@ -7443,6 +7448,33 @@
     "chairside/chairside-23",
     "chairside/chairside-46",
     "sharehub/share-44"
+   ]
+  },
+  {
+   "key": "طراحی_روکش",
+   "tag": "#طراحی_روکش",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "طراحیِ فرم و کانتورِ تاج در نرم‌افزار یا لابراتوار.",
+   "use_when": "مقاله فرمِ طراحی‌شده را موضوعِ تصمیم قرار دهد.",
+   "aliases": [
+    "crown design",
+    "دیزاین روکش",
+    "طراحی تاج",
+    "design تاج",
+    "طراحی کراون",
+    "دیزاین کراون"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "episodes/episode-13",
+    "insight/insight-33",
+    "insight/insight-53",
+    "insight/insight-101",
+    "insight/insight-108",
+    "insight/insight-126"
    ]
   },
   {
@@ -8395,32 +8427,6 @@
     "chairside/chairside-41",
     "chairside/chairside-71",
     "chairside/chairside-72"
-   ]
-  },
-  {
-   "key": "طراحی_روکش",
-   "tag": "#طراحی_روکش",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "طراحیِ فرم و کانتورِ تاج در نرم‌افزار یا لابراتوار.",
-   "use_when": "مقاله فرمِ طراحی‌شده را موضوعِ تصمیم قرار دهد.",
-   "aliases": [
-    "crown design",
-    "دیزاین روکش",
-    "طراحی تاج",
-    "design تاج",
-    "طراحی کراون",
-    "دیزاین کراون"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "episodes/episode-13",
-    "insight/insight-33",
-    "insight/insight-53",
-    "insight/insight-101",
-    "insight/insight-108"
    ]
   },
   {
@@ -14805,6 +14811,31 @@
    ]
   },
   {
+   "key": "زیبایی_ایمپلنت",
+   "tag": "#زیبایی_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "نتیجه‌ی زیباییِ درمان ایمپلنت.",
+   "use_when": "مقاله زیبایی را معیارِ تصمیم بداند.",
+   "aliases": [
+    "استتیک ایمپلنت",
+    "زیبایی درمان ایمپلنت",
+    "Implant Esthetics",
+    "implant aesthetics"
+   ],
+   "variants": [
+    "#Implant_Esthetics"
+   ],
+   "co_tags": [
+    "#Implant_Esthetics"
+   ],
+   "count": 2,
+   "content_ids": [
+    "sharehub/share-3",
+    "insight/insight-126"
+   ]
+  },
+  {
    "key": "سؤال_بیمار",
    "tag": "#سؤال_بیمار",
    "domain": "web",
@@ -20636,30 +20667,6 @@
    "count": 1,
    "content_ids": [
     "dentai/promptologist/prompt3-1"
-   ]
-  },
-  {
-   "key": "زیبایی_ایمپلنت",
-   "tag": "#زیبایی_ایمپلنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "نتیجه‌ی زیباییِ درمان ایمپلنت.",
-   "use_when": "مقاله زیبایی را معیارِ تصمیم بداند.",
-   "aliases": [
-    "استتیک ایمپلنت",
-    "زیبایی درمان ایمپلنت",
-    "Implant Esthetics",
-    "implant aesthetics"
-   ],
-   "variants": [
-    "#Implant_Esthetics"
-   ],
-   "co_tags": [
-    "#Implant_Esthetics"
-   ],
-   "count": 1,
-   "content_ids": [
-    "sharehub/share-3"
    ]
   },
   {
