@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<!-- data-dc-no-header: opt out of the shared Persian header; use English chrome. -->
+<html lang="en" dir="ltr" data-dc-no-header>
+<head>
+  <!-- Open the API connection while the HTML is still parsing: /me gates the
+       ad card, and on a first visit the TLS handshake was in front of it. -->
+  <link rel="preconnect" href="https://api.dentcast.ir" crossorigin>
+  <link rel="preconnect" href="https://api.dentcast.org" crossorigin>
+  <!-- Google Analytics (deferred: loads only after the page is fully rendered) -->
+  <script>
+    window.addEventListener('load', function () {
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', 'G-GMM0WC8X3M');
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-GMM0WC8X3M';
+      document.head.appendChild(ga);
+    });
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patient with a mandibular anterior bridge: the decision to remake it | Chairside 72 | DentCast</title>
+
+<meta name="description" content="The patient has come back to have a mandibular anterior bridge remade, and their main complaint is esthetics. On examination, the bulky form of the abutment crowns at the incisal edge raises a question about the height of the cores themselves.">
+
+<link rel="canonical" href="https://dentcast.org/chairside/en/chairside-72.html">
+
+  <!-- Shared article layer (body/headings/lists/boxes/byline) — page-specific rules below -->
+    <style>
+    :root {
+      --blue:#0b5fff;
+      --lightblue:rgba(11,95,255,0.15);
+      --bg1:#eaf1ff;
+      --bg2:#f5f8ff;
+      --text:#111;
+      --muted:#444;
+      --radius:18px;
+      --shadow:0 18px 50px rgba(0,0,0,.2);
+    }
+
+    html,body { margin:0; padding:0; height:100%; }
+
+    body {
+      font-family:'vazirmatn', sans-serif;
+      background: linear-gradient(180deg, var(--bg1) 0%, var(--bg2) 100%);
+      color: var(--text);
+      max-width: 56.25rem;
+      margin: 0 auto;
+      padding: 3.75rem 1.625rem 6.25rem;line-height:1.9;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizelegibility;
+      min-height: 100vh;
+    }
+
+    h1 {
+      text-align: center;
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 1.9rem;
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 1.02rem;
+      margin: 0 0 1.875rem;
+    }
+
+    .text-box {
+      background: rgba(255,255,255,0.99);
+      border: 1px solid rgba(11,95,255,0.25);
+      border-radius: var(--radius);
+      padding: 1.75rem 2.25rem;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+    }
+
+    .text-box img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: var(--radius);
+      margin: 0 auto 0.625rem;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+      border: 2px solid rgba(11,95,255,0.1);
+    }
+
+    figure { margin: 0 0 1.5rem; }
+    figcaption { text-align: center; font-size: .85rem; color: #555; margin-top: 0.5rem; }
+
+    p { margin: 0.875rem 0;font-size:1.02rem; }
+
+    ul { padding-left: 1.375rem; margin: 0.875rem 0 1.25rem; }
+    ul li { margin: 0.5rem 0; font-size: 1.05rem; }
+
+
+.text-box h2{text-align:left;color:var(--blue);font-size:1.25rem;font-weight:700;margin:1.75rem 0 .75rem;border-left:4px solid #0b5fff;padding-left:.75rem;}
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--blue);
+      margin: 1.25rem 0 0.625rem 0;
+      border-bottom: 2px solid var(--lightblue);
+      padding-bottom: 0.25rem;
+    }
+
+    .text-divider {
+      margin: 1.875rem 0;
+      border: 0;
+      height: 0.0625rem;
+      background-image: linear-gradient(
+        to right,
+        rgba(0,0,0,0),
+        rgba(11,95,255,0.4),
+        rgba(0,0,0,0)
+      );
+    }
+
+.author-note{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:center;
+  gap:0.375rem 0.625rem;
+  margin:2.5rem auto 1rem;
+  padding-top:1.25rem;
+  border-top:1px solid rgba(120,140,170,0.18);
+  color:var(--txt3);
+  font-size:.78rem;
+}
+.author-note .author-link{
+  color:var(--txt2);
+  font-weight:600;
+  text-decoration:none;
+}
+.author-note .author-link:hover{
+  color:var(--ac);
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.author-note .author-role{
+  color:var(--txt3);
+}
+
+/* English-version toggle button (top-right) */
+.lang-btn{
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  align-items: center;
+  gap: 0.375rem;
+  margin: 0 0 1.125rem auto;
+  background: rgba(255,255,255,0.92);
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 0.75rem;
+  padding: 0.375rem 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #0b5fff;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  cursor: pointer;
+  transition: transform .18s ease, background .18s ease;
+}
+.lang-btn:hover{
+  background:#fff;
+  transform: scale(1.03);
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://dentcast.org/chairside/en/chairside-72.html"
+      },
+      "headline": "Patient with a mandibular anterior bridge: the decision to remake it",
+      "description": "The patient has come back to have a mandibular anterior bridge remade, and their main complaint is esthetics. On examination, the bulky form of the abutment crowns at the incisal edge raises a question about the height of the cores themselves.",
+      "image": [
+        "https://dentcast.org/chairside/cs72-1.webp"
+      ],
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "lastReviewed": "2026-12-09",
+      "author": {
+        "@id": "https://dentcast.org/#person-foad"
+      },
+      "reviewedBy": {
+        "@id": "https://dentcast.org/#person-foad"
+      },
+      "publisher": {
+        "@id": "https://dentcast.org/#org-dentcast"
+      },
+      "articleSection": "Chairside",
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#0b5fff">
+  <link rel="stylesheet" href="/dc-theme.css?v=28">
+  <link rel="stylesheet" href="/dc-nav.css?v=18">
+  <link rel="stylesheet" href="/global-search.css?v=5">
+  <script>(function(){var s=localStorage.getItem('dc-theme');var d=window.matchMedia('(prefers-color-scheme:dark)').matches;if(s==='dark'||(s===null&&d))document.documentElement.setAttribute('data-theme','dark');})()</script>
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="DentCast">
+  <meta property="og:title" content="Patient with a mandibular anterior bridge: the decision to remake it | Chairside 72 | DentCast">
+  <meta property="og:description" content="The patient has come back to have a mandibular anterior bridge remade, and their main complaint is esthetics. On examination, the bulky form of the abutment crowns at the incisal edge raises a question about the height of the cores themselves.">
+  <meta property="og:url" content="https://dentcast.org/chairside/en/chairside-72.html">
+  <meta property="og:image" content="https://dentcast.org/chairside/cs72-1.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="1600">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Patient with a mandibular anterior bridge: the decision to remake it | Chairside 72 | DentCast">
+  <meta name="twitter:description" content="The patient has come back to have a mandibular anterior bridge remade, and their main complaint is esthetics. On examination, the bulky form of the abutment crowns at the incisal edge raises a question about the height of the cores themselves.">
+  <meta name="twitter:image" content="https://dentcast.org/chairside/cs72-1.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "DentCast",
+      "item": "https://dentcast.org/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Chairside",
+      "item": "https://dentcast.org/chairside/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Patient with a mandibular anterior bridge: the decision to remake it",
+      "item": "https://dentcast.org/chairside/en/chairside-72.html"
+    }
+  ]
+}
+</script>
+  <meta name="robots" content="noindex, follow">
+  
+  <script>/* PWA: park beforeinstallprompt for the deferred /dc-nav.js (window.__dcBip) */addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__dcBip=e;});</script>
+</head>
+<body>
+<!-- DC NAV: TOP BAR -->
+<header class="dc-topbar">
+  <div class="dc-topbar-actions">
+    <a href="/" aria-label="DentCast Homepage" style="display:flex;align-items:center;margin-left:0.5rem;flex-shrink:0;">
+      <img src="/logo-v2.png" alt="DentCast" width="38" height="38" style="display:block;object-fit:contain;">
+    </a>
+    <button class="dc-topbar-btn" id="btn-toolbar-toggle" aria-label="Tools" aria-expanded="false"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
+    <button class="dc-topbar-btn" id="btn-radar-topbar" aria-label="Radar"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="m12 12 7-7"/><path d="M12 12h.01"/></svg></button>
+    <button class="dc-topbar-btn dcOpenSearch" aria-label="Search"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+  </div>
+  <div class="dc-topbar-brand">
+    <div class="dc-topbar-brand-name">DentCast</div>
+    <span class="dc-topbar-brand-sub">Dr. Foad Shahabian</span>
+  </div>
+</header>
+
+<!-- ── TOOLBAR DRAWER ── -->
+<div id="dcToolbarDrawer" class="dc-toolbar-drawer" aria-hidden="true">
+  <div class="dc-toolbar-drawer-inner">
+    <span class="dc-toolbar-drawer-label">Tools</span>
+    <button class="dc-drawer-tool-seg" type="button" id="tool-pwa">
+      <span class="dc-drawer-tool-ico"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 18h4"/><path d="M12 7v6"/><path d="m9.5 10.5 2.5 2.5 2.5-2.5"/></svg></span><span class="dc-drawer-tool-txt">Install</span>
+    </button>
+    <button class="dc-drawer-tool-seg" type="button" id="tool-consult">
+      <span class="dc-drawer-tool-ico"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span class="dc-drawer-tool-txt">Contact</span>
+    </button>
+    <button class="dc-drawer-tool-seg" type="button" id="tool-about">
+      <span class="dc-drawer-tool-ico"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></svg></span><span class="dc-drawer-tool-txt">About</span>
+    </button>
+  </div>
+</div>
+
+<!-- ── RADAR OVERLAY ── -->
+<div id="dcRadarOverlay" class="radar-overlay" aria-hidden="true">
+  <div class="radar-overlay-header">
+    <button id="dcCloseRadarOverlay" class="radar-close-btn">&times;</button>
+    <div class="radar-header-title">رادار دنت‌کست (جایگزین گوگل)</div>
+  </div>
+  <div class="radar-overlay-body">
+    <div class="radar-search-box">
+      <input type="text" id="dcRadarInput" placeholder="نام سایت، زمینه فعالیت یا کلمه کلیدی..." autocomplete="off">
+    </div>
+    <div id="dcRadarResults" class="radar-results">
+      <div class="radar-initial-msg">برای جستجو در بین سایت‌های دندانپزشکی، تایپ کنید...</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── GLOBAL SEARCH ── -->
+<div class="dc-global-filter-box" id="dcGlobalBox">
+  <button class="dc-close-results"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <h3 class="dc-global-filter-title">جستجوی سراسری دنت‌کست</h3>
+  <input id="dcSearch" class="dc-search-input" placeholder="جستجو در همهٔ بخش‌های دنت‌کست…">
+  <div class="dc-filter-list">
+    <button class="dc-filter-btn active" data-type="dentcast">دنت‌کست</button>
+    <button class="dc-filter-btn active" data-type="notecast">نوت‌کست</button>
+    <button class="dc-filter-btn active" data-type="clinical">نکات کلینیکی</button>
+    <button class="dc-filter-btn active" data-type="litecast">لایت‌کست</button>
+    <button class="dc-filter-btn active" data-type="photocast">فوتوکست</button>
+    <button class="dc-filter-btn active" data-type="dentcast_plus">ویدیوها</button>
+    <button class="dc-filter-btn active" data-type="dentai">مقالات</button>
+    <button class="dc-filter-btn active" data-type="promptologist">پرامپتولوژیست</button>
+  </div>
+  <div class="dc-results-box" id="dcResults"></div>
+</div>
+
+<!-- ── MAIN CONTENT ── -->
+<main class="article-content-wrap">
+  <h2>Chairside 72</h2>
+  <h1>Patient with a mandibular anterior bridge: the decision to remake it</h1>
+  <div class="dc-trustline" aria-label="Author and review information">
+    <span>Published: <time datetime="2026-12-09">2026-12-09</time></span>
+    <span>Last reviewed: <time datetime="2026-12-09">2026-12-09</time></span>
+  </div>
+
+
+<div class="text-box">
+
+   <!-- 🌐 English Version (SEO-friendly link) -->
+  <a class="lang-btn" href="../chairside-72.html" rel="noopener">
+    <svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20"/><path d="M12 2a15 15 0 0 0 0 20"/></svg> فارسی
+  </a>
+
+<h2>Patient history and complaint</h2>
+
+<p>I had previously placed the posts and cores of the abutment teeth for this patient myself, but the crowns and the bridge were made at another practice. Now the patient has come back, saying they are not satisfied with the current work and want a new bridge made for them. When I asked what exactly bothers them, it became clear that their main complaint is esthetics.</p>
+
+<h2>Examination and diagnosis</h2>
+
+<p>When a patient comes in, I usually see the problems of the work and their solutions during the examination. Even so, I also ask the patient what they do not like, to understand their point of view and to compare their expectation with what is possible in practice. For example, if the patient's complaint is the gingival area under the pontic, even if we remake the bridge, we may not be able to fully meet that wish.</p>
+
+<p>On examining this bridge, the form of the crowns and the pontic is not appropriate. The bridge retainers are incomplete, and in some areas the crown margins also continue over the gingiva, like a ridge-lap pontic that sits on the gingiva but is hollow underneath. It appears that the impression was taken without retraction cord and the work was made in the laboratory from that same impression.</p>
+
+<figure>
+  <img loading="lazy" src="/chairside/cs72-1.webp" alt="Mandibular anterior bridge in the patient&#x27;s mouth" style="max-width:100%; border-radius:0.75rem;" width="1200" height="1600">
+  <figcaption style="text-align:center; font-size:.85rem; color:var(--muted,#555); margin-top:0.5rem;">Fig. 1. The patient's current bridge in the mouth.</figcaption>
+</figure>
+
+<figure>
+  <img loading="lazy" src="/chairside/cs72-2.webp" alt="The previous bridge out of the mouth" style="max-width:100%; border-radius:0.75rem;" width="1200" height="1600">
+  <figcaption style="text-align:center; font-size:.85rem; color:var(--muted,#555); margin-top:0.5rem;">Fig. 2. The previous bridge out of the mouth: the form of the crowns is incomplete, and their margins extend wherever the gingiva had not been retracted.</figcaption>
+</figure>
+
+<p>Another point I noticed in the examination concerns the cores themselves. At the incisal edge of the abutment crowns, the crown form is bulky and inappropriate. This usually means that the ceramic has been forced out of the natural tooth form to cover a long core. To make sure, I check the ceramic thickness in this area. <span class="dc-key">If the ceramic thickness is normal, the problem lies in the core height, and the core was longer than necessary.</span></p>
+
+<figure>
+  <img loading="lazy" src="/chairside/cs72-3.webp" alt="Incisal areas of the abutment crowns marked with circles" style="max-width:100%; border-radius:0.75rem;" width="900" height="1600">
+  <figcaption style="text-align:center; font-size:.85rem; color:var(--muted,#555); margin-top:0.5rem;">Fig. 3. Marked areas: the bulky form of the abutment crowns at the incisal edge.</figcaption>
+</figure>
+
+<h2>Treatment plan</h2>
+
+<div role="note" class="dc-box dc-box-tip"><p class="dc-box-label" data-dc-presentation><strong>Clinical tip</strong></p>
+<p>I use the previous bridge as a guide. Given the finding above, I shorten the cores before taking the impression so that there is enough space for the ceramic and the technician can make the crowns with the right form.</p></div>
+
+<h2>Cost considerations</h2>
+
+<p>The patient's bill also included the cost of a provisional crown, which I removed. The previous bridge both helped with the diagnosis and, between appointments, keeps the abutment teeth from shifting. So there is no need for a separate provisional crown, and there is no reason to impose an extra cost on the patient.</p>
+
+  <p class="dc-disclaimer">This page is intended for educational use by dentists and dental students.</p>
+</div>
+
+<div class="author-note">
+  <a href="/about.html" class="author-link">Dr. Foad Shahabian</a>
+  <span class="author-role">Prosthodontist & Implant Specialist</span>
+</div>
+
+<footer class="dc-site-footer">
+  <div style="margin-bottom:1.375rem;">
+    <a href="../index.html"
+       style="
+         display:inline-block;
+         background:rgba(11,95,255,0.18);
+         color:var(--link);
+         border:1.8px solid rgba(var(--link-rgb),0.45);
+         border-radius:0.75rem;
+         padding:0.75rem 2.625rem;
+         font-weight:700;
+         text-decoration:none;
+         font-size:1rem;
+         box-shadow:0 0 14px rgba(11,95,255,0.15);
+         transition:all .25s ease;">
+      <svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> Back to Chairside
+    </a>
+  </div>
+
+  <div style="margin-top:0.375rem;">
+    © 2025 DentCast
+    <strong style="color:#ffd46a;">Foad Shahabian</strong>
+  </div>
+</footer>
+</main>
+<script src="/global-search.js?v=31" defer></script>
+<script src="/dc-nav.js?v=371" defer></script>
+</body>
+</html>

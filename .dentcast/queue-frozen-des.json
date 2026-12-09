@@ -910,5 +910,23 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "chairside/chairside-72": {
+    "queue_ref": "queue/49-chairside-mandibular-anterior-bridge-remake",
+    "record_sha256": "dfc8d7babfabdb91f9757a1241d1059243325e0de5316726b474f9438714f1f3",
+    "installed_at": "2026-12-09",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }
