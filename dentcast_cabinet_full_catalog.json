@@ -132140,6 +132140,56 @@
         "Abeer Alrossais",
         "Richard B Price"
       ]
+    },
+    {
+      "id": "P2983",
+      "title": "The effect of different materials and cavity designs on fracture resistance of ceramic partial coverage",
+      "file_name": "The effect of different materials and cavity designs on fracture resistance of ceramic partial coverage.pdf",
+      "topic": "Inlay & Onlay",
+      "topic_path": "Inlay & Onlay",
+      "type": "in vitro study",
+      "local_path": "",
+      "file_size": 872624,
+      "key_finding": "In extracted molars restored with MOD ceramic partial coverage, IPS e.max CAD withstood higher loads than VITA Enamic (about 2134 N vs 1728 N) after thermocycling and chewing simulation. Inlay versus onlay (cusp coverage) design did not change fracture resistance but altered the failure pattern.",
+      "clinical_bottom_line": "For large MOD defects, a conservative defect-oriented design without cusp coverage appears adequate, and lithium disilicate is preferable to a polymer-infiltrated ceramic on fracture-resistance grounds (in vitro evidence only).",
+      "linked_episodes": [],
+      "drive_link": "https://drive.google.com/file/d/1E7GPd385WM18orFhYSra4RxU4Mh1XmOK/view",
+      "status": "linked",
+      "drive_download": "https://drive.google.com/uc?export=download&id=1E7GPd385WM18orFhYSra4RxU4Mh1XmOK",
+      "drive_view": "https://drive.google.com/file/d/1E7GPd385WM18orFhYSra4RxU4Mh1XmOK/view",
+      "drive_id": "1E7GPd385WM18orFhYSra4RxU4Mh1XmOK",
+      "tags": [
+        "partial-coverage-restoration",
+        "onlay",
+        "fracture-resistance",
+        "lithium-disilicate",
+        "polymer-infiltrated-ceramic-network",
+        "resin-matrix-ceramic",
+        "cad-cam",
+        "preparation-design",
+        "cuspal-coverage",
+        "chewing-simulation",
+        "thermocycling",
+        "molar",
+        "in-vitro",
+        "topic:inlay-onlay",
+        "the-effect-of-different-materials-and-cavity-designs-on-fracture-resistance-of-ceramic-partial-coverage"
+      ],
+      "name_bucket": "meaningful",
+      "semantic_tagged": true,
+      "real_title": "The effect of different materials and cavity designs on fracture resistance of ceramic partial coverage",
+      "doi": "10.1111/jerd.13286",
+      "journal": "Journal of Esthetic and Restorative Dentistry",
+      "crossref_year": 2024,
+      "subjects": [],
+      "abstract": "BACKGROUND: Two intra-coronal preparation designs with varying extensions of cuspal coverage can perform differently regarding their fracture resistance against introral forces. METHODS: Two materials (IPS e-max CAD [EX], VITA ENAMIC [EN]), and two different preparation designs (EX-D1), (EX-D2), (EN-D1), and (EN-D2) were investigated to compare their fracture resistance. A total of 40 (n = 40) caries free human mandibular molars were used. All the prepared samples were scanned using CEREC Omnicam scanner and the preparations were checked by the software for any sharpness and undercuts before restoration designing and fabrication. All restorations were milled using Cerec MCXL 4.4 milling machine. Duo-Link resin cement was used for cementation. After thermocycling and chewing simulation, all samples were loaded in the Universal testing machine in order to evaluate fracture resistance of all samples. RESULTS: Fracture resistance testing revealed that e-max CAD (2134 N) showed statistically significantly higher mean fracture resistance values than Vita Enamic (1728 N). On the other hand, there was no statistically significant difference between mean fracture resistances between the two tested designs. CONCLUSIONS: Within the confines of this investigation, it can be said that although preparation design had no appreciable impact on fracture resistance, the CAD/CAM ceramic material utilized did. CLINICAL SIGNIFICANCE: When restoring compound cavitties indirectly; a conservative defect oriented approach should be used. Glass Ceramic are prefered as restorative material.",
+      "display_title": "The effect of different materials and cavity designs on fracture resistance of ceramic partial coverage",
+      "authors": [
+        "Mahmoud Attia",
+        "Nadia Fahmy",
+        "Atef Shaker",
+        "Tarek Salah"
+      ]
     }
   ],
   "drive_matched": 2849,
@@ -134272,7 +134322,7 @@
     "note": "682 content-unidentified papers moved to private quarantine file",
     "quarantined_unidentified": 682
   },
-  "total_papers": 2147,
+  "total_papers": 2148,
   "tag_aliases": {
     "additive-manufacturing": "3d-printing",
     "adhesion": "bonding",
