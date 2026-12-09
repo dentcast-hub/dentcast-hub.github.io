@@ -1,23 +1,23 @@
 {
   "/dc-article.css": {
-    "v": 6,
-    "hash": "55424d11143f1a36"
+    "v": 7,
+    "hash": "ed09db779e18a231"
   },
   "/dc-landing.css": {
-    "v": 2,
-    "hash": "8224de2c93d44f9c"
+    "v": 3,
+    "hash": "5f5bb3fad8f3f41f"
   },
   "/dc-nav.css": {
     "v": 18,
     "hash": "6cddfb4bade90d11"
   },
   "/dc-nav.js": {
-    "v": 371,
-    "hash": "883d3aa0b40dba10"
+    "v": 372,
+    "hash": "68a5daafce0d37ed"
   },
   "/dc-theme.css": {
-    "v": 28,
-    "hash": "085f79ca99a37aab"
+    "v": 29,
+    "hash": "e24c96554659a69f"
   },
   "/global-search-ui.js": {
     "v": 5,
@@ -124,16 +124,16 @@
     "hash": "fb9348a5cf72e5f3"
   },
   "/plus/plus-pages.css": {
-    "v": 66,
-    "hash": "99f847cde79fb51b"
+    "v": 67,
+    "hash": "72d9c95fe8be7fde"
   },
   "/plus/plus.css": {
     "v": 70,
     "hash": "b10a5a624e723b24"
   },
   "dc-nav.js:V": {
-    "v": 330,
-    "hash": "a5931118ff2182fa"
+    "v": 331,
+    "hash": "94242bcb4265be04"
   },
   "modules:M": {
     "v": 269,

@@ -16,9 +16,9 @@
     if (dcBuiltDone) return;
     dcBuiltDone = true;
     var show = function () { document.documentElement.classList.add('dc-nav-built'); };
-    /* On a first visit Vazirmatn lands a moment after first paint and re-wraps
-       every line (font-display: swap). The prose waits for it, 300ms at most;
-       with the font in cache this resolves at once. */
+    /* Vazirmatn is font-display: optional (preloaded on every page): if it
+       is not there in time the page keeps the system font and never swaps.
+       The prose still waits up to 300ms for it; cached, this resolves at once. */
     var fs = document.fonts, face = '1em Vazirmatn';
     try {
       if (fs && fs.load && !fs.check(face)) {
@@ -2844,7 +2844,7 @@
 (function () {
   if (window.__dcPlusLoaded) return;
   window.__dcPlusLoaded = true;
-  var V = '330';
+  var V = '331';
 
   /* The anti-FOUC block that used to live here is gone, along with the header
      transformation it was covering for. The music + library buttons are now
