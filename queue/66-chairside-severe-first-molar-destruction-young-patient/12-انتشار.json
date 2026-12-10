@@ -1,0 +1,156 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "chairside",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "تخریب شدید دندان ۶ در سن کم: نگه داریم یا بکشیم؟",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "دختری ۱۱ ساله با تخریب وسیع دندان‌های ۶ پایین مراجعه کرده است. پیش از کشیدن دندان ۶ در این سن، مشاوره‌ی ارتودنسی، اطفال و اندو مسیر درمان را مشخص می‌کند.",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-panoramic-crops-mandibular-first-molars.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "دو برش از رادیوگرافی پانورامیک ناحیه‌ی خلفی دو سمت فک‌ها در یک بیمار ۱۱ ساله",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۱. برش‌هایی از رادیوگرافی پانورامیک ناحیه‌ی خلفی دو سمت.",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ویزیت",
+   "#کیس_بالینی",
+   "#کشیدن_دندان",
+   "#حفظ_دندان",
+   "#مولر_اول_دائمی",
+   "#دندان_۶",
+   "#دندانپزشکی_کودکان",
+   "#ارتودنسی"
+  ],
+  "from": "07-ورودی‌ها.md:22"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "treatment-planning",
+   "subtopic": "extraction-vs-preservation",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:13"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک ویزیت با عنوانِ «تخریب شدید دندان ۶ در سن کم: نگه داریم یا بکشیم؟» منتشر شد",
+   "link_phrase": "تخریب شدید دندان ۶ در سن کم: نگه داریم یا بکشیم؟"
+  },
+  "from": "07-ورودی‌ها.md:18"
+ },
+ "keywords": {
+  "value": [
+   "دندان ۶ پایین",
+   "تخریب وسیع تاج",
+   "مولر اول دائمی در کودک",
+   "مشاوره‌ی ارتودنسی",
+   "مشاوره‌ی اطفال",
+   "مشاوره‌ی اندو",
+   "حفظ ریشه‌ها",
+   "درمان ریشه و آمالگام",
+   "فضانگهدار",
+   "استخوان کافی برای ایمپلنت",
+   "جایگزینی دندان ۶ با دندان ۷",
+   "تشکیل فورکای دندان ۷",
+   "جوانه‌ی دندان ۸",
+   "سوپراراپشن دندان مقابل"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/photocast/episode-3.html",
+    "label": "دندان ۶ پایین زیر ۱۸ سال",
+    "from": "11-لینک‌های-گلاسری.md:32"
+   },
+   {
+    "href": "/sharehub/share-43.html",
+    "label": "حفظ ریشه یا کشیدن",
+    "from": "11-لینک‌های-گلاسری.md:33"
+   },
+   {
+    "href": "/episodes/episode-62.html",
+    "label": "اثر رشد فکین بر ایمپلنت",
+    "from": "11-لینک‌های-گلاسری.md:34"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:28"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
