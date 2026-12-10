@@ -313,7 +313,25 @@ function fitBubble(id) {
 const FLOOR_Y = 1380;   // characters standing: place(root, x, 1190); seated on a set chair: y 1095 with legs(id,80)
 const tiles = (x0, y0, w, h, step, col) => { let s = ''; for (let x = x0; x <= x0 + w; x += step) s += `<line x1="${x}" y1="${y0}" x2="${x}" y2="${y0 + h}" stroke="${col}" stroke-width="4"/>`; for (let y = y0; y <= y0 + h; y += step) s += `<line x1="${x0}" y1="${y}" x2="${x0 + w}" y2="${y}" stroke="${col}" stroke-width="4"/>`; return s; };
 const floor = (x0, w, c1, c2) => `<rect x="${x0}" y="${FLOOR_Y}" width="${w}" height="700" fill="${c1}"/><rect x="${x0}" y="${FLOOR_Y}" width="${w}" height="14" fill="${OL}" opacity=".7"/>` + [1, 2, 3, 4].map(i => `<line x1="${x0}" y1="${FLOOR_Y + i * 95}" x2="${x0 + w}" y2="${FLOOR_Y + i * 95}" stroke="${c2}" stroke-width="5"/>`).join('');
-// the owl: staring narrator of dark, Blind-Owl style scenes (panoramic clip). Root at feet; perched on a ledge
+// ---------- Blind-Owl look: absurd scenes go dark, the owl narrates ----------
+// Wrap every set and character in <g id="W" filter="url(#blindOwl)">, put BLIND_OWL_OVER after it (screen space, outside
+// any camera group), and add BLIND_OWL_DEFS once. Each frame: blindOwl('W', on, T) and, for the closing-in darkness,
+// blindPool(cx, cy, r, strength 0..1) in screen coords. When the scene turns normal (Captain arrives): blindOwl('W', false)
+// and op(owlId, 0).
+const _BO = (() => { const s = .3, k = .78, tint = [1, .9, .74], L = [.3, .59, .11], m = [];
+  for (let r = 0; r < 3; r++) { for (let c = 0; c < 3; c++) m.push(((1 - s) * L[c] * tint[r] + s * (r == c ? 1 : 0)) * k); m.push(0, 0); }
+  m.push(0, 0, 0, 1, 0); return m.map(x => x.toFixed(3)).join(' '); })();
+const BLIND_OWL_DEFS = `<defs><filter id="blindOwl" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="${_BO}"/></filter>
+<radialGradient id="boPoolG" gradientUnits="userSpaceOnUse" cx="540" cy="800" r="700"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".45" stop-color="#000" stop-opacity=".15"/><stop offset="1" stop-color="#000" stop-opacity=".88"/></radialGradient>
+<radialGradient id="boVig" cx="50%" cy="45%" r="72%"><stop offset="45%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".85"/></radialGradient></defs>`;
+const BLIND_OWL_OVER = `<rect id="boPoolR" x="0" y="0" width="1080" height="1920" fill="url(#boPoolG)" opacity="0"/>
+<rect id="boVg" x="0" y="0" width="1080" height="1920" fill="url(#boVig)"/><rect id="boFlick" x="0" y="0" width="1080" height="1920" fill="#000" opacity="0"/>`;
+function blindOwl(wrapId, on, T = 0) {
+  at(wrapId, 'filter', on ? 'url(#blindOwl)' : ''); op('boVg', on ? 1 : 0);
+  op('boFlick', on ? .05 + .04 * Math.sin(T * 23) * Math.sin(T * 7) : 0); if (!on) op('boPoolR', 0);
+}
+function blindPool(cx, cy, r, o) { at('boPoolG', 'cx', cx); at('boPoolG', 'cy', cy); at('boPoolG', 'r', r); op('boPoolR', o); }
+// the owl: narrator of the absurd scenes; it appears only while blindOwl() is on (panoramic clip). Root at feet; perched on a ledge
 // at its y. Draw owl(id) once, then call owlAt every frame; op(id,0) hides it.
 const owl = id => `<g id="${id}" opacity="0"><radialGradient id="${id}gl"><stop offset="0" stop-color="#fff6d8" stop-opacity=".9"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient><circle cx="0" cy="-90" r="170" fill="url(#${id}gl)" opacity=".35"/><g id="${id}b">
  <g id="${id}wL"><path d="M-40 -110 Q-150 -150 -170 -60 Q-120 -80 -40 -40Z" fill="#5e5144" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/></g>

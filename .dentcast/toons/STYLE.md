@@ -49,8 +49,9 @@ A request as short as "I want to make a Dr Asghar clip" («می‌خوام کل�
   Abbas Agha `ABBAS`, Soltan `SOLTAN` (always 2 or 3 flies around him while he works), Arsham `ARSHAM`, Soltan's investor who pushes him into needless treatment for profit and never deals with Dr Asghar (drawn at scale
   1.15), blogger «سامی بلاگر» (Sami the Blogger) `SAMI` (usually with `selfieStick()`), «مژی» (Mozhi) `MOZHI`, a beauty seeker (big filler lips that hide the face mouth; lip sync with `lipsAt(id, voiceLevel(t, iv))`), Captain DentCast `CAPTAIN` (as a small floating narrator: `narrator()`; the usual way he appears beside someone to
   guide them, in a soft yellow glow with a hero flash, twinkling sparkles and his name tag: `captainBubble()` + `bubbleNarrator()`). Fixed sets: `SET.operatory`, `reception`, `waiting`, `home`, `plain`, `street`,
-  `cafe`, `basement`, `soltanOutside`, `mahmoudHome`. The owl `owl()` + `owlAt()` is the staring narrator of dark, dreamlike scenes: it appears only there, its
-  beak follows the narrator's voice, and it disappears when the scene turns normal.
+  `cafe`, `basement`, `soltanOutside`, `mahmoudHome`. Absurd scenes always use the Blind-Owl look (`blindOwl()`: dark, desaturated, vignette, flicker) and the owl
+  `owl()` + `owlAt()` is their narrator: it appears only there, its beak follows the narrator's voice, and the darkness
+  and the owl both disappear when the scene turns normal.
 
 ## Caption (fixed slot)
 - HTML box centered between left 60 px and right 140 px, top edge at y 1225, max width 820 px.
