@@ -51,7 +51,8 @@ A request as short as "I want to make a Dr Asghar clip" («می‌خوام کل�
   guide them, in a soft yellow glow with a hero flash, twinkling sparkles and his name tag: `captainBubble()` + `bubbleNarrator()`). Fixed sets: `SET.operatory`, `reception`, `waiting`, `home`, `plain`, `street`,
   `cafe`, `basement`, `soltanOutside`, `mahmoudHome`. Absurd scenes always use the Blind-Owl look (`blindOwl()`: dark, desaturated, vignette, flicker) and the owl
   `owl()` + `owlAt()` is their narrator: it appears only there, its beak follows the narrator's voice, and the darkness
-  and the owl both disappear when the scene turns normal.
+  and the owl both disappear when the scene turns normal. When the founder says the narrator is the owl («راوی جغده»), this whole
+  package applies without asking: Blind-Owl look, the owl in every absurd scene, beak synced to the narrator's voice.
 
 ## Caption (fixed slot)
 - HTML box centered between left 60 px and right 140 px, top edge at y 1225, max width 820 px.
