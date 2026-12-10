@@ -1,0 +1,188 @@
+[
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u7",
+    "claim_quote": "در براکسیسم، یک مطالعه‌ی قدیمی و کوچک نشان داد که اسپلینت سخت در بیشتر افراد فعالیت شبانه‌ی عضلات را کم می‌کند، ولی اسپلینت نرم در نیمی از افراد آن را بیشتر می‌کند [۱].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The hard occlusal splint significantly reduced muscle activity in eight of the ten participants.",
+    "source_ref": null,
+    "note": "F3: the soft-splint half also matches (\"causing a statistically significant increase in muscle activity in five of the ten participants\"; five of ten = half). «کوچک» matches ten participants. «قدیمی» (the study's age) is not addressed by the abstract: NOT_ASSESSABLE, silent half, does not decide the verdict. «بیشتر افراد» against eight of ten is not a different magnitude."
+   },
+   {
+    "id": "u8",
+    "claim_quote": "بدبینی به نوع نرم بیشتر از همین‌جا می‌آید.",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "F1 line 1: a sentence about the profession's attitude toward the topic (the origin of skepticism about soft splints), not about the source's findings or the world it studied."
+   },
+   {
+    "id": "u27",
+    "claim_quote": "نوع سخت فعالیت شبانه‌ی عضلات را در بیشتر افراد کم کرد و نوع نرم در نیمی از افراد آن را بیشتر کرد [۱]",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The hard occlusal splint significantly reduced muscle activity in eight of the ten participants.",
+    "source_ref": null,
+    "note": "Both halves match. The soft-splint half is stated by \"The soft occlusal splint significantly reduced muscle activity in only one participant while causing a statistically significant increase in muscle activity in five of the ten participants.\" The earliest supporting sentence is the one quoted."
+   }
+  ],
+  "counts": {
+   "matches": 2,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 1
+  },
+  "assessable": 2,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "The soft occlusal splint significantly reduced muscle activity in only one participant while causing a statistically significant increase in muscle activity in five of the ten participants.",
+  "fact_fa": "از ۲ ادعایی که منبع به آن پرداخته‌اند، ۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u10",
+    "claim_quote": "در یک کارآزمایی بالینی، اسپلینت سخت، اسپلینت نرم پیش‌ساخته و درمان بدون اسپلینت تا ۱۲ ماه تفاوتی در درد و علائم نداشتند [۲].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The authors observed no significant differences among the groups in TMD-related pain levels or other common signs and symptoms of TMD at baseline (BL) or at any follow-up.",
+    "source_ref": null,
+    "note": "the three groups (UT, HS, SS) and the 12-month follow-up are given in Methods; the soft splint is described there as a low-cost athletic mouth guard"
+   },
+   {
+    "id": "u30",
+    "claim_quote": "تا ۱۲ ماه تفاوتی بین دو نوع دیده نشد [۲]؛ اثر خودِ اسپلینت هم ثابت نشده است [۴]",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The authors observed no significant differences among the groups in TMD-related pain levels or other common signs and symptoms of TMD at baseline (BL) or at any follow-up.",
+    "source_ref": null,
+    "note": "F3 precedence: the first half (no difference between hard and soft splints) narrows the source's finding across all groups and matches it. The second half («اثر خودِ اسپلینت هم ثابت نشده است») is attributed by the unit to another reference [۴], so it is about another source and is silence for this one (NOT_ASSESSABLE). It is not scored, although this source's own conclusion («Neither splint therapy provided a greater benefit than did self-care treatment without splint therapy.») runs in the same direction."
+   }
+  ],
+  "counts": {
+   "matches": 2,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 2,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "CLINICAL IMPLICATIONS: These findings suggest that clinicians who treat patients with TMD should consider prescribing low-cost nonsplint self-care therapy for most patients.",
+  "fact_fa": "از ۲ ادعایی که منبع به آن پرداخته‌اند، ۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u11",
+    "claim_quote": "در یک مطالعه‌ی کوچک و کوتاه‌مدت هم نوع نرم و سخت درد عضلات جونده را به یک اندازه کم کردند [۳].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Soft and hard appliances performed the same in reduction of masticatory muscle pain.",
+    "source_ref": null,
+    "note": "plain Results sentence states the finding unhedged (F2-ii: the hedged Conclusion does not make it HEDGE_REMOVED); small sample and 10- to 15-week period are stated in the abstract"
+   },
+   {
+    "id": "u12",
+    "claim_quote": "پس نمی‌توان گفت نوع نرم در TMD بی‌اثر است.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Soft and hard appliances performed the same in reduction of masticatory muscle pain.",
+    "source_ref": null,
+    "note": "inference after «پس», judged on its conclusion (F1); the conclusion restates the finding that the soft appliance reduced muscle pain as much as the hard one in TMD patients"
+   },
+   {
+    "id": "u33",
+    "claim_quote": "در کوتاه‌مدت هر دو نوع درد را به یک اندازه کم کردند [۳]",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Soft and hard appliances performed the same in reduction of masticatory muscle pain.",
+    "source_ref": null,
+    "note": "short-term matches the stated 10- to 15-week period"
+   }
+  ],
+  "counts": {
+   "matches": 3,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 3,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "CONCLUSION: This study suggests, based on the limited number of participants, that soft and hard stabilizing appliances may be equally useful in reducing masticatory muscle pain in short-term appliance therapy.",
+  "fact_fa": "از ۳ ادعایی که منبع به آن پرداخته‌اند، ۳ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u14",
+    "claim_quote": "در یک مرور سیستماتیک، درد بیمارانی که اسپلینت گرفته بودند با بیمارانی که نگرفته بودند تفاوت مشخصی نداشت، هرچند کیفیت مطالعه‌ها بسیار پایین بود [۴].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "When all subtypes were pooled into one global temporomandibular disorder group, there was no evidence that splints reduced pain [standardised mean difference (at up to 3 months) -0.18, 95% confidence interval -0.42 to 0.06; substantial heterogeneity] when compared with no splints or a minimal intervention.",
+    "source_ref": null,
+    "note": "two halves, both MATCHES: the pain half is quoted; the very-low-quality half matches 'The evidence identified was of very low quality with unclear reporting by temporomandibular disorder subtype.' The single small bruxism study reporting a pain reduction is a separate population and is not contradicted by this unit."
+   },
+   {
+    "id": "u30",
+    "claim_quote": "تا ۱۲ ماه تفاوتی بین دو نوع دیده نشد [۲]؛ اثر خودِ اسپلینت هم ثابت نشده است [۴]",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The clinical effectiveness and cost-effectiveness of splints remain uncertain.",
+    "source_ref": null,
+    "note": "F3 precedence: the first half (no difference between two splint types up to 12 months) is attributed to another source [2] and is silent here (NOT_ASSESSABLE); this source did not compare splint types ('the second objective became irrelevant'). The second half, splint effect not proven, MATCHES and decides the verdict."
+   }
+  ],
+  "counts": {
+   "matches": 2,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 2,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "See the NIHR Journals Library website for further project information.",
+  "fact_fa": "از ۲ ادعایی که منبع به آن پرداخته‌اند، ۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ }
+]

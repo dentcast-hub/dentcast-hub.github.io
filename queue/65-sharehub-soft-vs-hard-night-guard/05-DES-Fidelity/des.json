@@ -1,0 +1,385 @@
+{
+ "scored_at": "2026-12-10",
+ "sources": [
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "The effects of hard and soft occlusal splints on nocturnal bruxism.",
+    "authors": "Okeson JP",
+    "year": 1987,
+    "journal": "J Am Dent Assoc",
+    "doi": "10.14219/jada.archive.1987.0165"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 65,
+    "anchor": "non-randomized within-participant comparison of two splints in fixed order (THERAPY prospective cohort / non-randomized trial row, 65)",
+    "evidence_quote": "The nocturnal muscle activity of ten participants was recorded while wearing a hard and then a soft occlusal splint."
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract states the design (same participants, hard then soft splint) but no confounding safeguard (counterbalancing, washout, adjustment); a design statement does not address the domain (3b-ii); silence under ABSTRACT_ONLY"
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no eligibility criteria or recruitment described in the abstract"
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "splint fabrication, adjustment and wear protocol not described in the abstract"
+     },
+     {
+      "domain": "missing data",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no enrolled vs analysed numbers, losses or withdrawals stated; results per participant are not a statement about missing data (3b-ii)"
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "recording method, calibration and assessor blinding not described in the abstract"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: RCTs only, this is a non-randomized comparison"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "outcome is nocturnal muscle activity during splint wear, not survival or long-term success; no follow-up claim made"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 36,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۳۶ و در باند D (شواهد ضعیف) برای سؤال از نوع THERAPY است و چون فقط abstract در دست بود، موقت است.",
+   "interpretation_fa": "این مطالعه‌ی کوچک با ده نفر، splint سخت و نرم را با ترتیب ثابت روی همان افراد مقایسه کرده و پیامدش فعالیت عضلانی شبانه است، نه علائم بالینی. یافته جهت روشنی دارد: splint سخت فعالیت را در بیشتر افراد کم کرد و splint نرم در نیمی افزایش داد. روش‌شناسی از abstract قابل ارزیابی نیست.\nمقاله از ۱۹۸۷ است."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "The efficacy of traditional, low-cost and nonsplint therapies for temporomandibular disorder: a randomized controlled trial",
+    "authors": "Truelove E, Huggins KH, Mancl L, Dworkin SF",
+    "year": 2006,
+    "journal": "J Am Dent Assoc",
+    "doi": "10.14219/jada.archive.2006.0348"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 85,
+    "anchor": "three-arm RCT (THERAPY RCT row, 85)",
+    "evidence_quote": "The authors randomized 200 subjects diagnosed with TMD into three groups"
+   },
+   "q_method": {
+    "tool": "RoB2",
+    "domains": [
+     {
+      "domain": "randomization process",
+      "rating": "some_concerns",
+      "evidence_quote": "The authors randomized 200 subjects diagnosed with TMD into three groups",
+      "note": "randomization stated; sequence generation and allocation concealment not described in the abstract"
+     },
+     {
+      "domain": "deviations from intended interventions",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not describe blinding of participants or handling of deviations; the compliance sentence reports a result, not a safeguard"
+     },
+     {
+      "domain": "missing outcome data",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract gives no enrolled vs analysed numbers, losses, withdrawals or handling of missing data; sample size alone does not address the domain"
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "some_concerns",
+      "evidence_quote": "Subjects completed questionnaires and clinical examinations at three, six and 12 months.",
+      "note": "outcome measurement described; examiner blinding not mentioned"
+     },
+     {
+      "domain": "selection of the reported result",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no trial registration, protocol or pre-specified analysis plan mentioned in the abstract"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "Subjects completed questionnaires and clinical examinations at three, six and 12 months.",
+     "note": "12-month follow-up is adequate for the stated pain and symptom outcomes; no survival claim is made"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 47,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۴۷ از ۱۰۰ و باند C (شواهد محدود) در نوع سؤال THERAPY است و چون فقط abstract بررسی شد، نتیجه مقدماتی است.",
+   "interpretation_fa": "طراحی RCT سه‌بازویی با ۲۰۰ بیمار و پیگیری ۱۲ ماهه پایه‌ی محکمی دارد، اما abstract درباره‌ی allocation concealment، blinding ارزیاب، ریزش بیماران و ثبت پروتکل ساکت است و همین multiplier را پایین آورده. یافته‌ی اصلی این است که نه splint سخت و نه soft vinyl در درد TMD برتری‌ای نسبت به self-care محافظه‌کارانه نشان ندادند. با متن کامل، امتیاز ممکن است تغییر کند."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "A pilot study comparing the efficacy of hard and soft stabilizing appliances in treating patients with temporomandibular disorders.",
+    "authors": "Pettengill CA, Growney MR, Schoff R, Kenworthy CR",
+    "year": 1998,
+    "journal": "J Prosthet Dent",
+    "doi": "10.1016/s0022-3913(98)70211-2"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 65,
+    "anchor": "prospective non-randomized controlled trial with alternate allocation of two appliance groups (THERAPY prospective cohort / non-randomized trial row, 65)",
+    "evidence_quote": "were alternately assigned a hard or soft appliance for temporomandibular disorder treatment"
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "some_concerns",
+      "evidence_quote": "were alternately assigned a hard or soft appliance",
+      "note": "allocation by alternation is described as the only safeguard against confounding; no adjustment, matching or stratification is described, but under ABSTRACT_ONLY the 3b-i no-adjustment threshold cannot be confirmed"
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "some_concerns",
+      "evidence_quote": "Twenty-three patients with at least one clinical sign from the list of diagnostic subgroups of temporomandibular disorders",
+      "note": "eligibility criterion stated; recruitment source and consecutive enrolment not described"
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "low",
+      "evidence_quote": "alternately assigned a hard or soft appliance for temporomandibular disorder treatment",
+      "note": "intervention groups defined at assignment, before outcome assessment"
+     },
+     {
+      "domain": "missing data",
+      "rating": "some_concerns",
+      "evidence_quote": "Eighteen of the initial 23 patients, 7 in the hard appliance group and 11 in the soft appliance group finished the study over 10- to 15-week period.",
+      "note": "enrolled versus analysed numbers reported (5 of 23 lost, unequal group sizes); reasons for loss and handling of missing data not described"
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "low",
+      "evidence_quote": "The appliance material (soft or hard) was not disclosed to the examining dentist, only to the dentist who fabricated and adjusted the appliance.",
+      "note": "outcome assessor blinded to group; separate examining dentist palpated and charted muscles each visit"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract; the text states a limited number of participants but does not show whether a justification was given"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "for a minimum of 10 weeks",
+     "note": "the claim is explicitly limited to short-term appliance therapy, and 10 to 15 weeks of follow-up fits that bounded claim"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 36,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۳۶ و در باند D (شواهد ضعیف) برای پرسش THERAPY است و چون فقط abstract در دسترس بود، موقت است.",
+   "interpretation_fa": "این یک pilot study غیرتصادفی با تخصیص یک‌درمیان است که examiner در آن نسبت به نوع splint کور بود. ریزش ۵ نفر از ۲۳ بیمار و نابرابری دو گروه، نتیجه را شکننده می‌کند. یافته فقط نشان می‌دهد در کوتاه‌مدت تفاوتی بین splint نرم و سخت در کاهش درد عضلات جونده دیده نشد، نه اینکه هم‌ارزی آن‌ها ثابت شده باشد."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Oral splints for patients with temporomandibular disorders or bruxism: a systematic review and economic evaluation",
+    "authors": "Riley P, Glenny AM, Worthington HV, Jacobsen E, Robertson C, Durham J, Davies S, Petersen H, Boyers D",
+    "year": 2020,
+    "journal": "Health Technol Assess",
+    "doi": "10.3310/hta24070"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR/meta-analysis of RCTs (THERAPY SR/MA row, 100)",
+    "evidence_quote": "searched from inception until 1 October 2018 for randomised clinical trials"
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "some_concerns",
+      "evidence_quote": "This study is registered as PROSPERO CRD42017068512.",
+      "note": "registration is stated but the abstract does not say it preceded commencement of the review"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "low",
+      "evidence_quote": "Four databases, including MEDLINE and EMBASE, were searched from inception until 1 October 2018 for randomised clinical trials.",
+      "note": "four databases, above the 3b-i threshold of 2"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "not addressed in the abstract; under ABSTRACT_ONLY silence is NR (3b-iii)"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "low",
+      "evidence_quote": "Cochrane review methods (including risk of bias) were used for the systematic review."
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "low",
+      "evidence_quote": "Standardised mean differences were pooled for the primary outcome of pain, using random-effects models in temporomandibular disorder patients."
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no publication bias or small-study wording in the abstract; under ABSTRACT_ONLY silence is NR"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding of tested product",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "This project was funded by the National Institute for Health Research (NIHR) Health Technology Assessment programme",
+     "note": "not assessable in abstract; funder named is NIHR, a public research body, not a manufacturer"
+    },
+    {
+     "item": "clinical trial not prospectively registered (RCTs only)",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: the design is a systematic review, not an RCT"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "[standardised mean difference (at up to 3 months) -0.18, 95% confidence interval -0.42 to 0.06; substantial heterogeneity]",
+     "note": "the pain outcome is reported and claimed only at up to 3 months, and no survival or long-term success claim is made, so the abstract does not show a follow-up shorter than its claim requires"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 55,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۵۵ از ۱۰۰ است و در باند C (شواهد محدود) با نوع سؤال THERAPY قرار می‌گیرد؛ این امتیاز مقدماتی است و بر پایه‌ی abstract محاسبه شده است.",
+   "interpretation_fa": "این مرور سیستماتیک RCTها جستجوی چند پایگاه، ارزیابی risk of bias و مدل random-effects را گزارش می‌کند، اما چون فقط abstract در دسترس بود چند حوزه‌ی روش‌شناختی قابل قضاوت نبود. یافته‌ی اصلی این است که شواهد با کیفیت بسیار پایین کاهش درد TMD با splint را نشان نداد. برای سایش دندان در bruxism هیچ مطالعه‌ای یافت نشد."
+  }
+ ]
+}
