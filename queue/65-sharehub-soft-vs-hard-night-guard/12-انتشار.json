@@ -1,0 +1,218 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "sharehub",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "نایت گارد نرم یا سخت؟",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "انتخاب نایت گارد نرم یا سخت به این بستگی دارد که برای براکسیسم داده می‌شود یا برای درد و علائم TMD. شواهد در هر کدام چه می‌گویند و در عمل کدام نوع منطقی‌تر است؟",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-soft-night-guard.webp",
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "alt_fa": {
+     "value": "نایت گارد نرم شفاف که با فشار انگشت خم شده است",
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "caption_fa": {
+     "value": "",
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "caption_en": {
+     "value": "",
+     "from": "03-تصاویر/تصاویر.md:3 (no caption)"
+    }
+   },
+   {
+    "n": "02",
+    "file": {
+     "value": "03-تصاویر/02-hard-night-guard-in-mouth.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "نایت گارد سخت شفاف روی دندان‌های فک بالا در دهان بیمار",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "caption_fa": {
+     "value": "",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "caption_en": {
+     "value": "",
+     "from": "03-تصاویر/تصاویر.md:4 (no caption)"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "references",
+   "items": [
+    {
+     "label_fa": "Okeson، J Am Dent Assoc، ۱۹۸۷ (ابسترکت)",
+     "label_en": null,
+     "href": "https://doi.org/10.14219/jada.archive.1987.0165",
+     "from": "04-منبع/منابع.md:20"
+    },
+    {
+     "label_fa": "Truelove و همکاران، J Am Dent Assoc، ۲۰۰۶ (ابسترکت)",
+     "label_en": null,
+     "href": "https://doi.org/10.14219/jada.archive.2006.0348",
+     "from": "04-منبع/منابع.md:21"
+    },
+    {
+     "label_fa": "Pettengill و همکاران، J Prosthet Dent، ۱۹۹۸ (ابسترکت)",
+     "label_en": null,
+     "href": "https://doi.org/10.1016/s0022-3913(98)70211-2",
+     "from": "04-منبع/منابع.md:22"
+    },
+    {
+     "label_fa": "Riley و همکاران، Health Technol Assess، ۲۰۲۰ (ابسترکت)",
+     "label_en": null,
+     "href": "https://doi.org/10.3310/hta24070",
+     "from": "04-منبع/منابع.md:23"
+    }
+   ]
+  },
+  "from": "04-منبع/منابع.md:16"
+ },
+ "catalog": {
+  "value": [
+   {
+    "skip": "catalog Part 2 fields are not frozen in the item; nothing is written to the catalog (a follow-up for the founder, never a publish-day guess)"
+   }
+  ],
+  "from": "default: 04-منبع/منابع.md holds no frozen catalog entry"
+ },
+ "landing_credit": {
+  "value": null,
+  "from": "default: the founder"
+ },
+ "hashtags": {
+  "value": [
+   "#مرور_منابع",
+   "#اسپلینت",
+   "#براکسیسم",
+   "#TMD",
+   "#عضلات_ماضغه",
+   "#اکلوژن"
+  ],
+  "from": "07-ورودی‌ها.md:16"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "occlusion",
+   "subtopic": "tmd-orofacial-pain",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:13"
+ },
+ "pulse": {
+  "value": {
+   "text": null,
+   "link_phrase": "نایت گارد نرم یا سخت؟"
+  },
+  "from": "07-ورودی‌ها.md:21"
+ },
+ "keywords": {
+  "value": [
+   "نایت گارد نرم یا سخت",
+   "اسپلینت نرم و سخت در براکسیسم",
+   "اسپلینت نرم و سخت در TMD",
+   "اثر اسپلینت بر درد TMD",
+   "دوام و تنظیم تماس اکلوزال نایت گارد"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "نایت گارد",
+    "href": "/glossary/occlusal-splint.html",
+    "from": "11-لینک‌های-گلاسری.md:12"
+   },
+   {
+    "phrase": "براکسیسم",
+    "href": "/glossary/bruxism.html",
+    "from": "11-لینک‌های-گلاسری.md:13"
+   },
+   {
+    "phrase": "TMD",
+    "href": "/glossary/tmd.html",
+    "from": "11-لینک‌های-گلاسری.md:14"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:8"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/episodes/episode-145.html",
+    "label": "اسپلینت‌تراپی و طراحی نایت‌گارد",
+    "from": "11-لینک‌های-گلاسری.md:33"
+   },
+   {
+    "href": "/episodes/episode-85.html",
+    "label": "TMD و درد عضلات ماضغه",
+    "from": "11-لینک‌های-گلاسری.md:34"
+   },
+   {
+    "href": "/dentai/dentai-23.html",
+    "label": "براکسیسم؛ کنسنسوس ۲۰۱۸",
+    "from": "11-لینک‌های-گلاسری.md:35"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:29"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
