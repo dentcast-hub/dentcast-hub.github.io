@@ -49030,6 +49030,70 @@
           ]
         }
       ]
+    },
+    "chairside/chairside-74": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/chairside/chairside-74.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا وقتی دنچر کامل بالا در مقابل روکش‌های قدام پایین با تماس پیش‌رس و تماس فقط قدامی جابه‌جا می‌شود، ساختن فقط یک دنچر جدید برای فک بالا مشکل را حل می‌کند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. به احتمال زیاد همین مشکل تکرار می‌شود و هر دو فک باید هم‌زمان درمان شوند تا ساپورت بهتری به دست بیاید."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا اوردنچر ایمپلنتی فک بالا در مقابل روکش‌های قدام پایین، خطر پریدگی دندان‌های پروتز را از بین می‌برد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. دنچر دیگر جابه‌جا نمی‌شود، اما به جای آن احتمالاً با پریدگی دندان‌های پروتز روبه‌رو می‌شویم."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/chairside/chairside-74.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-74.html#flashcards-c1",
+              "name": "الگوی تماس به ضرر ثبات دنچر کامل بالا",
+              "description": "تماس پیش‌رس در رابطه‌ی درست فک‌ها و تماسی که فقط در ناحیه‌ی قدام است، ثبات دنچر کامل بالا را کم می‌کنند.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-74.html#flashcards-c2",
+              "name": "روکش دندان‌های طبیعی قدام پایین در مقابل دنچر کامل بالا",
+              "description": "قرار گرفتن روکش‌های دندان طبیعی در قدام پایین روبه‌روی دنچر کامل بالا به ضرر ثبات دنچر بالاست.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-74.html#flashcards-c3",
+              "name": "خطر اوردنچر ایمپلنتی بالا در مقابل روکش‌های طبیعی قدام پایین",
+              "description": "اوردنچر ایمپلنتی فک بالا جابه‌جایی دنچر را برطرف می‌کند، اما در مقابل روکش‌های قدام پایین احتمال پریدگی دندان‌های پروتز را به همراه دارد.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-74.html#flashcards-c4",
+              "name": "درمان هم‌زمان هر دو فک در ناپایداری دنچر کامل بالا",
+              "description": "وقتی عوامل ناپایداری در رابطه‌ی دو فک است، درمان دوباره‌ی فک بالا به‌تنهایی به احتمال زیاد همان مشکل را تکرار می‌کند؛ درمان هم‌زمان هر دو فک برای ساپورت بهتر لازم است.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }
