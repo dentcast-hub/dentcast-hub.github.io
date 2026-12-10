@@ -313,6 +313,9 @@ function fitBubble(id) {
 const FLOOR_Y = 1380;   // characters standing: place(root, x, 1190); seated on a set chair: y 1095 with legs(id,80)
 const tiles = (x0, y0, w, h, step, col) => { let s = ''; for (let x = x0; x <= x0 + w; x += step) s += `<line x1="${x}" y1="${y0}" x2="${x}" y2="${y0 + h}" stroke="${col}" stroke-width="4"/>`; for (let y = y0; y <= y0 + h; y += step) s += `<line x1="${x0}" y1="${y}" x2="${x0 + w}" y2="${y}" stroke="${col}" stroke-width="4"/>`; return s; };
 const floor = (x0, w, c1, c2) => `<rect x="${x0}" y="${FLOOR_Y}" width="${w}" height="700" fill="${c1}"/><rect x="${x0}" y="${FLOOR_Y}" width="${w}" height="14" fill="${OL}" opacity=".7"/>` + [1, 2, 3, 4].map(i => `<line x1="${x0}" y1="${FLOOR_Y + i * 95}" x2="${x0 + w}" y2="${FLOOR_Y + i * 95}" stroke="${c2}" stroke-width="5"/>`).join('');
+// wall clock prop; hands ids p+'h' (hour) and p+'m' (minute), turned with clockAt(p, hourDeg, minDeg)
+const wallClock = (p,x,y,r=70)=>`<g transform="translate(${x} ${y})"><circle r="${r}" fill="#f4f0e6" stroke="${OL}" stroke-width="9"/>${[...Array(12)].map((_,i)=>`<line x1="0" y1="${-r+10}" x2="0" y2="${-r+20}" stroke="${OL}" stroke-width="5" transform="rotate(${i*30})"/>`).join('')}<line id="${p}h" x1="0" y1="0" x2="0" y2="${-r*.5}" stroke="${OL}" stroke-width="9" stroke-linecap="round"/><line id="${p}m" x1="0" y1="0" x2="0" y2="${-r*.78}" stroke="${OL}" stroke-width="6" stroke-linecap="round"/><circle r="7" fill="${OL}"/></g>`;
+function clockAt(p, hDeg, mDeg) { tf(p + 'h', `rotate(${hDeg})`); tf(p + 'm', `rotate(${mDeg})`); }
 const SET = {
   // operatory of دکتر اصغر, world x -600..2200: teal tiles, x-ray viewer, dental light over the chair at x 560,
   // sterilisation counter with autoclave at x 1240..1560 (ids AC, acDoor, acLed, acBtn, acMir, st1..st3)
@@ -440,6 +443,27 @@ const SET = {
  return s;},
   // café table (top at y 1135, x 250..830); food piles go on it with y about 1110
   cafeTable: () => `<rect x="250" y="1135" width="580" height="34" rx="10" fill="#d8c3a8" stroke="${OL}" stroke-width="8"/><rect x="510" y="1169" width="60" height="200" fill="#8a6a50" stroke="${OL}" stroke-width="7"/><rect x="420" y="1360" width="240" height="24" rx="10" fill="#8a6a50" stroke="${OL}" stroke-width="7"/>`,
+  // Mahmoud's home, night (story: panoramic clip). Door left (ids p+'door', p+'doorS'), window with moon, wall clock p+'ck',
+  // niche (taaghche) with vase and toothbrush glass (x 800..1000), samovar corner, red rug.
+  mahmoudHome: (p = '') => {let s=`<rect x="-200" y="0" width="1480" height="${FLOOR_Y}" fill="#5b5440"/>`;
+ for(let x=-200;x<1280;x+=60)s+=`<rect x="${x}" y="0" width="22" height="${FLOOR_Y}" fill="#544d3a"/>`;
+ s+=`<rect x="-200" y="${FLOOR_Y-90}" width="1480" height="90" fill="#463f30"/>`+floor(-200,1480,'#3a3029','#32291f');
+ s+=`<rect x="130" y="1400" width="820" height="110" rx="6" fill="#8e2f2a" stroke="${OL}" stroke-width="7"/><rect x="160" y="1416" width="760" height="78" fill="none" stroke="#e0b43a" stroke-width="5"/>`;
+ // door (left)
+ s+=`<rect x="40" y="880" width="230" height="500" fill="#14110f" stroke="${OL}" stroke-width="9"/><g id="${p}door" transform="translate(40 0)"><g id="${p}doorS"><rect x="0" y="880" width="230" height="500" fill="#7a5a3c" stroke="${OL}" stroke-width="9"/><rect x="28" y="920" width="174" height="180" fill="#6b4f35" stroke="${OL}" stroke-width="5"/><rect x="28" y="1140" width="174" height="200" fill="#6b4f35" stroke="${OL}" stroke-width="5"/><circle cx="196" cy="1130" r="12" fill="#e0b43a" stroke="${OL}" stroke-width="5"/></g></g>`;
+ // window with night and moon
+ s+=`<rect x="360" y="420" width="170" height="210" fill="#1f2a44" stroke="#e8e0d4" stroke-width="14"/><circle cx="480" cy="470" r="22" fill="#f2e6b8"/><circle cx="470" cy="462" r="20" fill="#1f2a44"/><rect x="438" y="420" width="12" height="210" fill="#e8e0d4"/><rect x="345" y="626" width="200" height="18" rx="5" fill="#e8e0d4" stroke="${OL}" stroke-width="5"/>`;
+ // niche (taaghche) with vase and toothbrush glass
+ s+=`<path d="M800 800 L800 600 Q800 520 900 520 Q1000 520 1000 600 L1000 800Z" fill="#3e382a" stroke="${OL}" stroke-width="8"/><rect x="790" y="796" width="220" height="20" rx="5" fill="#6b5a40" stroke="${OL}" stroke-width="5"/>
+ <path d="M890 796 Q878 748 896 712 Q888 694 900 684 L916 684 Q928 694 920 712 Q938 748 926 796Z" fill="#4f7d8a" stroke="${OL}" stroke-width="6"/>
+ <rect x="922" y="736" width="44" height="60" rx="6" fill="#cfe3ea" fill-opacity=".7" stroke="${OL}" stroke-width="6"/>`;
+ s+=wallClock(p+'ck',650,470,64);
+ // samovar corner
+ s+=`<g transform="translate(1110 1380)"><rect x="-60" y="-80" width="120" height="80" fill="#6b5a40" stroke="${OL}" stroke-width="7"/><path d="M-40 -80 Q-56 -160 -34 -200 L34 -200 Q56 -160 40 -80Z" fill="#c9a24a" stroke="${OL}" stroke-width="7"/><rect x="-20" y="-224" width="40" height="26" rx="6" fill="#c9a24a" stroke="${OL}" stroke-width="6"/></g>`;
+  return s;},
+  // two wooden chairs at x 380 and 720: draw mahmoudHomeBack before the seated people, mahmoudHomeFront after them
+  mahmoudHomeBack: () => [380, 720].map(x => `<g><rect x="${x-80}" y="900" width="160" height="22" rx="6" fill="#7a5a3c" stroke="${OL}" stroke-width="7"/><rect x="${x-74}" y="900" width="18" height="210" fill="#7a5a3c" stroke="${OL}" stroke-width="6"/><rect x="${x+56}" y="900" width="18" height="210" fill="#7a5a3c" stroke="${OL}" stroke-width="6"/></g>`).join(''),
+  mahmoudHomeFront: () => [380, 720].map(x => `<g><rect x="${x-90}" y="1098" width="180" height="26" rx="6" fill="#8a6a4c" stroke="${OL}" stroke-width="7"/><line x1="${x-76}" y1="1124" x2="${x-76}" y2="1384" stroke="${OL}" stroke-width="14"/><line x1="${x+76}" y1="1124" x2="${x+76}" y2="1384" stroke="${OL}" stroke-width="14"/></g>`).join('') + `<g><rect x="440" y="1100" width="220" height="24" rx="6" fill="#a07a52" stroke="${OL}" stroke-width="7"/><line x1="460" y1="1124" x2="460" y2="1384" stroke="${OL}" stroke-width="12"/><line x1="640" y1="1124" x2="640" y2="1384" stroke="${OL}" stroke-width="12"/></g>`,
 };
 // patient reclined in the dental chair. Root at place(p+'root', 560, 1150).
 // Each frame: tf(p+'t', `rotate(${a})`) with a = -70 lying .. -28 sitting up, and tf(p+'_head', `rotate(${-a} 0 -175)`) keeps the head upright.
