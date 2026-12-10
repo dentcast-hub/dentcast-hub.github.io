@@ -543,7 +543,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 69,
+   "count": 70,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -613,7 +613,8 @@
     "chairside/chairside-70",
     "chairside/chairside-71",
     "chairside/chairside-72",
-    "chairside/chairside-73"
+    "chairside/chairside-73",
+    "chairside/chairside-74"
    ]
   },
   {
@@ -718,7 +719,7 @@
    ],
    "variants": [],
    "co_tags": [],
-   "count": 58,
+   "count": 59,
    "content_ids": [
     "episodes/episode-14",
     "episodes/episode-25",
@@ -777,7 +778,8 @@
     "chairside/chairside-54",
     "dentcast-plus/video-17",
     "chairside/chairside-69",
-    "chairside/chairside-73"
+    "chairside/chairside-73",
+    "chairside/chairside-74"
    ]
   },
   {
@@ -799,7 +801,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 58,
+   "count": 59,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -858,7 +860,89 @@
     "chairside/chairside-70",
     "chairside/chairside-71",
     "chairside/chairside-72",
-    "chairside/chairside-73"
+    "chairside/chairside-73",
+    "chairside/chairside-74"
+   ]
+  },
+  {
+   "key": "اکلوژن",
+   "tag": "#اکلوژن",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "رابطه‌ی تماسی دندان‌های دو فک و هرچه بر آن اثر می‌گذارد.",
+   "use_when": "چتر عام اکلوژن. همیشه در کنار یک مفهوم مشخص‌تر بیاید، نه به‌تنهایی.",
+   "aliases": [
+    "occlusion",
+    "اکلوزیون",
+    "اکلوزن",
+    "اوکلوژن",
+    "آکلوژن",
+    "اکلوژیون",
+    "اکلوزون"
+   ],
+   "variants": [
+    "#Occlusion"
+   ],
+   "co_tags": [],
+   "count": 57,
+   "content_ids": [
+    "episodes/episode-14",
+    "episodes/episode-23",
+    "episodes/episode-35",
+    "episodes/episode-60",
+    "episodes/episode-123-2",
+    "episodes/episode-126",
+    "episodes/episode-131",
+    "episodes/episode-132",
+    "episodes/episode-142",
+    "episodes/episode-143",
+    "episodes/episode-144",
+    "episodes/episode-145",
+    "insight/insight-1",
+    "insight/insight-2",
+    "insight/insight-6",
+    "insight/insight-8",
+    "insight/insight-12",
+    "photocast/episode-2",
+    "dentcast-plus/video-2",
+    "notecast/episode-14",
+    "notecast/episode-23",
+    "notecast/episode-24",
+    "insight/insight-21",
+    "episodes/episode-154",
+    "sharehub/share-5",
+    "insight/insight-24",
+    "episodes/episode-155",
+    "dentcast-plus/video-6",
+    "insight/insight-29",
+    "chairside/chairside-11",
+    "insight/insight-37",
+    "chairside/chairside-15",
+    "sharehub/share-6",
+    "insight/insight-43",
+    "episodes/episode-160",
+    "chairside/chairside-23",
+    "insight/insight-56",
+    "chairside/chairside-31",
+    "insight/insight-65",
+    "chairside/chairside-36",
+    "sharehub/share-21",
+    "insight/insight-87",
+    "insight/insight-94",
+    "sharehub/share-36",
+    "insight/insight-96",
+    "chairside/chairside-44",
+    "insight/insight-103",
+    "insight/insight-104",
+    "sharehub/share-47",
+    "chairside/chairside-51",
+    "chairside/chairside-53",
+    "episodes/episode-163",
+    "dentcast-plus/video-17",
+    "episodes/episode-164",
+    "sharehub/share-67",
+    "insight/insight-125",
+    "chairside/chairside-74"
    ]
   },
   {
@@ -933,86 +1017,6 @@
     "sharehub/share-65",
     "sharehub/share-66",
     "sharehub/share-67"
-   ]
-  },
-  {
-   "key": "اکلوژن",
-   "tag": "#اکلوژن",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "رابطه‌ی تماسی دندان‌های دو فک و هرچه بر آن اثر می‌گذارد.",
-   "use_when": "چتر عام اکلوژن. همیشه در کنار یک مفهوم مشخص‌تر بیاید، نه به‌تنهایی.",
-   "aliases": [
-    "occlusion",
-    "اکلوزیون",
-    "اکلوزن",
-    "اوکلوژن",
-    "آکلوژن",
-    "اکلوژیون",
-    "اکلوزون"
-   ],
-   "variants": [
-    "#Occlusion"
-   ],
-   "co_tags": [],
-   "count": 56,
-   "content_ids": [
-    "episodes/episode-14",
-    "episodes/episode-23",
-    "episodes/episode-35",
-    "episodes/episode-60",
-    "episodes/episode-123-2",
-    "episodes/episode-126",
-    "episodes/episode-131",
-    "episodes/episode-132",
-    "episodes/episode-142",
-    "episodes/episode-143",
-    "episodes/episode-144",
-    "episodes/episode-145",
-    "insight/insight-1",
-    "insight/insight-2",
-    "insight/insight-6",
-    "insight/insight-8",
-    "insight/insight-12",
-    "photocast/episode-2",
-    "dentcast-plus/video-2",
-    "notecast/episode-14",
-    "notecast/episode-23",
-    "notecast/episode-24",
-    "insight/insight-21",
-    "episodes/episode-154",
-    "sharehub/share-5",
-    "insight/insight-24",
-    "episodes/episode-155",
-    "dentcast-plus/video-6",
-    "insight/insight-29",
-    "chairside/chairside-11",
-    "insight/insight-37",
-    "chairside/chairside-15",
-    "sharehub/share-6",
-    "insight/insight-43",
-    "episodes/episode-160",
-    "chairside/chairside-23",
-    "insight/insight-56",
-    "chairside/chairside-31",
-    "insight/insight-65",
-    "chairside/chairside-36",
-    "sharehub/share-21",
-    "insight/insight-87",
-    "insight/insight-94",
-    "sharehub/share-36",
-    "insight/insight-96",
-    "chairside/chairside-44",
-    "insight/insight-103",
-    "insight/insight-104",
-    "sharehub/share-47",
-    "chairside/chairside-51",
-    "chairside/chairside-53",
-    "episodes/episode-163",
-    "dentcast-plus/video-17",
-    "episodes/episode-164",
-    "sharehub/share-67",
-    "insight/insight-125"
    ]
   },
   {
@@ -3050,6 +3054,49 @@
    ]
   },
   {
+   "key": "پروتز_متحرک",
+   "tag": "#پروتز_متحرک",
+   "domain": null,
+   "words": 2,
+   "definition": "دنچر و پروتزهای برداشتنی.",
+   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
+   "aliases": [
+    "دنچر",
+    "denture",
+    "پروتز کامل",
+    "دست دندان",
+    "removable prosthesis",
+    "removable denture",
+    "complete denture",
+    "دنچر کامل",
+    "removable prosthodontics"
+   ],
+   "variants": [
+    "#دنچر"
+   ],
+   "co_tags": [],
+   "count": 17,
+   "content_ids": [
+    "episodes/episode-118-1",
+    "episodes/episode-147-1",
+    "litecast/lite-CAST2",
+    "notecast/episode-32",
+    "chairside/chairside-8",
+    "notecast/episode-33",
+    "episodes/episode-160",
+    "dentai/dentai-34",
+    "sharehub/share-19",
+    "dentai/dentai-35",
+    "sharehub/share-54",
+    "sharehub/share-55",
+    "sharehub/share-57",
+    "sharehub/share-63",
+    "chairside/chairside-69",
+    "sharehub/share-70",
+    "chairside/chairside-74"
+   ]
+  },
+  {
    "key": "اوردنچر",
    "tag": "#اوردنچر",
    "domain": "clinical",
@@ -3200,48 +3247,6 @@
     "insight/insight-111",
     "insight/insight-123",
     "insight/insight-125"
-   ]
-  },
-  {
-   "key": "پروتز_متحرک",
-   "tag": "#پروتز_متحرک",
-   "domain": null,
-   "words": 2,
-   "definition": "دنچر و پروتزهای برداشتنی.",
-   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
-   "aliases": [
-    "دنچر",
-    "denture",
-    "پروتز کامل",
-    "دست دندان",
-    "removable prosthesis",
-    "removable denture",
-    "complete denture",
-    "دنچر کامل",
-    "removable prosthodontics"
-   ],
-   "variants": [
-    "#دنچر"
-   ],
-   "co_tags": [],
-   "count": 16,
-   "content_ids": [
-    "episodes/episode-118-1",
-    "episodes/episode-147-1",
-    "litecast/lite-CAST2",
-    "notecast/episode-32",
-    "chairside/chairside-8",
-    "notecast/episode-33",
-    "episodes/episode-160",
-    "dentai/dentai-34",
-    "sharehub/share-19",
-    "dentai/dentai-35",
-    "sharehub/share-54",
-    "sharehub/share-55",
-    "sharehub/share-57",
-    "sharehub/share-63",
-    "chairside/chairside-69",
-    "sharehub/share-70"
    ]
   },
   {
@@ -7461,6 +7466,33 @@
    ]
   },
   {
+   "key": "شکایت_اصلی",
+   "tag": "#شکایت_اصلی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "مسئله‌ای که بیمار برای آن آمده، نه ایرادی که دندان‌پزشک در معاینه می‌بیند. درمان فقط وقتی موجه است که همان شکایت را واقعاً بهتر کند؛ رفع یک نقصِ عینی که بیمار از آن ناراضی نیست، نارضایتیِ اصلی را حل نمی‌کند.",
+   "use_when": "مقاله‌ای که تطابقِ شکایت بیمار با توانِ درمان را می‌سنجد، یا تعویض/شروع درمان را به‌خاطر عدم تطابق با chief complaint رد یا مشروط می‌کند.",
+   "aliases": [
+    "chief complaint",
+    "شکایت بیمار",
+    "نارضایتی اصلی",
+    "علت مراجعه",
+    "چیف کامپلینت",
+    "main complaint"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "chairside/chairside-34",
+    "chairside/chairside-39",
+    "chairside/chairside-41",
+    "chairside/chairside-71",
+    "chairside/chairside-72",
+    "chairside/chairside-74"
+   ]
+  },
+  {
    "key": "طراحی_روکش",
    "tag": "#طراحی_روکش",
    "domain": "clinical",
@@ -8411,32 +8443,6 @@
     "insight/insight-65",
     "chairside/chairside-47",
     "insight/insight-120"
-   ]
-  },
-  {
-   "key": "شکایت_اصلی",
-   "tag": "#شکایت_اصلی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "مسئله‌ای که بیمار برای آن آمده، نه ایرادی که دندان‌پزشک در معاینه می‌بیند. درمان فقط وقتی موجه است که همان شکایت را واقعاً بهتر کند؛ رفع یک نقصِ عینی که بیمار از آن ناراضی نیست، نارضایتیِ اصلی را حل نمی‌کند.",
-   "use_when": "مقاله‌ای که تطابقِ شکایت بیمار با توانِ درمان را می‌سنجد، یا تعویض/شروع درمان را به‌خاطر عدم تطابق با chief complaint رد یا مشروط می‌کند.",
-   "aliases": [
-    "chief complaint",
-    "شکایت بیمار",
-    "نارضایتی اصلی",
-    "علت مراجعه",
-    "چیف کامپلینت",
-    "main complaint"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "chairside/chairside-34",
-    "chairside/chairside-39",
-    "chairside/chairside-41",
-    "chairside/chairside-71",
-    "chairside/chairside-72"
    ]
   },
   {
@@ -9694,6 +9700,31 @@
     "insight/insight-52",
     "chairside/chairside-48",
     "insight/insight-117"
+   ]
+  },
+  {
+   "key": "تماس_زودرس",
+   "tag": "#تماس_زودرس",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "Premature contact — تماسی که زودتر از بقیه می‌نشیند و مسیر بسته شدن فک را منحرف می‌کند.",
+   "use_when": "مقاله تماس زودرس را تشخیص بدهد یا حذفش کند.",
+   "aliases": [
+    "premature contact",
+    "تماس زودهنگام",
+    "کنتاکت زودرس",
+    "prematurity",
+    "پریماچوریتی",
+    "تماس پیش رس"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "insight/insight-1",
+    "photocast/episode-2",
+    "insight/insight-104",
+    "chairside/chairside-74"
    ]
   },
   {
@@ -11568,30 +11599,6 @@
     "insight/insight-11",
     "insight/insight-45",
     "sharehub/share-12"
-   ]
-  },
-  {
-   "key": "تماس_زودرس",
-   "tag": "#تماس_زودرس",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "Premature contact — تماسی که زودتر از بقیه می‌نشیند و مسیر بسته شدن فک را منحرف می‌کند.",
-   "use_when": "مقاله تماس زودرس را تشخیص بدهد یا حذفش کند.",
-   "aliases": [
-    "premature contact",
-    "تماس زودهنگام",
-    "کنتاکت زودرس",
-    "prematurity",
-    "پریماچوریتی",
-    "تماس پیش رس"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "insight/insight-1",
-    "photocast/episode-2",
-    "insight/insight-104"
    ]
   },
   {
