@@ -313,6 +313,29 @@ function fitBubble(id) {
 const FLOOR_Y = 1380;   // characters standing: place(root, x, 1190); seated on a set chair: y 1095 with legs(id,80)
 const tiles = (x0, y0, w, h, step, col) => { let s = ''; for (let x = x0; x <= x0 + w; x += step) s += `<line x1="${x}" y1="${y0}" x2="${x}" y2="${y0 + h}" stroke="${col}" stroke-width="4"/>`; for (let y = y0; y <= y0 + h; y += step) s += `<line x1="${x0}" y1="${y}" x2="${x0 + w}" y2="${y}" stroke="${col}" stroke-width="4"/>`; return s; };
 const floor = (x0, w, c1, c2) => `<rect x="${x0}" y="${FLOOR_Y}" width="${w}" height="700" fill="${c1}"/><rect x="${x0}" y="${FLOOR_Y}" width="${w}" height="14" fill="${OL}" opacity=".7"/>` + [1, 2, 3, 4].map(i => `<line x1="${x0}" y1="${FLOOR_Y + i * 95}" x2="${x0 + w}" y2="${FLOOR_Y + i * 95}" stroke="${c2}" stroke-width="5"/>`).join('');
+// the owl: staring narrator of dark, Blind-Owl style scenes (panoramic clip). Root at feet; perched on a ledge
+// at its y. Draw owl(id) once, then call owlAt every frame; op(id,0) hides it.
+const owl = id => `<g id="${id}" opacity="0"><radialGradient id="${id}gl"><stop offset="0" stop-color="#fff6d8" stop-opacity=".9"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></radialGradient><circle cx="0" cy="-90" r="170" fill="url(#${id}gl)" opacity=".35"/><g id="${id}b">
+ <g id="${id}wL"><path d="M-40 -110 Q-150 -150 -170 -60 Q-120 -80 -40 -40Z" fill="#5e5144" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/></g>
+ <g id="${id}wR"><path d="M40 -110 Q150 -150 170 -60 Q120 -80 40 -40Z" fill="#5e5144" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/></g>
+ <path d="M-46 -150 L-34 -186 L-14 -158Z M46 -150 L34 -186 L14 -158Z" fill="#6f6152" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/>
+ <ellipse cx="0" cy="-80" rx="60" ry="82" fill="#6f6152" stroke="${OL}" stroke-width="8"/>
+ <ellipse cx="0" cy="-48" rx="38" ry="46" fill="#cbb995" stroke="${OL}" stroke-width="5"/>
+ <path d="M-20 -60 l8 8 8 -8 M4 -60 l8 8 8 -8 M-12 -36 l8 8 8 -8 M8 -36 l8 8 8 -8" fill="none" stroke="#8a7658" stroke-width="4" stroke-linecap="round"/>
+ <circle cx="-26" cy="-118" r="31" fill="#e8dcc6" stroke="${OL}" stroke-width="6"/><circle cx="26" cy="-118" r="31" fill="#e8dcc6" stroke="${OL}" stroke-width="6"/>
+ <circle cx="-26" cy="-118" r="20" fill="#f2c94c" stroke="${OL}" stroke-width="5"/><circle cx="26" cy="-118" r="20" fill="#f2c94c" stroke="${OL}" stroke-width="5"/>
+ <circle cx="-26" cy="-118" r="11" fill="${OL}"/><circle cx="26" cy="-118" r="11" fill="${OL}"/><circle cx="-30" cy="-123" r="3.5" fill="#fff"/><circle cx="22" cy="-123" r="3.5" fill="#fff"/>
+ <g id="${id}bl"><path d="M-8 -96 L8 -96 L0 -80Z" fill="#c98a2e" stroke="${OL}" stroke-width="4" stroke-linejoin="round"/></g>
+ <path d="M-10 -100 L10 -100 L0 -84Z" fill="#e0a526" stroke="${OL}" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M-22 0 l-8 10 M-22 0 l0 12 M-22 0 l8 10 M22 0 l-8 10 M22 0 l0 12 M22 0 l8 10" stroke="#e0a526" stroke-width="6" stroke-linecap="round"/></g></g>`;
+// T = clip time, lv = voice level 0..1 for the beak (voiceLevel(T, iv), or 0 when the owl is silent), fly = flapping wings
+function owlAt(id, x, y, s, T, lv = 0, fly = false) {
+  op(id, 1); place(id, x, y, s, fly ? Math.sin(T * 3) * 4 : Math.sin(T * .7) * 3);
+  tf(id + 'bl', `translate(0 ${lv * 14})`);
+  const w = fly ? Math.sin(T * 13) * 40 : 0; op(id + 'wL', fly ? 1 : 0); op(id + 'wR', fly ? 1 : 0);
+  tf(id + 'wL', `rotate(${w} -40 -80)`); tf(id + 'wR', `rotate(${-w} 40 -80)`);
+  tf(id + 'b', `translate(0 ${fly ? Math.sin(T * 13 + 1) * 6 : 0})`);
+}
 // wall clock prop; hands ids p+'h' (hour) and p+'m' (minute), turned with clockAt(p, hourDeg, minDeg)
 const wallClock = (p,x,y,r=70)=>`<g transform="translate(${x} ${y})"><circle r="${r}" fill="#f4f0e6" stroke="${OL}" stroke-width="9"/>${[...Array(12)].map((_,i)=>`<line x1="0" y1="${-r+10}" x2="0" y2="${-r+20}" stroke="${OL}" stroke-width="5" transform="rotate(${i*30})"/>`).join('')}<line id="${p}h" x1="0" y1="0" x2="0" y2="${-r*.5}" stroke="${OL}" stroke-width="9" stroke-linecap="round"/><line id="${p}m" x1="0" y1="0" x2="0" y2="${-r*.78}" stroke="${OL}" stroke-width="6" stroke-linecap="round"/><circle r="7" fill="${OL}"/></g>`;
 function clockAt(p, hDeg, mDeg) { tf(p + 'h', `rotate(${hDeg})`); tf(p + 'm', `rotate(${mDeg})`); }
