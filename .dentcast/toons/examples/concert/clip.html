@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../toon-style.css">
+</head>
+<body>
+<div id="st">
+<svg id="v" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<div id="chip"></div>
+<div id="cap"></div>
+<div id="fade"></div>
+</div>
+<script src="../../toon-engine.js"></script>
+<script src="words.js"></script>
+<script src="beats.js"></script>
+<script>
+// ===== timing (song: 76.4 s; Dentiwood card after it) =====
+const LT=16.94, SONG=76.4, END=80.2, BEAT=0.47, B0=0.12;
+// beats and loudness measured from the song itself (beats.js)
+function bi(t){let lo=0,hi=BEATS.length-1;if(t<BEATS[0])return -1;while(lo<hi){const m=(lo+hi+1)>>1;if(BEATS[m]<=t)lo=m;else hi=m-1;}return lo;}
+const bp=t=>{const i=bi(t);if(i<0)return 0;const a=BEATS[i],b=BEATS[i+1]||a+BEAT;return cl((t-a)/(b-a));};
+const lv=t=>LOUD[Math.max(0,Math.min(LOUD.length-1,Math.round(t*30)))];
+const on=t=>ONS[Math.max(0,Math.min(ONS.length-1,Math.round(t*30)))];
+const hit=t=>Math.pow(1-bp(t),3)*(.3+.7*lv(t));     // 1 on a loud beat, decays; small in quiet parts
+// captions: [start, text, key word]; null text hides the box
+const CAPS=[[0,null],[2.0,'ضربان سنگین درام','درام'],[4.5,'تیغ تیز گیتار','گیتار'],[INTRO3,'تو شلوغی این همه صدا','شلوغی'],
+ [INTRO4,'یه صدای واقعی هست که می‌مونه','واقعی'],[LT,'دنت‌کست!','دنت‌کست'],[21.4,null],
+ [32.6,'نه حرف اضافه، نه شعار توخالی','توخالی'],[36.7,'از مقاله تا یونیت، فقط حرف حسابی','یونیت'],
+ [40.24,'هر اپیزود، یه گره باز می‌کنه','گره'],[43.92,'ذهن حرفه‌ای رو بیدار می‌کنه','بیدار'],
+ [47.92,'دنت‌کست!','دنت‌کست'],[49.3,'صدای بی‌پرده و دقیق','دقیق'],[51.72,'دنت‌کست!','دنت‌کست'],
+ [52.7,'توی مسیر واقعی تحقیق','تحقیق'],[55.28,'گوش بده، فکر کن، محکم بایست','محکم'],[59.22,'دنت‌کست!','دنت‌کست'],
+ [60.0,'همیشه یک قدم جلوتر از بقیه','جلوتر'],[65.6,'دنت‌کست!','دنت‌کست'],[67.6,null],[69.7,'گوش کن!','گوش کن'],[72.6,null]];
+let _cap='';
+function setCap(t){let c=CAPS[0];for(const x of CAPS)if(t>=x[0])c=x;const el=$('cap');
+ if(!c[1]){el.innerHTML='';_cap='';return;}
+ if(_cap!==c[1]){el.innerHTML=`<span class="box" style="white-space:nowrap">${c[1].replace(c[2],`<b>${c[2]}</b>`)}</span>`;_cap=c[1];
+  const bx=el.firstChild,w=bx.offsetWidth;if(w>860)bx.style.fontSize=Math.floor(56*860/w)+'px';}
+ el.firstChild.style.transform=`scale(${.9+.1*back(P(t,c[0],c[0]+.18))})`;}
+// captain's mouth: open on each sung word (no real lip sync)
+function sing(t){for(const [a,b] of WORDS)if(t>=a&&t<=b){const p=(t-a)/Math.max(.08,b-a);return mouthOpen(.35+.65*Math.sin(Math.PI*p));}return '';}
+
+// ===== props =====
+const guitar=`<g transform="scale(-1 1)"><g transform="translate(20 -62) rotate(28)">
+ <rect x="-250" y="-9" width="200" height="18" rx="4" fill="#6b4a2f" stroke="${OL}" stroke-width="6"/>
+ ${[-210,-180,-150,-120,-90].map(x=>`<line x1="${x}" y1="-9" x2="${x}" y2="9" stroke="#e8dcc6" stroke-width="3"/>`).join('')}
+ <path d="M-250 -14 L-300 -22 L-300 22 L-250 14Z" fill="#2b2b33" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/>
+ <path d="M-60 -34 Q-40 -64 0 -50 Q30 -80 70 -54 Q104 -30 92 6 Q104 44 70 60 Q30 82 0 52 Q-40 66 -60 36 Q-74 0 -60 -34Z" fill="#d9534f" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/>
+ <rect x="-10" y="-30" width="18" height="60" rx="4" fill="#2b2b33" stroke="${OL}" stroke-width="4"/><rect x="26" y="-30" width="18" height="60" rx="4" fill="#2b2b33" stroke="${OL}" stroke-width="4"/>
+ <rect x="56" y="-22" width="14" height="44" rx="3" fill="#c9d0d6" stroke="${OL}" stroke-width="4"/>
+ <g id="CPstr">${[-6,-2,2,6].map(y=>`<line x1="-250" y1="${y}" x2="64" y2="${y}" stroke="#f4f4f2" stroke-width="2"/>`).join('')}</g></g></g>`;
+const CAP_GTR={...CAPTAIN,torso:CAPTAIN.torso+guitar};
+const amp=(x,y)=>`<g transform="translate(${x} ${y})"><rect x="-70" y="-140" width="140" height="140" rx="10" fill="#2b2b33" stroke="${OL}" stroke-width="8"/>
+ <rect x="-54" y="-100" width="108" height="84" rx="6" fill="#55565e" stroke="${OL}" stroke-width="5"/>${[-80,-64,-48,-32].map(y=>`<line x1="-50" y1="${y}" x2="50" y2="${y}" stroke="#3b3b42" stroke-width="4"/>`).join('')}
+ ${[-40,-20,0,20,40].map(x=>`<circle cx="${x}" cy="-122" r="6" fill="#e0b43a" stroke="${OL}" stroke-width="3"/>`).join('')}</g>`;
+const micStand=`<line x1="570" y1="1218" x2="570" y2="830" stroke="${OL}" stroke-width="14" stroke-linecap="round"/><line x1="570" y1="1218" x2="570" y2="830" stroke="#9aa3ab" stroke-width="6"/>
+ <line x1="570" y1="840" x2="604" y2="818" stroke="${OL}" stroke-width="10" stroke-linecap="round"/><path d="M500 1218 L570 1190 L640 1218" fill="none" stroke="${OL}" stroke-width="10"/>
+ <g transform="translate(612 814) rotate(30)"><rect x="-24" y="-12" width="44" height="24" rx="12" fill="#55565e" stroke="${OL}" stroke-width="6"/></g>`;
+const drumKit=`<g id="kit">
+ <line x1="880" y1="1218" x2="880" y2="985" stroke="${OL}" stroke-width="8"/><g id="hh"><ellipse cx="880" cy="985" rx="62" ry="12" fill="#e0b43a" stroke="${OL}" stroke-width="6"/></g>
+ <line x1="1190" y1="1218" x2="1190" y2="930" stroke="${OL}" stroke-width="8"/><g id="crash"><ellipse cx="1190" cy="930" rx="74" ry="14" fill="#e0b43a" stroke="${OL}" stroke-width="6"/></g>
+ <circle cx="1030" cy="1130" r="88" fill="#f4f0e6" stroke="${OL}" stroke-width="10"/><circle cx="1030" cy="1130" r="66" fill="#112b48" stroke="${OL}" stroke-width="5"/>
+ <text x="1030" y="1145" font-size="34" fill="#f2d27a" text-anchor="middle">دنت‌کست</text>
+ <rect x="920" y="1040" width="90" height="46" rx="8" fill="#d9534f" stroke="${OL}" stroke-width="7"/><ellipse cx="965" cy="1040" rx="45" ry="11" fill="#f4f0e6" stroke="${OL}" stroke-width="6"/>
+ <rect x="1060" y="1010" width="80" height="50" rx="8" fill="#d9534f" stroke="${OL}" stroke-width="7"/><ellipse cx="1100" cy="1010" rx="40" ry="10" fill="#f4f0e6" stroke="${OL}" stroke-width="6"/></g>`;
+const sticks=`<line id="stL" stroke="#e8c48a" stroke-width="9" stroke-linecap="round"/><line id="stR" stroke="#e8c48a" stroke-width="9" stroke-linecap="round"/>`;
+const phone=id=>`<g id="${id}"><rect x="-17" y="-28" width="34" height="56" rx="7" fill="#2b2b33" stroke="${OL}" stroke-width="5"/><rect x="-11" y="-20" width="22" height="36" rx="3" fill="#8fd0ea"/></g>`;
+const car=`<g id="car"><path d="M-170 0 L-170 -60 Q-160 -80 -120 -82 L-80 -130 L70 -130 L120 -82 Q170 -80 170 -50 L170 0Z" fill="#e0b43a" stroke="${OL}" stroke-width="9" stroke-linejoin="round"/>
+ <path d="M-66 -120 L-26 -120 L-26 -86 L-96 -86Z M-10 -120 L60 -120 L96 -86 L-10 -86Z" fill="#9fd0e6" stroke="${OL}" stroke-width="6"/>
+ <circle cx="-100" cy="4" r="34" fill="#2b2b33" stroke="${OL}" stroke-width="8"/><circle cx="-100" cy="4" r="12" fill="#c9d0d6"/><circle cx="104" cy="4" r="34" fill="#2b2b33" stroke="${OL}" stroke-width="8"/><circle cx="104" cy="4" r="12" fill="#c9d0d6"/></g>`;
+// DentCast sign over the stage: dark until 19 s, then lit
+const banner=`<g><rect x="400" y="400" width="500" height="160" rx="24" fill="#1d1b22" stroke="${OL}" stroke-width="9"/>
+ <line x1="480" y1="260" x2="480" y2="400" stroke="${OL}" stroke-width="7"/><line x1="820" y1="260" x2="820" y2="400" stroke="${OL}" stroke-width="7"/>
+ <text x="650" y="512" font-size="104" fill="#3a3f4a" text-anchor="middle">دنت‌کست</text>
+ <g id="banOn" opacity="0"><rect x="400" y="400" width="500" height="160" rx="24" fill="#112b48" stroke="#5fc9a4" stroke-width="9"/>
+ <text x="650" y="512" font-size="104" fill="#f2d27a" stroke="#fff6c8" stroke-width="2" text-anchor="middle" filter="url(#glow)">دنت‌کست</text></g></g>`;
+const beams=`<g id="beams" opacity="0"><path d="M470 560 L330 1218 L640 1218 L530 560Z" fill="url(#beam)" opacity=".55"/><path d="M770 560 L700 1218 L1010 1218 L830 560Z" fill="url(#beam)" opacity=".55"/></g>`;
+const stage=`<rect x="380" y="1218" width="900" height="190" fill="#3a3340" stroke="${OL}" stroke-width="9"/><rect x="370" y="1206" width="920" height="22" rx="6" fill="#5a4f60" stroke="${OL}" stroke-width="7"/>
+ ${[480,600,720,840,960,1080,1200].map(x=>`<line x1="${x}" y1="1228" x2="${x}" y2="1408" stroke="#2b2630" stroke-width="5"/>`).join('')}`;
+// pop-up icons for «از مقاله تا یونیت» (screen space)
+const papersIcon=`<g id="icP" opacity="0"><circle r="120" fill="#fff6e0" stroke="${OL}" stroke-width="9"/>${[[-30,26,-8],[-8,8,4],[14,-12,-5]].map(([x,y,r])=>`<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-48" y="-60" width="96" height="120" rx="6" fill="#fff" stroke="${OL}" stroke-width="6"/>${[-36,-18,0,18].map(yy=>`<line x1="-30" y1="${yy}" x2="30" y2="${yy}" stroke="#9fb0bc" stroke-width="6"/>`).join('')}</g>`).join('')}</g>`;
+const unitIcon=`<g id="icU" opacity="0"><circle r="120" fill="#fff6e0" stroke="${OL}" stroke-width="9"/>
+ <path d="M-70 40 L40 40 L70 -10 L84 -4 L56 56 L-70 56Z" fill="#5fc9a4" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/><rect x="-14" y="56" width="20" height="34" fill="#9aa3ab" stroke="${OL}" stroke-width="5"/><rect x="-50" y="86" width="92" height="14" rx="4" fill="#9aa3ab" stroke="${OL}" stroke-width="5"/>
+ <path d="M-60 -80 Q-20 -96 10 -70" fill="none" stroke="${OL}" stroke-width="8"/><ellipse cx="14" cy="-60" rx="30" ry="18" fill="#f2d27a" stroke="${OL}" stroke-width="6"/><path d="M-6 -40 L-30 20 L60 20 L34 -40Z" fill="#fff6c8" opacity=".6"/></g>`;
+
+// ===== world =====
+const AUD=[['DR',DR_ASGHAR,'دکتر اصغر',230],['MA',MAHMOUD,'آقا محمود',470],['SO',SOLTAN,'سلطان',720],['AB',ABBAS,'عباس آقا',960]];
+const EXT=[['X1',EXTRA_PLAIN],['X2',EXTRA_HOODIE],['X3',{...EXTRA_PLAIN,shirt:'#7a5fa8'}]];
+let S=SVG_DEFS.replace('</defs>',`<filter id="glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>`);
+S+=`<g id="s0"><g id="c0">${SET.street()}<rect x="-400" y="2000" width="3400" height="1600" fill="#4a4a50"/><rect id="dusk" x="-400" y="0" width="3400" height="3600" fill="#1a1640" opacity=".45"/>
+ ${banner}${stage}${beams}${amp(460,1218)}
+ <g id="ARroot">${person('AR',ARSHAM)}${nameTag('آرشام',70,-400)}</g>${drumKit}${sticks}
+ <g id="CProot">${person('CP',CAP_GTR)}${nameTag('کاپیتان دنت‌کست',0,-390)}</g>${micStand}
+ ${EXT.map(([id,o])=>`<g id="${id}root">${person(id,o)}${phone(id+'ph')}</g>`).join('')}
+ ${AUD.map(([id,o,n])=>`<g id="${id}root">${person(id,o)}${id==='SO'?soltanDrill('drS'):''}${phone(id+'ph')}${nameTag(n)}</g>`).join('')}
+ ${bubble('bS','چشم آقا',600,820,66,720)}${bubble('bA','سنگین باش',800,470,66,1000)}
+ ${car}<g id="honkG">${burst('honk','بوق!')}</g><g id="stompG">${burst('stomp','بوم!')}</g><g id="crashG">${burst('dang','دنگ!')}</g>
+</g></g>
+<g transform="translate(250 430)">${papersIcon}</g><g transform="translate(840 430)">${unitIcon}</g>
+<rect id="flash" x="0" y="0" width="1080" height="1920" fill="#fff6c8" opacity="0"/>
+<g id="dwG" opacity="0">${dentwoodCard('dw')}</g>${ctaBanner('cta',['اینو بفرست برای اون همکارت','که فقط با علم قانع میشه'])}`;
+$('v').innerHTML=S;
+AUD.forEach(([id])=>place(id+'root',-900,1420));EXT.forEach(([id])=>place(id+'root',-900,1420));
+
+// ===== shots: [start, name] =====
+const SH=[[0,'open'],[8,'busy'],[INTRO4,'turn'],[LT,'lights'],[22,'dance'],[27,'line'],[32.6,'verse'],[40.24,'drums'],[43.92,'soltan'],[45.6,'verse'],
+ [47.92,'chorus'],[55.28,'moves'],[59.22,'pull'],[65.8,'close'],[67.5,'freeze'],[69.6,'listen'],[72.6,'sign'],[SONG,'card']];
+const W=[720,1060,.74,760];
+
+function band(a,t,mood){                        // a = animation time (frozen in the freeze shot)
+ place('CProot',700,1030);legs('CP',170);
+ tf('CP_head',`rotate(${hit(a)*9-3} 0 -170)`);
+ const st=hit(a)*(a>0.5?1:0);
+ arm('CP','L',-40,-48-st*40,1);arm('CP','R',165,-150+Math.sin(a*1.3)*5,-1);
+ tf('CPstr',`translate(0 ${Math.sin(a*90)*1.6*st})`);
+ F('CP',mood||'proud',.6,.1,sing(t));
+ // Arsham on drums, alternating hands on the beat
+ place('ARroot',1030,1030,1.15);legs('AR',170);
+ const hL=Math.pow(Math.abs(Math.cos(Math.PI*bp(a))),4),hR=Math.pow(Math.abs(Math.sin(Math.PI*bp(a))),4);
+ const up=20+55*lv(a),L=[-60,-10-up*(1-hL)],R=[66,-20-up*(1-hR)];
+ arm('AR','L',L[0],L[1],1);arm('AR','R',R[0],R[1],-1);F('AR','sus',-.3,.4);
+ tf('AR_head',`rotate(${hit(a)*7-2} 0 -170)`);
+ const w=(p,dx)=>[1030+p[0]*1.15,1030+p[1]*1.15,1030+(p[0]+dx)*1.15,1030+(p[1]-62)*1.15];
+ const l=w(L,-28),r=w(R,30);at('stL','x1',l[0]);at('stL','y1',l[1]);at('stL','x2',l[2]);at('stL','y2',l[3]);
+ at('stR','x1',r[0]);at('stR','y1',r[1]);at('stR','x2',r[2]);at('stR','y2',r[3]);
+ tf('crash',`rotate(${on(a)*10} 1190 930)`);tf('hh',`translate(0 ${hL*4})`);
+}
+function movesPose(id,x,t){
+ if(t<56.3){const k=eo(P(t,55.28,55.58));arm(id,'R',lerp(70,108,k),lerp(-30,-262,k),-1);arm(id,'L',-70,-30,1);F(id,'think',.9,-.2);}
+ else if(t<58.48){const k=eo(P(t,56.3,56.6));arm(id,'R',lerp(108,58,k),lerp(-262,-300,k),-1);arm(id,'L',-70,-30,1);F(id,'think',0,-.8);}
+ else{const k=P(t,58.48,58.63),up=Math.sin(Math.PI*P(t,58.33,58.63));legs(id,170,0,0);
+  setStk(id+'_lgR',[[24,-4],[28,170-up*40]]);tf(id+'_shR',`translate(0 ${-up*40})`);
+  place(id+'root',x,1420-4*Math.sin(Math.PI*k));arm(id,'R',72,-40,-1);arm(id,'L',-72,-40,1);F(id,'proud',0,0);}
+}
+// before the lights: selfies, scrolling, staring; at 19 s phones fly up
+// opening hook: سلطان «plays» his drill like a guitar, goes for the stage, Arsham glares, he backs off
+// new opening: handstand helicopter, Arsham «سنگین باش», «چشم آقا», then his late, clumsy dance
+function soltanBreak(t){
+ const x=720,flip=eio(P(t,5.2,5.7)),h=hit(t);
+ legs('SO',170);tf('SO_head','');
+ if(flip<1){const th=t*Math.PI*2/(2*BEAT)*(flip>0?0:1),sx=Math.cos(th),sxx=Math.sign(sx||1)*Math.max(.3,Math.abs(sx));
+  const y=lerp(1228,1420,flip),rot=lerp(180,360,flip)+(flip>0?0:Math.sin(th*2)*6);
+  tf('SOroot',`translate(${x} ${y}) rotate(${rot}) scale(${flip>0?1:sxx} 1)`);
+  const sp=flip>0?0:1,lx=Math.sin(th)*160*sp,ly=lerp(150,170,flip);
+  setStk('SO_lgL',[[-24,-4],[-28*(1-sp)+lx,ly]]);setStk('SO_lgR',[[24,-4],[28*(1-sp)-lx,ly]]);
+  tf('SO_shL',`translate(${-28*(1-sp)+lx+28} ${ly-170})`);tf('SO_shR',`translate(${28*(1-sp)-lx-28} ${ly-170})`);
+  arm('SO','L',lerp(-90,-70,flip),lerp(-385,-30,flip),1);arm('SO','R',lerp(90,70,flip),lerp(-385,-30,flip),-1);
+  F('SO',t<4.4?'happy':'shock',0,0);}
+ else{const L=hit(t-.24),wob=Math.sin(Math.PI*bp(t-.24));     // a quarter beat late, too big
+  if(t<6.6){place('SOroot',x,1420);arm('SO','L',-70,-30,1);arm('SO','R',70,-30,-1);F('SO','worried',.7,-.7);}
+  else{place('SOroot',x+wob*26,1420-L*22,1,-wob*7);legs('SO',170,wob*.3,0);
+   arm('SO','L',-120,-60-L*230,1);arm('SO','R',120,-290+L*230,-1);tf('SO_head',`rotate(${wob*16} 0 -170)`);F('SO','happy',-wob*.6,-.3);}}
+ const sb=t>5.7&&t<6.7;op('bS',sb?1:0);if(sb)fitBubble('bS');
+ const sa=t>4.4&&t<5.6;op('bA',sa?1:0);if(sa)fitBubble('bA');
+}
+// verse hook (video now starts at 31.96 s): handstand helicopter, Arsham «سنگین باش», «چشم آقا», late clumsy dance
+const VH=[16.8,27.0];
+function verseHook(t){
+ const x=720,flip=eio(P(t,21.2,21.7));
+ legs('SO',170);tf('SO_head','');
+ if(flip<1){const spin=t<20.6,th=t*Math.PI/BEAT,sx=Math.cos(th),sxx=spin?Math.sign(sx||1)*Math.max(.3,Math.abs(sx)):1;
+  tf('SOroot',`translate(${x} ${lerp(1228,1420,flip)}) rotate(${lerp(180,360,flip)+(spin?Math.sin(th*2)*6:0)}) scale(${sxx} 1)`);
+  const lx=spin?Math.sin(th)*160:lerp(110,0,flip),ly=lerp(150,170,flip);
+  setStk('SO_lgL',[[-24,-4],[-lx-28*(1-Math.abs(lx)/160),ly]]);setStk('SO_lgR',[[24,-4],[lx+28*(1-Math.abs(lx)/160),ly]]);
+  tf('SO_shL',`translate(${-lx-28*(1-Math.abs(lx)/160)+28} ${ly-170})`);tf('SO_shR',`translate(${lx+28*(1-Math.abs(lx)/160)-28} ${ly-170})`);
+  arm('SO','L',lerp(-90,-70,flip),lerp(-385,-30,flip),1);arm('SO','R',lerp(90,70,flip),lerp(-385,-30,flip),-1);
+  F('SO',spin?'happy':'shock',0,0);}
+ else if(t<22.9){place('SOroot',x,1420);arm('SO','L',-70,-30,1);arm('SO','R',70,-30,-1);F('SO','worried',.7,-.7);}
+ else{const L=hit(t-.24),wob=Math.sin(Math.PI*bp(t-.24));
+  place('SOroot',x+wob*26,1420-L*22,1,-wob*7);legs('SO',170,wob*.3,0);
+  arm('SO','L',-120,-60-L*230,1);arm('SO','R',120,-290+L*230,-1);tf('SO_head',`rotate(${wob*16} 0 -170)`);F('SO','happy',-wob*.6,-.3);}
+ const sb=t>21.8&&t<22.8;op('bS',sb?1:0);if(sb)fitBubble('bS');
+ const sa=t>20.6&&t<21.8;op('bA',sa?1:0);if(sa)fitBubble('bA');
+ if(t>=20.5&&t<21.9){arm('AR','L',-60,-10,1);arm('AR','R',66,-20,-1);tf('AR_head','rotate(-6 0 -170)');F('AR','sus',-1,1);}
+ AUD.forEach(([id,o,n,xx],i)=>{if(id==='SO')return;const ars=t>20.6&&t<22.9;if(ars)F(id,'shock',.9,-.9);});
+}
+function soltanIntro(t){
+ const x=720,y=1420,go=eio(P(t,5.9,6.6)),back_=eio(P(t,7.2,7.95)),k=go*(1-back_),h=hit(t);
+ place('SOroot',lerp(x,690,k),lerp(y,1345,k),1,0);legs('SO',170,(go>0&&go<1)||(back_>0&&back_<1)?Math.sin(t*14)*.3:0,t*14);
+ if(t<5.9){const up=eio(P(t,4.9,5.3)),dw=Math.sin(Math.PI*bp(t)*2)*(10+16*up);
+  tf('SO_head',`rotate(${dw} 0 -170)`);
+  drillAt('drS',t,lerp(-40,-80,up),lerp(-60,-330,up),lerp(-32,-14,up),lerp(2.1,1.9,up));
+  arm('SO','L',lerp(-30,-70,up),lerp(-48,-318,up)-h*28*(1-up),1);arm('SO','R',lerp(128,120,up),lerp(-165,-380,up),-1);
+  F('SO',up>.5?'relief':'happy',0,.3);}
+ else{op('drS',1);place('drS',-30,-40,1.3,70);tf('SO_head','');arm('SO','L',-30,-40,1);arm('SO','R',60,-30,-1);
+  F('SO',t<6.7?'proud':'worried',t<6.7?-.2:.6,-.9);}
+ const sb=t>6.9&&t<7.9;op('bS',sb?1:0);if(sb)fitBubble('bS');
+}
+function early(t){AUD.forEach(([id,o,n,x],i)=>{
+ place(id+'root',x,1420);legs(id,170);tf(id+'_head','');
+ const toss=P(t,LT,LT+.8);op(id+'ph',toss<1?1-P(t,LT+.5,LT+.8):0);
+ if(t<8.1){ if(id==='SO'){op(id+'ph',0);soltanBreak(t);}
+  else{const d=Math.sign(720-x),hx=d*125;if(d>0){arm(id,'R',hx,-235,-1);arm(id,'L',-70,-30,1);}else{arm(id,'L',hx,-235,1);arm(id,'R',70,-30,-1);}
+   place(id+'ph',hx,-255);F(id,t>4.3&&t<6.6?'shock':(i%2?'proud':'happy'),t>4.3&&t<5.6?.9:d*.9,-.4);} }
+ else if(t<INTRO4){arm(id,'R',30,-190,-1);arm(id,'L',-50,-60,1);place(id+'ph',30,-200);F(id,'neutral',-.1,.9);}
+ else if(t<LT){const k=eo(P(t,INTRO4+i*.3,INTRO4+i*.3+.4));arm(id,'R',lerp(30,70,k),lerp(-190,-40,k),-1);arm(id,'L',-70,-30,1);place(id+'ph',lerp(30,70,k),lerp(-200,-40,k));F(id,k>.5?'shock':'neutral',k>.5?(700-x)/300:-.1,k>.5?-.8:.9);}
+ else{const k=hit(t);arm(id,'R',60,-320+40*k,-1);arm(id,'L',-60,-320+40*k,1);place(id+'ph',60,-340-900*eo(toss));F(id,'happy',.3,-.6);}
+});}
+// سلطان: the odd one out (bandari, helicopter, always a beat late)
+function soltanPose(a,t,name){
+ const x=720,y=1420;
+ if(t<LT||name==='lights')return;
+ const bandari=['dance','line','chorus'].includes(name), heli=['pull','freeze','close','listen','sign'].includes(name)||(name==='soltan'&&t>44.8);
+ if(bandari){const sw=Math.sin(Math.PI*a/BEAT),sh=Math.sin(2*Math.PI*a/(BEAT/2));
+  place('SOroot',x+sw*22,y+30-hit(a)*12,1.06,sh*4);legs('SO',170,sw*.18,0);
+  const wg=Math.cos(a*26)*10;arm('SO','L',-125+wg,-305+Math.sin(a*26)*8,1);arm('SO','R',125-wg,-305-Math.sin(a*26)*8,-1);
+  tf('SO_head',`rotate(${-sw*9} 0 -170)`);F('SO','happy',-sw*.5,-.3);return;}
+ if(heli){const th=2*Math.PI*a/(2*BEAT),ph=a*15;
+  place('SOroot',x,y+20-hit(a)*10,1.06,Math.sin(th)*5);legs('SO',170,.12,0);
+  tf('SO_head',`translate(${Math.cos(th)*16} ${Math.sin(th)*12}) rotate(${Math.sin(th)*28} 0 -170)`);
+  arm('SO','R',Math.cos(ph)*95,-410+Math.sin(ph)*22,-1);arm('SO','L',-125,-110,1);F('SO','relief',0,0);return;}
+ if(name==='moves'){place('SOroot',x,y);legs('SO',170);tf('SO_head','');
+  if(t<55.98){arm('SO','R',70,-30,-1);arm('SO','L',-70,-30,1);F('SO','confused',-.8,-.2);}
+  else{movesPose('SO',x,t-.7);F('SO','confused',.6,-.5);}}
+}
+function audience(a,mode,t){                    // mode: 'still' | 'rock' | 'fists' | 'moves'
+ AUD.forEach(([id,o,n,x],i)=>{
+  const bob=mode==='still'?0:hit(a-i*.03)*16;
+  place(id+'root',x,1420-bob);legs(id,170);
+  if(id==='SO'){
+   const A=(mode==='still'?0:mode==='nod'?7:26)*(.4+.6*lv(a));
+   tf('SO_head',`rotate(${Math.sin(Math.PI*bp(a)*2)*A} 0 -170) translate(0 ${Math.abs(Math.sin(Math.PI*bp(a)))*A*.8})`);
+   arm('SO','L',-110,-60+(A>10?-40*hit(a):0),1);arm('SO','R',110,-60+(A>10?-40*hit(a):0),-1);
+   F('SO',A>10?'relief':'proud',0,.4);return;
+  }
+  tf(id+'_head','');
+  if(mode==='fists'){const up=(P(t,48,48.25)-P(t,49.4,49.7))+(P(t,51.8,52.05)-P(t,53.2,53.5)),k=cl(up)*(.85+.15*hit(a));
+   arm(id,'R',lerp(70,40,k),lerp(-30,-330,k),-1);arm(id,'L',-70,-30,1);F(id,k>.3?'happy':'proud',.2,-.6);}
+  else if(mode==='moves')movesPose(id,x,t);
+  else if(mode==='dance'){const b=(bi(a)+i)&1,k=hit(a);place(id+'root',x+Math.sin(Math.PI*a/BEAT+i)*10,1420-k*18);
+   arm(id,'R',70,b?-330+30*k:-40,-1);arm(id,'L',-70,b?-40:-330+30*k,1);F(id,'happy',.2,-.5);}
+  else if(mode==='rock'){const k=hit(a);arm(id,'R',60,-30-180*k*(i%2),-1);arm(id,'L',-60,-30-180*k*((i+1)%2),1);F(id,'happy',.1,-.5);}
+  else{arm(id,'R',70,-30,-1);arm(id,'L',-70,-30,1);F(id,'neutral',0,-.4);}
+ });
+}
+function extras(t){
+ const show=false;EXT.forEach(([id])=>op(id+'root',show?1:0));if(!show)return;
+ const stop=INTRO4,paths=[[-400,300],[1700,640],[-700,1000]],dur=[stop-8,stop-8-.6,stop-8+.3];
+ EXT.forEach(([id],i)=>{const p=P(t,8,8+dur[i]),x=lerp(paths[i][0],paths[i][1],p),mv=p<1;
+  walk(id,x,1420,t+i,mv);
+  const turned=t>=stop+.2+i*.35,cheer=t>=19.1;
+  if(cheer){const k=hit(t);arm(id,'R',60,-320+40*k,-1);arm(id,'L',-60,-320+40*k,1);place(id+'ph',60,-320+40*k);F(id,'happy',.3,-.6);}
+  else if(turned){arm(id,'R',70,-40,-1);arm(id,'L',-70,-30,1);place(id+'ph',70,-40);F(id,'shock',(700-x)/300,-.8);}
+  else{arm(id,'R',30,-190,-1);arm(id,'L',-60,-40,1);place(id+'ph',30,-200);F(id,'neutral',-.1,.9);}
+ });
+}
+
+function render(T){
+ const t=Math.min(T,SONG-.001);let k=0;for(let i=0;i<SH.length;i++)if(T>=SH[i][0])k=i;
+ const name=SH[k][1],lt=T-SH[k][0];
+ setCap(T);chip('');ctaStay('cta',T,20.4,SONG);
+ // card at the end
+ if(name==='card'){op('dwG',1);dentwoodAt('dw',T-SONG);$('fade').style.opacity=1-P(T,SONG,SONG+.35);op('flash',0);$('cap').innerHTML='';return;}
+ op('dwG',0);
+ $('fade').style.opacity=name==='sign'?P(T,75,76.3):(lt<.12&&k>0&&!(T>=VH[0]&&T<VH[1])?(1-lt/.12)*.5:0);
+ const a=t;
+ const lit=t>=LT;op('banOn',lit?.85+.15*hit(a):0);op('beams',lit?.7+.3*hit(a):0);at('dusk','opacity',lit?.3:.45);
+ op('flash',Math.max(P(t,LT+.1,LT+.15)*(1-P(t,LT+.15,LT+.6))*.4,0));
+ op('car',0);op('honkG',0);op('stompG',0);op('crashG',0);op('icP',0);op('icU',0);
+ showNames('s0',name==='line'&&!(T>=VH[0]&&T<VH[1]));
+ band(a,t,name==='lights'?'happy':(name==='listen'?'neutral':'proud'));
+ op('drS',0);op('bS',0);op('bA',0);const inVH=T>=VH[0]&&T<VH[1];
+ if(t>=4.25&&t<5.9){arm('AR','L',-60,-10,1);arm('AR','R',66,-20,-1);tf('AR_head','rotate(-6 0 -170)');F('AR','sus',-1,1);}
+ extras(t);
+ // main four: off stage until they arrive
+ if(t<22)early(t);else AUD.forEach(([id])=>op(id+'ph',0));
+ if(name==='dance')audience(a,'dance',t);
+ else if(name==='line')audience(a,'dance',t);
+ else if(name==='verse'||name==='drums'||name==='soltan')audience(a,name==='soltan'?'rock2':'nod',t);
+ else if(name==='chorus')audience(a,'fists',t);
+ else if(name==='moves')audience(a,'moves',t);
+ else if(name==='pull'||name==='freeze'||name==='close'||name==='listen'||name==='sign')audience(a,'rock',t);
+ soltanPose(a,t,name);
+ if(T>=VH[0]&&T<VH[1])verseHook(t);
+ if(name==='soltan'&&t<=44.8){const A=lerp(10,26,P(t,43.92,44.6))*(.4+.6*lv(a));tf('SO_head',`rotate(${Math.sin(Math.PI*bp(a)*2)*A} 0 -170) translate(0 ${Math.abs(Math.sin(Math.PI*bp(a)))*A*.8})`);F('SO',A>14?'relief':'proud',0,.4);}
+ // camera
+ let C=W;
+ if(name==='open'){const p=eio(P(t,4.1,4.8));C=[lerp(720,800,p),lerp(1320,1000,p),lerp(1.15,.8,p),lerp(800,720,p)];}
+ if(name==='busy')C=[700,1160,.8,700];
+ if(name==='turn'){const p=eio(P(t,INTRO4,LT));C=[700,lerp(1100,820,p),lerp(.85,1.45,p),lerp(700,640,p)];}
+ if(name==='lights')C=[680,820,.9,640];
+ if(name==='dance'){const p=eio(P(t,22,27));C=[720,lerp(1150,1060,p),lerp(.9,.74,p),760];}
+ if(name==='line')C=W;
+ if(name==='verse')C=[690,880,1.25,650];
+ if(name==='drums')C=[1000,850,1.3,760];
+ if(name==='soltan')C=[720,1240,1.4,760];
+ if(name==='chorus')C=W;
+ if(name==='moves')C=[650,1110,.85,740];
+ if(name==='close')C=[700,790,1.8,640];
+ if(name==='pull'){const p=eio(P(t,59.22,65.6));C=[lerp(700,720,p),lerp(950,1060,p),lerp(1.1,.7,p),lerp(700,770,p)];}
+ if(name==='freeze'){const p=P(t,67.5,70);C=[720,1060,lerp(.7,.78,p),770];}
+ if(name==='listen')C=[700,790,1.9,620];
+ if(name==='sign'){const p=eio(P(t,72.6,75));C=[650,lerp(560,480,p),lerp(1.25,1.45,p),620];}
+ if(name==='chorus'||name==='pull'){C=[C[0]+Math.sin(a*40)*3*hit(a),C[1]+Math.cos(a*33)*3*hit(a),C[2],C[3]];}
+ if(T>=VH[0]&&T<VH[1]){const A=[720,1070,.82,770],Bc=[790,1010,.8,730],Cc=[720,1150,.95,780];C=t<20.3?A:t<22.9?(()=>{const p=eio(P(t,20.3,20.8));return A.map((v,j)=>lerp(v,Bc[j],p));})():(()=>{const p=eio(P(t,22.9,23.4));return Bc.map((v,j)=>lerp(v,Cc[j],p));})();}
+ cam('c0',C[0],C[1],C[2],540,C[3]);
+ // extras: car and honk in the busy shot, stomp, crash, icons
+ if(name==='busy'){op('car',1);place('car',lerp(-500,1900,P(t,8.4,11.6)),1720);const h=P(t,9.3,9.5)*(1-P(t,10.3,10.5));op('honkG',h>0?1:0);op('honk',1);place('honkG',lerp(-500,1900,P(t,9.4,9.4))+0,0);place('honkG',lerp(-500,1900,P(9.9,8.4,11.6))+40,1500,.6*back(P(t,9.3,9.55)));}
+ if(name==='moves'&&t>=58.48){op('stompG',1);op('stomp',1);place('stompG',480,1640,.7*back(P(t,58.48,58.73))*(1-P(t,59.0,59.2)));}
+ if(t>=67.5&&t<69.2){op('crashG',1);op('dang',1);place('crashG',1150,820,.75*back(P(t,67.5,67.75))*(1-P(t,68.8,69.2)));}
+ if(name==='verse'){const pp=back(P(t,37.0,37.25))*(1-P(t,40.4,40.7)),pu=back(P(t,37.8,38.05))*(1-P(t,40.4,40.7));
+  op('icP',pp>0?1:0);tf('icP',`scale(${Math.max(.001,pp)})`);op('icU',pu>0?1:0);tf('icU',`scale(${Math.max(.001,pu)})`);}
+}
+window.render=render;window.END=END;
+document.fonts.ready.then(()=>render(0));
+</script>
+</body>
+</html>
