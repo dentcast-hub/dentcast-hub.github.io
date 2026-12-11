@@ -1023,5 +1023,23 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "insight/insight-127": {
+    "queue_ref": "queue/41-insight-anterior-provisional-crown-without-prior-form",
+    "record_sha256": "62bf583f1b0c5de9d62a2cfdab20c49cb49c0f36e69a89b9e56e729a5731cdc2",
+    "installed_at": "2026-12-11",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }
