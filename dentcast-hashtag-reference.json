@@ -264,7 +264,7 @@
     "#اینسایت"
    ],
    "co_tags": [],
-   "count": 142,
+   "count": 143,
    "content_ids": [
     "episodes/episode-122-1",
     "episodes/episode-122-2",
@@ -407,7 +407,8 @@
     "insight/insight-123",
     "insight/insight-124",
     "insight/insight-125",
-    "insight/insight-126"
+    "insight/insight-126",
+    "insight/insight-127"
    ]
   },
   {
@@ -2599,6 +2600,52 @@
    ]
   },
   {
+   "key": "روکش_موقت",
+   "tag": "#روکش_موقت",
+   "domain": null,
+   "words": 2,
+   "definition": "پروویژنالی که فقط یک مرحله‌ی گذرا نیست، بلکه مرجعِ طراحیِ نهایی است.",
+   "use_when": "مقاله نقشِ موقتی را در تعیینِ کارِ نهایی جدی بگیرد.",
+   "aliases": [
+    "provisional",
+    "temporary crown",
+    "پروویژنال",
+    "تمپ",
+    "provisional crown",
+    "provisional restoration",
+    "روکش تمپ",
+    "temp crown",
+    "پرویژنال",
+    "temporary restoration",
+    "رستوریشن موقت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 20,
+   "content_ids": [
+    "episodes/episode-125-2",
+    "insight/insight-2",
+    "insight/insight-12",
+    "insight/insight-19",
+    "insight/insight-21",
+    "chairside/chairside-2",
+    "insight/insight-42",
+    "insight/insight-55",
+    "insight/insight-63",
+    "dentcast-plus/video-8",
+    "insight/insight-77",
+    "sharehub/share-21",
+    "insight/insight-81",
+    "chairside/chairside-39",
+    "insight/insight-88",
+    "insight/insight-95",
+    "sharehub/share-47",
+    "sharehub/share-59",
+    "chairside/chairside-71",
+    "insight/insight-127"
+   ]
+  },
+  {
    "key": "ترمیم_غیرمستقیم",
    "tag": "#ترمیم_غیرمستقیم",
    "domain": "clinical",
@@ -2717,51 +2764,6 @@
     "insight/insight-94",
     "sharehub/share-37",
     "chairside/chairside-45"
-   ]
-  },
-  {
-   "key": "روکش_موقت",
-   "tag": "#روکش_موقت",
-   "domain": null,
-   "words": 2,
-   "definition": "پروویژنالی که فقط یک مرحله‌ی گذرا نیست، بلکه مرجعِ طراحیِ نهایی است.",
-   "use_when": "مقاله نقشِ موقتی را در تعیینِ کارِ نهایی جدی بگیرد.",
-   "aliases": [
-    "provisional",
-    "temporary crown",
-    "پروویژنال",
-    "تمپ",
-    "provisional crown",
-    "provisional restoration",
-    "روکش تمپ",
-    "temp crown",
-    "پرویژنال",
-    "temporary restoration",
-    "رستوریشن موقت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 19,
-   "content_ids": [
-    "episodes/episode-125-2",
-    "insight/insight-2",
-    "insight/insight-12",
-    "insight/insight-19",
-    "insight/insight-21",
-    "chairside/chairside-2",
-    "insight/insight-42",
-    "insight/insight-55",
-    "insight/insight-63",
-    "dentcast-plus/video-8",
-    "insight/insight-77",
-    "sharehub/share-21",
-    "insight/insight-81",
-    "chairside/chairside-39",
-    "insight/insight-88",
-    "insight/insight-95",
-    "sharehub/share-47",
-    "sharehub/share-59",
-    "chairside/chairside-71"
    ]
   },
   {
@@ -3408,6 +3410,42 @@
    ]
   },
   {
+   "key": "دندان_قدامی",
+   "tag": "#دندان_قدامی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "",
+   "use_when": "",
+   "aliases": [
+    "anterior teeth",
+    "دندان جلویی",
+    "دندان های جلو",
+    "anterior tooth",
+    "دندان های قدامی",
+    "دندان انتریور"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 15,
+   "content_ids": [
+    "episodes/episode-147-7",
+    "insight/insight-4",
+    "insight/insight-10",
+    "insight/insight-12",
+    "dentai/dentai-7",
+    "insight/insight-21",
+    "chairside/chairside-4",
+    "insight/insight-28",
+    "chairside/chairside-19",
+    "chairside/chairside-22",
+    "insight/insight-66",
+    "insight/insight-93",
+    "sharehub/share-40",
+    "sharehub/share-48",
+    "insight/insight-127"
+   ]
+  },
+  {
    "key": "فایبر_پست",
    "tag": "#فایبر_پست",
    "domain": "clinical",
@@ -3554,41 +3592,6 @@
     "notecast/episode-6",
     "dentai/dentai-8",
     "dentai/dentai-16"
-   ]
-  },
-  {
-   "key": "دندان_قدامی",
-   "tag": "#دندان_قدامی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "",
-   "use_when": "",
-   "aliases": [
-    "anterior teeth",
-    "دندان جلویی",
-    "دندان های جلو",
-    "anterior tooth",
-    "دندان های قدامی",
-    "دندان انتریور"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 14,
-   "content_ids": [
-    "episodes/episode-147-7",
-    "insight/insight-4",
-    "insight/insight-10",
-    "insight/insight-12",
-    "dentai/dentai-7",
-    "insight/insight-21",
-    "chairside/chairside-4",
-    "insight/insight-28",
-    "chairside/chairside-19",
-    "chairside/chairside-22",
-    "insight/insight-66",
-    "insight/insight-93",
-    "sharehub/share-40",
-    "sharehub/share-48"
    ]
   },
   {
@@ -12006,6 +12009,29 @@
     "episodes/episode-122-6",
     "episodes/episode-140",
     "sharehub/share-52"
+   ]
+  },
+  {
+   "key": "ساخت_روکش_موقت",
+   "tag": "#ساخت_روکش_موقت",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "روش ساختن روکش موقت روی دندان تراش‌خورده یا پست و کور: از کجا فرم بیرونی آن گرفته می‌شود (ماک‌آپ، ایندکس سیلیکونی یا پوتی، شل پیش‌ساخته، روکش قدیمی بیمار) و ماده‌ی موقت چطور داخل آن شکل می‌گیرد.",
+   "use_when": "مطلب تکنیک یا تصمیم ساختن روکش موقت را شرح می‌دهد (منبع فرم، ریلاین، ماده‌ی موقت، چیرساید در برابر لابراتوار)، نه فقط نقش روکش موقت در درمان.",
+   "aliases": [
+    "provisional crown fabrication",
+    "temporary crown fabrication",
+    "ساخت پروویژنال",
+    "ساخت روکش موقط",
+    "موقت ساختن روکش"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "dentcast-plus/video-8",
+    "insight/insight-81",
+    "insight/insight-127"
    ]
   },
   {
@@ -24589,6 +24615,7 @@
   "anterior repositioning splint": "اسپلینت ریپوزیشن",
   "intraradicular reconstruction": "بازسازی ریشه",
   "peri implant tissue phenotype": "peri ایمپلنت phenotype",
+  "provisional crown fabrication": "ساخت روکش موقت",
   "recurrent aphthous stomatitis": "آفت دهان",
   "temporomandibular dysfunction": "tmd",
   "titanium or zirconia abutment": "انتخاب اباتمنت",
@@ -24632,6 +24659,7 @@
   "repair of fractured ceramic": "ریپر سرامیک",
   "restoration decontamination": "پاکسازی سرامیک",
   "supportive periodontal care": "spt",
+  "temporary crown fabrication": "ساخت روکش موقت",
   "چند تا ایمپلنت برای اوردنچر": "تعداد ایمپلنت اوردنچر",
   "airborne particle abrasion": "سندبلاست",
   "buccal upper lower lingual": "قانون bull",
@@ -26665,6 +26693,7 @@
   "مطالعه راسپرینی": "rasperini",
   "مطالعه غیرتجربی": "مطالعه مشاهده ای",
   "مطالعه هم گروهی": "مطالعه کوهورت",
+  "موقت ساختن روکش": "ساخت روکش موقت",
   "موکوزیت ایمپلنت": "موکوزیت پری ایمپلنت",
   "مکالمه با ای آی": "گفتگو با هوش مصنوعی",
   "ناسازگاری قطعات": "سازگاری برند",
@@ -27027,6 +27056,8 @@
   "ریپلنتیشن عمدی": "ری پلنتیشن عمدی",
   "زیرکونیای شفاف": "نسل زیرکونیا",
   "سؤال های بیمار": "سؤال بیمار",
+  "ساخت روکش موقط": "ساخت روکش موقت",
+  "ساخت پروویژنال": "ساخت روکش موقت",
   "ساختار وب سایت": "معماری اطلاعات",
   "ساپورت لب بالا": "ساپورت لب",
   "سایتوتوکسیسیتی": "زیست سازگاری",
