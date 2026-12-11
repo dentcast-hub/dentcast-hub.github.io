@@ -678,3 +678,114 @@ function bulbFlicker(p, t) { op(p + 'bulb', Math.sin(t * 37) > -.2 ? 1 : .25); }
 // twinkle of the gold rings (characters with rings: true, e.g. SAMI): call every frame.
 function bling(id, t) { ['L', 'R'].forEach((sd, i) => { const k = .55 + .45 * Math.abs(Math.sin(t * 5 + i * 1.7)); tf(id + '_sp' + sd, `translate(22 -17) scale(${k.toFixed(2)}) translate(-22 17)`); }); 
   document.querySelectorAll('#' + id + ' .blingC').forEach(e => { const k = .5 + .5 * Math.abs(Math.sin(t * 4 + 2.3)); e.setAttribute('transform', `translate(16 -120) scale(${k.toFixed(2)}) translate(-16 120)`); }); }
+
+// ---------- concert: the DentCast band on stage (music clips; README «کنسرت گروه دنت‌کست») ----------
+// Fixed world layout on top of SET.street(): sign «دنت‌کست» x 400..900 y 400..560 (dark until lit), stage x 380..1280 (top y 1218),
+// two light beams, amp x 460, کاپیتان دنت‌کست at (700,1030) with the guitar, mic stand at x 570, آرشام on drums at (1030,1030) scale 1.15,
+// audience on the road at y 1420: دکتر اصغر 230, آقا محمود 470, سلطان 720 (center, the odd one out), عباس آقا 960.
+// Draw order: SET.concert(p), آرشام, SET.concertKit(p), کاپیتان (CAPTAIN_GUITAR), SET.concertMic(), audience, bubbles.
+// Wide shot: const W=CONCERT_W; cam(c, W[0], W[1], W[2], 540, W[3]) (shots are [fx, fy, zoom, sy]). Every frame: concertLights(p,t,on) and bandAt(t,mood,mouth,p).
+const CONCERT_W = [720, 1060, .74, 760];
+const CONCERT_AUD = [['DR', 'دکتر اصغر', 230], ['MA', 'آقا محمود', 470], ['SO', 'سلطان', 720], ['AB', 'عباس آقا', 960]];
+// guitar on the captain: body on his right hip (viewer's left), neck up to his left hand (viewer's right). Strings id: CPstr.
+const GUITAR = `<g transform="scale(-1 1)"><g transform="translate(20 -62) rotate(28)">
+ <rect x="-250" y="-9" width="200" height="18" rx="4" fill="#6b4a2f" stroke="${OL}" stroke-width="6"/>
+ ${[-210, -180, -150, -120, -90].map(x => `<line x1="${x}" y1="-9" x2="${x}" y2="9" stroke="#e8dcc6" stroke-width="3"/>`).join('')}
+ <path d="M-250 -14 L-300 -22 L-300 22 L-250 14Z" fill="#2b2b33" stroke="${OL}" stroke-width="6" stroke-linejoin="round"/>
+ <path d="M-60 -34 Q-40 -64 0 -50 Q30 -80 70 -54 Q104 -30 92 6 Q104 44 70 60 Q30 82 0 52 Q-40 66 -60 36 Q-74 0 -60 -34Z" fill="#d9534f" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/>
+ <rect x="-10" y="-30" width="18" height="60" rx="4" fill="#2b2b33" stroke="${OL}" stroke-width="4"/><rect x="26" y="-30" width="18" height="60" rx="4" fill="#2b2b33" stroke="${OL}" stroke-width="4"/>
+ <rect x="56" y="-22" width="14" height="44" rx="3" fill="#c9d0d6" stroke="${OL}" stroke-width="4"/>
+ <g id="CPstr">${[-6, -2, 2, 6].map(y => `<line x1="-250" y1="${y}" x2="64" y2="${y}" stroke="#f4f4f2" stroke-width="2"/>`).join('')}</g></g></g>`;
+const CAPTAIN_GUITAR = { ...CAPTAIN, torso: CAPTAIN.torso + GUITAR };
+const phoneProp = id => `<g id="${id}"><rect x="-17" y="-28" width="34" height="56" rx="7" fill="#2b2b33" stroke="${OL}" stroke-width="5"/><rect x="-11" y="-20" width="22" height="36" rx="3" fill="#8fd0ea"/></g>`;
+SET.concert = (p = '') => {
+  let s = SET.street() + `<defs><filter id="${p}glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+ <rect x="-400" y="2000" width="3400" height="1600" fill="#4a4a50"/><rect id="${p}dusk" x="-400" y="0" width="3400" height="3600" fill="#1a1640" opacity=".45"/>`;
+  s += `<g><rect x="400" y="400" width="500" height="160" rx="24" fill="#1d1b22" stroke="${OL}" stroke-width="9"/>
+ <line x1="480" y1="260" x2="480" y2="400" stroke="${OL}" stroke-width="7"/><line x1="820" y1="260" x2="820" y2="400" stroke="${OL}" stroke-width="7"/>
+ <text x="650" y="512" font-size="104" fill="#3a3f4a" text-anchor="middle">دنت‌کست</text>
+ <g id="${p}banOn" opacity="0"><rect x="400" y="400" width="500" height="160" rx="24" fill="#112b48" stroke="#5fc9a4" stroke-width="9"/>
+ <text x="650" y="512" font-size="104" fill="#f2d27a" stroke="#fff6c8" stroke-width="2" text-anchor="middle" filter="url(#${p}glow)">دنت‌کست</text></g></g>`;
+  s += `<rect x="380" y="1218" width="900" height="190" fill="#3a3340" stroke="${OL}" stroke-width="9"/><rect x="370" y="1206" width="920" height="22" rx="6" fill="#5a4f60" stroke="${OL}" stroke-width="7"/>
+ ${[480, 600, 720, 840, 960, 1080, 1200].map(x => `<line x1="${x}" y1="1228" x2="${x}" y2="1408" stroke="#2b2630" stroke-width="5"/>`).join('')}`;
+  s += `<g id="${p}beams" opacity="0"><path d="M470 560 L330 1218 L640 1218 L530 560Z" fill="url(#beam)" opacity=".55"/><path d="M770 560 L700 1218 L1010 1218 L830 560Z" fill="url(#beam)" opacity=".55"/></g>`;
+  s += `<g transform="translate(460 1218)"><rect x="-70" y="-140" width="140" height="140" rx="10" fill="#2b2b33" stroke="${OL}" stroke-width="8"/>
+ <rect x="-54" y="-100" width="108" height="84" rx="6" fill="#55565e" stroke="${OL}" stroke-width="5"/>${[-80, -64, -48, -32].map(y => `<line x1="-50" y1="${y}" x2="50" y2="${y}" stroke="#3b3b42" stroke-width="4"/>`).join('')}
+ ${[-40, -20, 0, 20, 40].map(x => `<circle cx="${x}" cy="-122" r="6" fill="#e0b43a" stroke="${OL}" stroke-width="3"/>`).join('')}</g>`;
+  return s;
+};
+SET.concertKit = (p = '') => `<g id="${p}kit">
+ <line x1="880" y1="1218" x2="880" y2="985" stroke="${OL}" stroke-width="8"/><g id="${p}hh"><ellipse cx="880" cy="985" rx="62" ry="12" fill="#e0b43a" stroke="${OL}" stroke-width="6"/></g>
+ <line x1="1190" y1="1218" x2="1190" y2="930" stroke="${OL}" stroke-width="8"/><g id="${p}crash"><ellipse cx="1190" cy="930" rx="74" ry="14" fill="#e0b43a" stroke="${OL}" stroke-width="6"/></g>
+ <circle cx="1030" cy="1130" r="88" fill="#f4f0e6" stroke="${OL}" stroke-width="10"/><circle cx="1030" cy="1130" r="66" fill="#112b48" stroke="${OL}" stroke-width="5"/>
+ <text x="1030" y="1145" font-size="34" fill="#f2d27a" text-anchor="middle">دنت‌کست</text>
+ <rect x="920" y="1040" width="90" height="46" rx="8" fill="#d9534f" stroke="${OL}" stroke-width="7"/><ellipse cx="965" cy="1040" rx="45" ry="11" fill="#f4f0e6" stroke="${OL}" stroke-width="6"/>
+ <rect x="1060" y="1010" width="80" height="50" rx="8" fill="#d9534f" stroke="${OL}" stroke-width="7"/><ellipse cx="1100" cy="1010" rx="40" ry="10" fill="#f4f0e6" stroke="${OL}" stroke-width="6"/></g>
+ <line id="${p}stL" stroke="#e8c48a" stroke-width="9" stroke-linecap="round"/><line id="${p}stR" stroke="#e8c48a" stroke-width="9" stroke-linecap="round"/>`;
+SET.concertMic = () => `<line x1="570" y1="1218" x2="570" y2="830" stroke="${OL}" stroke-width="14" stroke-linecap="round"/><line x1="570" y1="1218" x2="570" y2="830" stroke="#9aa3ab" stroke-width="6"/>
+ <line x1="570" y1="840" x2="604" y2="818" stroke="${OL}" stroke-width="10" stroke-linecap="round"/><path d="M500 1218 L570 1190 L640 1218" fill="none" stroke="${OL}" stroke-width="10"/>
+ <g transform="translate(612 814) rotate(30)"><rect x="-24" y="-12" width="44" height="24" rx="12" fill="#55565e" stroke="${OL}" stroke-width="6"/></g>`;
+
+// music timing: beats.py writes beats.js (BEATS = beat times, LOUD / ONS = loudness and onset 0..1 at 30 fps). Load it after this file.
+// Every move in a music clip comes from these, never from a fixed tempo: beatHit is 1 on a loud beat and decays, small in quiet parts.
+function beatIdx(t) { if (typeof BEATS === 'undefined' || t < BEATS[0]) return -1; let lo = 0, hi = BEATS.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (BEATS[m] <= t) lo = m; else hi = m - 1; } return lo; }
+function beatLen() { return typeof BEATS === 'undefined' || BEATS.length < 2 ? .5 : (BEATS[BEATS.length - 1] - BEATS[0]) / (BEATS.length - 1); }
+function beatPhase(t) { const i = beatIdx(t); if (i < 0) return 0; const a = BEATS[i], b = BEATS[i + 1] || a + beatLen(); return cl((t - a) / (b - a)); }
+const loudAt = t => typeof LOUD === 'undefined' ? 1 : LOUD[Math.max(0, Math.min(LOUD.length - 1, Math.round(t * 30)))];
+const onsetAt = t => typeof ONS === 'undefined' ? 0 : ONS[Math.max(0, Math.min(ONS.length - 1, Math.round(t * 30)))];
+const beatHit = t => Math.pow(1 - beatPhase(t), 3) * (.3 + .7 * loudAt(t));
+// sung words (from the Whisper word times, README): mouth opens on each word; not real lip sync
+function singMouth(t, words) { for (const [a, b] of words) if (t >= a && t <= b) { const p = (t - a) / Math.max(.08, b - a); return mouthOpen(.35 + .65 * Math.sin(Math.PI * p)); } return ''; }
+// sign, beams and dusk: dark before the band «turns on», lit and pulsing on the beat after
+function concertLights(p, t, on) { op(p + 'banOn', on ? .85 + .15 * beatHit(t) : 0); op(p + 'beams', on ? .7 + .3 * beatHit(t) : 0); at(p + 'dusk', 'opacity', on ? .3 : .45); }
+// the band every frame: captain strums on the beat (mouth = singMouth(...)), آرشام drums with alternating hands, crash swings on onsets
+function bandAt(t, mood = 'proud', mouth = '', p = '') {
+  place('CProot', 700, 1030); legs('CP', 170);
+  tf('CP_head', `rotate(${beatHit(t) * 9 - 3} 0 -170)`);
+  const st = beatHit(t) * (t > .5 ? 1 : 0);
+  arm('CP', 'L', -40, -48 - st * 40, 1); arm('CP', 'R', 165, -150 + Math.sin(t * 1.3) * 5, -1);
+  tf('CPstr', `translate(0 ${Math.sin(t * 90) * 1.6 * st})`);
+  F('CP', mood, .6, .1, mouth);
+  place('ARroot', 1030, 1030, 1.15); legs('AR', 170);
+  const ph = beatPhase(t), hL = Math.pow(Math.abs(Math.cos(Math.PI * ph)), 4), hR = Math.pow(Math.abs(Math.sin(Math.PI * ph)), 4);
+  const up = 20 + 55 * loudAt(t), L = [-60, -10 - up * (1 - hL)], R = [66, -20 - up * (1 - hR)];
+  arm('AR', 'L', L[0], L[1], 1); arm('AR', 'R', R[0], R[1], -1); F('AR', 'sus', -.3, .4);
+  tf('AR_head', `rotate(${beatHit(t) * 7 - 2} 0 -170)`);
+  const w = (q, dx) => [1030 + q[0] * 1.15, 1030 + q[1] * 1.15, 1030 + (q[0] + dx) * 1.15, 1030 + (q[1] - 62) * 1.15];
+  const l = w(L, -28), r = w(R, 30);
+  ['x1', 'y1', 'x2', 'y2'].forEach((k, i) => { at(p + 'stL', k, l[i]); at(p + 'stR', k, r[i]); });
+  tf(p + 'crash', `rotate(${onsetAt(t) * 10} 1190 930)`); tf(p + 'hh', `translate(0 ${hL * 4})`);
+}
+// آرشام stops drumming and glares down at سلطان (with bubble «سنگین باش»)
+function arshamGlare() { arm('AR', 'L', -60, -10, 1); arm('AR', 'R', 66, -20, -1); tf('AR_head', 'rotate(-6 0 -170)'); F('AR', 'sus', -1, 1); }
+// سلطان's dances (he is always the odd one out): x,y = his root on the road
+function soltanBandari(t, x = 720, y = 1420) {
+  const B = beatLen(), sw = Math.sin(Math.PI * t / B), sh = Math.sin(2 * Math.PI * t / (B / 2));
+  place('SOroot', x + sw * 22, y + 30 - beatHit(t) * 12, 1.06, sh * 4); legs('SO', 170, sw * .18, 0);
+  const wg = Math.cos(t * 26) * 10; arm('SO', 'L', -125 + wg, -305 + Math.sin(t * 26) * 8, 1); arm('SO', 'R', 125 - wg, -305 - Math.sin(t * 26) * 8, -1);
+  tf('SO_head', `rotate(${-sw * 9} 0 -170)`); F('SO', 'happy', -sw * .5, -.3);
+}
+// standing «helicopter»: head circles, one arm spins over the head like a rotor
+function soltanHeli(t, x = 720, y = 1420) {
+  const th = 2 * Math.PI * t / (2 * beatLen()), ph = t * 15;
+  place('SOroot', x, y + 20 - beatHit(t) * 10, 1.06, Math.sin(th) * 5); legs('SO', 170, .12, 0);
+  tf('SO_head', `translate(${Math.cos(th) * 16} ${Math.sin(th) * 12}) rotate(${Math.sin(th) * 28} 0 -170)`);
+  arm('SO', 'R', Math.cos(ph) * 95, -410 + Math.sin(ph) * 22, -1); arm('SO', 'L', -125, -110, 1); F('SO', 'relief', 0, 0);
+}
+// handstand helicopter: upside down on his hands, legs spinning on the beat (spin=false holds still); flip 0..1 rolls him back up
+function soltanHandstand(t, x = 720, flip = 0, spin = true) {
+  legs('SO', 170); tf('SO_head', '');
+  const th = t * Math.PI / beatLen(), sx = Math.cos(th), sxx = spin && flip === 0 ? Math.sign(sx || 1) * Math.max(.3, Math.abs(sx)) : 1;
+  tf('SOroot', `translate(${x} ${lerp(1228, 1420, flip)}) rotate(${lerp(180, 360, flip) + (spin && flip === 0 ? Math.sin(th * 2) * 6 : 0)}) scale(${sxx} 1)`);
+  const lx = spin && flip === 0 ? Math.sin(th) * 160 : lerp(110, 0, flip), ly = lerp(150, 170, flip), k = 28 * (1 - Math.abs(lx) / 160);
+  setStk('SO_lgL', [[-24, -4], [-lx - k, ly]]); setStk('SO_lgR', [[24, -4], [lx + k, ly]]);
+  tf('SO_shL', `translate(${-lx - k + 28} ${ly - 170})`); tf('SO_shR', `translate(${lx + k - 28} ${ly - 170})`);
+  arm('SO', 'L', lerp(-90, -70, flip), lerp(-385, -30, flip), 1); arm('SO', 'R', lerp(90, 70, flip), lerp(-385, -30, flip), -1);
+  F('SO', spin ? 'happy' : 'shock', 0, 0);
+}
+// his clumsy dance: a quarter beat late and far too big
+function lateDance(id, t, x, y = 1420) {
+  const L = beatHit(t - .24), wob = Math.sin(Math.PI * beatPhase(t - .24));
+  place(id + 'root', x + wob * 26, y - L * 22, 1, -wob * 7); legs(id, 170, wob * .3, 0);
+  arm(id, 'L', -120, -60 - L * 230, 1); arm(id, 'R', 120, -290 + L * 230, -1); tf(id + '_head', `rotate(${wob * 16} 0 -170)`); F(id, 'happy', -wob * .6, -.3);
+}
