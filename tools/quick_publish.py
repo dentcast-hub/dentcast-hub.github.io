@@ -55,6 +55,21 @@ def check_item(item: dict) -> None:
     landing = item.get('landing')
     if landing and landing.get('file') not in LANDING_FILES:
         raise SystemExit(f"✗ {item.get('id')}: unexpected landing file {landing.get('file')!r} — refusing to write it")
+    paper = item.get('paper')
+    if paper is not None:
+        # A journal-abstract item (Share Hub only): same checks as validatePaper in plus-api.
+        try:
+            ok = (item.get('type') == 'sharehub' and isinstance(paper, dict)
+                  and re.fullmatch(r'[A-Z][A-Z0-9]{1,15}', paper.get('journal') or '')
+                  and re.fullmatch(r'\d{4}-\d{2}-\d{2}', paper.get('date') or '')
+                  and dt.date.fromisoformat(paper['date']))
+        except (ValueError, TypeError, AttributeError):
+            ok = False
+        if not ok:
+            raise SystemExit(f"✗ {item.get('id')}: unexpected paper field {paper!r} in the ledger — refusing to write it")
+        # Its row is the unnumbered paper row, never a numbered review label.
+        if landing and landing.get('line') != paper_row_line(landing.get('href', ''), paper['journal'], paper['date'], item.get('title', '')):
+            raise SystemExit(f"✗ {item.get('id')}: the landing line of a paper item is not its paper row — refusing to write it")
     pulse = item.get('pulse')
     if pulse:
         ok = (pulse.get('file') == 'index.html' and pulse.get('href') == item['path']

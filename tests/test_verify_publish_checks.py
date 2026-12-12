@@ -372,3 +372,34 @@ class ExamMandatoryTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class JournalAbstractTests(unittest.TestCase):
+    def ld(self, node):
+        import json
+        return '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': [node]}) + '</script>'
+
+    def test_is_journal_abstract_page(self):
+        self.assertTrue(vp.is_journal_abstract_page('sharehub/share-73.html'))
+        self.assertFalse(vp.is_journal_abstract_page('sharehub/share-70.html'))
+        self.assertFalse(vp.is_journal_abstract_page('insight/insight-1.html'))
+
+    def test_source_doi_from_identifier_or_same_as(self):
+        src = {'@type': 'ScholarlyArticle', 'identifier': [{'@type': 'PropertyValue', 'propertyID': 'DOI', 'value': '10.1016/x.1'}]}
+        self.assertEqual(vp.paper_source_ld_doi(self.ld({'@type': 'CreativeWork', 'isBasedOn': src})), '10.1016/x.1')
+        same = {'@type': 'ScholarlyArticle', 'sameAs': ['https://doi.org/10.1016/y.2']}
+        self.assertEqual(vp.paper_source_ld_doi(self.ld({'@type': 'Article', 'isBasedOn': same})), '10.1016/y.2')
+
+    def test_missing_or_doi_less_is_none(self):
+        self.assertIsNone(vp.paper_source_ld_doi(self.ld({'@type': 'CreativeWork'})))
+        self.assertIsNone(vp.paper_source_ld_doi(self.ld({'@type': 'CreativeWork', 'isBasedOn': {'@type': 'ScholarlyArticle', 'name': 'x'}})))
+        self.assertIsNone(vp.paper_source_ld_doi(self.ld({'@type': 'CreativeWork', 'isBasedOn': {'@type': 'Thing', 'sameAs': 'https://doi.org/10.1/z'}})))
+
+    def test_real_paper_pages_carry_it_and_skip_exam(self):
+        for n in (72, 73):
+            doc = (ROOT / f'sharehub/share-{n}.html').read_text(encoding='utf-8')
+            self.assertTrue(vp.paper_source_ld_doi(doc).startswith('10.1016/'))
+            rep = vp.verify(f'sharehub/share-{n}', vp.Report('x'))
+            self.assertFalse([f for f in rep.failures if f[1] == '16 paper source'])
+            self.assertTrue([r for r in rep.rows if r[1] == '16 paper source' and r[0] == 'PASS'])
+            self.assertFalse([r for r in rep.rows if r[1] == '4.12-ب exam' and r[0] == 'WARN'])

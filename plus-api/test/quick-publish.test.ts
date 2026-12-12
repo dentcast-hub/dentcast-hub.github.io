@@ -885,6 +885,45 @@ describe('quick publish — admin routes', () => {
       expect(after.split(`href="share-${item.n}.html"`)).toHaveLength(2);
     });
 
+    it('publishes a journal-abstract item as an unnumbered paper row, keeps it after an edit, and leaves other numbering alone', async () => {
+      const original = landingFile('sharehub');
+      store.files.set('sharehub/index.html', Buffer.from(original));
+      const toN = (s: string) => Number(s.replace(/[۰-۹]/g, d => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d))));
+      const top = Math.max(...[...original.matchAll(/<li><a href="[^"]*">مرور منابع ([۰-۹]+) — /g)].map(m => toN(m[1])));
+      const paper = { journal: 'JPD', date: '2026-12-11' };
+      const r = await post({ type: 'sharehub', title: 'خلاصهٔ یک مقاله', caption: 'کپشن کوتاه برای خلاصه', body, paper });
+      expect(r.statusCode).toBe(200);
+      const { item } = r.json();
+      expect(item.paper).toEqual(paper);
+      expect(item.landing.line).toBe(paperRowLine(`share-${item.n}.html`, 'JPD', '2026-12-11', 'خلاصهٔ یک مقاله'));
+      expect(item.landing.line).not.toMatch(/مرور منابع [۰-۹]+ —/);
+      expect(store.files.get('sharehub/index.html')!.toString()).toContain(item.landing.line);
+      expect(JSON.parse(store.files.get(LEDGER_KEY)!.toString()).items[0].paper).toEqual(paper);
+      const ed = await app.inject({ method: 'PUT', url: `/admin/quick-publish/${item.id}`, headers, payload: { type: 'sharehub', title: 'عنوان ویرایش', caption: 'کپشن کوتاه برای خلاصه', body } });
+      expect(ed.statusCode).toBe(200);
+      expect(ed.json().item.paper).toEqual(paper);
+      expect(ed.json().item.landing.line).toBe(paperRowLine(`share-${item.n}.html`, 'JPD', '2026-12-11', 'عنوان ویرایش'));
+      // a later ordinary review still takes the next number after the highest numbered row
+      const plain = await post({ type: 'sharehub', title: 'خوانش عادی', caption: 'کپشن کوتاه برای خوانش', body });
+      expect(plain.json().item.paper).toBeUndefined();
+      expect(plain.json().item.landing.line).toContain(`مرور منابع ${faDigits(top + 1)} — خوانش عادی`);
+    });
+
+    it('rejects a paper on other sections and malformed journal codes or dates', async () => {
+      const base = { title: 'خلاصهٔ یک مقاله', caption: 'کپشن کوتاه برای خلاصه', body };
+      const bad = async (payload: object, error: string) => {
+        const r = await post({ ...base, ...payload });
+        expect(r.statusCode).toBe(400);
+        expect(r.json().error).toBe(error);
+      };
+      await bad({ type: 'clinical', paper: { journal: 'JPD', date: '2026-12-11' } }, 'paper_only_sharehub');
+      await bad({ type: 'sharehub', paper: { journal: 'jpd', date: '2026-12-11' } }, 'invalid_paper_journal');
+      await bad({ type: 'sharehub', paper: { journal: 'J P', date: '2026-12-11' } }, 'invalid_paper_journal');
+      await bad({ type: 'sharehub', paper: { journal: 'JPD', date: '2026-02-31' } }, 'invalid_paper_date');
+      await bad({ type: 'sharehub', paper: { journal: 'JPD', date: '11-12-2026' } }, 'invalid_paper_date');
+      await bad({ type: 'sharehub', paper: 'JPD' }, 'invalid_paper');
+    });
+
     it('publishes fine without a landing file, with item.landing null', async () => {
       const r = await post(input('بدون فهرست'));
       expect(r.statusCode).toBe(200);

@@ -195,6 +195,29 @@ describe('quick publish panel — retries, missing items, big uploads', () => {
     expect(third.ref).not.toBe(first.ref);
   });
 
+  it('shows the abstract-summary box for Share Hub only and sends paper only when it is checked', async () => {
+    await flush();
+    statusBody = { ...statusBody, types: { clinical: 'Insight', sharehub: 'Share' } };
+    document.body.replaceChildren(); boot(); await flush();
+    const sel = el<HTMLSelectElement>('qpType');
+    expect(el('qpPaperBox').hidden).toBe(true);
+    sel.value = 'sharehub'; sel.dispatchEvent(new Event('change'));
+    expect(el('qpPaperBox').hidden).toBe(false);
+    expect(el('qpPaperFields').hidden).toBe(true);
+    fillForm();
+    await submit();
+    expect('paper' in publishBodies()[0]).toBe(false);
+    const cb = el<HTMLInputElement>('qpPaper');
+    cb.checked = true; cb.dispatchEvent(new Event('change'));
+    expect(el('qpPaperFields').hidden).toBe(false);
+    fillForm(); type('qpPaperJournal', 'jpd'); type('qpPaperDate', '2026-12-11');
+    await submit();
+    expect(publishBodies()[1].paper).toEqual({ journal: 'JPD', date: '2026-12-11' });
+    sel.value = 'clinical'; sel.dispatchEvent(new Event('change'));
+    expect(el('qpPaperBox').hidden).toBe(true);
+    expect('paper' in JSON.parse(window.localStorage.getItem('dc-qp-draft') || '{}')).toBe(false);
+  });
+
   it('reuses the ref after a reload from the saved draft', async () => {
     await flush();
     fillForm();

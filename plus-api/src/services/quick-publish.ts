@@ -389,9 +389,11 @@ export function numberedLine(text: string, l: Landing): string {
   return `${lm[1]}${label} ${num} — ${body}${lm[3]}`;
 }
 
-export function landingFor(type: QpType, n: number, title: string): Landing {
+export function landingFor(type: QpType, n: number, title: string, paper?: QpPaper | null): Landing {
   const t = QP_TYPES[type];
   const href = `${t.stem}${n}.html`;
+  // A journal-abstract item is an unnumbered paper row, never the numbered «مرور منابع N —» label.
+  if (paper) return { file: `${t.folder}/index.html`, href, line: paperRowLine(href, paper.journal, paper.date, title), order: t.landing };
   return { file: `${t.folder}/index.html`, href, line: `<li><a href="${href}">${esc(t.landingLabel(n, title))}</a></li>`, order: t.landing };
 }
 
@@ -421,6 +423,9 @@ export function applyLanding(text: string, landing: Landing): string | null {
   return text.slice(0, start) + line + text.slice(start);
 }
 
+/** A journal-abstract item: the journal code and the paper's date, as in the row's data attributes. Share Hub only. */
+export interface QpPaper { journal: string; date: string }
+
 export interface QpItem {
   id: string; type: QpType; n: number; path: string; title: string; caption: string; date: string;
   /** Tehran date of the last edit; equal to `date` until the page is edited. */
@@ -428,6 +433,8 @@ export interface QpItem {
   media: string[]; brain_entry: Record<string, unknown>; created_at: string; updated_at: string;
   /** The line this page has in its section's index.html; null if that list could not be found. */
   landing?: Landing | null;
+  /** Set for a journal-abstract item: its Share Hub row is unnumbered (paperRowLine), also after an edit. */
+  paper?: QpPaper;
   /** The line this page has in the homepage Pulse; null if index.html has no Pulse list. */
   pulse?: Pulse | null;
   state: 'live' | 'imported' | 'completed'; imported_at: string | null; completed_at: string | null;
@@ -538,8 +545,19 @@ async function requireEnabled(): Promise<void> {
   if (!(await isEnabled())) throw new QpError('disabled', 403);
 }
 
-export interface QpInput { type: unknown; title: unknown; caption: unknown; body: unknown; ref?: unknown }
-function validate(i: QpInput): { type: QpType; title: string; caption: string; body: string; ref: string | null } {
+export interface QpInput { type: unknown; title: unknown; caption: unknown; body: unknown; ref?: unknown; paper?: unknown }
+function validatePaper(type: QpType, p: unknown): QpPaper | null {
+  if (p === undefined || p === null) return null;
+  if (type !== 'sharehub') throw new QpError('paper_only_sharehub');
+  if (typeof p !== 'object' || Array.isArray(p)) throw new QpError('invalid_paper');
+  const { journal, date } = p as Record<string, unknown>;
+  if (typeof journal !== 'string' || !/^[A-Z][A-Z0-9]{1,15}$/.test(journal)) throw new QpError('invalid_paper_journal');
+  const m = typeof date === 'string' ? date.match(/^(\d{4})-(\d{2})-(\d{2})$/) : null;
+  const chk = m ? new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]))) : null;
+  if (!m || !chk || chk.getUTCFullYear() !== Number(m[1]) || chk.getUTCMonth() !== Number(m[2]) - 1 || chk.getUTCDate() !== Number(m[3])) throw new QpError('invalid_paper_date');
+  return { journal, date: date as string };
+}
+function validate(i: QpInput): { type: QpType; title: string; caption: string; body: string; ref: string | null; paper: QpPaper | null } {
   if (!isQpType(i.type)) throw new QpError('invalid_type');
   const title = typeof i.title === 'string' ? i.title.trim().replace(/\s+/g, ' ') : '';
   const caption = typeof i.caption === 'string' ? i.caption.trim().replace(/\s+/g, ' ') : '';
@@ -548,7 +566,7 @@ function validate(i: QpInput): { type: QpType; title: string; caption: string; b
   if (caption.length < 10 || caption.length > 400) throw new QpError('invalid_caption');
   if (body.trim().length < 20 || body.length > 60_000) throw new QpError('invalid_body');
   if (i.ref !== undefined && i.ref !== null && (typeof i.ref !== 'string' || !/^[a-z0-9-]{8,64}$/.test(i.ref))) throw new QpError('invalid_ref');
-  return { type: i.type, title, caption, body, ref: typeof i.ref === 'string' ? i.ref : null };
+  return { type: i.type, title, caption, body, ref: typeof i.ref === 'string' ? i.ref : null, paper: validatePaper(i.type, i.paper) };
 }
 
 export function preview(body: unknown): { html: string; warning: string | null } {
@@ -578,7 +596,7 @@ async function writeLive(store: SiteStore, item: QpItem, html: string, brainText
 
 /** The section list with this page's line in it; marks the item landing-less when the list is not there. */
 async function withLanding(store: SiteStore, item: QpItem): Promise<string | null> {
-  const l = landingFor(item.type, item.n, item.title);
+  const l = landingFor(item.type, item.n, item.title, item.paper);
   const current = await store.get(l.file);
   const next = current ? applyLanding(current.toString('utf8'), l) : null;
   // Keep the line as written (numbered), never the NUM_SLOT draft: the ledger, the API
@@ -646,7 +664,7 @@ export function publish(input: QpInput): Promise<{ item: QpItem; url: string }> 
     const entry = brainEntry(v.type, n, path, v.title, v.caption);
     const item: QpItem = { id: entry.id as string, type: v.type, n, path, title: v.title, caption: v.caption, date: tehranDate(),
       media: rendered.media, brain_entry: entry, created_at: now, updated_at: now, state: 'live', imported_at: null, completed_at: null,
-      ...(v.ref ? { client_ref: v.ref } : {}) };
+      ...(v.ref ? { client_ref: v.ref } : {}), ...(v.paper ? { paper: v.paper } : {}) };
     if (brain.some(e => e.id === item.id && e.type === item.type)) throw new QpError('id_taken', 409);
     const html = renderPage(template, { ...item, body: rendered.html });
     brainText = appendBrainEntry(brainText, entry);

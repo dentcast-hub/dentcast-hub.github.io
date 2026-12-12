@@ -955,6 +955,20 @@ class JournalAbstractQueueTests(unittest.TestCase):
         self.assertEqual(self.placed(self.ROWS, {"landing_paper": self.PAPER}),
                          [("pw-a", "step-a", "STRONG")])
 
+    def test_paper_source_ld_replaces_the_cloned_paper_and_stays_valid_json(self):
+        doc = (ROOT / "sharehub/share-73.html").read_bytes().decode("utf-8").replace("\r\n", "\n")
+        out = qa.paper_source_ld(doc, "https://doi.org/10.1016/j.prosdent.2026.99.001")
+        self.assertEqual(out.count('"isBasedOn"'), 1)
+        self.assertNotIn("10.1016/j.prosdent.2026.11.005", re.sub(r'<div class="author">.*?</div>', "", out, flags=re.S))
+        self.assertNotIn('"datePublished": "2026-12-11"', out)
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', out, re.S):
+            node = json.loads(block)
+        src = next(n for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', out, re.S)
+                   for n in (json.loads(b).get("@graph") or []) if "isBasedOn" in n)["isBasedOn"]
+        self.assertEqual(src["identifier"][0]["value"], "10.1016/j.prosdent.2026.99.001")
+        with self.assertRaises(BaseException):
+            qa.paper_source_ld(doc, "10.1016/no-url")
+
     def test_pathway_journal_abstract_without_strong_places_nowhere(self):
         self.assertEqual(self.placed(self.ASK_ONLY, {"landing_paper": self.PAPER}), [])
 
