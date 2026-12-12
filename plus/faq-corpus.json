@@ -49268,6 +49268,79 @@
           ]
         }
       ]
+    },
+    "sharehub/share-72": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/sharehub/share-72.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا جاگذاری ایمپلنت با کمک ربات نسبت به گاید استاتیک و نویگیشن دینامیک انحراف کمتری از موقعیت برنامه‌ریزی‌شده دارد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله؛ در یک مرور سیستماتیک، انحراف در ناحیهٔ کرونال، انحراف در ناحیهٔ اپیکال و انحراف زاویه‌ای با ربات کمتر بود، ولی تفاوت با گاید و نویگیشن کم و کمتر از یک میلی‌متر بود."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا بیشترین برتری دقت جاگذاری ایمپلنت با کمک ربات در مقایسه با جاگذاری فری‌هند دیده شده است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله؛ بیشترین تفاوت در مقایسه با فری‌هند بود و تفاوت ربات با گاید استاتیک و نویگیشن دینامیک کم بود."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا دقت بیشتر جاگذاری ایمپلنت با کمک ربات به معنای نتیجهٔ درمانی بهتر است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ این مرور دقت جاگذاری را سنجیده، نه نتیجهٔ درمان را، و معلوم نیست تفاوت کوچک ربات با گاید و نویگیشن در کلینیک چقدر اهمیت دارد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا شواهد فعلی برای قضاوت نهایی دربارهٔ جاگذاری ایمپلنت با کمک ربات کافی است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ نویسندگان برای قضاوت نهایی، کارآزمایی‌های تصادفی‌شدهٔ بیشتر با پیگیری طولانی‌تر را لازم می‌دانند."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/sharehub/share-72.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-72.html#flashcards-c1",
+              "name": "گاید استاتیک در جراحی ایمپلنت",
+              "description": "سرجیکال گایدی که از روی طراحی دیجیتال ساخته می‌شود و حین جراحی روی دندان‌ها قرار می‌گیرد.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-72.html#flashcards-c2",
+              "name": "نویگیشن دینامیک در جراحی ایمپلنت",
+              "description": "سیستمی که مسیر دریل را حین کار روی مانیتور نشان می‌دهد و جراح دستش را با آن هماهنگ می‌کند.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-72.html#flashcards-c3",
+              "name": "سه معیار دقت جاگذاری ایمپلنت",
+              "description": "فاصله گرفتن ایمپلنت از موقعیت برنامه‌ریزی‌شده با سه معیار سنجیده می‌شود: انحراف در ناحیهٔ کرونال، انحراف در ناحیهٔ اپیکال و انحراف زاویه‌ای.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }
