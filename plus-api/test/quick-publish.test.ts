@@ -8,7 +8,7 @@ import { pool } from '../src/db.js';
 import { config } from '../src/config.js';
 import {
   QP_TYPES, signV4, renderBody, renderPage, brainEntry, appendBrainEntry, replaceBrainEntry, setSiteStore,
-  setEnabled, faNumberWords, faOrdinalWords, faDigits, landingFor, applyLanding, NUM_SLOT, pulseFor, applyPulse, PULSE_LINES, BRAIN_KEY, LEDGER_KEY, TEMPLATE_KEY, type SiteStore, type QpType,
+  setEnabled, faNumberWords, faOrdinalWords, faDigits, landingFor, applyLanding, numberedLine, paperRowLine, isPaperLine, PAPER_ICON_TITLE, NUM_SLOT, pulseFor, applyPulse, PULSE_LINES, BRAIN_KEY, LEDGER_KEY, TEMPLATE_KEY, type SiteStore, type QpType,
 } from '../src/services/quick-publish.js';
 
 const repo = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -149,6 +149,40 @@ describe('quick publish — pure parts', () => {
     // a MetaNote line stored in the old ordinal form, with the old «bottom» order, still goes on top, numbered
     expect(applyLanding(meta, { file: 'metanotes/index.html', href: 'meta-3.html', order: 'bottom', line: '<li><a href="meta-3.html">ایدهٔ سوم: سه</a></li>' }))
       .toBe(meta.replace('<ul>\n', '<ul>\n  <li><a href="meta-3.html">ایدهٔ ۳ — سه</a></li>\n'));
+  });
+
+  it('a Share Hub paper-abstract row is unnumbered, newest first, never counted, and replaced in place on re-publish', () => {
+    const paper = paperRowLine('share-4.html', 'JPD', '2026-12-11', 'خلاصهٔ یک مقاله');
+    expect(isPaperLine(paper)).toBe(true);
+    expect(paper.startsWith('<li><a href="share-4.html"><span class="dc-paper-row" data-journal="JPD" data-paper-date="2026-12-11" title=')).toBe(true);
+    expect(paper.endsWith('</span>JPD | دسامبر ۲۰۲۶: خلاصهٔ یک مقاله</a></li>')).toBe(true);
+    expect(paper).not.toContain('—');
+    expect(() => paperRowLine('share-4.html', 'bad code', '2026-12-11', 'x')).toThrow();
+    expect(() => paperRowLine('share-4.html', 'JPD', '2026-13-11', 'x')).toThrow();
+    const base = '<ul>\r\n    <li><a href="share-2.html">مرور منابع ۳ — دوم</a></li>\r\n    <li><a href="share-1.html">مرور منابع ۲ — اول</a></li>\r\n</ul>\r\n';
+    const landing = { file: 'sharehub/index.html', href: 'share-4.html', order: 'top' as const, line: paper };
+    const withPaper = applyLanding(base, landing)!;
+    expect(withPaper).toBe(base.replace('<ul>\r\n', `<ul>\r\n    ${paper}\r\n`));
+    expect(applyLanding(withPaper, landing)).toBe(withPaper);
+    const edited = { ...landing, line: paperRowLine('share-4.html', 'JPD', '2026-12-11', 'عنوان ویرایش‌شده') };
+    expect(applyLanding(withPaper, edited)).toBe(withPaper.replace('خلاصهٔ یک مقاله', 'عنوان ویرایش‌شده'));
+    // a stored line carrying a label, before or after the marker, loses it
+    expect(applyLanding(base, { ...landing, line: paper.replace('</span>JPD', `</span>مرور منابع ${NUM_SLOT} — JPD`) })).toBe(withPaper);
+    expect(applyLanding(base, { ...landing, line: paper.replace('<a href="share-4.html">', '<a href="share-4.html">مرور منابع ۹ — ') })).toBe(withPaper);
+    // the next real review is the highest numbered row + 1: the paper row does not take a number
+    const review = { file: 'sharehub/index.html', href: 'share-5.html', order: 'top' as const, line: `<li><a href="share-5.html">مرور منابع ${NUM_SLOT} — سوم</a></li>` };
+    expect(applyLanding(withPaper, review)).toBe(withPaper.replace('<ul>\r\n', '<ul>\r\n    <li><a href="share-5.html">مرور منابع ۴ — سوم</a></li>\r\n'));
+    // a plain edit line for a page already listed as a paper row never turns it into a review
+    expect(applyLanding(withPaper, { ...landing, line: `<li><a href="share-4.html">مرور منابع ${NUM_SLOT} — خلاصهٔ یک مقاله</a></li>` })).toBe(withPaper);
+    expect(applyLanding(withPaper, { ...landing, line: '<li><a href="share-4.html">عنوان جدید &amp; کامل</a></li>' }))
+      .toBe(withPaper.replace('خلاصهٔ یک مقاله', 'عنوان جدید &amp; کامل'));
+    expect(paper).toContain(`title="${PAPER_ICON_TITLE}"`);
+    expect(paper).not.toContain('<title>');
+    expect(paper).not.toContain('aria-label');
+    expect(() => paperRowLine('share-4.html', 'JPD', '2026-02-31', 'x')).toThrow();
+    // other sections are untouched
+    expect(numberedLine('', { file: 'insight/index.html', href: 'insight-9.html', order: 'top', line: '<li><a href="insight-9.html">نکته</a></li>' }))
+      .toBe('<li><a href="insight-9.html">نکتهٔ کلینیکی ۹ — نکته</a></li>');
   });
 
   it('appends at the absolute tail of the real brain without touching a byte before it', () => {

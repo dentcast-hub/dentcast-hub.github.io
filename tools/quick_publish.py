@@ -135,6 +135,35 @@ FA_DIGITS = str.maketrans('0123456789', '۰۱۲۳۴۵۶۷۸۹')
 FA_TO_ASCII = str.maketrans('۰۱۲۳۴۵۶۷۸۹', '0123456789')
 
 
+# A Share Hub row for one journal paper's abstract summary carries this marker span at the start
+# of its anchor text. It is the single source of truth for the row kind: such a row has no
+# «مرور منابع N —» number, is never counted by the Share Hub counter, and the page styles it
+# (green for 60 days from data-paper-date, then gray). Generic in the journal code.
+PAPER_MARK = 'dc-paper-row'
+PAPER_RE = re.compile(r'<span class="[^"]*\b' + PAPER_MARK + r'\b[^"]*"')
+PAPER_ICON_TITLE = 'خلاصهٔ ابسترکت یک مقالهٔ تازه از ژورنال؛ این مطالب جزو شماره‌گذاری مرور منابع نیستند.'
+PAPER_ICON_PATHS = '<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6"/><path d="M9 16h4"/>'
+FA_GREGORIAN_MONTHS = ('ژانویه', 'فوریه', 'مارس', 'آوریل', 'مه', 'ژوئن', 'ژوئیه', 'اوت', 'سپتامبر', 'اکتبر', 'نوامبر', 'دسامبر')
+
+
+def is_paper_line(line: str) -> bool:
+    return bool(PAPER_RE.search(line))
+
+
+def paper_row_line(href: str, journal: str, date: str, title: str) -> str:
+    """The Share Hub row of a paper-abstract summary: «<JOURNAL> | <month> <year>: <title>»,
+    no number, no credit. Same text as paperRowLine in plus-api/src/services/quick-publish.ts."""
+    if not re.fullmatch(r'[A-Za-z][A-Za-z0-9.\-]{1,15}', journal):
+        raise ValueError(f'bad journal code {journal!r}')
+    d = dt.date.fromisoformat(date)
+    when = f'{FA_GREGORIAN_MONTHS[d.month - 1]} {str(d.year).translate(FA_DIGITS)}'
+    icon = ('<svg class="dc-svg-icon dc-paper-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" '
+            'style="width:1em;height:1em;vertical-align:-.15em;display:inline-block">' + PAPER_ICON_PATHS + '</svg>')
+    title = title.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+    return (f'<li><a href="{href}"><span class="{PAPER_MARK}" data-journal="{journal}" data-paper-date="{date}" title="{PAPER_ICON_TITLE}">{icon}</span>'
+            f'{journal} | {when}: {title}</a></li>')
+
+
 def numbered_line(text: str, landing: dict) -> str:
     """Same rule as numberedLine in plus-api/src/services/quick-publish.ts: whatever
     label a ledger line carries (the current form, a line stored before every row was
@@ -144,8 +173,25 @@ def numbered_line(text: str, landing: dict) -> str:
     hm = re.fullmatch(r'(.*?)(\d+)\.html', landing['href'])
     label = ROW_LABELS.get(hm.group(1)) if hm else None
     lm = re.fullmatch(r'(<li><a href="[^"]*">)(.*)(</a></li>)', landing['line'], re.S)
+    if hm and label and lm and is_paper_line(landing['line']):
+        # A paper-abstract row never carries a number: drop a label a stored line has, before or
+        # right after the marker span, and leave the rest as written.
+        label_re = re.escape(label) + r'\s*(?:[0-9۰-۹]+|' + re.escape(NUM_SLOT) + r')?\s*[—–:-]\s*'
+        body = re.sub(r'^' + label_re, '', lm.group(2), count=1)
+        body = re.sub(r'(</span>)' + label_re, r'\1', body, count=1)
+        return f'{lm.group(1)}{body}{lm.group(3)}'
     if not (hm and label and lm):
         return landing['line']
+    kept = re.search(r'<li><a href="' + re.escape(landing['href']) + r'">(?=<span class="[^"]*\b' + PAPER_MARK + r'\b)[^\n]*?</li>', text)
+    if kept:
+        # The page is already listed as a paper row: a plain edit line never turns it into a numbered
+        # review. The row keeps its marker span and «<JOURNAL> | <month> <year>: » prefix; only the title changes.
+        row = re.fullmatch(r'(<li><a href="[^"]*">.*?</span>[^:<]*:\s)(.*)(</a></li>)', kept.group(0), re.S)
+        if not row:
+            return kept.group(0)
+        new_title = re.sub(r'^' + re.escape(label) + r'\s*(?:[0-9۰-۹]+|' + re.escape(NUM_SLOT) + r')?\s*[—–:-]\s*', '', lm.group(2), count=1)
+        new_title = new_title.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;') if '<' not in new_title and '&' not in new_title else new_title
+        return f'{row.group(1)}{new_title}{row.group(3)}'
     body = re.sub(r'^' + re.escape(label) + r'\s*(?:[0-9۰-۹]+|' + re.escape(NUM_SLOT) + r')?\s*[—–:-]\s*', '', lm.group(2), count=1)
     if hm.group(1) == 'meta-':
         body = re.sub(r'^(?:ایدهٔ|متانوت)[^:<—]*:\s*', '', body, count=1)

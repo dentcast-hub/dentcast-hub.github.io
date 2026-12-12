@@ -24,6 +24,7 @@ CLI:
 """
 import argparse
 import copy
+import datetime
 import hashlib
 import html
 import json
@@ -339,6 +340,23 @@ def draft(item, from_files=False):
         lc = next(((k, m.group(1)) for k, l in enumerate(l07, 1)
                    for m in [re.match(r"^\s*-\s*فهرست مرور منابع:\s*مطلبی از\s*«([^»]+)»\s*$", l)] if m), None)
         d["landing_credit"] = V(lc[1], f"07-ورودی‌ها.md:{lc[0]}") if lc else V(None, "default: the founder")
+        # Share Hub only: «- فهرست مرور منابع: خلاصهٔ ابسترکت از «JPD» با تاریخ «2026-12-11»» declares a
+        # paper-abstract item. Its landing row then carries the dc-paper-row marker (journal code +
+        # the paper's online date), no «مرور منابع N —» number and no credit. No line: an ordinary review.
+        lp = next(((k, m) for k, l in enumerate(l07, 1)
+                   for m in [re.match(r"^\s*-\s*فهرست مرور منابع:\s*خلاصهٔ ابسترکت از\s*«([^»]+)»\s*با تاریخ\s*«([^»]+)»\s*$", l)] if m), None)
+        if lp:
+            journal, pdate = lp[1].group(1).strip(), lp[1].group(2).strip()
+            try:
+                datetime.date.fromisoformat(pdate)
+            except ValueError:
+                pdate = None
+            if not re.fullmatch(r"[A-Za-z][A-Za-z0-9.\-]{1,15}", journal) or not pdate:
+                raise QueueRefusal("LANDING_PAPER", f"07-ورودی‌ها.md:{lp[0]}: the paper row needs a journal code (letters, digits, "
+                                   "dot, hyphen) and an ISO paper date YYYY-MM-DD")
+            d["landing_paper"] = V({"journal": journal, "date": pdate}, f"07-ورودی‌ها.md:{lp[0]}")
+        else:
+            d["landing_paper"] = V(None, "07-ورودی‌ها.md: no paper-abstract line, an ordinary review row")
     title = d["title_fa"]["value"]
     tags, pillar, sub, pulse = None, None, None, None
     in_pulse = in_pillar = False
@@ -858,7 +876,7 @@ REQUIRED_BY_CATEGORY = {
 PAGE_TEXT = {"title_fa", "caption_fa", "title_en", "caption_en", "body_en", "pulse", "keywords", "hashtags",
              "credit", "explore_49", "backlinks_47", "links_48", "alt_fa", "alt_en", "caption_fa", "caption_en",
              "alt_headline_fa", "alt_headline_en", "article_section", "keywords_fa", "keywords_en",
-             "landing_credit"}
+             "landing_credit", "landing_paper"}
 # Structural keys: a fixed vocabulary of the manifest, never words on a line.
 STRUCTURAL = {"from", "mode", "n"}
 
