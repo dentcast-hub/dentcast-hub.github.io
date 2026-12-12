@@ -1,0 +1,807 @@
+{
+  "schema": "publish-completion-v1",
+  "state": {
+    "publication": {
+      "blocker": null,
+      "category": "sharehub",
+      "content_id": "sharehub/share-73",
+      "context": {
+        "approvals": [
+          {
+            "decision": "\u067e\u0627\u067e\u06cc\u0644\u0627\u06cc \u0628\u06cc\u0646 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u062e\u0644\u0641\u06cc \u0648 \u062f\u0646\u062f\u0627\u0646 \u0645\u062c\u0627\u0648\u0631\u061b \u06a9\u06cc \u062a\u062b\u0628\u06cc\u062a \u0645\u06cc\u200c\u0634\u0648\u062f\u061f",
+            "evidence": [
+              "founder-supplied, copied verbatim (Hard Rule 16)"
+            ],
+            "scope": "title",
+            "status": "confirmed"
+          },
+          {
+            "decision": "\u0645\u0642\u0627\u0644\u0647\u0654 \u062a\u0627\u0632\u0647\u200c\u0627\u06cc \u0627\u0632 JPD: \u067e\u0627\u067e\u06cc\u0644\u0627\u06cc \u0628\u06cc\u0646 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u062e\u0644\u0641\u06cc \u0648 \u062f\u0646\u062f\u0627\u0646 \u0645\u062c\u0627\u0648\u0631 \u0628\u0639\u062f \u0627\u0632 \u062f\u0631\u0645\u0627\u0646 \u0686\u0637\u0648\u0631 \u0648 \u062a\u0627 \u06a9\u06cc \u062a\u063a\u06cc\u06cc\u0631 \u0645\u06cc\u200c\u06a9\u0646\u062f\u061f",
+            "evidence": [
+              "agent proposal under standing acceptance (Hard Rule 14)"
+            ],
+            "scope": "caption",
+            "status": "confirmed"
+          }
+        ],
+        "decisions": [
+          {
+            "attached_paper": "no",
+            "challenge": "no",
+            "kind": "intake_facts_v1"
+          },
+          {
+            "kind": "ledger_order_v2"
+          },
+          {
+            "kind": "fixed_three_deliveries_v1"
+          },
+          {
+            "kind": "fixed_three_deliveries_v2"
+          },
+          {
+            "answer": "\u0628\u062f\u0648\u0646 \u0633\u0624\u0627\u0644",
+            "evidence": [
+              "founder: \u00ab\u0622\u0631\u0647 \u0627\u062f\u0627\u0645\u0647 \u0628\u062f\u0647\u060c \u0628\u062f\u0648\u0646 \u0633\u0624\u0627\u0644 \u0648 \u0628\u062f\u0648\u0646 \u0645\u0633\u06cc\u0631\u00bb; journal-abstract.md fixed answer"
+            ],
+            "kind": "founder_m2_exam_questions",
+            "scope": "sharehub/share-73 exam questions"
+          },
+          {
+            "answer": "\u0628\u062f\u0648\u0646 \u0645\u0633\u06cc\u0631",
+            "evidence": [
+              "founder: \u00ab\u0622\u0631\u0647 \u0627\u062f\u0627\u0645\u0647 \u0628\u062f\u0647\u060c \u0628\u062f\u0648\u0646 \u0633\u0624\u0627\u0644 \u0648 \u0628\u062f\u0648\u0646 \u0645\u0633\u06cc\u0631\u00bb; journal-abstract.md fixed answer"
+            ],
+            "kind": "founder_standing_answer",
+            "scope": "C.5.6 pathway for sharehub/share-73"
+          },
+          {
+            "after": "\u0627\u06cc\u0646 \u0645\u0637\u0627\u0644\u0639\u0647\u0654 \u06af\u0630\u0634\u062a\u0647\u200c\u0646\u06af\u0631 \u0628\u06cc\u0645\u0627\u0631\u0627\u0646\u06cc \u0631\u0627 \u06a9\u0647",
+            "before": "\u0627\u06cc\u0646 \u0645\u0637\u0627\u0644\u0639\u0647 \u0628\u06cc\u0645\u0627\u0631\u0627\u0646\u06cc \u0631\u0627 \u06a9\u0647",
+            "evidence": [
+              "founder approval relayed by coordinator (study type always stated in plain words)"
+            ],
+            "kind": "founder_text_amendment",
+            "scope": "sharehub/share-73 body paragraph 1"
+          },
+          {
+            "evidence": [
+              "first paragraph of sharehub/share-73.html"
+            ],
+            "kind": "first_cut_lead_provenance_v1",
+            "origin": "author_original",
+            "source_ref": "founder body paragraph 1 (text-locked brief with founder-approved \u00ab\u06af\u0630\u0634\u062a\u0647\u200c\u0646\u06af\u0631\u00bb amendment), copied verbatim"
+          },
+          {
+            "english": {
+              "evidence": [
+                "no English page (Hard Rule 12)"
+              ],
+              "path": null,
+              "status": "exempt"
+            },
+            "evidence": [
+              "built by `close` from the ledger evidence of the steps through C.5.6-b"
+            ],
+            "kind": "second_cut_editorial_lock_v1",
+            "scopes": [
+              {
+                "evidence": [
+                  "C.4.13: DES+FIDELITY produced in this session for this exact page text (first run, save point 5ddaf7d on claude/jpd-abstract-papilla-1797070768): DES via claude -p isolated (system prompt des-v3.7-knowledge.md sha256 709be964..., no tools, opus = claude-opus-5-5), source = PubMed abstract ABSTRACT_ONLY, des_repair 0 repairs/0 UNVERIFIED, 3.7 RESEARCH THERAPY 28 band D provisional, one interpretation_fa sentence narrowed (Part 3(6)). FIDELITY: sweeper + optional judge (separate isolated opus processes, judge agreed on all 11), vote 100 HIGH (8 MATCHES, 1 NOT_ASSESSABLE, 2 NOT_A_CLAIM). Reused here mechanically: --build on this page gives a byte-identical block; --accept exit 0 (18 passed); guard check ok; --des-text ok. No ALTERED/REVERSED -> no M3b"
+                ],
+                "scope": "scientific",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.4.14 skipped: ordinary post, not a Challenge (Question 4.9)"
+                ],
+                "scope": "challenge",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "C.2.4: Pillar implantology / subtopic peri-implant-health (papilla = peri-implant soft tissue); competitor restoration-design recorded"
+                ],
+                "scope": "taxonomy",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.4.7: 4.7: related_cap --glossary-room: only implant-related term page with room is platform-switch (crestal bone/connection, not papilla timing) -> borderline skip; related terms (osseointegration 5/5 at cap, implant-supported-crown, emergence-profile, peri-implantitis) not listed -> at cap. 0 back-links",
+                  "C.4.8: 4.8: 3 strong inline links (first occurrence, template's plain <a>): \u00ab\u0631\u0648\u06a9\u0634 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a\u00bb -> /glossary/implant-supported-crown.html; \u00ab\u06af\u06cc\u0631 \u06a9\u0631\u062f\u0646 \u063a\u0630\u0627\u00bb -> /episodes/episode-163.html (Food Impaction in Dentistry: Revisited); \u00ab\u062c\u0648\u0634 \u062e\u0648\u0631\u062f\u0646 \u0628\u0647 \u0627\u0633\u062a\u062e\u0648\u0627\u0646\u00bb -> /glossary/osseointegration.html. Borderline skipped: \u00ab\u067e\u0627\u067e\u06cc\u0644\u0627\u00bb -> notecast/episode-39 (HA injection for black triangles; used in 4.9), \u00ab\u0627\u06cc\u0645\u067e\u0644\u0646\u062a\u00bb -> glossary/dental-implant (generic). Text unchanged: --accept exit 0",
+                  "C.4.9: 4.9: free 3; added 2 strong: /notecast/episode-39.html \u00ab\u0645\u062b\u0644\u062b \u0633\u06cc\u0627\u0647 \u0628\u06cc\u0646\u200c\u062f\u0646\u062f\u0627\u0646\u06cc \u0648 \u067e\u0627\u067e\u06cc\u0644\u0627\u00bb, /episodes/episode-163.html \u00ab\u06af\u06cc\u0631 \u063a\u0630\u0627 \u0628\u06cc\u0646 \u062f\u0646\u062f\u0627\u0646\u200c\u0647\u0627\u00bb. Borderline skipped: episode-164 (part 2, one part enough), chairside-36 (tangential), sharehub/share-72 (unrelated topic). related_cap 4/5"
+                ],
+                "scope": "links",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.0: 5.0: questions: \u00ab\u067e\u0627\u067e\u06cc\u0644\u0627\u06cc \u06a9\u0646\u0627\u0631 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u06a9\u06cc \u062b\u0627\u0628\u062a \u0645\u06cc\u0634\u0647\u061f\u00bb, \u00ab\u0631\u0648\u06a9\u0634 \u0646\u0647\u0627\u06cc\u06cc \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u062e\u0644\u0641\u06cc \u0631\u0648 \u06a9\u06cc \u0628\u0630\u0627\u0631\u0645 \u06a9\u0647 \u067e\u0627\u067e\u06cc\u0644\u0627 \u067e\u0631 \u0628\u0634\u0647\u061f\u00bb, \u00abpapilla after implant uncovering\u00bb, \u00ab\u0628\u0644\u06a9 \u062a\u0631\u0627\u06cc\u0646\u06af\u0644 \u06a9\u0646\u0627\u0631 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u062e\u0644\u0641\u06cc \u062e\u0648\u062f\u0634 \u067e\u0631 \u0645\u06cc\u0634\u0647\u061f\u00bb. Tags reused, no mint: #\u0645\u0631\u0648\u0631_\u0645\u0646\u0627\u0628\u0639 (series), #\u067e\u0627\u067e\u06cc\u0644\u0627 (resolving: \u00ab\u0627\u0631\u062a\u0641\u0627\u0639 \u067e\u0627\u067e\u06cc\u0644\u0627 \u062f\u0631 \u0645\u0627\u0647 \u0627\u0648\u0644 \u0633\u0631\u06cc\u0639 \u0628\u0627\u0644\u0627 \u0622\u0645\u062f\u060c ... \u062a\u0642\u0631\u06cc\u0628\u0627\u064b \u062b\u0627\u0628\u062a \u0645\u0627\u0646\u062f.\u00bb), #\u0645\u062f\u06cc\u0631\u06cc\u062a_\u0628\u0627\u0641\u062a_\u0646\u0631\u0645 (same + six-month sentence), #\u062a\u062d\u0648\u06cc\u0644_\u0631\u0648\u06a9\u0634 decision tag (resolving: \u00ab...\u06a9\u0627\u0631 \u0646\u0647\u0627\u06cc\u06cc \u067e\u0631\u0648\u062a\u0632\u06cc \u062d\u062f\u0648\u062f \u0634\u0634 \u0645\u0627\u0647 \u0628\u0639\u062f \u0627\u0632 \u062c\u0631\u0627\u062d\u06cc \u0645\u0631\u062d\u0644\u0647\u0654 \u062f\u0648\u0645 \u0627\u0646\u062c\u0627\u0645 \u0634\u0648\u062f...\u00bb), #\u0631\u0648\u06a9\u0634_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a, #\u0627\u06cc\u0645\u067e\u0644\u0646\u062a umbrella; #\u06af\u06cc\u0631_\u063a\u0630\u0627\u06cc\u06cc dropped (mention). --reach NOT REACHABLE (every tag >=4 pages); not padded"
+                ],
+                "scope": "hashtags",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5: Brain entry appended at end (json_append), key set = sharehub id 72; numstat 33 0; --sync, --check OK, build_cabinet_papers --check OK"
+                ],
+                "scope": "content_record",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.6: 5.6: pathway_place.py shows STRONG fixed-pros 97, implant-prosthetic 73, treatment-planning 55 (after insight/insight-57); journal-abstract.md (governs) + founder standing answer \u00ab\u0628\u062f\u0648\u0646 \u0645\u0633\u06cc\u0631\u00bb -> .dentcast/pathway-exclusions.json[sharehub/share-73] founder_no_pathway confirmed; plus/pathways.json untouched; STRONG candidates reported. 4.12-\u0628: \u00ab\u0628\u062f\u0648\u0646 \u0633\u0624\u0627\u0644\u00bb, no exam rows",
+                  "C.5.6-b: 5.6-\u0628: no full pathway joined -> \u0628\u0627\u0646\u062f\u0644: \u0628\u062f\u0648\u0646 \u06a9\u0627\u0646\u062f\u06cc\u062f"
+                ],
+                "scope": "pathways",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "first Pulse line of index.html links /sharehub/share-73.html"
+                ],
+                "scope": "pulse",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "no English page (Hard Rule 12)"
+                ],
+                "scope": "english",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "pending_questions empty; founder answers recorded as decisions"
+                ],
+                "scope": "author_approvals",
+                "status": "resolved"
+              }
+            ]
+          }
+        ],
+        "delivery": [
+          {
+            "evidence": [
+              "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/48963255838"
+            ],
+            "scope": "GitHub Actions post-Push-2 mechanical continuation"
+          }
+        ],
+        "inputs": [],
+        "pending_questions": [],
+        "unrelated_changes": [],
+        "validation": [
+          {
+            "content_id": "sharehub/share-73",
+            "exit_code": 0,
+            "expected_caption": "\u0645\u0642\u0627\u0644\u0647\u0654 \u062a\u0627\u0632\u0647\u200c\u0627\u06cc \u0627\u0632 JPD: \u067e\u0627\u067e\u06cc\u0644\u0627\u06cc \u0628\u06cc\u0646 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u062e\u0644\u0641\u06cc \u0648 \u062f\u0646\u062f\u0627\u0646 \u0645\u062c\u0627\u0648\u0631 \u0628\u0639\u062f \u0627\u0632 \u062f\u0631\u0645\u0627\u0646 \u0686\u0637\u0648\u0631 \u0648 \u062a\u0627 \u06a9\u06cc \u062a\u063a\u06cc\u06cc\u0631 \u0645\u06cc\u200c\u06a9\u0646\u062f\u061f",
+            "expected_title": "\u067e\u0627\u067e\u06cc\u0644\u0627\u06cc \u0628\u06cc\u0646 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u062e\u0644\u0641\u06cc \u0648 \u062f\u0646\u062f\u0627\u0646 \u0645\u062c\u0627\u0648\u0631\u061b \u06a9\u06cc \u062a\u062b\u0628\u06cc\u062a \u0645\u06cc\u200c\u0634\u0648\u062f\u061f",
+            "kind": "phase_f",
+            "output_sha256": "c59b7d92d9ef57a9ede7b820c5bac54f8cb58c29dd65f13ec5a4be87ecf090b7",
+            "recorded_at": "2026-12-12T10:29:10+00:00",
+            "summary": "105 passed, 0 warned, 0 failed  \u2014 publish is COMPLETE"
+          }
+        ]
+      },
+      "external_actions": [],
+      "status": "in_progress",
+      "steps": [
+        {
+          "evidence": [
+            "readpack (journal-abstract yes) sha256 464a86e3ab04c49cffcca3087c1a0213b136b1b6f3fd8944fbaa9c334c6ddb29, regenerated on 3e3025f byte-identical; read once"
+          ],
+          "id": "rules",
+          "module": "01-hard-rules.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Phase 0: text yes, no paper file (PubMed abstract PMID 43173063) -> normal publish"
+          ],
+          "id": "0",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Phase A: brain parsed (685 entries); latest sharehub = id 72 (key set unchanged); template sharehub/share-72.html; next number 73; live PILLARS"
+          ],
+          "id": "A",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Type sharehub (journal-abstract)"
+          ],
+          "id": "B.1",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Number share-73 = max 72 + 1"
+          ],
+          "id": "B.2",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Text: founder-approved locked body + title with founder-approved amendment \u00ab\u0627\u06cc\u0646 \u0645\u0637\u0627\u0644\u0639\u0647\u0654 \u06af\u0630\u0634\u062a\u0647\u200c\u0646\u06af\u0631 \u0628\u06cc\u0645\u0627\u0631\u0627\u0646\u06cc \u0631\u0627 \u06a9\u0647\u00bb (applied before build)"
+          ],
+          "id": "B.3",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Q3.5: no genuine AI tell; no rewrite (founder text locked)"
+          ],
+          "id": "B.3.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Q4: no media"
+          ],
+          "id": "B.4",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Q4.7: no paper file"
+          ],
+          "id": "B.4.7",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Q4.8: basket 2, DOI 10.1016/j.prosdent.2026.11.005, PubMed abstract ABSTRACT_ONLY; des_record_guard lookup 0"
+          ],
+          "id": "B.4.8",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Q4.9: \u0645\u0637\u0644\u0628 \u0645\u0639\u0645\u0648\u0644\u06cc"
+          ],
+          "id": "B.4.9",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Q5 Pulse: title-only line at C.6. Q6 M2: \u00ab\u0628\u062f\u0648\u0646 \u0633\u0624\u0627\u0644\u00bb"
+          ],
+          "id": "B.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.0",
+          "module": "03-litecast-and-page.md",
+          "reason": "not LiteCast",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.1",
+          "module": "03-litecast-and-page.md",
+          "reason": "not LiteCast",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.2",
+          "module": "03-litecast-and-page.md",
+          "reason": "not LiteCast",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.3",
+          "module": "03-litecast-and-page.md",
+          "reason": "not LiteCast",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.4",
+          "module": "03-litecast-and-page.md",
+          "reason": "not LiteCast",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "Template sharehub/share-72.html (latest sharehub page)"
+          ],
+          "id": "C.1",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Cloned share-72 -> share-73 (count-asserted patch): founder title (8), caption per journal-abstract rule (4), URLs, keywords, founder body verbatim incl. \u00ab\u06af\u0630\u0634\u062a\u0647\u200c\u0646\u06af\u0631\u00bb amendment, credit Kyung-Bo Kim -> DOI + PubMed | DOI links under text (journal-abstract.md), toggle marker carried (lang-btn 0, marker 1), dentcast.org kept; no presentation layer; presentation_lint clean; template unchanged; byte-identical to the page of the abandoned run (5ddaf7d)"
+          ],
+          "id": "C.2",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.5",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.6",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "Pillar implantology / subtopic peri-implant-health (papilla = peri-implant soft tissue); competitor restoration-design recorded"
+          ],
+          "id": "C.2.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Capsules /glossary/ + /pillar/implantology/"
+          ],
+          "id": "C.2.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "sharehub/index.html top row via quick_publish.paper_row_line('share-73.html','JPD','2026-12-11',title): unnumbered dc-paper-row above share-72's paper row, no credit, counter not advanced; numstat 1 0"
+          ],
+          "id": "C.2.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "datePublished=dateModified=2026-12-12"
+          ],
+          "id": "C.3",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "git diff --quiet -- sharehub/share-72.html exit 0"
+          ],
+          "id": "C.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "NoteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.5-b",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "NoteCast-only credit step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "Promptologist-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.1",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.2",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.3",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "DES+FIDELITY produced in this session for this exact page text (first run, save point 5ddaf7d on claude/jpd-abstract-papilla-1797070768): DES via claude -p isolated (system prompt des-v3.7-knowledge.md sha256 709be964..., no tools, opus = claude-opus-5-5), source = PubMed abstract ABSTRACT_ONLY, des_repair 0 repairs/0 UNVERIFIED, 3.7 RESEARCH THERAPY 28 band D provisional, one interpretation_fa sentence narrowed (Part 3(6)). FIDELITY: sweeper + optional judge (separate isolated opus processes, judge agreed on all 11), vote 100 HIGH (8 MATCHES, 1 NOT_ASSESSABLE, 2 NOT_A_CLAIM). Reused here mechanically: --build on this page gives a byte-identical block; --accept exit 0 (18 passed); guard check ok; --des-text ok. No ALTERED/REVERSED -> no M3b"
+          ],
+          "id": "C.4.13",
+          "module": "08-des-fidelity.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.7: related_cap --glossary-room: only implant-related term page with room is platform-switch (crestal bone/connection, not papilla timing) -> borderline skip; related terms (osseointegration 5/5 at cap, implant-supported-crown, emergence-profile, peri-implantitis) not listed -> at cap. 0 back-links"
+          ],
+          "id": "C.4.7",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.7-b",
+          "module": "05-semantic-linking.md",
+          "reason": "glossary-publish-only back-link step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "4.8: 3 strong inline links (first occurrence, template's plain <a>): \u00ab\u0631\u0648\u06a9\u0634 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a\u00bb -> /glossary/implant-supported-crown.html; \u00ab\u06af\u06cc\u0631 \u06a9\u0631\u062f\u0646 \u063a\u0630\u0627\u00bb -> /episodes/episode-163.html (Food Impaction in Dentistry: Revisited); \u00ab\u062c\u0648\u0634 \u062e\u0648\u0631\u062f\u0646 \u0628\u0647 \u0627\u0633\u062a\u062e\u0648\u0627\u0646\u00bb -> /glossary/osseointegration.html. Borderline skipped: \u00ab\u067e\u0627\u067e\u06cc\u0644\u0627\u00bb -> notecast/episode-39 (HA injection for black triangles; used in 4.9), \u00ab\u0627\u06cc\u0645\u067e\u0644\u0646\u062a\u00bb -> glossary/dental-implant (generic). Text unchanged: --accept exit 0"
+          ],
+          "id": "C.4.8",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.9: free 3; added 2 strong: /notecast/episode-39.html \u00ab\u0645\u062b\u0644\u062b \u0633\u06cc\u0627\u0647 \u0628\u06cc\u0646\u200c\u062f\u0646\u062f\u0627\u0646\u06cc \u0648 \u067e\u0627\u067e\u06cc\u0644\u0627\u00bb, /episodes/episode-163.html \u00ab\u06af\u06cc\u0631 \u063a\u0630\u0627 \u0628\u06cc\u0646 \u062f\u0646\u062f\u0627\u0646\u200c\u0647\u0627\u00bb. Borderline skipped: episode-164 (part 2, one part enough), chairside-36 (tangential), sharehub/share-72 (unrelated topic). related_cap 4/5"
+          ],
+          "id": "C.4.9",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.11: 3 authored DefinedTerms #flashcards-c1..c3 (uncovering, papilla height pattern, role of papilla)"
+          ],
+          "id": "C.4.11",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.12: FAQPage 4 standalone yes/no, verdict-first -> 4 binary. 4.12-\u0628: \u00ab\u0628\u062f\u0648\u0646 \u0633\u0624\u0627\u0644\u00bb at C.5.6"
+          ],
+          "id": "C.4.12",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.14",
+          "module": "09-challenge.md",
+          "reason": "ordinary post, not a Challenge (Question 4.9)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "5.0: questions: \u00ab\u067e\u0627\u067e\u06cc\u0644\u0627\u06cc \u06a9\u0646\u0627\u0631 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u06a9\u06cc \u062b\u0627\u0628\u062a \u0645\u06cc\u0634\u0647\u061f\u00bb, \u00ab\u0631\u0648\u06a9\u0634 \u0646\u0647\u0627\u06cc\u06cc \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u062e\u0644\u0641\u06cc \u0631\u0648 \u06a9\u06cc \u0628\u0630\u0627\u0631\u0645 \u06a9\u0647 \u067e\u0627\u067e\u06cc\u0644\u0627 \u067e\u0631 \u0628\u0634\u0647\u061f\u00bb, \u00abpapilla after implant uncovering\u00bb, \u00ab\u0628\u0644\u06a9 \u062a\u0631\u0627\u06cc\u0646\u06af\u0644 \u06a9\u0646\u0627\u0631 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u062e\u0644\u0641\u06cc \u062e\u0648\u062f\u0634 \u067e\u0631 \u0645\u06cc\u0634\u0647\u061f\u00bb. Tags reused, no mint: #\u0645\u0631\u0648\u0631_\u0645\u0646\u0627\u0628\u0639 (series), #\u067e\u0627\u067e\u06cc\u0644\u0627 (resolving: \u00ab\u0627\u0631\u062a\u0641\u0627\u0639 \u067e\u0627\u067e\u06cc\u0644\u0627 \u062f\u0631 \u0645\u0627\u0647 \u0627\u0648\u0644 \u0633\u0631\u06cc\u0639 \u0628\u0627\u0644\u0627 \u0622\u0645\u062f\u060c ... \u062a\u0642\u0631\u06cc\u0628\u0627\u064b \u062b\u0627\u0628\u062a \u0645\u0627\u0646\u062f.\u00bb), #\u0645\u062f\u06cc\u0631\u06cc\u062a_\u0628\u0627\u0641\u062a_\u0646\u0631\u0645 (same + six-month sentence), #\u062a\u062d\u0648\u06cc\u0644_\u0631\u0648\u06a9\u0634 decision tag (resolving: \u00ab...\u06a9\u0627\u0631 \u0646\u0647\u0627\u06cc\u06cc \u067e\u0631\u0648\u062a\u0632\u06cc \u062d\u062f\u0648\u062f \u0634\u0634 \u0645\u0627\u0647 \u0628\u0639\u062f \u0627\u0632 \u062c\u0631\u0627\u062d\u06cc \u0645\u0631\u062d\u0644\u0647\u0654 \u062f\u0648\u0645 \u0627\u0646\u062c\u0627\u0645 \u0634\u0648\u062f...\u00bb), #\u0631\u0648\u06a9\u0634_\u0627\u06cc\u0645\u067e\u0644\u0646\u062a, #\u0627\u06cc\u0645\u067e\u0644\u0646\u062a umbrella; #\u06af\u06cc\u0631_\u063a\u0630\u0627\u06cc\u06cc dropped (mention). --reach NOT REACHABLE (every tag >=4 pages); not padded"
+          ],
+          "id": "C.5.0",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Brain entry appended at end (json_append), key set = sharehub id 72; numstat 33 0; --sync, --check OK, build_cabinet_papers --check OK"
+          ],
+          "id": "C.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "implantology/peri-implant-health in live PILLARS; capsule matches"
+          ],
+          "id": "C.5.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "5.6: pathway_place.py shows STRONG fixed-pros 97, implant-prosthetic 73, treatment-planning 55 (after insight/insight-57); journal-abstract.md (governs) + founder standing answer \u00ab\u0628\u062f\u0648\u0646 \u0645\u0633\u06cc\u0631\u00bb -> .dentcast/pathway-exclusions.json[sharehub/share-73] founder_no_pathway confirmed; plus/pathways.json untouched; STRONG candidates reported. 4.12-\u0628: \u00ab\u0628\u062f\u0648\u0646 \u0633\u0624\u0627\u0644\u00bb, no exam rows"
+          ],
+          "id": "C.5.6",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "5.6-\u0628: no full pathway joined -> \u0628\u0627\u0646\u062f\u0644: \u0628\u062f\u0648\u0646 \u06a9\u0627\u0646\u062f\u06cc\u062f"
+          ],
+          "id": "C.5.6-b",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "C.6: Pulse line and the ten-scope lock (built by close)"
+          ],
+          "id": "C.6",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "All applicable canonical C.8 builders passed; logs are in the recovery artifact."
+          ],
+          "id": "C.8",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "tools/stamp-version.py passed after C.8"
+          ],
+          "id": "C.7",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Technical hreflang, en-noindex, sitemap, and final version checks passed; logs are in the recovery artifact."
+          ],
+          "id": "D",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Canonical dc-notify marker present exactly once"
+          ],
+          "id": "E",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "phase_f:c59b7d92d9ef57a9ede7b820c5bac54f8cb58c29dd65f13ec5a4be87ecf090b7"
+          ],
+          "id": "F",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/48963255838"
+          ],
+          "id": "G",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        }
+      ],
+      "target_paths": [
+        ".dentcast/pathway-exclusions.json",
+        "dentcast-brain.json",
+        "dentcast-hashtag-reference.json",
+        "index.html",
+        "pillar/implantology/index.html",
+        "pillar/implantology/structure.json",
+        "pillar/index.html",
+        "pillar/structure.json",
+        "player.html",
+        "plus/assistant-tags.json",
+        "plus/content-index.json",
+        "plus/des-scores.json",
+        "plus/des/sharehub/share-73.json",
+        "plus/faq-corpus.json",
+        "plus/flashcards-index.json",
+        "plus/quiz-index.json",
+        "service-worker.js",
+        "sharehub/index.html",
+        "sharehub/share-73.html",
+        "sitemap.xml",
+        "up-board/index.json"
+      ]
+    },
+    "snapshot": {
+      "files": {
+        ".dentcast/pathway-exclusions.json": {
+          "kind": "file",
+          "sha256": "d6403f00dd3d5ace6aea211e3b95e8e7289de3746484dae65b7aaeb790c9b267",
+          "executable": false
+        },
+        "dentcast-brain.json": {
+          "kind": "file",
+          "sha256": "ef32def5b637797372c2d27b91e9abb4e9d50a6806deec70427244e046a67ead",
+          "executable": false
+        },
+        "dentcast-hashtag-reference.json": {
+          "kind": "file",
+          "sha256": "2337c99afd941b966717691a3501681c49a87b5bade2a200f50b5b6c2f798987",
+          "executable": false
+        },
+        "index.html": {
+          "kind": "file",
+          "sha256": "4e3534f680acf3aa9b054ec7713856beaf69cf7f9b77c2f5450b55820675358b",
+          "executable": false
+        },
+        "pillar/implantology/index.html": {
+          "kind": "file",
+          "sha256": "3f2a92a81e0834bae7abe6764436f63cbc68b3ef66a4172cde8cb6dcd45ca287",
+          "executable": false
+        },
+        "pillar/implantology/structure.json": {
+          "kind": "file",
+          "sha256": "030f15a0de14cf999baaa4c1cffeb12421c0b19d00f5b8a3208b42d045247548",
+          "executable": false
+        },
+        "pillar/index.html": {
+          "kind": "file",
+          "sha256": "b8fbf1416d1ed5227fea10730fd948e32c7cd9f8aca24230d79dc715114f14b6",
+          "executable": false
+        },
+        "pillar/structure.json": {
+          "kind": "file",
+          "sha256": "59a4da3b819d18985790cb9abb09bb9b94b6704ce8a4674e0369da93e6bce871",
+          "executable": false
+        },
+        "player.html": {
+          "kind": "file",
+          "sha256": "06fa4a575db9447f91c212282742262e423a6fcc1613f7a3a6d7f84d001f75ca",
+          "executable": false
+        },
+        "plus/assistant-tags.json": {
+          "kind": "file",
+          "sha256": "f9d36ee7bdb18a7353c73764377899288ba5d3d3e832230bcaeb77ed532f30eb",
+          "executable": false
+        },
+        "plus/content-index.json": {
+          "kind": "file",
+          "sha256": "1a9b20a96822db6cdce45e3ebb1b2b6f06ba8270b4f0f7d94eddad5956dc72fa",
+          "executable": false
+        },
+        "plus/des-scores.json": {
+          "kind": "file",
+          "sha256": "6f239522a56ef1a948503c9bbedd8810625585a2149c21169358d319669f3339",
+          "executable": false
+        },
+        "plus/des/sharehub/share-73.json": {
+          "kind": "file",
+          "sha256": "23d486059267d7fce75d85eda074324d91d55d0d40ac24b31876aaa25e240542",
+          "executable": false
+        },
+        "plus/faq-corpus.json": {
+          "kind": "file",
+          "sha256": "053894748d7113718aa63ccf99dbaf21f5b96d1f06e06f821fff4a9f1618a93f",
+          "executable": false
+        },
+        "plus/flashcards-index.json": {
+          "kind": "file",
+          "sha256": "0fe22bf70ff2be85e4f95717b018002e8afda53ff99bf46c79c88c92c1ba181b",
+          "executable": false
+        },
+        "plus/quiz-index.json": {
+          "kind": "file",
+          "sha256": "8bdc26783278169a04dea08b64e2caca52109d12cb2b2fbe0b26bbf7533fe65d",
+          "executable": false
+        },
+        "service-worker.js": {
+          "kind": "file",
+          "sha256": "aef60a4c15b5448464968bdb13b747063505281886000c30668401c58688c3f7",
+          "executable": false
+        },
+        "sharehub/index.html": {
+          "kind": "file",
+          "sha256": "39d5539b1dbb75b21dc205151c26cf33b00ad2de4a2a8f4e39e56e613c08b5ae",
+          "executable": false
+        },
+        "sharehub/share-73.html": {
+          "kind": "file",
+          "sha256": "377258ee8465f44875dbc465f6919a1b70497897b743da127f23d3758e9bf21e",
+          "executable": false
+        },
+        "sitemap.xml": {
+          "kind": "file",
+          "sha256": "4c67aa3ff81f53c3c0e4ba959a2dca9066f0f4a5b30d96b8e03c4a3cdd599cff",
+          "executable": false
+        },
+        "up-board/index.json": {
+          "kind": "file",
+          "sha256": "bcc21ce0fc258dc909e17e925b113590b00c7aa7baf9bfb456eaf1fb1ee8aa28",
+          "executable": false
+        }
+      },
+      "workflow": {
+        ".dentcast/workflows/README.md": "e4a9d863a084af936efc46e245393499ad8228a1569f19190287ccb220697d5f",
+        ".dentcast/workflows/agent-parity.md": "dd8285fca396cdda7848f62239d401742562e22010ba4accdd933c1abb55c715",
+        ".dentcast/workflows/publish-handoff.md": "3a273987d72105de9d1c7e8a3f8584294383f57c35a77c5f70c27df08ae4ac65",
+        ".dentcast/workflows/routing-details.md": "8cdcb1081f9c82b482935f3b344ad1939269a549f5e3f234fd50f7b64bffc69f",
+        ".dentcast/workflows/global/README.md": "aef11a104eb3694f9ca4152bbe5008fd34156ee8d64e6aa91bf6b0a5a8a0f85f",
+        ".dentcast/workflows/global/LOAD-MAP.json": "199d8bc39ee16c050f2f2be17498aef3e90dbd291977b3b1116ad4c08cfb97d7",
+        "tools/dentcast_global_rules.py": "519ddf44d30c323474e2176b03df7bd3eb2c21da57a1ea5b8872426022b95265",
+        ".dentcast/workflows/global/repo-conventions.md": "d05a49275176ae185e06621c06c76247344df919dd981f0f0ece1243bdfc8522",
+        ".dentcast/workflows/global/plus-premium.md": "1e1ece501f7c8ce1aec9d34cc43988bc0a51976bc6fcc8b4a28f9c8d84802d84",
+        ".dentcast/workflows/global/site-invariants.md": "55d4fcd8c566d55011a01eb395d04260e7ca867d78be4b1401acf36a23886feb",
+        "tools/dentcast_publish_handoff.py": "32502736bbd288c4c585413d3c06e937294f6fb705e879f01b8472423365e900",
+        "tools/dentcast_publish_lifecycle.py": "b9962a9de361936a76760c620599384f4a41085308550505feaf4987eb67f6a5",
+        "tools/verify_publish.py": "c83bba6d005f534861f6da145fc1fd8b4013e2729f9573c4077f817c71c57563",
+        "tools/dentcast_text_io.py": "225c0a696e8ebc5e175b5dd9739210d4624938358af96baeb777f8c4a07726d8",
+        "tools/text_io.mjs": "c6f9208e26983c8eade43d8cf3effe865e6479df903d2cee661cd0a928565536",
+        "tools/dentcast_post_cut2_runner.py": "5cbec2063e313a011804e088c385c50f5072bfbbdafbce2360644daaf2045767",
+        ".github/workflows/post-cut2-mechanical.yml": "cf2d5430e5930988c9c3a338f9b52fbdb6b1c3059969f3bd651ef2903be8429c",
+        ".dentcast/workflows/publish-checkpoints.md": "d0436f2fdd25748d026c0c79f103b89aef3aca6e60c15785ef63f52efa101264",
+        ".dentcast/workflows/publish-after-push2.md": "a98ce097a8f7ab17a7084cfb739dedd40e74ab20218b2f06cd16079cb97e6d10",
+        ".dentcast/workflows/modules/01-hard-rules.md": "47c07f9d2acd4c2b2d40daebe47d65bf013a56b577c68dbe71e6b8f002c60797",
+        ".dentcast/workflows/modules/02-routing-intake.md": "637b08abcf991860c77aa199baf4c8b04f31c548a907db0ce8de6b9b2d44f67a",
+        ".dentcast/workflows/modules/03-litecast-and-page.md": "37900ac3423bdbf54594ec039a97fe69f2c52f9528a98dd6bc942e3151665758",
+        ".dentcast/workflows/modules/04-taxonomy-and-navigation.md": "77c4f9d7b63b55c589bc554fc8314747db3346cecf0f9a9b6c90b661af14bce2",
+        ".dentcast/workflows/modules/05-semantic-linking.md": "28f6382dbbcdd6d1b26038a5220fd0a0fb9f7592f811b449a2d5e89e24ae004a",
+        ".dentcast/workflows/modules/06-paper-ingestion.md": "b03c934d614f0277705a87e95fe24d949bbcefe203edcb2074b5fccead2ba712",
+        ".dentcast/workflows/modules/07-flashcards-and-quiz.md": "bf510df5f48d11ffb6b3f9dc13ad6a0fa0f66505bffc7e55481bfe5064815850",
+        ".dentcast/workflows/modules/08-des-fidelity.md": "83832bc90ef81aeb3a4811a7d1cb81b4a9cb1536e0d96c850c6f9ace08ff9acc",
+        ".dentcast/workflows/modules/09-challenge.md": "298729a41f656516113c3ae1ab371ea22a3b04fd3a22620fa6305bdea2b60276",
+        ".dentcast/workflows/modules/10-brain-and-pathways.md": "ab2bcb50f86e3c86e2034486a4df830ebee603a42ee5f3c9d8f92524cc4833a3",
+        ".dentcast/workflows/modules/11-build-and-version.md": "f2b9728a5c256d6fb81d90eb6637136c8592c36a4b27ee58a2d1af53f252327f",
+        ".dentcast/workflows/modules/12-english-notify-verify.md": "2de620120bec4982e7be770b82703136769cc27314d5ee48b64620782bbbd6a4"
+      }
+    }
+  },
+  "second_delivery_commit": "aa490494b1ed0088e62d0527c853488704dd6444",
+  "verification": {
+    "kind": "phase_f",
+    "content_id": "sharehub/share-73",
+    "expected_title": "\u067e\u0627\u067e\u06cc\u0644\u0627\u06cc \u0628\u06cc\u0646 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u062e\u0644\u0641\u06cc \u0648 \u062f\u0646\u062f\u0627\u0646 \u0645\u062c\u0627\u0648\u0631\u061b \u06a9\u06cc \u062a\u062b\u0628\u06cc\u062a \u0645\u06cc\u200c\u0634\u0648\u062f\u061f",
+    "expected_caption": "\u0645\u0642\u0627\u0644\u0647\u0654 \u062a\u0627\u0632\u0647\u200c\u0627\u06cc \u0627\u0632 JPD: \u067e\u0627\u067e\u06cc\u0644\u0627\u06cc \u0628\u06cc\u0646 \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u062e\u0644\u0641\u06cc \u0648 \u062f\u0646\u062f\u0627\u0646 \u0645\u062c\u0627\u0648\u0631 \u0628\u0639\u062f \u0627\u0632 \u062f\u0631\u0645\u0627\u0646 \u0686\u0637\u0648\u0631 \u0648 \u062a\u0627 \u06a9\u06cc \u062a\u063a\u06cc\u06cc\u0631 \u0645\u06cc\u200c\u06a9\u0646\u062f\u061f",
+    "exit_code": 0,
+    "output_sha256": "c59b7d92d9ef57a9ede7b820c5bac54f8cb58c29dd65f13ec5a4be87ecf090b7",
+    "summary": "105 passed, 0 warned, 0 failed  \u2014 publish is COMPLETE"
+  }
+}
