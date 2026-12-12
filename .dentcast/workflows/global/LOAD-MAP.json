@@ -3,13 +3,13 @@
   "sources": [
     {
       "path": ".dentcast/workflows/global/repo-conventions.md",
-      "sha256": "d05a49275176ae185e06621c06c76247344df919dd981f0f0ece1243bdfc8522",
+      "sha256": "1aea73df747c63939f409c84065bcf55e7e763c06cb22db069b46679e4577d38",
       "sections": [
         {
           "id": "repo-sections",
           "lines": [
             1,
-            87
+            98
           ],
           "core": true,
           "publication": false
@@ -17,16 +17,16 @@
         {
           "id": "repo-core",
           "lines": [
-            88,
-            124
+            99,
+            135
           ],
           "core": true
         },
         {
           "id": "repo-shell",
           "lines": [
-            125,
-            164
+            136,
+            175
           ],
           "core": true,
           "publication": false
@@ -34,24 +34,24 @@
         {
           "id": "repo-dirs",
           "lines": [
-            165,
-            168
+            176,
+            179
           ],
           "core": true
         },
         {
           "id": "up-board",
           "lines": [
-            169,
-            264
+            180,
+            275
           ],
           "core": false
         },
         {
           "id": "ads",
           "lines": [
-            265,
-            274
+            276,
+            285
           ],
           "core": true,
           "publication": false
@@ -59,56 +59,56 @@
         {
           "id": "clinic",
           "lines": [
-            275,
-            303
+            286,
+            314
           ],
           "core": false
         },
         {
           "id": "pathway-standings",
           "lines": [
-            304,
-            394
+            315,
+            405
           ],
           "core": false
         },
         {
           "id": "pathway-certificate",
           "lines": [
-            395,
-            572
+            406,
+            583
           ],
           "core": false
         },
         {
           "id": "pathway-exam",
           "lines": [
-            573,
-            832
+            584,
+            843
           ],
           "core": false
         },
         {
           "id": "premium-shell",
           "lines": [
-            833,
-            889
+            844,
+            900
           ],
           "core": false
         },
         {
           "id": "audio-hub",
           "lines": [
-            890,
-            892
+            901,
+            903
           ],
           "core": false
         },
         {
           "id": "google-auth",
           "lines": [
-            893,
-            897
+            904,
+            908
           ],
           "core": false
         }

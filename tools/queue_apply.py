@@ -57,6 +57,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import dentcast_text_io as tio  # noqa: E402
+import quick_publish as qp  # noqa: E402
 import queue_manifest as qm  # noqa: E402
 from queue_manifest import QueueRefusal  # noqa: E402
 
@@ -1455,7 +1456,33 @@ SHAREHUB_DEFAULT_CREDIT = "دکتر فواد شهابیان"
 SHAREHUB_CREDIT = re.compile(r" \(مطلبی از [^()<]+\)$")
 
 
-def landing_row(w, cat, n, prev_n, title, prev_title, credit=None):
+def sharehub_row_from_scratch(w, n, prev_n, title, credit, paper):
+    """The Share Hub row when it cannot be cloned from the previous page's labelled row: the
+    new page is a paper-abstract summary (`paper` = {"journal", "date"}: quick_publish.paper_row_line,
+    the dc-paper-row marker, no number, no credit), or the previous top row is itself a paper row
+    (no «مرور منابع <number> — …» to clone). A review row is then written whole, «مرور منابع <highest
+    number in the list + 1> — <title> (مطلبی از <credit>)»; paper rows never count toward that
+    number. The row goes in at the start of the previous page's line, with its indent and ending."""
+    c = CATEGORIES["sharehub"]
+    rel = c["landing"]
+    doc = w.text(rel)
+    prev = re.search(r'\n([ \t]*)<li><a href="' + re.escape(f"{c['stem']}{prev_n}.html") + r'">[^\n]*?</li>', doc)
+    if not prev:
+        refuse("LANDING_ROW", f"{rel}: top row for {c['stem']}{prev_n} not found")
+    href = f"{c['stem']}{n}.html"
+    if paper:
+        line = qp.paper_row_line(href, paper["journal"], paper["date"], title)
+    else:
+        nums = [int(x.translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹", "0123456789")))
+                for x in re.findall(r'<li><a href="[^"]*">' + re.escape(c["row_label"]) + r' ([۰-۹]+) — ', doc)]
+        line = (f'<li><a href="{href}">{c["row_label"]} {fa_digits(max(nums) + 1 if nums else 1)} — {esc(title)}'
+                f' (مطلبی از {esc(credit or SHAREHUB_DEFAULT_CREDIT)})</a></li>')
+    at = prev.start() + 1
+    eol = "\r\n" if doc[prev.end():prev.end() + 2] == "\r\n" else "\n"
+    w.put(rel, doc[:at] + prev.group(1) + line + eol + doc[at:])
+
+
+def landing_row(w, cat, n, prev_n, title, prev_title, credit=None, paper=None):
     """Every feed landing lists newest first, one row per page in the same
     shape, «<row_label> <Persian digits> — <title>»: the new row goes on top,
     cloned from the previous page's row. The number is the page's own number,
@@ -1463,10 +1490,16 @@ def landing_row(w, cat, n, prev_n, title, prev_title, credit=None):
     DentAI/PhotoCast pages interleaved: there it is the row's place, so the
     previous top row's number plus one, and its row ends «(مطلبی از <credit>)» with the
     item's own credit (manifest «landing_credit», else the founder) — never the previous
-    row's, which may name another author."""
+    row's, which may name another author. A paper-abstract item (`paper`), or a previous top row
+    that is a paper row, goes through sharehub_row_from_scratch."""
     c = CATEGORIES[cat]
     rel = c["landing"]
     doc = w.text(rel)
+    if paper and cat != "sharehub":
+        refuse("LANDING_PAPER", f"a paper-abstract row exists only on Share Hub, not {cat}")
+    if cat == "sharehub" and (paper or re.search(
+            r'<li><a href="' + re.escape(f"{c['stem']}{prev_n}.html") + r'">(?=<span class="[^"]*\bdc-paper-row\b)', doc)):
+        return sharehub_row_from_scratch(w, n, prev_n, title, credit, paper)
     pat = re.compile(r'(\n([ \t]*)<li><a href="' + re.escape(f"{c['stem']}{prev_n}.html") + r'">)'
                      + re.escape(c["row_label"]) + r' ([۰-۹]+) — ([^<]*)(</a></li>)')
     mm = pat.search(doc)
@@ -2071,10 +2104,10 @@ def assemble(a):
         en, _, _ = builder(n, english_template_number(cat, n), m, date, item, "en")
         w.put(f"{c['dir']}/en/{c['stem']}{n}.html", en)
     _, _, tentry = template_facts(cat, prev)
-    if cat == "sharehub" and not m.get("landing_credit"):
+    if cat == "sharehub" and not m.get("landing_credit") and not m.get("landing_paper"):
         defaults.append({"field": "landing_credit", "rule": "no «فهرست مرور منابع» line in 07: the landing row "
                          "credits the founder", "value": SHAREHUB_DEFAULT_CREDIT})
-    landing_row(w, cat, n, prev, m["title_fa"], tentry["title"], m.get("landing_credit"))
+    landing_row(w, cat, n, prev, m["title_fa"], tentry["title"], m.get("landing_credit"), m.get("landing_paper"))
     if cat == "notecast":
         parent_episode(w, n, m, prev)
     if m["hashtags"]:

@@ -318,6 +318,37 @@ export const ROW_LABELS: Record<string, string> = {
 const FA_TO_N = (s: string) => Number(s.replace(/[۰-۹]/g, (d) => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d))));
 
 /**
+ * A Share Hub row for one journal paper's abstract summary carries this marker span at the
+ * start of its anchor text. It is the single source of truth for the row kind: such a row has
+ * no «مرور منابع N —» number, is never counted by the Share Hub counter, and the page styles it
+ * (green for 60 days from data-paper-date, then gray). Generic in the journal code.
+ * tools/quick_publish.py has the same constants and builder.
+ */
+export const PAPER_MARK = 'dc-paper-row';
+const PAPER_RE = new RegExp(`<span class="[^"]*\\b${PAPER_MARK}\\b[^"]*"`);
+export const PAPER_ICON_TITLE = 'خلاصهٔ ابسترکت یک مقالهٔ تازه از ژورنال؛ این مطالب جزو شماره‌گذاری مرور منابع نیستند.';
+const PAPER_ICON_PATHS = '<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6"/><path d="M9 16h4"/>';
+const FA_GREGORIAN_MONTHS = ['ژانویه', 'فوریه', 'مارس', 'آوریل', 'مه', 'ژوئن', 'ژوئیه', 'اوت', 'سپتامبر', 'اکتبر', 'نوامبر', 'دسامبر'];
+
+export function isPaperLine(line: string): boolean {
+  return PAPER_RE.test(line);
+}
+
+/** «<JOURNAL> | <month> <year>: <title>», no number, no credit (paper_row_line in tools/quick_publish.py). */
+export function paperRowLine(href: string, journal: string, date: string, title: string): string {
+  if (!/^[A-Za-z][A-Za-z0-9.-]{1,15}$/.test(journal)) throw new Error(`bad journal code ${journal}`);
+  const m = date.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  const ms = m ? Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])) : NaN;
+  const chk = new Date(ms);
+  if (!m || Number.isNaN(ms) || chk.getUTCFullYear() !== Number(m[1]) || chk.getUTCMonth() !== Number(m[2]) - 1 || chk.getUTCDate() !== Number(m[3])) throw new Error(`bad paper date ${date}`);
+  const when = `${FA_GREGORIAN_MONTHS[Number(m[2]) - 1]} ${faDigits(m[1])}`;
+  const icon = '<svg class="dc-svg-icon dc-paper-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" '
+    + `style="width:1em;height:1em;vertical-align:-.15em;display:inline-block">${PAPER_ICON_PATHS}</svg>`;
+  const t = title.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]!);
+  return `<li><a href="${href}"><span class="${PAPER_MARK}" data-journal="${journal}" data-paper-date="${date}" title="${PAPER_ICON_TITLE}">${icon}</span>${journal} | ${when}: ${t}</a></li>`;
+}
+
+/**
  * The line as it must stand in `text`: whatever label a stored line carries (the
  * current form, a ledger line from before every row was numbered, or NUM_SLOT), it
  * is rebuilt as «<label> <number> — <title>». A page already in the list keeps the
@@ -328,7 +359,24 @@ export function numberedLine(text: string, l: Landing): string {
   const hm = l.href.match(/^(.*?)(\d+)\.html$/);
   const label = hm ? ROW_LABELS[hm[1]] : undefined;
   const lm = l.line.match(/^(<li><a href="[^"]*">)([\s\S]*)(<\/a><\/li>)$/);
+  if (hm && label && lm && isPaperLine(l.line)) {
+    // A paper-abstract row never carries a number: drop a label a stored line has, before or
+    // right after the marker span, and leave the rest as written.
+    const labelRe = `${reEsc(label)}\\s*(?:[0-9۰-۹]+|${reEsc(NUM_SLOT)})?\\s*[—–:-]\\s*`;
+    const stripped = lm[2].replace(new RegExp(`^${labelRe}`), '').replace(new RegExp(`(</span>)${labelRe}`), '$1');
+    return `${lm[1]}${stripped}${lm[3]}`;
+  }
   if (!hm || !label || !lm) return l.line;
+  // The page is already listed as a paper row: a plain edit line never turns it into a numbered review.
+  const kept = text.match(new RegExp(`<li><a href="${reEsc(l.href)}">(?=<span class="[^"]*\\b${PAPER_MARK}\\b)[^\n]*?</li>`));
+  if (kept) {
+    // The row keeps its marker span and «<JOURNAL> | <month> <year>: » prefix; only the title changes.
+    const row = kept[0].match(/^(<li><a href="[^"]*">[\s\S]*?<\/span>[^:<]*:\s)([\s\S]*)(<\/a><\/li>)$/);
+    if (!row) return kept[0];
+    let nt = lm[2].replace(new RegExp(`^${reEsc(label)}\\s*(?:[0-9۰-۹]+|${reEsc(NUM_SLOT)})?\\s*[—–:-]\\s*`), '');
+    if (!/[<&]/.test(nt)) nt = nt.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]!);
+    return `${row[1]}${nt}${row[3]}`;
+  }
   let body = lm[2].replace(new RegExp(`^${reEsc(label)}\\s*(?:[0-9۰-۹]+|${reEsc(NUM_SLOT)})?\\s*[—–:-]\\s*`), '');
   if (hm[1] === 'meta-') body = body.replace(/^(?:ایدهٔ|متانوت)[^:<—]*:\s*/, '');
   const own = text.match(new RegExp(`<li><a href="${reEsc(l.href)}">${reEsc(label)} ([۰-۹]+) — `));

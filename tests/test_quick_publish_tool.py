@@ -292,6 +292,45 @@ class QuickPublishToolTest(unittest.TestCase):
                                     'line': '<li><a href="share-3.html">سوم، ویرایش‌شده</a></li>'})
         self.assertEqual(again, new.replace('— سوم<', '— سوم، ویرایش‌شده<'))
 
+    def test_share_hub_paper_row_is_unnumbered_placed_newest_first_and_never_counted(self):
+        paper = qp.paper_row_line('share-4.html', 'JPD', '2026-12-11', 'خلاصهٔ یک مقاله')
+        self.assertTrue(paper.startswith('<li><a href="share-4.html"><span class="dc-paper-row" data-journal="JPD" data-paper-date="2026-12-11" title='))
+        self.assertTrue(paper.endswith('</span>JPD | دسامبر ۲۰۲۶: خلاصهٔ یک مقاله</a></li>'))
+        self.assertNotIn('—', paper)
+        base = ('<ul>\r\n    <li><a href="share-2.html">مرور منابع ۳ — دوم</a></li>\r\n'
+                '    <li><a href="share-1.html">مرور منابع ۲ — اول</a></li>\r\n</ul>\r\n')
+        landing = {'file': 'sharehub/index.html', 'href': 'share-4.html', 'order': 'top', 'line': paper}
+        with_paper = qp.apply_landing(base, landing)
+        self.assertEqual(with_paper, base.replace('<ul>\r\n', '<ul>\r\n    ' + paper + '\r\n'))
+        # re-publishing the same paper replaces the row in place: idempotent, still no number
+        self.assertEqual(qp.apply_landing(with_paper, landing), with_paper)
+        edited = dict(landing, line=qp.paper_row_line('share-4.html', 'JPD', '2026-12-11', 'عنوان ویرایش‌شده'))
+        self.assertEqual(qp.apply_landing(with_paper, edited), with_paper.replace('خلاصهٔ یک مقاله', 'عنوان ویرایش‌شده'))
+        # a stored line that carries a label (before or after the marker) loses it
+        for labelled in (paper.replace('</span>JPD', '</span>مرور منابع {#} — JPD'),
+                         paper.replace('<a href="share-4.html">', '<a href="share-4.html">مرور منابع ۹ — ')):
+            self.assertEqual(qp.apply_landing(base, dict(landing, line=labelled)), with_paper)
+        # the next real review continues the counter: highest numbered row + 1, the paper row does not count
+        review = {'file': 'sharehub/index.html', 'href': 'share-5.html', 'order': 'top',
+                  'line': '<li><a href="share-5.html">مرور منابع {#} — سوم</a></li>'}
+        after = qp.apply_landing(with_paper, review)
+        self.assertEqual(after, with_paper.replace('<ul>\r\n', '<ul>\r\n    <li><a href="share-5.html">مرور منابع ۴ — سوم</a></li>\r\n'))
+        # a plain edit line for a page already listed as a paper row never turns it into a review:
+        # the marker and prefix stay, only the title changes; the same title is a byte-identical no-op
+        same = dict(landing, line='<li><a href="share-4.html">مرور منابع {#} — خلاصهٔ یک مقاله</a></li>')
+        self.assertEqual(qp.apply_landing(with_paper, same), with_paper)
+        plain = dict(landing, line='<li><a href="share-4.html">عنوان جدید &amp; کامل</a></li>')
+        self.assertEqual(qp.apply_landing(with_paper, plain), with_paper.replace('خلاصهٔ یک مقاله', 'عنوان جدید &amp; کامل'))
+        # the explanation is a title attribute on the marker, never anchor text
+        self.assertIn(f'title="{qp.PAPER_ICON_TITLE}"', paper)
+        self.assertNotIn('<title>', paper)
+        self.assertNotIn('aria-label', paper)
+        with self.assertRaises(ValueError):
+            qp.paper_row_line('share-4.html', 'JPD', '2026-02-31', 'x')
+        # other sections and ordinary share rows are untouched by the paper rules
+        ins = {'file': 'insight/index.html', 'href': 'insight-9.html', 'order': 'top', 'line': '<li><a href="insight-9.html">نکته</a></li>'}
+        self.assertEqual(qp.numbered_line('', ins), '<li><a href="insight-9.html">نکتهٔ کلینیکی ۹ — نکته</a></li>')
+
     PULSE_HREF = '/insight/insight-901.html'
 
     def pulse_of(self, title='عنوان «تست»'):

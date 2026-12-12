@@ -221,6 +221,19 @@ class ManifestTests(unittest.TestCase):
         d = qm.draft(self.make_item())
         self.assertIsNone(d["landing_credit"]["value"])
 
+    def test_sharehub_paper_abstract_row_is_declared_in_07(self):
+        line = "- فهرست مرور منابع: خلاصهٔ ابسترکت از «JPD» با تاریخ «2026-12-11»"
+        d = qm.draft(self.make_item(extra={"07-ورودی‌ها.md": "سطر\n" + line + "\n"}))
+        self.assertEqual(d["landing_paper"]["value"], {"journal": "JPD", "date": "2026-12-11"})
+        self.assertEqual(d["landing_paper"]["from"], "07-ورودی‌ها.md:2")
+        self.assertIn("landing_paper", qm.PAGE_TEXT)
+        self.assertIsNone(qm.draft(self.make_item())["landing_paper"]["value"])
+        self.assertNotIn("landing_paper", {x["field"] for x in qm.defaults_of(qm.draft(self.make_item()))})
+        bad = line.replace("2026-12-11", "2026-13-40")
+        with self.assertRaises(qm.QueueRefusal) as e:
+            qm.draft(self.make_item(extra={"07-ورودی‌ها.md": "سطر\n" + bad + "\n"}))
+        self.assertEqual(e.exception.code, "LANDING_PAPER")
+
     def test_supplement_cannot_override_frozen_value(self):
         item = self.make_item()
         d = qm.draft(item)
@@ -630,6 +643,56 @@ class LedgerAndTextIoTests(unittest.TestCase):
         self.assertEqual(new, text.replace('"#x"\r\n', '"#x",\r\n      "#z"\r\n'))
         new = tio.json_replace_value(new, [1, "hashtags"], ["#q"])
         self.assertTrue(new.endswith('{"hashtags": ["#q"]}\n]\n'))
+
+
+class ShareHubPaperRowTests(unittest.TestCase):
+    """The paper-abstract row kind: marker row, no number, no credit; the review counter ignores it."""
+    PAPER = {"journal": "JPD", "date": "2026-12-11"}
+    LIST = ('<ul>\r\n    <li><a href="share-71.html">مرور منابع ۱۰۹ — عنوان ۷۱ (مطلبی از دکتر فواد شهابیان)</a></li>\r\n'
+            '    <li><a href="share-70.html">مرور منابع ۱۰۸ — عنوان ۷۰ (مطلبی از دکتر فواد شهابیان)</a></li>\r\n</ul>\r\n')
+
+    def run_row(self, doc, n, prev, title, prev_title, paper=None, credit=None):
+        w = qa.Writes()
+        w.put("sharehub/index.html", doc)
+        qa.landing_row(w, "sharehub", n, prev, title, prev_title, credit, paper)
+        return w.text("sharehub/index.html")
+
+    def test_paper_row_has_marker_no_number_no_credit_and_sits_on_top(self):
+        new = self.run_row(self.LIST, 72, 71, "خلاصهٔ یک مقاله", "عنوان ۷۱", self.PAPER)
+        row = new.split("\r\n")[1].strip()
+        self.assertTrue(row.startswith('<li><a href="share-72.html"><span class="dc-paper-row" data-journal="JPD" data-paper-date="2026-12-11" title='))
+        self.assertTrue(row.endswith("</span>JPD | دسامبر ۲۰۲۶: خلاصهٔ یک مقاله</a></li>"))
+        self.assertIsNone(re.search(r"مرور منابع\s*[۰-۹]", row))  # the tooltip names the series, a number never
+        self.assertNotIn("مطلبی از", row)
+        self.assertNotIn("—", row)
+        self.assertEqual(new.replace(row + "\r\n    ", "", 1), self.LIST)
+        self.assertNotIn("\n", new.replace("\r\n", ""))
+
+    def test_next_review_after_a_paper_row_continues_the_counter_without_a_gap(self):
+        with_paper = self.run_row(self.LIST, 72, 71, "خلاصهٔ یک مقاله", "عنوان ۷۱", self.PAPER)
+        new = self.run_row(with_paper, 73, 72, "بررسی تازه", "خلاصهٔ یک مقاله", credit="Dr. Jane Roe")
+        lines = [l.strip() for l in new.split("\r\n")]
+        self.assertEqual(lines[1], '<li><a href="share-73.html">مرور منابع ۱۱۰ — بررسی تازه (مطلبی از Dr. Jane Roe)</a></li>')
+        self.assertIn("dc-paper-row", lines[2])
+        self.assertIn("share-71.html\">مرور منابع ۱۰۹", lines[3])
+
+    def test_two_papers_in_a_row_then_a_review(self):
+        d = self.run_row(self.LIST, 72, 71, "الف", "عنوان ۷۱", self.PAPER)
+        d = self.run_row(d, 73, 72, "ب", "الف", {"journal": "JOP", "date": "2027-01-05"})
+        self.assertIn("JOP | ژانویه ۲۰۲۷: ب</a></li>", d)
+        d = self.run_row(d, 74, 73, "ج", "ب")
+        self.assertIn('<a href="share-74.html">مرور منابع ۱۱۰ — ج', d)
+
+    def test_ordinary_review_row_is_unchanged(self):
+        new = self.run_row(self.LIST, 72, 71, "عنوان تازه", "عنوان ۷۱")
+        self.assertEqual(new.split("\r\n")[1],
+                         '    <li><a href="share-72.html">مرور منابع ۱۱۰ — عنوان تازه (مطلبی از دکتر فواد شهابیان)</a></li>')
+
+    def test_paper_only_on_sharehub(self):
+        w = qa.Writes()
+        w.put("insight/index.html", '<li><a href="insight-9.html">نکتهٔ کلینیکی ۹ — الف</a></li>\n')
+        with self.assertRaises(qa.QueueRefusal if hasattr(qa, "QueueRefusal") else Exception):
+            qa.landing_row(w, "insight", 10, 9, "ب", "الف", None, self.PAPER)
 
 
 class QueuePublishTests(ManifestTests):
