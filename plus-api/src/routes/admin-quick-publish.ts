@@ -72,6 +72,13 @@ export function renderQuickPublish(): string {
     <input id="qpEditing" type="hidden">
     <div id="qpEditBanner" class="card" hidden></div>
     <label for="qpType">بخش</label><select id="qpType"></select>
+    <div id="qpPaperBox" hidden>
+      <label><input type="checkbox" id="qpPaper"> خلاصهٔ ابسترکت مقاله</label>
+      <div id="qpPaperFields" hidden>
+        <label for="qpPaperJournal">کد ژورنال</label><input id="qpPaperJournal" maxlength="16" autocomplete="off" dir="ltr" placeholder="JPD">
+        <label for="qpPaperDate">تاریخ مقاله (YYYY-MM-DD)</label><input id="qpPaperDate" maxlength="10" autocomplete="off" dir="ltr" placeholder="2026-01-31">
+      </div>
+    </div>
     <fieldset class="qp-ask"><legend>این مطلب عکس دارد؟</legend>
       <label><input type="radio" name="qpHasImages" value="yes"> بله</label>
       <label><input type="radio" name="qpHasImages" value="no"> نه</label>
@@ -150,7 +157,7 @@ export function renderQuickPublish(): string {
       invalid_image: 'فقط WebP، PNG، JPEG یا GIF تا ۸ مگابایت.', no_free_address: 'نشانی آزادی برای صفحه پیدا نشد.', id_taken: 'این شناسه در brain هست.',
       not_found: 'پیدا نشد.', already_imported: 'این مطلب وارد گیت شده؛ ویرایشش از این‌جا ممکن نیست.', type_locked: 'بخش مطلب منتشرشده عوض نمی‌شود.',
       brain_entry_moved: 'ردیف این مطلب در brain دست خورده؛ ویرایش از این‌جا ممکن نیست.',
-      disabled: 'انتشار حداقلی خاموش است. فقط در قطعی روشنش کن.', ledger_missing: 'دفتر انتشار حداقلی از روی سایت پاک شده؛ اول «بازگرداندن همه» را بزن.', image_too_large: 'عکس بزرگ‌تر از ۸ مگابایت است.', invalid_ref: 'شناسهٔ پیش‌نویس نامعتبر است؛ صفحه را دوباره باز کن.', already_completed: 'این مطلب قبلاً در ورک‌فلو کامل شده.'
+      disabled: 'انتشار حداقلی خاموش است. فقط در قطعی روشنش کن.', ledger_missing: 'دفتر انتشار حداقلی از روی سایت پاک شده؛ اول «بازگرداندن همه» را بزن.', image_too_large: 'عکس بزرگ‌تر از ۸ مگابایت است.', invalid_paper: 'اطلاعات مقاله نامعتبر است.', invalid_paper_journal: 'کد ژورنال فقط حروف بزرگ انگلیسی و رقم باشد (مثلاً JPD).', invalid_paper_date: 'تاریخ مقاله را به شکل YYYY-MM-DD و واقعی بنویس.', paper_only_sharehub: 'خلاصهٔ ابسترکت فقط برای مرور منابع است.', invalid_ref: 'شناسهٔ پیش‌نویس نامعتبر است؛ صفحه را دوباره باز کن.', already_completed: 'این مطلب قبلاً در ورک‌فلو کامل شده.'
     };
     var STATE = { live: 'زنده — منتظر ورود به گیت', imported: 'در گیت — منتظر ورک‌فلوی کامل', completed: 'کامل شد' };
     function msg(e) { return ERR[e] || ('خطا: ' + e); }
@@ -178,10 +185,14 @@ export function renderQuickPublish(): string {
     // One id per draft, sent with the publish: a retry after a lost response returns the same page.
     var ref = '';
     function newRef() { return 'd' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10); }
-    function fields() { return { type: el('qpType').value, title: el('qpTitle').value, caption: el('qpCaption').value, body: body.value }; }
+    // The abstract-summary box exists only for Share Hub; paper is sent only when it is checked.
+    function paperShown() { var on = el('qpType').value === 'sharehub'; el('qpPaperBox').hidden = !on; el('qpPaperFields').hidden = !(on && el('qpPaper').checked); }
+    function paperOf() { return el('qpType').value === 'sharehub' && el('qpPaper').checked ? { journal: el('qpPaperJournal').value.trim().toUpperCase(), date: el('qpPaperDate').value.trim() } : undefined; }
+    function fields() { var f = { type: el('qpType').value, title: el('qpTitle').value, caption: el('qpCaption').value, body: body.value }, p = paperOf(); if (p) f.paper = p; return f; }
     function fill(v) {
       ref = v.ref || newRef();
       el('qpType').value = v.type || el('qpType').value; el('qpTitle').value = v.title || ''; el('qpCaption').value = v.caption || ''; body.value = v.body || '';
+      el('qpPaper').checked = !!v.paper; el('qpPaperJournal').value = v.paper ? v.paper.journal : ''; el('qpPaperDate').value = v.paper ? v.paper.date : ''; paperShown();
       images = Array.isArray(v.images) ? v.images : []; setHasImages(v.hasImages || ''); drawImages();
     }
     function inBody(img) { return body.value.indexOf('](' + img.path + ')') >= 0; }
@@ -220,7 +231,8 @@ export function renderQuickPublish(): string {
       if (el('qpEditing').value) return;
       try { localStorage.setItem(DRAFT, JSON.stringify(Object.assign(fields(), { images: images, hasImages: hasImages(), ref: ref }))); el('qpDraftNote').textContent = 'پیش‌نویس روی همین گوشی ذخیره شد.'; } catch (e) {}
     }
-    ['qpType', 'qpTitle', 'qpCaption'].forEach(function (id) { el(id).addEventListener('input', saveDraft); });
+    ['qpType', 'qpTitle', 'qpCaption', 'qpPaperJournal', 'qpPaperDate'].forEach(function (id) { el(id).addEventListener('input', saveDraft); });
+    ['qpType', 'qpPaper'].forEach(function (id) { el(id).addEventListener('change', function () { paperShown(); saveDraft(); }); });
     body.addEventListener('input', function () { saveDraft(); drawImages(); });
 
     function insert(snippet) {
@@ -277,7 +289,7 @@ export function renderQuickPublish(): string {
       }).catch(function (e) { el('qpResult').textContent = msg(e.message); });
     };
     function stopEditing() {
-      el('qpEditing').value = ''; el('qpEditBanner').hidden = true; el('qpCancelEdit').hidden = true; el('qpType').disabled = false;
+      el('qpEditing').value = ''; el('qpEditBanner').hidden = true; el('qpCancelEdit').hidden = true; el('qpType').disabled = false; el('qpPaper').disabled = false; el('qpPaperJournal').disabled = false; el('qpPaperDate').disabled = false;
       el('qpSubmit').textContent = 'انتشار روی dentcast.ir';
       try { fill(JSON.parse(localStorage.getItem(DRAFT) || '{}')); } catch (e) { fill({}); }
     }
@@ -331,8 +343,8 @@ export function renderQuickPublish(): string {
           request('/admin/quick-publish/' + encodeURIComponent(it.id) + '/source').then(function (s) {
             var found = [], re = /!\[([^\]]*)\]\(([^)\s]+)\)/g, m;
             while ((m = re.exec(s.body))) found.push({ path: m[2], alt: m[1] });
-            fill({ type: s.item.type, title: s.item.title, caption: s.item.caption, body: s.body, images: found, hasImages: found.length ? 'yes' : 'no' });
-            el('qpEditing').value = it.id; el('qpType').disabled = true; el('qpCancelEdit').hidden = false;
+            fill({ type: s.item.type, title: s.item.title, caption: s.item.caption, body: s.body, images: found, hasImages: found.length ? 'yes' : 'no', paper: s.item.paper });
+            el('qpEditing').value = it.id; el('qpType').disabled = true; el('qpPaper').disabled = true; el('qpPaperJournal').disabled = true; el('qpPaperDate').disabled = true; el('qpCancelEdit').hidden = false;
             var banner = el('qpEditBanner'); banner.hidden = false; banner.textContent = 'در حال ویرایش ' + it.id + ' — نشانی، شماره و تاریخ انتشار عوض نمی‌شوند؛ «آخرین بازبینی» تاریخ امروز می‌شود.';
             el('qpSubmit').textContent = 'ذخیرهٔ نسخهٔ تازه'; form.scrollIntoView({ behavior: 'smooth' });
           }).catch(function (e) { el('qpResult').textContent = msg(e.message); });

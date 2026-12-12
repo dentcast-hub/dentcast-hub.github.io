@@ -830,6 +830,38 @@ def own_links_out(doc, page, explore, linker, body_md):
     return doc
 
 
+def drop_cloned_paper_source(doc):
+    """A cloned page never keeps its template's `isBasedOn` (journal-abstract.md): it names another page's
+    paper. Only a journal-abstract item gets one back (paper_source_ld). NoteCast pages do not come through here."""
+    pat = re.compile(r'\n[ \t]*"isBasedOn": \{[^\n]*\}(,?)(?=\n)')
+    while True:
+        m = pat.search(doc)
+        if not m:
+            return doc
+        head, tail = doc[:m.start()], doc[m.end():]
+        if not m.group(1):  # it was the last property: the line before loses its comma
+            head = re.sub(r',(\s*)$', r'\1', head)
+        doc = head + tail
+
+
+def paper_source_ld(doc, doi_href):
+    """journal-abstract.md: the page's article JSON-LD carries `isBasedOn` for the source paper. The
+    cloned template's own isBasedOn (another paper) is dropped and one built from the credit's DOI link is
+    put after dateModified. No nested datePublished: the date rewrites above touch every one in the page."""
+    mm = re.fullmatch(r"https://doi\.org/(10\.\S+)", doi_href or "")
+    if not mm:
+        refuse("PAPER_SOURCE_LD", f"a journal-abstract item needs a https://doi.org/ credit link, got {doi_href!r}")
+    doi = mm.group(1)
+    node = {"@type": "ScholarlyArticle", "sameAs": [f"https://doi.org/{doi}"],
+            "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": doi}]}
+    doc = drop_cloned_paper_source(doc)
+    doc, k = re.subn(r'("dateModified": "[^"]*",)(\n([ \t]*))',
+                     lambda x: x.group(1) + x.group(2) + '"isBasedOn": ' + json.dumps(node, ensure_ascii=False) + "," + x.group(2), doc, count=1)
+    if k != 1:
+        refuse("TEMPLATE_REGION", "template region «JSON-LD dateModified» not found for the paper source")
+    return doc
+
+
 def build_page(cat, n, prev_n, m, date, item, lang="fa"):
     c = CATEGORIES[cat]
     cid = f"{c['dir']}/{c['stem']}{n}"
@@ -838,6 +870,7 @@ def build_page(cat, n, prev_n, m, date, item, lang="fa"):
         tdoc = (ROOT / f"{c['dir']}/en/{c['stem']}{prev_n}.html").read_bytes().decode("utf-8")
     nl = "\r\n" if "\r\n" in tdoc else "\n"
     doc = tdoc.replace("\r\n", "\n")
+    doc = drop_cloned_paper_source(doc)
     t_h1 = re.search(r"<h1>(.*?)</h1>", doc, re.S).group(1)
     t_desc = re.search(r'<meta name="description" content="([^"]*)"', doc).group(1)
     title = m["title_fa"] if lang == "fa" else m["title_en"]
@@ -905,6 +938,8 @@ def build_page(cat, n, prev_n, m, date, item, lang="fa"):
                      doc, count=1)
     else:
         doc = re.sub(r'<div class="author">\n.*?</div>\n', "", doc, count=1, flags=re.S)
+    if lang == "fa" and m.get("landing_paper") and credit["mode"] == "author-doi":
+        doc = paper_source_ld(doc, credit["href"])
     # 7. «کاوش بیشتر» (fa only)
     explore = []
     if lang == "fa" and '<div class="dc-related-capsules">' in doc:
@@ -1104,6 +1139,7 @@ def build_insight_page(n, prev, m, date, item, lang="fa"):
     tdoc = read_template(f"insight/{sub}insight-{prev}.html")
     nl = "\r\n" if "\r\n" in tdoc else "\n"
     doc = tdoc.replace("\r\n", "\n")
+    doc = drop_cloned_paper_source(doc)
     _, _, tentry = template_facts("insight", prev)
     if m["credit"]["mode"] != "none":
         refuse("INSIGHT_CREDIT", "an Insight queue item with a paper credit has no page precedent; use the interactive route")
@@ -1202,6 +1238,7 @@ def build_chairside_page(n, prev, m, date, item, lang="fa"):
     tdoc = read_template(f"chairside/{sub}chairside-{prev}.html")
     nl = "\r\n" if "\r\n" in tdoc else "\n"
     doc = tdoc.replace("\r\n", "\n")
+    doc = drop_cloned_paper_source(doc)
     _, _, tentry = template_facts("chairside", prev)
     if m["credit"]["mode"] != "none":
         refuse("CHAIRSIDE_CREDIT", "a Chairside queue item with a paper credit has no page precedent; use the interactive route")
@@ -1318,6 +1355,7 @@ def build_metanote_page(n, prev, m, date, item, lang="fa"):
     tdoc = read_template(f"metanotes/{sub}meta-{prev}.html")
     nl = "\r\n" if "\r\n" in tdoc else "\n"
     doc = tdoc.replace("\r\n", "\n")
+    doc = drop_cloned_paper_source(doc)
     _, _, tentry = template_facts("metanote", prev)
     if m["credit"]["mode"] != "none":
         refuse("METANOTE_CREDIT", "a MetaNote queue item with a paper credit has no page precedent; use the interactive route")

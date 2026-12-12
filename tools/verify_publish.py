@@ -206,6 +206,42 @@ def jsonld_nodes(doc, wanted):
     return found
 
 
+def is_journal_abstract_page(page_rel):
+    """True for a journal-abstract Share Hub item (presentation_lint.is_paper_item: its landing row
+    carries the dc-paper-row marker)."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    from presentation_lint import is_paper_item  # noqa: E402
+    return is_paper_item(ROOT / page_rel)
+
+
+ARTICLE_LD_TYPES = ("Article", "TechArticle", "BlogPosting", "CreativeWork")
+
+
+def has_paper_source_ld(doc):
+    """True when an article node carries an isBasedOn ScholarlyArticle, DOI or not."""
+    return any(isinstance(n.get("isBasedOn"), dict) and n["isBasedOn"].get("@type") == "ScholarlyArticle"
+               for t in ARTICLE_LD_TYPES for n in jsonld_nodes(doc, t))
+
+
+def paper_source_ld_doi(doc):
+    """The DOI a journal-abstract page's article JSON-LD names in isBasedOn (a ScholarlyArticle with a
+    DOI identifier or a doi.org sameAs), or None."""
+    for t in ARTICLE_LD_TYPES:
+        for node in jsonld_nodes(doc, t):
+            src = node.get("isBasedOn")
+            if not isinstance(src, dict) or src.get("@type") != "ScholarlyArticle":
+                continue
+            ids = src.get("identifier") if isinstance(src.get("identifier"), list) else [src.get("identifier")]
+            for i in ids:
+                if isinstance(i, dict) and str(i.get("propertyID", "")).upper() == "DOI" and str(i.get("value", "")).startswith("10."):
+                    return i["value"]
+            same = src.get("sameAs") if isinstance(src.get("sameAs"), list) else [src.get("sameAs")]
+            for u in same:
+                if isinstance(u, str) and u.startswith("https://doi.org/10."):
+                    return u[len("https://doi.org/"):]
+    return None
+
+
 _FAQ_CORPUS = None
 
 
@@ -1616,6 +1652,25 @@ def _verify_core(content_id, rep, expect_title=None, expect_caption=None, sweep=
                           f"JSON-LD {node_type}.{field} = {node.get(field)!r}, brain title = {title!r}",
                           "Hard Rule 16")
 
+    # Journal-abstract items point to their source paper in the article JSON-LD (journal-abstract.md).
+    if is_journal_abstract_page(page_rel):
+        doi = paper_source_ld_doi(doc)
+        ok = rep.check(doi is not None, "16 paper source",
+                       f"article JSON-LD isBasedOn names the source paper (DOI {doi})",
+                       "article JSON-LD has no isBasedOn ScholarlyArticle with a DOI",
+                       "journal-abstract.md: add isBasedOn {ScholarlyArticle, sameAs doi.org + PubMed, identifier DOI/PMID} to the article node")
+        if ok:
+            body_dois = {u.lower() for u in re.findall(r'href="https://doi\.org/(10\.[^"]+)"', doc)}
+            rep.check(doi.lower() in body_dois, "16 paper source",
+                      "isBasedOn DOI is the doi.org link under the text",
+                      f"isBasedOn DOI {doi} is not a doi.org link in the page body (body links: {sorted(body_dois) or 'none'}): a cloned paper's DOI",
+                      "journal-abstract.md: isBasedOn must name the paper the page links to")
+    elif page_rel.startswith("sharehub/") and has_paper_source_ld(doc):
+        rep.fail("16 paper source",
+                 "Share Hub page is not a journal-abstract item but its article JSON-LD has an isBasedOn ScholarlyArticle: "
+                 "cloned template kept another paper's isBasedOn",
+                 "journal-abstract.md: remove isBasedOn from the cloned page")
+
     # A cloned page that kept its template's JSON-LD description describes another
     # article to every crawler (chairside-56 shipped visit 55's, share-38 share-37's).
     own = re.findall(r'"description":\s*"((?:[^"\\]|\\.)*)"', doc)
@@ -2526,6 +2581,9 @@ def _verify_core(content_id, rep, expect_title=None, expect_caption=None, sweep=
         ) if exists("plus/pathways.json") else False
         if not in_full_pathway:
             rep.skip("4.12-ب exam", "page is not a step of a full pathway — no exam draws from it")
+        elif is_journal_abstract_page(page_rel) and not any(
+                q.get("status") != "rejected" for q in exam_file.get(content_id, {}).get("questions", [])):
+            rep.skip("4.12-ب exam", "journal-abstract item: no exam questions by rule (journal-abstract.md)")
         elif not any(q.get("status") != "rejected" for q in exam_file.get(content_id, {}).get("questions", [])):
             if sweep:
                 rep.skip("4.12-ب exam", "no exam question for this page (older than the mandatory rule)")

@@ -955,6 +955,41 @@ class JournalAbstractQueueTests(unittest.TestCase):
         self.assertEqual(self.placed(self.ROWS, {"landing_paper": self.PAPER}),
                          [("pw-a", "step-a", "STRONG")])
 
+    def test_paper_source_ld_replaces_the_cloned_paper_and_stays_valid_json(self):
+        doc = (ROOT / "sharehub/share-73.html").read_bytes().decode("utf-8").replace("\r\n", "\n")
+        out = qa.paper_source_ld(doc, "https://doi.org/10.1016/j.prosdent.2026.99.001")
+        self.assertEqual(out.count('"isBasedOn"'), 1)
+        self.assertNotIn("10.1016/j.prosdent.2026.11.005", re.sub(r'<div class="author">.*?</div>', "", out, flags=re.S))
+        self.assertNotIn('"datePublished": "2026-12-11"', out)
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', out, re.S):
+            node = json.loads(block)
+        src = next(n for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', out, re.S)
+                   for n in (json.loads(b).get("@graph") or []) if "isBasedOn" in n)["isBasedOn"]
+        self.assertEqual(src["identifier"][0]["value"], "10.1016/j.prosdent.2026.99.001")
+        with self.assertRaises(BaseException):
+            qa.paper_source_ld(doc, "10.1016/no-url")
+
+    def test_cloned_isbasedon_is_dropped_for_normal_items_and_replaced_for_paper_items(self):
+        import inspect
+        doc = (ROOT / "sharehub/share-73.html").read_bytes().decode("utf-8").replace("\r\n", "\n")
+        self.assertEqual(doc.count('"isBasedOn"'), 1)
+        normal = qa.drop_cloned_paper_source(doc)
+        self.assertNotIn("isBasedOn", normal)
+        paper = qa.paper_source_ld(doc, "https://doi.org/10.1016/j.prosdent.2026.99.001")
+        self.assertEqual(paper.count('"isBasedOn"'), 1)
+        self.assertIn("10.1016/j.prosdent.2026.99.001", paper)
+        self.assertNotIn("11.005", re.sub(r'<div class="author">.*?</div>', "", paper, flags=re.S))
+        for out in (normal, paper):
+            for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', out, re.S):
+                json.loads(b)
+        # a template whose isBasedOn is the last property keeps valid JSON after the drop
+        last = '{\n  "a": 1,\n  "isBasedOn": {"@type": "ScholarlyArticle"}\n}'
+        self.assertEqual(json.loads(qa.drop_cloned_paper_source(last)), {"a": 1})
+        # every cloning builder drops it; NoteCast pages legitimately carry their own
+        for fn in (qa.build_page, qa.build_insight_page, qa.build_chairside_page, qa.build_metanote_page):
+            self.assertIn("drop_cloned_paper_source(doc)", inspect.getsource(fn), fn.__name__)
+        self.assertNotIn("drop_cloned_paper_source", inspect.getsource(qa.build_notecast_page))
+
     def test_pathway_journal_abstract_without_strong_places_nowhere(self):
         self.assertEqual(self.placed(self.ASK_ONLY, {"landing_paper": self.PAPER}), [])
 

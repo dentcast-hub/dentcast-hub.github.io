@@ -292,6 +292,29 @@ class QuickPublishToolTest(unittest.TestCase):
                                     'line': '<li><a href="share-3.html">سوم، ویرایش‌شده</a></li>'})
         self.assertEqual(again, new.replace('— سوم<', '— سوم، ویرایش‌شده<'))
 
+    def test_check_item_accepts_a_paper_item_and_refuses_a_bad_one(self):
+        entry = dict(ENTRY, type='sharehub', id='901', page_url='/sharehub/share-901.html')
+        base = dict(item(entry), type='sharehub', path='/sharehub/share-901.html')
+        paper = {'journal': 'JPD', 'date': '2026-12-11'}
+        row = qp.paper_row_line('share-901.html', 'JPD', '2026-12-11', base['title'])
+        landing = {'file': 'sharehub/index.html', 'href': 'share-901.html', 'order': 'top', 'line': row}
+        qp.check_item(dict(base, paper=paper, landing=landing))
+        qp.check_item(dict(base, paper=paper))
+        qp.check_item(base)
+        for bad in (dict(base, paper=dict(paper, journal='jpd')), dict(base, paper=dict(paper, date='2026-02-31')),
+                    dict(base, paper=dict(paper, date='11-12-2026')), dict(base, paper='JPD'),
+                    dict(base, type='clinical', paper=paper),
+                    dict(base, paper=paper, landing=dict(landing, line=row.replace('</span>JPD', '</span>مرور منابع ۹ — JPD')))):
+            with self.assertRaises(SystemExit):
+                qp.check_item(bad)
+
+    def test_import_keeps_a_paper_item_unnumbered_in_the_share_hub_list(self):
+        entry = dict(ENTRY, type='sharehub', id='901', page_url='/sharehub/share-901.html')
+        row = qp.paper_row_line('share-901.html', 'JPD', '2026-12-11', entry['title'])
+        landing = {'file': 'sharehub/index.html', 'href': 'share-901.html', 'order': 'top', 'line': row}
+        base = '<ul>\n    <li><a href="share-900.html">مرور منابع ۷ — قبلی</a></li>\n</ul>\n'
+        self.assertEqual(qp.apply_landing(base, landing), base.replace('<ul>\n', '<ul>\n    ' + row + '\n'))
+
     def test_share_hub_paper_row_is_unnumbered_placed_newest_first_and_never_counted(self):
         paper = qp.paper_row_line('share-4.html', 'JPD', '2026-12-11', 'خلاصهٔ یک مقاله')
         self.assertTrue(paper.startswith('<li><a href="share-4.html"><span class="dc-paper-row" data-journal="JPD" data-paper-date="2026-12-11" title='))

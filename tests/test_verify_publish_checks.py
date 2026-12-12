@@ -372,3 +372,67 @@ class ExamMandatoryTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class JournalAbstractTests(unittest.TestCase):
+    def ld(self, node):
+        import json
+        return '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': [node]}) + '</script>'
+
+    def test_is_journal_abstract_page(self):
+        self.assertTrue(vp.is_journal_abstract_page('sharehub/share-73.html'))
+        self.assertFalse(vp.is_journal_abstract_page('sharehub/share-70.html'))
+        self.assertFalse(vp.is_journal_abstract_page('insight/insight-1.html'))
+
+    def test_source_doi_from_identifier_or_same_as(self):
+        src = {'@type': 'ScholarlyArticle', 'identifier': [{'@type': 'PropertyValue', 'propertyID': 'DOI', 'value': '10.1016/x.1'}]}
+        self.assertEqual(vp.paper_source_ld_doi(self.ld({'@type': 'CreativeWork', 'isBasedOn': src})), '10.1016/x.1')
+        same = {'@type': 'ScholarlyArticle', 'sameAs': ['https://doi.org/10.1016/y.2']}
+        self.assertEqual(vp.paper_source_ld_doi(self.ld({'@type': 'Article', 'isBasedOn': same})), '10.1016/y.2')
+
+    def test_missing_or_doi_less_is_none(self):
+        self.assertIsNone(vp.paper_source_ld_doi(self.ld({'@type': 'CreativeWork'})))
+        self.assertIsNone(vp.paper_source_ld_doi(self.ld({'@type': 'CreativeWork', 'isBasedOn': {'@type': 'ScholarlyArticle', 'name': 'x'}})))
+        self.assertIsNone(vp.paper_source_ld_doi(self.ld({'@type': 'CreativeWork', 'isBasedOn': {'@type': 'Thing', 'sameAs': 'https://doi.org/10.1/z'}})))
+
+    def test_real_paper_pages_carry_it_and_skip_exam(self):
+        for n in (72, 73):
+            doc = (ROOT / f'sharehub/share-{n}.html').read_text(encoding='utf-8')
+            self.assertTrue(vp.paper_source_ld_doi(doc).startswith('10.1016/'))
+            rep = vp.verify(f'sharehub/share-{n}', vp.Report('x'))
+            self.assertFalse([f for f in rep.failures if f[1] == '16 paper source'])
+            self.assertTrue([r for r in rep.rows if r[1] == '16 paper source' and r[0] == 'PASS'])
+            self.assertFalse([r for r in rep.rows if r[1] == '4.12-ب exam' and r[0] == 'WARN'])
+
+    def test_has_paper_source_ld_with_or_without_doi(self):
+        self.assertTrue(vp.has_paper_source_ld(self.ld({'@type': 'CreativeWork', 'isBasedOn': {'@type': 'ScholarlyArticle'}})))
+        self.assertFalse(vp.has_paper_source_ld(self.ld({'@type': 'CreativeWork'})))
+        self.assertFalse(vp.has_paper_source_ld(self.ld({'@type': 'CreativeWork', 'isBasedOn': {'@type': 'Thing'}})))
+
+    def _verify_with(self, page, fn):
+        """verify() on sharehub/share-73 with its page text replaced by fn(text) (in memory only)."""
+        real = vp.read
+        def fake(path, *a, **k):
+            t = real(path, *a, **k)
+            return fn(t) if path == page else t
+        vp.read = fake
+        try:
+            return vp.verify('sharehub/share-73', vp.Report('x'))
+        finally:
+            vp.read = real
+
+    def test_normal_sharehub_page_with_cloned_isbasedon_fails(self):
+        import re as _re
+        orig_is = vp.is_journal_abstract_page
+        vp.is_journal_abstract_page = lambda p: False
+        try:
+            rep = self._verify_with('sharehub/share-73.html', lambda t: t)
+        finally:
+            vp.is_journal_abstract_page = orig_is
+        self.assertTrue([r for r in rep.failures if r[1] == '16 paper source' and 'cloned template' in r[2]])
+
+    def test_paper_page_with_stale_doi_fails_and_matching_passes(self):
+        rep = self._verify_with('sharehub/share-73.html', lambda t: t)
+        self.assertFalse([r for r in rep.failures if r[1] == '16 paper source'])
+        stale = self._verify_with('sharehub/share-73.html', lambda t: t.replace('doi.org/10.1016/j.prosdent.2026.11.005"', 'doi.org/10.1016/other.1"'))
+        self.assertTrue([r for r in stale.failures if r[1] == '16 paper source'])
