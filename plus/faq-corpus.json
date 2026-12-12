@@ -49341,6 +49341,79 @@
           ]
         }
       ]
+    },
+    "sharehub/share-73": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/sharehub/share-73.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا ارتفاع پاپیلای بین روکش ایمپلنت تک‌واحدی خلفی و دندان طبیعی مجاور بعد از جراحی مرحلهٔ دوم تغییر می‌کند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله؛ ارتفاع پاپیلا در ماه اول سریع بالا آمد، تا ماه ششم آرام‌تر به رشدش ادامه داد و بعد از آن تقریباً ثابت ماند."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا پاپیلای کنار ایمپلنت تک‌واحدی خلفی بعد از ماه ششم پس از جراحی مرحلهٔ دوم هنوز به رشد قابل‌توجهی ادامه می‌دهد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ بعد از ماه ششم ارتفاع پاپیلا تقریباً ثابت ماند."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا پاپیلای کنار ایمپلنت تک‌واحدی خلفی می‌تواند زیر روکش نهایی هم رشد کند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله؛ در یک مطالعهٔ گذشته‌نگر روکش نهایی یک ماه بعد از جراحی مرحلهٔ دوم گذاشته شد و پاپیلا زیر همان روکش رشد کرد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا پیشنهاد صبر حدود شش‌ماهه پیش از کار نهایی پروتزی برای فرم پاپیلا، نتیجهٔ مقایسهٔ مستقیم تحویل زودتر و دیرتر روکش است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ این برداشت نویسندگان از الگوی تغییر پاپیلاست و در ابسترکت مقایسه‌ای بین تحویل زودتر و دیرتر روکش گزارش نشده است."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/sharehub/share-73.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-73.html#flashcards-c1",
+              "name": "جراحی مرحلهٔ دوم ایمپلنت (uncovering)",
+              "description": "باز کردن سر ایمپلنت بعد از دورهٔ جوش خوردن آن به استخوان.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-73.html#flashcards-c2",
+              "name": "الگوی تغییر ارتفاع پاپیلا کنار ایمپلنت تک‌واحدی خلفی",
+              "description": "افزایش سریع در ماه اول بعد از جراحی مرحلهٔ دوم، افزایش آرام‌تر تا ماه ششم و پس از آن ثبات نسبی.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-73.html#flashcards-c3",
+              "name": "نقش پاپیلای بین روکش ایمپلنت و دندان طبیعی",
+              "description": "پاپیلا هم در زیبایی اهمیت دارد و هم در جلوگیری از گیر کردن غذا.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }

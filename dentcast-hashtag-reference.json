@@ -430,7 +430,7 @@
     "#Implant"
    ],
    "co_tags": [],
-   "count": 100,
+   "count": 101,
    "content_ids": [
     "episodes/episode-23",
     "episodes/episode-24",
@@ -531,7 +531,8 @@
     "notecast/episode-45",
     "sharehub/share-68",
     "sharehub/share-71",
-    "sharehub/share-72"
+    "sharehub/share-72",
+    "sharehub/share-73"
    ]
   },
   {
@@ -637,7 +638,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 63,
+   "count": 64,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -701,7 +702,8 @@
     "sharehub/share-69",
     "sharehub/share-70",
     "sharehub/share-71",
-    "sharehub/share-72"
+    "sharehub/share-72",
+    "sharehub/share-73"
    ]
   },
   {
@@ -1325,6 +1327,64 @@
    ]
   },
   {
+   "key": "روکش_ایمپلنت",
+   "tag": "#روکش_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "روکشِ متکی بر ایمپلنت، در تمایز با روکش روی دندان طبیعی.",
+   "use_when": "مقاله تصمیمش مختص روکش ایمپلنت باشد.",
+   "aliases": [
+    "implant crown",
+    "روکش روی ایمپلنت",
+    "روکش ایمپلنتی",
+    "کراون ایمپلنت",
+    "روکش متکی بر ایمپلنت",
+    "implant supported crown"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 37,
+   "content_ids": [
+    "episodes/episode-125-1",
+    "episodes/episode-139",
+    "episodes/episode-140",
+    "episodes/episode-141",
+    "episodes/episode-147",
+    "episodes/episode-148-2",
+    "insight/insight-9",
+    "insight/insight-10",
+    "litecast/lite-CAST10",
+    "litecast/lite-CAST12",
+    "litecast/lite-CAST16",
+    "litecast/lite-CAST18",
+    "dentcast-plus/video-4",
+    "sharehub/share-4",
+    "dentcast-plus/video-5",
+    "metanotes/meta-10",
+    "insight/insight-30",
+    "insight/insight-33",
+    "chairside/chairside-12",
+    "chairside/chairside-17",
+    "insight/insight-46",
+    "insight/insight-47",
+    "insight/insight-50",
+    "insight/insight-52",
+    "insight/insight-53",
+    "insight/insight-57",
+    "chairside/chairside-28",
+    "insight/insight-62",
+    "insight/insight-63",
+    "chairside/chairside-31",
+    "insight/insight-85",
+    "insight/insight-86",
+    "chairside/chairside-43",
+    "insight/insight-100",
+    "insight/insight-104",
+    "insight/insight-126",
+    "sharehub/share-73"
+   ]
+  },
+  {
    "key": "هوش_مصنوعی",
    "tag": "#هوش_مصنوعی",
    "domain": "ai",
@@ -1377,63 +1437,6 @@
     "dentai/promptologist/prompt-append2-6",
     "plak-sefr/plak1-12",
     "metanotes/meta-24"
-   ]
-  },
-  {
-   "key": "روکش_ایمپلنت",
-   "tag": "#روکش_ایمپلنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "روکشِ متکی بر ایمپلنت، در تمایز با روکش روی دندان طبیعی.",
-   "use_when": "مقاله تصمیمش مختص روکش ایمپلنت باشد.",
-   "aliases": [
-    "implant crown",
-    "روکش روی ایمپلنت",
-    "روکش ایمپلنتی",
-    "کراون ایمپلنت",
-    "روکش متکی بر ایمپلنت",
-    "implant supported crown"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 36,
-   "content_ids": [
-    "episodes/episode-125-1",
-    "episodes/episode-139",
-    "episodes/episode-140",
-    "episodes/episode-141",
-    "episodes/episode-147",
-    "episodes/episode-148-2",
-    "insight/insight-9",
-    "insight/insight-10",
-    "litecast/lite-CAST10",
-    "litecast/lite-CAST12",
-    "litecast/lite-CAST16",
-    "litecast/lite-CAST18",
-    "dentcast-plus/video-4",
-    "sharehub/share-4",
-    "dentcast-plus/video-5",
-    "metanotes/meta-10",
-    "insight/insight-30",
-    "insight/insight-33",
-    "chairside/chairside-12",
-    "chairside/chairside-17",
-    "insight/insight-46",
-    "insight/insight-47",
-    "insight/insight-50",
-    "insight/insight-52",
-    "insight/insight-53",
-    "insight/insight-57",
-    "chairside/chairside-28",
-    "insight/insight-62",
-    "insight/insight-63",
-    "chairside/chairside-31",
-    "insight/insight-85",
-    "insight/insight-86",
-    "chairside/chairside-43",
-    "insight/insight-100",
-    "insight/insight-104",
-    "insight/insight-126"
    ]
   },
   {
@@ -4975,6 +4978,37 @@
    ]
   },
   {
+   "key": "تحویل_روکش",
+   "tag": "#تحویل_روکش",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "جلسه‌ی امتحان و تحویل روکش — از پروو تا سمان و کنترل نهایی.",
+   "use_when": "مقاله مرحله‌ای از همین جلسه را تعیین تکلیف کند.",
+   "aliases": [
+    "crown delivery",
+    "دلیوری روکش",
+    "جلسه تحویل روکش",
+    "تحویل کار",
+    "دلیوری کراون",
+    "تحویل کراون"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 10,
+   "content_ids": [
+    "dentcast-plus/video-2",
+    "dentcast-plus/video-3",
+    "metanotes/meta-12",
+    "insight/insight-44",
+    "insight/insight-52",
+    "insight/insight-69",
+    "chairside/chairside-37",
+    "insight/insight-115",
+    "chairside/chairside-60",
+    "sharehub/share-73"
+   ]
+  },
+  {
    "key": "زمان_لود_ایمپلنت",
    "tag": "#زمان_لود_ایمپلنت",
    "domain": "clinical",
@@ -5286,36 +5320,6 @@
     "metanotes/meta-14",
     "sharehub/share-18",
     "chairside/chairside-68"
-   ]
-  },
-  {
-   "key": "تحویل_روکش",
-   "tag": "#تحویل_روکش",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "جلسه‌ی امتحان و تحویل روکش — از پروو تا سمان و کنترل نهایی.",
-   "use_when": "مقاله مرحله‌ای از همین جلسه را تعیین تکلیف کند.",
-   "aliases": [
-    "crown delivery",
-    "دلیوری روکش",
-    "جلسه تحویل روکش",
-    "تحویل کار",
-    "دلیوری کراون",
-    "تحویل کراون"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 9,
-   "content_ids": [
-    "dentcast-plus/video-2",
-    "dentcast-plus/video-3",
-    "metanotes/meta-12",
-    "insight/insight-44",
-    "insight/insight-52",
-    "insight/insight-69",
-    "chairside/chairside-37",
-    "insight/insight-115",
-    "chairside/chairside-60"
    ]
   },
   {
@@ -5838,6 +5842,40 @@
     "taraz/taraz1-7",
     "taraz/taraz1-8",
     "taraz/taraz1-9"
+   ]
+  },
+  {
+   "key": "مدیریت_بافت_نرم",
+   "tag": "#مدیریت_بافت_نرم",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "حفظ و شکل‌دهی بافت نرم اطراف ایمپلنت.",
+   "use_when": "مقاله بافت نرم را هدفِ تصمیم بداند، نه صرفاً ذکرش کند.",
+   "aliases": [
+    "مدیریت لثه",
+    "فرم دهی بافت نرم",
+    "soft tissue",
+    "Soft Tissue Management",
+    "سافت تیشو"
+   ],
+   "variants": [
+    "#بافت_نرم",
+    "#SoftTissueManagement",
+    "#Soft_Tissue_Management"
+   ],
+   "co_tags": [
+    "#Soft_Tissue_Management"
+   ],
+   "count": 8,
+   "content_ids": [
+    "episodes/episode-111",
+    "episodes/episode-122-6",
+    "episodes/episode-140",
+    "episodes/episode-158",
+    "insight/insight-50",
+    "insight/insight-63",
+    "insight/insight-73",
+    "sharehub/share-73"
    ]
   },
   {
@@ -6752,39 +6790,6 @@
     "insight/insight-42",
     "sharehub/share-27",
     "insight/insight-115"
-   ]
-  },
-  {
-   "key": "مدیریت_بافت_نرم",
-   "tag": "#مدیریت_بافت_نرم",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "حفظ و شکل‌دهی بافت نرم اطراف ایمپلنت.",
-   "use_when": "مقاله بافت نرم را هدفِ تصمیم بداند، نه صرفاً ذکرش کند.",
-   "aliases": [
-    "مدیریت لثه",
-    "فرم دهی بافت نرم",
-    "soft tissue",
-    "Soft Tissue Management",
-    "سافت تیشو"
-   ],
-   "variants": [
-    "#بافت_نرم",
-    "#SoftTissueManagement",
-    "#Soft_Tissue_Management"
-   ],
-   "co_tags": [
-    "#Soft_Tissue_Management"
-   ],
-   "count": 7,
-   "content_ids": [
-    "episodes/episode-111",
-    "episodes/episode-122-6",
-    "episodes/episode-140",
-    "episodes/episode-158",
-    "insight/insight-50",
-    "insight/insight-63",
-    "insight/insight-73"
    ]
   },
   {
@@ -8693,6 +8698,32 @@
     "dentai/dentai-25",
     "episodes/episode-159-1",
     "metanotes/meta-14"
+   ]
+  },
+  {
+   "key": "پاپیلا",
+   "tag": "#پاپیلا",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "پاپیلای بین‌دندانی و حفظ یا بازسازی‌اش.",
+   "use_when": "مقاله سرنوشتِ پاپیلا را تعیین کند.",
+   "aliases": [
+    "papilla",
+    "پاپیلای لثه",
+    "لثه بین دندانی",
+    "interdental papilla",
+    "پاپیلای بین دندانی",
+    "پاپیل بین دندانی"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "sharehub/share-3",
+    "notecast/episode-39",
+    "episodes/episode-163",
+    "episodes/episode-164",
+    "sharehub/share-73"
    ]
   },
   {
@@ -10731,31 +10762,6 @@
     "sharehub/share-11",
     "sharehub/share-17",
     "insight/insight-116"
-   ]
-  },
-  {
-   "key": "پاپیلا",
-   "tag": "#پاپیلا",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "پاپیلای بین‌دندانی و حفظ یا بازسازی‌اش.",
-   "use_when": "مقاله سرنوشتِ پاپیلا را تعیین کند.",
-   "aliases": [
-    "papilla",
-    "پاپیلای لثه",
-    "لثه بین دندانی",
-    "interdental papilla",
-    "پاپیلای بین دندانی",
-    "پاپیل بین دندانی"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "sharehub/share-3",
-    "notecast/episode-39",
-    "episodes/episode-163",
-    "episodes/episode-164"
    ]
   },
   {
