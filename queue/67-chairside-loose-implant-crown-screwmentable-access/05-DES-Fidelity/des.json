@@ -1,0 +1,56 @@
+{
+ "scored_at": "2026-12-12",
+ "sources": [
+  {
+   "des_version": "3.7",
+   "content_type": "COMMENTARY",
+   "question_type": null,
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "لق شدن روکش ایمپلنت: تبدیل روکش سمان شونده به اسکروسمنت",
+    "authors": "دکتر فواد شهابیان",
+    "year": 2026,
+    "journal": "",
+    "doi": ""
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": null,
+   "q_method": null,
+   "penalties": null,
+   "commentary_checklist": [
+    {
+     "item": "reasoning chain is explicit",
+     "points": 4,
+     "evidence_quote": "در رادیوگرافی مشخص است که محور ایمپلنت کمی دیستال‌تر از مرکز روکش قرار گرفته، پس مسیر سوراخ کردن هم باید کمی به سمت دیستال باشد تا مستقیم روی پیچ برسد.",
+     "note": ""
+    },
+    {
+     "item": "relationship to published evidence is stated",
+     "points": 0,
+     "evidence_quote": "",
+     "note": "the text cites no literature and does not state that evidence is absent; nowhere does it position itself against published work"
+    },
+    {
+     "item": "scope of the claim is bounded",
+     "points": 3,
+     "evidence_quote": "اگر مسیر درست پیدا شود، این روش بهترین و کم‌هزینه‌ترین راه حل است",
+     "note": ""
+    },
+    {
+     "item": "explicitly labeled as experience/opinion, not evidence",
+     "points": 3,
+     "evidence_quote": "Chairside متن‌های آموزشی یا کیس‌ریپورت نیستند؛ ثبت لحظه‌های واقعی و مسیر فکر بالینی‌اند.",
+     "note": "اعلانِ سطحِ بخش، از chairside/index.html"
+    }
+   ],
+   "des_score": 15,
+   "band": "E",
+   "provisional": false,
+   "fact_fa": "امتیاز DES این متن ۱۵ از ۱۰۰ است و در باند E (سطح پیش‌زمینه / نظر) به‌عنوان Commentary قرار می‌گیرد.",
+   "interpretation_fa": "این متن یک موقعیت بالینی واقعی را ثبت می‌کند: تشخیص روکش layered از مونولیتیک در دهان و رادیوگرافی، و تعیین مسیر دسترسی به پیچ اباتمنت از روی محور ایمپلنت. متن دلیل انتخاب مسیر دیستالی را بیان می‌کند. ادعای بهترین و کم‌هزینه‌ترین راه حل به شواهد منتشرشده ارجاع داده نشده است. متن همچنین نشان می‌دهد که پیش از اقدام، احتمال آسیب روکش و هزینه‌ی ساخت دوباره به بیمار گفته شد و بیمار آن را پذیرفت."
+  }
+ ]
+}

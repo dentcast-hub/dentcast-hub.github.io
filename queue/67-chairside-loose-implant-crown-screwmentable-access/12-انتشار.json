@@ -1,0 +1,168 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "chairside",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "لق شدن روکش ایمپلنت: تبدیل روکش سمان شونده به اسکروسمنت",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "بیمار با روکش لق شده روی ایمپلنت ۶ مراجعه کرد. روکش سمان شونده است و مسیر سوراخ کردن آن برای رسیدن به پیچ اباتمنت، بر اساس محور ایمپلنت در رادیوگرافی، کمی به سمت دیستال تعیین شد.",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-radiograph-implant-6-access-path.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "رادیوگرافی پری‌اپیکال دو ایمپلنت ۵ و ۶ با روکش، با خط زرد روی محور ایمپلنت ۶ از سطح اکلوزال روکش تا پیچ اباتمنت",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۱. رادیوگرافی ایمپلنت‌های ۵ و ۶؛ خط زرد مسیر سوراخ کردن روکش ۶ برای رسیدن به پیچ اباتمنت را نشان می‌دهد.",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ویزیت",
+   "#کیس_بالینی",
+   "#سمان_ریتین",
+   "#اسکرو_سمنتد",
+   "#پیچ_اباتمنت",
+   "#روکش_ایمپلنت"
+  ],
+  "from": "07-ورودی‌ها.md:21"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "implantology",
+   "subtopic": "prosthetic-components",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:12"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک ویزیت با عنوانِ «لق شدن روکش ایمپلنت: تبدیل روکش سمان شونده به اسکروسمنت» منتشر شد",
+   "link_phrase": "لق شدن روکش ایمپلنت: تبدیل روکش سمان شونده به اسکروسمنت"
+  },
+  "from": "07-ورودی‌ها.md:17"
+ },
+ "keywords": {
+  "value": [
+   "روکش لق شده روی ایمپلنت",
+   "روکش سمان شونده",
+   "پیچ اباتمنت",
+   "مسیر دسترسی از سطح اکلوزال",
+   "سوراخ کردن روکش",
+   "محور ایمپلنت در رادیوگرافی",
+   "مسیر کمی به سمت دیستال",
+   "روکش اسکروسمنت",
+   "روکش layered",
+   "روکش مونولیتیک",
+   "استین‌گذاری روکش",
+   "آسیب روکش و ساخت دوباره"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "سمان شونده",
+    "href": "/glossary/cement-retained.html",
+    "from": "11-لینک‌های-گلاسری.md:11"
+   },
+   {
+    "phrase": "پیچ اباتمنت",
+    "href": "/episodes/episode-84.html",
+    "from": "11-لینک‌های-گلاسری.md:12"
+   },
+   {
+    "phrase": "روکش اسکروسمنت",
+    "href": "/notecast/episode-31.html",
+    "from": "11-لینک‌های-گلاسری.md:13"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/metanotes/meta-10.html",
+    "label": "Smart Vent Crown و دسترسی به پیچ",
+    "from": "11-لینک‌های-گلاسری.md:35"
+   },
+   {
+    "href": "/episodes/episode-31.html",
+    "label": "رستوریشن‌های اسکرو–سمنتد",
+    "from": "11-لینک‌های-گلاسری.md:36"
+   },
+   {
+    "href": "/episodes/episode-123-6.html",
+    "label": "شل شدن پیچ اباتمنت",
+    "from": "11-لینک‌های-گلاسری.md:37"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:31"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
