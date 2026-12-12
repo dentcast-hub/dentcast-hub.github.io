@@ -246,6 +246,36 @@ footer{
 }
 #dc-theme-toggle:active{ transform:scale(.86); }
 
+/* Paper-abstract rows (span.dc-paper-row at the start of the anchor text): no review number.
+   Default (no JS, invalid date, or after 60 days) = gray prefix and icon, no highlight; the inline
+   script at the end of the page adds .dc-paper-li-fresh and the «تازه» pill for a paper date within
+   the last 60 days. The list rows are restyled by dc-landing.css (hairline rows) with the selector
+   below, so the fresh rules repeat it to win. */
+.dc-paper-row, .dc-paper-pref{ color:#5b6678; }
+.dc-paper-row .dc-paper-icon{ margin-inline-end:.375rem; }
+.wrap > ul > li.dc-paper-li-fresh,
+body:has(.dc-topbar) .wrap > ul > li.dc-paper-li-fresh,
+body:has(.dc-topbar) .wrap > ul > li.dc-paper-li-fresh:hover,
+body:has(.dc-topbar) .wrap > ul > li.dc-paper-li-fresh:active{
+  background:#eaf7ee; border-radius:.625rem; border-bottom-color:transparent;
+  border-inline-start:3px solid #15803d; padding-inline:.75rem; margin-block:.125rem;
+}
+li.dc-paper-li-fresh .dc-paper-row, li.dc-paper-li-fresh .dc-paper-pref{ color:#146c33; }
+.dc-paper-new{
+  display:inline-block; font-size:.68rem; font-weight:800; line-height:1.4;
+  color:#0f5a2a; background:#c9ecd3; border:1px solid rgba(21,128,61,.35);
+  border-radius:var(--r-f); padding:0 .5rem; margin-inline-end:.4rem; vertical-align:.08em;
+}
+[data-theme="dark"] .dc-paper-row, [data-theme="dark"] .dc-paper-pref{ color:#9aa9bd; }
+[data-theme="dark"] .wrap > ul > li.dc-paper-li-fresh,
+[data-theme="dark"] body:has(.dc-topbar) .wrap > ul > li.dc-paper-li-fresh,
+[data-theme="dark"] body:has(.dc-topbar) .wrap > ul > li.dc-paper-li-fresh:hover,
+[data-theme="dark"] body:has(.dc-topbar) .wrap > ul > li.dc-paper-li-fresh:active{
+  background:#12301f; border-inline-start-color:#4ade80;
+}
+[data-theme="dark"] li.dc-paper-li-fresh .dc-paper-row, [data-theme="dark"] li.dc-paper-li-fresh .dc-paper-pref{ color:#86e0a3; }
+[data-theme="dark"] .dc-paper-new{ color:#d4f7df; background:#1c5a35; border-color:rgba(74,222,128,.4); }
+
 @media(max-width:768px){
   h1{ font-size:1.3rem; }
   .wrap{ padding:1rem 0.75rem 6.25rem; }
@@ -476,6 +506,38 @@ footer{
 <!-- تم تاگل -->
 
 <!-- Theme toggle behavior moved to /dc-nav.js (single source) -->
+<script>
+/* Paper-abstract rows: «تازه» for 60 days from data-paper-date (inclusive); without JS, an invalid
+   or missing date, or an older paper, the row stays in its gray default. */
+(function(){
+  var DAY = 86400000, FRESH_DAYS = 60;
+  var now = new Date(), today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  var rows = document.querySelectorAll('.dc-paper-row[data-paper-date]');
+  for (var i = 0; i < rows.length; i++) {
+    // the «JPD | <month> <year>:» prefix is plain text after the marker span: wrap it so it can take the row's colour
+    var tn = rows[i].nextSibling, cut = tn && tn.nodeType === 3 ? tn.nodeValue.indexOf(':') : -1;
+    if (cut > 0) {
+      var pref = document.createElement('span');
+      pref.className = 'dc-paper-pref';
+      pref.textContent = tn.nodeValue.slice(0, cut + 1);
+      tn.nodeValue = tn.nodeValue.slice(cut + 1);
+      tn.parentNode.insertBefore(pref, tn);
+    }
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(rows[i].getAttribute('data-paper-date') || '');
+    if (!m) continue;
+    var d = Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    if (new Date(d).getUTCMonth() !== +m[2] - 1) continue;
+    var age = Math.round((today - d) / DAY);
+    if (age < 0 || age > FRESH_DAYS) continue;
+    var li = rows[i].closest('li');
+    if (li) li.classList.add('dc-paper-li-fresh');
+    var badge = document.createElement('span');
+    badge.className = 'dc-paper-new';
+    badge.textContent = 'تازه';
+    rows[i].insertAdjacentElement('afterend', badge);
+  }
+})();
+</script>
 <script src="/global-search.js?v=31"></script>
 <script src="/global-search-ui.js?v=5"></script>
 <script>
