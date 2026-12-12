@@ -79575,5 +79575,229 @@
         "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       }
     ]
+  },
+  "sharehub/share-73": {
+    "scored_at": "2026-12-12",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "ABSTRACT_ONLY",
+        "citation": {
+          "title": "Phases of interproximal papilla change around posterior single implants adjacent to natural teeth: A retrospective 3-year analysis.",
+          "authors": "Kim KB, Lee JH, Chung C, Shin SJ, Moon IS, Lee DW",
+          "year": 2026,
+          "journal": "The Journal of Prosthetic Dentistry",
+          "doi": "10.1016/j.prosdent.2026.11.005"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 50,
+          "anchor": "single-group retrospective longitudinal cohort of implant patients (THERAPY retrospective cohort row, 50)",
+          "evidence_quote": "The purpose of this retrospective clinical study was to investigate how the interproximal papilla height (PH) changes over time"
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "abstract does not describe adjustment, matching, restriction or stratification for any confounder; silence under ABSTRACT_ONLY is NR. Single-group time-course question, so the 3b-i comparative-analysis threshold does not apply"
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "some_concerns",
+              "evidence_quote": "A total of 31 patients with 48 single-tooth implants placed in the posterior premolar and molar regions, adjacent to natural teeth, were included.",
+              "note": "inclusion scope stated; how patients were selected from the 2008-2015 records (consecutive or otherwise) is not stated"
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "low",
+              "evidence_quote": "Baseline was defined as the day of second-stage surgery (implant uncovering), and the definitive restoration was delivered 1 month after baseline.",
+              "note": "exposure (time since uncovering) and restoration timing defined under a standardized protocol"
+            },
+            {
+              "domain": "missing data",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "abstract gives the number included but no number analysed at each time point, no losses, withdrawals or exclusions; silence under ABSTRACT_ONLY is NR"
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "some_concerns",
+              "evidence_quote": "The distance between radiopaque material placed at the interproximal papilla and the nearest crestal bone was measured on intraoral radiographs.",
+              "note": "measurement method described; examiner blinding, calibration and reliability not stated"
+            }
+          ],
+          "multiplier": 0.55
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: RCTs only"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "follow-up shorter than the outcome plausibly requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "Changes in PH were evaluated over 3 years after the uncovering of Astra Tech OsseoSpeed TX implants",
+            "note": "3-year follow-up covers the claimed stabilization after 6 months; abstract does not affirmatively show a short-follow-up flaw"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 28,
+        "band": "D",
+        "provisional": true,
+        "fact_fa": "امتیاز DES این مقاله ۲۸ از ۱۰۰ و در باند D (شواهد ضعیف) برای نوع سؤال THERAPY است و چون فقط abstract در دسترس بوده، مقدماتی است.",
+        "interpretation_fa": "یک cohort گذشته‌نگر تک‌گروهی روی ۴۸ ایمپلنت خلفی است که بسیاری از جزئیات روش‌شناسی آن در abstract گزارش نشده است. ارزش بالینی‌اش یک الگوی زمانی است: papilla تا حدود ۶ ماه بعد از uncovering رشد می‌کند و بعد تقریباً ثابت می‌ماند. این یافته فقط برای Astra Tech OsseoSpeed TX با پروتکل دومرحله‌ای سنجیده شده است."
+      }
+    ],
+    "fidelity": [
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "ABSTRACT_ONLY",
+        "claims": [
+          {
+            "id": "u1",
+            "claim_quote": "پاپیلای بین ایمپلنت خلفی و دندان مجاور؛ کی تثبیت می‌شود؟",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "heading only"
+          },
+          {
+            "id": "u2",
+            "claim_quote": "پاپیلای بین روکش ایمپلنت و دندان طبیعی کناری‌اش، هم در زیبایی اهمیت دارد و هم در جلوگیری از گیر کردن غذا.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The interproximal papilla between posterior single implant-supported crowns and adjacent natural teeth is an important determinant of both esthetic and functional outcomes.",
+            "source_ref": null,
+            "note": "food impaction is read as a narrowing of 'functional outcomes', not a change"
+          },
+          {
+            "id": "u3",
+            "claim_quote": "ولی اینکه بعد از درمان چطور و تا چه زمانی تغییر می‌کند، روشن نبود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "However, the pattern of changes in the interproximal papilla over time has not been clearly established.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u4",
+            "claim_quote": "این مطالعهٔ گذشته‌نگر بیمارانی را که در ناحیهٔ پرمولر و مولر ایمپلنت تک‌واحدی گرفته بودند، تا سه سال بعد از جراحی مرحلهٔ دوم (uncovering، یعنی باز کردن سر ایمپلنت بعد از دورهٔ جوش خوردن به استخوان) دنبال کرده است.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Changes in PH were evaluated over 3 years after the uncovering of Astra Tech OsseoSpeed TX implants from intraoral radiographs obtained between 2008 and 2015.",
+            "source_ref": null,
+            "note": "retrospective design and premolar/molar region also stated in Purpose and Methods"
+          },
+          {
+            "id": "u5",
+            "claim_quote": "ارتفاع پاپیلا در ماه اول سریع بالا آمد، تا ماه ششم آرام‌تر به رشدش ادامه داد و بعد از آن تقریباً ثابت ماند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "A 3-phase pattern of PH change was observed: a rapid increase from baseline to 1 month, a moderate increase from 1 month to 6 months, and stabilization thereafter.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u6",
+            "claim_quote": "بر همین اساس، نویسندگان پیشنهاد کرده‌اند که اگر در یک کیس فرم پاپیلا مهم است، کار نهایی پروتزی حدود شش ماه بعد از جراحی مرحلهٔ دوم انجام شود تا پاپیلا فرصت داشته باشد به فرم نهایی‌اش برسد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Thus, in situations where papilla dimensions are critical, definitive prosthetic procedures may be considered approximately 6 months after second-stage surgery to allow papilla stabilization.",
+            "source_ref": null,
+            "note": "reported as the authors' suggestion, hedge level preserved"
+          },
+          {
+            "id": "u7",
+            "claim_quote": "یک نکته هنگام خواندن این توصیه: در خود این مطالعه روکش نهایی یک ماه بعد از جراحی مرحلهٔ دوم گذاشته شده بود و پاپیلا زیر همان روکش رشد کرد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Baseline was defined as the day of second-stage surgery (implant uncovering), and the definitive restoration was delivered 1 month after baseline.",
+            "source_ref": null,
+            "note": "continued growth after delivery is stated in the Results (moderate increase from 1 to 6 months)"
+          },
+          {
+            "id": "u8",
+            "claim_quote": "در ابسترکت هم مقایسه‌ای بین تحویل زودتر و دیرتر روکش گزارش نشده است.",
+            "verdict": "NOT_ASSESSABLE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "claim about what the abstract does not report; no abstract sentence addresses a comparison of delivery timings"
+          },
+          {
+            "id": "u9",
+            "claim_quote": "پس صبر شش‌ماهه برداشت نویسندگان از الگوی تغییر پاپیلاست، نه نتیجهٔ یک مقایسهٔ مستقیم.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Thus, in situations where papilla dimensions are critical, definitive prosthetic procedures may be considered approximately 6 months after second-stage surgery to allow papilla stabilization.",
+            "source_ref": null,
+            "note": "the source derives the 6-month suggestion from the observed pattern ('Thus'); the 'not a direct comparison' half is silent (NOT_ASSESSABLE) and does not decide the verdict"
+          },
+          {
+            "id": "u10",
+            "claim_quote": "یافته‌ها هم به ناحیهٔ خلفی و یک سیستم ایمپلنت محدودند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Changes in PH were evaluated over 3 years after the uncovering of Astra Tech OsseoSpeed TX implants from intraoral radiographs obtained between 2008 and 2015.",
+            "source_ref": null,
+            "note": "single system named here; posterior premolar/molar restriction stated in the inclusion sentence"
+          },
+          {
+            "id": "u11",
+            "claim_quote": "(ابسترکت)",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "label only"
+          }
+        ],
+        "counts": {
+          "matches": 8,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 1,
+          "author_view": 0,
+          "not_a_claim": 2
+        },
+        "assessable": 8,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": true,
+        "source_conclusion": "Thus, in situations where papilla dimensions are critical, definitive prosthetic procedures may be considered approximately 6 months after second-stage surgery to allow papilla stabilization.",
+        "fact_fa": "از ۸ ادعایی که منبع به آن پرداخته‌اند، ۸ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      }
+    ]
   }
 }
