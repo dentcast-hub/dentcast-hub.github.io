@@ -79714,12 +79714,12 @@
           },
           {
             "id": "u4",
-            "claim_quote": "روش اول جاگذاری فری‌هند است.",
-            "verdict": "MATCHES",
+            "claim_quote": "روش اول جاگذاری فری‌هند (Freehand) است، یعنی جراح بدون سرجیکال گاید یا سیستم نویگیشن و فقط بر اساس دید و تجربهٔ خودش دریل می‌کند.",
+            "verdict": "NOT_ASSESSABLE",
             "change_kind": null,
-            "source_quote": "The purpose of this systematic review and meta-analysis was to evaluate the positional accuracy of robot-assisted dental implant placement compared with freehand surgery, static computer-assisted implant surgery, and dynamic navigation systems.",
+            "source_quote": "",
             "source_ref": null,
-            "note": ""
+            "note": "attributed by default (no opinion marker, not a signpost); the abstract names freehand surgery as a comparator but never defines it (no statement about drilling without a guide or navigation, or relying on the surgeon's vision and experience); searched Statement of Problem, Purpose, Material and Methods, Results, Conclusions; silence under ABSTRACT_ONLY"
           },
           {
             "id": "u5",
@@ -79804,20 +79804,20 @@
           }
         ],
         "counts": {
-          "matches": 12,
+          "matches": 11,
           "altered": 0,
           "reversed": 0,
           "not_in_source": 0,
-          "not_assessable": 0,
+          "not_assessable": 1,
           "author_view": 0,
           "not_a_claim": 1
         },
-        "assessable": 12,
+        "assessable": 11,
         "fidelity_score": 100,
         "level": "HIGH",
         "provisional": true,
         "source_conclusion": "Further randomized clinical trials with long-term follow-up are required.",
-        "fact_fa": "از ۱۲ ادعایی که منبع به آن پرداخته‌اند، ۱۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "fact_fa": "از ۱۱ ادعایی که منبع به آن پرداخته‌اند، ۱۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
         "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       }
     ]
