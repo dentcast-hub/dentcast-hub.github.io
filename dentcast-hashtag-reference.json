@@ -430,7 +430,7 @@
     "#Implant"
    ],
    "co_tags": [],
-   "count": 99,
+   "count": 100,
    "content_ids": [
     "episodes/episode-23",
     "episodes/episode-24",
@@ -530,7 +530,8 @@
     "chairside/chairside-44",
     "notecast/episode-45",
     "sharehub/share-68",
-    "sharehub/share-71"
+    "sharehub/share-71",
+    "sharehub/share-72"
    ]
   },
   {
@@ -636,7 +637,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 62,
+   "count": 63,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -699,7 +700,8 @@
     "sharehub/share-68",
     "sharehub/share-69",
     "sharehub/share-70",
-    "sharehub/share-71"
+    "sharehub/share-71",
+    "sharehub/share-72"
    ]
   },
   {
@@ -1569,6 +1571,65 @@
    ]
   },
   {
+   "key": "تصمیم_درمانی",
+   "tag": "#تصمیم_درمانی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "انتخاب بین مسیرهای درمانی در یک شرایط بالینی مشخص.",
+   "use_when": "مقاله خودِ تصمیم را موضوع کند، نه اجرای آن.",
+   "aliases": [
+    "تصمیم گیری درمانی",
+    "تصمیم بالینی",
+    "تصمیم گیری بالینی",
+    "تصمیم پروتزی",
+    "decision making",
+    "clinical decision making",
+    "treatment decision"
+   ],
+   "variants": [
+    "#تصمیم_بالینی",
+    "#تصمیم_گیری_درمان"
+   ],
+   "co_tags": [],
+   "count": 34,
+   "content_ids": [
+    "insight/insight-13",
+    "insight/insight-14",
+    "metanotes/meta-1",
+    "metanotes/meta-2",
+    "metanotes/meta-3",
+    "metanotes/meta-4",
+    "metanotes/meta-5",
+    "metanotes/meta-6",
+    "litecast/lite-CAST11",
+    "insight/insight-20",
+    "metanotes/meta-8",
+    "chairside/chairside-1",
+    "chairside/chairside-2",
+    "chairside/chairside-3",
+    "chairside/chairside-4",
+    "metanotes/meta-9",
+    "chairside/chairside-5",
+    "chairside/chairside-9",
+    "chairside/chairside-13",
+    "chairside/chairside-14",
+    "insight/insight-39",
+    "chairside/chairside-16",
+    "chairside/chairside-17",
+    "metanotes/meta-13",
+    "chairside/chairside-21",
+    "insight/insight-89",
+    "chairside/chairside-54",
+    "chairside/chairside-56",
+    "chairside/chairside-59",
+    "sharehub/share-63",
+    "chairside/chairside-67",
+    "sharehub/share-70",
+    "sharehub/share-71",
+    "sharehub/share-72"
+   ]
+  },
+  {
    "key": "زیرکونیا",
    "tag": "#زیرکونیا",
    "domain": "clinical",
@@ -1624,64 +1685,6 @@
     "sharehub/share-41",
     "insight/insight-107",
     "insight/insight-121"
-   ]
-  },
-  {
-   "key": "تصمیم_درمانی",
-   "tag": "#تصمیم_درمانی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "انتخاب بین مسیرهای درمانی در یک شرایط بالینی مشخص.",
-   "use_when": "مقاله خودِ تصمیم را موضوع کند، نه اجرای آن.",
-   "aliases": [
-    "تصمیم گیری درمانی",
-    "تصمیم بالینی",
-    "تصمیم گیری بالینی",
-    "تصمیم پروتزی",
-    "decision making",
-    "clinical decision making",
-    "treatment decision"
-   ],
-   "variants": [
-    "#تصمیم_بالینی",
-    "#تصمیم_گیری_درمان"
-   ],
-   "co_tags": [],
-   "count": 33,
-   "content_ids": [
-    "insight/insight-13",
-    "insight/insight-14",
-    "metanotes/meta-1",
-    "metanotes/meta-2",
-    "metanotes/meta-3",
-    "metanotes/meta-4",
-    "metanotes/meta-5",
-    "metanotes/meta-6",
-    "litecast/lite-CAST11",
-    "insight/insight-20",
-    "metanotes/meta-8",
-    "chairside/chairside-1",
-    "chairside/chairside-2",
-    "chairside/chairside-3",
-    "chairside/chairside-4",
-    "metanotes/meta-9",
-    "chairside/chairside-5",
-    "chairside/chairside-9",
-    "chairside/chairside-13",
-    "chairside/chairside-14",
-    "insight/insight-39",
-    "chairside/chairside-16",
-    "chairside/chairside-17",
-    "metanotes/meta-13",
-    "chairside/chairside-21",
-    "insight/insight-89",
-    "chairside/chairside-54",
-    "chairside/chairside-56",
-    "chairside/chairside-59",
-    "sharehub/share-63",
-    "chairside/chairside-67",
-    "sharehub/share-70",
-    "sharehub/share-71"
    ]
   },
   {
@@ -5753,6 +5756,35 @@
    ]
   },
   {
+   "key": "جراحی_ایمپلنت",
+   "tag": "#جراحی_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "مرحله‌ی جراحیِ کاشت.",
+   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
+   "aliases": [
+    "implant surgery",
+    "جراحی کاشت",
+    "کاشت ایمپلنت",
+    "سرجری ایمپلنت",
+    "implant placement",
+    "کاشت فیکسچر"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 8,
+   "content_ids": [
+    "episodes/episode-130-1",
+    "episodes/episode-147-8",
+    "episodes/episode-150",
+    "litecast/lite-CAST8",
+    "litecast/lite-CAST13",
+    "sharehub/share-9",
+    "sharehub/share-68",
+    "sharehub/share-72"
+   ]
+  },
+  {
    "key": "سوپرااراپشن",
    "tag": "#سوپرااراپشن",
    "domain": "clinical",
@@ -6070,6 +6102,34 @@
    ]
   },
   {
+   "key": "ایمپلنت_دیجیتال",
+   "tag": "#ایمپلنت_دیجیتال",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "جریانِ کارِ دیجیتالِ ایمپلنت، از اسکن تا طراحی.",
+   "use_when": "مقاله در همین جریان کار تصمیم بگیرد.",
+   "aliases": [
+    "digital implant",
+    "ایمپلنت دیجیتالی",
+    "دیجیتال ایمپلنت",
+    "digital implant workflow",
+    "ایمپلنتولوژی دیجیتال",
+    "digital implantology"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "episodes/episode-104",
+    "episodes/episode-133",
+    "litecast/lite-CAST9",
+    "sharehub/share-2",
+    "litecast/lite-CAST14",
+    "sharehub/share-68",
+    "sharehub/share-72"
+   ]
+  },
+  {
    "key": "باندینگ_سرامیک",
    "tag": "#باندینگ_سرامیک",
    "domain": "clinical",
@@ -6345,34 +6405,6 @@
     "metanotes/meta-20",
     "metanotes/meta-21",
     "metanotes/meta-22"
-   ]
-  },
-  {
-   "key": "جراحی_ایمپلنت",
-   "tag": "#جراحی_ایمپلنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "مرحله‌ی جراحیِ کاشت.",
-   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
-   "aliases": [
-    "implant surgery",
-    "جراحی کاشت",
-    "کاشت ایمپلنت",
-    "سرجری ایمپلنت",
-    "implant placement",
-    "کاشت فیکسچر"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 7,
-   "content_ids": [
-    "episodes/episode-130-1",
-    "episodes/episode-147-8",
-    "episodes/episode-150",
-    "litecast/lite-CAST8",
-    "litecast/lite-CAST13",
-    "sharehub/share-9",
-    "sharehub/share-68"
    ]
   },
   {
@@ -7069,33 +7101,6 @@
    ]
   },
   {
-   "key": "ایمپلنت_دیجیتال",
-   "tag": "#ایمپلنت_دیجیتال",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "جریانِ کارِ دیجیتالِ ایمپلنت، از اسکن تا طراحی.",
-   "use_when": "مقاله در همین جریان کار تصمیم بگیرد.",
-   "aliases": [
-    "digital implant",
-    "ایمپلنت دیجیتالی",
-    "دیجیتال ایمپلنت",
-    "digital implant workflow",
-    "ایمپلنتولوژی دیجیتال",
-    "digital implantology"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "episodes/episode-104",
-    "episodes/episode-133",
-    "litecast/lite-CAST9",
-    "sharehub/share-2",
-    "litecast/lite-CAST14",
-    "sharehub/share-68"
-   ]
-  },
-  {
    "key": "بقای_رستوریشن",
    "tag": "#بقای_رستوریشن",
    "domain": null,
@@ -7687,6 +7692,42 @@
     "dentai/promptologist/prompt1-4",
     "dentai/promptologist/prompt3-1",
     "dentai/dentai-28"
+   ]
+  },
+  {
+   "key": "پوزیشن_ایمپلنت",
+   "tag": "#پوزیشن_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "موقعیت سه‌بعدی فیکسچر در استخوان — عمق، زاویه و جهت.",
+   "use_when": "مقاله درباره‌ی جایگذاری و پیامدهای پوزیشن تصمیم بگیرد.",
+   "aliases": [
+    "موقعیت ایمپلنت",
+    "جای گذاری سه بعدی",
+    "3D Implant Positioning",
+    "implant position",
+    "موقعیت فیکسچر",
+    "موقعیت سه بعدی ایمپلنت",
+    "پوزیشن سه بعدی ایمپلنت",
+    "پوزیشنینگ ایمپلنت",
+    "جایگذاری سه بعدی ایمپلنت",
+    "three dimensional implant position"
+   ],
+   "variants": [
+    "#3DImplantPositioning",
+    "#3D_Implant_Positioning"
+   ],
+   "co_tags": [
+    "#3D_Implant_Positioning"
+   ],
+   "count": 6,
+   "content_ids": [
+    "sharehub/share-3",
+    "chairside/chairside-10",
+    "episodes/episode-157",
+    "sharehub/share-45",
+    "sharehub/share-71",
+    "sharehub/share-72"
    ]
   },
   {
@@ -8681,41 +8722,6 @@
     "dentcast-plus/video-17",
     "chairside/chairside-64",
     "chairside/chairside-73"
-   ]
-  },
-  {
-   "key": "پوزیشن_ایمپلنت",
-   "tag": "#پوزیشن_ایمپلنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "موقعیت سه‌بعدی فیکسچر در استخوان — عمق، زاویه و جهت.",
-   "use_when": "مقاله درباره‌ی جایگذاری و پیامدهای پوزیشن تصمیم بگیرد.",
-   "aliases": [
-    "موقعیت ایمپلنت",
-    "جای گذاری سه بعدی",
-    "3D Implant Positioning",
-    "implant position",
-    "موقعیت فیکسچر",
-    "موقعیت سه بعدی ایمپلنت",
-    "پوزیشن سه بعدی ایمپلنت",
-    "پوزیشنینگ ایمپلنت",
-    "جایگذاری سه بعدی ایمپلنت",
-    "three dimensional implant position"
-   ],
-   "variants": [
-    "#3DImplantPositioning",
-    "#3D_Implant_Positioning"
-   ],
-   "co_tags": [
-    "#3D_Implant_Positioning"
-   ],
-   "count": 5,
-   "content_ids": [
-    "sharehub/share-3",
-    "chairside/chairside-10",
-    "episodes/episode-157",
-    "sharehub/share-45",
-    "sharehub/share-71"
    ]
   },
   {

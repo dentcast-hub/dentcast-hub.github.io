@@ -79777,12 +79777,12 @@
           },
           {
             "id": "u11",
-            "claim_quote": "اما این مطالعه فقط دقت جاگذاری را سنجیده، نه نتیجهٔ درمان را.",
-            "verdict": "ALTERED",
-            "change_kind": "HEDGE_REMOVED",
-            "source_quote": "Primary outcomes were coronal, apical, and angular deviations.",
+            "claim_quote": "اما این مطالعه دقت جاگذاری را سنجیده، نه نتیجهٔ درمان را.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The purpose of this systematic review and meta-analysis was to evaluate the positional accuracy of robot-assisted dental implant placement compared with freehand surgery, static computer-assisted implant surgery, and dynamic navigation systems.",
             "source_ref": null,
-            "note": "«فقط» is an absolute the source does not use; the abstract names primary outcomes and says nothing on whether other outcomes were assessed"
+            "note": "F3 precedence: the half that the study measured placement accuracy is stated and MATCHES. The half that it did not measure treatment outcome is not explicitly addressed in the abstract (NOT_ASSESSABLE, silent half). The abstract lists only deviations as primary outcomes but does not say treatment outcomes were not assessed."
           },
           {
             "id": "u12",
@@ -79795,12 +79795,12 @@
           },
           {
             "id": "u13",
-            "claim_quote": "نویسندگان هم برای قضاوت نهایی، مطالعات کنترل‌شدهٔ بیشتر با پیگیری طولانی‌تر را لازم می‌دانند.",
-            "verdict": "ALTERED",
-            "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+            "claim_quote": "نویسندگان هم برای قضاوت نهایی، کارآزمایی‌های تصادفی‌شدهٔ بیشتر با پیگیری طولانی‌تر را لازم می‌دانند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
             "source_quote": "Further randomized clinical trials with long-term follow-up are required.",
             "source_ref": null,
-            "note": "the source asks for randomized trials; «مطالعات کنترل‌شده» drops the randomization condition"
+            "note": "Purpose clause «برای قضاوت نهایی» is not addressed in the abstract (silent, noted, not scored)."
           },
           {
             "id": "u14",
@@ -79813,8 +79813,8 @@
           }
         ],
         "counts": {
-          "matches": 10,
-          "altered": 2,
+          "matches": 12,
+          "altered": 0,
           "reversed": 0,
           "not_in_source": 0,
           "not_assessable": 0,
@@ -79822,12 +79822,12 @@
           "not_a_claim": 2
         },
         "assessable": 12,
-        "fidelity_score": 92,
+        "fidelity_score": 100,
         "level": "HIGH",
         "provisional": true,
         "source_conclusion": "Further randomized clinical trials with long-term follow-up are required.",
-        "fact_fa": "از ۱۲ ادعایی که منبع به آن پرداخته‌اند، ۱۰ مورد مطابق است، ۲ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
-        "interpretation_fa": "موارد تغییریافته یا برعکس: «اما این مطالعه فقط دقت جاگذاری را سنجیده، نه نتیجه…» (قاطع‌تر از منبع)؛ «نویسندگان هم برای قضاوت نهایی، مطالعات کنترل‌شدهٔ …» (دامنه گسترده‌تر از منبع)."
+        "fact_fa": "از ۱۲ ادعایی که منبع به آن پرداخته‌اند، ۱۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       }
     ]
   }
