@@ -489,12 +489,14 @@ def queue_prep_spans(lines, segments):
 
 
 def build_queue_prep(root, *, attached_paper, category='unknown', des_basket='unknown',
-                     isolated_call='unknown', sources='unknown'):
+                     isolated_call='unknown', sources='unknown', journal_abstract='no'):
     """Assemble the queue-preparation reading list; any unsafe marker blocks all."""
     if attached_paper not in ('yes', 'no'):
         raise UnsafeSelection('QUEUE_PREP_NEEDS_LOCKED_PAPER_ANSWER')
     if category != 'unknown' and category not in QUEUE_CATEGORIES:
         raise UnsafeSelection('CATEGORY_UNSUPPORTED:' + str(category))
+    if journal_abstract == 'yes' and category != 'sharehub':
+        raise UnsafeSelection('JOURNAL_ABSTRACT_REQUIRES_CATEGORY_SHAREHUB')
     root = Path(root).resolve(strict=True)
     manifest = {
         'schema': 'dentcast_publish_readpack_v1',
@@ -514,7 +516,7 @@ def build_queue_prep(root, *, attached_paper, category='unknown', des_basket='un
     }
     pieces = []
     raw_total = selected_total = 0
-    for path, segments, paper_only in QUEUE_PREP:
+    for path, segments, paper_only in QUEUE_PREP + (((JOURNAL_ABSTRACT, None, False),) if journal_abstract == 'yes' else ()):
         if paper_only and attached_paper == 'no':
             manifest['source_paths'].append({'path': path, 'selected_bytes': 0,
                                              'selection_reason': 'NO_ATTACHED_PAPER',
@@ -536,7 +538,9 @@ def build_queue_prep(root, *, attached_paper, category='unknown', des_basket='un
         drift = (segments is not None and name in PINNED_BLOBS
                  and blob != PINNED_BLOBS[name])
         lines = decoded.splitlines(keepends=True)
-        if segments is None:
+        if path == JOURNAL_ABSTRACT:
+            spans, reason = [(0, len(lines))], 'JOURNAL_ABSTRACT_WHOLE_FILE'
+        elif segments is None:
             spans, reason = [(0, len(lines))], 'FULL_REQUIRED'
         elif drift:
             # Same discipline as the normal route: a changed pinned source is read whole.
@@ -632,8 +636,6 @@ def main(argv=None):
                    help='yes = a journal-abstract item (needs --category sharehub): journal-abstract.md is appended whole')
     p.add_argument('--manifest', type=Path, required=True, help='temporary provenance/coverage JSON')
     a = p.parse_args(argv)
-    if a.journal_abstract == 'yes' and a.queue_prep:
-        p.error('--journal-abstract is not a --queue-prep option')
     if a.queue_prep:
         if a.attached_paper not in ('yes', 'no'):
             p.error('--queue-prep requires --attached-paper yes|no')
@@ -654,7 +656,8 @@ def main(argv=None):
         if a.queue_prep:
             pack, report = build_queue_prep(a.root, attached_paper=a.attached_paper,
                                             category=a.category or 'unknown', des_basket=a.des_basket,
-                                            isolated_call=a.isolated_call, sources=a.sources)
+                                            isolated_call=a.isolated_call, sources=a.sources,
+                                            journal_abstract=a.journal_abstract)
         else:
             pack, report = build(a.root, category=a.category,
                                  attached_paper=a.attached_paper, challenge=a.challenge, des_basket=a.des_basket,

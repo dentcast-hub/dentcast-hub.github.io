@@ -17,7 +17,7 @@ What it reports (one finding per line: page, code, detail):
   VIEW_MISMATCH           `dc-box-view` without the «نگاه دنتکست» label, or the label without the class
   VIEW_NOT_PAPER          a «نگاه دنتکست» box on a page that is not a journal-abstract item (a Share Hub page
                           whose landing row in sharehub/index.html carries `dc-paper-row`)
-  VIEW_COUNT / VIEW_PLACE more than one, or not the last block of the text, or not ending «(ابسترکت)»
+  VIEW_COUNT / VIEW_PLACE more than one, or not the last block of the text
   NUMBER_LONE             only one heading carries a section number
   NUMBER_ORDER            section numbers are not 1, 2, 3… in reading order
   NUMBER_LEVELS           section numbers sit on more than one heading level
@@ -208,8 +208,8 @@ def lint(doc, mirror_doc=None, source_doc=None, paper_item=False):
             views.append(b)
             if not paper_item:
                 out.append(("VIEW_NOT_PAPER", f"{head}: «{VIEW_LABEL}» is only for a journal-abstract page"))
-            if b.parent is None or b.parent.elements()[-1] is not b or not body.endswith("(ابسترکت)"):
-                out.append(("VIEW_PLACE", f"{head}: the box wraps the page's last paragraph, the one that ends «(ابسترکت)»"))
+            if b.parent is None or b.parent.elements()[-1] is not b:
+                out.append(("VIEW_PLACE", f"{head}: the box wraps the page's last paragraph"))
         if b.parent is not None and b.parent.tag in ("ul", "ol"):
             out.append(("BOX_IN_LIST", f"{head}: a box goes around the whole list or inside one <li>"))
         if not body:

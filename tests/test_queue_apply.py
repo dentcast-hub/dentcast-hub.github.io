@@ -937,6 +937,91 @@ class QueueStatusTests(ManifestTests):
         self.assertEqual(self.git(self.site, "status", "--porcelain"), "")
 
 
+
+class JournalAbstractQueueTests(unittest.TestCase):
+    """journal-abstract.md applies to a queue item whose 07 declares the paper row (landing_paper)."""
+    PAPER = {"journal": "JPD", "date": "2026-12-11"}
+    ROWS = ("Candidates\n   90 | STRONG  | pw-a                     | after step-a\n   80 | STRONG  | pw-b                     | after (end)\n"
+            "   40 | ASK     | pw-c                     | after step-c\n")
+    ASK_ONLY = "Candidates\n   40 | ASK     | pw-c                     | after step-c\n"
+
+    def placed(self, rows, m):
+        import pathway_place as pp
+        from unittest import mock
+        with mock.patch.object(pp, "propose", lambda cid: print(rows)):
+            return qa.pathway("sharehub/share-99", m, "sharehub")
+
+    def test_pathway_journal_abstract_takes_only_the_best_strong(self):
+        self.assertEqual(self.placed(self.ROWS, {"landing_paper": self.PAPER}),
+                         [("pw-a", "step-a", "STRONG")])
+
+    def test_pathway_journal_abstract_without_strong_places_nowhere(self):
+        self.assertEqual(self.placed(self.ASK_ONLY, {"landing_paper": self.PAPER}), [])
+
+    def test_pathway_ordinary_item_is_unchanged(self):
+        self.assertEqual([p[0] for p in self.placed(self.ROWS, {})], ["pw-a", "pw-b"])
+        top = self.placed(self.ASK_ONLY, {})
+        self.assertEqual(top, [("pw-c", "step-c", "top candidate (mechanical default)")])
+
+    def test_no_strong_candidate_is_recorded_as_without_pathway_byte_preserving(self):
+        from unittest import mock
+        root = Path(tempfile.mkdtemp())
+        (root / ".dentcast").mkdir()
+        old = '{\n  "a/b-1": {\n    "content_id": "a/b-1"\n  }\n}\n'
+        (root / ".dentcast/pathway-exclusions.json").write_text(old, encoding="utf-8", newline="")
+        with mock.patch.object(qa, "ROOT", root):
+            qa.exclude_pathway("sharehub/share-99", "بدون مسیر: x", "evidence")
+        new = (root / ".dentcast/pathway-exclusions.json").read_bytes()
+        self.assertTrue(additions_only(old, new.decode("utf-8")))
+        e = json.loads(new)["sharehub/share-99"]
+        self.assertEqual((e["content_id"], e["reason"], e["approval"]["status"]),
+                         ("sharehub/share-99", "founder_no_pathway", "confirmed"))
+        self.assertTrue(e["approval"]["decision"] and e["approval"]["evidence"])
+
+    class W:
+        def __init__(self):
+            self.t, self.puts = json.dumps({"byContent": {}}), 0
+
+        def text(self, rel):
+            return self.t
+
+        def put(self, rel, t):
+            self.t, self.puts = t, self.puts + 1
+
+    def item(self, questions):
+        d = Path(tempfile.mkdtemp())
+        (d / "08-سؤال‌های-آزمون.json").write_text(json.dumps({"questions": questions}), encoding="utf-8")
+        return d
+
+    def test_exam_not_required_for_a_journal_abstract_item(self):
+        w = self.W()
+        out = qa.exam(w, "sharehub/share-99", self.item([]), journal_abstract=True)
+        self.assertIn("skip", out)
+        self.assertEqual(w.puts, 0)
+        q = [{"prompt_fa": "س", "options": ["a", "b"], "correct": 0}]
+        with self.assertRaises(qm.QueueRefusal) as e:
+            qa.exam(self.W(), "sharehub/share-99", self.item(q), journal_abstract=True)
+        self.assertEqual(e.exception.code, "EXAM_NOT_FOR_JOURNAL_ABSTRACT")
+
+    def test_exam_still_written_for_an_ordinary_item(self):
+        w = self.W()
+        q = [{"prompt_fa": "س", "options": ["a", "b"], "correct": 0}]
+        out = qa.exam(w, "sharehub/share-98", self.item(q))
+        self.assertEqual(w.puts, 1)
+        self.assertEqual(len(json.loads(w.t)["byContent"]["sharehub/share-98"]["questions"]), 1)
+        self.assertEqual(list(out), ["sharehub/share-98"])
+
+    def test_manifest_does_not_require_exam_questions_but_requires_ordinary_fields(self):
+        self.assertFalse(any("exam" in k or "question" in k for k in qm.REQUIRED + qm.REQUIRED_BY_CATEGORY.get("sharehub", ())))
+
+    def test_view_box_is_declared_by_the_label_line(self):
+        md = "متن اول.\n\n> [[+]] **نگاه دنتکست**\n>\n> برداشت دنتکست."
+        out = qa.render_body(md, {}, None, None)
+        self.assertIn('<div role="note" class="dc-box dc-box-view">', out)
+        self.assertIn('<p class="dc-box-label" data-dc-presentation><strong>نگاه دنتکست</strong></p>', out)
+        self.assertIn("<p>برداشت دنتکست.</p></div>", out)
+        self.assertEqual(out.count("dc-box-view"), 1)
+
 if __name__ == "__main__":
     unittest.main()
 

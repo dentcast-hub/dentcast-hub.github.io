@@ -575,13 +575,13 @@ class LintTests(unittest.TestCase):
 
     def test_the_dentcast_view_box_is_closed_to_journal_abstract_pages(self):
         ok = (f"<p>لید.</p>\n<div class=\"sh-dialogue\"><p>یافته.</p>\n{self.VIEWC}{self.VIEWL}\n"
-              "<p>یک نکته هنگام خواندن این توصیه: برداشت ما. (ابسترکت)</p></div></div>")
+              "<p>یک نکته هنگام خواندن این توصیه: برداشت ما.</p></div></div>")
         self.assertEqual(self.view_codes(ok), [])                      # no LABEL_DUPLICATES_AUTHOR for its own label
         self.assertEqual(self.view_codes(ok, paper_item=False), ["VIEW_NOT_PAPER"])
         self.assertEqual(self.view_codes(ok.replace(" dc-box-view", "")), ["VIEW_MISMATCH"])
         self.assertIn("VIEW_MISMATCH", self.view_codes(ok.replace("نگاه دنتکست", "نتیجه")))
-        self.assertIn("VIEW_PLACE", self.view_codes(ok.replace("(ابسترکت)", "")))
-        self.assertIn("VIEW_PLACE", self.view_codes(ok.replace("</div></div>", "<p>بعدی.</p></div></div>")))
+        self.assertEqual(self.view_codes(ok.replace("برداشت ما.", "برداشت ما. (ابسترکت)")), [])  # the marker is neither required nor refused
+        self.assertIn("VIEW_PLACE", self.view_codes(ok.replace("</p></div></div>", "</p></div><p>بعدی.</p></div>")))
         self.assertIn("VIEW_COUNT", self.view_codes(ok + ok))
 
     def test_is_paper_item_reads_the_landing_row(self):
