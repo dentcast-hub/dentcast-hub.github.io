@@ -403,3 +403,36 @@ class JournalAbstractTests(unittest.TestCase):
             self.assertFalse([f for f in rep.failures if f[1] == '16 paper source'])
             self.assertTrue([r for r in rep.rows if r[1] == '16 paper source' and r[0] == 'PASS'])
             self.assertFalse([r for r in rep.rows if r[1] == '4.12-ب exam' and r[0] == 'WARN'])
+
+    def test_has_paper_source_ld_with_or_without_doi(self):
+        self.assertTrue(vp.has_paper_source_ld(self.ld({'@type': 'CreativeWork', 'isBasedOn': {'@type': 'ScholarlyArticle'}})))
+        self.assertFalse(vp.has_paper_source_ld(self.ld({'@type': 'CreativeWork'})))
+        self.assertFalse(vp.has_paper_source_ld(self.ld({'@type': 'CreativeWork', 'isBasedOn': {'@type': 'Thing'}})))
+
+    def _verify_with(self, page, fn):
+        """verify() on sharehub/share-73 with its page text replaced by fn(text) (in memory only)."""
+        real = vp.read
+        def fake(path, *a, **k):
+            t = real(path, *a, **k)
+            return fn(t) if path == page else t
+        vp.read = fake
+        try:
+            return vp.verify('sharehub/share-73', vp.Report('x'))
+        finally:
+            vp.read = real
+
+    def test_normal_sharehub_page_with_cloned_isbasedon_fails(self):
+        import re as _re
+        orig_is = vp.is_journal_abstract_page
+        vp.is_journal_abstract_page = lambda p: False
+        try:
+            rep = self._verify_with('sharehub/share-73.html', lambda t: t)
+        finally:
+            vp.is_journal_abstract_page = orig_is
+        self.assertTrue([r for r in rep.failures if r[1] == '16 paper source' and 'cloned template' in r[2]])
+
+    def test_paper_page_with_stale_doi_fails_and_matching_passes(self):
+        rep = self._verify_with('sharehub/share-73.html', lambda t: t)
+        self.assertFalse([r for r in rep.failures if r[1] == '16 paper source'])
+        stale = self._verify_with('sharehub/share-73.html', lambda t: t.replace('doi.org/10.1016/j.prosdent.2026.11.005"', 'doi.org/10.1016/other.1"'))
+        self.assertTrue([r for r in stale.failures if r[1] == '16 paper source'])

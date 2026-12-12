@@ -217,6 +217,12 @@ def is_journal_abstract_page(page_rel):
 ARTICLE_LD_TYPES = ("Article", "TechArticle", "BlogPosting", "CreativeWork")
 
 
+def has_paper_source_ld(doc):
+    """True when an article node carries an isBasedOn ScholarlyArticle, DOI or not."""
+    return any(isinstance(n.get("isBasedOn"), dict) and n["isBasedOn"].get("@type") == "ScholarlyArticle"
+               for t in ARTICLE_LD_TYPES for n in jsonld_nodes(doc, t))
+
+
 def paper_source_ld_doi(doc):
     """The DOI a journal-abstract page's article JSON-LD names in isBasedOn (a ScholarlyArticle with a
     DOI identifier or a doi.org sameAs), or None."""
@@ -1649,10 +1655,21 @@ def _verify_core(content_id, rep, expect_title=None, expect_caption=None, sweep=
     # Journal-abstract items point to their source paper in the article JSON-LD (journal-abstract.md).
     if is_journal_abstract_page(page_rel):
         doi = paper_source_ld_doi(doc)
-        rep.check(doi is not None, "16 paper source",
-                  f"article JSON-LD isBasedOn names the source paper (DOI {doi})",
-                  "article JSON-LD has no isBasedOn ScholarlyArticle with a DOI",
-                  "journal-abstract.md: add isBasedOn {ScholarlyArticle, sameAs doi.org + PubMed, identifier DOI/PMID} to the article node")
+        ok = rep.check(doi is not None, "16 paper source",
+                       f"article JSON-LD isBasedOn names the source paper (DOI {doi})",
+                       "article JSON-LD has no isBasedOn ScholarlyArticle with a DOI",
+                       "journal-abstract.md: add isBasedOn {ScholarlyArticle, sameAs doi.org + PubMed, identifier DOI/PMID} to the article node")
+        if ok:
+            body_dois = {u.lower() for u in re.findall(r'href="https://doi\.org/(10\.[^"]+)"', doc)}
+            rep.check(doi.lower() in body_dois, "16 paper source",
+                      "isBasedOn DOI is the doi.org link under the text",
+                      f"isBasedOn DOI {doi} is not a doi.org link in the page body (body links: {sorted(body_dois) or 'none'}): a cloned paper's DOI",
+                      "journal-abstract.md: isBasedOn must name the paper the page links to")
+    elif page_rel.startswith("sharehub/") and has_paper_source_ld(doc):
+        rep.fail("16 paper source",
+                 "Share Hub page is not a journal-abstract item but its article JSON-LD has an isBasedOn ScholarlyArticle: "
+                 "cloned template kept another paper's isBasedOn",
+                 "journal-abstract.md: remove isBasedOn from the cloned page")
 
     # A cloned page that kept its template's JSON-LD description describes another
     # article to every crawler (chairside-56 shipped visit 55's, share-38 share-37's).
