@@ -509,6 +509,32 @@ class QueuePrepTests(unittest.TestCase):
         self.assertTrue(seg['drift'])
         self.assertIn('BANNER_08', text)
 
+    def test_journal_abstract_flag_appends_its_file_whole_to_the_queue_pack(self):
+        (self.root / rp.JOURNAL_ABSTRACT).write_text('JOURNAL_ABSTRACT_RULES\n', encoding='utf-8')
+        base, base_m = rp.build_queue_prep(self.root, attached_paper='no', category='sharehub')
+        self.assertNotIn('JOURNAL_ABSTRACT_RULES', base)
+        self.assertEqual(base, rp.build_queue_prep(self.root, attached_paper='no', category='sharehub',
+                                                   journal_abstract='no')[0])
+        text, m = rp.build_queue_prep(self.root, attached_paper='no', category='sharehub', journal_abstract='yes')
+        self.assertTrue(text.startswith(base))
+        self.assertIn('JOURNAL_ABSTRACT_RULES\n', text[len(base):])
+        row = next(r for r in m['source_paths'] if r['path'] == rp.JOURNAL_ABSTRACT)
+        self.assertEqual(row['selected_bytes'], row['source_bytes'])
+        self.assertEqual(row['selection_reason'], 'JOURNAL_ABSTRACT_WHOLE_FILE')
+        self.assertEqual(len(m['source_paths']), len(base_m['source_paths']) + 1)
+        for category in ('insight', 'unknown'):
+            with self.assertRaisesRegex(rp.UnsafeSelection, 'JOURNAL_ABSTRACT_REQUIRES_CATEGORY_SHAREHUB'):
+                rp.build_queue_prep(self.root, attached_paper='no', category=category, journal_abstract='yes')
+        out, manifest = self.root / 'qp.txt', self.root / 'qp.json'
+        base_args = ['--root', str(self.root), '--queue-prep', '--attached-paper', 'no',
+                     '--journal-abstract', 'yes', '--output', str(out), '--manifest', str(manifest)]
+        with patch('sys.stderr'):
+            self.assertEqual(rp.main(base_args + ['--category', 'insight']), 2)
+        self.assertFalse(out.exists())
+        with patch('sys.stdout'):
+            self.assertEqual(rp.main(base_args + ['--category', 'sharehub']), 0)
+        self.assertIn('JOURNAL_ABSTRACT_RULES', out.read_text())
+
     def test_cli_argument_validation(self):
         out, manifest = self.root / 'qp.txt', self.root / 'qp.json'
         base = ['--root', str(self.root), '--output', str(out), '--manifest', str(manifest)]

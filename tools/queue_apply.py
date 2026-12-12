@@ -1626,11 +1626,17 @@ def faq(w, cid, item, m):
             "flashcards": sum(len(s.get("hasDefinedTerm", [])) for s in node.get("definedTermSets", []))}
 
 
-def exam(w, cid, item):
+def exam(w, cid, item, journal_abstract=False):
     p = item / "08-سؤال‌های-آزمون.json"
     if not p.exists():
         return {"skip": "no 08 file"}
     data = json.loads(p.read_text(encoding="utf-8"))
+    if journal_abstract:
+        # journal-abstract.md: no exam question, nothing is written
+        if data.get("questions"):
+            refuse("EXAM_NOT_FOR_JOURNAL_ABSTRACT", "a journal-abstract item has no exam questions: 08-سؤال‌های-آزمون.json must be "
+                   '{"questions": []}')
+        return {"skip": "journal-abstract item: no exam questions"}
     rel = "plus/exam-questions.json"
     text = w.text(rel)
     out = {}
@@ -1826,7 +1832,10 @@ def pathway(cid, m, cat):
        episode, right after it — the pair travels together, and a STRONG
        candidate beside it would be a new editorial choice;
     3. otherwise the STRONG candidates of pathway_place.py, at most two;
-    4. otherwise its top candidate."""
+    4. otherwise its top candidate.
+    A journal-abstract item (landing_paper; journal-abstract.md) takes step 3 as
+    the single best STRONG candidate, and with none it is placed nowhere (the
+    caller records «بدون مسیر»); it never falls to step 4."""
     import pathway_place as pp
     pw = json.loads((ROOT / "plus/pathways.json").read_text(encoding="utf-8"))
     if m.get("pathway") == "none":
@@ -1849,6 +1858,8 @@ def pathway(cid, m, cat):
         if conf.strip() == "STRONG" and pid not in [x[0] for x in placed]:
             placed.append((pid, None if anchor == "(end)" else anchor, "STRONG"))
     cap = getattr(pp, "AUTO_MAX_PATHWAYS", 2)
+    if m.get("landing_paper"):
+        return placed[:1]
     placed = placed[:cap]  # a third pathway is a founder decision: never automatic
     if not placed and rows:
         score, conf, pid, anchor = rows[0]
@@ -1856,6 +1867,15 @@ def pathway(cid, m, cat):
     if not placed:
         refuse("PATHWAY_NONE", "pathway_place.py offers no candidate; Phase F fails a page in no pathway")
     return placed
+
+
+def exclude_pathway(cid, decision, evidence):
+    """Record «بدون مسیر» for a page in .dentcast/pathway-exclusions.json (module 10, 5.6), byte-preserving."""
+    ex_path = ROOT / ".dentcast/pathway-exclusions.json"
+    doc = tio.read_raw(str(ex_path)) if ex_path.exists() else "{}\n"
+    tio.write_raw(str(ex_path), tio.json_append(doc, [], {
+        "content_id": cid, "reason": "founder_no_pathway",
+        "approval": {"status": "confirmed", "decision": decision, "evidence": [evidence]}}, key=cid))
 
 
 QUEUE_REF = re.compile(r"queue:(\d\d)")
@@ -2135,7 +2155,7 @@ def assemble(a):
     entry = brain_entry(w, cat, n, m, tentry)
     if m.get("bridge"):
         bridge(w, m["bridge"])
-    report = {"faq": faq(w, cid, item, m), "exam": exam(w, cid, item), "catalog": catalog(w, cid, m)}
+    report = {"faq": faq(w, cid, item, m), "exam": exam(w, cid, item, bool(m.get("landing_paper"))), "catalog": catalog(w, cid, m)}
     report.update({"enrichment": enrichment(w, item, m, report["catalog"]),
               "backlinks_47": explore_backlinks(w, cid, m), "pulse": pulse(w, cat, cid, m),
               "explore_49": page_info["explore"], "links_48": page_info["links_done"]})
@@ -2172,13 +2192,12 @@ def finish_writes(a, w, base, item, cid, m, cat, date, report, entry, pre):
     placed = pathway(cid, m, cat)
     if m.get("pathway") == "none":
         # The founder's «بدون مسیر», frozen at preparation (module 10, 5.6).
-        ex_path = ROOT / ".dentcast/pathway-exclusions.json"
-        doc = tio.read_raw(str(ex_path)) if ex_path.exists() else "{}\n"
-        tio.write_raw(str(ex_path), tio.json_append(doc, [], {
-            "content_id": cid, "reason": "founder_no_pathway",
-            "approval": {"status": "confirmed", "decision": "بدون مسیر: no learning pathway fits this page",
-                         "evidence": ["queue item 07-ورودی‌ها.md, pathway section: «بدون مسیر»"]}},
-            key=cid))
+        exclude_pathway(cid, "بدون مسیر: no learning pathway fits this page",
+                        "queue item 07-ورودی‌ها.md, pathway section: «بدون مسیر»")
+    elif m.get("landing_paper") and not placed:
+        # journal-abstract.md: no STRONG pathway is «بدون مسیر», recorded like the founder's, never a question.
+        exclude_pathway(cid, "بدون مسیر: خلاصهٔ ابسترکت ژورنال، هیچ مسیر یادگیری STRONG ندارد.",
+                        "journal-abstract.md: «بدون مسیر» when pathway_place.py has no STRONG candidate")
     for pid, after, why in placed:
         cmd = [sys.executable, "tools/pathway_place.py", "--insert", cid, "--pathway", pid]
         cmd += ["--after", after] if after else ["--at-end"]

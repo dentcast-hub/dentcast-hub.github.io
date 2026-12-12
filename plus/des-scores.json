@@ -79801,15 +79801,6 @@
             "source_quote": "Further randomized clinical trials with long-term follow-up are required.",
             "source_ref": null,
             "note": "Purpose clause «برای قضاوت نهایی» is not addressed in the abstract (silent, noted, not scored)."
-          },
-          {
-            "id": "u14",
-            "claim_quote": "(ابسترکت)",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "label only"
           }
         ],
         "counts": {
@@ -79819,7 +79810,7 @@
           "not_in_source": 0,
           "not_assessable": 0,
           "author_view": 0,
-          "not_a_claim": 2
+          "not_a_claim": 1
         },
         "assessable": 12,
         "fidelity_score": 100,
@@ -80025,15 +80016,6 @@
             "source_quote": "Changes in PH were evaluated over 3 years after the uncovering of Astra Tech OsseoSpeed TX implants from intraoral radiographs obtained between 2008 and 2015.",
             "source_ref": null,
             "note": "single system named here; posterior premolar/molar restriction stated in the inclusion sentence"
-          },
-          {
-            "id": "u11",
-            "claim_quote": "(ابسترکت)",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "label only"
           }
         ],
         "counts": {
@@ -80043,7 +80025,7 @@
           "not_in_source": 0,
           "not_assessable": 1,
           "author_view": 0,
-          "not_a_claim": 2
+          "not_a_claim": 1
         },
         "assessable": 8,
         "fidelity_score": 100,
