@@ -79099,15 +79099,6 @@
           },
           {
             "id": "u58",
-            "claim_quote": "چند نکته در طراحی اهمیت ویژه دارند:",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "signpost ending in colon"
-          },
-          {
-            "id": "u59",
             "claim_quote": "۱.",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -79116,7 +79107,7 @@
             "note": "heading only"
           },
           {
-            "id": "u60",
+            "id": "u59",
             "claim_quote": "کانکتور اصلی صلب و سخت باشد",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -79125,7 +79116,7 @@
             "note": "heading only"
           },
           {
-            "id": "u61",
+            "id": "u60",
             "claim_quote": "در موارد موفق، استفاده از کانکتور اصلی صلب یکی از ویژگی‌های مشترک بود.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79134,7 +79125,7 @@
             "note": ""
           },
           {
-            "id": "u62",
+            "id": "u61",
             "claim_quote": "کانکتور صلب کمک می‌کند حرکت بخش‌های مختلف پروتز بهتر کنترل شود و نیروهای ناشی از جابه‌جایی دنچر کمتر به ایمپلنت منتقل شوند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79143,7 +79134,7 @@
             "note": "force-transmission purpose stated; 'appears' qualifies importance; movement-control half silent"
           },
           {
-            "id": "u63",
+            "id": "u62",
             "claim_quote": "۲.",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -79152,7 +79143,7 @@
             "note": "heading only"
           },
           {
-            "id": "u64",
+            "id": "u63",
             "claim_quote": "روکش ایمپلنت مانند یک دندان پایه طراحی شود",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -79161,7 +79152,7 @@
             "note": "heading only"
           },
           {
-            "id": "u65",
+            "id": "u64",
             "claim_quote": "روکش باید Rest Seat مناسب و آندرکات کنترل‌شده داشته باشد.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79170,7 +79161,7 @@
             "note": "controlled undercut not addressed; silent half"
           },
           {
-            "id": "u66",
+            "id": "u65",
             "claim_quote": "طراحی کلاسپ هم باید به شکلی باشد که ضمن تأمین گیر کافی، نیروهای جانبی غیرضروری به ایمپلنت وارد نکند.",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -79179,7 +79170,7 @@
             "note": "source describes torque from the retentive arm but neither advises on clasp design nor reports the effect of such a design"
           },
           {
-            "id": "u67",
+            "id": "u66",
             "claim_quote": "۳.",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -79188,7 +79179,7 @@
             "note": "heading only"
           },
           {
-            "id": "u68",
+            "id": "u67",
             "claim_quote": "در انتخاب سمان دقت کنیم",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -79197,7 +79188,7 @@
             "note": "heading only"
           },
           {
-            "id": "u69",
+            "id": "u68",
             "claim_quote": "یکی از عوارض شایع در مطالعات، جدا شدن روکش سوروی‌شده به‌دلیل شسته شدن سمان موقت بود.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79206,7 +79197,7 @@
             "note": ""
           },
           {
-            "id": "u70",
+            "id": "u69",
             "claim_quote": "بنابراین استفاده از سمان موقت برای این روکش‌ها انتخاب مناسبی نیست و باید از روش سمان کردن پایدارتری استفاده شود.",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -79215,7 +79206,7 @@
             "note": "inference; source reports washout of temporary cement but neither advises against it nor reports results with another cement"
           },
           {
-            "id": "u71",
+            "id": "u70",
             "claim_quote": "نتایج درمان چه انتظاری به ما می‌دهند؟",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -79224,16 +79215,7 @@
             "note": "heading only"
           },
           {
-            "id": "u72",
-            "claim_quote": "بر اساس مطالعات بررسی‌شده، نتایج کلی به این صورت بوده است:",
-            "verdict": "NOT_A_CLAIM",
-            "change_kind": null,
-            "source_quote": "",
-            "source_ref": null,
-            "note": "signpost ending in colon"
-          },
-          {
-            "id": "u73",
+            "id": "u71",
             "claim_quote": "بقای ایمپلنت: حدود ۹۵ تا ۱۰۰ درصد",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79242,7 +79224,7 @@
             "note": ""
           },
           {
-            "id": "u74",
+            "id": "u72",
             "claim_quote": "موفقیت ایمپلنت: حدود ۷۰ تا ۹۰ درصد",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79251,7 +79233,7 @@
             "note": ""
           },
           {
-            "id": "u75",
+            "id": "u73",
             "claim_quote": "تحلیل استخوان مارژینال: معمولاً محدود؛ در برخی مقایسه‌ها کمتر از روش اتچمنت، اما نه در تمام مطالعات.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79260,7 +79242,7 @@
             "note": "comparison halves match Bae (significantly lower) and Kang/Yoo (no significant difference)"
           },
           {
-            "id": "u76",
+            "id": "u74",
             "claim_quote": "عوارض کلی: کمتر از رویکرد مبتنی بر اتچمنت.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79269,7 +79251,7 @@
             "note": ""
           },
           {
-            "id": "u77",
+            "id": "u75",
             "claim_quote": "رضایت بیمار: پس از درمان بهبود پیدا کرده است.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79278,7 +79260,7 @@
             "note": ""
           },
           {
-            "id": "u78",
+            "id": "u76",
             "claim_quote": "نکتهٔ مهم این است که بقای ایمپلنت را نباید با موفقیت آن یکی بدانیم.",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -79287,7 +79269,7 @@
             "note": "source reports survival and success separately but states no distinction between them"
           },
           {
-            "id": "u79",
+            "id": "u77",
             "claim_quote": "ممکن است ایمپلنت همچنان در دهان باقی مانده باشد، اما تحلیل استخوان یا التهاب بافت اطراف، آن را از معیار موفقیت خارج کرده باشد.",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -79296,7 +79278,7 @@
             "note": "success criteria not defined anywhere in the text"
           },
           {
-            "id": "u80",
+            "id": "u78",
             "claim_quote": "عوارض شایع و نکات نگهداری",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -79305,7 +79287,7 @@
             "note": "heading only"
           },
           {
-            "id": "u81",
+            "id": "u79",
             "claim_quote": "در این درمان، بخش قابل‌توجهی از مشکلات مربوط به اجزای پروتز است، نه خود ایمپلنت.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79314,7 +79296,7 @@
             "note": "'not the implant itself' contrast not addressed; silent half"
           },
           {
-            "id": "u82",
+            "id": "u80",
             "claim_quote": "عارضه",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -79323,7 +79305,7 @@
             "note": "table header"
           },
           {
-            "id": "u83",
+            "id": "u81",
             "claim_quote": "اقدام بالینی",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -79332,7 +79314,7 @@
             "note": "table header"
           },
           {
-            "id": "u84",
+            "id": "u82",
             "claim_quote": "جدا شدن روکش به‌دلیل شسته شدن سمان موقت",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79341,7 +79323,7 @@
             "note": ""
           },
           {
-            "id": "u85",
+            "id": "u83",
             "claim_quote": "استفاده از سمان مناسب و بررسی ثبات روکش در ریکال",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -79350,7 +79332,7 @@
             "note": "no maintenance or cement advice in the text"
           },
           {
-            "id": "u86",
+            "id": "u84",
             "claim_quote": "کاهش گیر کلاسپ (در کلاس I حدود ۳۳ تا ۴۳ درصد)",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79359,7 +79341,7 @@
             "note": ""
           },
           {
-            "id": "u87",
+            "id": "u85",
             "claim_quote": "بررسی و تنظیم دوره‌ای کلاسپ",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -79368,7 +79350,7 @@
             "note": "no maintenance advice in the text"
           },
           {
-            "id": "u88",
+            "id": "u86",
             "claim_quote": "شکست یا تغییر شکل فریم‌ورک، Rest یا کلاسپ",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79377,7 +79359,7 @@
             "note": ""
           },
           {
-            "id": "u89",
+            "id": "u87",
             "claim_quote": "بررسی فریم‌ورک و تماس Rest در جلسات ریکال",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -79386,7 +79368,7 @@
             "note": "no maintenance advice in the text"
           },
           {
-            "id": "u90",
+            "id": "u88",
             "claim_quote": "شل شدن یا شکست پیچ",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79395,7 +79377,7 @@
             "note": ""
           },
           {
-            "id": "u91",
+            "id": "u89",
             "claim_quote": "بررسی ثبات پیچ و اجزای پروتزی",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -79404,7 +79386,7 @@
             "note": "no maintenance advice in the text"
           },
           {
-            "id": "u92",
+            "id": "u90",
             "claim_quote": "شکست ونیر، دندان مصنوعی یا دندان مقابل",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79413,7 +79395,7 @@
             "note": ""
           },
           {
-            "id": "u93",
+            "id": "u91",
             "claim_quote": "بررسی و کنترل اکلوژن",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -79422,7 +79404,7 @@
             "note": "no maintenance advice in the text"
           },
           {
-            "id": "u94",
+            "id": "u92",
             "claim_quote": "ایجاد زخم مخاطی",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79431,7 +79413,7 @@
             "note": ""
           },
           {
-            "id": "u95",
+            "id": "u93",
             "claim_quote": "بررسی و اصلاح نواحی فشاری بیس دنچر",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -79440,7 +79422,7 @@
             "note": "no maintenance advice in the text"
           },
           {
-            "id": "u96",
+            "id": "u94",
             "claim_quote": "بافت اطراف ایمپلنت را هم نباید فراموش کنیم",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -79449,7 +79431,7 @@
             "note": "heading only"
           },
           {
-            "id": "u97",
+            "id": "u95",
             "claim_quote": "در مطالعات، موکوزیت اطراف ایمپلنت حدود ۱۸ درصد و پری‌ایمپلنتایتیس حدود ۹ درصد گزارش شده است.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79458,7 +79440,7 @@
             "note": ""
           },
           {
-            "id": "u98",
+            "id": "u96",
             "claim_quote": "نکتهٔ جالب اینکه تجمع جرم روی روکش‌های سوروی‌شده حدود ۳۰ درصد بود؛ درحالی‌که این میزان در رویکرد مبتنی بر اتچمنت حدود ۴ درصد گزارش شده بود.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79467,7 +79449,7 @@
             "note": ""
           },
           {
-            "id": "u99",
+            "id": "u97",
             "claim_quote": "وجود Rest Seat و آندرکات روی روکش ایمپلنت می‌تواند محل مناسبی برای تجمع پلاک ایجاد کند.",
             "verdict": "AUTHOR_VIEW",
             "change_kind": null,
@@ -79476,7 +79458,7 @@
             "note": "hedged explanation of a finding (می‌تواند)"
           },
           {
-            "id": "u100",
+            "id": "u98",
             "claim_quote": "به همین دلیل، آموزش بهداشت متناسب با طراحی پروتز اهمیت زیادی دارد.",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -79485,7 +79467,7 @@
             "note": "inference; conclusion about hygiene instruction not stated in source"
           },
           {
-            "id": "u101",
+            "id": "u99",
             "claim_quote": "بررسی بافت نرم اطراف ایمپلنت، پروبینگ و رادیوگرافی دوره‌ای باید در برنامهٔ نگهداری این بیماران قرار بگیرد.",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -79494,7 +79476,7 @@
             "note": "no maintenance-program advice in the text"
           },
           {
-            "id": "u102",
+            "id": "u100",
             "claim_quote": "قدرت شواهد چقدر است؟",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -79503,7 +79485,7 @@
             "note": "heading only"
           },
           {
-            "id": "u103",
+            "id": "u101",
             "claim_quote": "با وجود نتایج امیدوارکننده، باید در تفسیر این یافته‌ها احتیاط کنیم.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79512,7 +79494,7 @@
             "note": ""
           },
           {
-            "id": "u104",
+            "id": "u102",
             "claim_quote": "بخش عمدهٔ شواهد از مطالعات گذشته‌نگر و گزارش‌های موردی به دست آمده و همهٔ مطالعات بالینی واردشده از کره جنوبی بوده‌اند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79521,7 +79503,7 @@
             "note": "Korea half per Table 2 nation column for every retrospective study"
           },
           {
-            "id": "u105",
+            "id": "u103",
             "claim_quote": "همچنین ارزیابی کیفیت مطالعات انجام نشده و کارآزمایی‌های بالینی کنترل‌شده‌ای در این مجموعه وجود نداشته است.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79530,7 +79512,7 @@
             "note": ""
           },
           {
-            "id": "u106",
+            "id": "u104",
             "claim_quote": "بنابراین، ICRPD را می‌توان یک گزینهٔ درمانی معقول و کاربردی برای بعضی بیماران دانست، اما هنوز شواهد کافی برای اثبات برتری آن نسبت به روش‌های مبتنی بر اتچمنت نداریم.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79539,7 +79521,7 @@
             "note": "superiority half consistent with Kang and Yoo reporting no significant differences"
           },
           {
-            "id": "u107",
+            "id": "u105",
             "claim_quote": "جمع‌بندی بالینی",
             "verdict": "NOT_A_CLAIM",
             "change_kind": null,
@@ -79548,7 +79530,7 @@
             "note": "heading only"
           },
           {
-            "id": "u108",
+            "id": "u106",
             "claim_quote": "در ICRPD، ایمپلنت صرفاً یک پایهٔ اضافه برای پروتز پارسیل نیست؛ بلکه باید از ابتدا به‌عنوان بخشی از طراحی پروتز در نظر گرفته شود.",
             "verdict": "NOT_IN_SOURCE",
             "change_kind": null,
@@ -79557,7 +79539,7 @@
             "note": "Discussion advises careful planning of position and number; integrating the implant into the design from the start is not stated"
           },
           {
-            "id": "u109",
+            "id": "u107",
             "claim_quote": "انتخاب موقعیت مناسب ایمپلنت بر اساس طرح پارسیل، استفاده از کانکتور اصلی صلب، طراحی درست روکش سوروی‌شده و توجه به نگهداری دوره‌ای، به نظر می‌رسد از عوامل مهم در موفقیت این درمان باشند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79566,7 +79548,7 @@
             "note": "One predicate over a list of subjects. The governing sentence links a rigid major connector to success with the same hedge («it appears to be important» against «به نظر می‌رسد»). The source also says «The implant position and number of the ICRPD must be carefully planned» and mentions long-term maintenance of the implant as a planning factor. Correct surveyed-crown design as a success factor is not stated anywhere in the source. None of the five named alterations fits, and the direction agrees."
           },
           {
-            "id": "u110",
+            "id": "u108",
             "claim_quote": "این روش می‌تواند بدون نیاز به تبدیل کل درمان به پروتز ثابت، حمایت و گیر پارسیل را بهبود دهد؛ به‌خصوص در بیمارانی که دندان‌های پایهٔ محدود و ریج خلفی تحلیل‌رفته دارند.",
             "verdict": "MATCHES",
             "change_kind": null,
@@ -79582,7 +79564,7 @@
           "not_in_source": 22,
           "not_assessable": 0,
           "author_view": 1,
-          "not_a_claim": 35
+          "not_a_claim": 33
         },
         "assessable": 52,
         "fidelity_score": 100,
