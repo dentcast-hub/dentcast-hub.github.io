@@ -14,6 +14,10 @@ What it reports (one finding per line: page, code, detail):
   LABEL_ECHOES_HEADING    a «نتیجه» / "Bottom line" label right under a heading that already says conclusion
   LABEL_DUPLICATES_AUTHOR a labelled box whose first paragraph opens with the author's own label
   LABEL_MISSING           a box with no label whose words carry no label of the author's either
+  VIEW_MISMATCH           `dc-box-view` without the «نگاه دنتکست» label, or the label without the class
+  VIEW_NOT_PAPER          a «نگاه دنتکست» box on a page that is not a journal-abstract item (a Share Hub page
+                          whose landing row in sharehub/index.html carries `dc-paper-row`)
+  VIEW_COUNT / VIEW_PLACE more than one, or not the last block of the text, or not ending «(ابسترکت)»
   NUMBER_LONE             only one heading carries a section number
   NUMBER_ORDER            section numbers are not 1, 2, 3… in reading order
   NUMBER_LEVELS           section numbers sit on more than one heading level
@@ -37,6 +41,10 @@ import verify_publish as vp  # noqa: E402
 ATTR = vp.PRESENTATION_ATTR
 CONCLUSION = re.compile(r"جمع[‌ ]?بندی|نتیجه|خلاصه|حرف آخر|conclusion|summary|bottom line|take[- ]?(home|away)|in short", re.I)
 BOTTOM_LABELS = {"نتیجه", "Bottom line"}
+# The journal-abstract item's own box (journal-abstract.md): DentCast's reading of the abstract, the last
+# paragraph of the page, in its own colour. Closed: this label goes with this class, once, on a paper page.
+VIEW_LABEL = "نگاه دنتکست"
+VIEW_CLASS = "dc-box-view"
 AUTHOR_LABEL = re.compile(r"^\W{0,3}([^.؟?!:：\n]{2,60})[:：]")
 LABEL_WORD = re.compile(r"نکته|نتیجه|خلاصه|جمع[\u200c ]?بندی|پیام|هشدار|توصیه|راه[\u200c ]?حل|tip|note|takeaway|summary|message|"
                         r"warning|point|conclusion|solution|bottom line|in short|مرز|محدودیت|احتیاط|خوانش|درس|حرف آخر|limit|caveat|caution|reading|lesson|take[- ]?home|final word", re.I)
@@ -158,8 +166,23 @@ def glance_label(b):
     return None
 
 
-def lint(doc, mirror_doc=None, source_doc=None):
-    """`mirror_doc`: the page's English mirror (parity). `source_doc`: for an English mirror, the
+def is_paper_item(path):
+    """True when `path` is a journal-abstract page: a Share Hub page whose landing row in
+    sharehub/index.html carries the `dc-paper-row` marker (quick_publish.PAPER_MARK). The landing
+    row is the one record of what kind of page it is, written by the publication itself."""
+    p = Path(path)
+    if p.parent.name != "sharehub" or not p.name.endswith(".html"):
+        return False
+    index = p.parent / "index.html"
+    if not index.exists():
+        return False
+    return bool(re.search(r'<li><a href="' + re.escape(p.name) + r'">\s*<span class="[^"]*\bdc-paper-row\b',
+                          index.read_text(encoding="utf-8")))
+
+
+def lint(doc, mirror_doc=None, source_doc=None, paper_item=False):
+    """`paper_item`: the page is a journal-abstract item (`is_paper_item`); only there may it carry the
+    «نگاه دنتکست» box. `mirror_doc`: the page's English mirror (parity). `source_doc`: for an English mirror, the
     Persian page it mirrors — a box that takes no label there takes none here, whatever the
     translation did to the author's own label."""
     bare = [next((k for k in b.elements() if k.marked), None) is None for b in facts(source_doc)["boxes"]] if source_doc else []
@@ -172,10 +195,21 @@ def lint(doc, mirror_doc=None, source_doc=None):
                 out.append(("CHIP_UNKNOWN", f"«{label}»"))
     if len(f["boxes"]) > 2:
         out.append(("BOX_COUNT", f"{len(f['boxes'])} boxes; at most two"))
+    views = []
     for i, b in enumerate(f["boxes"]):
         label = next((k for k in b.elements() if k.marked), None)
         body = squash(b.text(skip_marked=True))
         head = f"«{body[:60]}»"
+        view_class = b.has(VIEW_CLASS)
+        view_label = label is not None and squash(label.text()) == VIEW_LABEL
+        if view_class != view_label:
+            out.append(("VIEW_MISMATCH", f"{head}: the class `{VIEW_CLASS}` and the label «{VIEW_LABEL}» go together"))
+        if view_class or view_label:
+            views.append(b)
+            if not paper_item:
+                out.append(("VIEW_NOT_PAPER", f"{head}: «{VIEW_LABEL}» is only for a journal-abstract page"))
+            if b.parent is None or b.parent.elements()[-1] is not b or not body.endswith("(ابسترکت)"):
+                out.append(("VIEW_PLACE", f"{head}: the box wraps the page's last paragraph, the one that ends «(ابسترکت)»"))
         if b.parent is not None and b.parent.tag in ("ul", "ol"):
             out.append(("BOX_IN_LIST", f"{head}: a box goes around the whole list or inside one <li>"))
         if not body:
@@ -189,6 +223,8 @@ def lint(doc, mirror_doc=None, source_doc=None):
             lead and body.startswith(lead) and len(lead.split()) <= 6 and LABEL_WORD.search(lead))
         if label is not None:
             text = squash(label.text())
+            if view_label:
+                continue  # DentCast's own reading: the author's words below are the label's subject, not a label
             if text in BOTTOM_LABELS and above is not None and above.tag in HEADINGS and CONCLUSION.search(above.text()):
                 out.append(("LABEL_ECHOES_HEADING", f"«{text}» under «{squash(above.text())[:50]}»: box the practical point "
                             "instead, or drop the label"))
@@ -196,6 +232,8 @@ def lint(doc, mirror_doc=None, source_doc=None):
                 out.append(("LABEL_DUPLICATES_AUTHOR", f"«{text}» on {head}: the author's own words already label it"))
         elif not owns_label and not (above is not None and above.tag in HEADINGS) and not (i < len(bare) and bare[i]):
             out.append(("LABEL_MISSING", f"{head}: a box takes no label only where the author's words already label it"))
+    if len(views) > 1:
+        out.append(("VIEW_COUNT", f"{len(views)} «{VIEW_LABEL}» boxes; at most one"))
     numbered = []
     for n in f["nodes"]:
         if n.tag in HEADINGS:
@@ -269,7 +307,8 @@ def main(argv=None):
         m = mirror_of(p)
         src = p.parent.parent / p.name if p.parent.name == "en" else None
         for code, detail in lint(p.read_text(encoding="utf-8"), m.read_text(encoding="utf-8") if m else None,
-                                 src.read_text(encoding="utf-8") if src is not None and src.exists() else None):
+                                 src.read_text(encoding="utf-8") if src is not None and src.exists() else None,
+                                 paper_item=is_paper_item(p)):
             findings.append({"page": str(p.relative_to(ROOT)), "code": code, "detail": detail})
     print(json.dumps({"status": "clean" if not findings else "findings", "pages": len(pages),
                       "count": len(findings), "findings": findings}, ensure_ascii=False, indent=1))

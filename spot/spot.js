@@ -69,7 +69,7 @@
 // user-select:none + hidden entirely in study mode (body.dcp-study) so the
 // میز کار experience stays clean.
 
-import { findProseRoot } from '/plus/js/config.js?v=269';
+import { findProseRoot } from '/plus/js/config.js?v=270';
 
 const CONFIG_URL = '/spot/spot-config.json';
 const SPOT_V = new URL(import.meta.url).search; // carry ?v= from the loader onto the config fetch
@@ -117,7 +117,7 @@ let viewerNow = () => 'anon';
 // Authentication refreshes via /me are NOT page views. A new document counts
 // once, and desktop-shell article navigation counts once more per new article.
 function countContentView() {
-  import('/plus/js/api.js?v=269')
+  import('/plus/js/api.js?v=270')
     .then((m) => m.apiBase())
     .then((base) => fetch(base + '/pageview', {
       method: 'POST', credentials: 'include', cache: 'no-store', keepalive: true,
@@ -193,7 +193,7 @@ function sendPending(task) {
     body: JSON.stringify({ [key]: SPOT_EVENT[task.kind],
       content_id: task.slot + ':' + task.creative, event_id: task.id }),
   });
-  import('/plus/js/api.js?v=269').then((m) => m.apiBase()).then((base) => {
+  import('/plus/js/api.js?v=270').then((m) => m.apiBase()).then((base) => {
     if (viewerNow() !== 'plus') return post(base, '/anon/event', 'event');
     return post(base, '/activity', 'action')
       .then((res) => res.status === 401 ? post(base, '/anon/event', 'event') : res);
@@ -218,7 +218,7 @@ function sendPending(task) {
     task.attempts = (task.attempts || 0) + 1;
     task.nextAt = Date.now() + SPOT_RETRY[Math.min(task.attempts - 1, 3)];
     savePending();
-    import('/plus/js/api.js?v=269').then((m) => m.forgetBase()).catch(() => {});
+    import('/plus/js/api.js?v=270').then((m) => m.forgetBase()).catch(() => {});
     if (document.visibilityState === 'visible')
       setTimeout(() => sendPending(task), task.nextAt - Date.now());
   }).finally(() => { spotSending.delete(task.id); });
@@ -1042,6 +1042,13 @@ function bodyBlocks(prose) {
   });
 }
 
+// A block inside a callout box (.dc-box, the presentation layer) is not a boundary of the
+// body: the card goes before the whole box, never into it.
+function boundary(el, prose) {
+  const box = el.parentElement && el.parentElement.closest('.dc-box');
+  return box && prose.contains(box) ? box : el;
+}
+
 // The placement rule itself, shared by the TWO ways an article reaches a screen:
 // a real article page (renderArticle) and the desktop shell, which injects an
 // article's markup into the homepage with no navigation at all
@@ -1086,7 +1093,8 @@ function placeArticleCard(slot, prose, card) {
   if (blocks.length < minP) {
     const shortAnchor = belowTheScreen(blocks[1], blocks);
     if (!shortAnchor) return placeEnd();
-    shortAnchor.parentNode.insertBefore(card, shortAnchor);
+    const at = boundary(shortAnchor, prose);
+    at.parentNode.insertBefore(card, at);
     return true;
   }
 
@@ -1102,6 +1110,7 @@ function placeArticleCard(slot, prose, card) {
   }
   anchor = belowTheScreen(anchor, blocks);
   if (!anchor) return placeEnd();
+  anchor = boundary(anchor, prose);
   anchor.parentNode.insertBefore(card, anchor);
   return true;
 }
@@ -1525,7 +1534,7 @@ function classOf(user) {
 // means the question could not be asked at all — treated very differently from
 // a confirmed 'anon' below.
 function viewerProbe() {
-  return import('/plus/js/api.js?v=269')
+  return import('/plus/js/api.js?v=270')
     .then((m) => m.currentUser().then((user) => ({ user, status: m.meStatus() })))
     .catch(() => ({ user: null, status: 'error' }));
 }
@@ -1598,7 +1607,7 @@ async function main() {
   // Untouched placements retain the checked-in rotation and targeting. Only
   // explicitly saved placements have a database override. Public read, no login.
   try {
-    const { apiBase } = await import('/plus/js/api.js?v=269');
+    const { apiBase } = await import('/plus/js/api.js?v=270');
     const base = await apiBase();
     const response = await fetch(base + '/spot/config', { cache: 'no-store', signal: AbortSignal.timeout(2500) });
     if (response.ok) {

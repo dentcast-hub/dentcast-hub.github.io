@@ -28,11 +28,11 @@
 //                        than guessing.
 //   · anything else    → «نتوانستیم بررسی کنیم» — a dead API is not a forged
 //                        certificate, and must never be printed as one.
-import { el } from './util.js?v=269';
-import { api } from './api.js?v=269';
-import { registerSW } from './pwa.js?v=269';
-import { wirePageBack } from './page-back.js?v=269';
-import { downloadCertificate, CERT_TEXT } from './certificate-image.js?v=269';
+import { el } from './util.js?v=270';
+import { api } from './api.js?v=270';
+import { registerSW } from './pwa.js?v=270';
+import { wirePageBack } from './page-back.js?v=270';
+import { downloadCertificate, CERT_TEXT } from './certificate-image.js?v=270';
 
 const LOGO = '/logo-v2.png';
 const VERIFY_HOST = 'dentcast.ir/plus/certificate.html';

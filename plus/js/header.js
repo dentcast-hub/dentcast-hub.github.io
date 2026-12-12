@@ -4,21 +4,21 @@
 //  - person icon (SVG): gray for guests -> login modal; blue for logged-in ->
 //    a toggle that opens a small menu (پیشخوان / پروفایل), each of which opens as
 //    an OVERLAY. Clicking the person again closes whatever is open.
-import { el, faNum, streakIsActiveToday, STREAK_ACTIVITY_EVENT } from './util.js?v=269';
-import { currentUser, api, meStatus } from './api.js?v=269';
-import { isOrgHost, detectContentId } from './config.js?v=269';
-import { openLoginModal, openOrgNotice, openNameGate, nameIsChosen } from './login-modal.js?v=269';
-import { openOverlay, closeOverlay, overlayOpen } from './overlay.js?v=269';
-import { startTour, maybeOfferTour, tourMenuAvailable, initTourAutostart } from './tour.js?v=269';
-import { maybeShowNotifPrompt } from './notif-prompt.js?v=269';
-import { healPushSubscription } from './push.js?v=269';
-import { maybeShowPremiumPopup } from './premium-popup.js?v=269';
-import { renderNotices, NOTICES_SEEN_EVENT } from './notices.js?v=269';
-import { maybeCelebrate, ACHIEVEMENTS_SEEN_EVENT } from './achievements.js?v=269';
-import { subscriptionMenuLabel, pricingHref } from './premium-cta.js?v=269';
-import { installLibraryGate } from './library-gate.js?v=269';
-import { toast } from './hl-view.js?v=269';
-import { wirePageBack } from './page-back.js?v=269';
+import { el, faNum, streakIsActiveToday, STREAK_ACTIVITY_EVENT } from './util.js?v=270';
+import { currentUser, api, meStatus } from './api.js?v=270';
+import { isOrgHost, detectContentId } from './config.js?v=270';
+import { openLoginModal, openOrgNotice, openNameGate, nameIsChosen } from './login-modal.js?v=270';
+import { openOverlay, closeOverlay, overlayOpen } from './overlay.js?v=270';
+import { startTour, maybeOfferTour, tourMenuAvailable, initTourAutostart } from './tour.js?v=270';
+import { maybeShowNotifPrompt } from './notif-prompt.js?v=270';
+import { healPushSubscription } from './push.js?v=270';
+import { maybeShowPremiumPopup } from './premium-popup.js?v=270';
+import { renderNotices, NOTICES_SEEN_EVENT } from './notices.js?v=270';
+import { maybeCelebrate, ACHIEVEMENTS_SEEN_EVENT } from './achievements.js?v=270';
+import { subscriptionMenuLabel, pricingHref } from './premium-cta.js?v=270';
+import { installLibraryGate } from './library-gate.js?v=270';
+import { toast } from './hl-view.js?v=270';
+import { wirePageBack } from './page-back.js?v=270';
 
 // Inlined so it can never 404. Built via innerHTML on an HTML button (not
 // createElement('svg')) so the parser creates properly namespaced SVG nodes;
@@ -110,8 +110,8 @@ function buildGuestPerson() {
 // The dashboard and profile overlays open only on a tap, so their modules
 // (and everything they import) are fetched then, not in front of every page's
 // first paint: they were ~75KB of the homepage's eager module graph.
-const loadDashboard = () => import('./dashboard.js?v=269');
-const loadProfile = () => import('./profile.js?v=269');
+const loadDashboard = () => import('./dashboard.js?v=270');
+const loadProfile = () => import('./profile.js?v=270');
 const overlayFailed = (root) => root.replaceChildren(
   el('div', { class: 'dcp-loading' }, 'بارگذاری انجام نشد؛ دوباره تلاش کنید.'));
 

@@ -1,12 +1,12 @@
 // /plus/collections.html — the collections catalog (Phase 3). Same premium
 // gate shape as pathways.html/cards.html.
-import { el } from './util.js?v=269';
-import { premiumCta, lapsedNote, guestPremiumExtras, unreachableGate } from './premium-cta.js?v=269';
-import { currentUser, meStatus } from './api.js?v=269';
-import { openLoginModal } from './login-modal.js?v=269';
-import { renderCollectionsList } from './collections.js?v=269';
-import { registerSW } from './pwa.js?v=269';
-import { wirePageBack } from './page-back.js?v=269';
+import { el } from './util.js?v=270';
+import { premiumCta, lapsedNote, guestPremiumExtras, unreachableGate } from './premium-cta.js?v=270';
+import { currentUser, meStatus } from './api.js?v=270';
+import { openLoginModal } from './login-modal.js?v=270';
+import { renderCollectionsList } from './collections.js?v=270';
+import { registerSW } from './pwa.js?v=270';
+import { wirePageBack } from './page-back.js?v=270';
 
 function comingSoonGate(root, me) {
   root.replaceChildren(el('div', { class: 'dcp-gate' }, [

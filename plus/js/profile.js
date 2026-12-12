@@ -1,17 +1,17 @@
 // Reusable profile renderer (spec 2.7). Used by the /plus/profile.html page and
 // the header overlay. Site design language; a clear, readable week strip. Nothing
 // here is mandatory: the pseudonym is editable, no real name is ever required.
-import { el, faNum, tehranDay, sectionIcon } from './util.js?v=269';
-import { certificatesBody } from './certificates.js?v=269';
-import { api, ApiError, currentUser } from './api.js?v=269';
-import { remindersBlock } from './reminders.js?v=269';
-import { telegramLoginEnabled, telegramCallbackUrl, telegramBotUsername, googleLoginEnabled } from './config.js?v=269';
-import { mountGoogleButton } from './google-login.js?v=269';
-import { baleEnabled, baleDeepLink } from './config.js?v=269';
-import { leagueEntryButton } from './league.js?v=269';
-import { achievementsBody, discountBody, maybeCelebrate } from './achievements.js?v=269';
-import { subscriptionCta } from './premium-cta.js?v=269';
-import { copyToClipboard, confirmStrip, toast } from './hl-view.js?v=269';
+import { el, faNum, tehranDay, sectionIcon } from './util.js?v=270';
+import { certificatesBody } from './certificates.js?v=270';
+import { api, ApiError, currentUser } from './api.js?v=270';
+import { remindersBlock } from './reminders.js?v=270';
+import { telegramLoginEnabled, telegramCallbackUrl, telegramBotUsername, googleLoginEnabled } from './config.js?v=270';
+import { mountGoogleButton } from './google-login.js?v=270';
+import { baleEnabled, baleDeepLink } from './config.js?v=270';
+import { leagueEntryButton } from './league.js?v=270';
+import { achievementsBody, discountBody, maybeCelebrate } from './achievements.js?v=270';
+import { subscriptionCta } from './premium-cta.js?v=270';
+import { copyToClipboard, confirmStrip, toast } from './hl-view.js?v=270';
 
 const JALALI_DAY = new Intl.DateTimeFormat('fa-IR-u-ca-persian', {
   timeZone: 'Asia/Tehran', year: 'numeric', month: 'long', day: 'numeric',

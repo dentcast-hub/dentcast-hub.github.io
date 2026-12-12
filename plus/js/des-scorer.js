@@ -8,11 +8,11 @@
 // the DES explainer box right above it), so it paints before this module
 // arrives. Everything inside #dcDesToolPanel is built here, lazily, the
 // first time the tab opens.
-import { el, faNum } from './util.js?v=269';
-import { api, currentUser, meStatus } from './api.js?v=269';
-import { openLoginModal } from './login-modal.js?v=269';
-import { premiumCta, unreachableGate } from './premium-cta.js?v=269';
-import { sourceBlock } from './des.js?v=269';
+import { el, faNum } from './util.js?v=270';
+import { api, currentUser, meStatus } from './api.js?v=270';
+import { openLoginModal } from './login-modal.js?v=270';
+import { premiumCta, unreachableGate } from './premium-cta.js?v=270';
+import { sourceBlock } from './des.js?v=270';
 
 const FROM = 'des-tool';
 const TG_URL = 'https://t.me/dentcast_support';

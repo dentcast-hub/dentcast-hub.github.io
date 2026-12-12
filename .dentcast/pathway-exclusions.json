@@ -20,16 +20,5 @@
         "founder chat 2026-12-12: «آره ادامه بده، بدون سؤال و بدون مسیر»"
       ]
     }
-  },
-  "sharehub/share-73": {
-    "content_id": "sharehub/share-73",
-    "reason": "founder_no_pathway",
-    "approval": {
-      "status": "confirmed",
-      "decision": "بدون مسیر: خلاصهٔ ابسترکت مقالهٔ تازهٔ JPD (پاپیلای بین ایمپلنت خلفی و دندان مجاور) در هیچ مسیر یادگیری قرار نمی‌گیرد.",
-      "evidence": [
-        "founder chat 2026-12-12: «آره ادامه بده، بدون سؤال و بدون مسیر»; .dentcast/workflows/journal-abstract.md fixed answer"
-      ]
-    }
   }
 }
