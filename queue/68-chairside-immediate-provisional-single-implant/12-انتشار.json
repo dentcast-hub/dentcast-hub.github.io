@@ -1,0 +1,170 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "chairside",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "روکش موقت روی ایمپلنت دندان ۱ بالا؛ اسکرو-سمنت و خارج از اکلوژن",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "روکش موقت روی ایمپلنت تازه‌ی دندان ۱ بالا به روش اسکرو-سمنت ساخته شد تا سمان اضافه زیر لثه نماند، و طوری تنظیم شد که در سنتریک و حرکات پروتروزیو و طرفی تماسی نداشته باشد.",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-implant-provisional-crown-upper-central.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "نمای داخل دهانی روکش موقت روی ایمپلنت دندان ۱ بالا سمت چپ، با بخیه‌های ناحیه‌ی جراحی و دندان‌های مجاور",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۱. روکش موقت روی ایمپلنت دندان ۱ بالا سمت چپ",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ویزیت",
+   "#کیس_بالینی",
+   "#زمان_لود_ایمپلنت",
+   "#ثبات_اولیه",
+   "#اکلوژن_ایمپلنت",
+   "#سمان_باقیمانده",
+   "#اسکرو_سمنتد",
+   "#روکش_موقت"
+  ],
+  "from": "07-ورودی‌ها.md:21"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "implantology",
+   "subtopic": "restoration-design",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:12"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک ویزیت با عنوانِ «روکش موقت روی ایمپلنت دندان ۱ بالا؛ اسکرو-سمنت و خارج از اکلوژن» منتشر شد",
+   "link_phrase": "روکش موقت روی ایمپلنت دندان ۱ بالا؛ اسکرو-سمنت و خارج از اکلوژن"
+  },
+  "from": "07-ورودی‌ها.md:17"
+ },
+ "keywords": {
+  "value": [
+   "روکش موقت فوری روی ایمپلنت",
+   "تک‌ایمپلنت دندان ۱ بالا",
+   "ثبات اولیه ایمپلنت",
+   "تورک (Insertion Torque) ۳۵ نیوتن‌سانتی‌متر",
+   "روکش اسکرو-سمنت",
+   "سمان کردن روکش خارج از دهان",
+   "سمان اضافه زیر لثه",
+   "روکش خارج از اکلوژن",
+   "اکلوژن سنتریک",
+   "حرکات پروتروزیو و طرفی",
+   "استئواینتگریشن",
+   "بازسازی فول‌آرچ اسپلینت‌شده"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "روکش فوری",
+    "href": "/glossary/implant-loading.html",
+    "from": "11-لینک‌های-گلاسری.md:11"
+   },
+   {
+    "phrase": "اباتمنت",
+    "href": "/glossary/abutment.html",
+    "from": "11-لینک‌های-گلاسری.md:12"
+   },
+   {
+    "phrase": "استئواینتگریشن",
+    "href": "/glossary/osseointegration.html",
+    "from": "11-لینک‌های-گلاسری.md:13"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/episodes/episode-125-2.html",
+    "label": "روکش موقت فوری و بافت نرم",
+    "from": "11-لینک‌های-گلاسری.md:37"
+   },
+   {
+    "href": "/notecast/episode-45.html",
+    "label": "لودینگ فوری یا زودهنگام در تک‌ایمپلنت",
+    "from": "11-لینک‌های-گلاسری.md:38"
+   },
+   {
+    "href": "/insight/insight-9.html",
+    "label": "سمان باقیمانده و آبسهٔ ایمپلنت",
+    "from": "11-لینک‌های-گلاسری.md:39"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:33"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
