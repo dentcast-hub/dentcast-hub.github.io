@@ -1,12 +1,12 @@
 // Controller for the standalone /plus/ page (PWA start URL). Renders the same
 // dashboard the header overlay uses. Requires login.
-import { currentUser, meStatus } from './api.js?v=269';
-import { unreachableGate } from './premium-cta.js?v=269';
-import { openLoginModal } from './login-modal.js?v=269';
-import { renderDashboard } from './dashboard.js?v=269';
-import { el } from './util.js?v=269';
-import { registerSW } from './pwa.js?v=269';
-import { wirePageBack } from './page-back.js?v=269';
+import { currentUser, meStatus } from './api.js?v=270';
+import { unreachableGate } from './premium-cta.js?v=270';
+import { openLoginModal } from './login-modal.js?v=270';
+import { renderDashboard } from './dashboard.js?v=270';
+import { el } from './util.js?v=270';
+import { registerSW } from './pwa.js?v=270';
+import { wirePageBack } from './page-back.js?v=270';
 
 async function main() {
   registerSW();

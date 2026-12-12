@@ -2327,6 +2327,10 @@ body.dc-desktop-ui #dc-desktop-root{
 .dcd-content-area .dc-sublabel{ margin:1.1rem 0 .4rem; }
 :root { --dc-key-bg: rgba(11,95,255,.10); }
 [data-theme="dark"] { --dc-key-bg: rgba(91,156,246,.16); }
+/* (mirror of dc-theme.css) «نگاه دنتکست» (journal-abstract pages, .dc-box-view): its own plum, not teal, brand blue, brick red,
+   amber, the heart pink or the DES indigo; label text on its tint is above 7:1 in both themes. */
+:root { --dc-view-bg: rgba(122,46,101,.07); --dc-view-bd: rgba(122,46,101,.36); --dc-view-txt: #7a2e65; }
+[data-theme="dark"] { --dc-view-bg: rgba(232,169,214,.10); --dc-view-bd: rgba(232,169,214,.40); --dc-view-txt: #e8a9d6; }
 .dcd-content-area .dc-box { background:var(--chip-bg); border:1px solid var(--chip-bd); border-inline-start:4px solid var(--chip-bd); border-radius:var(--r-lg, 1.125rem); padding:1rem 1.25rem; margin:1.25rem 0; scroll-margin-top:5rem; transition:box-shadow .3s; }
 .dcd-content-area .dc-box > p { margin:0; }
 .dcd-content-area .dc-box > p + p { margin-top:.6rem; }
@@ -2340,6 +2344,9 @@ body.dc-desktop-ui #dc-desktop-root{
 .dcd-content-area .dc-box-tip > .dc-box-label::before { display:block; --dc-box-ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z'/%3E%3C/svg%3E"); }
 .dcd-content-area .dc-box-bottom > .dc-box-label::before { display:block; --dc-box-ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 21V4M5 4h11l-2 4 2 4H5'/%3E%3C/svg%3E"); }
 .dcd-content-area .dc-box-bottom { background:transparent; border:1.5px solid var(--chip-bd); border-top:4px solid var(--chip-bd); }
+.dcd-content-area .dc-box-view { --chip-bg:var(--dc-view-bg); --chip-bd:var(--dc-view-bd); --chip-txt:var(--dc-view-txt); }
+.dcd-content-area .dc-box-view > .dc-box-label { color:var(--dc-view-txt); }
+.dcd-content-area .dc-box-view > .dc-box-label::before { display:block; --dc-box-ico:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z'/%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3C/svg%3E"); }
 .dcd-content-area .dc-box.dc-flash { box-shadow:0 0 0 4px var(--chip-bd); }
 .dcd-content-area .dc-key { background:var(--dc-key-bg); border-radius:2px; padding:.12em 0; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
 .dcd-content-area .dc-glance { border:1px solid var(--border); border-radius:14px; padding:.8rem 1rem; margin:0 0 1.25rem; background:var(--surface2); }
@@ -7871,7 +7878,7 @@ scrollBody.addEventListener('touchend',e=>{
 </script>
 
 <!-- Theme toggle behavior moved to /dc-nav.js (single source) -->
-<script src="/dc-nav.js?v=372" defer></script>
+<script src="/dc-nav.js?v=373" defer></script>
 
 <!-- Toolbar drawer toggle is handled by /dc-nav.js (single source) -->
 

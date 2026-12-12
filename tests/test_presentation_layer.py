@@ -516,7 +516,7 @@ class StyleTests(unittest.TestCase):
     def test_box_frame_and_run_time_styles_are_mirrored_for_the_desktop_shell(self):
         theme = (ROOT / "dc-theme.css").read_text(encoding="utf-8")
         shell = (ROOT / "index.html").read_text(encoding="utf-8")
-        for cls in (".dc-box", ".dc-box-label", ".dc-box-tip", ".dc-box-bottom", ".dc-key", ".dc-glance"):
+        for cls in (".dc-box", ".dc-box-label", ".dc-box-tip", ".dc-box-bottom", ".dc-box-view", ".dc-key", ".dc-glance"):
             self.assertIn("\n" + cls + " ", theme)
             self.assertIn("\n.dcd-content-area " + cls + " ", shell)
         for cls in (".dc-secpill", ".dc-gloss-pop"):   # appended to <body>: never scoped to the column
@@ -566,6 +566,28 @@ class LintTests(unittest.TestCase):
             self.assertIn(code, self.codes(body), code)
         fa = f"<p>لید.</p>\n{self.BOXC}{self.LBL}\n<p>حرف آخر.</p></div>"
         self.assertIn("MIRROR_PARITY", self.codes(fa, "<p>Lead.</p>\n<p>The last word.</p>"))
+
+    VIEWC = '<div role="note" class="dc-box dc-box-view">'
+    VIEWL = f'<p class="dc-box-label" {A}><strong>نگاه دنتکست</strong></p>'
+
+    def view_codes(self, body, paper_item=True):
+        return sorted({c for c, _ in pl.lint(page(body), paper_item=paper_item)})
+
+    def test_the_dentcast_view_box_is_closed_to_journal_abstract_pages(self):
+        ok = (f"<p>لید.</p>\n<div class=\"sh-dialogue\"><p>یافته.</p>\n{self.VIEWC}{self.VIEWL}\n"
+              "<p>یک نکته هنگام خواندن این توصیه: برداشت ما. (ابسترکت)</p></div></div>")
+        self.assertEqual(self.view_codes(ok), [])                      # no LABEL_DUPLICATES_AUTHOR for its own label
+        self.assertEqual(self.view_codes(ok, paper_item=False), ["VIEW_NOT_PAPER"])
+        self.assertEqual(self.view_codes(ok.replace(" dc-box-view", "")), ["VIEW_MISMATCH"])
+        self.assertIn("VIEW_MISMATCH", self.view_codes(ok.replace("نگاه دنتکست", "نتیجه")))
+        self.assertIn("VIEW_PLACE", self.view_codes(ok.replace("(ابسترکت)", "")))
+        self.assertIn("VIEW_PLACE", self.view_codes(ok.replace("</div></div>", "<p>بعدی.</p></div></div>")))
+        self.assertIn("VIEW_COUNT", self.view_codes(ok + ok))
+
+    def test_is_paper_item_reads_the_landing_row(self):
+        self.assertTrue(pl.is_paper_item(ROOT / "sharehub/share-73.html"))
+        self.assertFalse(pl.is_paper_item(ROOT / "sharehub/share-10.html"))
+        self.assertFalse(pl.is_paper_item(ROOT / "insight/insight-57.html"))
 
     def test_a_box_goes_around_a_whole_list_or_inside_one_item(self):
         around = f"<p>لید.</p>\n{self.BOXC}{self.LBL}\n<ul><li>یک.</li><li>دو.</li></ul></div>"
@@ -634,7 +656,8 @@ class LintCorpusTests(unittest.TestCase):
             src = p.parent.parent / p.name if p.parent.name == "en" else None
             findings += [(str(p.relative_to(ROOT)), c, d) for c, d in pl.lint(
                 p.read_text(encoding="utf-8"), m.read_text(encoding="utf-8") if m else None,
-                src.read_text(encoding="utf-8") if src is not None and src.exists() else None)]
+                src.read_text(encoding="utf-8") if src is not None and src.exists() else None,
+                paper_item=pl.is_paper_item(p))]
         self.assertEqual(findings, [])
 
 

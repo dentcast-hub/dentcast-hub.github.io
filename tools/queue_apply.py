@@ -607,7 +607,8 @@ NOTE_OPEN = ('<div role="note" style="background:var(--chip-bg);border:1px solid
 
 
 BOX_OPEN = '<div role="note" class="dc-box'  # module 03: the callout box, styled by class in dc-theme.css
-BOX_KIND = {"نکته‌ی بالینی": " dc-box-tip", "Clinical tip": " dc-box-tip", "نتیجه": " dc-box-bottom", "Bottom line": " dc-box-bottom"}
+BOX_KIND = {"نکته‌ی بالینی": " dc-box-tip", "Clinical tip": " dc-box-tip", "نتیجه": " dc-box-bottom", "Bottom line": " dc-box-bottom",
+            "نگاه دنتکست": " dc-box-view"}
 
 
 def note_open(lines):
