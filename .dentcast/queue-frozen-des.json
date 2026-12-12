@@ -1041,5 +1041,23 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "sharehub/share-71": {
+    "queue_ref": "queue/43-sharehub-implant-surveyed-crown-rpd",
+    "record_sha256": "7aab5badac27d6b8d880206988fe9967b38904cd087521af2d8496f773145926",
+    "installed_at": "2026-12-12",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }
