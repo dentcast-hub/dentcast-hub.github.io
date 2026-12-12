@@ -10,7 +10,7 @@
   ".cursor/rules/dentcast-operating-protocol.mdc": 1576,
   ".cursor/rules/dentcast-plus-premium.mdc": 13086,
   ".cursor/rules/dentcast-publishing.mdc": 1842,
-  ".cursor/rules/dentcast-router.mdc": 11500,
+  ".cursor/rules/dentcast-router.mdc": 11648,
   ".cursor/rules/dentcast-spot-report.mdc": 3338,
   ".dentcast/cabinet-enrichment/JUDGE.md": 3272,
   ".dentcast/cabinet-enrichment/PROPOSE.md": 4854,
@@ -61,6 +61,7 @@
   ".dentcast/workflows/global/plus-premium.md": 121810,
   ".dentcast/workflows/global/repo-conventions.md": 152448,
   ".dentcast/workflows/global/site-invariants.md": 26122,
+  ".dentcast/workflows/journal-abstract.md": 3328,
   ".dentcast/workflows/modules/01-hard-rules.md": 15162,
   ".dentcast/workflows/modules/02-routing-intake.md": 18503,
   ".dentcast/workflows/modules/03-litecast-and-page.md": 18083,
@@ -87,7 +88,7 @@
   ".dentcast/workflows/routing-details.md": 27560,
   ".dentcast/workflows/spot-report.md": 18500,
   ".dentcast/workflows/video-reel.md": 7502,
-  "AGENTS.md": 11339,
-  "CLAUDE.md": 11395
+  "AGENTS.md": 11488,
+  "CLAUDE.md": 11552
  }
 }

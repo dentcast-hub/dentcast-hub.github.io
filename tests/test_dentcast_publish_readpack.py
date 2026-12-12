@@ -229,6 +229,38 @@ class ReadpackTests(unittest.TestCase):
             self.assertEqual(len(reconstructed), row['selected_bytes'])
             self.assertEqual(rp.sha256(original), row['source_sha256'])
 
+    def test_journal_abstract_flag_appends_its_file_only_for_sharehub(self):
+        journal = self.root / rp.JOURNAL_ABSTRACT
+        journal.write_text('JOURNAL_ABSTRACT_RULES\n', encoding='utf-8')
+        base, base_m = self.pack()
+        self.assertNotIn('JOURNAL_ABSTRACT_RULES', base)
+        self.assertEqual(base, rp.build(self.root, category='sharehub', attached_paper='no',
+                                        challenge='no', journal_abstract='no')[0])
+        content, m = rp.build(self.root, category='sharehub', attached_paper='no',
+                              challenge='no', journal_abstract='yes')
+        self.assertIn('JOURNAL_ABSTRACT_RULES\n', content)
+        self.assertEqual(content.replace(content[content.index('\n\n=== BEGIN SOURCE ' + rp.JOURNAL_ABSTRACT):
+                                                 content.index('=== END SOURCE ' + rp.JOURNAL_ABSTRACT + ' ===\n')
+                                                 + len('=== END SOURCE ' + rp.JOURNAL_ABSTRACT + ' ===\n')], ''),
+                         base)
+        row = self.get(m, 'journal-abstract.md')
+        self.assertEqual(row['path'], rp.JOURNAL_ABSTRACT)
+        self.assertEqual(row['selected_bytes'], row['source_bytes'])
+        self.assertEqual(len(m['source_paths']), len(base_m['source_paths']) + 1)
+        with self.assertRaisesRegex(rp.UnsafeSelection, 'JOURNAL_ABSTRACT_REQUIRES_CATEGORY_SHAREHUB'):
+            rp.build(self.root, category='insight', attached_paper='no', challenge='no',
+                     journal_abstract='yes')
+
+    def test_journal_abstract_cli_refuses_other_category_and_writes_nothing(self):
+        out, manifest = self.root / 'readpack.txt', self.root / 'readpack.json'
+        (self.root / rp.JOURNAL_ABSTRACT).write_text('JOURNAL_ABSTRACT_RULES\n', encoding='utf-8')
+        args = ['--root', str(self.root), '--attached-paper', 'no', '--challenge', 'no',
+                '--journal-abstract', 'yes', '--output', str(out), '--manifest', str(manifest)]
+        self.assertEqual(rp.main(['--category', 'insight'] + args), 2)
+        self.assertFalse(out.exists())
+        self.assertEqual(rp.main(['--category', 'sharehub'] + args), 0)
+        self.assertIn('JOURNAL_ABSTRACT_RULES', out.read_text())
+
     def test_cli_prepares_only_local_temp_files_no_publish_side_effect(self):
         out, manifest = self.root / 'readpack.txt', self.root / 'readpack.json'
         rc = rp.main(['--root', str(self.root), '--category', 'sharehub',

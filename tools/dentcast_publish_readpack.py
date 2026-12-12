@@ -50,6 +50,9 @@ REQUIRED = [
     ), start=1)],
 ]
 
+# Optional whole-file source of a journal-abstract item (Share Hub only).
+JOURNAL_ABSTRACT = WORKFLOW + 'journal-abstract.md'
+
 # A known category is necessary but not sufficient: paper and Challenge flags
 # must come from locked Phase B answers, not guesses from page folder names.
 KNOWN_CATEGORIES = frozenset({
@@ -316,9 +319,11 @@ def route_spans(name, lines, *, category, attached_paper, challenge, des_basket=
 
 
 def build(root, *, category, attached_paper, challenge, after_intake=False, des_basket='unknown',
-          isolated_call='unknown', sources='unknown'):
+          isolated_call='unknown', sources='unknown', journal_abstract='no'):
     root = Path(root).resolve(strict=True)
     category = selector_category(category)
+    if journal_abstract == 'yes' and category != 'sharehub':
+        raise UnsafeSelection('JOURNAL_ABSTRACT_REQUIRES_CATEGORY_SHAREHUB')
     manifest = {
         'schema': 'dentcast_publish_readpack_v1',
         'classification': {'category': category, 'attached_paper': attached_paper,
@@ -335,7 +340,7 @@ def build(root, *, category, attached_paper, challenge, after_intake=False, des_
     }
     pieces = []
     raw_total = selected_total = 0
-    for path in REQUIRED:
+    for path in REQUIRED + ([JOURNAL_ABSTRACT] if journal_abstract == 'yes' else []):
         full = root / path
         if full.is_symlink() or not full.is_file():
             raise UnsafeSelection('REQUIRED_SOURCE_MISSING_OR_SYMLINK:' + path)
@@ -349,7 +354,9 @@ def build(root, *, category, attached_paper, challenge, after_intake=False, des_
         name = full.name
         drift = name in PINNED_BLOBS and git_blob_id(raw) != PINNED_BLOBS[name]
         lines = decoded.splitlines(keepends=True)
-        if after_intake and path in REQUIRED[:6]:
+        if path == JOURNAL_ABSTRACT:
+            spans, reason = [(0, len(lines))], 'JOURNAL_ABSTRACT_WHOLE_FILE'
+        elif after_intake and path in REQUIRED[:6]:
             spans, reason = [], 'ALREADY_READ_IN_THIS_SESSION_BEFORE_LOCKED_INTAKE'
         elif drift:
             # A new heading or exception may make an old omission unsound.
@@ -621,8 +628,12 @@ def main(argv=None):
                         'supplied no result (the relay and supplied-result paths are left out)')
     p.add_argument('--sources', choices=['one', 'many', 'unknown'], default='unknown',
                    help='one = the page cites exactly one source (the orphan sweep is left out)')
+    p.add_argument('--journal-abstract', choices=['yes', 'no'], default='no',
+                   help='yes = a journal-abstract item (needs --category sharehub): journal-abstract.md is appended whole')
     p.add_argument('--manifest', type=Path, required=True, help='temporary provenance/coverage JSON')
     a = p.parse_args(argv)
+    if a.journal_abstract == 'yes' and a.queue_prep:
+        p.error('--journal-abstract is not a --queue-prep option')
     if a.queue_prep:
         if a.attached_paper not in ('yes', 'no'):
             p.error('--queue-prep requires --attached-paper yes|no')
@@ -648,7 +659,7 @@ def main(argv=None):
             pack, report = build(a.root, category=a.category,
                                  attached_paper=a.attached_paper, challenge=a.challenge, des_basket=a.des_basket,
                                  isolated_call=a.isolated_call, sources=a.sources,
-                                 after_intake=a.after_intake)
+                                 after_intake=a.after_intake, journal_abstract=a.journal_abstract)
         atomic_write(a.output, pack)
         atomic_write(a.manifest, json.dumps(report, ensure_ascii=False, indent=2) + '\n')
     except (OSError, UnsafeSelection, UnicodeError) as error:
