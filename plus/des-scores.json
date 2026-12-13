@@ -80685,5 +80685,58 @@
         "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       }
     ]
+  },
+  "chairside/chairside-76": {
+    "scored_at": "2026-12-13",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "COMMENTARY",
+        "question_type": null,
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "پوسیدگی زیر استخوان در پرمولر اول بالا؛ کراون لنتنینگ، اکستروژن یا کشیدن و ایمپلنت؟",
+          "authors": "دکتر فواد شهابیان",
+          "year": 2026,
+          "journal": "",
+          "doi": ""
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": null,
+        "q_method": null,
+        "penalties": null,
+        "commentary_checklist": [
+          {
+            "item": "reasoning chain is explicit",
+            "points": 4,
+            "evidence_quote": "با اکستروژن، دندان به سمت اکلوزال حرکت می‌کند، اما هم‌زمان طول ریشه‌ای که داخل استخوان باقی می‌ماند هم به همان اندازه کمتر می‌شود. بنابراین مشکل نسبت تاج به ریشه برطرف نمی‌شود."
+          },
+          {
+            "item": "relationship to published evidence is stated",
+            "points": 0,
+            "evidence_quote": "",
+            "note": "متن نه به ادبیات منتشرشده ارجاع می‌دهد و نه جایگاه خود را نسبت به آن (موافقت، گسترش یا فاصله گرفتن آگاهانه) بیان می‌کند؛ نبودِ شواهد هم صریحاً ذکر نشده است."
+          },
+          {
+            "item": "scope of the claim is bounded",
+            "points": 3,
+            "evidence_quote": "اکستروژن ارتودنسی هم در این مورد انتخاب مناسبی نمی‌دانم."
+          },
+          {
+            "item": "explicitly labeled as experience/opinion, not evidence",
+            "points": 3,
+            "evidence_quote": "به نظر من در این مورد بهتر است دندان کشیده شود"
+          }
+        ],
+        "des_score": 15,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "امتیاز DES این متن ۱۵ از ۱۰۰ و در باند E، یعنی سطح تجربه و نظر بالینی، است.",
+        "interpretation_fa": "این متن تصمیم‌گیری بالینی برای یک کیس مشخص است و استدلالش روشن پیش می‌رود: نسبت تاج به ریشه بعد از CL، تقعر مزیال ریشه پرمولر اول بالا، نزدیکی فورکیشن و قرار گرفتن در ناحیه زیبایی. ارزش عملی آن در تفکیک امکان تکنیکی نگه داشتن دندان از ارزش نگه داشتن آن است. نسبت این تصمیم با شواهد منتشرشده بیان نشده است."
+      }
+    ]
   }
 }
