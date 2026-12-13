@@ -1,0 +1,182 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "chairside",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "درد ارجاعی پالپ بعد از روکش جدید؛ سمان موقت تا مشخص شدن منشأ درد",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "بعد از ساخت روکش جدید روی کور آمالگام دندان ۳۶، بیمار از درد مبهمی شکایت داشت و به همین دندان اشاره می‌کرد، اما منشأ درد مشخص نبود. روکش تا مشخص شدن منشأ درد با سمان موقت ماند و بیمار سه ماه بعد گفت درد از دندان ۲۴ بوده و آن دندان درمان ریشه شده است.",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-intraoral-view-crown-36.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "نمای داخل دهانی از کنار، دندان‌های قدامی و خلفی فک بالا و پایین در حالت بسته",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۱. نمای داخل دهانی بیمار",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "02",
+    "file": {
+     "value": "03-تصاویر/02-periapical-radiograph-36.webp",
+     "from": "03-تصاویر/تصاویر.md:10"
+    },
+    "alt_fa": {
+     "value": "رادیوگرافی پری‌اپیکال دندان‌های خلفی فک پایین با روکش روی مولر",
+     "from": "03-تصاویر/تصاویر.md:11"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۲. رادیوگرافی پری‌اپیکال ناحیه‌ی دندان ۳۶",
+     "from": "03-تصاویر/تصاویر.md:12"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ویزیت",
+   "#کیس_بالینی",
+   "#درد_ارجاعی",
+   "#درد_بعد_از_روکش",
+   "#درد_مبهم",
+   "#سمان_موقت",
+   "#سمان_دائم",
+   "#تعویض_روکش"
+  ],
+  "from": "07-ورودی‌ها.md:21"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "treatment-planning",
+   "subtopic": "comprehensive-diagnosis",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:12"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک ویزیت با عنوانِ «درد ارجاعی پالپ بعد از روکش جدید؛ سمان موقت تا مشخص شدن منشأ درد» منتشر شد",
+   "link_phrase": "درد ارجاعی پالپ بعد از روکش جدید؛ سمان موقت تا مشخص شدن منشأ درد"
+  },
+  "from": "07-ورودی‌ها.md:17"
+ },
+ "keywords": {
+  "value": [
+   "درد ارجاعی پالپ",
+   "درد گنگ و مبهم",
+   "روکش جدید روی کور آمالگام",
+   "فرول دندان",
+   "ضخامت دیواره‌های دندان زیر کور",
+   "سمان موقت",
+   "سمان دائم",
+   "منشأ درد",
+   "ارجاع به متخصص ریشه",
+   "اکسس از روی کور آمالگام",
+   "درد در فک مقابل همان سمت"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "فرول",
+    "href": "/glossary/ferrule-effect.html",
+    "from": "11-لینک‌های-گلاسری.md:11"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/insight/insight-11.html",
+    "label": "درد ارجاعی و روکش تازه",
+    "from": "11-لینک‌های-گلاسری.md:34"
+   },
+   {
+    "href": "/insight/insight-45.html",
+    "label": "وقتی علت درد روشن نیست",
+    "from": "11-لینک‌های-گلاسری.md:35"
+   },
+   {
+    "href": "/chairside/chairside-57.html",
+    "label": "درد مبهم در فک بالا",
+    "from": "11-لینک‌های-گلاسری.md:36"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:30"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
