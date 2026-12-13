@@ -30,8 +30,9 @@ const CSS = `
   border-radius:6px;box-shadow:0 10px 40px rgba(0,0,0,.5);background:#111;cursor:zoom-out}
 .dc-lb-x{position:fixed;top:max(12px,env(safe-area-inset-top));left:12px;width:44px;height:44px;
   border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.14);color:#fff;
-  font:400 28px/1 system-ui,sans-serif;display:flex;align-items:center;justify-content:center;
+  display:flex;align-items:center;justify-content:center;
   cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent}
+.dc-lb-x svg{display:block;flex:none}
 .dc-lb-x:hover,.dc-lb-x:focus-visible{background:rgba(255,255,255,.26);outline:2px solid #fff;outline-offset:2px}
 .dc-lb-cap{flex:0 0 auto;max-width:60rem;margin:12px auto 0;color:rgba(255,255,255,.85);
   font-size:14px;line-height:1.8;text-align:center;pointer-events:none}
@@ -93,7 +94,8 @@ function show(img) {
   x.type = 'button';
   x.className = 'dc-lb-x';
   x.setAttribute('aria-label', 'بستن');
-  x.textContent = '×';
+  // An SVG, not the × glyph: a font character sits off the optical centre.
+  x.innerHTML = '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
 
   const scroll = document.createElement('div');
   scroll.className = 'dc-lb-scroll';
