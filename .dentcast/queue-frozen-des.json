@@ -1041,5 +1041,23 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "chairside/chairside-75": {
+    "queue_ref": "queue/56-chairside-premolar-molar-occlusal-plane-level",
+    "record_sha256": "10f73cd3df51312f59cba166f3c10292bb373ced113f3d093b60a3493f8f95d1",
+    "installed_at": "2026-12-13",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }

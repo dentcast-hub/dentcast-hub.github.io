@@ -49414,6 +49414,77 @@
           ]
         }
       ]
+    },
+    "chairside/chairside-75": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/chairside/chairside-75.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا وقتی بازسازی از دندان‌های قدامی فک بالا شروع می‌شود، پلن اکلوزال از نوک پرمولرهای موجود گرفته می‌شود؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. در این ترتیب درمان، پلن اکلوزال بر اساس موقعیت نهایی دندان‌های قدامی مشخص و اصلاح می‌شود، نه بر اساس سطح پرمولرها یا مولرهای موجود."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا ممکن است برای هماهنگ شدن پرمولرهای بلند فک بالا با پلن اکلوزال جدید، طول آن‌ها کاهش پیدا کند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله. وقتی پلن اکلوزال بر اساس موقعیت نهایی دندان‌های قدامی مشخص و اصلاح می‌شود، احتمالاً لازم است طول پرمولرها هم کاهش پیدا کند تا با پلن جدید هماهنگ شوند."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/chairside/chairside-75.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-75.html#flashcards-c1",
+              "name": "اثر انتخاب دندان مرجع بر پلن اکلوزال وقتی پرمولرها و مولرهای فک بالا هم‌سطح نیستند",
+              "description": "با مرجع گرفتن نوک پرمولرها پلن پایین‌تر و با مرجع گرفتن مولرها پلن بالاتر قرار می‌گیرد.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-75.html#flashcards-c2",
+              "name": "مرجع تنظیم طول موقتی‌های قدامی فک بالا",
+              "description": "موقعیت لب بالا و میزان دیده شدن دندان‌ها هنگام صحبت کردن.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-75.html#flashcards-c3",
+              "name": "ترتیب تعیین پلن اکلوزال در بازسازی‌ای که از دندان‌های قدامی فک بالا شروع می‌شود",
+              "description": "اول موقتی‌های قدامی تنظیم می‌شوند و بعد پلن اکلوزال از موقعیت نهایی همین دندان‌ها مشخص و اصلاح می‌شود.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-75.html#flashcards-c4",
+              "name": "ارزیابی طول پرمولرهای فک بالا هنگام صحبت کردن",
+              "description": "اگر پرمولرها هنگام صحبت کردن بلند به چشم بیایند، ممکن است طول آن‌ها نسبت به موقعیت لب بالا نیاز به اصلاح داشته باشد.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-75.html#flashcards-c5",
+              "name": "زمان شروع ساخت روکش‌های نهایی در بازسازی با موقت",
+              "description": "پس از اطمینان از موقعیت، طول و تناسب دندان‌ها در مرحلهٔ موقت.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }
