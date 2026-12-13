@@ -547,7 +547,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 70,
+   "count": 71,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -618,7 +618,8 @@
     "chairside/chairside-71",
     "chairside/chairside-72",
     "chairside/chairside-73",
-    "chairside/chairside-74"
+    "chairside/chairside-74",
+    "chairside/chairside-75"
    ]
   },
   {
@@ -726,7 +727,7 @@
    ],
    "variants": [],
    "co_tags": [],
-   "count": 59,
+   "count": 60,
    "content_ids": [
     "episodes/episode-14",
     "episodes/episode-25",
@@ -786,7 +787,8 @@
     "dentcast-plus/video-17",
     "chairside/chairside-69",
     "chairside/chairside-73",
-    "chairside/chairside-74"
+    "chairside/chairside-74",
+    "chairside/chairside-75"
    ]
   },
   {
@@ -808,7 +810,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 59,
+   "count": 60,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -868,7 +870,8 @@
     "chairside/chairside-71",
     "chairside/chairside-72",
     "chairside/chairside-73",
-    "chairside/chairside-74"
+    "chairside/chairside-74",
+    "chairside/chairside-75"
    ]
   },
   {
@@ -891,7 +894,7 @@
     "#Occlusion"
    ],
    "co_tags": [],
-   "count": 57,
+   "count": 58,
    "content_ids": [
     "episodes/episode-14",
     "episodes/episode-23",
@@ -949,7 +952,8 @@
     "episodes/episode-164",
     "sharehub/share-67",
     "insight/insight-125",
-    "chairside/chairside-74"
+    "chairside/chairside-74",
+    "chairside/chairside-75"
    ]
   },
   {
@@ -2485,6 +2489,53 @@
    ]
   },
   {
+   "key": "روکش_موقت",
+   "tag": "#روکش_موقت",
+   "domain": null,
+   "words": 2,
+   "definition": "پروویژنالی که فقط یک مرحله‌ی گذرا نیست، بلکه مرجعِ طراحیِ نهایی است.",
+   "use_when": "مقاله نقشِ موقتی را در تعیینِ کارِ نهایی جدی بگیرد.",
+   "aliases": [
+    "provisional",
+    "temporary crown",
+    "پروویژنال",
+    "تمپ",
+    "provisional crown",
+    "provisional restoration",
+    "روکش تمپ",
+    "temp crown",
+    "پرویژنال",
+    "temporary restoration",
+    "رستوریشن موقت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 21,
+   "content_ids": [
+    "episodes/episode-125-2",
+    "insight/insight-2",
+    "insight/insight-12",
+    "insight/insight-19",
+    "insight/insight-21",
+    "chairside/chairside-2",
+    "insight/insight-42",
+    "insight/insight-55",
+    "insight/insight-63",
+    "dentcast-plus/video-8",
+    "insight/insight-77",
+    "sharehub/share-21",
+    "insight/insight-81",
+    "chairside/chairside-39",
+    "insight/insight-88",
+    "insight/insight-95",
+    "sharehub/share-47",
+    "sharehub/share-59",
+    "chairside/chairside-71",
+    "insight/insight-127",
+    "chairside/chairside-75"
+   ]
+  },
+  {
    "key": "پروگنوز_دندان",
    "tag": "#پروگنوز_دندان",
    "domain": null,
@@ -2606,52 +2657,6 @@
     "insight/insight-119",
     "sharehub/share-61",
     "sharehub/share-64"
-   ]
-  },
-  {
-   "key": "روکش_موقت",
-   "tag": "#روکش_موقت",
-   "domain": null,
-   "words": 2,
-   "definition": "پروویژنالی که فقط یک مرحله‌ی گذرا نیست، بلکه مرجعِ طراحیِ نهایی است.",
-   "use_when": "مقاله نقشِ موقتی را در تعیینِ کارِ نهایی جدی بگیرد.",
-   "aliases": [
-    "provisional",
-    "temporary crown",
-    "پروویژنال",
-    "تمپ",
-    "provisional crown",
-    "provisional restoration",
-    "روکش تمپ",
-    "temp crown",
-    "پرویژنال",
-    "temporary restoration",
-    "رستوریشن موقت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 20,
-   "content_ids": [
-    "episodes/episode-125-2",
-    "insight/insight-2",
-    "insight/insight-12",
-    "insight/insight-19",
-    "insight/insight-21",
-    "chairside/chairside-2",
-    "insight/insight-42",
-    "insight/insight-55",
-    "insight/insight-63",
-    "dentcast-plus/video-8",
-    "insight/insight-77",
-    "sharehub/share-21",
-    "insight/insight-81",
-    "chairside/chairside-39",
-    "insight/insight-88",
-    "insight/insight-95",
-    "sharehub/share-47",
-    "sharehub/share-59",
-    "chairside/chairside-71",
-    "insight/insight-127"
    ]
   },
   {
@@ -7700,6 +7705,36 @@
    ]
   },
   {
+   "key": "پلان_اکلوژن",
+   "tag": "#پلان_اکلوژن",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "صفحه‌ی اکلوزال و جهت‌گیری‌اش در کل قوس.",
+   "use_when": "مقاله به‌هم‌ریختن یا اصلاحِ پلن اکلوزال را موضوع کند.",
+   "aliases": [
+    "occlusal plane",
+    "صفحه اکلوزال",
+    "پلن اکلوزال",
+    "plane of occlusion",
+    "پلن اکلوژن",
+    "پلین اکلوزال",
+    "اکلوزال پلن",
+    "صفحه اکلوژن",
+    "پلان اکلوزال"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "insight/insight-6",
+    "insight/insight-78",
+    "dentcast-plus/video-17",
+    "chairside/chairside-64",
+    "chairside/chairside-73",
+    "chairside/chairside-75"
+   ]
+  },
+  {
    "key": "پوزیشن_ایمپلنت",
    "tag": "#پوزیشن_ایمپلنت",
    "domain": "clinical",
@@ -8339,6 +8374,38 @@
    ]
   },
   {
+   "key": "خط_لب",
+   "tag": "#خط_لب",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "مرزی که لبِ بالا یا پایین هنگام صحبت کردن و خندیدن روی دندان‌ها می‌سازد و تعیین می‌کند چه مقدار از تاجِ دندان دیده شود؛ یک رفرنسِ داینامیکِ صورت که فقط در دهان قابل ارزیابی است و روی کستِ گچی وجود ندارد.",
+   "use_when": "مقاله طول یا نمایشِ دندانِ قدامی را نسبت به لب بسنجد — تعیینِ طولِ اینسایزال، ارزیابیِ نمایشِ دندان در گفتار یا لبخند، یا مقایسه‌ی مرجعِ داینامیک با مرجعِ استاتیکِ کست.",
+   "aliases": [
+    "lip line",
+    "خط لبخند",
+    "smile line",
+    "نمایش دندان",
+    "tooth display",
+    "خط لب بالا",
+    "high lip line",
+    "لیپ لاین",
+    "اسمایل لاین",
+    "خط خنده",
+    "incisal display",
+    "نمایش انسیزال"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "insight/insight-61",
+    "insight/insight-71",
+    "metanotes/meta-22",
+    "insight/insight-108",
+    "chairside/chairside-75"
+   ]
+  },
+  {
    "key": "روکش_دندان",
    "tag": "#روکش_دندان",
    "domain": "clinical",
@@ -8724,35 +8791,6 @@
     "episodes/episode-163",
     "episodes/episode-164",
     "sharehub/share-73"
-   ]
-  },
-  {
-   "key": "پلان_اکلوژن",
-   "tag": "#پلان_اکلوژن",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "صفحه‌ی اکلوزال و جهت‌گیری‌اش در کل قوس.",
-   "use_when": "مقاله به‌هم‌ریختن یا اصلاحِ پلن اکلوزال را موضوع کند.",
-   "aliases": [
-    "occlusal plane",
-    "صفحه اکلوزال",
-    "پلن اکلوزال",
-    "plane of occlusion",
-    "پلن اکلوژن",
-    "پلین اکلوزال",
-    "اکلوزال پلن",
-    "صفحه اکلوژن",
-    "پلان اکلوزال"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "insight/insight-6",
-    "insight/insight-78",
-    "dentcast-plus/video-17",
-    "chairside/chairside-64",
-    "chairside/chairside-73"
    ]
   },
   {
@@ -9862,37 +9900,6 @@
     "sharehub/share-46",
     "insight/insight-114",
     "dentcast-plus/video-16"
-   ]
-  },
-  {
-   "key": "خط_لب",
-   "tag": "#خط_لب",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "مرزی که لبِ بالا یا پایین هنگام صحبت کردن و خندیدن روی دندان‌ها می‌سازد و تعیین می‌کند چه مقدار از تاجِ دندان دیده شود؛ یک رفرنسِ داینامیکِ صورت که فقط در دهان قابل ارزیابی است و روی کستِ گچی وجود ندارد.",
-   "use_when": "مقاله طول یا نمایشِ دندانِ قدامی را نسبت به لب بسنجد — تعیینِ طولِ اینسایزال، ارزیابیِ نمایشِ دندان در گفتار یا لبخند، یا مقایسه‌ی مرجعِ داینامیک با مرجعِ استاتیکِ کست.",
-   "aliases": [
-    "lip line",
-    "خط لبخند",
-    "smile line",
-    "نمایش دندان",
-    "tooth display",
-    "خط لب بالا",
-    "high lip line",
-    "لیپ لاین",
-    "اسمایل لاین",
-    "خط خنده",
-    "incisal display",
-    "نمایش انسیزال"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "insight/insight-61",
-    "insight/insight-71",
-    "metanotes/meta-22",
-    "insight/insight-108"
    ]
   },
   {
