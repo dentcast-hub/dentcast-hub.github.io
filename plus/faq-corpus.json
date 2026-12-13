@@ -49594,6 +49594,78 @@
           ]
         }
       ]
+    },
+    "chairside/chairside-76": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/chairside/chairside-76.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا در پرمولر اول فک بالا که پوسیدگی زیر ترمیم تا سطح استخوان و زیر آن رسیده، کراون لنتنینگ برای ایجاد فرول، نسبت تاج به ریشه را نامطلوب می‌کند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله. برای ایجاد فرول باید مقدار زیادی استخوان برداشته شود؛ بعد از جراحی طول ریشه‌ای که داخل استخوان می‌ماند کم می‌شود و نسبت تاج به ریشه خیلی لب مرزی می‌شود."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا برداشتن استخوان زیاد برای کراون لنتنینگ یک پرمولر در ناحیه‌ی زیبایی، روی لثه و دندان‌های مجاور اثر دارد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله. برداشتن این مقدار استخوان، لثه و استخوان ناحیه را هم پایین می‌برد و روی فرم لثه و دندان‌های مجاور اثر می‌گذارد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا اکستروژن ارتودنسی برای حفظ پرمولری که پوسیدگی‌اش تا زیر استخوان رسیده، گزینه‌ی پیشنهادی است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. در این وضعیت اکستروژن ارتودنسی توصیه نشد، چون هزینه و زمان درمان بالاست و در بیمارانی که این‌طور درمان شده بودند، بعداً مشکل امبراژور دیده شده است."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/chairside/chairside-76.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-76.html#flashcards-c1",
+              "name": "هدف کراون لنتنینگ پیش از روکش در دندانی با پوسیدگی تا سطح استخوان",
+              "description": "فراهم کردن فرول کافی تا روکش روی ساختار سالم دندان قرار بگیرد.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-76.html#flashcards-c2",
+              "name": "پیامد برداشت استخوان زیاد در کراون لنتنینگ برای پشتیبانی ریشه",
+              "description": "کوتاه شدن بخشی از ریشه که در استخوان می‌ماند و لب مرزی شدن نسبت تاج به ریشه.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-76.html#flashcards-c3",
+              "name": "هزینه‌ی بافتی کراون لنتنینگ گسترده در ناحیه‌ی زیبایی",
+              "description": "افت سطح لثه و استخوان ناحیه همراه با تغییر فرم لثه در دندان‌های مجاور.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-76.html#flashcards-c4",
+              "name": "محدودیت‌های اکستروژن ارتودنسی برای پرمولر با پوسیدگی زیر استخوان",
+              "description": "هزینه و زمان درمان بالا، و مشکل امبراژور که بعداً در بیماران درمان‌شده با این روش دیده شده است.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }

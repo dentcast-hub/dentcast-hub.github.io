@@ -4,7 +4,7 @@ Semantic progress and evidence; current Git facts are read from Git.
 - Schema: publish-handoff-v3
 - Content: "chairside/chairside-76"
 - Status: in_progress
-- Next canonical step: "C.4.7"
+- Next canonical step: "C.5.6"
 - Blocker: null
 
 The structured record preserves semantic decisions, approvals, scientific results, step outcomes and external actions.
@@ -33,6 +33,13 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
         },
         {
           "kind": "fixed_three_deliveries_v2"
+        },
+        {
+          "decision": "treatment-planning after chairside/chairside-21; fixed-pros after insight/insight-7; failure-troubleshooting (third) not placed; bundle-crown-prep rejected gate 1 (chairside)",
+          "evidence": [
+            "pathway_place.py STRONG x3; --insert x2; coverage 1.52"
+          ],
+          "kind": "pathway_placement_v1"
         }
       ],
       "delivery": [],
@@ -325,9 +332,95 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
         "status": "completed"
       },
       {
-        "evidence": [],
+        "evidence": [
+          "related terms crown-lengthening, ferrule-effect, biological-width: at cap (not in --glossary-room list); no other term with room relates; 0 back-links"
+        ],
         "id": "C.4.7",
         "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.7-b",
+        "module": "05-semantic-linking.md",
+        "reason": "glossary-publish-only back-link step",
+        "status": "skipped"
+      },
+      {
+        "evidence": [
+          "inline: \u0641\u0631\u0648\u0644 -> /glossary/ferrule-effect.html, \u06a9\u0631\u0627\u0648\u0646 \u0644\u0646\u062a\u0646\u06cc\u0646\u06af -> /glossary/crown-lengthening.html (first occurrence in prose; figcaption occurrence not linked); skipped: \u0627\u06cc\u0645\u067e\u0644\u0646\u062a generic, \u0646\u0633\u0628\u062a \u062a\u0627\u062c \u0628\u0647 \u0631\u06cc\u0634\u0647 no matching term"
+        ],
+        "id": "C.4.8",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "3 free slots filled: episode-151 (extract vs keep), insight-7 (tooth without permanent restorability), episode-75 (DME vs CL); borderline skipped: chairside-16, chairside-30, episode-47; related_cap 5/5"
+        ],
+        "id": "C.4.9",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "4 authored DefinedTerms #flashcards-c1..c4 in plus/faq-corpus.json (not near-copies of FAQ answers); no FAQ-derived cards"
+        ],
+        "id": "C.4.11",
+        "module": "07-flashcards-and-quiz.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "FAQPage 3 binary questions, standalone (case conditions embedded), answers open with \u0628\u0644\u0647/\u062e\u06cc\u0631; 4.12-\u0628: written at 5.6"
+        ],
+        "id": "C.4.12",
+        "module": "07-flashcards-and-quiz.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.14",
+        "module": "09-challenge.md",
+        "reason": "ordinary post, not a Challenge (Question 4.9)",
+        "status": "skipped"
+      },
+      {
+        "evidence": [
+          "reused canonical: #\u0648\u06cc\u0632\u06cc\u062a #\u06a9\u06cc\u0633_\u0628\u0627\u0644\u06cc\u0646\u06cc #\u06a9\u0634\u06cc\u062f\u0646_\u062f\u0646\u062f\u0627\u0646(decision) #\u0627\u0641\u0632\u0627\u06cc\u0634_\u0637\u0648\u0644_\u062a\u0627\u062c #\u0641\u0631\u0648\u0644 #\u0646\u0633\u0628\u062a_\u062a\u0627\u062c_\u0628\u0647_\u0631\u06cc\u0634\u0647(5 pages, specific) #\u067e\u0631\u0648\u06af\u0646\u0648\u0632_\u062f\u0646\u062f\u0627\u0646; no mint (#\u0627\u06a9\u0633\u062a\u0631\u0648\u0698\u0646_\u0627\u0631\u062a\u0648\u062f\u0646\u0633\u06cc absent, no corroborating page); --reach: NOT REACHABLE, list kept; --sync done, --check OK, cabinet --check OK"
+        ],
+        "id": "C.5.0",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "brain entry chairside-76 appended at end, key set identical to chairside-75, 32-line diff"
+        ],
+        "id": "C.5",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "pillar treatment-planning/extraction-vs-preservation exists in PILLARS; capsule /pillar/treatment-planning/ matches"
+        ],
+        "id": "C.5.5",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.5.6",
+        "module": "10-brain-and-pathways.md",
         "reason": null,
         "status": "started"
       }
