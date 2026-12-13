@@ -1,0 +1,161 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "chairside",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "فضای بی‌دندانی بزرگ‌تر از یک لترال؛ طرح روکش ایمپلنت پیش از جراحی",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "فضای بی‌دندانی لترال بالا سمت راست از عرض یک لترال طبیعی بیشتر بود و بیمار ارتودنسی و لمینیت را نمی‌خواست. روکش ایمپلنت هم‌اندازه و هم‌فرم لترال سمت مقابل طراحی شد و ایمپلنت باید زیر مرکز همین روکش برنامه‌ریزی‌شده قرار بگیرد.",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-frontal-view-missing-lateral-12.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "نمای روبه‌رو از دندان‌های قدامی بالا و پایین با فضای بی‌دندانی در ناحیه‌ی لترال بالا سمت راست",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۱. نمای روبه‌رو؛ فضای بی‌دندانی ناحیه‌ی لترال بالا سمت راست",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ویزیت",
+   "#کیس_بالینی",
+   "#ایمپلنت_قدامی",
+   "#تقارن_قدامی",
+   "#طراحی_روکش",
+   "#پوزیشن_ایمپلنت",
+   "#دیاستم",
+   "#طرح_درمان"
+  ],
+  "from": "07-ورودی‌ها.md:21"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "implantology",
+   "subtopic": "restoration-design",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:12"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک ویزیت با عنوانِ «فضای بی‌دندانی بزرگ‌تر از یک لترال؛ طرح روکش ایمپلنت پیش از جراحی» منتشر شد",
+   "link_phrase": "فضای بی‌دندانی بزرگ‌تر از یک لترال؛ طرح روکش ایمپلنت پیش از جراحی"
+  },
+  "from": "07-ورودی‌ها.md:17"
+ },
+ "keywords": {
+  "value": [
+   "ایمپلنت لترال بالا",
+   "فضای بی‌دندانی بزرگ‌تر از یک لترال",
+   "روکش ایمپلنت هم‌فرم لترال سمت مقابل",
+   "دیاستم مزیال روکش ایمپلنت",
+   "تقارن دندان‌های جلو",
+   "جای ایمپلنت زیر مرکز روکش",
+   "طرح روکش پیش از جراحی ایمپلنت",
+   "بیمار بدون ارتودنسی و لمینیت"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "روکش ایمپلنت",
+    "href": "/glossary/implant-supported-crown.html",
+    "from": "11-لینک‌های-گلاسری.md:11"
+   },
+   {
+    "phrase": "لمینیت",
+    "href": "/glossary/laminate-veneer.html",
+    "from": "11-لینک‌های-گلاسری.md:12"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/chairside/chairside-42.html",
+    "label": "فضای اضافی کنار ایمپلنت",
+    "from": "11-لینک‌های-گلاسری.md:35"
+   },
+   {
+    "href": "/chairside/chairside-43.html",
+    "label": "فضای اضافه: دندان اضافی یا جابه‌جایی؟",
+    "from": "11-لینک‌های-گلاسری.md:36"
+   },
+   {
+    "href": "/sharehub/share-3.html",
+    "label": "ایمپلنت قدامی: جای دندان ۱ یا ۲؟",
+    "from": "11-لینک‌های-گلاسری.md:37"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:31"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
