@@ -2,34 +2,35 @@
 // enhancement. It decides the page type and wires only what belongs there. For
 // anonymous visitors the page must look exactly as before except the two
 // invitation points (spec 2.3): the workbench button and the homepage card.
-import { detectContentId, findProseRoot, findProseBox, findProseEnd, rowText, SS_MODE, SS_RETURN_STUDY, isOrgHost, PROGRESS_EXCLUDE, pageSearch } from './js/config.js?v=270';
-import { currentUser, api } from './js/api.js?v=270';
-import { openLoginModal, openOrgNotice } from './js/login-modal.js?v=270';
-import { openCollectionPicker } from './js/collections.js?v=270';
-import { el, faNum } from './js/util.js?v=270';
-import { initHomeCard } from './js/home-card.js?v=270';
-import { initHomeFeatures } from './js/home-features.js?v=270';
-import { initPremiumPanel } from './js/premium-panel.js?v=270';
-import { initHomeBundles } from './js/home-bundles.js?v=270';
-import { initHomeUpboard } from './js/home-upboard.js?v=270';
-import { initDesTool } from './js/des-scorer.js?v=270';
-import { initHeader } from './js/header.js?v=270';
-import { initTourAutostart } from './js/tour.js?v=270';
-import { initReadingTracker, flushPendingReads } from './js/reading.js?v=270';
-import { armLateReading } from './js/late-reading.js?v=270';
-import { initListeningTracker } from './js/listening.js?v=270';
-import { initShareScoring, buildShareButton } from './js/share.js?v=270';
-import { initHeart, buildHeartChip } from './js/votes.js?v=270';
-import { mountClipControl, landOnClip } from './js/clips.js?v=270';
-import { mountArticleThreads } from './js/article-threads.js?v=270';
-import { mountChallenge } from './js/challenge.js?v=270';
-import { mountGlossaryNotes } from './js/glossary-notes.js?v=270';
-import { mountDes } from './js/des.js?v=270';
-import { mountPresentation } from './js/presentation.js?v=270';
-import { mountReturnTrail, markReturnTrail } from './js/return-trail.js?v=270';
-import { initAudioHub } from './js/audio-hub.js?v=270';
-import { initAudioFallback } from './js/audio-fallback.js?v=270';
-import { getModel, freshFolders } from './js/content-index.js?v=270';
+import { detectContentId, findProseRoot, findProseBox, findProseEnd, rowText, SS_MODE, SS_RETURN_STUDY, isOrgHost, PROGRESS_EXCLUDE, pageSearch } from './js/config.js?v=272';
+import { currentUser, api } from './js/api.js?v=272';
+import { openLoginModal, openOrgNotice } from './js/login-modal.js?v=272';
+import { openCollectionPicker } from './js/collections.js?v=272';
+import { el, faNum } from './js/util.js?v=272';
+import { initHomeCard } from './js/home-card.js?v=272';
+import { initHomeFeatures } from './js/home-features.js?v=272';
+import { initPremiumPanel } from './js/premium-panel.js?v=272';
+import { initHomeBundles } from './js/home-bundles.js?v=272';
+import { initHomeUpboard } from './js/home-upboard.js?v=272';
+import { initDesTool } from './js/des-scorer.js?v=272';
+import { initHeader } from './js/header.js?v=272';
+import { initTourAutostart } from './js/tour.js?v=272';
+import { initReadingTracker, flushPendingReads } from './js/reading.js?v=272';
+import { armLateReading } from './js/late-reading.js?v=272';
+import { initListeningTracker } from './js/listening.js?v=272';
+import { initShareScoring, buildShareButton } from './js/share.js?v=272';
+import { initHeart, buildHeartChip } from './js/votes.js?v=272';
+import { mountClipControl, landOnClip } from './js/clips.js?v=272';
+import { mountArticleThreads } from './js/article-threads.js?v=272';
+import { mountChallenge } from './js/challenge.js?v=272';
+import { mountGlossaryNotes } from './js/glossary-notes.js?v=272';
+import { mountDes } from './js/des.js?v=272';
+import { mountPresentation } from './js/presentation.js?v=272';
+import { mountReturnTrail, markReturnTrail } from './js/return-trail.js?v=272';
+import { initAudioHub } from './js/audio-hub.js?v=272';
+import { initAudioFallback } from './js/audio-fallback.js?v=272';
+import { getModel, freshFolders } from './js/content-index.js?v=272';
+import { initLightbox } from './js/lightbox.js?v=272';
 
 // The workbench is the one module still loaded lazily, and its import is
 // stamped like every other one in this file — by tools/asset_version.py, from
@@ -39,7 +40,7 @@ import { getModel, freshFolders } from './js/content-index.js?v=270';
 // module requests hit the plain browser HTTP cache, so an unversioned import
 // kept serving a stale workbench.js. That reasoning was right and applied to
 // every import in this file; it had simply been fixed for one of them.
-const loadWorkbench = () => import('./js/workbench.js?v=270').then((m) => m.Workbench);
+const loadWorkbench = () => import('./js/workbench.js?v=272').then((m) => m.Workbench);
 
 // Beside میزکار (always visible - no need to enter study mode) sits a second,
 // single-purpose button that saves the WHOLE page to a collection. This is
@@ -809,7 +810,7 @@ function folderForPath(folders) {
 }
 
 function openSeenGate() {
-  Promise.all([import('./js/sheet.js?v=270'), import('./js/premium-cta.js?v=270')])
+  Promise.all([import('./js/sheet.js?v=272'), import('./js/premium-cta.js?v=272')])
     .then(([sheet, cta]) => sheet.openSheet(sheet.gateCard({
       title: 'کدام‌ها را خوانده‌ای',
       sub: 'کنارِ هر مطلب یک نشان می‌گذارد: بازش کرده‌ای، یا تا آخر خوانده‌ای. '
@@ -1165,6 +1166,7 @@ function boot() {
   step('seen-ticks', () => initSeenTicks()); // landing pages: green ticks next to already-seen content
   step('return-trail-writers', () => initReturnTrailWriters()); // فهرست موضوعی click → sets مسیر بازگشت for the article it opens
   step('tour', () => initTourAutostart()); // /?tour=1 handoff: start the guided tour on the homepage
+  step('lightbox', () => initLightbox()); // tap an in-article image → full-screen view with ×
 }
 
 if (document.readyState === 'loading') {

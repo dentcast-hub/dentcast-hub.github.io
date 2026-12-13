@@ -12,16 +12,16 @@
 //   - the visitor is not signed in -> the button signs them in first
 // Each says something different, because a customer who is told the wrong
 // reason goes away for good.
-import { el } from './util.js?v=270';
-import { api, currentUser } from './api.js?v=270';
-import { openLoginModal } from './login-modal.js?v=270';
+import { el } from './util.js?v=272';
+import { api, currentUser } from './api.js?v=272';
+import { openLoginModal } from './login-modal.js?v=272';
 import {
   paymentsNeedIrHost, paymentsIrUrl, PLAN_MONTHS, PLAN_PRICES_RIAL, FROM_MONTHLY_RIAL,
   GIFT_CARD, BANK_TRANSFER,
-} from './config.js?v=270';
-import { premiumBenefits } from './premium-benefits.js?v=270';
-import { registerSW } from './pwa.js?v=270';
-import { wirePageBack } from './page-back.js?v=270';
+} from './config.js?v=272';
+import { premiumBenefits } from './premium-benefits.js?v=272';
+import { registerSW } from './pwa.js?v=272';
+import { wirePageBack } from './page-back.js?v=272';
 
 const FA_DIGITS = '۰۱۲۳۴۵۶۷۸۹';
 const toFa = (s) => String(s).replace(/\d/g, (d) => FA_DIGITS[Number(d)]);
