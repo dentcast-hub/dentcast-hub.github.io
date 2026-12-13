@@ -1,0 +1,480 @@
+{
+  "schema": "publish-completion-v1",
+  "state": {
+    "publication": {
+      "blocker": null,
+      "category": "chairside",
+      "content_id": "chairside/chairside-75",
+      "context": {
+        "approvals": [
+          {
+            "decision": "\u0627\u062e\u062a\u0644\u0627\u0641 \u0633\u0637\u062d \u067e\u0631\u0645\u0648\u0644\u0631\u0647\u0627 \u0648 \u0645\u0648\u0644\u0631\u0647\u0627\u061b \u067e\u0644\u0646 \u0627\u06a9\u0644\u0648\u0632\u0627\u0644 \u0631\u0627 \u0627\u0632 \u06a9\u062f\u0627\u0645 \u062f\u0646\u062f\u0627\u0646\u200c\u0647\u0627 \u0628\u06af\u06cc\u0631\u06cc\u0645\u061f",
+            "evidence": [
+              "queue/56-chairside-premolar-molar-occlusal-plane-level/02-\u0639\u0646\u0648\u0627\u0646-\u06a9\u067e\u0634\u0646.md",
+              "queue/56-chairside-premolar-molar-occlusal-plane-level/00-\u0648\u0636\u0639\u06cc\u062a.md (founder approvals table, sha256 07dc97af4a1244a04050cffb4c601d50f2b61603696c3dda179f8625c9de1ffd)",
+              "queue/56-chairside-premolar-molar-occlusal-plane-level/SHA256SUMS (frozen files, sha256 962ade2df01ad749eb37810bee5127423c7c9913626d3a8743c8ac4f95455258)"
+            ],
+            "scope": "title",
+            "status": "confirmed"
+          },
+          {
+            "decision": "\u067e\u0631\u0645\u0648\u0644\u0631\u0647\u0627 \u0648 \u0645\u0648\u0644\u0631\u0647\u0627\u06cc \u0641\u06a9 \u0628\u0627\u0644\u0627 \u062f\u0631 \u06cc\u06a9 \u0633\u0637\u062d \u0646\u06cc\u0633\u062a\u0646\u062f \u0648 \u067e\u0644\u0646 \u0627\u06a9\u0644\u0648\u0632\u0627\u0644 \u0628\u0633\u062a\u0647 \u0628\u0647 \u062f\u0646\u062f\u0627\u0646 \u0645\u0631\u062c\u0639 \u0628\u0627\u0644\u0627\u062a\u0631 \u06cc\u0627 \u067e\u0627\u06cc\u06cc\u0646\u200c\u062a\u0631 \u0645\u06cc\u200c\u0627\u0641\u062a\u062f. \u0637\u0631\u062d \u062f\u0631\u0645\u0627\u0646 \u0627\u0632 \u0645\u0648\u0642\u062a\u06cc\u200c\u0647\u0627\u06cc \u0642\u062f\u0627\u0645\u06cc \u0634\u0631\u0648\u0639 \u0645\u06cc\u200c\u0634\u0648\u062f \u0648 \u067e\u0644\u0646 \u0628\u0631 \u0627\u0633\u0627\u0633 \u0645\u0648\u0642\u0639\u06cc\u062a \u0646\u0647\u0627\u06cc\u06cc \u062f\u0646\u062f\u0627\u0646\u200c\u0647\u0627\u06cc \u0642\u062f\u0627\u0645\u06cc \u062a\u0639\u06cc\u06cc\u0646 \u0645\u06cc\u200c\u0634\u0648\u062f.",
+            "evidence": [
+              "queue/56-chairside-premolar-molar-occlusal-plane-level/02-\u0639\u0646\u0648\u0627\u0646-\u06a9\u067e\u0634\u0646.md",
+              "queue/56-chairside-premolar-molar-occlusal-plane-level/00-\u0648\u0636\u0639\u06cc\u062a.md (founder approvals table, sha256 07dc97af4a1244a04050cffb4c601d50f2b61603696c3dda179f8625c9de1ffd)",
+              "queue/56-chairside-premolar-molar-occlusal-plane-level/SHA256SUMS (frozen files, sha256 962ade2df01ad749eb37810bee5127423c7c9913626d3a8743c8ac4f95455258)"
+            ],
+            "scope": "caption",
+            "status": "confirmed"
+          }
+        ],
+        "decisions": [
+          {
+            "kind": "queue_lane_v1"
+          },
+          {
+            "kind": "fixed_three_deliveries_v1"
+          },
+          {
+            "kind": "fixed_three_deliveries_v2"
+          },
+          {
+            "evidence": [
+              "queue/56-chairside-premolar-molar-occlusal-plane-level/00-\u0648\u0636\u0639\u06cc\u062a.md (founder approvals table, sha256 07dc97af4a1244a04050cffb4c601d50f2b61603696c3dda179f8625c9de1ffd)",
+              "queue/56-chairside-premolar-molar-occlusal-plane-level/SHA256SUMS (frozen files, sha256 962ade2df01ad749eb37810bee5127423c7c9913626d3a8743c8ac4f95455258)"
+            ],
+            "kind": "queue_approvals_v1",
+            "queue_ref": "queue/56-chairside-premolar-molar-occlusal-plane-level",
+            "receipt_sha256": "69ac9df266c53cbb7225195959f571f771743255af5894a56b004816fe142254",
+            "sha256sums": "962ade2df01ad749eb37810bee5127423c7c9913626d3a8743c8ac4f95455258",
+            "status_sha256": "07dc97af4a1244a04050cffb4c601d50f2b61603696c3dda179f8625c9de1ffd"
+          },
+          {
+            "evidence": [
+              "queue/56-chairside-premolar-molar-occlusal-plane-level/00-\u0648\u0636\u0639\u06cc\u062a.md (founder approvals table, sha256 07dc97af4a1244a04050cffb4c601d50f2b61603696c3dda179f8625c9de1ffd)",
+              "queue/56-chairside-premolar-molar-occlusal-plane-level/SHA256SUMS (frozen files, sha256 962ade2df01ad749eb37810bee5127423c7c9913626d3a8743c8ac4f95455258)"
+            ],
+            "kind": "first_cut_lead_provenance_v1",
+            "origin": "author_original",
+            "source_ref": "queue/56-chairside-premolar-molar-occlusal-plane-level/01-\u0645\u062a\u0646.md (frozen; its opening paragraph was approved in preparation)"
+          },
+          {
+            "english": {
+              "evidence": [
+                "queue/56-chairside-premolar-molar-occlusal-plane-level: no 06-\u0627\u0646\u06af\u0644\u06cc\u0633\u06cc.md, Persian-only publication (Hard Rule 12)"
+              ],
+              "path": null,
+              "status": "exempt"
+            },
+            "evidence": [
+              "generated by tools/queue_ledger.py from the frozen item (receipt 69ac9df266c53cbb7225195959f571f771743255af5894a56b004816fe142254)"
+            ],
+            "kind": "second_cut_editorial_lock_v1",
+            "scopes": [
+              {
+                "evidence": [
+                  "queue/56-chairside-premolar-molar-occlusal-plane-level/00-\u0648\u0636\u0639\u06cc\u062a.md (founder approvals table, sha256 07dc97af4a1244a04050cffb4c601d50f2b61603696c3dda179f8625c9de1ffd)",
+                  "queue/56-chairside-premolar-molar-occlusal-plane-level/SHA256SUMS (frozen files, sha256 962ade2df01ad749eb37810bee5127423c7c9913626d3a8743c8ac4f95455258)",
+                  "mechanical defaults: {\"field\": \"backlinks_47\", \"rule\": \"11-\u0644\u06cc\u0646\u06a9\u200c\u0647\u0627\u06cc-\u06af\u0644\u0627\u0633\u0631\u06cc.md 4.7 has no frozen back-link with its link text \u2014 none is added\", \"value\": []}; {\"field\": \"pathway\", \"rule\": \"mechanical pathway rule\", \"value\": null}"
+                ],
+                "scope": "author_approvals",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "queue/56-chairside-premolar-molar-occlusal-plane-level/09-\u06a9\u0644\u06cc\u062f\u0648\u0627\u0698\u0647\u200c\u0647\u0627.md; brain entry None"
+                ],
+                "scope": "content_record",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "queue/56-chairside-premolar-molar-occlusal-plane-level: no 06-\u0627\u0646\u06af\u0644\u06cc\u0633\u06cc.md, Persian-only publication (Hard Rule 12)"
+                ],
+                "scope": "english",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "queue/56-chairside-premolar-molar-occlusal-plane-level/07-\u0648\u0631\u0648\u062f\u06cc\u200c\u0647\u0627.md list; hashtag_ref.py --sync/--check passed"
+                ],
+                "scope": "hashtags",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "queue/56-chairside-premolar-molar-occlusal-plane-level/11-\u0644\u06cc\u0646\u06a9\u200c\u0647\u0627\u06cc-\u06af\u0644\u0627\u0633\u0631\u06cc.md; applied []; 4.7 []; 4.9 [['/dentcast-plus/video-17.html', '\u067e\u0644\u0646 \u0627\u06a9\u0644\u0648\u0698\u0646 \u067e\u0631\u0648\u062a\u0632'], ['/chairside/chairside-19.html', '\u0631\u0633\u06cc\u062f\u0646 \u0628\u0647 \u067e\u0644\u0646 \u0646\u0647\u0627\u06cc\u06cc \u062f\u0631 \u0633\u0648\u067e\u0631\u0627\u0627\u0631\u0627\u067e\u0634\u0646']]"
+                ],
+                "scope": "links",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "pathway_place.py mechanical rule: [{'pathway': 'treatment-planning', 'after': 'chairside/chairside-73', 'why': 'top candidate (mechanical default)'}]"
+                ],
+                "scope": "pathways",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "queue/56-chairside-premolar-molar-occlusal-plane-level/07-\u0648\u0631\u0648\u062f\u06cc\u200c\u0647\u0627.md Q5; seven-line rotation {'added': '\u06cc\u06a9 \u0648\u06cc\u0632\u06cc\u062a \u0628\u0627 \u0639\u0646\u0648\u0627\u0646\u0650 \u00ab<a href=\"/chairside/chairside-75.html\">\u0627\u062e\u062a\u0644\u0627\u0641 \u0633\u0637\u062d \u067e\u0631\u0645\u0648\u0644\u0631\u0647\u0627 \u0648 \u0645\u0648\u0644\u0631\u0647\u0627\u061b \u067e\u0644\u0646 \u0627\u06a9\u0644\u0648\u0632\u0627\u0644 \u0631\u0627 \u0627\u0632 \u06a9\u062f\u0627\u0645 \u062f\u0646\u062f\u0627\u0646\\u200c\u0647\u0627 \u0628\u06af\u06cc\u0631\u06cc\u0645\u061f</a>\u00bb \u0645\u0646\u062a\u0634\u0631 \u0634\u062f', 'dropped': '<li>\u06cc\u06a9 \u0648\u06cc\u0632\u06cc\u062a \u0628\u0627 \u0639\u0646\u0648\u0627\u0646\u0650 \u00ab<a href=\"/chairside/chairside-73.html\">\u00ab\u0641\u06a9 \u067e\u0627\u06cc\u06cc\u0646\u0645 \u062e\u0648\u0628 \u0627\u0633\u062a\u00bb\u061b \u0648\u0642\u062a\u06cc \u06a9\u0644\u0645\u0627\u062a \u0628\u06cc\u0645\u0627\u0631 \u0627\u0646\u062a\u0638\u0627\u0631\u0634 \u0631\u0627 \u0646\u0634\u0627\u0646 \u0645\u06cc\\u200c\u062f\u0647\u0646\u062f</a>\u00bb \u0645\u0646\u062a\u0634\u0631 \u0634\u062f.</li>'}"
+                ],
+                "scope": "pulse",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "queue/56-chairside-premolar-molar-occlusal-plane-level/05-DES-Fidelity installed by queue_install_des.py (record 10f73cd3df51312f59cba166f3c10292bb373ced113f3d093b60a3493f8f95d1)"
+                ],
+                "scope": "scientific",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "queue/56-chairside-premolar-molar-occlusal-plane-level/07-\u0648\u0631\u0648\u062f\u06cc\u200c\u0647\u0627.md pillar/subtopic (brain entry written by queue_apply)"
+                ],
+                "scope": "taxonomy",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "queue/56-chairside-premolar-molar-occlusal-plane-level/07-\u0648\u0631\u0648\u062f\u06cc\u200c\u0647\u0627.md Q4.9: not a Challenge (the queue lane refuses Challenge items)"
+                ],
+                "scope": "challenge",
+                "status": "not_applicable"
+              }
+            ]
+          }
+        ],
+        "delivery": [
+          {
+            "evidence": [
+              "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/49071476763"
+            ],
+            "scope": "GitHub Actions post-Push-2 mechanical continuation"
+          }
+        ],
+        "inputs": [],
+        "pending_questions": [],
+        "unrelated_changes": [],
+        "validation": [
+          {
+            "content_id": "chairside/chairside-75",
+            "exit_code": 0,
+            "expected_caption": "\u067e\u0631\u0645\u0648\u0644\u0631\u0647\u0627 \u0648 \u0645\u0648\u0644\u0631\u0647\u0627\u06cc \u0641\u06a9 \u0628\u0627\u0644\u0627 \u062f\u0631 \u06cc\u06a9 \u0633\u0637\u062d \u0646\u06cc\u0633\u062a\u0646\u062f \u0648 \u067e\u0644\u0646 \u0627\u06a9\u0644\u0648\u0632\u0627\u0644 \u0628\u0633\u062a\u0647 \u0628\u0647 \u062f\u0646\u062f\u0627\u0646 \u0645\u0631\u062c\u0639 \u0628\u0627\u0644\u0627\u062a\u0631 \u06cc\u0627 \u067e\u0627\u06cc\u06cc\u0646\u200c\u062a\u0631 \u0645\u06cc\u200c\u0627\u0641\u062a\u062f. \u0637\u0631\u062d \u062f\u0631\u0645\u0627\u0646 \u0627\u0632 \u0645\u0648\u0642\u062a\u06cc\u200c\u0647\u0627\u06cc \u0642\u062f\u0627\u0645\u06cc \u0634\u0631\u0648\u0639 \u0645\u06cc\u200c\u0634\u0648\u062f \u0648 \u067e\u0644\u0646 \u0628\u0631 \u0627\u0633\u0627\u0633 \u0645\u0648\u0642\u0639\u06cc\u062a \u0646\u0647\u0627\u06cc\u06cc \u062f\u0646\u062f\u0627\u0646\u200c\u0647\u0627\u06cc \u0642\u062f\u0627\u0645\u06cc \u062a\u0639\u06cc\u06cc\u0646 \u0645\u06cc\u200c\u0634\u0648\u062f.",
+            "expected_title": "\u0627\u062e\u062a\u0644\u0627\u0641 \u0633\u0637\u062d \u067e\u0631\u0645\u0648\u0644\u0631\u0647\u0627 \u0648 \u0645\u0648\u0644\u0631\u0647\u0627\u061b \u067e\u0644\u0646 \u0627\u06a9\u0644\u0648\u0632\u0627\u0644 \u0631\u0627 \u0627\u0632 \u06a9\u062f\u0627\u0645 \u062f\u0646\u062f\u0627\u0646\u200c\u0647\u0627 \u0628\u06af\u06cc\u0631\u06cc\u0645\u061f",
+            "kind": "phase_f",
+            "output_sha256": "3a0f4739124d58b8304011c7a8a74d2b53b42ef6746e858bc1f8d850c85567d6",
+            "recorded_at": "2026-12-13T05:26:00+00:00",
+            "summary": "98 passed, 0 warned, 0 failed  \u2014 publish is COMPLETE"
+          }
+        ]
+      },
+      "external_actions": [],
+      "status": "in_progress",
+      "steps": [
+        {
+          "evidence": [
+            "queue-route.md read; tools/queue_publish.py run"
+          ],
+          "id": "rules",
+          "module": "01-hard-rules.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "queue_manifest check complete; dry run clean (56-chairside-premolar-molar-occlusal-plane-level)"
+          ],
+          "id": "0",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "queue_apply receipt sha256 0d5228e6a5eb733800fe9d4653f532c3b4549524293a195346974bb36d04f994"
+          ],
+          "id": "C.2",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.8 []; 4.7 []; 4.9 [['/dentcast-plus/video-17.html', '\u067e\u0644\u0646 \u0627\u06a9\u0644\u0648\u0698\u0646 \u067e\u0631\u0648\u062a\u0632'], ['/chairside/chairside-19.html', '\u0631\u0633\u06cc\u062f\u0646 \u0628\u0647 \u067e\u0644\u0646 \u0646\u0647\u0627\u06cc\u06cc \u062f\u0631 \u0633\u0648\u067e\u0631\u0627\u0627\u0631\u0627\u067e\u0634\u0646']]"
+          ],
+          "id": "C.4.9",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "pathways [{'pathway': 'treatment-planning', 'after': 'chairside/chairside-73', 'why': 'top candidate (mechanical default)'}]"
+          ],
+          "id": "C.5.6",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "single delivery before the Action"
+          ],
+          "id": "C.6",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "All applicable canonical C.8 builders passed; logs are in the recovery artifact."
+          ],
+          "id": "C.8",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "tools/stamp-version.py passed after C.8"
+          ],
+          "id": "C.7",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Technical hreflang, en-noindex, sitemap, and final version checks passed; logs are in the recovery artifact."
+          ],
+          "id": "D",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Canonical dc-notify marker present exactly once"
+          ],
+          "id": "E",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "phase_f:3a0f4739124d58b8304011c7a8a74d2b53b42ef6746e858bc1f8d850c85567d6"
+          ],
+          "id": "F",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/49071476763"
+          ],
+          "id": "G",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        }
+      ],
+      "target_paths": [
+        ".dentcast/queue-frozen-des.json",
+        "chairside/chairside-75.html",
+        "chairside/cs75-1.webp",
+        "chairside/index.html",
+        "dentcast-brain.json",
+        "dentcast-hashtag-reference.json",
+        "index.html",
+        "pillar/index.html",
+        "pillar/occlusion/index.html",
+        "pillar/occlusion/structure.json",
+        "pillar/structure.json",
+        "player.html",
+        "plus/assistant-tags.json",
+        "plus/content-index.json",
+        "plus/des-scores.json",
+        "plus/des/chairside/chairside-75.json",
+        "plus/exam-questions.json",
+        "plus/faq-corpus.json",
+        "plus/flashcards-index.json",
+        "plus/pathways.json",
+        "plus/quiz-index.json",
+        "service-worker.js",
+        "sitemap.xml",
+        "up-board/index.json"
+      ]
+    },
+    "snapshot": {
+      "files": {
+        ".dentcast/queue-frozen-des.json": {
+          "kind": "file",
+          "sha256": "e2f0d9fb6b83d540ec77600bef46c8cc8e4939728862db5339abbbd5a05f403b",
+          "executable": false
+        },
+        "chairside/chairside-75.html": {
+          "kind": "file",
+          "sha256": "1bebd0cd41f3819982aa80b010158dbdeca96b73d5883d7c44aa7116fb7c10b1",
+          "executable": false
+        },
+        "chairside/cs75-1.webp": {
+          "kind": "file",
+          "sha256": "3517dd702e6af1e2294fbdb2c3362a098a9dc86e105550dd87b4d95d8d292395",
+          "executable": false
+        },
+        "chairside/index.html": {
+          "kind": "file",
+          "sha256": "400c3c368740018e127fa55b87e57e9c21e302ccc5dc64869eb088624465f12e",
+          "executable": false
+        },
+        "dentcast-brain.json": {
+          "kind": "file",
+          "sha256": "dfab028f78311aecc149e6f040e2367178d3b5418226fe0ce0ad37e37b9e47d9",
+          "executable": false
+        },
+        "dentcast-hashtag-reference.json": {
+          "kind": "file",
+          "sha256": "4ac122a892cbb9252ef8b19cf1b2087fcb03c845bea3e15933430b31a7cede35",
+          "executable": false
+        },
+        "index.html": {
+          "kind": "file",
+          "sha256": "911413705888f84b2e8542e46bbc90e4ab5111d219e0fa7a579aae0dc8d2ea33",
+          "executable": false
+        },
+        "pillar/index.html": {
+          "kind": "file",
+          "sha256": "0e9bbe9798eba60c8e4bfc8d279cf0bda9a803bfb8110811c1014fa06e12c9fa",
+          "executable": false
+        },
+        "pillar/occlusion/index.html": {
+          "kind": "file",
+          "sha256": "53536da53659738cdd7ac49403846b761a201f37b5b07edac608d641e4ea03bb",
+          "executable": false
+        },
+        "pillar/occlusion/structure.json": {
+          "kind": "file",
+          "sha256": "7c61e675ebc23a00d194187597ec60327a01704e310c32d779a15849173e5528",
+          "executable": false
+        },
+        "pillar/structure.json": {
+          "kind": "file",
+          "sha256": "649cb19d857421271705c83c3f62ad151d678b03b40aac361897bac38a285cbd",
+          "executable": false
+        },
+        "player.html": {
+          "kind": "file",
+          "sha256": "4846fed62736fed07af35f2a7ff4cdc6ada7676b1172f0aeb2f5d2a57d4fe7f6",
+          "executable": false
+        },
+        "plus/assistant-tags.json": {
+          "kind": "file",
+          "sha256": "e669058c4e6d2057db956ad91b38cb212b51beb82a6d1b02b61ff1493a21be11",
+          "executable": false
+        },
+        "plus/content-index.json": {
+          "kind": "file",
+          "sha256": "364f5e756e161a732ff07d307ad2c9fdb944c77808e87ba78e41e8d6dfb7b403",
+          "executable": false
+        },
+        "plus/des-scores.json": {
+          "kind": "file",
+          "sha256": "642467fd28e7e89de25fb7780ffc00f983415f82d4ba11e726e415c15bf9b9fc",
+          "executable": false
+        },
+        "plus/des/chairside/chairside-75.json": {
+          "kind": "file",
+          "sha256": "d2eed532721cb0b209c24ca9f5f159faa310facd457ee651fa15b5b64b76ee08",
+          "executable": false
+        },
+        "plus/exam-questions.json": {
+          "kind": "file",
+          "sha256": "0e77dd7ed8438f7a7030a7c6d8bfb4a03e2e049b14a75547be212e2d464b4772",
+          "executable": false
+        },
+        "plus/faq-corpus.json": {
+          "kind": "file",
+          "sha256": "6af8e88de6e86539bb63c70462285337c613bb02cc3906117c3714a1683b8b3e",
+          "executable": false
+        },
+        "plus/flashcards-index.json": {
+          "kind": "file",
+          "sha256": "91b4ef27625e175841c3bbd4f82fbe861d22c3f90c9d5b31937458f692c71460",
+          "executable": false
+        },
+        "plus/pathways.json": {
+          "kind": "file",
+          "sha256": "4d920a290de578bb1590e28da2bad8082e0b87e2dc859c42a641dc931a1f1a6b",
+          "executable": false
+        },
+        "plus/quiz-index.json": {
+          "kind": "file",
+          "sha256": "87f593c39962f75a724705efdebfc37bc92847b4da624b3b39b5c160ecc1b264",
+          "executable": false
+        },
+        "service-worker.js": {
+          "kind": "file",
+          "sha256": "3825baa14f64fec63cb561816139228514c56113ea4cba46120db32e29b6796e",
+          "executable": false
+        },
+        "sitemap.xml": {
+          "kind": "file",
+          "sha256": "efe63242268d0db4b1fbb2a4c128a7b3593fbc919835288f74d53beae4e76080",
+          "executable": false
+        },
+        "up-board/index.json": {
+          "kind": "file",
+          "sha256": "404db52f8a42f9fe29841710af697162d6533ccc3f04fe3409c504b66c7292d4",
+          "executable": false
+        }
+      },
+      "workflow": {
+        ".dentcast/workflows/README.md": "e4a9d863a084af936efc46e245393499ad8228a1569f19190287ccb220697d5f",
+        ".dentcast/workflows/agent-parity.md": "dd8285fca396cdda7848f62239d401742562e22010ba4accdd933c1abb55c715",
+        ".dentcast/workflows/publish-handoff.md": "3a273987d72105de9d1c7e8a3f8584294383f57c35a77c5f70c27df08ae4ac65",
+        ".dentcast/workflows/routing-details.md": "8cdcb1081f9c82b482935f3b344ad1939269a549f5e3f234fd50f7b64bffc69f",
+        ".dentcast/workflows/global/README.md": "aef11a104eb3694f9ca4152bbe5008fd34156ee8d64e6aa91bf6b0a5a8a0f85f",
+        ".dentcast/workflows/global/LOAD-MAP.json": "199d8bc39ee16c050f2f2be17498aef3e90dbd291977b3b1116ad4c08cfb97d7",
+        "tools/dentcast_global_rules.py": "519ddf44d30c323474e2176b03df7bd3eb2c21da57a1ea5b8872426022b95265",
+        ".dentcast/workflows/global/repo-conventions.md": "d05a49275176ae185e06621c06c76247344df919dd981f0f0ece1243bdfc8522",
+        ".dentcast/workflows/global/plus-premium.md": "1e1ece501f7c8ce1aec9d34cc43988bc0a51976bc6fcc8b4a28f9c8d84802d84",
+        ".dentcast/workflows/global/site-invariants.md": "55d4fcd8c566d55011a01eb395d04260e7ca867d78be4b1401acf36a23886feb",
+        "tools/dentcast_publish_handoff.py": "32502736bbd288c4c585413d3c06e937294f6fb705e879f01b8472423365e900",
+        "tools/dentcast_publish_lifecycle.py": "b9962a9de361936a76760c620599384f4a41085308550505feaf4987eb67f6a5",
+        "tools/verify_publish.py": "10e7dc68a5672b377a2c2b4c38f29eed482c15b09e5e547e30c0bea12b7ae1b2",
+        "tools/dentcast_text_io.py": "225c0a696e8ebc5e175b5dd9739210d4624938358af96baeb777f8c4a07726d8",
+        "tools/text_io.mjs": "c6f9208e26983c8eade43d8cf3effe865e6479df903d2cee661cd0a928565536",
+        "tools/dentcast_post_cut2_runner.py": "5cbec2063e313a011804e088c385c50f5072bfbbdafbce2360644daaf2045767",
+        ".github/workflows/post-cut2-mechanical.yml": "cf2d5430e5930988c9c3a338f9b52fbdb6b1c3059969f3bd651ef2903be8429c",
+        ".dentcast/workflows/publish-checkpoints.md": "d0436f2fdd25748d026c0c79f103b89aef3aca6e60c15785ef63f52efa101264",
+        ".dentcast/workflows/publish-after-push2.md": "a98ce097a8f7ab17a7084cfb739dedd40e74ab20218b2f06cd16079cb97e6d10",
+        ".dentcast/workflows/modules/01-hard-rules.md": "47c07f9d2acd4c2b2d40daebe47d65bf013a56b577c68dbe71e6b8f002c60797",
+        ".dentcast/workflows/modules/02-routing-intake.md": "637b08abcf991860c77aa199baf4c8b04f31c548a907db0ce8de6b9b2d44f67a",
+        ".dentcast/workflows/modules/03-litecast-and-page.md": "37900ac3423bdbf54594ec039a97fe69f2c52f9528a98dd6bc942e3151665758",
+        ".dentcast/workflows/modules/04-taxonomy-and-navigation.md": "77c4f9d7b63b55c589bc554fc8314747db3346cecf0f9a9b6c90b661af14bce2",
+        ".dentcast/workflows/modules/05-semantic-linking.md": "28f6382dbbcdd6d1b26038a5220fd0a0fb9f7592f811b449a2d5e89e24ae004a",
+        ".dentcast/workflows/modules/06-paper-ingestion.md": "b03c934d614f0277705a87e95fe24d949bbcefe203edcb2074b5fccead2ba712",
+        ".dentcast/workflows/modules/07-flashcards-and-quiz.md": "bf510df5f48d11ffb6b3f9dc13ad6a0fa0f66505bffc7e55481bfe5064815850",
+        ".dentcast/workflows/modules/08-des-fidelity.md": "83832bc90ef81aeb3a4811a7d1cb81b4a9cb1536e0d96c850c6f9ace08ff9acc",
+        ".dentcast/workflows/modules/09-challenge.md": "298729a41f656516113c3ae1ab371ea22a3b04fd3a22620fa6305bdea2b60276",
+        ".dentcast/workflows/modules/10-brain-and-pathways.md": "ab2bcb50f86e3c86e2034486a4df830ebee603a42ee5f3c9d8f92524cc4833a3",
+        ".dentcast/workflows/modules/11-build-and-version.md": "f2b9728a5c256d6fb81d90eb6637136c8592c36a4b27ee58a2d1af53f252327f",
+        ".dentcast/workflows/modules/12-english-notify-verify.md": "2de620120bec4982e7be770b82703136769cc27314d5ee48b64620782bbbd6a4"
+      }
+    }
+  },
+  "second_delivery_commit": "0b91b02c2c9abeb8d22681cf6f9ea29fc6917fb8",
+  "verification": {
+    "kind": "phase_f",
+    "content_id": "chairside/chairside-75",
+    "expected_title": "\u0627\u062e\u062a\u0644\u0627\u0641 \u0633\u0637\u062d \u067e\u0631\u0645\u0648\u0644\u0631\u0647\u0627 \u0648 \u0645\u0648\u0644\u0631\u0647\u0627\u061b \u067e\u0644\u0646 \u0627\u06a9\u0644\u0648\u0632\u0627\u0644 \u0631\u0627 \u0627\u0632 \u06a9\u062f\u0627\u0645 \u062f\u0646\u062f\u0627\u0646\u200c\u0647\u0627 \u0628\u06af\u06cc\u0631\u06cc\u0645\u061f",
+    "expected_caption": "\u067e\u0631\u0645\u0648\u0644\u0631\u0647\u0627 \u0648 \u0645\u0648\u0644\u0631\u0647\u0627\u06cc \u0641\u06a9 \u0628\u0627\u0644\u0627 \u062f\u0631 \u06cc\u06a9 \u0633\u0637\u062d \u0646\u06cc\u0633\u062a\u0646\u062f \u0648 \u067e\u0644\u0646 \u0627\u06a9\u0644\u0648\u0632\u0627\u0644 \u0628\u0633\u062a\u0647 \u0628\u0647 \u062f\u0646\u062f\u0627\u0646 \u0645\u0631\u062c\u0639 \u0628\u0627\u0644\u0627\u062a\u0631 \u06cc\u0627 \u067e\u0627\u06cc\u06cc\u0646\u200c\u062a\u0631 \u0645\u06cc\u200c\u0627\u0641\u062a\u062f. \u0637\u0631\u062d \u062f\u0631\u0645\u0627\u0646 \u0627\u0632 \u0645\u0648\u0642\u062a\u06cc\u200c\u0647\u0627\u06cc \u0642\u062f\u0627\u0645\u06cc \u0634\u0631\u0648\u0639 \u0645\u06cc\u200c\u0634\u0648\u062f \u0648 \u067e\u0644\u0646 \u0628\u0631 \u0627\u0633\u0627\u0633 \u0645\u0648\u0642\u0639\u06cc\u062a \u0646\u0647\u0627\u06cc\u06cc \u062f\u0646\u062f\u0627\u0646\u200c\u0647\u0627\u06cc \u0642\u062f\u0627\u0645\u06cc \u062a\u0639\u06cc\u06cc\u0646 \u0645\u06cc\u200c\u0634\u0648\u062f.",
+    "exit_code": 0,
+    "output_sha256": "3a0f4739124d58b8304011c7a8a74d2b53b42ef6746e858bc1f8d850c85567d6",
+    "summary": "98 passed, 0 warned, 0 failed  \u2014 publish is COMPLETE"
+  }
+}
