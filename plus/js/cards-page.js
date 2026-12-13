@@ -1,13 +1,13 @@
 // /plus/cards.html — premium Leitner review (Phase 2). Free/anonymous visitors
 // see the same "coming soon" explainer the free-version pivot introduced;
 // signed-in premium users get the real due-card queue (review.js).
-import { el } from './util.js?v=270';
-import { premiumCta, lapsedNote, guestPremiumExtras, unreachableGate } from './premium-cta.js?v=270';
-import { currentUser, meStatus } from './api.js?v=270';
-import { openLoginModal } from './login-modal.js?v=270';
-import { renderReview } from './review.js?v=270';
-import { registerSW } from './pwa.js?v=270';
-import { wirePageBack } from './page-back.js?v=270';
+import { el } from './util.js?v=273';
+import { premiumCta, lapsedNote, guestPremiumExtras, unreachableGate } from './premium-cta.js?v=273';
+import { currentUser, meStatus } from './api.js?v=273';
+import { openLoginModal } from './login-modal.js?v=273';
+import { renderReview } from './review.js?v=273';
+import { registerSW } from './pwa.js?v=273';
+import { wirePageBack } from './page-back.js?v=273';
 
 function comingSoonGate(root, me) {
   root.replaceChildren(el('div', { class: 'dcp-gate' }, [
