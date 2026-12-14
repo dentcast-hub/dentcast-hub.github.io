@@ -81113,12 +81113,12 @@
           },
           {
             "id": "u30",
-            "claim_quote": "در برخی مطالعات روی دندان‌های قدامی، حتی باقی ماندن یک دیواره‌ی باکال یا پالاتال هم نسبت به نبود فرول نتیجه‌ی بهتری داشته است.",
-            "verdict": "ALTERED",
-            "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+            "claim_quote": "در برخی مطالعات روی دندان‌های قدامی، حتی باقی ماندن فقط دیواره‌ی باکال با ارتفاع ۳ میلی‌متر هم نسبت به نبود فرول نتیجه‌ی بهتری داشته است.",
+            "verdict": "MATCHES",
+            "change_kind": null,
             "source_quote": "They concluded\nthat teeth with retained buccal dentine of\n3 mm height, but no other dentine walls\nremaining, had signifi cantly higher resist-\nance to fracture compared to the control.",
             "source_ref": null,
-            "note": "the source reports the anterior single-wall advantage over no ferrule for buccal dentine of 3 mm height; the claim drops that height condition. For the palatal wall the source compares a palatal-only ferrule with a complete ferrule, not with no ferrule. The general sentence 'The literature suggests that a non-uniform ferrule is still superior to no ferrule at all' is hedged and less specific"
+            "note": "The source reports this finding for anterior teeth (Al-Wahadni et al. 2002): buccal dentine of 3 mm, no other walls remaining, significantly higher fracture resistance than no ferrule. «فقط» restates the source's own exclusion («buccal surface alone», «no other dentine walls remaining»), so it is not HEDGE_REMOVED. The page's plural «برخی مطالعات» is noted: the source names one study for this specific finding. It also states the general finding that a non-uniform ferrule is superior to none. The general sentence is outranked by the specific one (F2-v step 2)."
           },
           {
             "id": "u31",
@@ -81311,8 +81311,8 @@
           }
         ],
         "counts": {
-          "matches": 32,
-          "altered": 1,
+          "matches": 33,
+          "altered": 0,
           "reversed": 0,
           "not_in_source": 1,
           "not_assessable": 0,
@@ -81320,12 +81320,12 @@
           "not_a_claim": 17
         },
         "assessable": 33,
-        "fidelity_score": 98,
+        "fidelity_score": 100,
         "level": "HIGH",
         "provisional": false,
         "source_conclusion": "A classifi cation sys- tem has been recommended so that teeth can be allotted into groups and alternate treatment decisions can be made based on the risk status of the particular tooth.",
-        "fact_fa": "از ۳۳ ادعایی که منبع به آن پرداخته‌اند، ۳۲ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
-        "interpretation_fa": "موارد تغییریافته یا برعکس: «در برخی مطالعات روی دندان‌های قدامی، حتی باقی ماند…» (دامنه گسترده‌تر از منبع)."
+        "fact_fa": "از ۳۳ ادعایی که منبع به آن پرداخته‌اند، ۳۳ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       }
     ]
   },

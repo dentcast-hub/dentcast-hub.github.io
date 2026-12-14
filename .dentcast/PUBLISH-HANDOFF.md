@@ -4,7 +4,7 @@ Semantic progress and evidence; current Git facts are read from Git.
 - Schema: publish-handoff-v3
 - Content: "notecast/episode-47"
 - Status: in_progress
-- Next canonical step: "C.6"
+- Next canonical step: "C.8"
 - Blocker: null
 
 The structured record preserves semantic decisions, approvals, scientific results, step outcomes and external actions.
@@ -18,7 +18,24 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
     "category": "notecast",
     "content_id": "notecast/episode-47",
     "context": {
-      "approvals": [],
+      "approvals": [
+        {
+          "decision": "\u0627\u062b\u0631 \u0641\u0631\u0648\u0644\u061b \u0646\u06af\u0627\u0647\u06cc \u062a\u0627\u0632\u0647 \u0628\u0647 \u06cc\u06a9 \u0686\u0627\u0644\u0634 \u0642\u062f\u06cc\u0645\u06cc",
+          "evidence": [
+            "founder-supplied, copied verbatim (Hard Rule 16)"
+          ],
+          "scope": "title",
+          "status": "confirmed"
+        },
+        {
+          "decision": "\u062e\u0644\u0627\u0635\u0647\u200c\u0627\u06cc \u0627\u0632 \u062f\u0646\u062a\u200c\u06a9\u0633\u062a \u0628\u0631 \u0627\u0633\u0627\u0633 \u0645\u0642\u0627\u0644\u0647\u0654 \u0645\u0631\u0648\u0631\u06cc Jotkowitz \u0648 \u0647\u0645\u06a9\u0627\u0631\u0627\u0646 (\u06f2\u06f0\u06f1\u06f0) \u062f\u0631 British Dental Journal\u061b \u0639\u0648\u0627\u0645\u0644 \u0645\u0633\u062a\u0642\u06cc\u0645 \u0648 \u063a\u06cc\u0631\u0645\u0633\u062a\u0642\u06cc\u0645 \u0627\u062b\u0631 \u0641\u0631\u0648\u0644\u060c \u0627\u0632 \u0627\u0631\u062a\u0641\u0627\u0639 \u0648 \u0636\u062e\u0627\u0645\u062a \u062f\u06cc\u0648\u0627\u0631\u0647\u200c\u06cc \u0639\u0627\u062c\u06cc \u062a\u0627 \u067e\u0627\u0631\u0634\u06cc\u0644 \u0641\u0631\u0648\u0644 \u0648 \u0646\u06cc\u0631\u0648\u0647\u0627\u06cc \u0644\u062a\u0631\u0627\u0644.",
+          "evidence": [
+            "agent proposal under standing acceptance (Hard Rule 14)"
+          ],
+          "scope": "caption",
+          "status": "confirmed"
+        }
+      ],
       "decisions": [
         {
           "attached_paper": "yes",
@@ -40,18 +57,114 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
             "chat 2026-12-14 founder reply"
           ],
           "kind": "m2_exam_questions"
+        },
+        {
+          "answer": "\u0627\u0635\u0644\u0627\u062d \u06a9\u0646",
+          "kind": "fidelity_founder_decision_v1",
+          "units": [
+            "u30"
+          ]
+        },
+        {
+          "evidence": [
+            "first paragraph of notecast/episode-47.html"
+          ],
+          "kind": "first_cut_lead_provenance_v1",
+          "origin": "author_original",
+          "source_ref": "the founder's own first paragraph (intake text)"
+        },
+        {
+          "english": {
+            "evidence": [
+              "no English page (Hard Rule 12)"
+            ],
+            "path": null,
+            "status": "exempt"
+          },
+          "evidence": [
+            "built by `close` from the ledger evidence of the steps through C.5.6-b"
+          ],
+          "kind": "second_cut_editorial_lock_v1",
+          "scopes": [
+            {
+              "evidence": [
+                "C.4.13: DES v3.7 SOURCE: FULL_TEXT from attached PDF (pdf_source_text.py over column-cropped copy; conclusion pinned, PDF conclusion truncated mid-sentence), claude -p opus (modelUsage claude-opus-5-5), spec sha256 709be964\u2026; des_repair: 1 extra key dropped, 0 UNVERIFIED; score 4 band E AMSTAR-2 x0.3; record_guard ok; verify --des-text ok (interpretation_fa sentence 4 narrowed by agent). Stored notecast/episode-47 (sources+fidelity) and episodes/episode-47 (sources only, mirror). FIDELITY sweeper only: HIGH 98, 32/33 match, u30 ALTERED, u32 NOT_IN_SOURCE; --accept exit 0"
+              ],
+              "scope": "scientific",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.4.14 skipped: ordinary post, not a Challenge (Question 4.9)"
+              ],
+              "scope": "challenge",
+              "status": "not_applicable"
+            },
+            {
+              "evidence": [
+                "C.2.4: pillar fixed-pros / subtopic post-and-core (same as parent episode-47; clear fit: post & core, ferrule)"
+              ],
+              "scope": "taxonomy",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.4.7: 4.7: candidates ferrule-effect (6/5 over cap), post-and-core (6/5), fiber-post (5/5 at cap); none in --glossary-room list; 0 links written",
+                "C.4.8: 4.8 applied: \u0627\u062b\u0631 \u0641\u0631\u0648\u0644->/glossary/ferrule-effect.html, \u067e\u0633\u062a \u0648 \u06a9\u0648\u0631->/glossary/post-and-core.html, \u0641\u0627\u06cc\u0628\u0631 \u067e\u0633\u062a->/glossary/fiber-post.html (first occurrence, glossary-link class). Skipped borderline: \u00ab\u0627\u067e\u06cc\u0632\u0648\u062f\u0647\u0627\u06cc \u0628\u0639\u062f\u06cc\u00bb (plural, unspecific; siblings go to 4.9), \u067e\u0627\u0631\u0634\u06cc\u0644 \u0641\u0631\u0648\u0644 (no term page), \u0627\u06a9\u0644\u0648\u0698\u0646 (general use)",
+                "C.4.9: 4.9: 3 links before (2 nav + audio) -> added sibling parts episodes/episode-48 \u00ab\u0641\u0631\u0648\u0644 \u2013 \u0628\u062e\u0634 \u062f\u0648\u0645\u00bb, episodes/episode-49 \u00ab\u0641\u0631\u0648\u0644 \u2013 \u0628\u062e\u0634 \u0633\u0648\u0645\u00bb; now 5/5 at cap. Not added (cap): insight-64 (same paper), chairside-27, insight-4, insight-7"
+              ],
+              "scope": "links",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.5.0: 5.0 questions: \u00ab\u0641\u0631\u0648\u0644 \u0686\u0646\u062f \u0645\u06cc\u0644\u06cc\u200c\u0645\u062a\u0631 \u06a9\u0627\u0641\u06cc\u0647\u061f\u00bb \u00ab\u062f\u06cc\u0648\u0627\u0631\u0647 \u0646\u0627\u0632\u06a9\u200c\u062a\u0631 \u0627\u0632 \u06f1 \u0645\u06cc\u0644 \u0641\u0631\u0648\u0644 \u062d\u0633\u0627\u0628 \u0645\u06cc\u0634\u0647\u061f\u00bb \u00ab\u067e\u0627\u0631\u0634\u06cc\u0644 \u0641\u0631\u0648\u0644 \u0628\u0647\u062a\u0631 \u0627\u0632 \u0647\u06cc\u0686\u06cc\u0647\u061f\u00bb \u00abpartial ferrule \u0642\u062f\u0627\u0645\u06cc\u00bb \u00ab\u0627\u06a9\u0644\u0648\u0698\u0646 \u0631\u0648\u06cc \u062f\u0646\u062f\u0627\u0646 \u067e\u0633\u062a\u200c\u062f\u0627\u0631\u00bb. Reused 8 canonical tags, 0 minted: #\u062e\u0644\u0627\u0635\u0647_\u0627\u067e\u06cc\u0632\u0648\u062f(series) #\u0641\u0631\u0648\u0644 #\u067e\u0633\u062a_\u0648_\u06a9\u0648\u0631 #\u062f\u0646\u062f\u0627\u0646_\u0627\u0646\u062f\u0648\u0634\u062f\u0647 (umbrella/mid) #\u062f\u06cc\u0648\u0627\u0631\u0647_\u0646\u0627\u0632\u06a9(\u00ab\u062f\u06cc\u0648\u0627\u0631\u0647\u200c\u0627\u06cc \u06a9\u0647 \u06a9\u0645\u062a\u0631 \u0627\u0632 \u06cc\u06a9 \u0645\u06cc\u0644\u06cc\u200c\u0645\u062a\u0631\u2026\u00bb) #\u0646\u0628\u0648\u062f_\u0641\u0631\u0648\u0644(decision: \u00ab\u2026\u0646\u0633\u0628\u062a \u0628\u0647 \u0646\u0628\u0648\u062f \u0641\u0631\u0648\u0644 \u0646\u062a\u06cc\u062c\u0647\u200c\u06cc \u0628\u0647\u062a\u0631\u06cc\u2026\u00bb) #\u062a\u062f\u0627\u062e\u0644_\u0627\u06a9\u0644\u0648\u0632\u0627\u0644\u06cc/#\u067e\u0627\u0631\u0627\u0641\u0627\u0646\u06a9\u0634\u0646(\u00ab\u062a\u062f\u0627\u062e\u0644\u0627\u062a \u0627\u06a9\u0644\u0648\u0632\u0627\u0644\u06cc \u0648 \u067e\u0627\u0631\u0627\u0641\u0627\u0646\u06a9\u0634\u0646 \u0645\u06cc\u200c\u062a\u0648\u0627\u0646\u0646\u062f\u2026\u00bb). --reach REACHABLE (#\u0646\u0628\u0648\u062f_\u0641\u0631\u0648\u0644 3/3, #\u062a\u062f\u0627\u062e\u0644_\u0627\u06a9\u0644\u0648\u0632\u0627\u0644\u06cc 4/4). --sync + --check OK. Paper P2108 reachable byTag[\u0641\u0631\u0648\u0644] position 3 (no bridge edit); build_cabinet_papers rebuilt (linked_episodes change), --check OK"
+              ],
+              "scope": "hashtags",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.5: brain entry notecast id 47 appended at array end; key set = notecast 46; pillar fixed-pros/post-and-core"
+              ],
+              "scope": "content_record",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.5.6: pathways: post-and-core after episodes/episode-47 (twin, index 24); biomimetic after episodes/episode-49 (series end; tool refused inside run). Not placed: fixed-pros, treatment-planning (would be 3rd full pathway). coverage 1.52/item (baseline 1.38). 4.12-\u0628: 3 founder-approved questions written r-11aea022 r-b057e350 r-7fc7d49d; validate_exam_questions 0 errors",
+                "C.5.6-b: bundle-post-core: \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f4 twin: episodes/episode-47 already in bundle)"
+              ],
+              "scope": "pathways",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "first Pulse line of index.html links /notecast/episode-47.html"
+              ],
+              "scope": "pulse",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "no English page (Hard Rule 12)"
+              ],
+              "scope": "english",
+              "status": "not_applicable"
+            },
+            {
+              "evidence": [
+                "pending_questions empty; founder answers recorded as decisions"
+              ],
+              "scope": "author_approvals",
+              "status": "resolved"
+            }
+          ]
         }
       ],
       "delivery": [],
       "inputs": [],
-      "pending_questions": [
-        {
-          "answered": false,
-          "message": "M1",
-          "question": "M3b: u30 \u062c\u0645\u0644\u0647\u0654 \u067e\u0627\u0631\u0634\u06cc\u0644 \u0641\u0631\u0648\u0644 (\u0627\u0635\u0644\u0627\u062d \u06a9\u0646 / \u062e\u0648\u062f\u0645 \u0645\u06cc\u200c\u0646\u0648\u06cc\u0633\u0645 / \u0627\u062f\u0627\u0645\u0647 \u0628\u062f\u0647)",
-          "step": "C.6"
-        }
-      ],
+      "pending_questions": [],
       "unrelated_changes": [],
       "validation": []
     },
@@ -444,11 +557,13 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
         "status": "completed"
       },
       {
-        "evidence": [],
+        "evidence": [
+          "C.6: Pulse line and the ten-scope lock (built by close)"
+        ],
         "id": "C.6",
         "module": "11-build-and-version.md",
         "reason": null,
-        "status": "started"
+        "status": "completed"
       }
     ],
     "target_paths": [
