@@ -1137,7 +1137,7 @@
     "#پست_و_روکش"
    ],
    "co_tags": [],
-   "count": 48,
+   "count": 49,
    "content_ids": [
     "episodes/episode-36",
     "episodes/episode-42",
@@ -1186,7 +1186,8 @@
     "dentcast-plus/video-14",
     "insight/insight-97",
     "sharehub/share-52",
-    "chairside/chairside-70"
+    "chairside/chairside-70",
+    "notecast/episode-47"
    ]
   },
   {
@@ -1205,7 +1206,7 @@
     "#نوت_کست"
    ],
    "co_tags": [],
-   "count": 45,
+   "count": 46,
    "content_ids": [
     "notecast/episode-2",
     "notecast/episode-3",
@@ -1251,7 +1252,8 @@
     "notecast/episode-43",
     "notecast/episode-44",
     "notecast/episode-45",
-    "notecast/episode-46"
+    "notecast/episode-46",
+    "notecast/episode-47"
    ]
   },
   {
@@ -1699,6 +1701,58 @@
    ]
   },
   {
+   "key": "فرول",
+   "tag": "#فرول",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "حلقه‌ی دیواره‌ی سالمِ دندان که روکش رویش می‌نشیند.",
+   "use_when": "مقاله فرول را شرطِ تصمیم بداند.",
+   "aliases": [
+    "ferrule",
+    "فرول افکت",
+    "ferrule effect",
+    "فرال"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 33,
+   "content_ids": [
+    "episodes/episode-47",
+    "episodes/episode-48",
+    "episodes/episode-49",
+    "episodes/episode-147-7",
+    "insight/insight-4",
+    "insight/insight-7",
+    "insight/insight-13",
+    "chairside/chairside-5",
+    "chairside/chairside-6",
+    "chairside/chairside-9",
+    "dentai/dentai-27",
+    "metanotes/meta-15",
+    "metanotes/meta-19",
+    "insight/insight-58",
+    "chairside/chairside-27",
+    "chairside/chairside-28",
+    "insight/insight-64",
+    "chairside/chairside-30",
+    "sharehub/share-18",
+    "dentai/dentai-33",
+    "insight/insight-76",
+    "sharehub/share-20",
+    "insight/insight-84",
+    "insight/insight-93",
+    "insight/insight-97",
+    "chairside/chairside-44",
+    "sharehub/share-43",
+    "insight/insight-105",
+    "metanotes/meta-23",
+    "chairside/chairside-67",
+    "chairside/chairside-70",
+    "chairside/chairside-76",
+    "notecast/episode-47"
+   ]
+  },
+  {
    "key": "باندینگ",
    "tag": "#باندینگ",
    "domain": "clinical",
@@ -1747,57 +1801,6 @@
     "notecast/episode-44",
     "insight/insight-121",
     "sharehub/share-66"
-   ]
-  },
-  {
-   "key": "فرول",
-   "tag": "#فرول",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "حلقه‌ی دیواره‌ی سالمِ دندان که روکش رویش می‌نشیند.",
-   "use_when": "مقاله فرول را شرطِ تصمیم بداند.",
-   "aliases": [
-    "ferrule",
-    "فرول افکت",
-    "ferrule effect",
-    "فرال"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 32,
-   "content_ids": [
-    "episodes/episode-47",
-    "episodes/episode-48",
-    "episodes/episode-49",
-    "episodes/episode-147-7",
-    "insight/insight-4",
-    "insight/insight-7",
-    "insight/insight-13",
-    "chairside/chairside-5",
-    "chairside/chairside-6",
-    "chairside/chairside-9",
-    "dentai/dentai-27",
-    "metanotes/meta-15",
-    "metanotes/meta-19",
-    "insight/insight-58",
-    "chairside/chairside-27",
-    "chairside/chairside-28",
-    "insight/insight-64",
-    "chairside/chairside-30",
-    "sharehub/share-18",
-    "dentai/dentai-33",
-    "insight/insight-76",
-    "sharehub/share-20",
-    "insight/insight-84",
-    "insight/insight-93",
-    "insight/insight-97",
-    "chairside/chairside-44",
-    "sharehub/share-43",
-    "insight/insight-105",
-    "metanotes/meta-23",
-    "chairside/chairside-67",
-    "chairside/chairside-70",
-    "chairside/chairside-76"
    ]
   },
   {
@@ -2711,6 +2714,46 @@
    ]
   },
   {
+   "key": "دندان_اندوشده",
+   "tag": "#دندان_اندوشده",
+   "domain": null,
+   "words": 2,
+   "definition": "دندانی که درمان ریشه شده و بازسازی می‌خواهد.",
+   "use_when": "مقاله بازسازیِ دندان اندوشده را تعیین کند.",
+   "aliases": [
+    "endodontically treated teeth",
+    "دندان اندو شده",
+    "دندان عصب کشی شده",
+    "endodontically treated tooth",
+    "ett",
+    "دندان درمان ریشه شده"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 19,
+   "content_ids": [
+    "episodes/episode-40",
+    "episodes/episode-41",
+    "episodes/episode-47",
+    "episodes/episode-122-3",
+    "insight/insight-4",
+    "insight/insight-39",
+    "dentai/dentai-27",
+    "chairside/chairside-28",
+    "insight/insight-64",
+    "sharehub/share-18",
+    "dentai/dentai-33",
+    "notecast/episode-41",
+    "insight/insight-76",
+    "insight/insight-84",
+    "sharehub/share-30",
+    "chairside/chairside-68",
+    "chairside/chairside-70",
+    "sharehub/share-69",
+    "notecast/episode-47"
+   ]
+  },
+  {
    "key": "دندانپزشکی_دیجیتال",
    "tag": "#دندانپزشکی_دیجیتال",
    "domain": "clinical",
@@ -2923,45 +2966,6 @@
     "notecast/episode-40",
     "sharehub/share-39",
     "sharehub/share-40"
-   ]
-  },
-  {
-   "key": "دندان_اندوشده",
-   "tag": "#دندان_اندوشده",
-   "domain": null,
-   "words": 2,
-   "definition": "دندانی که درمان ریشه شده و بازسازی می‌خواهد.",
-   "use_when": "مقاله بازسازیِ دندان اندوشده را تعیین کند.",
-   "aliases": [
-    "endodontically treated teeth",
-    "دندان اندو شده",
-    "دندان عصب کشی شده",
-    "endodontically treated tooth",
-    "ett",
-    "دندان درمان ریشه شده"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 18,
-   "content_ids": [
-    "episodes/episode-40",
-    "episodes/episode-41",
-    "episodes/episode-47",
-    "episodes/episode-122-3",
-    "insight/insight-4",
-    "insight/insight-39",
-    "dentai/dentai-27",
-    "chairside/chairside-28",
-    "insight/insight-64",
-    "sharehub/share-18",
-    "dentai/dentai-33",
-    "notecast/episode-41",
-    "insight/insight-76",
-    "insight/insight-84",
-    "sharehub/share-30",
-    "chairside/chairside-68",
-    "chairside/chairside-70",
-    "sharehub/share-69"
    ]
   },
   {
@@ -8445,6 +8449,32 @@
    ]
   },
   {
+   "key": "دیواره_نازک",
+   "tag": "#دیواره_نازک",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "دیواره‌ی باقی‌مانده‌ای که از حدِ کلاسیکِ فرول نازک‌تر است.",
+   "use_when": "مقاله ضخامتِ دیواره را عاملِ تصمیم بداند.",
+   "aliases": [
+    "دیواره باریک",
+    "ضخامت دیواره",
+    "دیواره کمتر از یک میلیمتر",
+    "thin wall",
+    "wall thickness",
+    "residual wall thickness"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "insight/insight-4",
+    "chairside/chairside-22",
+    "insight/insight-84",
+    "metanotes/meta-23",
+    "notecast/episode-47"
+   ]
+  },
+  {
    "key": "روکش_دندان",
    "tag": "#روکش_دندان",
    "domain": "clinical",
@@ -8778,6 +8808,31 @@
     "insight/insight-44",
     "sharehub/share-10",
     "insight/insight-102"
+   ]
+  },
+  {
+   "key": "پارافانکشن",
+   "tag": "#پارافانکشن",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "عملکردِ خارج از فانکشنِ طبیعی — کلنچ، بروکسیسم.",
+   "use_when": "مقاله نیروی پارافانکشنال را عاملِ تصمیم بداند.",
+   "aliases": [
+    "parafunction",
+    "پارافانکشنال",
+    "عادت پارافانکشنال",
+    "parafunctional habit",
+    "عادات پارافانکشنال"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "dentai/dentai-23",
+    "sharehub/share-11",
+    "sharehub/share-17",
+    "insight/insight-116",
+    "notecast/episode-47"
    ]
   },
   {
@@ -9745,6 +9800,33 @@
    ]
   },
   {
+   "key": "تداخل_اکلوزالی",
+   "tag": "#تداخل_اکلوزالی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "تماسِ مزاحمِ اکلوزالی به‌طور عام — برای تداخلِ مشخصاً سمت کارگر از #تداخل_سمت_کارگر استفاده شود.",
+   "use_when": "مقاله تداخلی را پیدا کند که سمتش تعیین‌کننده نیست.",
+   "aliases": [
+    "occlusal interference",
+    "تداخل تماس",
+    "تداخل اکلوژنی",
+    "تداخل اکلوژن",
+    "اینترفرنس",
+    "اکلوزال اینترفرنس",
+    "تماس مزاحم",
+    "interfering contact"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "insight/insight-8",
+    "insight/insight-56",
+    "sharehub/share-21",
+    "notecast/episode-47"
+   ]
+  },
+  {
    "key": "ترمیم_سرامیکی",
    "tag": "#ترمیم_سرامیکی",
    "domain": "clinical",
@@ -9993,31 +10075,6 @@
     "plak-sefr/plak1-13",
     "plak-sefr/plak1-14",
     "plak-sefr/plak1-15"
-   ]
-  },
-  {
-   "key": "دیواره_نازک",
-   "tag": "#دیواره_نازک",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "دیواره‌ی باقی‌مانده‌ای که از حدِ کلاسیکِ فرول نازک‌تر است.",
-   "use_when": "مقاله ضخامتِ دیواره را عاملِ تصمیم بداند.",
-   "aliases": [
-    "دیواره باریک",
-    "ضخامت دیواره",
-    "دیواره کمتر از یک میلیمتر",
-    "thin wall",
-    "wall thickness",
-    "residual wall thickness"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "insight/insight-4",
-    "chairside/chairside-22",
-    "insight/insight-84",
-    "metanotes/meta-23"
    ]
   },
   {
@@ -10787,30 +10844,6 @@
    ]
   },
   {
-   "key": "پارافانکشن",
-   "tag": "#پارافانکشن",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "عملکردِ خارج از فانکشنِ طبیعی — کلنچ، بروکسیسم.",
-   "use_when": "مقاله نیروی پارافانکشنال را عاملِ تصمیم بداند.",
-   "aliases": [
-    "parafunction",
-    "پارافانکشنال",
-    "عادت پارافانکشنال",
-    "parafunctional habit",
-    "عادات پارافانکشنال"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "dentai/dentai-23",
-    "sharehub/share-11",
-    "sharehub/share-17",
-    "insight/insight-116"
-   ]
-  },
-  {
    "key": "پروپریوسپشن",
    "tag": "#پروپریوسپشن",
    "domain": null,
@@ -11517,32 +11550,6 @@
     "episodes/episode-156",
     "episodes/episode-157",
     "episodes/episode-158"
-   ]
-  },
-  {
-   "key": "تداخل_اکلوزالی",
-   "tag": "#تداخل_اکلوزالی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "تماسِ مزاحمِ اکلوزالی به‌طور عام — برای تداخلِ مشخصاً سمت کارگر از #تداخل_سمت_کارگر استفاده شود.",
-   "use_when": "مقاله تداخلی را پیدا کند که سمتش تعیین‌کننده نیست.",
-   "aliases": [
-    "occlusal interference",
-    "تداخل تماس",
-    "تداخل اکلوژنی",
-    "تداخل اکلوژن",
-    "اینترفرنس",
-    "اکلوزال اینترفرنس",
-    "تماس مزاحم",
-    "interfering contact"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "insight/insight-8",
-    "insight/insight-56",
-    "sharehub/share-21"
    ]
   },
   {
@@ -12575,6 +12582,31 @@
     "episodes/episode-125-2",
     "episodes/episode-150",
     "insight/insight-9"
+   ]
+  },
+  {
+   "key": "نبود_فرول",
+   "tag": "#نبود_فرول",
+   "domain": null,
+   "words": 2,
+   "definition": "نداشتنِ حلقه‌ی دیواره‌ی سالم، و محدودیت‌هایی که می‌سازد.",
+   "use_when": "مقاله نبودِ فرول را عاملِ محدودیت طرح درمان بداند.",
+   "aliases": [
+    "فرول ندارد",
+    "بدون فرول",
+    "عدم فرول",
+    "no ferrule",
+    "lack of ferrule",
+    "فقدان فرول",
+    "نداشتن فرول"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "chairside/chairside-5",
+    "chairside/chairside-6",
+    "notecast/episode-47"
    ]
   },
   {
@@ -15698,30 +15730,6 @@
    "content_ids": [
     "insight/insight-15",
     "insight/insight-18"
-   ]
-  },
-  {
-   "key": "نبود_فرول",
-   "tag": "#نبود_فرول",
-   "domain": null,
-   "words": 2,
-   "definition": "نداشتنِ حلقه‌ی دیواره‌ی سالم، و محدودیت‌هایی که می‌سازد.",
-   "use_when": "مقاله نبودِ فرول را عاملِ محدودیت طرح درمان بداند.",
-   "aliases": [
-    "فرول ندارد",
-    "بدون فرول",
-    "عدم فرول",
-    "no ferrule",
-    "lack of ferrule",
-    "فقدان فرول",
-    "نداشتن فرول"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "chairside/chairside-5",
-    "chairside/chairside-6"
    ]
   },
   {

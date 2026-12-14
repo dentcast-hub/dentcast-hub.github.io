@@ -80738,5 +80738,700 @@
         "interpretation_fa": "این متن تصمیم‌گیری بالینی برای یک کیس مشخص است و استدلالش روشن پیش می‌رود: نسبت تاج به ریشه بعد از CL، تقعر مزیال ریشه پرمولر اول بالا، نزدیکی فورکیشن و قرار گرفتن در ناحیه زیبایی. ارزش عملی آن در تفکیک امکان تکنیکی نگه داشتن دندان از ارزش نگه داشتن آن است. نسبت این تصمیم با شواهد منتشرشده بیان نشده است."
       }
     ]
+  },
+  "notecast/episode-47": {
+    "scored_at": "2026-12-14",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Rethinking ferrule – a new approach to an old dilemma",
+          "authors": "A. Jotkowitz, N. Samet",
+          "year": 2010,
+          "journal": "British Dental Journal 209(1):25-33",
+          "doi": "10.1038/sj.bdj.2010.580"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 15,
+          "anchor": "narrative literature review with a single-database search and a derived risk classification (THERAPY narrative review row, 15)",
+          "evidence_quote": "A review of the literature based on a search in PubMed was performed"
+        },
+        "q_method": {
+          "tool": "AMSTAR-2",
+          "domains": [
+            {
+              "domain": "protocol registered before commencement",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "Read the abstract, Introduction (aims), Part 1 to Part 3 and the Conclusion. None of them mentions a protocol, a registration or a PROSPERO record, and no registration or protocol wording appears anywhere in the text."
+            },
+            {
+              "domain": "adequacy of the literature search",
+              "rating": "high",
+              "evidence_quote": "A review of the literature based on a search in PubMed was performed",
+              "note": "3b-i threshold: fewer than 2 bibliographic databases. PubMed is the only database named."
+            },
+            {
+              "domain": "justification for excluding individual studies",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "3b-iii: both (a) and (b) are missing. (a) No screening account with counts and no flow diagram. (b) No inclusion or exclusion criteria. Searched the abstract, Introduction and Part 1 for records, screening, eligibility, inclusion or exclusion wording and found none."
+            },
+            {
+              "domain": "risk of bias assessment of included studies",
+              "rating": "some_concerns",
+              "evidence_quote": "was performed using a static load from the",
+              "note": "There is no systematic appraisal step. The paper does give an ad hoc critique of individual studies' methods (load direction, in vitro tooth type), so the domain is addressed only partially."
+            },
+            {
+              "domain": "appropriateness of meta-analytical methods",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "Read the abstract, Part 1 and the Conclusion. No synthesis or statistical pooling method is described anywhere. The Conclusion's word 'pooled' describes a narrative collation, not a stated method."
+            },
+            {
+              "domain": "assessment of publication bias",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "No publication bias, small-study effect or funnel wording anywhere in the text. Methods, Part 1 and the Conclusion were read."
+            }
+          ],
+          "multiplier": 0.3
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 1,
+            "evidence_quote": "",
+            "note": "Read the affiliations and correspondence block, the 'Refereed Paper / Accepted' line, the Conclusion and the reference list. No conflict-of-interest, competing interest or funding declaration was found. The supplied text ends inside the reference list, but no declaration block appears anywhere in it. Scaled to 8×15/100=1.2→1."
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "applies to RCTs only; this is a narrative review"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable to a secondary study"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "The source text states no follow-up duration for any survival claim, so no short follow-up can be quoted against it."
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 4,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "امتیاز DES این مقاله ۴ از ۱۰۰ است، در باند E (سطح پیش‌زمینه و نظر) برای پرسش THERAPY.",
+        "interpretation_fa": "این مقاله یک narrative review است. جستجوی آن فقط در PubMed انجام شده و پروتکل، معیار ورود و ارزیابی نظام‌مند کیفیت مطالعات ندارد، به همین دلیل امتیازش پایین است. ارزش اصلی آن یک چارچوب مفهومی است: طبقه‌بندی ریسک ferrule بر اساس ارتفاع، ضخامت عاج، محل دیواره‌ها و نیروی جانبی. نویسندگان این چارچوب را برای کمک به طرح درمان پیشنهاد کرده‌اند."
+      }
+    ],
+    "fidelity": [
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u1",
+            "claim_quote": "اثر فرول؛ نگاهی تازه به یک چالش قدیمی",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "heading only"
+          },
+          {
+            "id": "u2",
+            "claim_quote": "تاریخ انتشار: 2026-12-14",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "date"
+          },
+          {
+            "id": "u3",
+            "claim_quote": "آخرین بازبینی: 2026-12-14",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "date"
+          },
+          {
+            "id": "u4",
+            "claim_quote": "در اپیزود چهل‌وهفتم دنت‌کست، بخش اول مقاله‌ای مروری از British Dental Journal منتشرشده در سال ۲۰۱۰ را درباره‌ی اثر فرول (Ferrule Effect) مرور می‌کنیم.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "topic announcement / page's own scope"
+          },
+          {
+            "id": "u5",
+            "claim_quote": "معمولاً وقتی درباره‌ی فرول صحبت می‌کنیم، ذهنمان بیشتر به سمت ارتفاع عاج باقی‌مانده می‌رود.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "how the profession talks about the topic"
+          },
+          {
+            "id": "u6",
+            "claim_quote": "اما این مقاله یادآوری می‌کند که موضوع فرول فقط ارتفاع نیست و عوامل دیگری هم در میزان محافظت دندان نقش دارند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "A review of the literature based on a search in PubMed was performed\nlooking at the various components of the ferrule effect, with particular attention to some of the less explored dimensions\nthat infl uence the effectiveness of the ferrule when restoring severely broken down teeth.",
+            "source_ref": null,
+            "note": "«فقط» is used in negation («نه فقط»), so it widens rather than strengthens the claim and is judged by its proposition"
+          },
+          {
+            "id": "u7",
+            "claim_quote": "اصلاً فرول چه کاری انجام می‌دهد؟",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "heading only"
+          },
+          {
+            "id": "u8",
+            "claim_quote": "در دندان‌های درمان ریشه‌شده‌ای که با پست و کور بازسازی می‌شوند، پست می‌تواند نیروهایی ایجاد کند که به‌صورت اثر گوه‌ای (Wedging) به ریشه منتقل شوند و خطر شکستگی را افزایش دهند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Their use, however, may increase\nroot fracture due to excessive pressures\nduring insertion or because of lateral\nmovement of the post within the root, thus\nironically increasing the risk of root frac-\nture22,23 and treatment failure.24",
+            "source_ref": null,
+            "note": "hedge matches (may / می‌تواند); the source names insertion pressure and lateral post movement rather than the word 'wedging', which none of the five alteration kinds covers"
+          },
+          {
+            "id": "u9",
+            "claim_quote": "اینجاست که فرول اهمیت پیدا می‌کند.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "signpost: اینجاست که"
+          },
+          {
+            "id": "u10",
+            "claim_quote": "وقتی روکش، عاج باقی‌مانده در بالای فینیش‌لاین را مثل یک حلقه در بر می‌گیرد، از دندان در برابر شکستگی محافظت می‌کند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "It is\nin fact not the remaining tooth structure\nthat is the ‘ferrule’ but rather the actual\nbracing of the complete crown over the\ntooth structure that constitutes the ferrule\neffect, ie the protection of the remaining\ntooth structure against fracture.20",
+            "source_ref": null,
+            "note": "the earlier sentence about bracing by a cast restoration is narrower than 'crown', so this sentence governs"
+          },
+          {
+            "id": "u11",
+            "claim_quote": "یک نکته‌ی مهم هم وجود دارد: گاهی خود دیواره‌ی عاجی بین فینیش‌لاین و کور را فرول می‌نامیم، در حالی که فرول در واقع به دربرگرفته شدن این عاج توسط روکش اشاره دارد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "It is\nin fact not the remaining tooth structure\nthat is the ‘ferrule’ but rather the actual\nbracing of the complete crown over the\ntooth structure that constitutes the ferrule\neffect, ie the protection of the remaining\ntooth structure against fracture.20",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u12",
+            "claim_quote": "چیزی که از این رابطه ایجاد می‌شود، همان اثر فرول است.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "It is\nin fact not the remaining tooth structure\nthat is the ‘ferrule’ but rather the actual\nbracing of the complete crown over the\ntooth structure that constitutes the ferrule\neffect, ie the protection of the remaining\ntooth structure against fracture.20",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u13",
+            "claim_quote": "چه عواملی روی اثر فرول تأثیر دارند؟",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "heading only"
+          },
+          {
+            "id": "u14",
+            "claim_quote": "مقاله این عوامل را دو دسته می‌کند: عوامل مستقیم که به خود فرول و دندان مربوط‌اند، و عوامل غیرمستقیم که به پست و کور برمی‌گردند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Four direct factors (a-d) infl u-\nencing the ferrule were examined, as well\nas two additional indirect factors (e-f)\nthat may infl uence the functionality of\nthe ferrule:\na) Ferrule height\nb) Ferrule width\nc) Number of walls and ferrule location\nd) Type of tooth and the extent of lat-\neral loads\ne) Type of post\nf) Type of core material.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u15",
+            "claim_quote": "اولین عامل مستقیم که معمولاً به آن توجه می‌کنیم، ارتفاع فرول است.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Four direct factors (a-d) infl u-\nencing the ferrule were examined, as well\nas two additional indirect factors (e-f)\nthat may infl uence the functionality of\nthe ferrule:\na) Ferrule height\nb) Ferrule width\nc) Number of walls and ferrule location\nd) Type of tooth and the extent of lat-\neral loads\ne) Type of post\nf) Type of core material.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u16",
+            "claim_quote": "بر اساس مطالعات مرورشده در مقاله، یک میلی‌متر ارتفاع فرول مقاومت دندان به شکستگی را نسبت به حالتی که فرول وجود ندارد دو برابر کرده و حداقل قابل‌قبول به نظر می‌رسد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "A ferrule of 1 mm of vertical\nheight successfully doubled the resistance\nto fracture versus teeth without a ferrule,\nand appears to be the minimal acceptable\namount of ferrule height.10",
+            "source_ref": null,
+            "note": "hedge preserved (appears to / به نظر می‌رسد)"
+          },
+          {
+            "id": "u17",
+            "claim_quote": "بیشترین اثر محافظتی معمولاً در ارتفاع ۱.۵ تا ۲ میلی‌متر گزارش شده است و هرچه ارتفاع بیشتر باشد، محافظت هم بیشتر است.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Other studies\nhave shown the maximum benefi t to be\nachieved out of having 1.5-2 mm vertical\ntooth structure.9,19,26,28",
+            "source_ref": null,
+            "note": "second half matches 'What seems clear is that the greater the height of remaining tooth structure above the margin of the preparation, the better fracture resistance provided.'"
+          },
+          {
+            "id": "u18",
+            "claim_quote": "اما ارتفاع به‌تنهایی کافی نیست.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Clinically it is generally accepted that\nwalls are considered ‘too thin’ when they\nare less than 1 mm in thickness, such\nthat the minimal ferrule height is only\nof value if the remaining dentine has a\nminimal thickness of 1 mm.35-37",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u19",
+            "claim_quote": "ضخامت دیواره‌ی عاجی هم اهمیت دارد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Clinically it is generally accepted that\nwalls are considered ‘too thin’ when they\nare less than 1 mm in thickness, such\nthat the minimal ferrule height is only\nof value if the remaining dentine has a\nminimal thickness of 1 mm.35-37",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u20",
+            "claim_quote": "دیواره‌ای که کمتر از یک میلی‌متر ضخامت داشته باشد، چندان قابل اتکا نیست.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Clinically it is generally accepted that\nwalls are considered ‘too thin’ when they\nare less than 1 mm in thickness, such\nthat the minimal ferrule height is only\nof value if the remaining dentine has a\nminimal thickness of 1 mm.35-37",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u21",
+            "claim_quote": "در بعضی مطالعات، ضخامت دو میلی‌متر مقاومت بیشتری ایجاد کرده، هرچند نتایج پژوهش‌ها در این مورد کاملاً یکسان نیست.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The authors concluded that the\nthicker dentine of 2 mm increased the\nresistance to fracture, however, the pres-\nence of a cervical collar had no infl uence\non the point of failure.",
+            "source_ref": null,
+            "note": "the inconsistency half matches 'Some papers have implicated ... whereas other papers have excluded the width of shoulder preparation and crown margin as a significant factor.'"
+          },
+          {
+            "id": "u22",
+            "claim_quote": "عامل بعدی، تعداد و محل دیواره‌های باقی‌مانده است.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Four direct factors (a-d) infl u-\nencing the ferrule were examined, as well\nas two additional indirect factors (e-f)\nthat may infl uence the functionality of\nthe ferrule:\na) Ferrule height\nb) Ferrule width\nc) Number of walls and ferrule location\nd) Type of tooth and the extent of lat-\neral loads\ne) Type of post\nf) Type of core material.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u23",
+            "claim_quote": "اینکه عاج در تمام محیط دندان وجود داشته باشد یا فقط در یک سمت باقی مانده باشد، می‌تواند روی نتیجه تأثیر بگذارد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Various studies have demonstrated the\nsuperiority of a uniform all around fer-\nrule over a ferrule that varies in different\nparts of the tooth.41-43",
+            "source_ref": null,
+            "note": "a hedged generalization of a stated finding (F2-ii rule 1)"
+          },
+          {
+            "id": "u24",
+            "claim_quote": "البته محل این دیواره‌ها نسبت به جهت نیروهای واردشده هم مهم است.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In anterior teeth, where the\nload is generally bucco-lingual and lacks\nthe occluso-gingival force component,\nthe location of the wall becomes crucial.",
+            "source_ref": null,
+            "note": "the source also relates wall location to load direction for posterior teeth (proximal vs buccal/lingual walls), so the general claim covers groups the source addresses"
+          },
+          {
+            "id": "u25",
+            "claim_quote": "آخرین عامل مستقیم هم نوع دندان و میزان نیروهای لترال وارد بر آن است.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Four direct factors (a-d) infl u-\nencing the ferrule were examined, as well\nas two additional indirect factors (e-f)\nthat may infl uence the functionality of\nthe ferrule:\na) Ferrule height\nb) Ferrule width\nc) Number of walls and ferrule location\nd) Type of tooth and the extent of lat-\neral loads\ne) Type of post\nf) Type of core material.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u26",
+            "claim_quote": "وقتی فرول ۳۶۰ درجه نداریم چه کار کنیم؟",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "heading only"
+          },
+          {
+            "id": "u27",
+            "claim_quote": "در عمل همیشه نمی‌توانیم یک فرول کامل در تمام محیط دندان ایجاد کنیم.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In each\nof these examples it is common for only\na partial ferrule to remain after crown\npreparation.",
+            "source_ref": null,
+            "note": "«همیشه» is negated, not strengthening"
+          },
+          {
+            "id": "u28",
+            "claim_quote": "پوسیدگی، تخریب وسیع نسج دندان یا حتی نیازهای زیبایی ممکن است باعث شود فقط یک یا چند دیواره باقی بماند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Caries fre-\nquently affects some walls (primarily the\nproximal ones), but not others, and erosion\nand abrasion more commonly affect only the\nbuccal walls.",
+            "source_ref": null,
+            "note": "the aesthetics part matches 'tooth preparations aiming to achieve maximum aesthetics may result in remaining low and/or excessively thin buccal walls'"
+          },
+          {
+            "id": "u29",
+            "claim_quote": "به این وضعیت پارشیل فرول (Partial Ferrule) گفته می‌شود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In each\nof these examples it is common for only\na partial ferrule to remain after crown\npreparation.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u30",
+            "claim_quote": "در برخی مطالعات روی دندان‌های قدامی، حتی باقی ماندن فقط دیواره‌ی باکال با ارتفاع ۳ میلی‌متر هم نسبت به نبود فرول نتیجه‌ی بهتری داشته است.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "They concluded\nthat teeth with retained buccal dentine of\n3 mm height, but no other dentine walls\nremaining, had signifi cantly higher resist-\nance to fracture compared to the control.",
+            "source_ref": null,
+            "note": "The source reports this finding for anterior teeth (Al-Wahadni et al. 2002): buccal dentine of 3 mm, no other walls remaining, significantly higher fracture resistance than no ferrule. «فقط» restates the source's own exclusion («buccal surface alone», «no other dentine walls remaining»), so it is not HEDGE_REMOVED. The page's plural «برخی مطالعات» is noted: the source names one study for this specific finding. It also states the general finding that a non-uniform ferrule is superior to none. The general sentence is outranked by the specific one (F2-v step 2)."
+          },
+          {
+            "id": "u31",
+            "claim_quote": "البته مقاله به محدودیت‌های روش‌شناختی بعضی از این مطالعات هم اشاره می‌کند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "It should be noted, however, that even\nthough their study did not fi nd signifi cance\nin the location of a single missing wall on\nmandibular second premolars, this study\nwas performed using a static load from the\nbuccal direction which does not accurately\nrefl ect the clinical setting - neither the\ndirection of the load nor the nature of the\nload.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u32",
+            "claim_quote": "بنابراین در موارد مرزی باید با احتیاط تصمیم بگیریم.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "inference judged on its conclusion: the source never draws 'decide with caution in borderline cases' from the methodological limits of these studies. Its nearest sentences ('a clinical decision needs to weigh the benefits vs. the risks', 'a risk-benefit analysis must be done') state a different predicate. Searched Part 1c, Part 3b and 3e and the conclusion"
+          },
+          {
+            "id": "u33",
+            "claim_quote": "دندان قدامی با خلفی فرق دارد",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "heading only"
+          },
+          {
+            "id": "u34",
+            "claim_quote": "یکی دیگر از نکات جالب مقاله، تفاوت الگوی نیرو در دندان‌های قدامی و خلفی است.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "importance judgment announcing content stated in the following units"
+          },
+          {
+            "id": "u35",
+            "claim_quote": "در دندان‌های قدامی، نیروهای لترال و غیرمحوری اهمیت بیشتری دارند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "An analysis of force distribution in dif-\nferent teeth shows that anterior teeth are\nloaded non-axially and posterior teeth\nin normal function have the majority of\nthe load in an occluso-gingival direction.",
+            "source_ref": null,
+            "note": "a claim distinguishing anterior from posterior teeth, judged on the difference, which the source reports"
+          },
+          {
+            "id": "u36",
+            "claim_quote": "در دندان‌های خلفی، در شرایط طبیعی فانکشن، نیروها بیشتر در راستای محور طولی دندان وارد می‌شوند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "An analysis of force distribution in dif-\nferent teeth shows that anterior teeth are\nloaded non-axially and posterior teeth\nin normal function have the majority of\nthe load in an occluso-gingival direction.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u37",
+            "claim_quote": "اما این به معنی بی‌اهمیت بودن نیروهای لترال در دندان‌های خلفی نیست.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In group function\nsituations, and when cusps are high, the\nlateral vector may be signifi cant.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u38",
+            "claim_quote": "تداخلات اکلوزالی و پارافانکشن می‌توانند همین نیروها را به عامل مخربی برای دندان تبدیل کنند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Literature reviews by Torbjorner and\nFransson44,45 concluded that favourable\nocclusal prosthesis design is probably more\nimportant for survival of structurally com-\npromised endodontic treated teeth than is\nthe type of post used, as non-desirable\nforces introduced by way of an inter-\nference on the restoration are a risk for\nfatigue fracture of teeth.",
+            "source_ref": null,
+            "note": "the parafunction half matches the recommendation to review functional and parafunctional forces 'as these will influence the success of the final restoration'"
+          },
+          {
+            "id": "u39",
+            "claim_quote": "به همین دلیل، کنترل اکلوژن و توجه به طراحی اکلوزال می‌تواند نقش مهمی در پیش‌آگهی این دندان‌ها داشته باشد؛ گاهی حتی مهم‌تر از انتخاب نوع پست.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Literature reviews by Torbjorner and\nFransson44,45 concluded that favourable\nocclusal prosthesis design is probably more\nimportant for survival of structurally com-\npromised endodontic treated teeth than is\nthe type of post used, as non-desirable\nforces introduced by way of an inter-\nference on the restoration are a risk for\nfatigue fracture of teeth.",
+            "source_ref": null,
+            "note": "the source ranks the same items, and the claim's hedge (می‌تواند / گاهی) is no firmer than 'probably'"
+          },
+          {
+            "id": "u40",
+            "claim_quote": "پست و کور هم بخشی از ماجرا هستند",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "heading only"
+          },
+          {
+            "id": "u41",
+            "claim_quote": "دو عامل غیرمستقیم مقاله، نوع پست و ماده‌ی مورد استفاده برای کور هستند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Four direct factors (a-d) infl u-\nencing the ferrule were examined, as well\nas two additional indirect factors (e-f)\nthat may infl uence the functionality of\nthe ferrule:\na) Ferrule height\nb) Ferrule width\nc) Number of walls and ferrule location\nd) Type of tooth and the extent of lat-\neral loads\ne) Type of post\nf) Type of core material.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u42",
+            "claim_quote": "برای مثال، پست فلزی ریختگی و فایبر پست همراه با کور کامپوزیتی رفتار یکسانی ندارند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Overall, fi bre\nreinforced composite posts have shown\npositive results when compared to metal\nposts.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u43",
+            "claim_quote": "همچنین باید به تفاوت مواد باندشونده به نسج دندان با موادی مثل آمالگام که باند ایجاد نمی‌کنند توجه کرد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Composite\nresin with a dentine bonding agent has\nfrequently been implicated as a material\nthat can strengthen the tooth and rein-\nforce cusps compared to amalgam.65-68",
+            "source_ref": null,
+            "note": "instruction judged on the reported difference (F2-iii way 2)"
+          },
+          {
+            "id": "u44",
+            "claim_quote": "البته هر کدام از این گزینه‌ها مزایا و محدودیت‌های خودش را دارد و انتخاب بین آن‌ها را نمی‌توان جدا از شرایط واقعی دندان انجام داد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Despite their signifi cantly lower load\nbearing values, their performance is con-\nsidered favourable because failure of this\ntype of post seems to be protective of the\nremaining tooth structure by displaying a\nmore favourable failure pattern, with vir-\ntually no root fracture.57-60",
+            "source_ref": null,
+            "note": "the 'choice depends on the tooth' half is a neighbouring proposition to the source's situation-dependent statements (no clear guidelines on when one post type is favourable), so it is noted, not scored"
+          },
+          {
+            "id": "u45",
+            "claim_quote": "جمع‌بندی",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "heading only"
+          },
+          {
+            "id": "u46",
+            "claim_quote": "نکته‌ی اصلی این مقاله این است که اثر فرول را نباید فقط با یک عدد، یعنی ارتفاع عاج باقی‌مانده، ارزیابی کنیم.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "This article aims to rethink ferrule by looking at other aspects of this\naccepted concept, and proposes a paradigm shift in the way it is thought of and utilised.",
+            "source_ref": null,
+            "note": "«فقط» is negated, not strengthening"
+          },
+          {
+            "id": "u47",
+            "claim_quote": "ضخامت دیواره‌ها، تعداد و موقعیت آن‌ها، نوع دندان و نیروهای اکلوزالی هم در میزان اثر محافظتی فرول نقش دارند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In addition to the traditionally accepted\nconsideration of ensuring adequate ferrule\nheight, the additional aspects that the lit-\nerature supports to be incorporated when\nrestoring teeth are: a) the width of remain-\ning dentine, b) the number of walls remain-\ning and their location and c) the type of\ntooth and the lateral load on that tooth.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u48",
+            "claim_quote": "ادامه‌ی این مقاله را در اپیزودهای بعدی مرور می‌کنیم.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "page's own scope"
+          },
+          {
+            "id": "u49",
+            "claim_quote": "محتوای این صفحه برای استفادهٔ آموزشی دندان‌پزشکان و دانشجویان دندان‌پزشکی تهیه شده است.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "page's own scope"
+          },
+          {
+            "id": "u50",
+            "claim_quote": "منبع علمی:",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "label"
+          },
+          {
+            "id": "u51",
+            "claim_quote": "Anna Jotkowitz",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "author name"
+          }
+        ],
+        "counts": {
+          "matches": 33,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 1,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 17
+        },
+        "assessable": 33,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "A classifi cation sys- tem has been recommended so that teeth can be allotted into groups and alternate treatment decisions can be made based on the risk status of the particular tooth.",
+        "fact_fa": "از ۳۳ ادعایی که منبع به آن پرداخته‌اند، ۳۳ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      }
+    ]
+  },
+  "episodes/episode-47": {
+    "scored_at": "2026-12-14",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Rethinking ferrule – a new approach to an old dilemma",
+          "authors": "A. Jotkowitz, N. Samet",
+          "year": 2010,
+          "journal": "British Dental Journal 209(1):25-33",
+          "doi": "10.1038/sj.bdj.2010.580"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 15,
+          "anchor": "narrative literature review with a single-database search and a derived risk classification (THERAPY narrative review row, 15)",
+          "evidence_quote": "A review of the literature based on a search in PubMed was performed"
+        },
+        "q_method": {
+          "tool": "AMSTAR-2",
+          "domains": [
+            {
+              "domain": "protocol registered before commencement",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "Read the abstract, Introduction (aims), Part 1 to Part 3 and the Conclusion. None of them mentions a protocol, a registration or a PROSPERO record, and no registration or protocol wording appears anywhere in the text."
+            },
+            {
+              "domain": "adequacy of the literature search",
+              "rating": "high",
+              "evidence_quote": "A review of the literature based on a search in PubMed was performed",
+              "note": "3b-i threshold: fewer than 2 bibliographic databases. PubMed is the only database named."
+            },
+            {
+              "domain": "justification for excluding individual studies",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "3b-iii: both (a) and (b) are missing. (a) No screening account with counts and no flow diagram. (b) No inclusion or exclusion criteria. Searched the abstract, Introduction and Part 1 for records, screening, eligibility, inclusion or exclusion wording and found none."
+            },
+            {
+              "domain": "risk of bias assessment of included studies",
+              "rating": "some_concerns",
+              "evidence_quote": "was performed using a static load from the",
+              "note": "There is no systematic appraisal step. The paper does give an ad hoc critique of individual studies' methods (load direction, in vitro tooth type), so the domain is addressed only partially."
+            },
+            {
+              "domain": "appropriateness of meta-analytical methods",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "Read the abstract, Part 1 and the Conclusion. No synthesis or statistical pooling method is described anywhere. The Conclusion's word 'pooled' describes a narrative collation, not a stated method."
+            },
+            {
+              "domain": "assessment of publication bias",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "No publication bias, small-study effect or funnel wording anywhere in the text. Methods, Part 1 and the Conclusion were read."
+            }
+          ],
+          "multiplier": 0.3
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 1,
+            "evidence_quote": "",
+            "note": "Read the affiliations and correspondence block, the 'Refereed Paper / Accepted' line, the Conclusion and the reference list. No conflict-of-interest, competing interest or funding declaration was found. The supplied text ends inside the reference list, but no declaration block appears anywhere in it. Scaled to 8×15/100=1.2→1."
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "applies to RCTs only; this is a narrative review"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable to a secondary study"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "The source text states no follow-up duration for any survival claim, so no short follow-up can be quoted against it."
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 4,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "امتیاز DES این مقاله ۴ از ۱۰۰ است، در باند E (سطح پیش‌زمینه و نظر) برای پرسش THERAPY.",
+        "interpretation_fa": "این مقاله یک narrative review است. جستجوی آن فقط در PubMed انجام شده و پروتکل، معیار ورود و ارزیابی نظام‌مند کیفیت مطالعات ندارد، به همین دلیل امتیازش پایین است. ارزش اصلی آن یک چارچوب مفهومی است: طبقه‌بندی ریسک ferrule بر اساس ارتفاع، ضخامت عاج، محل دیواره‌ها و نیروی جانبی. نویسندگان این چارچوب را برای کمک به طرح درمان پیشنهاد کرده‌اند."
+      }
+    ]
   }
 }

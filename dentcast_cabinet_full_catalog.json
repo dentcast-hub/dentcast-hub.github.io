@@ -94742,7 +94742,8 @@
       "key_finding": "PubMed-based literature review of ferrule effect components (width, partial ferrule, tooth type, lateral loads, 2 mm height rule), deriving a risk-assessment classification of teeth by achievable ferrule effectiveness.",
       "clinical_bottom_line": "Offers a ferrule-based risk classification to aid prognosis; the authors note that evidence on restoring extensively destroyed endodontically treated teeth is deficient.",
       "linked_episodes": [
-        "insight/insight-64"
+        "insight/insight-64",
+        "notecast/episode-47"
       ],
       "drive_link": "",
       "status": "linked",
