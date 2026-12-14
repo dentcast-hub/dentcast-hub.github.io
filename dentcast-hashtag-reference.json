@@ -547,7 +547,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 72,
+   "count": 73,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -620,7 +620,8 @@
     "chairside/chairside-73",
     "chairside/chairside-74",
     "chairside/chairside-75",
-    "chairside/chairside-76"
+    "chairside/chairside-76",
+    "chairside/chairside-77"
    ]
   },
   {
@@ -728,7 +729,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 61,
+   "count": 62,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -790,7 +791,8 @@
     "chairside/chairside-73",
     "chairside/chairside-74",
     "chairside/chairside-75",
-    "chairside/chairside-76"
+    "chairside/chairside-76",
+    "chairside/chairside-77"
    ]
   },
   {
@@ -2092,6 +2094,51 @@
    ]
   },
   {
+   "key": "تشخیص_افتراقی",
+   "tag": "#تشخیص_افتراقی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "رسیدن به علت با رد کردن گزینه‌های رقیب، نه با تأیید مستقیم اولین حدس.",
+   "use_when": "مقاله چند علت محتمل را کنار هم بگذارد و یکی‌یکی ردشان کند.",
+   "aliases": [
+    "differential diagnosis",
+    "افتراق تشخیصی",
+    "ddx",
+    "دیفرنشیال دیاگنوز",
+    "تشخیص های افتراقی"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 25,
+   "content_ids": [
+    "episodes/episode-117",
+    "episodes/episode-119",
+    "dentai/dentai-1",
+    "insight/insight-9",
+    "insight/insight-11",
+    "photocast/episode-1",
+    "episodes/episode-152",
+    "insight/insight-23",
+    "insight/insight-25",
+    "dentai/dentai-13",
+    "dentai/dentai-14",
+    "chairside/chairside-7",
+    "insight/insight-43",
+    "chairside/chairside-18",
+    "insight/insight-45",
+    "chairside/chairside-27",
+    "chairside/chairside-28",
+    "sharehub/share-12",
+    "chairside/chairside-29",
+    "chairside/chairside-45",
+    "episodes/episode-163",
+    "chairside/chairside-57",
+    "episodes/episode-164",
+    "chairside/chairside-61",
+    "chairside/chairside-77"
+   ]
+  },
+  {
    "key": "سواد_هوش_مصنوعی",
    "tag": "#سواد_هوش_مصنوعی",
    "domain": "ai",
@@ -2142,50 +2189,6 @@
     "dentai/promptologist/prompt7-1",
     "dentai/promptologist/prompt7-2",
     "dentai/promptologist/prompt-append2-1"
-   ]
-  },
-  {
-   "key": "تشخیص_افتراقی",
-   "tag": "#تشخیص_افتراقی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "رسیدن به علت با رد کردن گزینه‌های رقیب، نه با تأیید مستقیم اولین حدس.",
-   "use_when": "مقاله چند علت محتمل را کنار هم بگذارد و یکی‌یکی ردشان کند.",
-   "aliases": [
-    "differential diagnosis",
-    "افتراق تشخیصی",
-    "ddx",
-    "دیفرنشیال دیاگنوز",
-    "تشخیص های افتراقی"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 24,
-   "content_ids": [
-    "episodes/episode-117",
-    "episodes/episode-119",
-    "dentai/dentai-1",
-    "insight/insight-9",
-    "insight/insight-11",
-    "photocast/episode-1",
-    "episodes/episode-152",
-    "insight/insight-23",
-    "insight/insight-25",
-    "dentai/dentai-13",
-    "dentai/dentai-14",
-    "chairside/chairside-7",
-    "insight/insight-43",
-    "chairside/chairside-18",
-    "insight/insight-45",
-    "chairside/chairside-27",
-    "chairside/chairside-28",
-    "sharehub/share-12",
-    "chairside/chairside-29",
-    "chairside/chairside-45",
-    "episodes/episode-163",
-    "chairside/chairside-57",
-    "episodes/episode-164",
-    "chairside/chairside-61"
    ]
   },
   {
@@ -3009,6 +3012,45 @@
    ]
   },
   {
+   "key": "کشیدن_دندان",
+   "tag": "#کشیدن_دندان",
+   "domain": null,
+   "words": 2,
+   "definition": "تصمیم به خارج کردن دندان.",
+   "use_when": "مقاله بین حفظ و کشیدن انتخاب کند.",
+   "aliases": [
+    "اکستراکشن",
+    "extraction",
+    "اکسترکشن",
+    "خارج کردن دندان",
+    "tooth extraction",
+    "دندان کشیدن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 18,
+   "content_ids": [
+    "episodes/episode-150-2",
+    "episodes/episode-151",
+    "insight/insight-7",
+    "episodes/episode-152",
+    "episodes/episode-153",
+    "chairside/chairside-4",
+    "chairside/chairside-13",
+    "chairside/chairside-14",
+    "chairside/chairside-16",
+    "chairside/chairside-21",
+    "sharehub/share-12",
+    "chairside/chairside-30",
+    "chairside/chairside-33",
+    "sharehub/share-19",
+    "insight/insight-89",
+    "insight/insight-93",
+    "chairside/chairside-76",
+    "chairside/chairside-77"
+   ]
+  },
+  {
    "key": "اوردنچر",
    "tag": "#اوردنچر",
    "domain": "clinical",
@@ -3162,44 +3204,6 @@
     "dentcast-plus/video-15",
     "dentcast-plus/video-16",
     "dentcast-plus/video-17"
-   ]
-  },
-  {
-   "key": "کشیدن_دندان",
-   "tag": "#کشیدن_دندان",
-   "domain": null,
-   "words": 2,
-   "definition": "تصمیم به خارج کردن دندان.",
-   "use_when": "مقاله بین حفظ و کشیدن انتخاب کند.",
-   "aliases": [
-    "اکستراکشن",
-    "extraction",
-    "اکسترکشن",
-    "خارج کردن دندان",
-    "tooth extraction",
-    "دندان کشیدن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 17,
-   "content_ids": [
-    "episodes/episode-150-2",
-    "episodes/episode-151",
-    "insight/insight-7",
-    "episodes/episode-152",
-    "episodes/episode-153",
-    "chairside/chairside-4",
-    "chairside/chairside-13",
-    "chairside/chairside-14",
-    "chairside/chairside-16",
-    "chairside/chairside-21",
-    "sharehub/share-12",
-    "chairside/chairside-30",
-    "chairside/chairside-33",
-    "sharehub/share-19",
-    "insight/insight-89",
-    "insight/insight-93",
-    "chairside/chairside-76"
    ]
   },
   {
@@ -4077,6 +4081,46 @@
    ]
   },
   {
+   "key": "گیر_غذایی",
+   "tag": "#گیر_غذایی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "گیر کردنِ غذا در فضای بین‌دندانی.",
+   "use_when": "مقاله گیر غذایی را نشانه یا پیامدِ یک تصمیم بداند.",
+   "aliases": [
+    "food impaction",
+    "گیر کردن غذا",
+    "ایمپکشن غذا",
+    "فود ایمپکشن",
+    "ایمپکشن غذایی",
+    "گیر مواد غذایی",
+    "food trapping",
+    "فودایمپکشن"
+   ],
+   "variants": [
+    "#Food_Impaction"
+   ],
+   "co_tags": [
+    "#Food_Impaction"
+   ],
+   "count": 13,
+   "content_ids": [
+    "episodes/episode-121-1",
+    "insight/insight-7",
+    "episodes/episode-159",
+    "chairside/chairside-28",
+    "chairside/chairside-37",
+    "insight/insight-73",
+    "chairside/chairside-50",
+    "episodes/episode-163",
+    "chairside/chairside-55",
+    "episodes/episode-164",
+    "insight/insight-122",
+    "chairside/chairside-62",
+    "chairside/chairside-77"
+   ]
+  },
+  {
    "key": "cad_cam",
    "tag": "#CAD_CAM",
    "domain": "clinical",
@@ -4396,45 +4440,6 @@
     "metanotes/meta-14",
     "chairside/chairside-32",
     "sharehub/share-66"
-   ]
-  },
-  {
-   "key": "گیر_غذایی",
-   "tag": "#گیر_غذایی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "گیر کردنِ غذا در فضای بین‌دندانی.",
-   "use_when": "مقاله گیر غذایی را نشانه یا پیامدِ یک تصمیم بداند.",
-   "aliases": [
-    "food impaction",
-    "گیر کردن غذا",
-    "ایمپکشن غذا",
-    "فود ایمپکشن",
-    "ایمپکشن غذایی",
-    "گیر مواد غذایی",
-    "food trapping",
-    "فودایمپکشن"
-   ],
-   "variants": [
-    "#Food_Impaction"
-   ],
-   "co_tags": [
-    "#Food_Impaction"
-   ],
-   "count": 12,
-   "content_ids": [
-    "episodes/episode-121-1",
-    "insight/insight-7",
-    "episodes/episode-159",
-    "chairside/chairside-28",
-    "chairside/chairside-37",
-    "insight/insight-73",
-    "chairside/chairside-50",
-    "episodes/episode-163",
-    "chairside/chairside-55",
-    "episodes/episode-164",
-    "insight/insight-122",
-    "chairside/chairside-62"
    ]
   },
   {
@@ -6949,6 +6954,37 @@
    ]
   },
   {
+   "key": "کانتکت_پروگزیمال",
+   "tag": "#کانتکت_پروگزیمال",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "خودِ تماس بین دو دندان مجاور، به‌عنوان یک ساختار.",
+   "use_when": "مقاله درباره‌ی شکل، محل یا شدتِ کانتکت پروگزیمال باشد.",
+   "aliases": [
+    "تماس پروگزیمالی",
+    "کنتاکت مجاور",
+    "proximal contact",
+    "پروگزیمال کانتکت",
+    "interproximal contact",
+    "تماس بین دندانی",
+    "کانتکت اینترپروگزیمال",
+    "کانتکت بین دندانی",
+    "کنتاکت پروگزیمال"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "metanotes/meta-12",
+    "episodes/episode-159",
+    "insight/insight-73",
+    "episodes/episode-163",
+    "episodes/episode-164",
+    "metanotes/meta-25",
+    "chairside/chairside-77"
+   ]
+  },
+  {
    "key": "کتاب_لینکویچیوس",
    "tag": "#کتاب_لینکویچیوس",
    "domain": "clinical",
@@ -7843,36 +7879,6 @@
     "insight/insight-58",
     "insight/insight-86",
     "chairside/chairside-54"
-   ]
-  },
-  {
-   "key": "کانتکت_پروگزیمال",
-   "tag": "#کانتکت_پروگزیمال",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "خودِ تماس بین دو دندان مجاور، به‌عنوان یک ساختار.",
-   "use_when": "مقاله درباره‌ی شکل، محل یا شدتِ کانتکت پروگزیمال باشد.",
-   "aliases": [
-    "تماس پروگزیمالی",
-    "کنتاکت مجاور",
-    "proximal contact",
-    "پروگزیمال کانتکت",
-    "interproximal contact",
-    "تماس بین دندانی",
-    "کانتکت اینترپروگزیمال",
-    "کانتکت بین دندانی",
-    "کنتاکت پروگزیمال"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "metanotes/meta-12",
-    "episodes/episode-159",
-    "insight/insight-73",
-    "episodes/episode-163",
-    "episodes/episode-164",
-    "metanotes/meta-25"
    ]
   },
   {
@@ -10715,6 +10721,33 @@
    ]
   },
   {
+   "key": "مولر_سوم",
+   "tag": "#مولر_سوم",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "دندان عقل.",
+   "use_when": "مقاله تصمیمش مختصِ دندان عقل باشد.",
+   "aliases": [
+    "دندان عقل",
+    "third molar",
+    "wisdom tooth",
+    "مولار سوم",
+    "ترد مولار",
+    "wisdom teeth",
+    "دندان هشت",
+    "دندان ۸"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "insight/insight-8",
+    "insight/insight-41",
+    "insight/insight-45",
+    "chairside/chairside-77"
+   ]
+  },
+  {
    "key": "موک_آپ",
    "tag": "#موک_آپ",
    "domain": null,
@@ -12507,32 +12540,6 @@
     "insight/insight-19",
     "insight/insight-38",
     "chairside/chairside-71"
-   ]
-  },
-  {
-   "key": "مولر_سوم",
-   "tag": "#مولر_سوم",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "دندان عقل.",
-   "use_when": "مقاله تصمیمش مختصِ دندان عقل باشد.",
-   "aliases": [
-    "دندان عقل",
-    "third molar",
-    "wisdom tooth",
-    "مولار سوم",
-    "ترد مولار",
-    "wisdom teeth",
-    "دندان هشت",
-    "دندان ۸"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "insight/insight-8",
-    "insight/insight-41",
-    "insight/insight-45"
    ]
   },
   {
