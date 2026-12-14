@@ -20969,5 +20969,39 @@
       "secondary": [],
       "subtopic": "extraction-vs-preservation"
     }
+  },
+  {
+    "type": "notecast",
+    "id": "47",
+    "title": "اثر فرول؛ نگاهی تازه به یک چالش قدیمی",
+    "caption": "خلاصه‌ای از دنت‌کست بر اساس مقالهٔ مروری Jotkowitz و همکاران (۲۰۱۰) در British Dental Journal؛ عوامل مستقیم و غیرمستقیم اثر فرول، از ارتفاع و ضخامت دیواره‌ی عاجی تا پارشیل فرول و نیروهای لترال.",
+    "hashtags": [
+      "#خلاصه_اپیزود",
+      "#فرول",
+      "#پست_و_کور",
+      "#دندان_اندوشده",
+      "#دیواره_نازک",
+      "#نبود_فرول",
+      "#تداخل_اکلوزالی",
+      "#پارافانکشن"
+    ],
+    "keywords": [
+      "ferrule effect",
+      "ferrule height",
+      "ferrule width",
+      "dentine wall thickness",
+      "partial ferrule",
+      "post and core",
+      "wedging effect",
+      "lateral loads",
+      "endodontically treated teeth",
+      "rethinking ferrule"
+    ],
+    "url": "/notecast/episode-47.html",
+    "pillar": {
+      "primary": "fixed-pros",
+      "secondary": [],
+      "subtopic": "post-and-core"
+    }
   }
 ]

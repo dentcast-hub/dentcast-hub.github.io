@@ -4,7 +4,7 @@ Semantic progress and evidence; current Git facts are read from Git.
 - Schema: publish-handoff-v3
 - Content: "notecast/episode-47"
 - Status: in_progress
-- Next canonical step: "C.4.7"
+- Next canonical step: "C.6"
 - Blocker: null
 
 The structured record preserves semantic decisions, approvals, scientific results, step outcomes and external actions.
@@ -340,23 +340,135 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
         "status": "completed"
       },
       {
-        "evidence": [],
+        "evidence": [
+          "4.7: candidates ferrule-effect (6/5 over cap), post-and-core (6/5), fiber-post (5/5 at cap); none in --glossary-room list; 0 links written"
+        ],
         "id": "C.4.7",
         "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.7-b",
+        "module": "05-semantic-linking.md",
+        "reason": "glossary-publish-only back-link step",
+        "status": "skipped"
+      },
+      {
+        "evidence": [
+          "4.8 applied: \u0627\u062b\u0631 \u0641\u0631\u0648\u0644->/glossary/ferrule-effect.html, \u067e\u0633\u062a \u0648 \u06a9\u0648\u0631->/glossary/post-and-core.html, \u0641\u0627\u06cc\u0628\u0631 \u067e\u0633\u062a->/glossary/fiber-post.html (first occurrence, glossary-link class). Skipped borderline: \u00ab\u0627\u067e\u06cc\u0632\u0648\u062f\u0647\u0627\u06cc \u0628\u0639\u062f\u06cc\u00bb (plural, unspecific; siblings go to 4.9), \u067e\u0627\u0631\u0634\u06cc\u0644 \u0641\u0631\u0648\u0644 (no term page), \u0627\u06a9\u0644\u0648\u0698\u0646 (general use)"
+        ],
+        "id": "C.4.8",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "4.9: 3 links before (2 nav + audio) -> added sibling parts episodes/episode-48 \u00ab\u0641\u0631\u0648\u0644 \u2013 \u0628\u062e\u0634 \u062f\u0648\u0645\u00bb, episodes/episode-49 \u00ab\u0641\u0631\u0648\u0644 \u2013 \u0628\u062e\u0634 \u0633\u0648\u0645\u00bb; now 5/5 at cap. Not added (cap): insight-64 (same paper), chairside-27, insight-4, insight-7"
+        ],
+        "id": "C.4.9",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "4.11: 6 DefinedTerms #flashcards-c1..c6, all source faq (idx 0,1,2,3,5,6), rewritten as concept cards; faq 4 (posterior lateral forces, decision-shaped) skipped"
+        ],
+        "id": "C.4.11",
+        "module": "07-flashcards-and-quiz.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "4.12: 7 FAQ in plus/faq-corpus.json; 4 binary (q1 \u062e\u06cc\u0631, q3 \u062e\u06cc\u0631, q4 \u0628\u0644\u0647, q5 \u062e\u06cc\u0631) verdict-first; 3 open; no deixis. 4.12-\u0628: written at 5.6"
+        ],
+        "id": "C.4.12",
+        "module": "07-flashcards-and-quiz.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.14",
+        "module": "09-challenge.md",
+        "reason": "ordinary post, not a Challenge (Question 4.9)",
+        "status": "skipped"
+      },
+      {
+        "evidence": [
+          "5.0 questions: \u00ab\u0641\u0631\u0648\u0644 \u0686\u0646\u062f \u0645\u06cc\u0644\u06cc\u200c\u0645\u062a\u0631 \u06a9\u0627\u0641\u06cc\u0647\u061f\u00bb \u00ab\u062f\u06cc\u0648\u0627\u0631\u0647 \u0646\u0627\u0632\u06a9\u200c\u062a\u0631 \u0627\u0632 \u06f1 \u0645\u06cc\u0644 \u0641\u0631\u0648\u0644 \u062d\u0633\u0627\u0628 \u0645\u06cc\u0634\u0647\u061f\u00bb \u00ab\u067e\u0627\u0631\u0634\u06cc\u0644 \u0641\u0631\u0648\u0644 \u0628\u0647\u062a\u0631 \u0627\u0632 \u0647\u06cc\u0686\u06cc\u0647\u061f\u00bb \u00abpartial ferrule \u0642\u062f\u0627\u0645\u06cc\u00bb \u00ab\u0627\u06a9\u0644\u0648\u0698\u0646 \u0631\u0648\u06cc \u062f\u0646\u062f\u0627\u0646 \u067e\u0633\u062a\u200c\u062f\u0627\u0631\u00bb. Reused 8 canonical tags, 0 minted: #\u062e\u0644\u0627\u0635\u0647_\u0627\u067e\u06cc\u0632\u0648\u062f(series) #\u0641\u0631\u0648\u0644 #\u067e\u0633\u062a_\u0648_\u06a9\u0648\u0631 #\u062f\u0646\u062f\u0627\u0646_\u0627\u0646\u062f\u0648\u0634\u062f\u0647 (umbrella/mid) #\u062f\u06cc\u0648\u0627\u0631\u0647_\u0646\u0627\u0632\u06a9(\u00ab\u062f\u06cc\u0648\u0627\u0631\u0647\u200c\u0627\u06cc \u06a9\u0647 \u06a9\u0645\u062a\u0631 \u0627\u0632 \u06cc\u06a9 \u0645\u06cc\u0644\u06cc\u200c\u0645\u062a\u0631\u2026\u00bb) #\u0646\u0628\u0648\u062f_\u0641\u0631\u0648\u0644(decision: \u00ab\u2026\u0646\u0633\u0628\u062a \u0628\u0647 \u0646\u0628\u0648\u062f \u0641\u0631\u0648\u0644 \u0646\u062a\u06cc\u062c\u0647\u200c\u06cc \u0628\u0647\u062a\u0631\u06cc\u2026\u00bb) #\u062a\u062f\u0627\u062e\u0644_\u0627\u06a9\u0644\u0648\u0632\u0627\u0644\u06cc/#\u067e\u0627\u0631\u0627\u0641\u0627\u0646\u06a9\u0634\u0646(\u00ab\u062a\u062f\u0627\u062e\u0644\u0627\u062a \u0627\u06a9\u0644\u0648\u0632\u0627\u0644\u06cc \u0648 \u067e\u0627\u0631\u0627\u0641\u0627\u0646\u06a9\u0634\u0646 \u0645\u06cc\u200c\u062a\u0648\u0627\u0646\u0646\u062f\u2026\u00bb). --reach REACHABLE (#\u0646\u0628\u0648\u062f_\u0641\u0631\u0648\u0644 3/3, #\u062a\u062f\u0627\u062e\u0644_\u0627\u06a9\u0644\u0648\u0632\u0627\u0644\u06cc 4/4). --sync + --check OK. Paper P2108 reachable byTag[\u0641\u0631\u0648\u0644] position 3 (no bridge edit); build_cabinet_papers rebuilt (linked_episodes change), --check OK"
+        ],
+        "id": "C.5.0",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "brain entry notecast id 47 appended at array end; key set = notecast 46; pillar fixed-pros/post-and-core"
+        ],
+        "id": "C.5",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "pillar fixed-pros/post-and-core in live PILLARS; capsule /pillar/fixed-pros/ matches"
+        ],
+        "id": "C.5.5",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "pathways: post-and-core after episodes/episode-47 (twin, index 24); biomimetic after episodes/episode-49 (series end; tool refused inside run). Not placed: fixed-pros, treatment-planning (would be 3rd full pathway). coverage 1.52/item (baseline 1.38). 4.12-\u0628: 3 founder-approved questions written r-11aea022 r-b057e350 r-7fc7d49d; validate_exam_questions 0 errors"
+        ],
+        "id": "C.5.6",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "bundle-post-core: \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f4 twin: episodes/episode-47 already in bundle)"
+        ],
+        "id": "C.5.6-b",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.6",
+        "module": "11-build-and-version.md",
         "reason": null,
         "status": "started"
       }
     ],
     "target_paths": [
+      "dentcast-brain.json",
+      "dentcast-hashtag-reference.json",
       "dentcast_cabinet_full_catalog.json",
       "episodes/episode-47.html",
+      "index.html",
       "notecast/episode-47.html",
       "notecast/index.html",
-      "plus/des-scores.json"
+      "plus/cabinet-papers.json",
+      "plus/cabinet-search.json",
+      "plus/des-scores.json",
+      "plus/exam-questions.json",
+      "plus/faq-corpus.json",
+      "plus/pathways.json"
     ]
   },
   "reconciliation": {
-    "note": "Index-only refresh after staging delivery paths: dentcast_cabinet_full_catalog.json, episodes/episode-47.html, notecast/episode-47.html, notecast/index.html, plus/des-scores.json"
+    "note": "Index-only refresh after staging delivery paths: dentcast-brain.json, dentcast-hashtag-reference.json, dentcast_cabinet_full_catalog.json, episodes/episode-47.html, index.html, notecast/episode-47.html, notecast/index.html, plus/cabinet-papers.json, plus/cabinet-search.json, plus/des-scores.json, plus/exam-questions.json, plus/faq-corpus.json, plus/pathways.json"
   },
   "schema": "publish-handoff-v3"
 }
