@@ -1,0 +1,155 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "chairside",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "درگیری فورکیشن دندان ۶ در بیمار دیابتی؛ ایمپلنت یا حفظ دندان؟",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "دندان ۶ بالا درگیری فورکیشن داشت و همین درگیری مجوز کشیدن و ایمپلنت را می‌داد، اما بیمار دیابتی بود و هنوز HbA1c را بررسی نکرده بود. تصمیم به نتیجه‌ی HbA1c گره خورد: اگر دیابت کنترل‌شده باشد ایمپلنت، و اگر نباشد حفظ دندان با روکش.",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-periapical-upper-6-7-gap.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "رادیوگرافی پری‌اپیکال دندان‌های ۶ و ۷ فک بالا با ترمیم‌های وسیع و فاصله‌ی بین دو دندان",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۱. رادیوگرافی دندان‌های ۶ و ۷ فک بالا و فاصله‌ی بین آن‌ها.",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ویزیت",
+   "#کیس_بالینی",
+   "#فورکا",
+   "#حفظ_دندان",
+   "#کشیدن_دندان",
+   "#کنترل_قند_خون",
+   "#دیابت",
+   "#اورهنگ"
+  ],
+  "from": "07-ورودی‌ها.md:21"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "treatment-planning",
+   "subtopic": "extraction-vs-preservation",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:12"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک ویزیت با عنوانِ «درگیری فورکیشن دندان ۶ در بیمار دیابتی؛ ایمپلنت یا حفظ دندان؟» منتشر شد",
+   "link_phrase": "درگیری فورکیشن دندان ۶ در بیمار دیابتی؛ ایمپلنت یا حفظ دندان؟"
+  },
+  "from": "07-ورودی‌ها.md:17"
+ },
+ "keywords": {
+  "value": [
+   "درگیری فورکیشن",
+   "Furcation Involvement",
+   "مولر اول بالا",
+   "بیمار دیابتی",
+   "HbA1c",
+   "دیابت کنترل‌نشده",
+   "ایمپلنت در بیمار دیابتی",
+   "حفظ دندان یا ایمپلنت",
+   "اورهنگ ترمیم",
+   "کانتکت باز بین ۶ و ۷",
+   "روکش",
+   "فانکشن"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "HbA1c",
+    "href": "/sharehub/share-13.html",
+    "from": "11-لینک‌های-گلاسری.md:11"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/sharehub/share-13.html",
+    "label": "دیابت و ایمپلنت",
+    "from": "11-لینک‌های-گلاسری.md:28"
+   },
+   {
+    "href": "/episodes/episode-150-2.html",
+    "label": "حفظ دندان یا ایمپلنت؟",
+    "from": "11-لینک‌های-گلاسری.md:29"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:24"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
