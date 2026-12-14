@@ -49796,6 +49796,71 @@
           ]
         }
       ]
+    },
+    "chairside/chairside-77": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/chairside/chairside-77.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا در گیر غذایی بین دندان ۷ پایین و دندان عقل پایینی که آنتاگونیست ندارد، بستن کانتکت با ترمیم معمولاً مشکل را برطرف می‌کند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر. دندان عقل پایین اکلوژن ندارد که سر جایش نگهش دارد و موقع جویدن، دندان بالا مثل وج آن را کنار می‌زند؛ کانتکت حتی اگر محکم باشد باز می‌شود."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا درد بین دندان ۷ و دندان عقل پایین، در بیماری که غذا موقع جویدن آنجا گیر می‌کند، ممکن است از لثه باشد و نه از پوسیدگی؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله. غذا موقع جویدن بین این دو دندان گیر می‌کند و روی لثه فشرده می‌شود و لثه‌ی ناحیه ملتهب می‌شود."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا کشیدن دندان عقل پایینی که در جویدن نقشی ندارد، برای رفع گیر غذایی داینامیک بین آن و دندان ۷ گزینه‌ی مناسبی است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله. این دندان در جویدن نقشی ندارد و فقط محل گیر غذاست؛ انتظار می‌رود با کشیدن آن، گیر غذایی و التهاب لثه برطرف شود."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/chairside/chairside-77.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-77.html#flashcards-c1",
+              "name": "گیر غذایی داینامیک (Dynamic Food Impaction)",
+              "description": "گیر غذایی‌ای که در آن کانتکت موقع جویدن باز می‌شود، مثلاً وقتی دندان بالا مثل وج دندان عقل پایینِ بدون اکلوژن را کنار می‌زند؛ بستن کانتکت به‌تنهایی آن را برطرف نمی‌کند.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-77.html#flashcards-c2",
+              "name": "نقش اکلوژن مقابل در ثبات کانتکت دندان عقل پایین",
+              "description": "اکلوژن دندان مقابل، دندان عقل پایین را سر جایش نگه می‌دارد؛ وقتی دندان عقل بالا وجود ندارد این نگهدارنده نیست و کانتکت با ۷ موقع جویدن باز می‌شود.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/chairside/chairside-77.html#flashcards-c3",
+              "name": "منشأ درد در فود ایمپکشن بین دندان ۷ و عقل پایین",
+              "description": "التهاب لثه‌ی بین دو دندان بر اثر فشرده شدن غذا روی آن، نه پوسیدگی.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }
