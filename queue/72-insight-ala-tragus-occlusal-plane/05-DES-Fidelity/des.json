@@ -1,0 +1,54 @@
+{
+  "scored_at": "2026-12-15",
+  "sources": [
+    {
+      "des_version": "3.7",
+      "content_type": "COMMENTARY",
+      "question_type": null,
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "نکتهٔ کلینیکی ۱۲۹ — تعیین پلن اکلوزال با خط آلا تراگوس، وقتی دندان‌ها و لثه‌ی بالا معیار نیستند",
+        "authors": "دکتر فواد شهابیان",
+        "year": 2026,
+        "journal": "",
+        "doi": ""
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": null,
+      "q_method": null,
+      "penalties": null,
+      "commentary_checklist": [
+        {
+          "item": "reasoning chain is explicit",
+          "points": 4,
+          "evidence_quote": "برای همین بهتره معیارمون یه چیز ثابت باشه که با کشیدن دندون و تحلیل لثه و پروتز قبلی عوض نشده."
+        },
+        {
+          "item": "relationship to published evidence is stated",
+          "points": 0,
+          "evidence_quote": "",
+          "note": "متن به روش رایج پروتز کامل اشاره می‌کند اما هیچ نسبتی با شواهد منتشرشده (موافقت، گسترش یا فاصله گرفتن آگاهانه) بیان نمی‌کند و غیاب شواهد را هم نمی‌گوید"
+        },
+        {
+          "item": "scope of the claim is bounded",
+          "points": 3,
+          "evidence_quote": "حواسمون باشه که دندون‌های بالا و آلوئول بالا همیشه معیار نیستن."
+        },
+        {
+          "item": "explicitly labeled as experience/opinion, not evidence",
+          "points": 3,
+          "evidence_quote": "Insightها نکته‌های شخصی‌اند؛ مبنایشان علمی است اما به رفرنس مشخصی ارجاع نمی‌دهند، پس تجربه و تحلیل‌اند نه گزارش یک یافته‌ی پژوهشی.",
+          "note": "اعلانِ سطحِ بخش، از insight/index.html"
+        }
+      ],
+      "des_score": 15,
+      "band": "E",
+      "provisional": false,
+      "fact_fa": "این Insight در ترک COMMENTARY امتیاز ۱۵ و باند E (سطح پیش‌زمینه و نظر) گرفته است.",
+      "interpretation_fa": "این متن تجربه‌ی بالینی نویسنده است و نسبت خود را با شواهد منتشرشده مشخص نمی‌کند. متن می‌گوید وقتی پلن دندان‌ها و لثه‌ی بالا با هم نمی‌خوانند و دندان‌های یک سمت بازسازی شده‌اند، معیار پلن باید چیزی ثابت باشد و خط آلا تراگوس را بهترین معیار می‌داند. دامنه‌ی ادعا با این جمله محدود شده که دندان‌ها و آلوئول بالا همیشه معیار نیستند."
+    }
+  ]
+}

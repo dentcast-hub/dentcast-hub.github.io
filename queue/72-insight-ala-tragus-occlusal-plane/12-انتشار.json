@@ -1,0 +1,168 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "insight",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "تعیین پلن اکلوزال با خط آلا تراگوس، وقتی دندان‌ها و لثه‌ی بالا معیار نیستند",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "وقتی پلن دندان‌ها و لثه‌ی فک بالا با هم نمی‌خوانند و دندان‌ها بازسازی شده‌اند، خط آلا تراگوس معیار ثابت‌تری برای تعیین پلن اکلوزال است.",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-occlusal-plane-teeth-vs-gingiva.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "نمای روبه‌رو از دندان‌های بیمار با رترکتور لب؛ خط‌های زرد پلن دندان‌ها در یک سمت و لثه‌ی بالا در سمت دیگر را نشان می‌دهند",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": "",
+     "from": "03-تصاویر/تصاویر.md:6 (no caption)"
+    }
+   },
+   {
+    "n": "02",
+    "file": {
+     "value": "03-تصاویر/02-ala-tragus-line-occlusal-plane.webp",
+     "from": "03-تصاویر/تصاویر.md:10"
+    },
+    "alt_fa": {
+     "value": "طرح نیم‌رخ سر با Frankfort plane، Ala-tragus line و Occlusal plane که پلن اکلوزال موازی خط آلا تراگوس رسم شده است",
+     "from": "03-تصاویر/تصاویر.md:11"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "",
+     "from": "03-تصاویر/تصاویر.md:12"
+    },
+    "caption_en": {
+     "value": "",
+     "from": "03-تصاویر/تصاویر.md:12 (no caption)"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#نکته_کلینیکی",
+   "#پلان_اکلوژن",
+   "#بازسازی_کامل_دهان",
+   "#طرح_درمان",
+   "#اکلوژن"
+  ],
+  "from": "07-ورودی‌ها.md:18"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "occlusion",
+   "subtopic": "occlusal-analysis-adjustment",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:12"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک اینسایت بالینی با عنوانِ «تعیین پلن اکلوزال با خط آلا تراگوس، وقتی دندان‌ها و لثه‌ی بالا معیار نیستند» منتشر شد",
+   "link_phrase": "تعیین پلن اکلوزال با خط آلا تراگوس، وقتی دندان‌ها و لثه‌ی بالا معیار نیستند"
+  },
+  "from": "07-ورودی‌ها.md:27"
+ },
+ "keywords": {
+  "value": [
+   "خط آلا تراگوس",
+   "پلن دندون‌ها",
+   "لثه‌ی بالا",
+   "آلوئول بالا",
+   "پروتز کامل",
+   "تحلیل لثه"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/chairside/chairside-75.html",
+    "label": "پلن اکلوزال را از کدام دندان‌ها بگیریم؟",
+    "from": "11-لینک‌های-گلاسری.md:28"
+   },
+   {
+    "href": "/dentcast-plus/video-17.html",
+    "label": "پلن اکلوژن کج پروتز",
+    "from": "11-لینک‌های-گلاسری.md:29"
+   },
+   {
+    "href": "/chairside/chairside-73.html",
+    "label": "پلن اکلوزال و ترتیب درمان دو فک",
+    "from": "11-لینک‌های-گلاسری.md:30"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:24"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
