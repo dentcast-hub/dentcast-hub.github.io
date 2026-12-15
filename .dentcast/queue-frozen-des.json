@@ -1077,59 +1077,5 @@
       "unassigned": [],
       "dropped": []
     }
-  },
-  "sharehub/share-75": {
-    "queue_ref": "queue/46-sharehub-emergence-profile-provisional-scan",
-    "record_sha256": "22c1740fef72c385b342a4eb854856de9c5bfbb0f8a5ee33eef27300c10ca4ce",
-    "installed_at": "2026-12-15",
-    "approval": {
-      "status": "confirmed",
-      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
-      "evidence": [
-        "queue-maintainer.md «DES و Fidelity صف»"
-      ]
-    },
-    "sync": {
-      "text_synced": [],
-      "added": [],
-      "unassigned": [
-        "u1",
-        "u2",
-        "u9",
-        "u13",
-        "u15",
-        "u17",
-        "u20",
-        "u22",
-        "u25",
-        "u26",
-        "u30",
-        "u35",
-        "u36",
-        "u38",
-        "u40",
-        "u41",
-        "u42",
-        "u43",
-        "u44",
-        "u45",
-        "u46",
-        "u47",
-        "u48",
-        "u49",
-        "u50",
-        "u51",
-        "u52",
-        "u53",
-        "u54",
-        "u55",
-        "u56",
-        "u57",
-        "u58",
-        "u59",
-        "u61"
-      ],
-      "dropped": []
-    }
   }
 }
