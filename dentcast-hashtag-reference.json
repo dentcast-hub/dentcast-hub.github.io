@@ -264,7 +264,7 @@
     "#اینسایت"
    ],
    "co_tags": [],
-   "count": 143,
+   "count": 144,
    "content_ids": [
     "episodes/episode-122-1",
     "episodes/episode-122-2",
@@ -408,7 +408,8 @@
     "insight/insight-124",
     "insight/insight-125",
     "insight/insight-126",
-    "insight/insight-127"
+    "insight/insight-127",
+    "insight/insight-128"
    ]
   },
   {
@@ -2285,6 +2286,55 @@
    ]
   },
   {
+   "key": "روکش_موقت",
+   "tag": "#روکش_موقت",
+   "domain": null,
+   "words": 2,
+   "definition": "پروویژنالی که فقط یک مرحله‌ی گذرا نیست، بلکه مرجعِ طراحیِ نهایی است.",
+   "use_when": "مقاله نقشِ موقتی را در تعیینِ کارِ نهایی جدی بگیرد.",
+   "aliases": [
+    "provisional",
+    "temporary crown",
+    "پروویژنال",
+    "تمپ",
+    "provisional crown",
+    "provisional restoration",
+    "روکش تمپ",
+    "temp crown",
+    "پرویژنال",
+    "temporary restoration",
+    "رستوریشن موقت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 23,
+   "content_ids": [
+    "episodes/episode-125-2",
+    "insight/insight-2",
+    "insight/insight-12",
+    "insight/insight-19",
+    "insight/insight-21",
+    "chairside/chairside-2",
+    "insight/insight-42",
+    "insight/insight-55",
+    "insight/insight-63",
+    "dentcast-plus/video-8",
+    "insight/insight-77",
+    "sharehub/share-21",
+    "insight/insight-81",
+    "chairside/chairside-39",
+    "insight/insight-88",
+    "insight/insight-95",
+    "sharehub/share-47",
+    "sharehub/share-59",
+    "chairside/chairside-71",
+    "insight/insight-127",
+    "chairside/chairside-75",
+    "sharehub/share-75",
+    "insight/insight-128"
+   ]
+  },
+  {
    "key": "سرامیک",
    "tag": "#سرامیک",
    "domain": "clinical",
@@ -2412,54 +2462,6 @@
     "chairside/chairside-41",
     "chairside/chairside-42",
     "metanotes/meta-24"
-   ]
-  },
-  {
-   "key": "روکش_موقت",
-   "tag": "#روکش_موقت",
-   "domain": null,
-   "words": 2,
-   "definition": "پروویژنالی که فقط یک مرحله‌ی گذرا نیست، بلکه مرجعِ طراحیِ نهایی است.",
-   "use_when": "مقاله نقشِ موقتی را در تعیینِ کارِ نهایی جدی بگیرد.",
-   "aliases": [
-    "provisional",
-    "temporary crown",
-    "پروویژنال",
-    "تمپ",
-    "provisional crown",
-    "provisional restoration",
-    "روکش تمپ",
-    "temp crown",
-    "پرویژنال",
-    "temporary restoration",
-    "رستوریشن موقت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 22,
-   "content_ids": [
-    "episodes/episode-125-2",
-    "insight/insight-2",
-    "insight/insight-12",
-    "insight/insight-19",
-    "insight/insight-21",
-    "chairside/chairside-2",
-    "insight/insight-42",
-    "insight/insight-55",
-    "insight/insight-63",
-    "dentcast-plus/video-8",
-    "insight/insight-77",
-    "sharehub/share-21",
-    "insight/insight-81",
-    "chairside/chairside-39",
-    "insight/insight-88",
-    "insight/insight-95",
-    "sharehub/share-47",
-    "sharehub/share-59",
-    "chairside/chairside-71",
-    "insight/insight-127",
-    "chairside/chairside-75",
-    "sharehub/share-75"
    ]
   },
   {
@@ -3326,6 +3328,48 @@
    ]
   },
   {
+   "key": "پروفایل_امرجنس",
+   "tag": "#پروفایل_امرجنس",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "Emergence Profile — کانتورِ خروجِ رستوریشن از زیرِ لثه که فرمِ بافتِ نرم و سلامتِ آن را تعیین می‌کند.",
+   "use_when": "مقاله پروفایلِ امرجنس را متغیرِ طراحی یا سلامتِ بافت بداند.",
+   "aliases": [
+    "emergence profile",
+    "پروفایل ظهور",
+    "پروفایل خروج",
+    "کانتور امرجنس",
+    "امرجنس پروفایل",
+    "ایمرجنس پروفایل"
+   ],
+   "variants": [
+    "#EmergenceProfile",
+    "#Emergence_Profile"
+   ],
+   "co_tags": [
+    "#Emergence_Profile"
+   ],
+   "count": 16,
+   "content_ids": [
+    "episodes/episode-112",
+    "episodes/episode-125-2",
+    "episodes/episode-130",
+    "chairside/chairside-10",
+    "episodes/episode-158",
+    "insight/insight-50",
+    "chairside/chairside-36",
+    "insight/insight-69",
+    "insight/insight-70",
+    "insight/insight-79",
+    "insight/insight-80",
+    "insight/insight-109",
+    "insight/insight-112",
+    "insight/insight-113",
+    "sharehub/share-75",
+    "insight/insight-128"
+   ]
+  },
+  {
    "key": "کامپوزیت",
    "tag": "#کامپوزیت",
    "domain": "clinical",
@@ -3564,47 +3608,6 @@
     "insight/insight-85",
     "insight/insight-119",
     "chairside/chairside-60"
-   ]
-  },
-  {
-   "key": "پروفایل_امرجنس",
-   "tag": "#پروفایل_امرجنس",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "Emergence Profile — کانتورِ خروجِ رستوریشن از زیرِ لثه که فرمِ بافتِ نرم و سلامتِ آن را تعیین می‌کند.",
-   "use_when": "مقاله پروفایلِ امرجنس را متغیرِ طراحی یا سلامتِ بافت بداند.",
-   "aliases": [
-    "emergence profile",
-    "پروفایل ظهور",
-    "پروفایل خروج",
-    "کانتور امرجنس",
-    "امرجنس پروفایل",
-    "ایمرجنس پروفایل"
-   ],
-   "variants": [
-    "#EmergenceProfile",
-    "#Emergence_Profile"
-   ],
-   "co_tags": [
-    "#Emergence_Profile"
-   ],
-   "count": 15,
-   "content_ids": [
-    "episodes/episode-112",
-    "episodes/episode-125-2",
-    "episodes/episode-130",
-    "chairside/chairside-10",
-    "episodes/episode-158",
-    "insight/insight-50",
-    "chairside/chairside-36",
-    "insight/insight-69",
-    "insight/insight-70",
-    "insight/insight-79",
-    "insight/insight-80",
-    "insight/insight-109",
-    "insight/insight-112",
-    "insight/insight-113",
-    "sharehub/share-75"
    ]
   },
   {
@@ -4163,6 +4166,41 @@
    ]
   },
   {
+   "key": "ارتباط_با_لابراتوار",
+   "tag": "#ارتباط_با_لابراتوار",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "انتقال اطلاعاتی که تکنسین برای ساخت کار لازم دارد و خودش نمی‌تواند در بیمار ببیند، مثل رنگ، شفافیت، لکه‌ها و ویژگی‌های سطح دندان، از طریق عکس، نوشته یا مرجع مشترک.",
+   "use_when": "مقاله توضیح دهد چه اطلاعاتی و چطور باید از مطب به لابراتوار برسد.",
+   "aliases": [
+    "lab communication",
+    "laboratory communication",
+    "shade communication",
+    "ارتباط با تکنسین",
+    "ارسال رنگ به لابراتوار",
+    "dentist technician communication",
+    "ارتباط دندانپزشک و لابراتوار",
+    "ارتباط با لابراتور"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 12,
+   "content_ids": [
+    "sharehub/share-26",
+    "insight/insight-101",
+    "insight/insight-103",
+    "sharehub/share-47",
+    "insight/insight-108",
+    "insight/insight-113",
+    "sharehub/share-55",
+    "sharehub/share-65",
+    "metanotes/meta-26",
+    "insight/insight-125",
+    "insight/insight-126",
+    "insight/insight-128"
+   ]
+  },
+  {
    "key": "انتخاب_shade",
    "tag": "#انتخاب_shade",
    "domain": "clinical",
@@ -4445,40 +4483,6 @@
     "metanotes/meta-14",
     "chairside/chairside-32",
     "sharehub/share-66"
-   ]
-  },
-  {
-   "key": "ارتباط_با_لابراتوار",
-   "tag": "#ارتباط_با_لابراتوار",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "انتقال اطلاعاتی که تکنسین برای ساخت کار لازم دارد و خودش نمی‌تواند در بیمار ببیند، مثل رنگ، شفافیت، لکه‌ها و ویژگی‌های سطح دندان، از طریق عکس، نوشته یا مرجع مشترک.",
-   "use_when": "مقاله توضیح دهد چه اطلاعاتی و چطور باید از مطب به لابراتوار برسد.",
-   "aliases": [
-    "lab communication",
-    "laboratory communication",
-    "shade communication",
-    "ارتباط با تکنسین",
-    "ارسال رنگ به لابراتوار",
-    "dentist technician communication",
-    "ارتباط دندانپزشک و لابراتوار",
-    "ارتباط با لابراتور"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 11,
-   "content_ids": [
-    "sharehub/share-26",
-    "insight/insight-101",
-    "insight/insight-103",
-    "sharehub/share-47",
-    "insight/insight-108",
-    "insight/insight-113",
-    "sharehub/share-55",
-    "sharehub/share-65",
-    "metanotes/meta-26",
-    "insight/insight-125",
-    "insight/insight-126"
    ]
   },
   {
@@ -5760,6 +5764,35 @@
    ]
   },
   {
+   "key": "ایمپلنت_دیجیتال",
+   "tag": "#ایمپلنت_دیجیتال",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "جریانِ کارِ دیجیتالِ ایمپلنت، از اسکن تا طراحی.",
+   "use_when": "مقاله در همین جریان کار تصمیم بگیرد.",
+   "aliases": [
+    "digital implant",
+    "ایمپلنت دیجیتالی",
+    "دیجیتال ایمپلنت",
+    "digital implant workflow",
+    "ایمپلنتولوژی دیجیتال",
+    "digital implantology"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 8,
+   "content_ids": [
+    "episodes/episode-104",
+    "episodes/episode-133",
+    "litecast/lite-CAST9",
+    "sharehub/share-2",
+    "litecast/lite-CAST14",
+    "sharehub/share-68",
+    "sharehub/share-72",
+    "insight/insight-128"
+   ]
+  },
+  {
    "key": "براکسیسم",
    "tag": "#براکسیسم",
    "domain": "clinical",
@@ -6236,34 +6269,6 @@
     "sharehub/share-49",
     "chairside/chairside-63",
     "chairside/chairside-66"
-   ]
-  },
-  {
-   "key": "ایمپلنت_دیجیتال",
-   "tag": "#ایمپلنت_دیجیتال",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "جریانِ کارِ دیجیتالِ ایمپلنت، از اسکن تا طراحی.",
-   "use_when": "مقاله در همین جریان کار تصمیم بگیرد.",
-   "aliases": [
-    "digital implant",
-    "ایمپلنت دیجیتالی",
-    "دیجیتال ایمپلنت",
-    "digital implant workflow",
-    "ایمپلنتولوژی دیجیتال",
-    "digital implantology"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 7,
-   "content_ids": [
-    "episodes/episode-104",
-    "episodes/episode-133",
-    "litecast/lite-CAST9",
-    "sharehub/share-2",
-    "litecast/lite-CAST14",
-    "sharehub/share-68",
-    "sharehub/share-72"
    ]
   },
   {
@@ -6830,6 +6835,34 @@
     "insight/insight-82",
     "insight/insight-96",
     "chairside/chairside-46"
+   ]
+  },
+  {
+   "key": "طراحی_روکش",
+   "tag": "#طراحی_روکش",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "طراحیِ فرم و کانتورِ تاج در نرم‌افزار یا لابراتوار.",
+   "use_when": "مقاله فرمِ طراحی‌شده را موضوعِ تصمیم قرار دهد.",
+   "aliases": [
+    "crown design",
+    "دیزاین روکش",
+    "طراحی تاج",
+    "design تاج",
+    "طراحی کراون",
+    "دیزاین کراون"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "episodes/episode-13",
+    "insight/insight-33",
+    "insight/insight-53",
+    "insight/insight-101",
+    "insight/insight-108",
+    "insight/insight-126",
+    "insight/insight-128"
    ]
   },
   {
@@ -7609,33 +7642,6 @@
     "chairside/chairside-71",
     "chairside/chairside-72",
     "chairside/chairside-74"
-   ]
-  },
-  {
-   "key": "طراحی_روکش",
-   "tag": "#طراحی_روکش",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "طراحیِ فرم و کانتورِ تاج در نرم‌افزار یا لابراتوار.",
-   "use_when": "مقاله فرمِ طراحی‌شده را موضوعِ تصمیم قرار دهد.",
-   "aliases": [
-    "crown design",
-    "دیزاین روکش",
-    "طراحی تاج",
-    "design تاج",
-    "طراحی کراون",
-    "دیزاین کراون"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "episodes/episode-13",
-    "insight/insight-33",
-    "insight/insight-53",
-    "insight/insight-101",
-    "insight/insight-108",
-    "insight/insight-126"
    ]
   },
   {
