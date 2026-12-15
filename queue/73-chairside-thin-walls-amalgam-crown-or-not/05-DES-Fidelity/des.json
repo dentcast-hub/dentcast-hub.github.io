@@ -1,0 +1,56 @@
+{
+  "scored_at": "2026-12-15",
+  "sources": [
+    {
+      "des_version": "3.7",
+      "content_type": "COMMENTARY",
+      "question_type": null,
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "آیا دندان با ترمیم آمالگام وسیع و دیواره‌های نازک باید روکش شود؟",
+        "authors": "دکتر فواد شهابیان",
+        "year": 2026,
+        "journal": "",
+        "doi": ""
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": null,
+      "q_method": null,
+      "penalties": null,
+      "commentary_checklist": [
+        {
+          "item": "reasoning chain is explicit",
+          "points": 4,
+          "evidence_quote": "اگر برای روکش از بیرون هم تراش بدهیم، ساختار دندان از هر دو طرف کم می‌شود و عملاً چیزی از دیواره‌ها باقی نمی‌ماند.",
+          "note": ""
+        },
+        {
+          "item": "relationship to published evidence is stated",
+          "points": 0,
+          "evidence_quote": "",
+          "note": "the text neither positions itself against published literature nor states that evidence is absent; naming the ferrule concept is not a statement about the literature"
+        },
+        {
+          "item": "scope of the claim is bounded",
+          "points": 3,
+          "evidence_quote": "روکش کردن، در این شرایط لزوماً راه‌حل مطمئنی برای کاهش این خطر نیست",
+          "note": ""
+        },
+        {
+          "item": "explicitly labeled as experience/opinion, not evidence",
+          "points": 3,
+          "evidence_quote": "Chairside متن‌های آموزشی یا کیس‌ریپورت نیستند؛ ثبت لحظه‌های واقعی و مسیر فکر بالینی‌اند.",
+          "note": "اعلانِ سطحِ بخش، از chairside/index.html"
+        }
+      ],
+      "des_score": 15,
+      "band": "E",
+      "provisional": false,
+      "fact_fa": "این متن Commentary با امتیاز ۱۵ در باند E، یعنی سطح تجربه و نظر، قرار می‌گیرد.",
+      "interpretation_fa": "زنجیره‌ی استدلال روشن است: دندانی که از داخل با درمان ریشه و آمالگام وسیع ضعیف شده، با تراش از بیرون عملاً دیواره‌ای برایش باقی نمی‌ماند و روکشی که روی آمالگام قرار می‌گیرد حمایت مورد انتظار را نمی‌دهد. ادعا به همین شرایط محدود شده است. نسبت این برداشت با شواهد منتشرشده درباره‌ی فرول و پوشش کاسپ بیان نشده است. ارزش بالینی متن در سنجیدن درخواست روکش با ساختار باقی‌مانده‌ی دندان است."
+    }
+  ]
+}

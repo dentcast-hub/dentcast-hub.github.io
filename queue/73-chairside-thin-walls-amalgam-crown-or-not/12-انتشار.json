@@ -1,0 +1,164 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "chairside",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "آیا دندان با ترمیم آمالگام وسیع و دیواره‌های نازک باید روکش شود؟",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "پرمولر دوم درمان ریشه‌شده با ترمیم آمالگام وسیع و دیواره‌های باکال و لینگوال نازک؛ بیمار روکش می‌خواست. اگر از بیرون هم تراش بدهیم، عملاً چیزی از دیواره‌ها باقی نمی‌ماند و روکش روی آمالگام قرار می‌گیرد، پس در این مورد دندان روکش نشد.",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-periapical-premolar-amalgam-thin-walls.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "رادیوگرافی پری‌اپیکال پرمولر دوم درمان ریشه‌شده با ترمیم آمالگام وسیع، کنار یک ایمپلنت",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۱. رادیوگرافی پرمولر دوم با درمان ریشه و ترمیم آمالگام وسیع.",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ویزیت",
+   "#کیس_بالینی",
+   "#اندیکاسیون_روکش",
+   "#پوشش_کاسپ",
+   "#دیواره_نازک",
+   "#فرول",
+   "#دندان_اندوشده",
+   "#آمالگام"
+  ],
+  "from": "07-ورودی‌ها.md:22"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "fixed-pros",
+   "subtopic": "crowns-onlays",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:13"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک ویزیت با عنوانِ «آیا دندان با ترمیم آمالگام وسیع و دیواره‌های نازک باید روکش شود؟» منتشر شد",
+   "link_phrase": "آیا دندان با ترمیم آمالگام وسیع و دیواره‌های نازک باید روکش شود؟"
+  },
+  "from": "07-ورودی‌ها.md:18"
+ },
+ "keywords": {
+  "value": [
+   "دندان درمان ریشه‌شده",
+   "ترمیم آمالگام وسیع",
+   "دیواره‌های نازک",
+   "پرمولر دوم",
+   "روکش",
+   "پوشش کاسپ",
+   "فرول",
+   "Ferrule",
+   "تراش",
+   "خطر شکستگی",
+   "درخواست بیمار برای روکش"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "فرول (Ferrule)",
+    "href": "/glossary/ferrule-effect.html",
+    "from": "11-لینک‌های-گلاسری.md:11"
+   },
+   {
+    "phrase": "پوشش کاسپ",
+    "href": "/glossary/cuspal-coverage.html",
+    "from": "11-لینک‌های-گلاسری.md:12"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/chairside/chairside-68.html",
+    "label": "دندان اندوشده با آمالگام وسیع و روکش",
+    "from": "11-لینک‌های-گلاسری.md:29"
+   },
+   {
+    "href": "/chairside/chairside-22.html",
+    "label": "روکش در دندان با تخریب وسیع داخلی",
+    "from": "11-لینک‌های-گلاسری.md:30"
+   },
+   {
+    "href": "/episodes/episode-47.html",
+    "label": "مقدمه‌ای بر فرول",
+    "from": "11-لینک‌های-گلاسری.md:31"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:25"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
