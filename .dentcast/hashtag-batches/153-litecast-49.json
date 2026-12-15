@@ -1,0 +1,19 @@
+{
+  "type": "litecast",
+  "note": "Questions: «فلوشیپ زیبایی ژنوا یعنی متخصص زیبایی؟»، «مدرک فلوشیپ زیبایی جنوا معتبره؟»، «از کجا بفهمم دندانپزشکم متخصصه؟». Decision-level concept: choosing a dentist and reading a dentist's titles/credentials; resolving sentence in litecast-49: «این عنوان به تنهایی به معنی متخصص بودن نیست»؛ already carried by litecast/lite-CAST11 (non-canonical until now, LiteCast is not in the brain so no articles row). Alias checklist: English «choosing a dentist», «dentist credentials»; Finglish: none (Persian concept); misspelling «انتخاب دندان‌پزشک»; colloquial «دندانپزشک خوب». Bridge: no library equivalent (patient-facing concept, no paper tag on dentist selection).",
+  "concepts": [
+    {
+      "tag": "#انتخاب_دندانپزشک",
+      "domain": "clinical",
+      "definition": "انتخاب دندانپزشک یا مطب از طرف بیمار، و خواندن درست عنوان‌ها، مدرک‌ها و تبلیغات دندانپزشک برای این تصمیم.",
+      "use_when": "مقاله به بیمار کمک کند دندانپزشک را انتخاب کند یا معنی عنوان، مدرک یا تبلیغ یک دندانپزشک را بفهمد.",
+      "aliases": [
+        "choosing a dentist",
+        "dentist credentials",
+        "انتخاب دندان‌پزشک",
+        "دندانپزشک خوب"
+      ]
+    }
+  ],
+  "articles": {}
+}
