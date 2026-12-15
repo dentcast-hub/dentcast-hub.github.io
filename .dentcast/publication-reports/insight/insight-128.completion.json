@@ -1,0 +1,831 @@
+{
+  "schema": "publish-completion-v1",
+  "state": {
+    "publication": {
+      "blocker": null,
+      "category": "clinical",
+      "content_id": "insight/insight-128",
+      "context": {
+        "approvals": [
+          {
+            "decision": "\u0627\u0645\u0631\u062c\u0646\u0633 \u067e\u0631\u0648\u0641\u0627\u06cc\u0644 \u0639\u06cc\u0646 \u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a\u061b \u06cc\u06a9 \u0627\u0633\u06a9\u0646 \u0627\u0636\u0627\u0641\u0647",
+            "evidence": [
+              "founder-supplied, copied verbatim (Hard Rule 16)"
+            ],
+            "scope": "title",
+            "status": "confirmed"
+          },
+          {
+            "decision": "\u0628\u0631\u0627\u06cc \u0627\u06cc\u0646\u06a9\u0647 \u0627\u0645\u0631\u062c\u0646\u0633 \u067e\u0631\u0648\u0641\u0627\u06cc\u0644 \u0631\u0648\u06a9\u0634 \u0646\u0647\u0627\u06cc\u06cc \u0639\u06cc\u0646 \u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a \u0634\u0648\u062f\u060c \u0645\u06cc\u200c\u062a\u0648\u0627\u0646 \u0628\u0639\u062f \u0627\u0632 \u0627\u0633\u06a9\u0646\u200c\u0647\u0627\u06cc \u0645\u0639\u0645\u0648\u0644 \u06cc\u06a9 \u0627\u0633\u06a9\u0646 \u0627\u0636\u0627\u0641\u0647 \u0627\u0632 \u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a \u06af\u0631\u0641\u062a \u062a\u0627 \u0644\u0627\u0628\u0631\u0627\u062a\u0648\u0627\u0631 \u062f\u0648 \u0627\u0633\u06a9\u0646 \u0631\u0627 \u0633\u0648\u067e\u0631\u0627\u06cc\u0645\u067e\u0648\u0632 \u06a9\u0646\u062f.",
+            "evidence": [
+              "agent proposal under standing acceptance (Hard Rule 14)"
+            ],
+            "scope": "caption",
+            "status": "confirmed"
+          }
+        ],
+        "decisions": [
+          {
+            "attached_paper": "no",
+            "challenge": "no",
+            "kind": "intake_facts_v1"
+          },
+          {
+            "kind": "ledger_order_v2"
+          },
+          {
+            "kind": "fixed_three_deliveries_v1"
+          },
+          {
+            "kind": "fixed_three_deliveries_v2"
+          },
+          {
+            "decision": "\u0628\u062f\u0648\u0646 \u0633\u0624\u0627\u0644",
+            "evidence": [
+              "founder in chat: \u0645\u0646\u062a\u0634\u0631\u0634 \u06a9\u0646 \u0633\u0648\u0627\u0644 \u0647\u0645 \u0646\u062f\u0627\u0631\u0647"
+            ],
+            "kind": "exam_questions_m2"
+          },
+          {
+            "decision": "\u06cc\u06a9 \u0646\u06a9\u062a\u0647\u0654 \u06a9\u0644\u06cc\u0646\u06cc\u06a9\u06cc \u0628\u0627 \u0639\u0646\u0648\u0627\u0646\u0650 \u00ab\u0627\u0645\u0631\u062c\u0646\u0633 \u067e\u0631\u0648\u0641\u0627\u06cc\u0644 \u0639\u06cc\u0646 \u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a\u061b \u06cc\u06a9 \u0627\u0633\u06a9\u0646 \u0627\u0636\u0627\u0641\u0647\u00bb \u0645\u0646\u062a\u0634\u0631 \u0634\u062f",
+            "evidence": [
+              "agent draft, title-only, standing acceptance"
+            ],
+            "kind": "pulse_line"
+          },
+          {
+            "evidence": [
+              "standing acceptance, live PILLARS from main 1198d36b"
+            ],
+            "kind": "pillar",
+            "primary": "implantology",
+            "reason": "emergence profile of the final implant crown (restoration-design: \u0631\u0633\u062a\u0648\u0631\u06cc\u0634\u0646 ... \u0627\u0650\u0645\u0631\u062c\u0650\u0646\u0633); competing digital/intraoral-scanning (the scan workflow), closer is the restoration outcome",
+            "subtopic": "restoration-design"
+          },
+          {
+            "dropped": [
+              "#\u0627\u0633\u06a9\u0646_\u0628\u0627\u062f\u06cc (mention)",
+              "#\u0627\u0633\u06a9\u0646\u0631_\u062f\u0627\u062e\u0644_\u062f\u0647\u0627\u0646\u06cc (context)"
+            ],
+            "evidence": [
+              "standing acceptance"
+            ],
+            "kind": "hashtags_5_0",
+            "minted": [],
+            "questions": [
+              "\u0627\u0645\u0631\u062c\u0646\u0633 \u067e\u0631\u0648\u0641\u0627\u06cc\u0644 \u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a \u0631\u0648 \u0686\u0637\u0648\u0631 \u0628\u0647 \u0631\u0648\u06a9\u0634 \u0646\u0647\u0627\u06cc\u06cc \u0627\u06cc\u0645\u067e\u0644\u0646\u062a \u0645\u0646\u062a\u0642\u0644 \u06a9\u0646\u0645\u061f",
+              "\u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a \u0631\u0648 \u06a9\u062c\u0627\u06cc \u0627\u0633\u06a9\u0646 \u0628\u0627\u06cc\u062f \u0627\u0633\u06a9\u0646 \u06a9\u0646\u0645\u061f",
+              "\u0644\u0627\u0628\u0631\u0627\u062a\u0648\u0627\u0631 \u0645\u06cc\u200c\u062a\u0648\u0646\u0647 \u0627\u0633\u06a9\u0646 \u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a \u0631\u0648 \u0633\u0648\u067e\u0631\u0627\u06cc\u0645\u067e\u0648\u0632 \u06a9\u0646\u0647\u061f",
+              "\u0628\u0647 \u0644\u0627\u0628\u0631\u0627\u062a\u0648\u0627\u0631 \u0686\u06cc \u0628\u06af\u0645 \u06a9\u0647 \u0627\u0645\u0631\u062c\u0646\u0633 \u067e\u0631\u0648\u0641\u0627\u06cc\u0644 \u0639\u06cc\u0646 \u0645\u0648\u0642\u062a \u062f\u0631\u0628\u06cc\u0627\u062f\u061f"
+            ],
+            "reach": "NOT REACHABLE: every tag already has 4+ pages; list kept (Hard Rule 15)",
+            "tags": [
+              "#\u0646\u06a9\u062a\u0647_\u06a9\u0644\u06cc\u0646\u06cc\u06a9\u06cc",
+              "#\u067e\u0631\u0648\u0641\u0627\u06cc\u0644_\u0627\u0645\u0631\u062c\u0646\u0633",
+              "#\u0631\u0648\u06a9\u0634_\u0645\u0648\u0642\u062a",
+              "#\u0627\u06cc\u0645\u067e\u0644\u0646\u062a_\u062f\u06cc\u062c\u06cc\u062a\u0627\u0644",
+              "#\u0627\u0631\u062a\u0628\u0627\u0637_\u0628\u0627_\u0644\u0627\u0628\u0631\u0627\u062a\u0648\u0627\u0631",
+              "#\u0637\u0631\u0627\u062d\u06cc_\u0631\u0648\u06a9\u0634"
+            ]
+          },
+          {
+            "evidence": [
+              "first paragraph of insight/insight-128.html"
+            ],
+            "kind": "first_cut_lead_provenance_v1",
+            "origin": "author_original",
+            "source_ref": "the founder's own first paragraph (intake text)"
+          },
+          {
+            "english": {
+              "evidence": [
+                "no English page (Hard Rule 12)"
+              ],
+              "path": null,
+              "status": "exempt"
+            },
+            "evidence": [
+              "built by `close` from the ledger evidence of the steps through C.5.6-b"
+            ],
+            "kind": "second_cut_editorial_lock_v1",
+            "scopes": [
+              {
+                "evidence": [
+                  "C.4.13: COMMENTARY via des_commentary_block.py; claude -p --model opus (modelUsage claude-opus-5-5), system prompt .dentcast/des-v3.7-knowledge.md sha256 709be964\u202694e2e9; des_repair usable, 0 repairs, 0 unverified; score 15 band E; --des-text checked, 4 interpretation sentences supported; fidelity [null] (basket 1); stored plus/des-scores.json +59 lines"
+                ],
+                "scope": "scientific",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.4.14 skipped: ordinary post, not a Challenge (Question 4.9)"
+                ],
+                "scope": "challenge",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "C.2.4: pillar implantology / subtopic restoration-design (closest; competing digital/intraoral-scanning)"
+                ],
+                "scope": "taxonomy",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.4.7: 4.7: related terms emergence-profile, intraoral-scanner, scan-body at cap (related_cap); 43 pages with room reviewed, none related (platform-switch borderline, skipped); 0 back-links",
+                  "C.4.8: 4.8: 3 inline links on first occurrence: \u0627\u0645\u0631\u062c\u0646\u0633 \u067e\u0631\u0648\u0641\u0627\u06cc\u0644 -> /glossary/emergence-profile.html; \u0627\u0633\u06a9\u0646 \u062f\u0627\u062e\u0644 \u062f\u0647\u0627\u0646\u06cc -> /glossary/intraoral-scanner.html; \u0627\u0633\u06a9\u0646\u200c\u0628\u0627\u062f\u06cc -> /glossary/scan-body.html. Existing link to share-75 is the author text. Skipped borderline: \u0622\u0646\u0627\u0644\u0648\u06af (no term), \u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a (no glossary term)",
+                  "C.4.9: 4.9: 3 free slots filled: share-75 (same topic, ways of transfer), insight-113 (impression keys incl. emergence capture), episode-130 (emergence profile). Skipped borderline: insight-112, insight-88, episode-133, episode-125-2"
+                ],
+                "scope": "links",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.0: reused 6 canonical tags, 0 minted; resolving sentences: \u067e\u0631\u0648\u0641\u0627\u06cc\u0644_\u0627\u0645\u0631\u062c\u0646\u0633/\u0637\u0631\u0627\u062d\u06cc_\u0631\u0648\u06a9\u0634 = the question + \u00ab\u0628\u0644\u0647\u060c \u0627\u06cc\u0646 \u06a9\u0627\u0631 \u06a9\u0627\u0645\u0644\u0627\u064b \u0627\u0645\u06a9\u0627\u0646\u200c\u067e\u0630\u06cc\u0631 \u0627\u0633\u062a\u00bb; \u0631\u0648\u06a9\u0634_\u0645\u0648\u0642\u062a = item 3; \u0627\u06cc\u0645\u067e\u0644\u0646\u062a_\u062f\u06cc\u062c\u06cc\u062a\u0627\u0644 = paragraph 2 (scan workflow); \u0627\u0631\u062a\u0628\u0627\u0637_\u0628\u0627_\u0644\u0627\u0628\u0631\u0627\u062a\u0648\u0627\u0631 = item 4; reach: not reachable under its tags; template has no chip row"
+                ],
+                "scope": "hashtags",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5: brain entry clinical-128 appended at array end (+30 lines), key set = clinical-127; hashtag_ref --sync + --check OK; build_cabinet_papers --check OK"
+                ],
+                "scope": "content_record",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.6: pathways: implant-prosthetic after insight/insight-112, fixed-pros after sharehub/share-75 (both STRONG); digital STRONG but a third full pathway, not placed (reported); 4.12-\u0628: founder \u00ab\u0628\u062f\u0648\u0646 \u0633\u0624\u0627\u0644\u00bb, no rows written",
+                  "C.5.6-b: bundle: candidate bundle-implant-impression? not a continues_pathway bundle of joined pathway checked; GATE 1 type insight/ = NO for any bundle -> \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1)"
+                ],
+                "scope": "pathways",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "first Pulse line of index.html links /insight/insight-128.html"
+                ],
+                "scope": "pulse",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "no English page (Hard Rule 12)"
+                ],
+                "scope": "english",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "pending_questions empty; founder answers recorded as decisions"
+                ],
+                "scope": "author_approvals",
+                "status": "resolved"
+              }
+            ]
+          }
+        ],
+        "delivery": [
+          {
+            "evidence": [
+              "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/49560074000"
+            ],
+            "scope": "GitHub Actions post-Push-2 mechanical continuation"
+          }
+        ],
+        "inputs": [],
+        "pending_questions": [],
+        "unrelated_changes": [],
+        "validation": [
+          {
+            "content_id": "insight/insight-128",
+            "exit_code": 0,
+            "expected_caption": "\u0628\u0631\u0627\u06cc \u0627\u06cc\u0646\u06a9\u0647 \u0627\u0645\u0631\u062c\u0646\u0633 \u067e\u0631\u0648\u0641\u0627\u06cc\u0644 \u0631\u0648\u06a9\u0634 \u0646\u0647\u0627\u06cc\u06cc \u0639\u06cc\u0646 \u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a \u0634\u0648\u062f\u060c \u0645\u06cc\u200c\u062a\u0648\u0627\u0646 \u0628\u0639\u062f \u0627\u0632 \u0627\u0633\u06a9\u0646\u200c\u0647\u0627\u06cc \u0645\u0639\u0645\u0648\u0644 \u06cc\u06a9 \u0627\u0633\u06a9\u0646 \u0627\u0636\u0627\u0641\u0647 \u0627\u0632 \u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a \u06af\u0631\u0641\u062a \u062a\u0627 \u0644\u0627\u0628\u0631\u0627\u062a\u0648\u0627\u0631 \u062f\u0648 \u0627\u0633\u06a9\u0646 \u0631\u0627 \u0633\u0648\u067e\u0631\u0627\u06cc\u0645\u067e\u0648\u0632 \u06a9\u0646\u062f.",
+            "expected_title": "\u0627\u0645\u0631\u062c\u0646\u0633 \u067e\u0631\u0648\u0641\u0627\u06cc\u0644 \u0639\u06cc\u0646 \u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a\u061b \u06cc\u06a9 \u0627\u0633\u06a9\u0646 \u0627\u0636\u0627\u0641\u0647",
+            "kind": "phase_f",
+            "output_sha256": "ca92bb0f402280fd7109f6b112b6d3d401443fc6c8299b511561ff401020c646",
+            "recorded_at": "2026-12-15T14:14:31+00:00",
+            "summary": "93 passed, 2 warned, 0 failed  \u2014 publish is COMPLETE"
+          }
+        ]
+      },
+      "external_actions": [],
+      "status": "in_progress",
+      "steps": [
+        {
+          "evidence": [
+            "readpack cf742a8acb65d6a3 read completely (1815 lines)"
+          ],
+          "id": "rules",
+          "module": "01-hard-rules.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Phase 0: text yes, paper no -> normal publish"
+          ],
+          "id": "0",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "brain parsed: 692 entries, latest clinical clinical-127 key set; live PILLARS read"
+          ],
+          "id": "A",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "type clinical (insight) named by founder"
+          ],
+          "id": "B.1",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "number insight-128 / clinical-128 (max clinical 127 + 1)"
+          ],
+          "id": "B.2",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "text of record: founder text in chat with three founder-approved fixes (title ZWNJ, item 2 names pre-op, item 3 pre-op); title founder-supplied"
+          ],
+          "id": "B.3",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Q3.5: \u0645\u062a\u0646 \u0637\u0628\u06cc\u0639\u06cc \u0628\u0647 \u0646\u0638\u0631 \u0645\u06cc\u200c\u0631\u0633\u0647\u060c \u062a\u063a\u06cc\u06cc\u0631\u06cc \u0644\u0627\u0632\u0645 \u0646\u06cc\u0633\u062a (founder rewrote it himself)"
+          ],
+          "id": "B.3.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "media: founder said \u0628\u062f\u0648\u0646 \u0639\u06a9\u0633; og image falls back to dentcast-cover.webp as insight-124"
+          ],
+          "id": "B.4",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "no paper attached; step 4.10 branch inactive"
+          ],
+          "id": "B.4.7",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "basket 1 COMMENTARY: founder own question and his lab answer; no DOI, no references block; one internal link to sharehub/share-75"
+          ],
+          "id": "B.4.8",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "\u0645\u0637\u0644\u0628 \u0645\u0639\u0645\u0648\u0644\u06cc (Q&A clinical insight, not a challenge)"
+          ],
+          "id": "B.4.9",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "M2 exam questions: founder answered \u00ab\u0628\u062f\u0648\u0646 \u0633\u0624\u0627\u0644\u00bb; Pulse line drafted title-only; no M1 (no open facts)"
+          ],
+          "id": "B.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.0",
+          "module": "03-litecast-and-page.md",
+          "reason": "not LiteCast (module 03 step 0 applies to LiteCast only)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.1",
+          "module": "03-litecast-and-page.md",
+          "reason": "not LiteCast",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.2",
+          "module": "03-litecast-and-page.md",
+          "reason": "not LiteCast",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.3",
+          "module": "03-litecast-and-page.md",
+          "reason": "not LiteCast",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.4",
+          "module": "03-litecast-and-page.md",
+          "reason": "not LiteCast",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "template insight/insight-127.html (latest clinical); git diff --quiet clean"
+          ],
+          "id": "C.1",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "cloned 127 -> insight/insight-128.html via count-asserted patch; body = text of record; og image dentcast-cover.webp; lang-btn -> dc-lang-toggle:off; presentation_lint clean (headings \u067e\u0631\u0633\u0634/\u067e\u0627\u0633\u062e \u0644\u0627\u0628\u0631\u0627\u062a\u0648\u0627\u0631/\u0686\u0646\u062f \u0646\u06a9\u062a\u0647 \u0627\u062c\u0631\u0627\u06cc\u06cc are author headings, no boxes/chips added)"
+          ],
+          "id": "C.2",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.5",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.6",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "pillar implantology / subtopic restoration-design (closest; competing digital/intraoral-scanning)"
+          ],
+          "id": "C.2.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "dc-related-section with \u062f\u0627\u0646\u0634\u0646\u0627\u0645\u0647 + /pillar/implantology/ capsules"
+          ],
+          "id": "C.2.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "insight/index.html: new top row \u00ab\u0646\u06a9\u062a\u0647\u0654 \u06a9\u0644\u06cc\u0646\u06cc\u06a9\u06cc \u06f1\u06f2\u06f8 \u2014 <title>\u00bb (hand-maintained, read_raw/write_raw)"
+          ],
+          "id": "C.2.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "all dates 2026-12-15 (datePublished=dateModified=lastReviewed, trustline)"
+          ],
+          "id": "C.3",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "git diff --quiet -- insight/insight-127.html: clean"
+          ],
+          "id": "C.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "NoteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.5-b",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "NoteCast-only credit step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "Promptologist-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.1",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.2",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.3",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "COMMENTARY via des_commentary_block.py; claude -p --model opus (modelUsage claude-opus-5-5), system prompt .dentcast/des-v3.7-knowledge.md sha256 709be964\u202694e2e9; des_repair usable, 0 repairs, 0 unverified; score 15 band E; --des-text checked, 4 interpretation sentences supported; fidelity [null] (basket 1); stored plus/des-scores.json +59 lines"
+          ],
+          "id": "C.4.13",
+          "module": "08-des-fidelity.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.7: related terms emergence-profile, intraoral-scanner, scan-body at cap (related_cap); 43 pages with room reviewed, none related (platform-switch borderline, skipped); 0 back-links"
+          ],
+          "id": "C.4.7",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.7-b",
+          "module": "05-semantic-linking.md",
+          "reason": "glossary-publish-only back-link step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "4.8: 3 inline links on first occurrence: \u0627\u0645\u0631\u062c\u0646\u0633 \u067e\u0631\u0648\u0641\u0627\u06cc\u0644 -> /glossary/emergence-profile.html; \u0627\u0633\u06a9\u0646 \u062f\u0627\u062e\u0644 \u062f\u0647\u0627\u0646\u06cc -> /glossary/intraoral-scanner.html; \u0627\u0633\u06a9\u0646\u200c\u0628\u0627\u062f\u06cc -> /glossary/scan-body.html. Existing link to share-75 is the author text. Skipped borderline: \u0622\u0646\u0627\u0644\u0648\u06af (no term), \u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a (no glossary term)"
+          ],
+          "id": "C.4.8",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.9: 3 free slots filled: share-75 (same topic, ways of transfer), insight-113 (impression keys incl. emergence capture), episode-130 (emergence profile). Skipped borderline: insight-112, insight-88, episode-133, episode-125-2"
+          ],
+          "id": "C.4.9",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.11: 3 authored DefinedTerms #flashcards-c1..c3 in plus/faq-corpus.json (no FAQ-derived cards, avoids near-copy)"
+          ],
+          "id": "C.4.11",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.12: FAQPage with 3 binary self-contained questions, verdicts \u0628\u0644\u0647/\u062e\u06cc\u0631/\u0628\u0644\u0647; 4.12-\u0628: founder \u00ab\u0628\u062f\u0648\u0646 \u0633\u0624\u0627\u0644\u00bb, nothing to write at 5.6"
+          ],
+          "id": "C.4.12",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.14",
+          "module": "09-challenge.md",
+          "reason": "ordinary post, not a Challenge (Question 4.9)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "reused 6 canonical tags, 0 minted; resolving sentences: \u067e\u0631\u0648\u0641\u0627\u06cc\u0644_\u0627\u0645\u0631\u062c\u0646\u0633/\u0637\u0631\u0627\u062d\u06cc_\u0631\u0648\u06a9\u0634 = the question + \u00ab\u0628\u0644\u0647\u060c \u0627\u06cc\u0646 \u06a9\u0627\u0631 \u06a9\u0627\u0645\u0644\u0627\u064b \u0627\u0645\u06a9\u0627\u0646\u200c\u067e\u0630\u06cc\u0631 \u0627\u0633\u062a\u00bb; \u0631\u0648\u06a9\u0634_\u0645\u0648\u0642\u062a = item 3; \u0627\u06cc\u0645\u067e\u0644\u0646\u062a_\u062f\u06cc\u062c\u06cc\u062a\u0627\u0644 = paragraph 2 (scan workflow); \u0627\u0631\u062a\u0628\u0627\u0637_\u0628\u0627_\u0644\u0627\u0628\u0631\u0627\u062a\u0648\u0627\u0631 = item 4; reach: not reachable under its tags; template has no chip row"
+          ],
+          "id": "C.5.0",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "brain entry clinical-128 appended at array end (+30 lines), key set = clinical-127; hashtag_ref --sync + --check OK; build_cabinet_papers --check OK"
+          ],
+          "id": "C.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "pillar implantology/restoration-design verified; capsule /pillar/implantology/ matches; no new subtopic"
+          ],
+          "id": "C.5.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "pathways: implant-prosthetic after insight/insight-112, fixed-pros after sharehub/share-75 (both STRONG); digital STRONG but a third full pathway, not placed (reported); 4.12-\u0628: founder \u00ab\u0628\u062f\u0648\u0646 \u0633\u0624\u0627\u0644\u00bb, no rows written"
+          ],
+          "id": "C.5.6",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "bundle: candidate bundle-implant-impression? not a continues_pathway bundle of joined pathway checked; GATE 1 type insight/ = NO for any bundle -> \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1)"
+          ],
+          "id": "C.5.6-b",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "C.6: Pulse line and the ten-scope lock (built by close)"
+          ],
+          "id": "C.6",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "All applicable canonical C.8 builders passed; logs are in the recovery artifact."
+          ],
+          "id": "C.8",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "tools/stamp-version.py passed after C.8"
+          ],
+          "id": "C.7",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Technical hreflang, en-noindex, sitemap, and final version checks passed; logs are in the recovery artifact."
+          ],
+          "id": "D",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Canonical dc-notify marker present exactly once"
+          ],
+          "id": "E",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "phase_f:ca92bb0f402280fd7109f6b112b6d3d401443fc6c8299b511561ff401020c646"
+          ],
+          "id": "F",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/49560074000"
+          ],
+          "id": "G",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        }
+      ],
+      "target_paths": [
+        "dentcast-brain.json",
+        "dentcast-hashtag-reference.json",
+        "index.html",
+        "insight/index.html",
+        "insight/insight-128.html",
+        "pillar/implantology/index.html",
+        "pillar/implantology/structure.json",
+        "pillar/index.html",
+        "pillar/structure.json",
+        "player.html",
+        "plus/assistant-tags.json",
+        "plus/content-index.json",
+        "plus/des-scores.json",
+        "plus/des/insight/insight-128.json",
+        "plus/faq-corpus.json",
+        "plus/flashcards-index.json",
+        "plus/pathways.json",
+        "plus/quiz-index.json",
+        "service-worker.js",
+        "sitemap.xml",
+        "up-board/index.json"
+      ]
+    },
+    "snapshot": {
+      "files": {
+        "dentcast-brain.json": {
+          "kind": "file",
+          "sha256": "99e1d1f85cf827fb2b0a3f84d732d645ad6ed194c8d72a689c9bc9cf0e468043",
+          "executable": false
+        },
+        "dentcast-hashtag-reference.json": {
+          "kind": "file",
+          "sha256": "b48fb7b0b359b2c2fc024759d4cc1d689145dc531a23148ccec3b2e27130eb00",
+          "executable": false
+        },
+        "index.html": {
+          "kind": "file",
+          "sha256": "f383eb609a4a78dd06ddb480a3a658d37e2708980a4fab3dd1da147da13d2a5e",
+          "executable": false
+        },
+        "insight/index.html": {
+          "kind": "file",
+          "sha256": "d443ad98fc538a5a99d75fc0e03247613ab4154120d8beee6a20b3d11b878d3e",
+          "executable": false
+        },
+        "insight/insight-128.html": {
+          "kind": "file",
+          "sha256": "6e6e5a26dee109a505be7c9b43fc071ad6e4087c01cb8da57ceda629e91920f4",
+          "executable": false
+        },
+        "pillar/implantology/index.html": {
+          "kind": "file",
+          "sha256": "fae93567e0caf34dfcffe47b9d170003fed540dcc50fef45e68af63691b1de55",
+          "executable": false
+        },
+        "pillar/implantology/structure.json": {
+          "kind": "file",
+          "sha256": "b0fe4cb1ce783f42e05076fd0701bd239977e5cc32316d913e8a2bf8c535f15f",
+          "executable": false
+        },
+        "pillar/index.html": {
+          "kind": "file",
+          "sha256": "2cd2112994089b9ce2a7b812f6b45a549f9cd88af31c65150efb09164fb5b641",
+          "executable": false
+        },
+        "pillar/structure.json": {
+          "kind": "file",
+          "sha256": "9ffc6f0ee561f542d7cc88f343d59f6efd9ac37ba3b5e81881822a4554c287a8",
+          "executable": false
+        },
+        "player.html": {
+          "kind": "file",
+          "sha256": "fcee336ebaec0db4d9bc1624c060956f87384abb332d1d3529ef4f793c31dcae",
+          "executable": false
+        },
+        "plus/assistant-tags.json": {
+          "kind": "file",
+          "sha256": "aa4119d25a6954fef434be11140aced59012aab5c5e5b02e4f5b7744386afddb",
+          "executable": false
+        },
+        "plus/content-index.json": {
+          "kind": "file",
+          "sha256": "a7f119a5b3b9528c8418bf22285a3ff86e8b40e35159566cfdf0199c1c8dce99",
+          "executable": false
+        },
+        "plus/des-scores.json": {
+          "kind": "file",
+          "sha256": "bfa311023b023dfabd6670b299291655f6a7175ee744d027e1dbb0416faa06e3",
+          "executable": false
+        },
+        "plus/des/insight/insight-128.json": {
+          "kind": "file",
+          "sha256": "d87837ce272b069c928ce36e288048749837fdde51738098e07ec5825ccb76fd",
+          "executable": false
+        },
+        "plus/faq-corpus.json": {
+          "kind": "file",
+          "sha256": "59452e785cd7f8cf192d2efb753d50628b53ce7c13d35d99c5b6a7ed7945241e",
+          "executable": false
+        },
+        "plus/flashcards-index.json": {
+          "kind": "file",
+          "sha256": "dbb8c3ec58474dab1c1ab05d937c7037e3de2af9d8ba4f455bda044716a1a838",
+          "executable": false
+        },
+        "plus/pathways.json": {
+          "kind": "file",
+          "sha256": "27867eece7314f082b74e6763317d46f26a5d79c4d2395e3f82f4d9d99bbf3e5",
+          "executable": false
+        },
+        "plus/quiz-index.json": {
+          "kind": "file",
+          "sha256": "36c4542f36fc45fb92a3ad11eb11fd7320cec6166c09c57b3b3dcce2d9a07a21",
+          "executable": false
+        },
+        "service-worker.js": {
+          "kind": "file",
+          "sha256": "345a9404fc0e0fff915af4f88123c1a71dfabe06ecc0faecbdcf8cb340912aaa",
+          "executable": false
+        },
+        "sitemap.xml": {
+          "kind": "file",
+          "sha256": "4a4aeae4f2420354e6b49b03f63132748fba168e0eb0ce56ba19489231305da2",
+          "executable": false
+        },
+        "up-board/index.json": {
+          "kind": "file",
+          "sha256": "f51b9b01154567cee6b38d161f4f60967de2f74b97f0db628b2537458e97f3c6",
+          "executable": false
+        }
+      },
+      "workflow": {
+        ".dentcast/workflows/README.md": "e4a9d863a084af936efc46e245393499ad8228a1569f19190287ccb220697d5f",
+        ".dentcast/workflows/agent-parity.md": "dd8285fca396cdda7848f62239d401742562e22010ba4accdd933c1abb55c715",
+        ".dentcast/workflows/publish-handoff.md": "3a273987d72105de9d1c7e8a3f8584294383f57c35a77c5f70c27df08ae4ac65",
+        ".dentcast/workflows/routing-details.md": "8cdcb1081f9c82b482935f3b344ad1939269a549f5e3f234fd50f7b64bffc69f",
+        ".dentcast/workflows/global/README.md": "aef11a104eb3694f9ca4152bbe5008fd34156ee8d64e6aa91bf6b0a5a8a0f85f",
+        ".dentcast/workflows/global/LOAD-MAP.json": "199d8bc39ee16c050f2f2be17498aef3e90dbd291977b3b1116ad4c08cfb97d7",
+        "tools/dentcast_global_rules.py": "519ddf44d30c323474e2176b03df7bd3eb2c21da57a1ea5b8872426022b95265",
+        ".dentcast/workflows/global/repo-conventions.md": "d05a49275176ae185e06621c06c76247344df919dd981f0f0ece1243bdfc8522",
+        ".dentcast/workflows/global/plus-premium.md": "1e1ece501f7c8ce1aec9d34cc43988bc0a51976bc6fcc8b4a28f9c8d84802d84",
+        ".dentcast/workflows/global/site-invariants.md": "55d4fcd8c566d55011a01eb395d04260e7ca867d78be4b1401acf36a23886feb",
+        "tools/dentcast_publish_handoff.py": "32502736bbd288c4c585413d3c06e937294f6fb705e879f01b8472423365e900",
+        "tools/dentcast_publish_lifecycle.py": "b9962a9de361936a76760c620599384f4a41085308550505feaf4987eb67f6a5",
+        "tools/verify_publish.py": "10e7dc68a5672b377a2c2b4c38f29eed482c15b09e5e547e30c0bea12b7ae1b2",
+        "tools/dentcast_text_io.py": "225c0a696e8ebc5e175b5dd9739210d4624938358af96baeb777f8c4a07726d8",
+        "tools/text_io.mjs": "c6f9208e26983c8eade43d8cf3effe865e6479df903d2cee661cd0a928565536",
+        "tools/dentcast_post_cut2_runner.py": "5cbec2063e313a011804e088c385c50f5072bfbbdafbce2360644daaf2045767",
+        ".github/workflows/post-cut2-mechanical.yml": "cf2d5430e5930988c9c3a338f9b52fbdb6b1c3059969f3bd651ef2903be8429c",
+        ".dentcast/workflows/publish-checkpoints.md": "d0436f2fdd25748d026c0c79f103b89aef3aca6e60c15785ef63f52efa101264",
+        ".dentcast/workflows/publish-after-push2.md": "a98ce097a8f7ab17a7084cfb739dedd40e74ab20218b2f06cd16079cb97e6d10",
+        ".dentcast/workflows/modules/01-hard-rules.md": "47c07f9d2acd4c2b2d40daebe47d65bf013a56b577c68dbe71e6b8f002c60797",
+        ".dentcast/workflows/modules/02-routing-intake.md": "637b08abcf991860c77aa199baf4c8b04f31c548a907db0ce8de6b9b2d44f67a",
+        ".dentcast/workflows/modules/03-litecast-and-page.md": "37900ac3423bdbf54594ec039a97fe69f2c52f9528a98dd6bc942e3151665758",
+        ".dentcast/workflows/modules/04-taxonomy-and-navigation.md": "77c4f9d7b63b55c589bc554fc8314747db3346cecf0f9a9b6c90b661af14bce2",
+        ".dentcast/workflows/modules/05-semantic-linking.md": "28f6382dbbcdd6d1b26038a5220fd0a0fb9f7592f811b449a2d5e89e24ae004a",
+        ".dentcast/workflows/modules/06-paper-ingestion.md": "b03c934d614f0277705a87e95fe24d949bbcefe203edcb2074b5fccead2ba712",
+        ".dentcast/workflows/modules/07-flashcards-and-quiz.md": "bf510df5f48d11ffb6b3f9dc13ad6a0fa0f66505bffc7e55481bfe5064815850",
+        ".dentcast/workflows/modules/08-des-fidelity.md": "83832bc90ef81aeb3a4811a7d1cb81b4a9cb1536e0d96c850c6f9ace08ff9acc",
+        ".dentcast/workflows/modules/09-challenge.md": "298729a41f656516113c3ae1ab371ea22a3b04fd3a22620fa6305bdea2b60276",
+        ".dentcast/workflows/modules/10-brain-and-pathways.md": "ab2bcb50f86e3c86e2034486a4df830ebee603a42ee5f3c9d8f92524cc4833a3",
+        ".dentcast/workflows/modules/11-build-and-version.md": "f2b9728a5c256d6fb81d90eb6637136c8592c36a4b27ee58a2d1af53f252327f",
+        ".dentcast/workflows/modules/12-english-notify-verify.md": "2de620120bec4982e7be770b82703136769cc27314d5ee48b64620782bbbd6a4"
+      }
+    }
+  },
+  "second_delivery_commit": "e0982e28cbbdc128a78d63fb1be33639d82a043e",
+  "verification": {
+    "kind": "phase_f",
+    "content_id": "insight/insight-128",
+    "expected_title": "\u0627\u0645\u0631\u062c\u0646\u0633 \u067e\u0631\u0648\u0641\u0627\u06cc\u0644 \u0639\u06cc\u0646 \u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a\u061b \u06cc\u06a9 \u0627\u0633\u06a9\u0646 \u0627\u0636\u0627\u0641\u0647",
+    "expected_caption": "\u0628\u0631\u0627\u06cc \u0627\u06cc\u0646\u06a9\u0647 \u0627\u0645\u0631\u062c\u0646\u0633 \u067e\u0631\u0648\u0641\u0627\u06cc\u0644 \u0631\u0648\u06a9\u0634 \u0646\u0647\u0627\u06cc\u06cc \u0639\u06cc\u0646 \u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a \u0634\u0648\u062f\u060c \u0645\u06cc\u200c\u062a\u0648\u0627\u0646 \u0628\u0639\u062f \u0627\u0632 \u0627\u0633\u06a9\u0646\u200c\u0647\u0627\u06cc \u0645\u0639\u0645\u0648\u0644 \u06cc\u06a9 \u0627\u0633\u06a9\u0646 \u0627\u0636\u0627\u0641\u0647 \u0627\u0632 \u0631\u0648\u06a9\u0634 \u0645\u0648\u0642\u062a \u06af\u0631\u0641\u062a \u062a\u0627 \u0644\u0627\u0628\u0631\u0627\u062a\u0648\u0627\u0631 \u062f\u0648 \u0627\u0633\u06a9\u0646 \u0631\u0627 \u0633\u0648\u067e\u0631\u0627\u06cc\u0645\u067e\u0648\u0632 \u06a9\u0646\u062f.",
+    "exit_code": 0,
+    "output_sha256": "ca92bb0f402280fd7109f6b112b6d3d401443fc6c8299b511561ff401020c646",
+    "summary": "93 passed, 2 warned, 0 failed  \u2014 publish is COMPLETE"
+  }
+}

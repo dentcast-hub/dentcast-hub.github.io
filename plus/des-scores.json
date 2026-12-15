@@ -82165,5 +82165,64 @@
       null,
       null
     ]
+  },
+  "insight/insight-128": {
+    "scored_at": "2026-12-15",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "COMMENTARY",
+        "question_type": null,
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "نکتهٔ کلینیکی ۱۲۸ — امرجنس پروفایل عین روکش موقت؛ یک اسکن اضافه",
+          "authors": "دکتر فواد شهابیان",
+          "year": 2026,
+          "journal": "",
+          "doi": ""
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": null,
+        "q_method": null,
+        "penalties": null,
+        "commentary_checklist": [
+          {
+            "item": "reasoning chain is explicit",
+            "points": 4,
+            "evidence_quote": "در اینجا تاج روکش موقت همان ناحیه مشترک است؛ بنابراین باید در اسکن اضافه به‌طور کامل ثبت شود.",
+            "note": "each step is tied to its rationale: the crown is the shared area the superimposition needs"
+          },
+          {
+            "item": "relationship to published evidence is stated",
+            "points": 0,
+            "evidence_quote": "",
+            "note": "the text does not compare itself with published literature and does not say that evidence is absent; the only link is to another DentCast page (ShareHub), which is not published evidence"
+          },
+          {
+            "item": "scope of the claim is bounded",
+            "points": 3,
+            "evidence_quote": "اگر روکش در این فاصله اصلاح یا پالیش شود، تطبیق دقیق دو اسکن ممکن است با مشکل مواجه شود.",
+            "note": "states the condition under which the method fails"
+          },
+          {
+            "item": "explicitly labeled as experience/opinion, not evidence",
+            "points": 3,
+            "evidence_quote": "Insightها نکته‌های شخصی‌اند؛ مبنایشان علمی است اما به رفرنس مشخصی ارجاع نمی‌دهند، پس تجربه و تحلیل‌اند نه گزارش یک یافته‌ی پژوهشی.",
+            "note": "اعلانِ سطحِ بخش، از insight/index.html؛ متن خودِ صفحه برچسب صریحی برای تجربه بودن ندارد"
+          }
+        ],
+        "des_score": 15,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "این متن کامنتری است و با امتیاز ۱۵ در باند E (سطح زمینه یا نظر) قرار می‌گیرد.",
+        "interpretation_fa": "این نکته تجربه‌ی بالینی نویسنده و پاسخ لابراتوار است، نه یافته‌ی پژوهشی. منطق کار، یعنی ثبت کامل تاج روکش موقت به‌عنوان ناحیه‌ی مشترک برای سوپرایمپوز، روشن بیان شده است. شرط ثابت ماندن روکش بین دو اسکن هم ذکر شده، اما نسبت روش با مقالات منتشرشده مشخص نشده است. ارزش عملی آن روشن کردن یک گام ساده برای انتقال امرجنس پروفایل به روکش نهایی است."
+      }
+    ],
+    "fidelity": [
+      null
+    ]
   }
 }
