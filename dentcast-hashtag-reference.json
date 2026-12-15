@@ -641,7 +641,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 65,
+   "count": 66,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -707,7 +707,8 @@
     "sharehub/share-71",
     "sharehub/share-72",
     "sharehub/share-73",
-    "sharehub/share-74"
+    "sharehub/share-74",
+    "sharehub/share-75"
    ]
   },
   {
@@ -1289,7 +1290,7 @@
     "#Implant_Prosthetics"
    ],
    "co_tags": [],
-   "count": 44,
+   "count": 45,
    "content_ids": [
     "episodes/episode-31",
     "episodes/episode-83",
@@ -1334,7 +1335,8 @@
     "insight/insight-111",
     "insight/insight-112",
     "insight/insight-113",
-    "chairside/chairside-71"
+    "chairside/chairside-71",
+    "sharehub/share-75"
    ]
   },
   {
@@ -2413,6 +2415,54 @@
    ]
   },
   {
+   "key": "روکش_موقت",
+   "tag": "#روکش_موقت",
+   "domain": null,
+   "words": 2,
+   "definition": "پروویژنالی که فقط یک مرحله‌ی گذرا نیست، بلکه مرجعِ طراحیِ نهایی است.",
+   "use_when": "مقاله نقشِ موقتی را در تعیینِ کارِ نهایی جدی بگیرد.",
+   "aliases": [
+    "provisional",
+    "temporary crown",
+    "پروویژنال",
+    "تمپ",
+    "provisional crown",
+    "provisional restoration",
+    "روکش تمپ",
+    "temp crown",
+    "پرویژنال",
+    "temporary restoration",
+    "رستوریشن موقت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 22,
+   "content_ids": [
+    "episodes/episode-125-2",
+    "insight/insight-2",
+    "insight/insight-12",
+    "insight/insight-19",
+    "insight/insight-21",
+    "chairside/chairside-2",
+    "insight/insight-42",
+    "insight/insight-55",
+    "insight/insight-63",
+    "dentcast-plus/video-8",
+    "insight/insight-77",
+    "sharehub/share-21",
+    "insight/insight-81",
+    "chairside/chairside-39",
+    "insight/insight-88",
+    "insight/insight-95",
+    "sharehub/share-47",
+    "sharehub/share-59",
+    "chairside/chairside-71",
+    "insight/insight-127",
+    "chairside/chairside-75",
+    "sharehub/share-75"
+   ]
+  },
+  {
    "key": "سمان_رزینی",
    "tag": "#سمان_رزینی",
    "domain": "clinical",
@@ -2541,53 +2591,6 @@
     "sharehub/share-37",
     "sharehub/share-46",
     "sharehub/share-60"
-   ]
-  },
-  {
-   "key": "روکش_موقت",
-   "tag": "#روکش_موقت",
-   "domain": null,
-   "words": 2,
-   "definition": "پروویژنالی که فقط یک مرحله‌ی گذرا نیست، بلکه مرجعِ طراحیِ نهایی است.",
-   "use_when": "مقاله نقشِ موقتی را در تعیینِ کارِ نهایی جدی بگیرد.",
-   "aliases": [
-    "provisional",
-    "temporary crown",
-    "پروویژنال",
-    "تمپ",
-    "provisional crown",
-    "provisional restoration",
-    "روکش تمپ",
-    "temp crown",
-    "پرویژنال",
-    "temporary restoration",
-    "رستوریشن موقت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 21,
-   "content_ids": [
-    "episodes/episode-125-2",
-    "insight/insight-2",
-    "insight/insight-12",
-    "insight/insight-19",
-    "insight/insight-21",
-    "chairside/chairside-2",
-    "insight/insight-42",
-    "insight/insight-55",
-    "insight/insight-63",
-    "dentcast-plus/video-8",
-    "insight/insight-77",
-    "sharehub/share-21",
-    "insight/insight-81",
-    "chairside/chairside-39",
-    "insight/insight-88",
-    "insight/insight-95",
-    "sharehub/share-47",
-    "sharehub/share-59",
-    "chairside/chairside-71",
-    "insight/insight-127",
-    "chairside/chairside-75"
    ]
   },
   {
@@ -2834,6 +2837,47 @@
    ]
   },
   {
+   "key": "قالب_گیری_دیجیتال",
+   "tag": "#قالب‌گیری_دیجیتال",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "ثبتِ دیجیتالِ آرچ با اسکنر، به‌جای قالب سنتی.",
+   "use_when": "مقاله دقت یا پروتکلِ ثبت دیجیتال را بررسی کند.",
+   "aliases": [
+    "قالب گیری دیجیتال",
+    "digital impression",
+    "اسکن دیجیتال",
+    "digital scan",
+    "دیجیتال اسکن"
+   ],
+   "variants": [
+    "#اسکن_دیجیتال"
+   ],
+   "co_tags": [],
+   "count": 19,
+   "content_ids": [
+    "insight/insight-3",
+    "insight/insight-19",
+    "litecast/lite-CAST14",
+    "insight/insight-26",
+    "insight/insight-31",
+    "insight/insight-33",
+    "insight/insight-38",
+    "insight/insight-40",
+    "dentai/dentai-21",
+    "insight/insight-51",
+    "sharehub/share-15",
+    "insight/insight-67",
+    "dentai/dentai-32",
+    "sharehub/share-54",
+    "insight/insight-112",
+    "sharehub/share-56",
+    "insight/insight-119",
+    "sharehub/share-70",
+    "sharehub/share-75"
+   ]
+  },
+  {
    "key": "پروتز_متحرک",
    "tag": "#پروتز_متحرک",
    "domain": null,
@@ -2969,46 +3013,6 @@
     "notecast/episode-40",
     "sharehub/share-39",
     "sharehub/share-40"
-   ]
-  },
-  {
-   "key": "قالب_گیری_دیجیتال",
-   "tag": "#قالب‌گیری_دیجیتال",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "ثبتِ دیجیتالِ آرچ با اسکنر، به‌جای قالب سنتی.",
-   "use_when": "مقاله دقت یا پروتکلِ ثبت دیجیتال را بررسی کند.",
-   "aliases": [
-    "قالب گیری دیجیتال",
-    "digital impression",
-    "اسکن دیجیتال",
-    "digital scan",
-    "دیجیتال اسکن"
-   ],
-   "variants": [
-    "#اسکن_دیجیتال"
-   ],
-   "co_tags": [],
-   "count": 18,
-   "content_ids": [
-    "insight/insight-3",
-    "insight/insight-19",
-    "litecast/lite-CAST14",
-    "insight/insight-26",
-    "insight/insight-31",
-    "insight/insight-33",
-    "insight/insight-38",
-    "insight/insight-40",
-    "dentai/dentai-21",
-    "insight/insight-51",
-    "sharehub/share-15",
-    "insight/insight-67",
-    "dentai/dentai-32",
-    "sharehub/share-54",
-    "insight/insight-112",
-    "sharehub/share-56",
-    "insight/insight-119",
-    "sharehub/share-70"
    ]
   },
   {
@@ -3563,6 +3567,47 @@
    ]
   },
   {
+   "key": "پروفایل_امرجنس",
+   "tag": "#پروفایل_امرجنس",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "Emergence Profile — کانتورِ خروجِ رستوریشن از زیرِ لثه که فرمِ بافتِ نرم و سلامتِ آن را تعیین می‌کند.",
+   "use_when": "مقاله پروفایلِ امرجنس را متغیرِ طراحی یا سلامتِ بافت بداند.",
+   "aliases": [
+    "emergence profile",
+    "پروفایل ظهور",
+    "پروفایل خروج",
+    "کانتور امرجنس",
+    "امرجنس پروفایل",
+    "ایمرجنس پروفایل"
+   ],
+   "variants": [
+    "#EmergenceProfile",
+    "#Emergence_Profile"
+   ],
+   "co_tags": [
+    "#Emergence_Profile"
+   ],
+   "count": 15,
+   "content_ids": [
+    "episodes/episode-112",
+    "episodes/episode-125-2",
+    "episodes/episode-130",
+    "chairside/chairside-10",
+    "episodes/episode-158",
+    "insight/insight-50",
+    "chairside/chairside-36",
+    "insight/insight-69",
+    "insight/insight-70",
+    "insight/insight-79",
+    "insight/insight-80",
+    "insight/insight-109",
+    "insight/insight-112",
+    "insight/insight-113",
+    "sharehub/share-75"
+   ]
+  },
+  {
    "key": "پلاک_صفر",
    "tag": "#پلاک_صفر",
    "domain": "brand",
@@ -3826,46 +3871,6 @@
     "insight/insight-92",
     "sharehub/share-40",
     "sharehub/share-60"
-   ]
-  },
-  {
-   "key": "پروفایل_امرجنس",
-   "tag": "#پروفایل_امرجنس",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "Emergence Profile — کانتورِ خروجِ رستوریشن از زیرِ لثه که فرمِ بافتِ نرم و سلامتِ آن را تعیین می‌کند.",
-   "use_when": "مقاله پروفایلِ امرجنس را متغیرِ طراحی یا سلامتِ بافت بداند.",
-   "aliases": [
-    "emergence profile",
-    "پروفایل ظهور",
-    "پروفایل خروج",
-    "کانتور امرجنس",
-    "امرجنس پروفایل",
-    "ایمرجنس پروفایل"
-   ],
-   "variants": [
-    "#EmergenceProfile",
-    "#Emergence_Profile"
-   ],
-   "co_tags": [
-    "#Emergence_Profile"
-   ],
-   "count": 14,
-   "content_ids": [
-    "episodes/episode-112",
-    "episodes/episode-125-2",
-    "episodes/episode-130",
-    "chairside/chairside-10",
-    "episodes/episode-158",
-    "insight/insight-50",
-    "chairside/chairside-36",
-    "insight/insight-69",
-    "insight/insight-70",
-    "insight/insight-79",
-    "insight/insight-80",
-    "insight/insight-109",
-    "insight/insight-112",
-    "insight/insight-113"
    ]
   },
   {
@@ -4514,6 +4519,41 @@
    ]
   },
   {
+   "key": "اسکن_بادی",
+   "tag": "#اسکن_بادی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "قطعه‌ی اسکن‌بادی روی ایمپلنت.",
+   "use_when": "مقاله انتخاب یا رفتار اسکن‌بادی را دخیل بداند.",
+   "aliases": [
+    "scanbody",
+    "اسکن بادی ایمپلنت",
+    "scan body",
+    "اسکن‌بادی",
+    "scan abutment"
+   ],
+   "variants": [
+    "#Scan_Body"
+   ],
+   "co_tags": [
+    "#Scan_Body"
+   ],
+   "count": 11,
+   "content_ids": [
+    "episodes/episode-133",
+    "sharehub/share-2",
+    "insight/insight-26",
+    "insight/insight-31",
+    "insight/insight-35",
+    "sharehub/share-38",
+    "chairside/chairside-48",
+    "insight/insight-112",
+    "sharehub/share-61",
+    "metanotes/meta-26",
+    "sharehub/share-75"
+   ]
+  },
+  {
    "key": "اچ_سرامیک",
    "tag": "#اچ_سرامیک",
    "domain": null,
@@ -4902,40 +4942,6 @@
     "episodes/episode-159-1",
     "metanotes/meta-14",
     "dentai/dentai-29"
-   ]
-  },
-  {
-   "key": "اسکن_بادی",
-   "tag": "#اسکن_بادی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "قطعه‌ی اسکن‌بادی روی ایمپلنت.",
-   "use_when": "مقاله انتخاب یا رفتار اسکن‌بادی را دخیل بداند.",
-   "aliases": [
-    "scanbody",
-    "اسکن بادی ایمپلنت",
-    "scan body",
-    "اسکن‌بادی",
-    "scan abutment"
-   ],
-   "variants": [
-    "#Scan_Body"
-   ],
-   "co_tags": [
-    "#Scan_Body"
-   ],
-   "count": 10,
-   "content_ids": [
-    "episodes/episode-133",
-    "sharehub/share-2",
-    "insight/insight-26",
-    "insight/insight-31",
-    "insight/insight-35",
-    "sharehub/share-38",
-    "chairside/chairside-48",
-    "insight/insight-112",
-    "sharehub/share-61",
-    "metanotes/meta-26"
    ]
   },
   {
@@ -5506,6 +5512,41 @@
    ]
   },
   {
+   "key": "مدیریت_بافت_نرم",
+   "tag": "#مدیریت_بافت_نرم",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "حفظ و شکل‌دهی بافت نرم اطراف ایمپلنت.",
+   "use_when": "مقاله بافت نرم را هدفِ تصمیم بداند، نه صرفاً ذکرش کند.",
+   "aliases": [
+    "مدیریت لثه",
+    "فرم دهی بافت نرم",
+    "soft tissue",
+    "Soft Tissue Management",
+    "سافت تیشو"
+   ],
+   "variants": [
+    "#بافت_نرم",
+    "#SoftTissueManagement",
+    "#Soft_Tissue_Management"
+   ],
+   "co_tags": [
+    "#Soft_Tissue_Management"
+   ],
+   "count": 9,
+   "content_ids": [
+    "episodes/episode-111",
+    "episodes/episode-122-6",
+    "episodes/episode-140",
+    "episodes/episode-158",
+    "insight/insight-50",
+    "insight/insight-63",
+    "insight/insight-73",
+    "sharehub/share-73",
+    "sharehub/share-75"
+   ]
+  },
+  {
    "key": "پیچ_اباتمنت",
    "tag": "#پیچ_اباتمنت",
    "domain": "clinical",
@@ -5897,40 +5938,6 @@
     "taraz/taraz1-7",
     "taraz/taraz1-8",
     "taraz/taraz1-9"
-   ]
-  },
-  {
-   "key": "مدیریت_بافت_نرم",
-   "tag": "#مدیریت_بافت_نرم",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "حفظ و شکل‌دهی بافت نرم اطراف ایمپلنت.",
-   "use_when": "مقاله بافت نرم را هدفِ تصمیم بداند، نه صرفاً ذکرش کند.",
-   "aliases": [
-    "مدیریت لثه",
-    "فرم دهی بافت نرم",
-    "soft tissue",
-    "Soft Tissue Management",
-    "سافت تیشو"
-   ],
-   "variants": [
-    "#بافت_نرم",
-    "#SoftTissueManagement",
-    "#Soft_Tissue_Management"
-   ],
-   "co_tags": [
-    "#Soft_Tissue_Management"
-   ],
-   "count": 8,
-   "content_ids": [
-    "episodes/episode-111",
-    "episodes/episode-122-6",
-    "episodes/episode-140",
-    "episodes/episode-158",
-    "insight/insight-50",
-    "insight/insight-63",
-    "insight/insight-73",
-    "sharehub/share-73"
    ]
   },
   {
@@ -7163,6 +7170,42 @@
    ]
   },
   {
+   "key": "ایمپلنت_فوری",
+   "tag": "#ایمپلنت_فوری",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "جایگذاری ایمپلنت در همان جلسه‌ی کشیدن دندان.",
+   "use_when": "مقاله درباره‌ی اندیکاسیون یا اجرای ایمپلنت فوری باشد.",
+   "aliases": [
+    "ایمپلنت ایمدیت",
+    "کاشت فوری",
+    "immediate placement",
+    "Immediate Implant",
+    "کاشت فوری دندان",
+    "ایمپلنت ایمیدیت",
+    "ایمیدیت ایمپلنت",
+    "ایمدیت ایمپلنت",
+    "post extraction implant",
+    "ایمپلنت بلافاصله پس از کشیدن"
+   ],
+   "variants": [
+    "#ImmediateImplant",
+    "#Immediate_Implant"
+   ],
+   "co_tags": [
+    "#Immediate_Implant"
+   ],
+   "count": 6,
+   "content_ids": [
+    "episodes/episode-125-2",
+    "episodes/episode-150",
+    "litecast/lite-CAST13",
+    "litecast/lite-CAST15",
+    "episodes/episode-157",
+    "sharehub/share-75"
+   ]
+  },
+  {
    "key": "بقای_رستوریشن",
    "tag": "#بقای_رستوریشن",
    "domain": null,
@@ -8285,41 +8328,6 @@
     "dentai/dentai-31",
     "insight/insight-83",
     "insight/insight-111"
-   ]
-  },
-  {
-   "key": "ایمپلنت_فوری",
-   "tag": "#ایمپلنت_فوری",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "جایگذاری ایمپلنت در همان جلسه‌ی کشیدن دندان.",
-   "use_when": "مقاله درباره‌ی اندیکاسیون یا اجرای ایمپلنت فوری باشد.",
-   "aliases": [
-    "ایمپلنت ایمدیت",
-    "کاشت فوری",
-    "immediate placement",
-    "Immediate Implant",
-    "کاشت فوری دندان",
-    "ایمپلنت ایمیدیت",
-    "ایمیدیت ایمپلنت",
-    "ایمدیت ایمپلنت",
-    "post extraction implant",
-    "ایمپلنت بلافاصله پس از کشیدن"
-   ],
-   "variants": [
-    "#ImmediateImplant",
-    "#Immediate_Implant"
-   ],
-   "co_tags": [
-    "#Immediate_Implant"
-   ],
-   "count": 5,
-   "content_ids": [
-    "episodes/episode-125-2",
-    "episodes/episode-150",
-    "litecast/lite-CAST13",
-    "litecast/lite-CAST15",
-    "episodes/episode-157"
    ]
   },
   {
