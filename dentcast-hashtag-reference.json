@@ -548,7 +548,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 73,
+   "count": 74,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -622,7 +622,8 @@
     "chairside/chairside-74",
     "chairside/chairside-75",
     "chairside/chairside-76",
-    "chairside/chairside-77"
+    "chairside/chairside-77",
+    "chairside/chairside-78"
    ]
   },
   {
@@ -731,7 +732,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 62,
+   "count": 63,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -794,7 +795,8 @@
     "chairside/chairside-74",
     "chairside/chairside-75",
     "chairside/chairside-76",
-    "chairside/chairside-77"
+    "chairside/chairside-77",
+    "chairside/chairside-78"
    ]
   },
   {
@@ -2214,7 +2216,7 @@
    ],
    "variants": [],
    "co_tags": [],
-   "count": 23,
+   "count": 24,
    "content_ids": [
     "episodes/episode-75",
     "episodes/episode-76",
@@ -2238,7 +2240,8 @@
     "sharehub/share-49",
     "chairside/chairside-62",
     "chairside/chairside-67",
-    "chairside/chairside-76"
+    "chairside/chairside-76",
+    "chairside/chairside-78"
    ]
   },
   {
@@ -2925,6 +2928,46 @@
    ]
   },
   {
+   "key": "کشیدن_دندان",
+   "tag": "#کشیدن_دندان",
+   "domain": null,
+   "words": 2,
+   "definition": "تصمیم به خارج کردن دندان.",
+   "use_when": "مقاله بین حفظ و کشیدن انتخاب کند.",
+   "aliases": [
+    "اکستراکشن",
+    "extraction",
+    "اکسترکشن",
+    "خارج کردن دندان",
+    "tooth extraction",
+    "دندان کشیدن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 19,
+   "content_ids": [
+    "episodes/episode-150-2",
+    "episodes/episode-151",
+    "insight/insight-7",
+    "episodes/episode-152",
+    "episodes/episode-153",
+    "chairside/chairside-4",
+    "chairside/chairside-13",
+    "chairside/chairside-14",
+    "chairside/chairside-16",
+    "chairside/chairside-21",
+    "sharehub/share-12",
+    "chairside/chairside-30",
+    "chairside/chairside-33",
+    "sharehub/share-19",
+    "insight/insight-89",
+    "insight/insight-93",
+    "chairside/chairside-76",
+    "chairside/chairside-77",
+    "chairside/chairside-78"
+   ]
+  },
+  {
    "key": "ایمپلنت_فول_آرچ",
    "tag": "#ایمپلنت_فول_آرچ",
    "domain": "clinical",
@@ -3015,45 +3058,6 @@
     "notecast/episode-40",
     "sharehub/share-39",
     "sharehub/share-40"
-   ]
-  },
-  {
-   "key": "کشیدن_دندان",
-   "tag": "#کشیدن_دندان",
-   "domain": null,
-   "words": 2,
-   "definition": "تصمیم به خارج کردن دندان.",
-   "use_when": "مقاله بین حفظ و کشیدن انتخاب کند.",
-   "aliases": [
-    "اکستراکشن",
-    "extraction",
-    "اکسترکشن",
-    "خارج کردن دندان",
-    "tooth extraction",
-    "دندان کشیدن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 18,
-   "content_ids": [
-    "episodes/episode-150-2",
-    "episodes/episode-151",
-    "insight/insight-7",
-    "episodes/episode-152",
-    "episodes/episode-153",
-    "chairside/chairside-4",
-    "chairside/chairside-13",
-    "chairside/chairside-14",
-    "chairside/chairside-16",
-    "chairside/chairside-21",
-    "sharehub/share-12",
-    "chairside/chairside-30",
-    "chairside/chairside-33",
-    "sharehub/share-19",
-    "insight/insight-89",
-    "insight/insight-93",
-    "chairside/chairside-76",
-    "chairside/chairside-77"
    ]
   },
   {
@@ -3568,6 +3572,55 @@
    ]
   },
   {
+   "key": "فضای_رستوریتیو",
+   "tag": "#فضای_رستوریتیو",
+   "domain": null,
+   "words": 2,
+   "definition": "فضای عمودیِ لازم برای بازسازی.",
+   "use_when": "مقاله کمبود یا اشغالِ این فضا را مسئله بداند.",
+   "aliases": [
+    "فضای بازسازی",
+    "restorative space",
+    "فضای پروتزی",
+    "فضای بین فکی",
+    "interocclusal space",
+    "کمبود فضای عمودی",
+    "فضای عمودی کم",
+    "فضای عمودی",
+    "فضای اینتراکلوزال",
+    "فضای بین اکلوزالی",
+    "فضای اکلوزالی",
+    "کمبود فضای بازسازی",
+    "interocclusal clearance",
+    "prosthetic space",
+    "crown height space",
+    "interarch space",
+    "فضای ترمیمی"
+   ],
+   "variants": [
+    "#کمبود_فضای_عمودی"
+   ],
+   "co_tags": [],
+   "count": 15,
+   "content_ids": [
+    "insight/insight-6",
+    "insight/insight-10",
+    "insight/insight-19",
+    "insight/insight-43",
+    "notecast/episode-34",
+    "insight/insight-46",
+    "chairside/chairside-19",
+    "insight/insight-57",
+    "chairside/chairside-31",
+    "insight/insight-78",
+    "sharehub/share-53",
+    "sharehub/share-58",
+    "chairside/chairside-64",
+    "chairside/chairside-72",
+    "chairside/chairside-78"
+   ]
+  },
+  {
    "key": "فینیش_لاین",
    "tag": "#فینیش_لاین",
    "domain": "clinical",
@@ -3783,54 +3836,6 @@
     "insight/insight-27",
     "dentai/dentai-25",
     "episodes/episode-159-1"
-   ]
-  },
-  {
-   "key": "فضای_رستوریتیو",
-   "tag": "#فضای_رستوریتیو",
-   "domain": null,
-   "words": 2,
-   "definition": "فضای عمودیِ لازم برای بازسازی.",
-   "use_when": "مقاله کمبود یا اشغالِ این فضا را مسئله بداند.",
-   "aliases": [
-    "فضای بازسازی",
-    "restorative space",
-    "فضای پروتزی",
-    "فضای بین فکی",
-    "interocclusal space",
-    "کمبود فضای عمودی",
-    "فضای عمودی کم",
-    "فضای عمودی",
-    "فضای اینتراکلوزال",
-    "فضای بین اکلوزالی",
-    "فضای اکلوزالی",
-    "کمبود فضای بازسازی",
-    "interocclusal clearance",
-    "prosthetic space",
-    "crown height space",
-    "interarch space",
-    "فضای ترمیمی"
-   ],
-   "variants": [
-    "#کمبود_فضای_عمودی"
-   ],
-   "co_tags": [],
-   "count": 14,
-   "content_ids": [
-    "insight/insight-6",
-    "insight/insight-10",
-    "insight/insight-19",
-    "insight/insight-43",
-    "notecast/episode-34",
-    "insight/insight-46",
-    "chairside/chairside-19",
-    "insight/insight-57",
-    "chairside/chairside-31",
-    "insight/insight-78",
-    "sharehub/share-53",
-    "sharehub/share-58",
-    "chairside/chairside-64",
-    "chairside/chairside-72"
    ]
   },
   {
@@ -5516,6 +5521,36 @@
    ]
   },
   {
+   "key": "سوپرااراپشن",
+   "tag": "#سوپرااراپشن",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "رویشِ بیش‌ازحدِ دندان پس از رفتنِ آنتاگونیست.",
+   "use_when": "مقاله اشغالِ فضای رستوریتیو را مسئله بداند.",
+   "aliases": [
+    "supraeruption",
+    "رویش بیش از حد",
+    "سوپرا اراپت",
+    "overeruption",
+    "اور اراپشن",
+    "سوپراراپشن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 9,
+   "content_ids": [
+    "insight/insight-6",
+    "insight/insight-8",
+    "insight/insight-46",
+    "chairside/chairside-19",
+    "chairside/chairside-31",
+    "sharehub/share-14",
+    "sharehub/share-53",
+    "dentcast-plus/video-17",
+    "chairside/chairside-78"
+   ]
+  },
+  {
    "key": "مدیریت_بافت_نرم",
    "tag": "#مدیریت_بافت_نرم",
    "domain": "clinical",
@@ -5918,35 +5953,6 @@
    ]
   },
   {
-   "key": "سوپرااراپشن",
-   "tag": "#سوپرااراپشن",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "رویشِ بیش‌ازحدِ دندان پس از رفتنِ آنتاگونیست.",
-   "use_when": "مقاله اشغالِ فضای رستوریتیو را مسئله بداند.",
-   "aliases": [
-    "supraeruption",
-    "رویش بیش از حد",
-    "سوپرا اراپت",
-    "overeruption",
-    "اور اراپشن",
-    "سوپراراپشن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 8,
-   "content_ids": [
-    "insight/insight-6",
-    "insight/insight-8",
-    "insight/insight-46",
-    "chairside/chairside-19",
-    "chairside/chairside-31",
-    "sharehub/share-14",
-    "sharehub/share-53",
-    "dentcast-plus/video-17"
-   ]
-  },
-  {
    "key": "طراحی_مطالعه",
    "tag": "#طراحی_مطالعه",
    "domain": "clinical",
@@ -6007,6 +6013,41 @@
     "dentai/promptologist/prompt4-4",
     "dentai/promptologist/prompt6-4",
     "sharehub/share-25"
+   ]
+  },
+  {
+   "key": "پلنینگ_ایمپلنت",
+   "tag": "#پلنینگ_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "مرحله‌ی طراحی درمان ایمپلنت پیش از جراحی.",
+   "use_when": "مقاله تصمیمی از جنس پلنینگ بگیرد.",
+   "aliases": [
+    "طراحی درمان ایمپلنت",
+    "پلن ایمپلنت",
+    "برنامه ریزی ایمپلنت",
+    "Implant Planning",
+    "implant treatment planning",
+    "طرح درمان ایمپلنت",
+    "ایمپلنت پلنینگ"
+   ],
+   "variants": [
+    "#ImplantPlanning",
+    "#Implant_Planning"
+   ],
+   "co_tags": [
+    "#Implant_Planning"
+   ],
+   "count": 8,
+   "content_ids": [
+    "metanotes/meta-5",
+    "episodes/episode-156",
+    "episodes/episode-157",
+    "episodes/episode-158",
+    "chairside/chairside-24",
+    "sharehub/share-62",
+    "chairside/chairside-69",
+    "chairside/chairside-78"
    ]
   },
   {
@@ -6960,37 +7001,34 @@
    ]
   },
   {
-   "key": "پلنینگ_ایمپلنت",
-   "tag": "#پلنینگ_ایمپلنت",
+   "key": "پلان_اکلوژن",
+   "tag": "#پلان_اکلوژن",
    "domain": "clinical",
    "words": 2,
-   "definition": "مرحله‌ی طراحی درمان ایمپلنت پیش از جراحی.",
-   "use_when": "مقاله تصمیمی از جنس پلنینگ بگیرد.",
+   "definition": "صفحه‌ی اکلوزال و جهت‌گیری‌اش در کل قوس.",
+   "use_when": "مقاله به‌هم‌ریختن یا اصلاحِ پلن اکلوزال را موضوع کند.",
    "aliases": [
-    "طراحی درمان ایمپلنت",
-    "پلن ایمپلنت",
-    "برنامه ریزی ایمپلنت",
-    "Implant Planning",
-    "implant treatment planning",
-    "طرح درمان ایمپلنت",
-    "ایمپلنت پلنینگ"
+    "occlusal plane",
+    "صفحه اکلوزال",
+    "پلن اکلوزال",
+    "plane of occlusion",
+    "پلن اکلوژن",
+    "پلین اکلوزال",
+    "اکلوزال پلن",
+    "صفحه اکلوژن",
+    "پلان اکلوزال"
    ],
-   "variants": [
-    "#ImplantPlanning",
-    "#Implant_Planning"
-   ],
-   "co_tags": [
-    "#Implant_Planning"
-   ],
+   "variants": [],
+   "co_tags": [],
    "count": 7,
    "content_ids": [
-    "metanotes/meta-5",
-    "episodes/episode-156",
-    "episodes/episode-157",
-    "episodes/episode-158",
-    "chairside/chairside-24",
-    "sharehub/share-62",
-    "chairside/chairside-69"
+    "insight/insight-6",
+    "insight/insight-78",
+    "dentcast-plus/video-17",
+    "chairside/chairside-64",
+    "chairside/chairside-73",
+    "chairside/chairside-75",
+    "chairside/chairside-78"
    ]
   },
   {
@@ -7830,36 +7868,6 @@
     "dentai/promptologist/prompt1-4",
     "dentai/promptologist/prompt3-1",
     "dentai/dentai-28"
-   ]
-  },
-  {
-   "key": "پلان_اکلوژن",
-   "tag": "#پلان_اکلوژن",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "صفحه‌ی اکلوزال و جهت‌گیری‌اش در کل قوس.",
-   "use_when": "مقاله به‌هم‌ریختن یا اصلاحِ پلن اکلوزال را موضوع کند.",
-   "aliases": [
-    "occlusal plane",
-    "صفحه اکلوزال",
-    "پلن اکلوزال",
-    "plane of occlusion",
-    "پلن اکلوژن",
-    "پلین اکلوزال",
-    "اکلوزال پلن",
-    "صفحه اکلوژن",
-    "پلان اکلوزال"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "insight/insight-6",
-    "insight/insight-78",
-    "dentcast-plus/video-17",
-    "chairside/chairside-64",
-    "chairside/chairside-73",
-    "chairside/chairside-75"
    ]
   },
   {
