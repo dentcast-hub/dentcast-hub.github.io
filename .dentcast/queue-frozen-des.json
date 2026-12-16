@@ -1077,5 +1077,57 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "sharehub/share-76": {
+    "queue_ref": "queue/47-sharehub-adjacent-implant-crown-splinting",
+    "record_sha256": "ddfd57d0245882609b95cb268599422a26baa3f03fc05fbe7f5102bfc4220c89",
+    "installed_at": "2026-12-16",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [
+        "u1",
+        "u2",
+        "u4",
+        "u5",
+        "u6",
+        "u7",
+        "u8",
+        "u9",
+        "u12",
+        "u16",
+        "u21",
+        "u24",
+        "u25",
+        "u31",
+        "u32",
+        "u33",
+        "u34",
+        "u35",
+        "u36",
+        "u37",
+        "u38",
+        "u39",
+        "u40",
+        "u41",
+        "u42",
+        "u49",
+        "u50",
+        "u51",
+        "u52",
+        "u55",
+        "u56",
+        "u57",
+        "u58"
+      ],
+      "dropped": []
+    }
   }
 }
