@@ -1,0 +1,92 @@
+name: Deploy dentcast.org (GitHub Pages, minified HTML)
+
+# dentcast.org is GitHub Pages. Until this workflow it was served by «Deploy
+# from a branch»: Pages ran its own Jekyll build of main and published it as
+# is, comments and indentation included (PageSpeed mobile, 2026-12-16: the
+# homepage was 131 KB gzipped, about half of it comments). This workflow runs
+# the SAME Jekyll build (actions/jekyll-build-pages, the action «Deploy from a
+# branch» uses), then minifies the built HTML with tools/minify_site.mjs, then
+# publishes. The repository keeps the readable source; only the served copy is
+# minified.
+#
+# It takes effect only once Settings → Pages → Build and deployment → Source is
+# «GitHub Actions». Rolling back is that same setting set to «Deploy from a
+# branch» (main, / root): Pages goes back to its own build on the next push.
+#
+# dentcast.ir (Arvan, deploy-arvan.yml) is deliberately NOT minified: the
+# minimal-publish path edits index.html and the section lists inside the bucket
+# by matching their exact lines (plus-api/src/services/quick-publish.ts).
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time, never cancelled half way: a publish merge and the
+# sitemap/stamp commit that follows it land seconds apart.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Build with Jekyll (the same build «Deploy from a branch» runs)
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      # jekyll-build-pages runs in a container as root; the minifier writes
+      # the built files as the runner user.
+      - name: Take ownership of the built site
+        run: sudo chown -R "$(id -u):$(id -g)" _site
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # A failure here must never stop a publication from going live: each
+      # file is either fully minified or left exactly as built, so on any error
+      # the site is deployed as Jekyll built it, with a warning.
+      - name: Minify the built HTML
+        run: |
+          set -o pipefail
+          work="$RUNNER_TEMP/minify"
+          mkdir -p "$work"
+          cp tools/minify_site.mjs "$work/"
+          (
+            cd "$work"
+            npm init -y >/dev/null
+            npm install --no-audit --no-fund --silent html-minifier-terser@7.2.0 parse5@7.2.1
+            node minify_site.mjs "$GITHUB_WORKSPACE/_site"
+          ) || echo "::warning::HTML minification failed; deploying the site as Jekyll built it."
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./_site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
