@@ -1,0 +1,16 @@
+{
+  "type": "sharehub",
+  "note": "share-44 (ایمپلنت یک‌تکه یا دوتکه، پیگیری ۱۵ تا ۱۷ ساله). Founder: the page could not be found by searching «وان پیس», «یک تکه», «one piece»; none of its tags named the topic itself. Minted #ایمپلنت_یک_تکه: the implant design one-piece vs two-piece. Two-piece is the default design, so it gets no tag of its own; its spellings are aliases here, because the comparison is the topic.",
+  "concepts": [
+    {
+      "tag": "#ایمپلنت_یک_تکه",
+      "domain": "clinical",
+      "definition": "ایمپلنتی که فیکسچر و اباتمنت آن یک قطعه است (One-Piece)، در برابر ایمپلنت دوتکه (Two-Piece) که اباتمنت جدا روی فیکسچر بسته می‌شود.",
+      "use_when": "مقاله ایمپلنت یک‌تکه را بررسی کند یا آن را با ایمپلنت دوتکه مقایسه کند.",
+      "aliases": ["one piece implant", "one-piece implant", "one piece", "وان پیس", "ایمپلنت وان پیس", "two piece implant", "two-piece implant", "two piece", "ایمپلنت دوتکه", "ایمپلنت دو تکه", "ایمپلنت توپیس", "توپیس"]
+    }
+  ],
+  "articles": {
+    "sharehub/share-44": ["#مرور_منابع", "#Curated_Content", "#ایمپلنت_یک_تکه", "#کانکشن_ایمپلنت", "#تحلیل_استخوان_کرستال", "#عوارض_ایمپلنت", "#بقای_ایمپلنت", "#پری_ایمپلنتیتیس", "#شل_شدن_پیچ"]
+  }
+}
