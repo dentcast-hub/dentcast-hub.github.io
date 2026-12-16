@@ -263,7 +263,9 @@ document.addEventListener("DOMContentLoaded", () => {
   async function loadDB() {
     try {
       const [brain, gloss] = await Promise.all([
-        fetch("/dentcast-brain.json", { cache: "no-store" }).then((r) => {
+        /* index.html shares one stamped read of the brain (window.dcBrain);
+           every other page asks for it here, unstamped and no-store. */
+        window.dcBrain ? window.dcBrain() : fetch("/dentcast-brain.json", { cache: "no-store" }).then((r) => {
           if (!r.ok) throw new Error("Search index HTTP " + r.status);
           return r.json();
         }),
@@ -828,13 +830,13 @@ function dcPapersSetWanted(on) {
 function dcPremiumHint() { try { return localStorage.getItem("dcAds.vc") === "premium"; } catch (_) { return false; } }
 /* The answer AND why: "confirmed not premium" and "could not ask" differ. */
 function dcMe() {
-  return import('/plus/js/api.js?v=273')
+  return import('/plus/js/api.js?v=275')
     .then((m) => m.currentUser().then((u) => ({ u, status: m.meStatus() })))
     .catch(() => ({ u: null, status: "error" }));
 }
 /* The library's own gate card (plus/js/library-gate.js), with its own ?from=. */
 function dcPaperGate() {
-  return Promise.all([import('/plus/js/sheet.js?v=273'), import('/plus/js/premium-cta.js?v=273')])
+  return Promise.all([import('/plus/js/sheet.js?v=275'), import('/plus/js/premium-cta.js?v=275')])
     .then(([sheet, cta]) => {
       sheet.openSheet(sheet.gateCard({
         title: "جستجو در مقاله‌های کتابخانه ویژه‌ی پریمیوم است",
@@ -1128,9 +1130,11 @@ const TYPE_MAP = {
   /* ------------ لود دیتابیس ---------------- */
   async function loadDB() {
     try {
-      const res = await fetch("/dentcast-brain.json", { cache: "no-store" });
-      if (!res.ok) throw new Error("Search index HTTP " + res.status);
-      const data = await res.json();
+      /* index.html shares one stamped read of the brain (window.dcBrain). */
+      const data = window.dcBrain ? await window.dcBrain() : await fetch("/dentcast-brain.json", { cache: "no-store" }).then((res) => {
+        if (!res.ok) throw new Error("Search index HTTP " + res.status);
+        return res.json();
+      });
       if (!Array.isArray(data)) throw new Error("Invalid search index");
       DB = data;
       DB.forEach((it) => {

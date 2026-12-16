@@ -1,14 +1,14 @@
 // Homepage personal card, in the existing "یادگیری هفتگی" slot (spec 2.4).
 // Two states: anonymous invitation, and logged-in free daily status. NO due-card
 // counter for free users, not even a zero or a locked stub. No minutes target.
-import { el, faNum, streakIsActiveToday, STREAK_ACTIVITY_EVENT } from './util.js?v=273';
-import { currentUser, api } from './api.js?v=273';
-import { openLoginModal, openOrgNotice } from './login-modal.js?v=273';
-import { getModel, contentInfo } from './content-index.js?v=273';
-import { isOrgHost, detectContentId, baleEnabled, telegramLoginEnabled } from './config.js?v=273';
-import { ensurePushSubscription, removePushSubscription } from './push.js?v=273';
-import { leagueChip, maybeAnnounceOutcome } from './league.js?v=273';
-import { flushOutbox } from './outbox.js?v=273';
+import { el, faNum, streakIsActiveToday, STREAK_ACTIVITY_EVENT } from './util.js?v=275';
+import { currentUser, api } from './api.js?v=275';
+import { openLoginModal, openOrgNotice } from './login-modal.js?v=275';
+import { getModel, contentInfo } from './content-index.js?v=275';
+import { isOrgHost, detectContentId, baleEnabled, telegramLoginEnabled } from './config.js?v=275';
+import { ensurePushSubscription, removePushSubscription } from './push.js?v=275';
+import { leagueChip, maybeAnnounceOutcome } from './league.js?v=275';
+import { flushOutbox } from './outbox.js?v=275';
 
 function flame(active) {
   const s = el('span', { class: 'dc-plus-flame' + (active ? ' is-active' : ''), 'aria-hidden': 'true' });

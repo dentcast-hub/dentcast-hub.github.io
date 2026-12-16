@@ -69,7 +69,7 @@
 // user-select:none + hidden entirely in study mode (body.dcp-study) so the
 // میز کار experience stays clean.
 
-import { findProseRoot } from '/plus/js/config.js?v=273';
+import { findProseRoot } from '/plus/js/config.js?v=275';
 
 const CONFIG_URL = '/spot/spot-config.json';
 const SPOT_V = new URL(import.meta.url).search; // carry ?v= from the loader onto the config fetch
@@ -117,7 +117,7 @@ let viewerNow = () => 'anon';
 // Authentication refreshes via /me are NOT page views. A new document counts
 // once, and desktop-shell article navigation counts once more per new article.
 function countContentView() {
-  import('/plus/js/api.js?v=273')
+  import('/plus/js/api.js?v=275')
     .then((m) => m.apiBase())
     .then((base) => fetch(base + '/pageview', {
       method: 'POST', credentials: 'include', cache: 'no-store', keepalive: true,
@@ -193,7 +193,7 @@ function sendPending(task) {
     body: JSON.stringify({ [key]: SPOT_EVENT[task.kind],
       content_id: task.slot + ':' + task.creative, event_id: task.id }),
   });
-  import('/plus/js/api.js?v=273').then((m) => m.apiBase()).then((base) => {
+  import('/plus/js/api.js?v=275').then((m) => m.apiBase()).then((base) => {
     if (viewerNow() !== 'plus') return post(base, '/anon/event', 'event');
     return post(base, '/activity', 'action')
       .then((res) => res.status === 401 ? post(base, '/anon/event', 'event') : res);
@@ -218,7 +218,7 @@ function sendPending(task) {
     task.attempts = (task.attempts || 0) + 1;
     task.nextAt = Date.now() + SPOT_RETRY[Math.min(task.attempts - 1, 3)];
     savePending();
-    import('/plus/js/api.js?v=273').then((m) => m.forgetBase()).catch(() => {});
+    import('/plus/js/api.js?v=275').then((m) => m.forgetBase()).catch(() => {});
     if (document.visibilityState === 'visible')
       setTimeout(() => sendPending(task), task.nextAt - Date.now());
   }).finally(() => { spotSending.delete(task.id); });
@@ -1533,8 +1533,15 @@ function classOf(user) {
 // request (same module URL → same instance), never rejects. `status: 'error'`
 // means the question could not be asked at all — treated very differently from
 // a confirmed 'anon' below.
+// main() reads the same module for the saved placements, so both share ONE
+// import of it (apiModule) instead of racing two loads of the same URL.
+let apiModuleP = null;
+function apiModule() {
+  if (!apiModuleP) apiModuleP = import('/plus/js/api.js?v=275');
+  return apiModuleP;
+}
 function viewerProbe() {
-  return import('/plus/js/api.js?v=273')
+  return apiModule()
     .then((m) => m.currentUser().then((user) => ({ user, status: m.meStatus() })))
     .catch(() => ({ user: null, status: 'error' }));
 }
@@ -1598,19 +1605,27 @@ async function main() {
     };
   }
 
+  // Untouched placements retain the checked-in rotation and targeting. Only
+  // explicitly saved placements have a database override. Public read, no login.
+  // The two reads are independent, so they are asked AT ONCE: the card waits
+  // for the slower of the two, not for their sum. Asked one after the other,
+  // the API round trip sat behind the config file on every view, and on the
+  // homepage this card is the largest paint (PageSpeed mobile, 2026-12-16:
+  // LCP 8.6 s). The override is still applied only after the file has arrived,
+  // exactly as before; a failed or slow API still leaves the published config.
+  const savedReq = apiModule()
+    .then(({ apiBase }) => apiBase())
+    .then((base) => fetch(base + '/spot/config', { cache: 'no-store', signal: AbortSignal.timeout(2500) }))
+    .catch(() => null);
   let cfg;
   try {
     const res = await fetch(CONFIG_URL + SPOT_V, { cache: 'no-store' });
     if (!res.ok) return;
     cfg = await res.json();
   } catch (_) { return; }
-  // Untouched placements retain the checked-in rotation and targeting. Only
-  // explicitly saved placements have a database override. Public read, no login.
   try {
-    const { apiBase } = await import('/plus/js/api.js?v=273');
-    const base = await apiBase();
-    const response = await fetch(base + '/spot/config', { cache: 'no-store', signal: AbortSignal.timeout(2500) });
-    if (response.ok) {
+    const response = await savedReq;
+    if (response && response.ok) {
       const saved = await response.json();
       for (const [name, value] of Object.entries(saved.slots || {})) {
         if (!cfg.slots?.[name] || typeof value.enabled !== 'boolean') continue;

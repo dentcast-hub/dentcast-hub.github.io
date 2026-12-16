@@ -30,6 +30,27 @@
       document.documentElement.className += ' dc-no-seal';
     }
   </script>
+  <!-- ONE read of dentcast-brain.json per page view (window.dcBrain). Four
+       readers on this page need it: the latest rail, LAST 30 UPDATES, the
+       desktop shell's latest list and global-search.js. Each used to download
+       and parse the whole file on its own with no-store, roughly 0.9 MB each
+       time (PageSpeed mobile, 2026-12-16: main-thread work 2.9 s). The ?v= is
+       the content hash tools/stamp-version.py rewrites on every publish, so
+       the URL changes with the file and the HTTP cache may keep it. Nothing is
+       fetched until the first reader asks, so the timing of the first request
+       is what it was. A failed read is forgotten, so a later reader retries. -->
+  <script>
+    window.dcBrain = function () {
+      if (!window.__dcBrainP) {
+        window.__dcBrainP = fetch('/dentcast-brain.json?v=a9452f821e').then(function (r) {
+          if (!r.ok) throw new Error('brain HTTP ' + r.status);
+          return r.json();
+        });
+        window.__dcBrainP.catch(function () { window.__dcBrainP = null; });
+      }
+      return window.__dcBrainP;
+    };
+  </script>
   <meta charset="utf-8">
   <link rel="preload" as="font" href="/fonts/Vazirmatn[wght].woff2" type="font/woff2" crossorigin>
   <link rel="icon" href="/logo-v2.png" type="image/png" sizes="192x192">
@@ -7777,7 +7798,7 @@ scrollBody.addEventListener('touchend',e=>{
     if(p) p.textContent=title;
     a.href=url;
   }
-  fetch('/dentcast-brain.json?v=a9452f821e',{cache:'no-store'}).then(function(r){return r.json();}).then(function(arr){
+  window.dcBrain().then(function(arr){
     if(!Array.isArray(arr)) return;
     var latest={}, pool=[];
     arr.forEach(function(e){
@@ -7878,7 +7899,7 @@ scrollBody.addEventListener('touchend',e=>{
 </script>
 
 <!-- Theme toggle behavior moved to /dc-nav.js (single source) -->
-<script src="/dc-nav.js?v=376" defer></script>
+<script src="/dc-nav.js?v=378" defer></script>
 
 <!-- Toolbar drawer toggle is handled by /dc-nav.js (single source) -->
 
@@ -8017,7 +8038,7 @@ function handlePWAInstall(){
 }
 </script>
 
-<script src="/global-search.js?v=31"></script>
+<script src="/global-search.js?v=32"></script>
 <script>if('serviceWorker'in navigator){navigator.serviceWorker.register('/service-worker.js').catch(()=>{});}</script>
 
 <script>
@@ -8038,7 +8059,6 @@ function handlePWAInstall(){
 <script>
 /* ── LAST 30 UPDATES ── */
 (function(){
-  const FEED_URL='/dentcast-brain.json?v=a9452f821e';
   /* Two hosts, one per homepage shell — the same SLOT_IDS split
      plus/js/home-upboard.js uses for the «بالاترین» arrangement of this same
      box. This script owns «تازه‌ترین» and is the ONLY renderer of it (the
@@ -8097,7 +8117,7 @@ function handlePWAInstall(){
     });
     });
   }
-  fetch(FEED_URL,{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(json=>{
+  window.dcBrain().then(json=>{
     const arr=extractArray(json).map(toItem).filter(Boolean);
     const hasDates=arr.some(x=>x.d>0);
     render(hasDates?arr.sort((a,b)=>b.d-a.d).slice(0,30):arr.slice(-30).reverse());
@@ -8325,8 +8345,7 @@ function handlePWAInstall(){
 
   function getBrain(){
     if(brainCache) return Promise.resolve(brainCache);
-    return fetch('/dentcast-brain.json?v=a9452f821e', {cache:'no-store'})
-      .then(r => r.ok ? r.json() : [])
+    return window.dcBrain()
       .then(d => { brainCache = Array.isArray(d) ? d : []; return brainCache; })
       .catch(() => { brainCache = []; return []; });
   }
