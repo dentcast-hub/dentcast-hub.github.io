@@ -320,7 +320,7 @@
   var DC_TOPBAR_HTML =
 '<header class="dc-topbar">' +
 '  <div class="dc-topbar-actions">' +
-'    <a href="/" aria-label="صفحه اصلی دنت‌کست" style="display:flex;align-items:center;margin-left:8px;flex-shrink:0;"><img src="/logo-v2.png" alt="DentCast" width="38" height="38" style="display:block;object-fit:contain;"></a>' +
+'    <a href="/" aria-label="صفحه اصلی دنت‌کست" style="display:flex;align-items:center;margin-left:8px;flex-shrink:0;"><img src="/logo-v2-76.webp" alt="DentCast" width="38" height="38" style="display:block;object-fit:contain;"></a>' +
 '    <button class="dc-topbar-btn" id="btn-toolbar-toggle" aria-label="ابزارها" aria-expanded="false"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>' +
 /* Podcast player launcher — the icon itself is the toggle (tap to open, tap to
    close) for the global slide-down player drawer that hosts the /player.html
@@ -346,7 +346,7 @@
 '<button class="dc-drawer-tool-seg" type="button" id="tool-subscribe"><span class="dc-drawer-tool-ico"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M3 8l4.5 3L12 5l4.5 6L21 8l-1.8 9H4.8L3 8z"/><path d="M4.8 20h14.4"/></svg></span><span class="dc-drawer-tool-txt">اشتراک</span></button>';
 
   var DC_DRAWER_HTML =
-'<div id="dcToolbarDrawer" class="dc-toolbar-drawer" aria-hidden="true">' +
+'<div id="dcToolbarDrawer" class="dc-toolbar-drawer" aria-hidden="true" inert>' +
 '  <div class="dc-toolbar-drawer-inner">' +
 '    <span class="dc-toolbar-drawer-label">ابزارها</span>' +
 '    <button class="dc-drawer-tool-seg" type="button" id="tool-pwa"><span class="dc-drawer-tool-ico"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 18h4"/><path d="M12 7v6"/><path d="m9.5 10.5 2.5 2.5 2.5-2.5"/></svg></span><span class="dc-drawer-tool-txt">نصب</span></button>' +
@@ -502,7 +502,7 @@
      secondary link. The play/pause button starts disabled, enabled once tracks
      load. */
   var DC_MUSIC_PANEL_HTML =
-'<div id="dcMusicPanel" class="dc-music-panel" aria-hidden="true">' +
+'<div id="dcMusicPanel" class="dc-music-panel" aria-hidden="true" inert>' +
 '  <div class="dc-music-inner">' +
 '    <div class="dc-music-head">' +
 '      <div class="dc-music-controls">' +
@@ -1491,6 +1491,15 @@
 '.dc-sd-login{flex:none;font:inherit;font-size:11.5px;font-weight:800;padding:5px 12px;border-radius:9px;border:0;background:var(--ac,#0b5fff);color:#fff;cursor:pointer;}' +
 'body.dc-desktop-ui .dc-sd-panel{max-width:360px;}';
 
+  /* A closed drawer is out of the tab order as well as the a11y tree:
+     aria-hidden alone left its links focusable (Lighthouse
+     «aria-hidden elements contain focusable descendents», 2026-12-16).
+     Every open/close below flips inert together with aria-hidden. */
+  (function () {
+    var d = document.getElementById('dcToolbarDrawer');
+    if (d && !d.classList.contains('open')) d.inert = true;
+  })();
+
   (function buildSideDrawer() {
     var drawer = document.getElementById('dcToolbarDrawer');
     if (!drawer || drawer.classList.contains('dc-sd')) return;
@@ -1514,11 +1523,12 @@
     drawer.style.overflow = '';
     drawer.style.transition = '';
     drawer.setAttribute('aria-hidden', 'true');
+    drawer.inert = true;
 
     var panel =
 '<div class="dc-sd-dim" id="dcSdDim"></div>' +
 '<div class="dc-sd-panel" role="dialog" aria-modal="true" aria-label="منو">' +
-'  <div class="dc-sd-head"><a class="dc-sd-brand" href="/"><img src="/logo-v2.png" alt="" width="28" height="28">DentCast</a>' +
+'  <div class="dc-sd-head"><a class="dc-sd-brand" href="/"><img src="/logo-v2-76.webp" alt="" width="28" height="28">DentCast</a>' +
 '    <button type="button" class="dc-sd-x" id="dcSdClose" aria-label="بستن منو">' + dcSvgIcon('x') + '</button></div>' +
 '  <button type="button" class="dc-sd-primary dcOpenSearch">' + dcSvgIcon('search') + 'جستجو در دنت‌کست</button>' +
 '  <div class="dc-sd-scroll">' +
@@ -1715,6 +1725,7 @@
       drawer.classList.toggle('open', !isOpen);
       drawerBtn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
       drawer.setAttribute('aria-hidden', isOpen ? 'true' : 'false');
+      drawer.inert = isOpen;
       dcSdLock(!isOpen);
       if (!isOpen) {
         dcSdRecentAll = false;
@@ -1736,6 +1747,7 @@
       drawer.style.opacity   = '1';
       drawerBtn.setAttribute('aria-expanded', 'true');
       drawer.setAttribute('aria-hidden', 'false');
+      drawer.inert = false;
     } else {
       /* CLOSE */
       drawer.classList.remove('open');
@@ -1743,6 +1755,7 @@
       drawer.style.opacity   = '0';
       drawerBtn.setAttribute('aria-expanded', 'false');
       drawer.setAttribute('aria-hidden', 'true');
+      drawer.inert = true;
     }
   }
 
@@ -1891,6 +1904,7 @@
     p.style.overflow  = 'hidden';
     p.style.maxHeight = '0';
     p.style.opacity   = '0';
+    if (!p.classList.contains('open')) p.inert = true;
   })();
 
   /* Filled icons (the play button overrides .dc-svg-icon to fill, not stroke);
@@ -1933,12 +1947,14 @@
       panel.style.opacity   = '1';
       btn.setAttribute('aria-expanded', 'true');
       panel.setAttribute('aria-hidden', 'false');
+      panel.inert = false;
     } else {
       panel.classList.remove('open');
       panel.style.maxHeight = '0';
       panel.style.opacity   = '0';
       btn.setAttribute('aria-expanded', 'false');
       panel.setAttribute('aria-hidden', 'true');
+      panel.inert = true;
     }
   }
 
