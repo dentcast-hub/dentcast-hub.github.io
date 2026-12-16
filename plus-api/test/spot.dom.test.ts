@@ -573,6 +573,30 @@ describe('the dashboard card and the streak bento', () => {
 
 
 describe('saved placement controls', () => {
+  // PageSpeed mobile, 2026-12-16: the homepage card is the page's largest
+  // paint, and the saved-placements read used to start only after
+  // spot-config.json had arrived, so the card waited for both round trips in
+  // a row. The two reads are independent and are now asked together.
+  it('asks the saved placements while spot-config.json is still on the wire', async () => {
+    const base = globalThis.fetch as any;
+    let configDone = false;
+    let askedWhileConfigPending = false;
+    globalThis.fetch = vi.fn(async (input: any, init: any) => {
+      const url = String(input);
+      if (url.includes('spot-config.json')) {
+        await new Promise((resolve) => setTimeout(resolve, 1500));
+        configDone = true;
+      }
+      if (url.endsWith('/spot/config') && !configDone) askedWhileConfigPending = true;
+      return base(input, init);
+    }) as any;
+    controls = { home: { enabled: true, creative: { id: 'managed-home', title: 'stored', text: 'saved text', url: '', image: null } } };
+    await boot();
+    expect(askedWhileConfigPending).toBe(true);
+    // ...and the override is still applied after the file, as before.
+    expect(creativeShown()).toBe('managed-home');
+  });
+
   it('renders stored text-only content rather than the rotating campaign', async () => {
     controls = { home: { enabled: true, creative: { id: 'managed-home', title: '<custom title>', text: 'saved text', url: '', image: null } } };
     await boot();
