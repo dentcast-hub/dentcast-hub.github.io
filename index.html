@@ -5448,7 +5448,10 @@ html:not([data-theme="dark"]) body:not(.dc-desktop-ui){ background:var(--x-groun
   background:none; border:0; border-radius:0; box-shadow:none; padding:0; text-align:center;
 }
 :is(#mobile-shell #mobile-body #panel-studio, #dc-desktop-root #dcd-welcome-feed) .dc-plus-promo-top{ flex-direction:column; gap:14px; }
-:is(#mobile-shell #mobile-body #panel-studio, #dc-desktop-root #dcd-welcome-feed) .dc-plus-medal{ width:64px; height:64px; box-shadow:none; }
+:is(#mobile-shell #mobile-body #panel-studio, #dc-desktop-root #dcd-welcome-feed) .dc-plus-medal{ width:64px; height:64px; box-shadow:none; animation:none; }
+/* animation:none — the generated dc-plus-pulse animates box-shadow, which
+   beat the box-shadow:none above (animations outrank declarations) and kept
+   a non-composited animation running on the flat promo (PageSpeed 2026-12-16). */
 :is(#mobile-shell #mobile-body #panel-studio, #dc-desktop-root #dcd-welcome-feed) .dc-plus-promo-h{
   font-size:1.625rem; line-height:1.5; font-weight:800; color:var(--x-ink);
 }
@@ -5779,7 +5782,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
     <div class="dc-topbar-actions">
       <!-- ۱) لوگو — اول -->
       <a href="/" aria-label="صفحه اصلی دنت‌کست" style="display:flex;align-items:center;margin-left:0.5rem;flex-shrink:0;">
-        <img src="/logo-v2.png" alt="DentCast" width="38" height="38" style="display:block;object-fit:contain;">
+        <img src="/logo-v2-76.webp" alt="DentCast" width="38" height="38" style="display:block;object-fit:contain;">
       </a>
       <!-- ۲) همبرگری — دوم -->
       <button class="dc-topbar-btn" id="btn-toolbar-toggle" aria-label="ابزارها" aria-expanded="false"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg></button>
@@ -5793,7 +5796,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
   </header>
 
   <!-- TOOLBAR DRAWER — زیر هدر، پیش‌فرض بسته -->
-  <div id="dcToolbarDrawer" class="dc-toolbar-drawer" aria-hidden="true">
+  <div id="dcToolbarDrawer" class="dc-toolbar-drawer" aria-hidden="true" inert>
     <div class="dc-toolbar-drawer-inner">
       <span class="dc-toolbar-drawer-label">ابزارها</span>
       <button class="dc-drawer-tool-seg" type="button" id="tool-pwa">
@@ -6314,7 +6317,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
       <!-- HERO: latest episode (showcase) -->
       <div class="dc-home-hero" id="card-episodes" data-href="/episodes/episode-164.html" onclick="window.location.href=this.dataset.href||'episodes.html'" role="link" tabindex="0" aria-label="رفتن به صفحه‌ی تازه‌ترین قسمت">
         <div class="dc-home-hero-top">
-          <img class="dc-home-hero-cover" src="/dentcast-cover.webp" alt="" width="84" height="84" loading="lazy" decoding="async">
+          <img class="dc-home-hero-cover" src="/dentcast-cover-hero.webp" alt="" width="84" height="84" decoding="async">
           <div class="dc-home-hero-info">
             <span class="dc-home-hero-badge"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M3 14a9 9 0 0 1 18 0"/><path d="M5 14h3v7H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"/><path d="M19 14h-3v7h3a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2z"/></svg> قسمت ۱۶۴ · تازه‌ترین</span>
             <h2 class="dc-home-hero-title">Food Impaction in Dentistry: Revisited :part2</h2>
@@ -6959,14 +6962,14 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
 <!-- ══════════════════════════════════════════════
      DESKTOP APP — 3-Column: Tree | List | Viewer
 ══════════════════════════════════════════════ -->
-<section id="dc-desktop-root" aria-hidden="true">
+<section id="dc-desktop-root" aria-hidden="true" inert>
 <div class="dcd-app">
 
   <!-- ══ COL-A: CATEGORY TREE (rightmost in RTL) ══ -->
   <aside class="dcd-col-a" id="dcd-col-a" aria-label="دسته‌بندی‌های DentCast">
 
     <a class="dcd-brand" href="/">
-      <img src="/logo-v2.png" alt="DentCast" width="32" height="32">
+      <img src="/logo-v2-76.webp" alt="DentCast" width="32" height="32">
       <div>
         <div class="dcd-brand-name">DentCast</div>
         <span class="dcd-brand-sub">دکتر فواد شهابیان</span>
@@ -7111,7 +7114,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
     <header class="dc-topbar dcd-col-c-topbar" aria-label="هدر DentCast">
       <div class="dc-topbar-actions">
         <a href="/" aria-label="صفحه اصلی دنت‌کست" style="display:flex;align-items:center;margin-left:0.5rem;flex-shrink:0;">
-          <img src="/logo-v2.png" alt="DentCast" width="38" height="38" style="display:block;object-fit:contain;">
+          <img src="/logo-v2-76.webp" alt="DentCast" width="38" height="38" style="display:block;object-fit:contain;">
         </a>
         <!-- Same glyph as the mobile topbar's hamburger, a different job: there it opens
              the tools drawer (نصب/مشاوره/اشتراک/درباره), here it collapses col-A. It had
@@ -7202,7 +7205,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
                uses. -->
           <div class="dc-home-hero" id="dcd-card-episodes" data-href="/episodes/episode-164.html" role="link" tabindex="0" aria-label="رفتن به صفحه‌ی تازه‌ترین قسمت">
             <div class="dc-home-hero-top">
-              <img class="dc-home-hero-cover" src="/dentcast-cover.webp" alt="" width="84" height="84" loading="lazy" decoding="async">
+              <img class="dc-home-hero-cover" src="/dentcast-cover-hero.webp" alt="" width="84" height="84" decoding="async">
               <div class="dc-home-hero-info">
                 <span class="dc-home-hero-badge"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M3 14a9 9 0 0 1 18 0"/><path d="M5 14h3v7H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"/><path d="M19 14h-3v7h3a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2z"/></svg> قسمت ۱۶۴ · تازه‌ترین</span>
                 <h2 class="dc-home-hero-title">Food Impaction in Dentistry: Revisited :part2</h2>
@@ -7613,7 +7616,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
 </section>
 
 <!-- SEARCH OVERLAY (mobile) -->
-<div id="dcSearchOverlay" class="dc-search-overlay dc-overlay" aria-hidden="true">
+<div id="dcSearchOverlay" class="dc-search-overlay dc-overlay" aria-hidden="true" inert>
   <div class="dc-overlay-header">
     <span class="dc-overlay-brand">DentCast</span>
     <span class="dc-overlay-title">جستجوی سراسری</span>
@@ -7899,7 +7902,7 @@ scrollBody.addEventListener('touchend',e=>{
 </script>
 
 <!-- Theme toggle behavior moved to /dc-nav.js (single source) -->
-<script src="/dc-nav.js?v=378" defer></script>
+<script src="/dc-nav.js?v=380" defer></script>
 
 <!-- Toolbar drawer toggle is handled by /dc-nav.js (single source) -->
 
@@ -7930,6 +7933,7 @@ scrollBody.addEventListener('touchend',e=>{
     overlayBody.appendChild(globalBox);
     document.body.classList.add('dc-search-mode');
     overlay.setAttribute('aria-hidden','false');
+    overlay.inert=false;
     globalBox.classList.add('open');
     /* Synchronous focus AFTER the relocation, inside the tap gesture, so iOS
        Safari opens the keyboard. Matches dc-nav.js / global-search-ui.js. */
@@ -7950,6 +7954,7 @@ scrollBody.addEventListener('touchend',e=>{
     if(!isMob()) return;
     document.body.classList.remove('dc-search-mode');
     overlay.setAttribute('aria-hidden','true');
+    overlay.inert=true;
     globalBox.classList.remove('open');
     if(resultsBox) resultsBox.style.display='none';
     searchInput.value=''; searchInput.dispatchEvent(new Event('input'));
@@ -8815,6 +8820,7 @@ function handlePWAInstall(){
     overlayBody.appendChild(globalBox);
     document.body.classList.add('dc-search-mode');
     overlay.setAttribute('aria-hidden','false');
+    overlay.inert=false;
     globalBox.classList.add('open');
     /* Synchronous focus AFTER the relocation, inside the gesture (iOS keyboard). */
     searchInp?.focus();
@@ -8828,6 +8834,7 @@ function handlePWAInstall(){
     const results   = document.getElementById('dcResults');
     document.body.classList.remove('dc-search-mode');
     overlay?.setAttribute('aria-hidden','true');
+    if(overlay) overlay.inert=true;
     globalBox?.classList.remove('open');
     if(results) results.style.display = 'none';
     const searchInp = document.getElementById('dcSearch');
@@ -9168,6 +9175,7 @@ function handlePWAInstall(){
     enabled = true;
     document.body.classList.add('dc-desktop-ui');
     root.setAttribute('aria-hidden', 'false');
+    root.inert = false;
     /* NOTE: syncThemeIcon() used to be called here but was never defined
        anywhere, so under "use strict" it threw a ReferenceError that aborted
        enable() before the pulse/cards could populate. Guard it so an optional
@@ -9204,6 +9212,7 @@ function handlePWAInstall(){
     enabled = false;
     document.body.classList.remove('dc-desktop-ui');
     root.setAttribute('aria-hidden', 'true');
+    root.inert = true;
     releasePlayerFromColumn();
     /* …and the two overlays with it: parked inside a column that is now
        display:none, the mobile shell's own triggers would open something
