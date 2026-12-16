@@ -548,7 +548,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 74,
+   "count": 75,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -623,7 +623,8 @@
     "chairside/chairside-75",
     "chairside/chairside-76",
     "chairside/chairside-77",
-    "chairside/chairside-78"
+    "chairside/chairside-78",
+    "chairside/chairside-79"
    ]
   },
   {
@@ -733,7 +734,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 63,
+   "count": 64,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -797,7 +798,8 @@
     "chairside/chairside-75",
     "chairside/chairside-76",
     "chairside/chairside-77",
-    "chairside/chairside-78"
+    "chairside/chairside-78",
+    "chairside/chairside-79"
    ]
   },
   {
@@ -4085,6 +4087,50 @@
    ]
   },
   {
+   "key": "جایگزینی_دندان",
+   "tag": "#جایگزینی_دندان",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "تصمیم به جایگزین کردن دندانِ از دست رفته — و اینکه گاهی جوابش «نه» است.",
+   "use_when": "مقاله ضرورت یا عدم ضرورتِ جایگزینی را بررسی کند.",
+   "aliases": [
+    "tooth replacement",
+    "جایگزین کردن دندان",
+    "ریپلیس دندان",
+    "از دست رفتن دندان",
+    "بی دندانی موضعی",
+    "فضای بی دندان",
+    "edentulous space",
+    "فقدان دندان مجاور",
+    "فضای بی دندانی",
+    "جای خالی دندان",
+    "tooth loss",
+    "missing tooth",
+    "دندان از دست رفته"
+   ],
+   "variants": [
+    "#فقدان_دندان",
+    "#فضای_بی_دندان"
+   ],
+   "co_tags": [],
+   "count": 13,
+   "content_ids": [
+    "episodes/episode-119-1",
+    "episodes/episode-126-1",
+    "dentai/dentai-7",
+    "litecast/lite-CAST12",
+    "sharehub/share-3",
+    "chairside/chairside-3",
+    "episodes/episode-160",
+    "sharehub/share-39",
+    "sharehub/share-40",
+    "sharehub/share-48",
+    "chairside/chairside-56",
+    "chairside/chairside-65",
+    "chairside/chairside-79"
+   ]
+  },
+  {
    "key": "کور_ریختگی",
    "tag": "#کور_ریختگی",
    "domain": "clinical",
@@ -4312,49 +4358,6 @@
     "insight/insight-49",
     "metanotes/meta-21",
     "insight/insight-118"
-   ]
-  },
-  {
-   "key": "جایگزینی_دندان",
-   "tag": "#جایگزینی_دندان",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "تصمیم به جایگزین کردن دندانِ از دست رفته — و اینکه گاهی جوابش «نه» است.",
-   "use_when": "مقاله ضرورت یا عدم ضرورتِ جایگزینی را بررسی کند.",
-   "aliases": [
-    "tooth replacement",
-    "جایگزین کردن دندان",
-    "ریپلیس دندان",
-    "از دست رفتن دندان",
-    "بی دندانی موضعی",
-    "فضای بی دندان",
-    "edentulous space",
-    "فقدان دندان مجاور",
-    "فضای بی دندانی",
-    "جای خالی دندان",
-    "tooth loss",
-    "missing tooth",
-    "دندان از دست رفته"
-   ],
-   "variants": [
-    "#فقدان_دندان",
-    "#فضای_بی_دندان"
-   ],
-   "co_tags": [],
-   "count": 12,
-   "content_ids": [
-    "episodes/episode-119-1",
-    "episodes/episode-126-1",
-    "dentai/dentai-7",
-    "litecast/lite-CAST12",
-    "sharehub/share-3",
-    "chairside/chairside-3",
-    "episodes/episode-160",
-    "sharehub/share-39",
-    "sharehub/share-40",
-    "sharehub/share-48",
-    "chairside/chairside-56",
-    "chairside/chairside-65"
    ]
   },
   {
@@ -5589,6 +5592,42 @@
    ]
   },
   {
+   "key": "پلنینگ_ایمپلنت",
+   "tag": "#پلنینگ_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "مرحله‌ی طراحی درمان ایمپلنت پیش از جراحی.",
+   "use_when": "مقاله تصمیمی از جنس پلنینگ بگیرد.",
+   "aliases": [
+    "طراحی درمان ایمپلنت",
+    "پلن ایمپلنت",
+    "برنامه ریزی ایمپلنت",
+    "Implant Planning",
+    "implant treatment planning",
+    "طرح درمان ایمپلنت",
+    "ایمپلنت پلنینگ"
+   ],
+   "variants": [
+    "#ImplantPlanning",
+    "#Implant_Planning"
+   ],
+   "co_tags": [
+    "#Implant_Planning"
+   ],
+   "count": 9,
+   "content_ids": [
+    "metanotes/meta-5",
+    "episodes/episode-156",
+    "episodes/episode-157",
+    "episodes/episode-158",
+    "chairside/chairside-24",
+    "sharehub/share-62",
+    "chairside/chairside-69",
+    "chairside/chairside-78",
+    "chairside/chairside-79"
+   ]
+  },
+  {
    "key": "پیچ_اباتمنت",
    "tag": "#پیچ_اباتمنت",
    "domain": "clinical",
@@ -6016,41 +6055,6 @@
     "dentai/promptologist/prompt4-4",
     "dentai/promptologist/prompt6-4",
     "sharehub/share-25"
-   ]
-  },
-  {
-   "key": "پلنینگ_ایمپلنت",
-   "tag": "#پلنینگ_ایمپلنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "مرحله‌ی طراحی درمان ایمپلنت پیش از جراحی.",
-   "use_when": "مقاله تصمیمی از جنس پلنینگ بگیرد.",
-   "aliases": [
-    "طراحی درمان ایمپلنت",
-    "پلن ایمپلنت",
-    "برنامه ریزی ایمپلنت",
-    "Implant Planning",
-    "implant treatment planning",
-    "طرح درمان ایمپلنت",
-    "ایمپلنت پلنینگ"
-   ],
-   "variants": [
-    "#ImplantPlanning",
-    "#Implant_Planning"
-   ],
-   "co_tags": [
-    "#Implant_Planning"
-   ],
-   "count": 8,
-   "content_ids": [
-    "metanotes/meta-5",
-    "episodes/episode-156",
-    "episodes/episode-157",
-    "episodes/episode-158",
-    "chairside/chairside-24",
-    "sharehub/share-62",
-    "chairside/chairside-69",
-    "chairside/chairside-78"
    ]
   },
   {
@@ -7095,6 +7099,43 @@
    ]
   },
   {
+   "key": "پوزیشن_ایمپلنت",
+   "tag": "#پوزیشن_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "موقعیت سه‌بعدی فیکسچر در استخوان — عمق، زاویه و جهت.",
+   "use_when": "مقاله درباره‌ی جایگذاری و پیامدهای پوزیشن تصمیم بگیرد.",
+   "aliases": [
+    "موقعیت ایمپلنت",
+    "جای گذاری سه بعدی",
+    "3D Implant Positioning",
+    "implant position",
+    "موقعیت فیکسچر",
+    "موقعیت سه بعدی ایمپلنت",
+    "پوزیشن سه بعدی ایمپلنت",
+    "پوزیشنینگ ایمپلنت",
+    "جایگذاری سه بعدی ایمپلنت",
+    "three dimensional implant position"
+   ],
+   "variants": [
+    "#3DImplantPositioning",
+    "#3D_Implant_Positioning"
+   ],
+   "co_tags": [
+    "#3D_Implant_Positioning"
+   ],
+   "count": 7,
+   "content_ids": [
+    "sharehub/share-3",
+    "chairside/chairside-10",
+    "episodes/episode-157",
+    "sharehub/share-45",
+    "sharehub/share-71",
+    "sharehub/share-72",
+    "chairside/chairside-79"
+   ]
+  },
+  {
    "key": "کانتکت_پروگزیمال",
    "tag": "#کانتکت_پروگزیمال",
    "domain": "clinical",
@@ -7901,42 +7942,6 @@
     "dentai/promptologist/prompt1-4",
     "dentai/promptologist/prompt3-1",
     "dentai/dentai-28"
-   ]
-  },
-  {
-   "key": "پوزیشن_ایمپلنت",
-   "tag": "#پوزیشن_ایمپلنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "موقعیت سه‌بعدی فیکسچر در استخوان — عمق، زاویه و جهت.",
-   "use_when": "مقاله درباره‌ی جایگذاری و پیامدهای پوزیشن تصمیم بگیرد.",
-   "aliases": [
-    "موقعیت ایمپلنت",
-    "جای گذاری سه بعدی",
-    "3D Implant Positioning",
-    "implant position",
-    "موقعیت فیکسچر",
-    "موقعیت سه بعدی ایمپلنت",
-    "پوزیشن سه بعدی ایمپلنت",
-    "پوزیشنینگ ایمپلنت",
-    "جایگذاری سه بعدی ایمپلنت",
-    "three dimensional implant position"
-   ],
-   "variants": [
-    "#3DImplantPositioning",
-    "#3D_Implant_Positioning"
-   ],
-   "co_tags": [
-    "#3D_Implant_Positioning"
-   ],
-   "count": 6,
-   "content_ids": [
-    "sharehub/share-3",
-    "chairside/chairside-10",
-    "episodes/episode-157",
-    "sharehub/share-45",
-    "sharehub/share-71",
-    "sharehub/share-72"
    ]
   },
   {
@@ -10934,6 +10939,33 @@
    ]
   },
   {
+   "key": "پرمولر",
+   "tag": "#پرمولر",
+   "domain": null,
+   "words": 1,
+   "definition": "دندان پره‌مولر.",
+   "use_when": "مقاله تصمیمش مختصِ این دندان باشد.",
+   "aliases": [
+    "پره مولر",
+    "premolar",
+    "پری مولار",
+    "پرمولار",
+    "پره مولار",
+    "پریمولر",
+    "bicuspid",
+    "آسیای کوچک"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "chairside/chairside-2",
+    "insight/insight-53",
+    "chairside/chairside-21",
+    "chairside/chairside-79"
+   ]
+  },
+  {
    "key": "پروپریوسپشن",
    "tag": "#پروپریوسپشن",
    "domain": null,
@@ -11349,6 +11381,32 @@
     "plak-sefr/plak1-7",
     "plak-sefr/plak1-8",
     "plak-sefr/plak1-12"
+   ]
+  },
+  {
+   "key": "اناملوپلاستی",
+   "tag": "#اناملوپلاستی",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "اصلاحِ جزئیِ فرمِ مینا با تراش سطحی، برای به دست آوردن فضا.",
+   "use_when": "مقاله اناملوپلاستی را راهکارِ فضا بداند.",
+   "aliases": [
+    "enameloplasty",
+    "اصلاح مینا",
+    "ریشیپینگ",
+    "تراش سطحی مینا",
+    "انامل پلاستی",
+    "enamel recontouring",
+    "enamel reshaping",
+    "ریکانتورینگ مینا"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "insight/insight-10",
+    "insight/insight-46",
+    "chairside/chairside-79"
    ]
   },
   {
@@ -12754,32 +12812,6 @@
    ]
   },
   {
-   "key": "پرمولر",
-   "tag": "#پرمولر",
-   "domain": null,
-   "words": 1,
-   "definition": "دندان پره‌مولر.",
-   "use_when": "مقاله تصمیمش مختصِ این دندان باشد.",
-   "aliases": [
-    "پره مولر",
-    "premolar",
-    "پری مولار",
-    "پرمولار",
-    "پره مولار",
-    "پریمولر",
-    "bicuspid",
-    "آسیای کوچک"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "chairside/chairside-2",
-    "insight/insight-53",
-    "chairside/chairside-21"
-   ]
-  },
-  {
    "key": "پروتز_زیبایی",
    "tag": "#پروتز_زیبایی",
    "domain": "clinical",
@@ -13628,31 +13660,6 @@
    "content_ids": [
     "litecast/lite-CAST8",
     "litecast/lite-CAST9"
-   ]
-  },
-  {
-   "key": "اناملوپلاستی",
-   "tag": "#اناملوپلاستی",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "اصلاحِ جزئیِ فرمِ مینا با تراش سطحی، برای به دست آوردن فضا.",
-   "use_when": "مقاله اناملوپلاستی را راهکارِ فضا بداند.",
-   "aliases": [
-    "enameloplasty",
-    "اصلاح مینا",
-    "ریشیپینگ",
-    "تراش سطحی مینا",
-    "انامل پلاستی",
-    "enamel recontouring",
-    "enamel reshaping",
-    "ریکانتورینگ مینا"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "insight/insight-10",
-    "insight/insight-46"
    ]
   },
   {
@@ -15741,6 +15748,27 @@
    "content_ids": [
     "chairside/chairside-16",
     "chairside/chairside-67"
+   ]
+  },
+  {
+   "key": "ناحیه_لبخند",
+   "tag": "#ناحیه_لبخند",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "محدوده‌ای که در لبخند دیده می‌شود — حتی در خلف.",
+   "use_when": "مقاله دیده شدن را معیارِ طراحی بداند.",
+   "aliases": [
+    "smile zone",
+    "داخل لبخند",
+    "قابل رویت در لبخند",
+    "اسمایل زون"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "insight/insight-46",
+    "chairside/chairside-79"
    ]
   },
   {
@@ -22805,26 +22833,6 @@
    "count": 1,
    "content_ids": [
     "sharehub/share-24"
-   ]
-  },
-  {
-   "key": "ناحیه_لبخند",
-   "tag": "#ناحیه_لبخند",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "محدوده‌ای که در لبخند دیده می‌شود — حتی در خلف.",
-   "use_when": "مقاله دیده شدن را معیارِ طراحی بداند.",
-   "aliases": [
-    "smile zone",
-    "داخل لبخند",
-    "قابل رویت در لبخند",
-    "اسمایل زون"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "insight/insight-46"
    ]
   },
   {

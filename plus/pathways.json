@@ -269,6 +269,10 @@
         "milestone": true
       },
       {
+        "content_id": "chairside/chairside-79",
+        "milestone": false
+      },
+      {
         "content_id": "episodes/episode-23",
         "milestone": false
       },
@@ -3234,6 +3238,10 @@
       },
       {
         "content_id": "chairside/chairside-2",
+        "milestone": false
+      },
+      {
+        "content_id": "chairside/chairside-79",
         "milestone": false
       },
       {
