@@ -1,0 +1,18 @@
+{
+  "type": "litecast",
+  "note": "Questions: «فلوشیپ ICOI یعنی متخصص ایمپلنت؟»، «مدرک فلوشیپ ICOI معتبره؟»، «فلوشیپ با تخصص چه فرقی داره؟». New concept #فلوشیپ_دندانپزشکی: no existing concept covers it (--simulate «فلوشیپ» clears nothing); resolving sentence in litecast-50: «این عنوان تخصص نیست، مدرک دانشگاهی نیست و فقط تا وقتی معتبر است که عضویت تمدید شود»؛ also resolved by litecast/lite-CAST49 («این عنوان به تنهایی به معنی متخصص بودن نیست»), retagged by hand in litecast/lite-glossary.json because LiteCast has no brain entry (no articles row possible). Alias checklist: English «dental fellowship»; Finglish «fellowship ICOI» none needed beyond the English term, stated none; misspelling «فلوشیب»; colloquial «مدرک فلوشیپ». Bridge: no library equivalent (patient-facing concept about dentist titles; no paper tag on credentials).",
+  "concepts": [
+    {
+      "tag": "#فلوشیپ_دندانپزشکی",
+      "domain": "clinical",
+      "definition": "عنوان یا دوره‌ی فلوشیپ در دندانپزشکی، چه دانشگاهی و چه انجمنی، و فرق آن با تخصص دانشگاهی.",
+      "use_when": "مقاله توضیح دهد یک فلوشیپ دندانپزشکی چیست، چطور گرفته می‌شود یا چه فرقی با تخصص دارد.",
+      "aliases": [
+        "dental fellowship",
+        "فلوشیب",
+        "مدرک فلوشیپ"
+      ]
+    }
+  ],
+  "articles": {}
+}
