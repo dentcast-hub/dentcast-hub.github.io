@@ -34158,7 +34158,7 @@
         },
         {
           "id": "u17",
-          "claim_quote": "اما با نگاه دقیق‌تر مشخص می‌شود که این برتری عمدتاً در ایمپلنت‌های با اتصال خارجی (external hex) دیده شده و در ایمپلنت‌های با اتصال داخلی تفاوت معناداری وجود نداشته است.",
+          "claim_quote": "اما با نگاه دقیق‌تر مشخص می‌شود که این برتری عمدتاً در ایمپلنت‌های با کانکشن خارجی (external hex) دیده شده و در ایمپلنت‌های با کانکشن داخلی (Internal Connection) تفاوت معناداری وجود نداشته است.",
           "verdict": "MATCHES",
           "change_kind": null,
           "source_quote": "Splinted restorations showed statistically signiﬁcant higher survival rates than nonsplinted restorations for external connection implants; in contrast, no signiﬁcant differences between splinted and nonsplinted restorations were found for internal connection implants.",
@@ -34183,7 +34183,7 @@
         },
         {
           "id": "u20",
-          "claim_quote": "به همین دلیل این یافته را باید با احتیاط به ایمپلنت‌های امروزی که اتصال داخلی و طول معمول دارند تعمیم داد.",
+          "claim_quote": "به همین دلیل این یافته را باید با احتیاط به ایمپلنت‌های امروزی که کانکشن داخلی و طول معمول دارند تعمیم داد.",
           "verdict": "NOT_ASSESSABLE",
           "change_kind": null,
           "source_quote": "",
@@ -34254,7 +34254,7 @@
         },
         {
           "id": "u28",
-          "claim_quote": "در این مرور، که فقط ایمپلنت‌های مجاور خلفی با اتصال داخلی بررسی شده بودند، عوارض بیولوژیک در دو گروه تفاوتی نداشت، ولی عوارض مکانیکی در روکش‌های جدا به‌طور واضح بیشتر بود.",
+          "claim_quote": "در این مرور، که فقط ایمپلنت‌های مجاور خلفی با کانکشن داخلی بررسی شده بودند، عوارض بیولوژیک در دو گروه تفاوتی نداشت، ولی عوارض مکانیکی در روکش‌های جدا به‌طور واضح بیشتر بود.",
           "verdict": "MATCHES",
           "change_kind": null,
           "source_quote": "Only clinical studies comparing splinted and nonsplinted hexagonal or conical internal connection adjacent implants in the posterior region were considered.",
@@ -34548,7 +34548,7 @@
         },
         {
           "id": "u61",
-          "claim_quote": "اگر دو ایمپلنت مجاور اتصال داخلی و طول معمول دارند، ارتفاع تاج معمول است و بیمار براکسیسم ندارد، روکش جدا انتخاب منطقی است، چون تمیز کردنش راحت‌تر است و از نظر استخوان هم چیزی از دست نمی‌رود.",
+          "claim_quote": "اگر دو ایمپلنت مجاور کانکشن داخلی و طول معمول دارند، ارتفاع تاج معمول است و بیمار براکسیسم ندارد، روکش جدا انتخاب منطقی است، چون تمیز کردنش راحت‌تر است و از نظر استخوان هم چیزی از دست نمی‌رود.",
           "verdict": "MATCHES",
           "change_kind": null,
           "source_quote": "Quantitative analysis found no signiﬁcant differences between splinted and nonsplinted restorations for marginal bone loss.",
@@ -34566,7 +34566,7 @@
         },
         {
           "id": "u63",
-          "claim_quote": "در ایمپلنت‌های با اتصال خارجی، شواهد بقا به نفع اسپلینت است.",
+          "claim_quote": "در ایمپلنت‌های با کانکشن خارجی، شواهد بقا به نفع اسپلینت است.",
           "verdict": "MATCHES",
           "change_kind": null,
           "source_quote": "For external connection implants, splinted restorations showed statistically signiﬁcant higher survival rates than nonsplinted restorations (P<.001, I2=0%) (Fig. 3B).",
