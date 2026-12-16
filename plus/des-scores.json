@@ -48299,7 +48299,7 @@
           },
           {
             "id": "u50",
-            "claim_quote": "نتیجه را نمی‌شود به سیستم‌های امروزی با اتصال داخلی و platform switching تعمیم داد.",
+            "claim_quote": "نتیجه را نمی‌شود به سیستم‌های امروزی با کانکشن داخلی (Internal Connection) و platform switching تعمیم داد.",
             "verdict": "MATCHES",
             "change_kind": null,
             "source_quote": "Therefore, the present findings should be interpreted\nwithin the context of the specific implant designs investigated\nand should not be directly extrapolated to modern two-piece implant systems.",
