@@ -24,15 +24,15 @@
 // answers were right, how many key points each free answer covered — and
 // never the key itself: the pool is small and the second attempt may draw
 // the same question.
-import { el, faNum, debounce } from './util.js?v=275';
-import { api, ApiError, currentUser, meStatus } from './api.js?v=275';
-import { premiumCta, lapsedNote, unreachableGate } from './premium-cta.js?v=275';
-import { openLoginModal } from './login-modal.js?v=275';
-import { registerSW } from './pwa.js?v=275';
-import { wirePageBack } from './page-back.js?v=275';
-import { intentRow } from './pathways.js?v=275';
-import { certificateTerms } from './certificate-terms.js?v=275';
-import { openSheet } from './sheet.js?v=275';
+import { el, faNum, debounce } from './util.js?v=276';
+import { api, ApiError, currentUser, meStatus } from './api.js?v=276';
+import { premiumCta, lapsedNote, unreachableGate } from './premium-cta.js?v=276';
+import { openLoginModal } from './login-modal.js?v=276';
+import { registerSW } from './pwa.js?v=276';
+import { wirePageBack } from './page-back.js?v=276';
+import { intentRow } from './pathways.js?v=276';
+import { certificateTerms } from './certificate-terms.js?v=276';
+import { openSheet } from './sheet.js?v=276';
 
 const FA_DATE = new Intl.DateTimeFormat('fa-IR', { dateStyle: 'medium' });
 const FA_DATETIME = new Intl.DateTimeFormat('fa-IR', { dateStyle: 'medium', timeStyle: 'short' });
