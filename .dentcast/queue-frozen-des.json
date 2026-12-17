@@ -1198,5 +1198,23 @@
       ],
       "dropped": []
     }
+  },
+  "chairside/chairside-80": {
+    "queue_ref": "queue/63-chairside-canine-length-at-rest",
+    "record_sha256": "6220c4b25d32a822039f13bc97c83d4a6a86df29338244204a7b32b2896ad72c",
+    "installed_at": "2026-12-17",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }
