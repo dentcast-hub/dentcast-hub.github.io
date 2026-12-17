@@ -1,0 +1,40 @@
+/* DentCast Instagram carousel: fixed look. Every slide links this file; no slide writes its own styles. */
+@font-face{font-family:V;src:url('../../fonts/Vazirmatn[wght].woff2') format('woff2');font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:#1d2229;font-family:V;color:#fff;direction:rtl;position:relative}
+.w{position:absolute;inset:0;overflow:hidden}
+
+/* photo band: an svg whose viewBox is the crop, marks drawn in original image pixels */
+.band{position:absolute;left:0;width:1080px}
+.band svg{position:absolute;inset:0;width:100%;height:100%}
+.fade{position:absolute;left:0;width:1080px;height:200px;background:linear-gradient(to bottom,rgba(29,34,41,0),#1d2229)}
+
+.hdr{position:absolute;right:70px;left:70px}
+h1{font-size:56px;font-weight:900;line-height:1.5}
+.tag{display:inline-block;background:#f5cf48;color:#1d2229;font-weight:800;font-size:32px;padding:6px 26px;border-radius:40px;margin-bottom:22px}
+.cap{position:absolute;right:70px;left:70px;font-size:33px;line-height:1.8;font-weight:500;color:#d6dbe1}
+.cap b,.key b{color:#f5cf48;font-weight:800}
+.brand{position:absolute;bottom:42px;right:70px;font-size:26px;color:#8b949e;font-weight:500}
+.lbl{font-family:V;font-weight:800}
+
+/* text slide */
+.list{position:absolute;right:70px;left:70px;top:330px;font-size:37px;line-height:2.1;font-weight:500;color:#d6dbe1}
+.list b{color:#f5cf48;font-weight:800}
+.key{position:absolute;right:70px;left:70px;background:#262c35;border-radius:26px;padding:40px 44px;border-right:12px solid #f5cf48;font-size:44px;font-weight:900;line-height:1.9}
+
+/* site slide (fixed text) */
+.site{background:#fbf3e4;color:#1d2229}
+.site .c1{position:absolute;width:640px;height:640px;border-radius:50%;background:#f5cf48;left:-320px;top:-330px}
+.site .c2{position:absolute;width:520px;height:520px;border-radius:50%;background:#bfe8da;right:-300px;top:720px}
+.site .q{position:absolute;right:80px;top:120px;background:#1d2229;color:#fff;font-weight:700;font-size:30px;padding:8px 30px;border-radius:40px}
+.site h1{position:absolute;right:80px;left:60px;top:185px;font-size:72px;line-height:1.35}
+.site .hl{background:linear-gradient(to top,#f5cf48 0 34%,transparent 34%)}
+.site .card{position:absolute;right:80px;left:80px;height:170px;background:#fff;border-radius:26px;box-shadow:0 8px 0 #ece3d2;display:flex;align-items:center;gap:30px;padding:0 36px}
+.site .num{width:70px;height:70px;border-radius:18px;background:#5fbf8f;color:#fff;font-weight:900;font-size:38px;display:flex;align-items:center;justify-content:center;flex:none}
+.site .card b{display:block;font-size:44px;font-weight:900;margin-bottom:6px}
+.site .card span{font-size:28px;color:#6b6f75;font-weight:500}
+.site .btn{position:absolute;right:80px;left:80px;top:890px;height:130px;background:#ec6a5c;border-radius:26px;box-shadow:0 8px 0 #c9503f;color:#fff;font-weight:900;font-size:48px;display:flex;align-items:center;justify-content:center}
+.site .dom{position:absolute;top:1080px;width:448px;height:180px;background:#1d2229;border-radius:26px;text-align:center;padding-top:30px}
+.site .dom small{display:block;color:#c8cdd3;font-size:28px;font-weight:500;margin-bottom:6px}
+.site .dom div{color:#f5cf48;font-size:54px;font-weight:900;direction:ltr}
