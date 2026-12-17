@@ -316,12 +316,12 @@
    },
    {
     "id": "u38",
-    "claim_quote": "اما در بریج‌های وسیع و طولانی که در کار روزمره ساخته شده‌اند، عوارض بیشتر و بقای پروتز کمتر گزارش شده است [۵، ۶، ۷].",
+    "claim_quote": "اما در بریج‌های وسیع و طولانی در مطالعات دیگر، عوارض بیشتر و بقای پروتز کمتر گزارش شده است [۵، ۶، ۷].",
     "verdict": "NOT_ASSESSABLE",
     "change_kind": null,
     "source_quote": "",
     "source_ref": null,
-    "note": "the abstract compares groups by the extent of cantilevering. It does not compare bridges by span length or extent and reports no survival, so the claim that long, extensive bridges have more complications and lower survival is not addressed in the abstract; the sentence cites [6] and [7] as well, and only this source's part is judged here"
+    "note": "The unit attributes its finding to other studies [5,6,7], not to this source, so a one-source call cannot decide it (F2 item 4). The abstract also never ties complications or survival to the span or length of the bridge. It relates technical failure to the extent of cantilevering and to the sum of cantilever extension pontics, which is a different predicate (F2 item 2). The abstract was read in full and none of its sentences addresses long-span bridges; under ABSTRACT_ONLY that silence is NOT_ASSESSABLE."
    }
   ],
   "counts": {
@@ -376,12 +376,12 @@
    },
    {
     "id": "u38",
-    "claim_quote": "اما در بریج‌های وسیع و طولانی که در کار روزمره ساخته شده‌اند، عوارض بیشتر و بقای پروتز کمتر گزارش شده است [۵، ۶، ۷].",
+    "claim_quote": "اما در بریج‌های وسیع و طولانی در مطالعات دیگر، عوارض بیشتر و بقای پروتز کمتر گزارش شده است [۵، ۶، ۷].",
     "verdict": "NOT_ASSESSABLE",
     "change_kind": null,
     "source_quote": "",
     "source_ref": null,
-    "note": "comparative claim (more complications, lower survival than another group) is a relation between sources (F2 item 4); the abstract compares its bridges with no other group and does not report complication rates"
+    "note": "The unit attributes its finding to other studies [5, 6, 7], not to this source. Judged only for what it says about this call's source (F6), it is silence. The abstract also never compares long-span FDPs with any other group on complications or survival. It reports only this cohort's failure rate and its 3- and 5-year outcome probabilities, so the comparative claim (more complications, lower survival) is not addressed. Basis is ABSTRACT_ONLY, so silence is NOT_ASSESSABLE."
    },
    {
     "id": "u39",
@@ -436,30 +436,30 @@
    },
    {
     "id": "u38",
-    "claim_quote": "اما در بریج‌های وسیع و طولانی که در کار روزمره ساخته شده‌اند، عوارض بیشتر و بقای پروتز کمتر گزارش شده است [۵، ۶، ۷].",
-    "verdict": "ALTERED",
-    "change_kind": "POPULATION_OR_CONDITION_CHANGED",
-    "source_quote": "A total of 236 Ss-FDPs and 86 Ls-FDPs made in an undergraduate university clinic for 149 and 70 patients, respectively, were evaluated over a 20-year period.",
+    "claim_quote": "اما در بریج‌های وسیع و طولانی در مطالعات دیگر، عوارض بیشتر و بقای پروتز کمتر گزارش شده است [۵، ۶، ۷].",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
     "source_ref": null,
-    "note": "judged on what this source says (unit cites several studies together, F6). Lower survival of long-span FDPs is stated by this source, but for prostheses made in an undergraduate university clinic; the claim places the finding in routine practice ('کار روزمره'), a setting the source did not study. The 'more complications' half is silent: the abstract compares survival and failure causes, not complication frequency (NOT_ASSESSABLE, not scored)"
+    "note": "The unit attributes its finding to other studies («در مطالعات دیگر» [۵، ۶، ۷]), not to this source. That is a claim about other sources, and their text is not in this call (F2 item 4), so it is silence here under ABSTRACT_ONLY. This abstract does report its own lower survival for Ls-FDPs (52.8% vs 70.8% at year 20), but the unit does not claim that finding for this study. The abstract does not say whether complications were more frequent in Ls-FDPs; it reports only their causes (technical vs biologic)."
    }
   ],
   "counts": {
    "matches": 1,
-   "altered": 1,
+   "altered": 0,
    "reversed": 0,
    "not_in_source": 0,
-   "not_assessable": 0,
+   "not_assessable": 1,
    "author_view": 0,
    "not_a_claim": 0
   },
-  "assessable": 2,
-  "fidelity_score": 75,
+  "assessable": 1,
+  "fidelity_score": 100,
   "level": "HIGH",
   "provisional": true,
   "source_conclusion": "A reversible complication within the first 2 years for an Ss-FDP will lead to an irreversible complication.",
-  "fact_fa": "از ۲ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
-  "interpretation_fa": "موارد تغییریافته یا برعکس: «اما در بریج‌های وسیع و طولانی که در کار روزمره ساخ…» (دامنه گسترده‌تر از منبع)."
+  "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
  },
  {
   "des_version": "3.7",
