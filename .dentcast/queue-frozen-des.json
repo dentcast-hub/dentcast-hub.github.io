@@ -1129,5 +1129,74 @@
       ],
       "dropped": []
     }
+  },
+  "sharehub/share-77": {
+    "queue_ref": "queue/54-sharehub-mandibular-veneers-reliability",
+    "record_sha256": "71c1fc03fa3c5cc03ae710206362e7b4245b0fafc082d2975a59cb2622ff46ff",
+    "installed_at": "2026-12-17",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [
+        "u1",
+        "u2",
+        "u4",
+        "u5",
+        "u6",
+        "u9",
+        "u10",
+        "u14",
+        "u15",
+        "u28",
+        "u29",
+        "u30",
+        "u31",
+        "u32",
+        "u33",
+        "u37",
+        "u41",
+        "u45",
+        "u49",
+        "u53",
+        "u56",
+        "u61",
+        "u66",
+        "u71",
+        "u72",
+        "u76",
+        "u77",
+        "u79",
+        "u80",
+        "u81",
+        "u85",
+        "u86",
+        "u87",
+        "u88",
+        "u89",
+        "u90",
+        "u91",
+        "u92",
+        "u93",
+        "u94",
+        "u95",
+        "u97",
+        "u98",
+        "u99",
+        "u100",
+        "u104",
+        "u107",
+        "u109",
+        "u110",
+        "u111"
+      ],
+      "dropped": []
+    }
   }
 }

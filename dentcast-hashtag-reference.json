@@ -644,7 +644,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 67,
+   "count": 68,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -712,7 +712,8 @@
     "sharehub/share-73",
     "sharehub/share-74",
     "sharehub/share-75",
-    "sharehub/share-76"
+    "sharehub/share-76",
+    "sharehub/share-77"
    ]
   },
   {
@@ -1404,6 +1405,89 @@
    ]
   },
   {
+   "key": "لمینیت_سرامیکی",
+   "tag": "#لمینیت_سرامیکی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "ونیر/لمینیتِ سرامیکی — رستوریشنِ نازکِ باندشونده‌ی زیبایی.",
+   "use_when": "مقاله لمینیتِ سرامیکی را موضوع داشته باشد.",
+   "aliases": [
+    "ceramic laminate",
+    "لامینیت",
+    "لمینت",
+    "لامینیت سرامیکی",
+    "veneer laminate",
+    "Laminate Veneer",
+    "laminate veneer",
+    "ونیر سرامیکی",
+    "ceramic veneer",
+    "ونیر سرامیک",
+    "ونیر پرسلن",
+    "veneer",
+    "ونیر دندان",
+    "روکش ونیر",
+    "لامینت",
+    "لمینیت",
+    "لمینیت دندان",
+    "laminate",
+    "porcelain veneer",
+    "porcelain laminate veneer",
+    "لمینیت سرامیک",
+    "پرسلن لمینیت",
+    "لمینیت پرسلن"
+   ],
+   "variants": [
+    "#لمینیت",
+    "#LaminateVeneer",
+    "#Laminate_Veneer",
+    "#ونیر",
+    "#ونیر_سرامیکی"
+   ],
+   "co_tags": [
+    "#Laminate_Veneer"
+   ],
+   "count": 37,
+   "content_ids": [
+    "episodes/episode-9",
+    "episodes/episode-19",
+    "episodes/episode-37",
+    "episodes/episode-38",
+    "episodes/episode-39",
+    "episodes/episode-122-3",
+    "episodes/episode-124-1",
+    "episodes/episode-148",
+    "episodes/episode-149",
+    "litecast/lite-CAST7",
+    "notecast/episode-19",
+    "metanotes/meta-1",
+    "dentai/dentai-10",
+    "chairside/chairside-1",
+    "insight/insight-36",
+    "insight/insight-37",
+    "sharehub/share-6",
+    "sharehub/share-8",
+    "notecast/episode-37",
+    "notecast/episode-38",
+    "chairside/chairside-32",
+    "dentai/dentai-29",
+    "dentai/dentai-30",
+    "chairside/chairside-35",
+    "sharehub/share-22",
+    "insight/insight-79",
+    "sharehub/share-27",
+    "insight/insight-92",
+    "sharehub/share-40",
+    "chairside/chairside-45",
+    "insight/insight-107",
+    "dentcast-plus/video-15",
+    "insight/insight-120",
+    "insight/insight-121",
+    "sharehub/share-60",
+    "insight/insight-124",
+    "sharehub/share-77"
+   ]
+  },
+  {
    "key": "هوش_مصنوعی",
    "tag": "#هوش_مصنوعی",
    "domain": "ai",
@@ -1456,88 +1540,6 @@
     "dentai/promptologist/prompt-append2-6",
     "plak-sefr/plak1-12",
     "metanotes/meta-24"
-   ]
-  },
-  {
-   "key": "لمینیت_سرامیکی",
-   "tag": "#لمینیت_سرامیکی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "ونیر/لمینیتِ سرامیکی — رستوریشنِ نازکِ باندشونده‌ی زیبایی.",
-   "use_when": "مقاله لمینیتِ سرامیکی را موضوع داشته باشد.",
-   "aliases": [
-    "ceramic laminate",
-    "لامینیت",
-    "لمینت",
-    "لامینیت سرامیکی",
-    "veneer laminate",
-    "Laminate Veneer",
-    "laminate veneer",
-    "ونیر سرامیکی",
-    "ceramic veneer",
-    "ونیر سرامیک",
-    "ونیر پرسلن",
-    "veneer",
-    "ونیر دندان",
-    "روکش ونیر",
-    "لامینت",
-    "لمینیت",
-    "لمینیت دندان",
-    "laminate",
-    "porcelain veneer",
-    "porcelain laminate veneer",
-    "لمینیت سرامیک",
-    "پرسلن لمینیت",
-    "لمینیت پرسلن"
-   ],
-   "variants": [
-    "#لمینیت",
-    "#LaminateVeneer",
-    "#Laminate_Veneer",
-    "#ونیر",
-    "#ونیر_سرامیکی"
-   ],
-   "co_tags": [
-    "#Laminate_Veneer"
-   ],
-   "count": 36,
-   "content_ids": [
-    "episodes/episode-9",
-    "episodes/episode-19",
-    "episodes/episode-37",
-    "episodes/episode-38",
-    "episodes/episode-39",
-    "episodes/episode-122-3",
-    "episodes/episode-124-1",
-    "episodes/episode-148",
-    "episodes/episode-149",
-    "litecast/lite-CAST7",
-    "notecast/episode-19",
-    "metanotes/meta-1",
-    "dentai/dentai-10",
-    "chairside/chairside-1",
-    "insight/insight-36",
-    "insight/insight-37",
-    "sharehub/share-6",
-    "sharehub/share-8",
-    "notecast/episode-37",
-    "notecast/episode-38",
-    "chairside/chairside-32",
-    "dentai/dentai-29",
-    "dentai/dentai-30",
-    "chairside/chairside-35",
-    "sharehub/share-22",
-    "insight/insight-79",
-    "sharehub/share-27",
-    "insight/insight-92",
-    "sharehub/share-40",
-    "chairside/chairside-45",
-    "insight/insight-107",
-    "dentcast-plus/video-15",
-    "insight/insight-120",
-    "insight/insight-121",
-    "sharehub/share-60",
-    "insight/insight-124"
    ]
   },
   {
@@ -5054,6 +5056,40 @@
    ]
   },
   {
+   "key": "تراش_لمینیت",
+   "tag": "#تراش_لمینیت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "آماده‌سازی دندان برای لمینت — حفظ مینا، فضا، مسیر نشست.",
+   "use_when": "مقاله اصولِ تراش لمینت را بدهد.",
+   "aliases": [
+    "تراش ونیر",
+    "veneer preparation",
+    "پرپ لمینت",
+    "تراش برای لمینت",
+    "تراش لمینت",
+    "laminate preparation",
+    "veneer prep",
+    "پرپ ونیر",
+    "تراش لامینیت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 10,
+   "content_ids": [
+    "episodes/episode-37",
+    "episodes/episode-38",
+    "dentai/dentai-10",
+    "sharehub/share-8",
+    "notecast/episode-37",
+    "notecast/episode-38",
+    "chairside/chairside-35",
+    "sharehub/share-27",
+    "insight/insight-124",
+    "sharehub/share-77"
+   ]
+  },
+  {
    "key": "زمان_لود_ایمپلنت",
    "tag": "#زمان_لود_ایمپلنت",
    "domain": "clinical",
@@ -5394,39 +5430,6 @@
     "sharehub/share-10",
     "chairside/chairside-49",
     "sharehub/share-64"
-   ]
-  },
-  {
-   "key": "تراش_لمینیت",
-   "tag": "#تراش_لمینیت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "آماده‌سازی دندان برای لمینت — حفظ مینا، فضا، مسیر نشست.",
-   "use_when": "مقاله اصولِ تراش لمینت را بدهد.",
-   "aliases": [
-    "تراش ونیر",
-    "veneer preparation",
-    "پرپ لمینت",
-    "تراش برای لمینت",
-    "تراش لمینت",
-    "laminate preparation",
-    "veneer prep",
-    "پرپ ونیر",
-    "تراش لامینیت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 9,
-   "content_ids": [
-    "episodes/episode-37",
-    "episodes/episode-38",
-    "dentai/dentai-10",
-    "sharehub/share-8",
-    "notecast/episode-37",
-    "notecast/episode-38",
-    "chairside/chairside-35",
-    "sharehub/share-27",
-    "insight/insight-124"
    ]
   },
   {
@@ -5995,6 +5998,34 @@
    ]
   },
   {
+   "key": "حفظ_مینا",
+   "tag": "#حفظ_مینا",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "باقی گذاشتنِ حداکثریِ مینا برای باندِ پایدار.",
+   "use_when": "مقاله حفظ مینا را اصلِ حاکم بداند.",
+   "aliases": [
+    "enamel preservation",
+    "حفظ انامل",
+    "نگه داشتن مینا",
+    "enamel conservation",
+    "preserving enamel"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 8,
+   "content_ids": [
+    "sharehub/share-8",
+    "notecast/episode-38",
+    "chairside/chairside-35",
+    "insight/insight-79",
+    "dentcast-plus/video-15",
+    "insight/insight-121",
+    "sharehub/share-60",
+    "sharehub/share-77"
+   ]
+  },
+  {
    "key": "طراحی_مطالعه",
    "tag": "#طراحی_مطالعه",
    "domain": "clinical",
@@ -6374,6 +6405,31 @@
    ]
   },
   {
+   "key": "بقای_رستوریشن",
+   "tag": "#بقای_رستوریشن",
+   "domain": null,
+   "words": 2,
+   "definition": "نرخِ ماندگاریِ ترمیم در طول زمان.",
+   "use_when": "مقاله بقا را کمّی گزارش کند.",
+   "aliases": [
+    "طول عمر ترمیم",
+    "restoration survival",
+    "ماندگاری رستوریشن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "notecast/episode-15",
+    "sharehub/share-22",
+    "dentcast-plus/video-15",
+    "sharehub/share-60",
+    "chairside/chairside-65",
+    "insight/insight-124",
+    "sharehub/share-77"
+   ]
+  },
+  {
    "key": "بیولوژیک_ویدث",
    "tag": "#بیولوژیک_ویدث",
    "domain": "clinical",
@@ -6597,33 +6653,6 @@
     "plak-sefr/plak1-5",
     "plak-sefr/plak1-6",
     "plak-sefr/plak1-15"
-   ]
-  },
-  {
-   "key": "حفظ_مینا",
-   "tag": "#حفظ_مینا",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "باقی گذاشتنِ حداکثریِ مینا برای باندِ پایدار.",
-   "use_when": "مقاله حفظ مینا را اصلِ حاکم بداند.",
-   "aliases": [
-    "enamel preservation",
-    "حفظ انامل",
-    "نگه داشتن مینا",
-    "enamel conservation",
-    "preserving enamel"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 7,
-   "content_ids": [
-    "sharehub/share-8",
-    "notecast/episode-38",
-    "chairside/chairside-35",
-    "insight/insight-79",
-    "dentcast-plus/video-15",
-    "insight/insight-121",
-    "sharehub/share-60"
    ]
   },
   {
@@ -7406,30 +7435,6 @@
     "litecast/lite-CAST15",
     "episodes/episode-157",
     "sharehub/share-75"
-   ]
-  },
-  {
-   "key": "بقای_رستوریشن",
-   "tag": "#بقای_رستوریشن",
-   "domain": null,
-   "words": 2,
-   "definition": "نرخِ ماندگاریِ ترمیم در طول زمان.",
-   "use_when": "مقاله بقا را کمّی گزارش کند.",
-   "aliases": [
-    "طول عمر ترمیم",
-    "restoration survival",
-    "ماندگاری رستوریشن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "notecast/episode-15",
-    "sharehub/share-22",
-    "dentcast-plus/video-15",
-    "sharehub/share-60",
-    "chairside/chairside-65",
-    "insight/insight-124"
    ]
   },
   {
@@ -11465,6 +11470,34 @@
    ]
   },
   {
+   "key": "باند_به_دنتین",
+   "tag": "#باند_به_دنتین",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "باندینگ ادهزیوی روی سطح دنتین به‌جای انامل. به دلیل ماهیت مرطوب دنتین و لایه‌ی هیدروژلی غنی از پروتئوگلیکان، نفوذ رزین در آن دشوارتر و ناقص‌تر از باند به انامل است و اتصال حاصل معمولاً کمتر قابل‌اعتماد و بادوام است، هرچند با پروتکل ادهزیو و آماده‌سازی سطح مناسب قابل بهبود است.",
+   "use_when": "مقاله‌ای که کیفیت/بقای اتصال ادهزیو روی دنتین (در برابر انامل یا کامپوزیت) را بررسی می‌کند، یا چالش‌های خاص باند به دنتین (نفوذ رزین، اکسپوژر دنتین، IDS) را مطرح می‌کند.",
+   "aliases": [
+    "dentin bonding",
+    "adhesion to dentin",
+    "باند دنتین",
+    "چسبندگی به دنتین",
+    "اتصال به دنتین",
+    "bonding to dentin",
+    "dentin adhesion",
+    "dentine bonding",
+    "دنتین باندینگ",
+    "باندینگ عاج"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "dentai/dentai-30",
+    "dentcast-plus/video-15",
+    "sharehub/share-77"
+   ]
+  },
+  {
    "key": "باند_به_عاج_ریشه",
    "tag": "#باند_به_عاج_ریشه",
    "domain": "clinical",
@@ -13913,33 +13946,6 @@
    "content_ids": [
     "episodes/episode-9",
     "episodes/episode-10"
-   ]
-  },
-  {
-   "key": "باند_به_دنتین",
-   "tag": "#باند_به_دنتین",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "باندینگ ادهزیوی روی سطح دنتین به‌جای انامل. به دلیل ماهیت مرطوب دنتین و لایه‌ی هیدروژلی غنی از پروتئوگلیکان، نفوذ رزین در آن دشوارتر و ناقص‌تر از باند به انامل است و اتصال حاصل معمولاً کمتر قابل‌اعتماد و بادوام است، هرچند با پروتکل ادهزیو و آماده‌سازی سطح مناسب قابل بهبود است.",
-   "use_when": "مقاله‌ای که کیفیت/بقای اتصال ادهزیو روی دنتین (در برابر انامل یا کامپوزیت) را بررسی می‌کند، یا چالش‌های خاص باند به دنتین (نفوذ رزین، اکسپوژر دنتین، IDS) را مطرح می‌کند.",
-   "aliases": [
-    "dentin bonding",
-    "adhesion to dentin",
-    "باند دنتین",
-    "چسبندگی به دنتین",
-    "اتصال به دنتین",
-    "bonding to dentin",
-    "dentin adhesion",
-    "dentine bonding",
-    "دنتین باندینگ",
-    "باندینگ عاج"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "dentai/dentai-30",
-    "dentcast-plus/video-15"
    ]
   },
   {

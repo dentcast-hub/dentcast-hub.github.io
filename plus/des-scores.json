@@ -83919,5 +83919,1217 @@
         "interpretation_fa": "ارزش این متن در زنجیره‌ی استدلال روشن آن است: دیده شدن ناحیه هنگام خنده، انتخاب دو پره‌مولر به جای یک مولر را توجیه می‌کند و تعیین موقعیت ایمپلنت را به طرح پروتزی نهایی گره می‌زند. نسبت این نظر با شواهد منتشرشده بیان نشده و برای فضای کافی عدد مشخصی ارائه نشده است."
       }
     ]
+  },
+  "sharehub/share-77": {
+    "scored_at": "2026-12-17",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Retrospective Study of Extensive Heat-Pressed Ceramic Veneers after 36 Months",
+          "authors": "Rinke S, Lange K, Ziebolz D",
+          "year": 2013,
+          "journal": "Journal of Esthetic and Restorative Dentistry",
+          "doi": "10.1111/jerd.12000"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 50,
+          "anchor": "retrospective cohort, single private practice (THERAPY retrospective cohort row, 50)",
+          "evidence_quote": "Retrospective evaluation of extensive anterior ceramic veneers"
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "high",
+              "evidence_quote": "for an analysis of any possible confounding factors",
+              "note": "3b-i threshold: the comparison by jaw position and dentin exposure uses univariate Cox regression per factor with no adjustment, matching, restriction or stratification for any confounder; the authors state the failure count does not allow analysis of confounders. Clustering of veneers within patients was handled by the marginal model, which is not confounder adjustment."
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "some_concerns",
+              "evidence_quote": "according to the following exclusion criteria:",
+              "note": "Treatment period and exclusion criteria are stated, but consecutive inclusion of all treated patients is not stated and the analysed sample is limited to patients who attended the single follow-up visit."
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "low",
+              "evidence_quote": "the operating dentist and documented in the patient",
+              "note": "Dentin exposure was graded at preparation on a defined two-grade scale and recorded in the patient file before the outcome was known; jaw position is unambiguous."
+            },
+            {
+              "domain": "missing data",
+              "rating": "some_concerns",
+              "evidence_quote": "Of the 41 restored patients, 37 (21 female/16 male)",
+              "note": "Enrolled vs analysed patients are reported with reasons for the 4 losses (90.2% response), but the number of veneers in non-attending patients is not given and no handling of missing data is described."
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "some_concerns",
+              "evidence_quote": "performed by a skilled dentist",
+              "note": "Examiner was different from the operator, trained, and used defined survival/success and modified USPHS criteria; blinding of the examiner to the dentin-exposure grade is not mentioned. Described domain with one element absent."
+            }
+          ],
+          "multiplier": 0.55
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "companies whose materials are included in this article.",
+            "note": "A disclosure statement is present declaring no financial interest; no manufacturer funding reported."
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: RCTs only"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 3,
+            "evidence_quote": "Thirty-seven patients (21 female, 16 male)",
+            "note": "Sample is all patients available from one practice; no sample size or power calculation in Methods (subjects and teeth, statistical analyses) or anywhere else. Not assessed by ROBINS-I. Scaled: 5 × 50 ÷ 100 = 2.5 → 3."
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "The mean observational period was",
+            "note": "The survival and success claims are stated at 36 months and the mean observation was 38.6 months, which meets the 3-year bar for the stated outcome; the authors' own caution about the relatively short period is noted but the stated claim is not beyond the follow-up."
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 25,
+        "band": "D",
+        "provisional": false,
+        "fact_fa": "امتیاز DES این مقاله ۲۵ از ۱۰۰ و در باند D (شواهد ضعیف) برای سؤال THERAPY است.",
+        "interpretation_fa": "این مطالعه‌ی retrospective از یک مطب و یک اپراتور، survival حدود ۹۵ درصد veneerهای heat-pressed گسترده را در ۳۶ ماه نشان می‌دهد. مقایسه‌ی فک بالا و پایین و اثر exposure عاجی بدون کنترل confounderها انجام شده، پس ارتباط exposure بیش از ۵۰ درصد عاج با نیاز به مداخله یک سیگنال است نه یافته‌ی قطعی. برای veneerهای mandibular از معدود داده‌های بالینی موجود است."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Retrospective evaluation of extended heat-pressed ceramic veneers after a mean observational period of 7 years",
+          "authors": "Rinke S, Pabel AK, Schulz X, Rödiger M, Schmalz G, Ziebolz D",
+          "year": 2018,
+          "journal": "Journal of Esthetic and Restorative Dentistry",
+          "doi": "10.1111/jerd.12372"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 50,
+          "anchor": "retrospective cohort of veneers placed in one private practice (THERAPY retrospective cohort row, 50)",
+          "evidence_quote": "The aim of this study was to perform a retrospective evaluation of"
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "Comparative analysis (dentin exposure, jaw position) used univariate Cox regression only; Statistical analyses section names no adjustment, matching, restriction or stratification for any confounder, and the Discussion states that the limited number of failures did not allow an analysis of any possible confounding factors (age, gender, preparation design, tooth position). Read: Materials and methods 2.1-2.5, Results, Discussion/limitations."
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "some_concerns",
+              "evidence_quote": "Of the 37 patients who underwent restoration with 130 veneers who",
+              "note": "Inclusion indications stated; sample is the subset of the 3-year cohort who consented to further follow-up, and the authors note less strict inclusion/exclusion criteria than a prospective trial."
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "low",
+              "evidence_quote": "The extent of the exposed dentin or filling material was rated by",
+              "note": "Exposure graded on a defined two-level scale and documented in the patient file at preparation, before outcomes occurred."
+            },
+            {
+              "domain": "missing data",
+              "rating": "some_concerns",
+              "evidence_quote": "not participating in the study were as follows: four patients moved out",
+              "note": "Losses from the 3-year cohort (37 to 31 patients, 130 to 101 veneers) are stated with reasons, but no handling of the missing units in the analysis is described."
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "some_concerns",
+              "evidence_quote": "different from the clinician who placed the restorations, who was",
+              "note": "Independent, trained examiner with defined survival/success and modified USPHS criteria; blinding of the examiner to dentin-exposure grade is not mentioned."
+            }
+          ],
+          "multiplier": 0.55
+        },
+        "penalties": [
+          {
+            "item": "conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "The authors declare that they have no conflicts of interest with the",
+            "note": "CoI statement present; no manufacturer funding reported."
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: RCTs only; this is a retrospective cohort."
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 3,
+            "evidence_quote": "A total of 31 patients (20 females/11 males) underwent restoration with",
+            "note": "No sample size or power calculation anywhere in Methods or Statistical analyses; sample is whoever consented from the earlier cohort, and the authors themselves cite the relatively small study population as a limitation. Not assessed by ROBINS-I. Scaled: max(1, round_half_up(5 × 50 ÷ 100)) = 3."
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "The mean observational period was 93.3 6 22.8 months (max:",
+            "note": "Mean follow-up about 7.8 years supports the 7-year survival and success claims."
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 25,
+        "band": "D",
+        "provisional": false,
+        "fact_fa": "امتیاز DES این مقاله ۲۵ از ۱۰۰ و در باند D (شواهد ضعیف) برای پرسش THERAPY است.",
+        "interpretation_fa": "این مطالعه یک retrospective cohort تک‌اپراتوری در مطب خصوصی با پیگیری میانگین حدود هفت سال است. ارتباط dentin exposure بیش از ۵۰٪ با نیاز به مداخله‌ی بالینی بدون تعدیل برای هیچ confounder گزارش شده و حجم نمونه توجیه نشده است. ارزش بالینی آن در داده‌ی بلندمدت extended veneer، به‌ویژه در فک پایین، و در هشدار درباره‌ی سطح عاجی وسیع است، نه در برآورد دقیق ریسک."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Retrospective evaluation of extended glass-ceramic ceramic laminate veneers after a mean observational period of 10 years",
+          "authors": "Rinke S, Bettenhäuser-Hartung L, Leha A, Rödiger M, Schmalz G, Ziebolz D",
+          "year": 2020,
+          "journal": "Journal of Esthetic and Restorative Dentistry",
+          "doi": "10.1111/jerd.12597"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 50,
+          "anchor": "retrospective single-center practice-based cohort with internal subgroup comparisons (THERAPY retrospective cohort row, 50)",
+          "evidence_quote": "The present investigation is a retrospective monocenter practice-"
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "some_concerns",
+              "evidence_quote": "A multivariate Cox regression model was used to evaluate the",
+              "note": "The two exposures (dentin exposure and jaw position) are mutually adjusted in one Cox model, and restriction applies through the exclusion criteria (bruxism, nonvital teeth). However, the authors state that an analysis of other confounders (age, sex, preparation design, tooth position) was not possible. The confounding domain is addressed, but only partially, so no 3b-i threshold applies."
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "some_concerns",
+              "evidence_quote": "Written informed consent for an annual clinical follow-up examination",
+              "note": "Inclusion and exclusion criteria and the treatment period are stated. Entry into the analysed sample depended on consent to follow-up (31 of 37 patients), and the text does not say the cases were consecutive."
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "low",
+              "evidence_quote": "The operating dentist rated the extent of the exposed dentin",
+              "note": "Dentin exposure was graded on a defined two-level scale at the time of preparation and recorded in the patient file, not reconstructed afterwards. Jaw position is unambiguous."
+            },
+            {
+              "domain": "missing data",
+              "rating": "some_concerns",
+              "evidence_quote": "was obtained from 31 (20 females/11 males) of the 37 patients who",
+              "note": "Enrolled and analysed numbers are given (37 to 31 patients; 130 to 101 veneers), with reasons for each loss and a participant flow figure. The effect of this attrition (about 22% of veneers) on the estimates is not analysed or handled."
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "some_concerns",
+              "evidence_quote": "This dentist was not the same practitioner who placed",
+              "note": "Outcomes were assessed by a calibrated examiner who was not the treating dentist, using defined survival and success criteria and modified USPHS criteria. Blinding of the examiner to dentin-exposure grade is never mentioned, and events before the final visit were taken from practice files. The domain is described with one element missing."
+            }
+          ],
+          "multiplier": 0.55
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "The authors do not have any financial interest in the companies",
+            "note": "A conflict-of-interest statement is present. No commercial funder of a tested product is named."
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "Applies to RCTs only. This is a retrospective cohort."
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 3,
+            "evidence_quote": "the 10-year (31 patients) evaluation time points, only a relatively small",
+            "note": "The Methods (study design, subjects, statistical analyses) contain no sample size or power calculation. ROBINS-I does not cover this flaw. Scaled as round_half_up(5 × 50 ÷ 100) = 3."
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "The mean observational period was 129.7 ± 29.9 months",
+            "note": "A mean follow-up of about 10.8 years supports the 10-year survival and success claims."
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 25,
+        "band": "D",
+        "provisional": false,
+        "fact_fa": "امتیاز DES این مقاله ۲۵ و در باند D (شواهد ضعیف) برای سؤال THERAPY است.",
+        "interpretation_fa": "این مطالعه یک cohort گذشته‌نگر تک‌مرکزی با یک اپراتور است و پیگیری میانگین ۱۰ ساله نقطه‌ی قوت اصلی آن است. اثر confounderها تحلیل نشده، blind بودن ارزیاب گزارش نشده و حدود یک‌پنجم ونیرها از پیگیری خارج شده‌اند. ارتباط exposure عاجی بیش از ۵۰٪ با نیاز به مداخله‌ی بالینی سیگنالی معقول است، نه اثری اثبات‌شده."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "MATERIAL",
+        "text_basis": "ABSTRACT_ONLY",
+        "citation": {
+          "title": "Three-dimensional mapping of the enamel thickness on the labial surface of maxillary and mandibular incisors",
+          "authors": "Pei Y, Jia L, Gao J",
+          "year": 2026,
+          "journal": "The Journal of Prosthetic Dentistry",
+          "doi": "10.1016/j.prosdent.2025.04.001"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 65,
+          "anchor": "in-vitro micro-CT measurement study of extracted incisors, protocol described but no defined aging/loading stated (MATERIAL in-vitro row, non-standard but fully described protocol, 65; the 85 row requires defined aging/loading)",
+          "evidence_quote": "Sixty human incisors, including 20 maxillary central incisors (MxCIs), 20 maxillary lateral incisors (MxLIs) and 20 mandibular incisors (MdIs), were scanned using microcomputed tomography."
+        },
+        "q_method": {
+          "tool": "QUIN",
+          "domains": [
+            {
+              "domain": "clearly stated aims",
+              "rating": "low",
+              "evidence_quote": "The purpose of this in vitro study was to reconstruct and map the labial enamel thickness of the maxillary and mandibular incisors."
+            },
+            {
+              "domain": "sample size justification",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "abstract gives the specimen count per group only, with no power calculation or stated reason for the count; a count alone does not address this domain (3b-ii)"
+            },
+            {
+              "domain": "randomization / allocation of specimens",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "groups are defined by tooth type; the abstract does not address how specimens were selected or allocated"
+            },
+            {
+              "domain": "operator and assessor blinding",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "no mention of operator or assessor blinding in the abstract"
+            },
+            {
+              "domain": "appropriate statistical analysis",
+              "rating": "low",
+              "evidence_quote": "Statistical analysis was performed using the paired t test and analysis of variance (α=.05)."
+            },
+            {
+              "domain": "conflict of interest / funding",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "no funding or conflict-of-interest statement in the abstract"
+            }
+          ],
+          "multiplier": 0.55
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: not an RCT"
+          },
+          {
+            "item": "no sample size justification / in-vitro specimen count per group <10",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "Sixty human incisors, including 20 maxillary central incisors (MxCIs), 20 maxillary lateral incisors (MxLIs) and 20 mandibular incisors (MdIs)",
+            "note": "20 specimens per group, not below 10; justification not assessable in abstract"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: cross-sectional bench measurement with no survival or time-dependent outcome"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 36,
+        "band": "D",
+        "provisional": true,
+        "fact_fa": "امتیاز DES این مقاله ۳۶ از ۱۰۰ و در باند D (شواهد ضعیف) برای نوع سؤال MATERIAL است و چون فقط abstract در دست بوده، موقت است.",
+        "interpretation_fa": "این مطالعه‌ی in-vitro با micro-CT ضخامت مینای لبیال ثنایاها را اندازه گرفته و abstract درباره‌ی توجیه حجم نمونه، تخصیص، blinding و تعارض منافع چیزی نمی‌گوید. ارزش عملی آن نقشه‌ی ضخامت مینا است: نازک‌ترین ناحیه سرویکال و ضخیم‌ترین ناحیه اینسیزال، با تفاوت معنادار بین ثنایای بالا و پایین. این داده برای برنامه‌ریزی تراش محدود به مینا در ونیر مرجع مفیدی است."
+      }
+    ],
+    "fidelity": [
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u7",
+            "claim_quote": "از طرف دیگر، می‌دانیم که اکسپوز شدن عاج می‌تواند احتمال عوارض لمینت را افزایش دهد [1][2][3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Veneers\nwith more than 50% of exposed dentin demonstrated a significantly increased risk (hazard ratio 10.6, p = 0.026) for a\nclinical intervention (recementation, endodontic treatment), whereas no effect on the survival rate could be detected\n(p = 0.17).",
+            "source_ref": null,
+            "note": "hedged generalization of a stated finding (F2-ii item 1)"
+          },
+          {
+            "id": "u8",
+            "claim_quote": "بنابراین انتظار اولیه این است که لمینت‌های فک پایین عملکرد ضعیف‌تری داشته باشند.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "inference judged on its conclusion (F1): the source states no expectation that mandibular veneers perform worse; Introduction says only that no statement can be made on mandibular vs maxillary performance"
+          },
+          {
+            "id": "u11",
+            "claim_quote": "مقالات سه، هفت و ده‌ساله‌ای که در ادامه بررسی می‌کنیم، سه مطالعه مستقل نیستند؛ بلکه گزارش‌های متوالی از یک گروه بیمار هستند [1][2][3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "relation between several reports (F2 item 4); the 3-year report does not mention later reports of the same cohort"
+          },
+          {
+            "id": "u12",
+            "claim_quote": "در این مطالعه، لمینت‌های هر دو فک توسط یک دندانپزشک و با پروتکل درمانی مشابه انجام شده‌اند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "One dentist restored a total\nof 130 teeth (maxilla N = 76, mandible N = 54).",
+            "source_ref": null,
+            "note": "common protocol also stated in Methods (common preparation steps, same adhesive) and Discussion (standardized procedure)"
+          },
+          {
+            "id": "u17",
+            "claim_quote": "در این طرح، پوشش سرامیکی می‌توانست به نواحی پروگزیمال هم گسترش پیدا کند و حتی برای اصلاح دیاستم، دندان‌های جابه‌جا شده یا پوشاندن ترمیم‌های قبلی، بخش بیشتری از ساختار دندان را در بر بگیرد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "B, Modified\nproximal preparation design for\nextended veneers used for teeth with\nproximal defects, malpositioned teeth,\nrestoration for the closure of a\ndiastema.",
+            "source_ref": null,
+            "note": "«می‌توانست» here states a capability, not a hedge"
+          },
+          {
+            "id": "u18",
+            "claim_quote": "تصویر ۱. اصول تراش لمینت (A) و طرح گسترش‌یافته پروگزیمال (B) [1].",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "figure caption naming topics only"
+          },
+          {
+            "id": "u19",
+            "claim_quote": "منبع: Rinke و همکاران، ۲۰۱۳، شکل 1؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "figure credit line"
+          },
+          {
+            "id": "u24",
+            "claim_quote": "محققان میزان عاج اکسپوزشده را پس از تراش نهایی بررسی کردند و لمینت‌ها را بر اساس اینکه کمتر یا بیشتر از ۵۰ درصد سطح تراش درگیر عاج بوده است، به دو گروه تقسیم کردند [1][2][3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The position of the veneer (mandibular/maxillary)\nand the amount of exposed dentin following the\nﬁnal preparation (i.e., less than or more than 50%\nexposed dentin or ﬁlling) were included as possible\ncovariables for time-dependent survival and success\nrates.",
+            "source_ref": null,
+            "note": "The source's cutoff is the 50% split after final preparation, as the unit says. The source's grading also counts exposed filling material, which the unit leaves out. The source itself often describes the same split as dentin alone (abstract, discussion), so this is not counted as a scope change."
+          },
+          {
+            "id": "u25",
+            "claim_quote": "تصویر ۳. A: تراش با کمتر از ۵۰ درصد عاج اکسپوزشده، پس از اچ با اسید فسفریک.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "A, Preparation with less\nthan 50% of exposed dentin.",
+            "source_ref": null,
+            "note": "phosphoric-acid half matches the next caption sentence"
+          },
+          {
+            "id": "u26",
+            "claim_quote": "B: تراش با بیش از ۵۰ درصد عاج اکسپوزشده در فک بالا [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "B, Clinical example for\nextended anterior veneers in the\nupper jaw with more than 50% of\ndentin exposed.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u27",
+            "claim_quote": "منبع: Rinke و همکاران، ۲۰۱۳، شکل 2؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "figure credit line"
+          },
+          {
+            "id": "u34",
+            "claim_quote": "۹۴.۲٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure, no subject or predicate in the unit"
+          },
+          {
+            "id": "u38",
+            "claim_quote": "۹۶.۷٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure, no subject or predicate in the unit"
+          },
+          {
+            "id": "u42",
+            "claim_quote": "۹۱.۵٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure, no subject or predicate in the unit"
+          },
+          {
+            "id": "u46",
+            "claim_quote": "۹۴.۹٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure, no subject or predicate in the unit"
+          },
+          {
+            "id": "u50",
+            "claim_quote": "۱۰.۶ برابر",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure, no subject or predicate in the unit"
+          },
+          {
+            "id": "u58",
+            "claim_quote": "در هر سه گزارش، تفاوت معنی‌داری در بقای لمینت‌های دو فک دیده نشد [1][2][3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "count across three reports (F2 item 4); this report alone finds no jaw effect on survival (p = 0.3)"
+          },
+          {
+            "id": "u62",
+            "claim_quote": "درصد موفقیت لمینت‌های فک پایین در هر سه مقطع بیشتر بود و این اختلاف با گذشت زمان افزایش پیدا کرد؛ به‌طوری‌که در گزارش ده‌ساله، اختلاف به مرز معنی‌داری آماری نزدیک شد [1][2][3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "trend across three reports (F2 item 4); this report gives 94.9% mandibular vs 91.5% maxillary success at 36 months, p = 0.4"
+          },
+          {
+            "id": "u69",
+            "claim_quote": "شایع‌ترین مداخله سمان کردن مجدد بود و درمان ریشه هم در هر سه گزارش دیده شد [1][2][3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Two silent halves. (1) The ranking «شایع‌ترین مداخله»: the source gives counts ('three recementations, two endodontic treatments') in its abstract, results and Table 2, but no sentence ranks the interventions (F2 item 3). (2) «در هر سه گزارش» is a relation across several sources and cannot be decided from one source (F2 item 4). This source does report endodontic treatment in two teeth. Sections read: abstract, Results (Success Rate, Table 2), Discussion, Conclusions."
+          },
+          {
+            "id": "u78",
+            "claim_quote": "این عدد از ۱۰.۶ برابر در سه سال به حدود ۳ برابر در ده سال رسیده است [1][2][3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "change across reports (F2 item 4); this report gives HR 10.6 at 3 years only"
+          },
+          {
+            "id": "u82",
+            "claim_quote": "تصویر ۷. احتمال موفقیت به تفکیک میزان عاج اکسپوزشده در گزارش سه‌ساله؛ مشکی: کمتر از ۵۰ درصد، قرمز: بیش از ۵۰ درصد، محور افقی: ماه [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "FIGURE 6. Time-dependent\n(months) success probability of\nceramic veneers with different\namounts of exposed dentin.",
+            "source_ref": null,
+            "note": "silent half: line colours not stated in the text"
+          },
+          {
+            "id": "u83",
+            "claim_quote": "منبع: Rinke و همکاران، ۲۰۱۳، شکل 6؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "figure credit line"
+          },
+          {
+            "id": "u96",
+            "claim_quote": "تعداد بیشتری از لمینت‌های فک پایین در طول مطالعه از پیگیری خارج شدند و مدت پیگیری آن‌ها نیز در مجموع کوتاه‌تر بود [1][2][3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Methods, Results and Discussion read: loss to follow-up and follow-up duration are not reported by jaw"
+          },
+          {
+            "id": "u102",
+            "claim_quote": "چند ناهماهنگی دیگر نیز در گزارش سه‌ساله وجود دارد [1].",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "signpost announcing following units"
+          },
+          {
+            "id": "u103",
+            "claim_quote": "این موارد لزوماً یافته‌های اصلی را بی‌اعتبار نمی‌کنند، اما از کیفیت گزارش‌دهی مطالعه می‌کاهند و باید هنگام تفسیر نتایج در نظر گرفته شوند.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "the source does not address reporting inconsistencies; its caution sentence concerns retrospective design and single operator, a neighbouring proposition"
+          }
+        ],
+        "counts": {
+          "matches": 7,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 8,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 10
+        },
+        "assessable": 7,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "Based on this study, ceramic veneers in the mandible are likely to be as successful as veneer restorations placed on maxillary anterior teeth.",
+        "fact_fa": "از ۷ ادعایی که منبع به آن پرداخته‌اند، ۷ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۸ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u7",
+            "claim_quote": "از طرف دیگر، می‌دانیم که اکسپوز شدن عاج می‌تواند احتمال عوارض لمینت را افزایش دهد [1][2][3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The veneers that covered\nlarge areas of exposed dentin (>50%) exhibited a significantly increased risk (hazard ratio 3.71,\nP 5 .0041) for requiring a clinical intervention; however, no effect on the survival rate was\nobserved for these veneers (P 5 .35).",
+            "source_ref": null,
+            "note": "hedged generalization (می‌تواند) from the stated finding, F2-ii item 1"
+          },
+          {
+            "id": "u8",
+            "claim_quote": "بنابراین انتظار اولیه این است که لمینت‌های فک پایین عملکرد ضعیف‌تری داشته باشند.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "inference judged on its conclusion (an initial expectation that mandibular veneers perform worse); Introduction, Discussion and Conclusions read, no sentence states such an expectation"
+          },
+          {
+            "id": "u11",
+            "claim_quote": "مقالات سه، هفت و ده‌ساله‌ای که در ادامه بررسی می‌کنیم، سه مطالعه مستقل نیستند؛ بلکه گزارش‌های متوالی از یک گروه بیمار هستند [1][2][3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "relation between three reports (F2 item 4), silent in a one-source call; the source states only that its 3-year results were published earlier, and says nothing of a 10-year report"
+          },
+          {
+            "id": "u13",
+            "claim_quote": "بیماران مبتلا به براکسیسم نیز از مطالعه کنار گذاشته شده بودند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "All the\nveneers were placed on vital teeth only at the general private practice\nof the first author in patients without clinical symptoms of bruxism.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u16",
+            "claim_quote": "لمینت‌های استفاده‌شده در این مطالعه از نوع Extended بودند؛ یعنی سرامیک فقط سطح لبیال را نمی‌پوشاند، بلکه از لبه اینسیزال عبور می‌کرد و به سطح پالاتال یا لینگوال گسترش می‌یافت.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The\naspect of larger areas of exposed dentin is relevant for ceramic veneers\nused for treating large morphological and structural defects and involv-\ning proximal areas and parts of the palatal/lingual surface.",
+            "source_ref": null,
+            "note": "the Methods describe the palatal overlap and palatal chamfer preparations"
+          },
+          {
+            "id": "u20",
+            "claim_quote": "تصویر ۲. تراش چهار لمینت Extended در فک پایین (A) و وضعیت بالینی در پیگیری پنج‌ساله (B) [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "FIGURE 2 (A,B) Preparation for four extended anterior ceramic veneers in the lower jaw and clinical situation at the 5-year follow-up",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u21",
+            "claim_quote": "منبع: Rinke و همکاران، ۲۰۱۸، شکل 2؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "figure credit line"
+          },
+          {
+            "id": "u22",
+            "claim_quote": "به همین دلیل، این رستوریشن‌ها از نظر میزان پوشش، بین لمینت معمولی و کراون کامل قرار می‌گیرند.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "inference judged on its conclusion (coverage lies between a conventional veneer and a full crown); the source calls extended veneers an alternative to full crowns, which is a neighbouring proposition, and never places their coverage between the two"
+          },
+          {
+            "id": "u23",
+            "claim_quote": "نکته مهم این است که در هر دو فک، در حین تراش عاج اکسپوز شده بود [2][3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "A variable degree\nof dentin exposure occurred during the preparation of all-ceramic\nveneers, especially in the cervical area or when misaligned teeth were\nprepared.",
+            "source_ref": null,
+            "note": "«نکته مهم این است که» frames a finding that the unit states itself, so the unit is attributed (F1). The source reports dentin exposure during preparation across all of its preparations, both maxillary and mandibular. «در هر دو فک» restates that scope inside the population the source studied, so it does not widen it (F2-i). Two later sentences state the same finding: «None of the preparations were completely based in enamel.» and «As all of the preparations exhibited a varying degree of dentin exposure…». The quote is the earliest sentence that states it (F2)."
+          },
+          {
+            "id": "u24",
+            "claim_quote": "محققان میزان عاج اکسپوزشده را پس از تراش نهایی بررسی کردند و لمینت‌ها را بر اساس اینکه کمتر یا بیشتر از ۵۰ درصد سطح تراش درگیر عاج بوده است، به دو گروه تقسیم کردند [1][2][3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The position of the veneer (mandibular/maxillary) and the amount\nof exposed dentin following the final preparation (ie, < or >50%\nexposed dentin or filling) were included as possible covariates for time-\ndependent survival and success rates.",
+            "source_ref": null,
+            "note": "The source's scale is 'dentin or filling'. The source also labels the two groups by exposed dentin alone (Figure 6: 'Group1: <50% of exposed dentin; Group2: >50% of exposed dentin')."
+          },
+          {
+            "id": "u35",
+            "claim_quote": "۹۵٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure, no subject or predicate"
+          },
+          {
+            "id": "u39",
+            "claim_quote": "۹۱.۲٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure, no subject or predicate"
+          },
+          {
+            "id": "u43",
+            "claim_quote": "۸۲.۱٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure, no subject or predicate"
+          },
+          {
+            "id": "u47",
+            "claim_quote": "۸۸٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure, no subject or predicate"
+          },
+          {
+            "id": "u51",
+            "claim_quote": "۳.۷۱ برابر",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure, no subject or predicate"
+          },
+          {
+            "id": "u54",
+            "claim_quote": "بقا (Survival): یعنی لمینت همچنان در دهان بیمار باقی مانده باشد؛ حتی اگر در این مدت به مداخله‌ای مانند سمان کردن مجدد نیاز پیدا کرده باشد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Survival was defined as the presence of a reconstruction in situ at\nthe follow-up examination visit without exhibiting an absolute failure\n(ie, the in situ criterion).",
+            "source_ref": null,
+            "note": "recementation is classed as an intervention, not an absolute failure, in the source's definitions"
+          },
+          {
+            "id": "u55",
+            "claim_quote": "شکستگی‌ای که به تعویض لمینت منجر شود، شکست محسوب می‌شود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Absolute failure was defined as a clinically\nunacceptable fracture of the ceramic or a biological event (caries, tooth\nfracture, or periodontal reason) that required replacement of the entire\nrestoration or tooth extraction.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u57",
+            "claim_quote": "یعنی لمینت بدون نیاز به هیچ مداخله‌ای در دهان باقی مانده باشد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Success was defined as a reconstruc-\ntion that remained unchanged and did not require any intervention to\nmaintain function during the entire observational period.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u58",
+            "claim_quote": "در هر سه گزارش، تفاوت معنی‌داری در بقای لمینت‌های دو فک دیده نشد [1][2][3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The clinical performance was not influenced by the\nveneer position (maxilla/mandible, survival P 5 .56/success P 5 .30).",
+            "source_ref": null,
+            "note": "judged on this report's finding (F6); the other two reports are not in this source"
+          },
+          {
+            "id": "u62",
+            "claim_quote": "درصد موفقیت لمینت‌های فک پایین در هر سه مقطع بیشتر بود و این اختلاف با گذشت زمان افزایش پیدا کرد؛ به‌طوری‌که در گزارش ده‌ساله، اختلاف به مرز معنی‌داری آماری نزدیک شد [1][2][3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The specific success rate of the extended maxillary veneers after\n84 months was 82.1% (95% CI: 0.70;0.94), whereas the extended man-\ndibular veneers exhibited a success rate of 88.0% (95% CI: 0.81;0.95)\nafter 84 months (Figure 8).",
+            "source_ref": null,
+            "note": "the 7-year half matches; the growth of the difference across reports and the 10-year near-significance are not in this source (silent halves)"
+          },
+          {
+            "id": "u69",
+            "claim_quote": "شایع‌ترین مداخله سمان کردن مجدد بود و درمان ریشه هم در هر سه گزارش دیده شد [1][2][3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In this study, the debonding rate was 8%, and debonding was the\nmost frequent complication, which always occurred at the tooth-\ncement interface.",
+            "source_ref": null,
+            "note": "F3 precedence. The ranking half (recementation was the most common intervention) matches: debonding was the most frequent complication, and all 8 debonded veneers were recemented. The second half ('endodontic treatment in all three reports') is a cross-source count, so in a one-source call it is NOT_IN_SOURCE (F2 item 4) and does not decide the verdict. This source does report 2 endodontic treatments."
+          },
+          {
+            "id": "u78",
+            "claim_quote": "این عدد از ۱۰.۶ برابر در سه سال به حدود ۳ برابر در ده سال رسیده است [1][2][3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "trend across the 3- and 10-year reports, neither in this source, which reports HR 3.71 at 7 years"
+          },
+          {
+            "id": "u96",
+            "claim_quote": "تعداد بیشتری از لمینت‌های فک پایین در طول مطالعه از پیگیری خارج شدند و مدت پیگیری آن‌ها نیز در مجموع کوتاه‌تر بود [1][2][3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Results (study population) and Discussion read; losses to follow-up and follow-up length are not broken down by jaw anywhere"
+          },
+          {
+            "id": "u101",
+            "claim_quote": "برای مثال، بقای لمینت‌های فک پایین در گزارش ده‌ساله کمی بیشتر از گزارش هفت‌ساله اعلام شده است؛ درحالی‌که در یک گروه ثابت، میزان بقا با گذشت زمان نباید افزایش پیدا کند [2][3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "comparison with a 10-year report, a relation between sources (F2 item 4); this source gives 91.2% mandibular survival at 84 months and says nothing about a later report or the reasoning on a fixed cohort"
+          }
+        ],
+        "counts": {
+          "matches": 12,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 6,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 6
+        },
+        "assessable": 12,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "Prospective randomized clinical trials with extended ceramic veneers using all-ceramic materials with improved mechanical properties and prolonged observational periods are needed for a more detailed clinical evaluation of this type of restoration.",
+        "fact_fa": "از ۱۲ ادعایی که منبع به آن پرداخته‌اند، ۱۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۶ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u7",
+            "claim_quote": "از طرف دیگر، می‌دانیم که اکسپوز شدن عاج می‌تواند احتمال عوارض لمینت را افزایش دهد [1][2][3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "EACVs covering large areas of exposed dentin (>50%) were associated with a signifi-\ncantly increased risk (hazard ratio 2.98, P = .019) of needing a clinical intervention\n(success rate: 68.0% [95%-CI: 0.52; 0.84]).",
+            "source_ref": null,
+            "note": "hedged generalization from a stated finding (F2-ii item 1)"
+          },
+          {
+            "id": "u8",
+            "claim_quote": "بنابراین انتظار اولیه این است که لمینت‌های فک پایین عملکرد ضعیف‌تری داشته باشند.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "inference judged on its conclusion; the source never states an expectation that mandibular veneers perform worse (its null hypothesis assumes independence from jaw position); Introduction, Methods, Discussion read"
+          },
+          {
+            "id": "u11",
+            "claim_quote": "مقالات سه، هفت و ده‌ساله‌ای که در ادامه بررسی می‌کنیم، سه مطالعه مستقل نیستند؛ بلکه گزارش‌های متوالی از یک گروه بیمار هستند [1][2][3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Previously\npublished studies have examined the 3- and 7-year results of the pre-\nsent study population.",
+            "source_ref": null,
+            "note": "relation between reports stated by the source itself, compared normally"
+          },
+          {
+            "id": "u23",
+            "claim_quote": "نکته مهم این است که در هر دو فک، در حین تراش عاج اکسپوز شده بود [2][3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "During the preparation procedures, dentin was routinely exposed,\nespecially in the cervical area or when misaligned teeth were pre-\npared.",
+            "source_ref": null,
+            "note": "«نکته مهم این است که» is framing, but the unit states its own finding, so it is attributed (F1). The source studied maxillary and mandibular teeth together. Its exposure finding names no jaw, so the claim applies the finding to the jaws the source included (narrowing, F2-i; stage-less comparison, F2-v step 2). «هر دو» names the two studied jaws. It is not an absolute over teeth."
+          },
+          {
+            "id": "u24",
+            "claim_quote": "محققان میزان عاج اکسپوزشده را پس از تراش نهایی بررسی کردند و لمینت‌ها را بر اساس اینکه کمتر یا بیشتر از ۵۰ درصد سطح تراش درگیر عاج بوده است، به دو گروه تقسیم کردند [1][2][3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The operating dentist rated the extent of the exposed dentin\nor filling material visually after the application of 34% phosphoric acid\nfor 10 seconds and documented the information in the patient file\nafter applying the following scale:\nGrade 1—Exposure of dentin or filling ≤50% of the preparation\nsurface.",
+            "source_ref": null,
+            "note": "The two-group split (≤50% vs >50%) is also stated as dentin exposure alone in the Cox regression sentence of Statistical analyses."
+          },
+          {
+            "id": "u36",
+            "claim_quote": "۹۱.۹٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure with no subject or predicate in the unit"
+          },
+          {
+            "id": "u40",
+            "claim_quote": "۹۱.۷٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure with no subject or predicate in the unit"
+          },
+          {
+            "id": "u44",
+            "claim_quote": "۷۴.۷٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure with no subject or predicate in the unit"
+          },
+          {
+            "id": "u48",
+            "claim_quote": "۸۵.۷٪",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure with no subject or predicate in the unit"
+          },
+          {
+            "id": "u52",
+            "claim_quote": "۲.۹۸ برابر",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "bare figure with no subject or predicate in the unit"
+          },
+          {
+            "id": "u58",
+            "claim_quote": "در هر سه گزارش، تفاوت معنی‌داری در بقای لمینت‌های دو فک دیده نشد [1][2][3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "claim across three reports (F2 item 4); this source reports only the 10-year analysis and gives no jaw result for the 3- or 7-year reports"
+          },
+          {
+            "id": "u59",
+            "claim_quote": "تصویر ۴. احتمال بقا به تفکیک فک در گزارش ده‌ساله؛ مشکی: فک بالا، قرمز: فک پایین، محور افقی: ماه [3].",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "figure caption, labels an image"
+          },
+          {
+            "id": "u60",
+            "claim_quote": "منبع: Rinke و همکاران، ۲۰۲۰، شکل 5؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "image credit line"
+          },
+          {
+            "id": "u62",
+            "claim_quote": "درصد موفقیت لمینت‌های فک پایین در هر سه مقطع بیشتر بود و این اختلاف با گذشت زمان افزایش پیدا کرد؛ به‌طوری‌که در گزارش ده‌ساله، اختلاف به مرز معنی‌داری آماری نزدیک شد [1][2][3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Nevertheless, the HR of 0.46 indicated a tendency for a\nreduced risk (2.17-fold) of requiring clinical intervention on mandibu-\nlar extended laminate veneers compared to extended laminate\nveneers placed in the maxilla.",
+            "source_ref": null,
+            "note": "10-year near-significance half matches (P = .056, tendency); the halves about all three time points and the widening over time compare reports and are silent in this source (F3 step 1)"
+          },
+          {
+            "id": "u63",
+            "claim_quote": "تصویر ۵. احتمال موفقیت (بدون مداخله) به تفکیک فک در گزارش ده‌ساله؛ مشکی: فک بالا، قرمز: فک پایین [3].",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "figure caption, labels an image"
+          },
+          {
+            "id": "u64",
+            "claim_quote": "منبع: Rinke و همکاران، ۲۰۲۰، شکل 8؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "image credit line"
+          },
+          {
+            "id": "u65",
+            "claim_quote": "بنابراین برخلاف انتظار اولیه، این مطالعه شواهدی از عملکرد ضعیف‌تر لمینت‌های فک پایین نشان نمی‌دهد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The jaw position (maxilla/mandi-\nble, survival P = .578/success P = .056) had no influence on the clinical performance.",
+            "source_ref": null,
+            "note": "inference judged on its conclusion; the premise «contrary to the initial expectation» is not compared"
+          },
+          {
+            "id": "u67",
+            "claim_quote": "یکی از یافته‌های مهم مطالعه، ارتباط بین میزان عاج اکسپوزشده و نیاز به مداخله بود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "EACVs covering large areas of exposed dentin (>50%) were associated with a signifi-\ncantly increased risk (hazard ratio 2.98, P = .019) of needing a clinical intervention\n(success rate: 68.0% [95%-CI: 0.52; 0.84]).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u68",
+            "claim_quote": "لمینت‌هایی که بیش از نیمی از سطح تراش آن‌ها در عاج قرار داشت، در هر سه مقطع بیشتر به مداخله نیاز پیدا کردند.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "claim across three reports (F2 item 4); the source gives the 10-year association and says the 7-year results are confirmed, but states nothing for the 3-year report"
+          },
+          {
+            "id": "u69",
+            "claim_quote": "شایع‌ترین مداخله سمان کردن مجدد بود و درمان ریشه هم در هر سه گزارش دیده شد [1][2][3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Debonding\nalways occurred at the tooth-cement interface and was identified as\nthe most frequent complication.",
+            "source_ref": null,
+            "note": "F3 precedence: the ranking half (recementation after debonding was the most frequent intervention) is stated by this source and is the half judged. The ranking is also supported by Table 2: 9 recementations of 14 interventions. The second half, that endodontic treatment appeared 'in all three reports', is a relation across sources. That is silence in a one-source call (NOT_IN_SOURCE) and does not decide the verdict. This source alone reports two endodontic treatments."
+          },
+          {
+            "id": "u70",
+            "claim_quote": "البته این تفاوت الزاماً به معنی کاهش بقای لمینت نبود؛ یعنی با وجود افزایش نیاز به مداخله، تفاوت معنی‌داری در احتمال باقی ماندن یا از دست رفتن لمینت‌ها مشاهده نشد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "However, the degree of dentin exposure\nhad no effect on the survival rate (P = .761).",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u73",
+            "claim_quote": "در مقابل، در گروهی که میزان عاج اکسپوزشده کمتر بود، تا حدود پنج سال تقریباً مشکلی گزارش نشد و عوارض به‌تدریج در سال‌های بعد ظاهر شدند [3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "no sentence of the text describes the time course of complications in the ≤50% group; only the 10-year success rate (86.9%) is given; Results 3.3 and Discussion read"
+          },
+          {
+            "id": "u74",
+            "claim_quote": "تصویر ۶. احتمال موفقیت به تفکیک میزان عاج اکسپوزشده در گزارش ده‌ساله؛ مشکی: ۵۰ درصد یا کمتر، قرمز: بیش از ۵۰ درصد [3].",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "figure caption, labels an image"
+          },
+          {
+            "id": "u75",
+            "claim_quote": "منبع: Rinke و همکاران، ۲۰۲۰، شکل 9؛ بازنشر با مجوز اعلام‌شده از سوی بنیان‌گذار.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "image credit line"
+          },
+          {
+            "id": "u78",
+            "claim_quote": "این عدد از ۱۰.۶ برابر در سه سال به حدود ۳ برابر در ده سال رسیده است [1][2][3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "one claim about change across reports (F2 item 4); the source gives the 10-year HR of 2.98 (3-fold) but no 3-year figure of 10.6"
+          },
+          {
+            "id": "u84",
+            "claim_quote": "با این حال، اختلاف موفقیت آن‌ها تا پایان ده سال همچنان باقی بود [3].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "EACVs covering large areas of exposed dentin (>50%) were associated with a signifi-\ncantly increased risk (hazard ratio 2.98, P = .019) of needing a clinical intervention\n(success rate: 68.0% [95%-CI: 0.52; 0.84]).",
+            "source_ref": null,
+            "note": "pointing word read through to the dentin-exposure groups"
+          },
+          {
+            "id": "u96",
+            "claim_quote": "تعداد بیشتری از لمینت‌های فک پایین در طول مطالعه از پیگیری خارج شدند و مدت پیگیری آن‌ها نیز در مجموع کوتاه‌تر بود [1][2][3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "the text gives no dropout or follow-up figures by jaw; Study population, Results and limitations read"
+          },
+          {
+            "id": "u101",
+            "claim_quote": "برای مثال، بقای لمینت‌های فک پایین در گزارش ده‌ساله کمی بیشتر از گزارش هفت‌ساله اعلام شده است؛ درحالی‌که در یک گروه ثابت، میزان بقا با گذشت زمان نباید افزایش پیدا کند [2][3].",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "comparison between the 7- and 10-year reports (F2 item 4); the source gives no 7-year mandibular survival figure"
+          },
+          {
+            "id": "u105",
+            "claim_quote": "این مطالعه نشان نمی‌دهد که لمینت‌های فک پایین عملکرد ضعیف‌تری نسبت به فک بالا دارند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The jaw position (maxilla/mandi-\nble, survival P = .578/success P = .056) had no influence on the clinical performance.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u106",
+            "claim_quote": "حتی درصد موفقیت آن‌ها در هر سه مقطع زمانی بیشتر گزارش شده است.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "claim across three reports (F2 item 4); this source gives only the 10-year rates (85.7% vs 74.7%)"
+          },
+          {
+            "id": "u108",
+            "claim_quote": "نکته مهم‌تر این است که در هر دو فک، افزایش میزان عاج اکسپوزشده با افزایش نیاز به مداخله همراه بوده است.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "EACVs covering large areas of exposed dentin (>50%) were associated with a signifi-\ncantly increased risk (hazard ratio 2.98, P = .019) of needing a clinical intervention\n(success rate: 68.0% [95%-CI: 0.52; 0.84]).",
+            "source_ref": null,
+            "note": "«in both jaws» narrows the pooled finding to subsets the source studied"
+          }
+        ],
+        "counts": {
+          "matches": 12,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 8,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 11
+        },
+        "assessable": 12,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "However, for a more detailed clinical evaluation of EACVs, additional clinical studies on all-ceramic materials with improved mechanical properties and modified adhesive luting strategies (eg, an immediate dentine seal) are necessary.",
+        "fact_fa": "از ۱۲ ادعایی که منبع به آن پرداخته‌اند، ۱۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۸ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "ABSTRACT_ONLY",
+        "claims": [
+          {
+            "id": "u3",
+            "claim_quote": "مینای سطح لبیال ثنایای پایین از ثنایای بالا نازک‌تر است؛ این تفاوت به‌خصوص در ناحیه سرویکال بیشتر دیده می‌شود [4].",
+            "verdict": "NOT_ASSESSABLE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Two halves, both silent in the abstract (F3 step 2). Half 1, 'mandibular thinner than maxillary', is a comparative (F2 item 3). The abstract states only that the thickness 'was significantly different between the maxillary and mandibular incisors' and gives per-tooth ranges (MdIs 0.343 to 0.792 mm; MxCIs 0.461 to 0.966 mm; MxLIs 0.346 to 0.984 mm). No sentence ranks the two jaws, so the direction is silence. Half 2, 'the difference is greatest at the cervical region', claims that the between-jaw difference varies by region (F2-iv). The only regional finding ('In all incisors, the enamel was thickest in the incisal region and significantly thinner in the cervical region') is about region within every incisor and does not name the between-jaw difference, so this half is also silence. Read: Statement of problem, Purpose, Material and methods, Results, Conclusions."
+          }
+        ],
+        "counts": {
+          "matches": 0,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 1,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 0,
+        "fidelity_score": null,
+        "level": "INSUFFICIENT_CLAIMS",
+        "provisional": true,
+        "source_conclusion": "Vertically, the labial enamel thickness increased from the cervical region to the incisal region in all incisors.",
+        "fact_fa": "از ۰ ادعایی که منبع به آن پرداخته‌اند، ۰ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق ادعای کافی ندارد.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      }
+    ]
   }
 }
