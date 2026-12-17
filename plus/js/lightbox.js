@@ -10,6 +10,8 @@
 // Only content images qualify. Left out: images inside a link (the link wins),
 // Spot ad images, the challenge block, images already hidden, and anything
 // small enough to be an icon. A page can opt one out with data-no-zoom.
+// Icon test: the long side must reach MIN_SIDE and the short side MIN_SHORT, so a
+// wide panorama that renders short on a phone still opens.
 // The styles live here rather than in plus.css: plus.css is appended
 // asynchronously, and the overlay must never render unstyled.
 
@@ -17,6 +19,7 @@ const SCOPES = 'main.article-content-wrap, .dcd-content-area';
 const PROSE = '.text-box, .glass-box, .content-box, .ep-box, figure';
 const SKIP = 'a, [data-no-zoom], .dc-ch-box, [class*="dc-spot"], [data-dc-challenge-image]';
 const MIN_SIDE = 120;
+const MIN_SHORT = 48;
 
 const CSS = `
 .dc-lb-zoomable{cursor:zoom-in}
@@ -46,7 +49,7 @@ function qualifies(img) {
   if (!img.closest(SCOPES) || !img.closest(PROSE)) return false;
   if (img.closest(SKIP) || img.hidden) return false;
   const r = img.getBoundingClientRect();
-  return r.width >= MIN_SIDE && r.height >= MIN_SIDE;
+  return Math.max(r.width, r.height) >= MIN_SIDE && Math.min(r.width, r.height) >= MIN_SHORT;
 }
 
 function ensureStyle() {
