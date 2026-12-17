@@ -652,6 +652,42 @@ function ctaBannerAt(p, t, win) {
     e.setAttribute('transform', `translate(480 ${y}) scale(${k}) translate(-480 ${-y})`); });   // measured on the text itself, every frame
 }
 
+// ---------- سلطان's fake Instagram profile (his permanent prop, the «دکتر سلطان» clip) ----------
+// igProfile(p, o): white profile card in screen space (x 90..990, y 262..732): gradient story ring, mini سلطان with
+// shades as the avatar, username (LTR) + blue tick, post/follower line, bio lines, blue «دنبال کردن» button.
+// Defaults are سلطان's own page; pass o = {user, stats, bio:[...], avatar} to change any of it. Put it last in its scene.
+// igProfileAt(p, t, t0, bioAt): slides down from the top at t0 (about .5 s, with a small overshoot), then bio line i
+// fades in at bioAt[i] (absolute times; leave out to show them all with the card). op(p, 0) hides it.
+const SOLTAN_SHADES = `<g><rect x="-70" y="-300" width="60" height="40" rx="14" fill="${OL}" stroke="${OL}" stroke-width="6"/><rect x="10" y="-300" width="60" height="40" rx="14" fill="${OL}" stroke="${OL}" stroke-width="6"/>
+ <path d="M-10 -286 Q0 -294 10 -286" fill="none" stroke="${OL}" stroke-width="6"/><line x1="-70" y1="-288" x2="-96" y2="-296" stroke="${OL}" stroke-width="6"/><line x1="70" y1="-288" x2="96" y2="-296" stroke="${OL}" stroke-width="6"/>
+ <path d="M-58 -292 L-44 -292 M22 -292 L36 -292" stroke="#8a8a96" stroke-width="5" stroke-linecap="round"/></g>`;
+const IG_SOLTAN = {
+  user: 'dr.soltan.official',
+  stats: '۲۴۷ پست   ·   ۱۲٫۵ هزار دنبال‌کننده',
+  bio: ['دکتر سلطان، متخصص لبخند', 'عضو بنیاد نخبگان', 'دارای ۱۲ فلوشیپ بین‌المللی', 'فلوشیپ لبخند از هاروارد آلمان'],
+  avatar: null,
+};
+function igProfile(p = 'ig', o = {}) {
+  o = Object.assign({}, IG_SOLTAN, o);
+  const av = o.avatar || `<g transform="translate(870 410) scale(.42)"><circle cx="0" cy="-90" r="100" fill="${SK}" stroke="${OL}" stroke-width="10"/><g transform="translate(0 175)">${SOLTAN_SHADES}</g><path d="M-30 -36 Q0 -14 30 -36" fill="none" stroke="${OL}" stroke-width="10" stroke-linecap="round"/></g>`;
+  return `<g id="${p}" opacity="0"><defs><linearGradient id="${p}g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f9a23b"/><stop offset=".5" stop-color="#e1306c"/><stop offset="1" stop-color="#7b3fe4"/></linearGradient></defs>
+ <rect x="90" y="262" width="900" height="470" rx="36" fill="#ffffff" stroke="${OL}" stroke-width="8"/>
+ <circle cx="870" cy="372" r="78" fill="none" stroke="url(#${p}g)" stroke-width="12"/><circle cx="870" cy="372" r="66" fill="#3b3a36"/>
+ ${av}
+ <text id="${p}u" x="770" y="338" font-size="46" fill="${OL}" text-anchor="end" direction="ltr" style="font-family:sans-serif;font-weight:700">${o.user}</text>
+ <g id="${p}tick"><circle cx="0" cy="0" r="19" fill="#3897f0"/><path d="M-9 0 L-2 8 L10 -7" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+ <text x="770" y="400" font-size="34" fill="#555" style="direction:rtl" text-anchor="start">${o.stats}</text>
+ ${o.bio.map((s, i) => `<g id="${p}b${i}" opacity="0"><text x="940" y="${492 + i * 58}" font-size="${i ? 40 : 44}" fill="${i ? '#26252b' : OL}" style="direction:rtl" text-anchor="start">${s}</text></g>`).join('')}
+ <rect x="130" y="440" width="230" height="64" rx="16" fill="#3897f0"/><text x="245" y="484" font-size="34" fill="#fff" text-anchor="middle">دنبال کردن</text></g>`;
+}
+function igProfileAt(p, t, t0 = 0, bioAt = null) {
+  if (t < t0) { op(p, 0); return; }
+  op(p, 1);
+  const u = $(p + 'u'); if (u) { const w = u.getComputedTextLength(); if (w) tf(p + 'tick', `translate(${770 - w - 30} 323)`); }   // tick sits left of the LTR username
+  tf(p, `translate(0 ${lerp(-560, 0, back(P(t, t0, t0 + .5)))})`);
+  for (let i = 0; $(p + 'b' + i); i++) op(p + 'b' + i, bioAt ? P(t, bioAt[i], bioAt[i] + .2) : 1);
+}
+
 // ---------- flies around سلطان (always while he works) ----------
 // Put the markup inside his root group so they follow him: `<g id="SOroot">${person('SO',SOLTAN)}${flies('SOfx')}</g>`,
 // then every frame fliesAt('SOfx', t). Local coords: they circle his head (0, HY) with a little jitter; wings flap.
