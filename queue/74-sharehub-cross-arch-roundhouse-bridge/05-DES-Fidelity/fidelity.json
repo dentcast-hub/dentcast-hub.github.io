@@ -1,0 +1,497 @@
+[
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u9",
+    "claim_quote": "در این بیماران ابتدا درمان پریودنتال انجام شد و بعد دندان‌های باقی‌مانده با یک بریج یک‌تکه به هم وصل شدند [۱، ۲].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The total area of periodontal ligament around the abutment teeth in 60 fixed bridges, inserted in patients treated for advanced periodontal disease, was calculated and compared with the total \"periodontal ligament area\" of the teeth replaced by pontics.",
+    "source_ref": null,
+    "note": "periodontal treatment followed by fixed bridges is stated; the one-piece design is not addressed in the abstract and was noted, not scored"
+   },
+   {
+    "id": "u10",
+    "claim_quote": "در یکی از این مطالعات، ساپورت پریودنتال دندان‌های پایه به‌شدت کم شده بود [۱].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Despite the fact that the periodontal support for the restorations was dramatically reduced, all bridges have functioned properly for 8-11 years and the periodontal tissues around the abutment teeth have not suffered further loss of attachment during the period of maintenance care.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u11",
+    "claim_quote": "با این حال همه‌ی بریج‌ها ۸ تا ۱۱ سال بدون مشکل کار کردند و دندان‌های پایه هم در این مدت اتچمنت بیشتری از دست ندادند [۱].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Despite the fact that the periodontal support for the restorations was dramatically reduced, all bridges have functioned properly for 8-11 years and the periodontal tissues around the abutment teeth have not suffered further loss of attachment during the period of maintenance care.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u15",
+    "claim_quote": "بیماران قبل از ساخت بریج درمان پریودنتال شده بودند [۱، ۲] و بعد از تحویل پروتز در برنامه‌ی منظم نگهداری بودند [۱، ۳].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The total area of periodontal ligament around the abutment teeth in 60 fixed bridges, inserted in patients treated for advanced periodontal disease, was calculated and compared with the total \"periodontal ligament area\" of the teeth replaced by pontics.",
+    "source_ref": null,
+    "note": "the maintenance half is also stated, in the source's last sentence (\"during the period of maintenance care\")"
+   },
+   {
+    "id": "u16",
+    "claim_quote": "پروتزها هم با دقت طراحی شده بودند.",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "the abstract says nothing about how the prostheses were designed"
+   },
+   {
+    "id": "u37",
+    "claim_quote": "این بیماران قبل از ساخت بریج درمان پریودنتال شده بودند، پروتزشان با دقت طراحی شده بود و در برنامه‌ی منظم نگهداری بودند [۱، ۲، ۳].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The total area of periodontal ligament around the abutment teeth in 60 fixed bridges, inserted in patients treated for advanced periodontal disease, was calculated and compared with the total \"periodontal ligament area\" of the teeth replaced by pontics.",
+    "source_ref": null,
+    "note": "F3: the careful-design half is NOT_ASSESSABLE (abstract silent) and does not decide the verdict; the maintenance half is stated in the source's last sentence"
+   }
+  ],
+  "counts": {
+   "matches": 5,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 1,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 5,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "Despite the fact that the periodontal support for the restorations was dramatically reduced, all bridges have functioned properly for 8-11 years and the periodontal tissues around the abutment teeth have not suffered further loss of attachment during the period of maintenance care.",
+  "fact_fa": "از ۵ ادعایی که منبع به آن پرداخته‌اند، ۵ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u9",
+    "claim_quote": "در این بیماران ابتدا درمان پریودنتال انجام شد و بعد دندان‌های باقی‌مانده با یک بریج یک‌تکه به هم وصل شدند [۱، ۲].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The aim of the study was to evaluate the periodontal conditions in patients treated more than 10 years ago for advanced periodontal disease and rehabilitated with cross-arch fixed partial dentures (FPDs).",
+    "source_ref": null,
+    "note": "one-piece bridge read as the source's cross-arch FPD; the order (periodontal treatment, then the bridge) is the source's 'treated … and rehabilitated'"
+   },
+   {
+    "id": "u12",
+    "claim_quote": "در مطالعه‌ی دیگری که بیماران به‌طور میانگین ۱۵ سال پیگیری شدند، بیشتر بریج‌ها هنوز دست‌نخورده در دهان مانده بودند [۲].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Seventy per cent of the FPDs were found to be unchanged, whereas the rest had been modified due to various complications leading to extraction of one or more of the abutment teeth.",
+    "source_ref": null,
+    "note": "'بیشتر' is consistent with the source's 70 per cent; the mean 15-year follow-up half is stated in 'over the average of 15 years of follow-up' (MATCHES)"
+   },
+   {
+    "id": "u13",
+    "claim_quote": "به نظر نویسندگان این مطالعه، موفقیت بریج‌ها به سه چیز بستگی داشت: درمان درست پریودنتال، درمان درست پروتزی و نگهداری منظم [۲].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "It was concluded that combined periodontal and prosthodontic treatment of patients with advanced loss of periodontal support may provide a high rate of long-term successful outcome, provided proper adequate periodontal and prosthetic treatment and maintenance care are given.",
+    "source_ref": null,
+    "note": "the claim restates the conditions ('provided …'), which the source states without a hedge; 'may' qualifies the outcome, which the claim does not assert"
+   },
+   {
+    "id": "u15",
+    "claim_quote": "بیماران قبل از ساخت بریج درمان پریودنتال شده بودند [۱، ۲] و بعد از تحویل پروتز در برنامه‌ی منظم نگهداری بودند [۱، ۳].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The aim of the study was to evaluate the periodontal conditions in patients treated more than 10 years ago for advanced periodontal disease and rehabilitated with cross-arch fixed partial dentures (FPDs).",
+    "source_ref": null,
+    "note": "F3: the half on enrolment in a regular maintenance programme is NOT_ASSESSABLE (the abstract names maintenance only as a condition in its conclusion, not as a fact about these patients) and does not decide the verdict"
+   },
+   {
+    "id": "u16",
+    "claim_quote": "پروتزها هم با دقت طراحی شده بودند.",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "the abstract groups FPDs by design but never states that they were carefully designed; may be in the full paper"
+   },
+   {
+    "id": "u37",
+    "claim_quote": "این بیماران قبل از ساخت بریج درمان پریودنتال شده بودند، پروتزشان با دقت طراحی شده بود و در برنامه‌ی منظم نگهداری بودند [۱، ۲، ۳].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The aim of the study was to evaluate the periodontal conditions in patients treated more than 10 years ago for advanced periodontal disease and rehabilitated with cross-arch fixed partial dentures (FPDs).",
+    "source_ref": null,
+    "note": "F3: the careful-design and regular-maintenance halves are NOT_ASSESSABLE against the abstract and do not decide the verdict"
+   },
+   {
+    "id": "u39",
+    "claim_quote": "این تفاوت نشان می‌دهد که موفقیت این بریج به کیفیت کار و همکاری بیمار بستگی دارد [۲، ۶].",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "inference judged on its conclusion (one claim, a list of objects): the abstract conditions success on proper treatment and maintenance care but never on patient cooperation; the premise 'this difference' concerns other sources and is not compared"
+   },
+   {
+    "id": "u40",
+    "claim_quote": "پس نتایج خوب آن گروه خاص دلیل کافی نیست که این طرح را برای هر بیمار با چند دندان پراکنده انتخاب کنیم.",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "inference after 'پس': the abstract does not address whether the design should be chosen for every patient with scattered remaining teeth"
+   }
+  ],
+  "counts": {
+   "matches": 5,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 3,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 5,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "It was concluded that combined periodontal and prosthodontic treatment of patients with advanced loss of periodontal support may provide a high rate of long-term successful outcome, provided proper adequate periodontal and prosthetic treatment and maintenance care are given.",
+  "fact_fa": "از ۵ ادعایی که منبع به آن پرداخته‌اند، ۵ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u15",
+    "claim_quote": "بیماران قبل از ساخت بریج درمان پریودنتال شده بودند [۱، ۲] و بعد از تحویل پروتز در برنامه‌ی منظم نگهداری بودند [۱، ۳].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Following periodontal therapy 36 cross-arch fixed partial dentures with two or more cantilever units unilaterally or bilaterally were fitted in 34 patients.",
+    "source_ref": null,
+    "note": "maintenance half also stated: After completion of therapy, the patients were enrolled in a regular maintenance care program"
+   },
+   {
+    "id": "u16",
+    "claim_quote": "پروتزها هم با دقت طراحی شده بودند.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "In the prosthodontic design, special attention was given to the retention to long parallel preparations, to the dimensions of the framework, and to the occlusal design.",
+    "source_ref": null
+   },
+   {
+    "id": "u17",
+    "claim_quote": "در یکی از این مطالعات، برای ایجاد گیر کافی، دیواره‌های اگزیال بلند و موازی تراش داده شده بود [۳].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "In the prosthodontic design, special attention was given to the retention to long parallel preparations, to the dimensions of the framework, and to the occlusal design.",
+    "source_ref": null
+   },
+   {
+    "id": "u18",
+    "claim_quote": "به ابعاد فریم‌ورک و طراحی اکلوژن هم توجه ویژه‌ای شده بود [۳].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "In the prosthodontic design, special attention was given to the retention to long parallel preparations, to the dimensions of the framework, and to the occlusal design.",
+    "source_ref": null
+   },
+   {
+    "id": "u37",
+    "claim_quote": "این بیماران قبل از ساخت بریج درمان پریودنتال شده بودند، پروتزشان با دقت طراحی شده بود و در برنامه‌ی منظم نگهداری بودند [۱، ۲، ۳].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Following periodontal therapy 36 cross-arch fixed partial dentures with two or more cantilever units unilaterally or bilaterally were fitted in 34 patients.",
+    "source_ref": null,
+    "note": "design and maintenance halves also stated in the prosthodontic design and maintenance care program sentences"
+   }
+  ],
+  "counts": {
+   "matches": 5,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 5,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "For 33 fixed partial dentures, neither periodontal nor technical complications occurred.",
+  "fact_fa": "از ۵ ادعایی که منبع به آن پرداخته‌اند، ۵ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u20",
+    "claim_quote": "در مطالعه‌ای که در یک مطب تخصصی پریودنتولوژی انجام شد، همه‌ی بیماران در برنامه‌ی نگهداری بودند [۴].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "All patients treated in a specialist periodontal practice who received cross-arch stabilizing bridgework and were subsequently maintained for at least 7 years were included in the study.",
+    "source_ref": null,
+    "note": "«همه‌ی» restates the source's own «All patients … were subsequently maintained», so it is the source's absolute and not an added one"
+   },
+   {
+    "id": "u21",
+    "claim_quote": "با این حال، بیمارانی که این بریج را داشتند در مقایسه با بیماران همان مطب که بریج نداشتند، دندان‌های بیشتری از دست دادند [۴].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Overall, a higher rate of tooth loss was observed for patients provided with stabilizing bridges compared with control maintenance patients not treated with bridgework (p<0.0001); however, the rates in both groups were very low.",
+    "source_ref": null,
+    "note": "same direction and same comparator (maintenance patients without bridgework); «همان مطب» narrows the control group, and the abstract does not contradict it"
+   },
+   {
+    "id": "u22",
+    "claim_quote": "البته از دست رفتن دندان در هر دو گروه بسیار کم بود [۴].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Overall, a higher rate of tooth loss was observed for patients provided with stabilizing bridges compared with control maintenance patients not treated with bridgework (p<0.0001); however, the rates in both groups were very low.",
+    "source_ref": null,
+    "note": "«بسیار کم» renders «very low»"
+   }
+  ],
+  "counts": {
+   "matches": 3,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 3,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "Combining teeth and implants did not affect the performance of these bridges.",
+  "fact_fa": "از ۳ ادعایی که منبع به آن پرداخته‌اند، ۳ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u27",
+    "claim_quote": "پوسیدگی، مشکلات اندودنتیک، مشکلات پریودنتال و شکست تکنیکی در این بریج‌ها زیاد دیده شد [۵].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The results showed high rates of cariologic (18-31%), endodontic (5-23%), periodontal (7-12%), esthetic (10-16%), and technical (8-34%) complications.",
+    "source_ref": null,
+    "note": "one predicate over a list of complication types; leaving out esthetic narrows the source's list and changes nothing"
+   },
+   {
+    "id": "u28",
+    "claim_quote": "هرچه تعداد پونتیک‌های کانتیلور بیشتر بود، شکست تکنیکی هم بیشتر بود [۵].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Direct relationships were found between the technical failure rate and the time in service, the sum of all cantilever extension pontics in the reconstructions, and the state of the pulps of the distal abutments.",
+    "source_ref": null,
+    "note": "the earlier sentence on 'extent of cantilevering' does not state the number of pontics; this sentence states the direct relationship with their sum, plainly"
+   },
+   {
+    "id": "u38",
+    "claim_quote": "اما در بریج‌های وسیع و طولانی که در کار روزمره ساخته شده‌اند، عوارض بیشتر و بقای پروتز کمتر گزارش شده است [۵، ۶، ۷].",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "the abstract compares groups by the extent of cantilevering. It does not compare bridges by span length or extent and reports no survival, so the claim that long, extensive bridges have more complications and lower survival is not addressed in the abstract; the sentence cites [6] and [7] as well, and only this source's part is judged here"
+   }
+  ],
+  "counts": {
+   "matches": 2,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 1,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 2,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "The clinical significance of the results obtained is discussed.",
+  "fact_fa": "از ۲ ادعایی که منبع به آن پرداخته‌اند، ۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u29",
+    "claim_quote": "در مطالعه‌ای روی بریج‌های طولانی، فقط ۱۳٫۸٪ بیماران در برنامه‌ی نگهداری شرکت کرده بودند [۶].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Although all of the patients were invited to an oral health and maintenance program regularly, only 13.8% attended.",
+    "source_ref": null,
+    "note": "«فقط» restates the source's own «only»"
+   },
+   {
+    "id": "u30",
+    "claim_quote": "در همین مطالعه، بقای بریج بعد از پنج سال ۵۷٫۴٪ بود [۶].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The calculated outcome probability after 3 years was 88.3%, and 57.4% after 5 years.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u31",
+    "claim_quote": "نویسندگان این مطالعه همکاری بیمار را عامل تعیین‌کننده‌ی موفقیت این بریج‌ها دانسته‌اند [۶].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "CONCLUSION: The results, taken together with data from the literature, indicate that the patient's compliance is a crucial factor in the successful implementation of a LSFDP, whereas other factors are of minor importance.",
+    "source_ref": null,
+    "note": "«indicate» is not on the closed hedge list; the source ranks compliance above the other factors itself"
+   },
+   {
+    "id": "u38",
+    "claim_quote": "اما در بریج‌های وسیع و طولانی که در کار روزمره ساخته شده‌اند، عوارض بیشتر و بقای پروتز کمتر گزارش شده است [۵، ۶، ۷].",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "comparative claim (more complications, lower survival than another group) is a relation between sources (F2 item 4); the abstract compares its bridges with no other group and does not report complication rates"
+   },
+   {
+    "id": "u39",
+    "claim_quote": "این تفاوت نشان می‌دهد که موفقیت این بریج به کیفیت کار و همکاری بیمار بستگی دارد [۲، ۶].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "CONCLUSION: The results, taken together with data from the literature, indicate that the patient's compliance is a crucial factor in the successful implementation of a LSFDP, whereas other factors are of minor importance.",
+    "source_ref": null,
+    "note": "judged on its conclusion; the dependence on patient compliance is stated by the source; dependence on quality of work and the cross-source «difference» premise are not addressed in the abstract (silent, noted, not scored)"
+   },
+   {
+    "id": "u40",
+    "claim_quote": "پس نتایج خوب آن گروه خاص دلیل کافی نیست که این طرح را برای هر بیمار با چند دندان پراکنده انتخاب کنیم.",
+    "verdict": "NOT_ASSESSABLE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "inference after «پس»; its conclusion concerns the results of another group and patient selection for this design, which the abstract does not address"
+   }
+  ],
+  "counts": {
+   "matches": 4,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 2,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 4,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "CONCLUSION: The results, taken together with data from the literature, indicate that the patient's compliance is a crucial factor in the successful implementation of a LSFDP, whereas other factors are of minor importance.",
+  "fact_fa": "از ۴ ادعایی که منبع به آن پرداخته‌اند، ۴ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u32",
+    "claim_quote": "در مطالعه‌ی دیگری با ۲۰ سال پیگیری، بقای بریج‌های طولانی کمتر از بریج‌های کوتاه بود و بیشتر شکست‌های بریج‌های طولانی به دلایل تکنیکی بود [۷].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The overall survival estimations for Ss-FDPs (70.8%; 95% Cl: 63%-79%) and Ls-FDPs (52.8%; 36%-70%) at year 20, were statistically significantly different (P = .030).",
+    "source_ref": null,
+    "note": "two halves, both addressed and both matching: lower survival of Ls-FDPs at year 20 (quoted, earliest sentence stating it); most Ls-FDP failures technical matches 'for the Ls-FDP group the failures were of technical origin in 56.0% to 84.0% of cases' (a majority, so 'بیشتر' agrees with the source's own magnitude)"
+   },
+   {
+    "id": "u38",
+    "claim_quote": "اما در بریج‌های وسیع و طولانی که در کار روزمره ساخته شده‌اند، عوارض بیشتر و بقای پروتز کمتر گزارش شده است [۵، ۶، ۷].",
+    "verdict": "ALTERED",
+    "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+    "source_quote": "A total of 236 Ss-FDPs and 86 Ls-FDPs made in an undergraduate university clinic for 149 and 70 patients, respectively, were evaluated over a 20-year period.",
+    "source_ref": null,
+    "note": "judged on what this source says (unit cites several studies together, F6). Lower survival of long-span FDPs is stated by this source, but for prostheses made in an undergraduate university clinic; the claim places the finding in routine practice ('کار روزمره'), a setting the source did not study. The 'more complications' half is silent: the abstract compares survival and failure causes, not complication frequency (NOT_ASSESSABLE, not scored)"
+   }
+  ],
+  "counts": {
+   "matches": 1,
+   "altered": 1,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 2,
+  "fidelity_score": 75,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "A reversible complication within the first 2 years for an Ss-FDP will lead to an irreversible complication.",
+  "fact_fa": "از ۲ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "موارد تغییریافته یا برعکس: «اما در بریج‌های وسیع و طولانی که در کار روزمره ساخ…» (دامنه گسترده‌تر از منبع)."
+ },
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "ABSTRACT_ONLY",
+  "claims": [
+   {
+    "id": "u34",
+    "claim_quote": "در بریج‌های کانتیلوردار، شایع‌ترین عارضه‌ی بیولوژیک از دست رفتن حیات پالپ و شایع‌ترین عارضه‌ی تکنیکی از دست رفتن گیر بود [۸].",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The most common biological complication was loss of pulp vitality (32.6%) followed by caries at abutment teeth (9.1%).",
+    "source_ref": null,
+    "note": "two rankings, each stated by a ranking sentence of the source; the technical half also matches: \"The most frequent technical complication was loss of retention (16.1%) followed by material fractures (5.9%).\" The earliest supporting sentence is quoted."
+   }
+  ],
+  "counts": {
+   "matches": 1,
+   "altered": 0,
+   "reversed": 0,
+   "not_in_source": 0,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 0
+  },
+  "assessable": 1,
+  "fidelity_score": 100,
+  "level": "HIGH",
+  "provisional": true,
+  "source_conclusion": "(2004) and biological and technical complications were frequent.",
+  "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+ }
+]

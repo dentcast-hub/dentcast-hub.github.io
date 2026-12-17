@@ -1,0 +1,765 @@
+{
+ "scored_at": "2026-12-17",
+ "sources": [
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "The capacity of reduced periodontal tissues to support fixed bridgework.",
+    "authors": "Nyman S, Ericsson I",
+    "year": 1982,
+    "journal": "Journal of Clinical Periodontology",
+    "doi": "10.1111/j.1600-051x.1982.tb02053.x"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 30,
+    "anchor": "single-arm clinical follow-up of 60 fixed bridges in treated periodontal patients, no comparison group (THERAPY case series row, 30)",
+    "evidence_quote": "The total area of periodontal ligament around the abutment teeth in 60 fixed bridges, inserted in patients treated for advanced periodontal disease"
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not address confounding; single-arm series with no adjustment, matching or stratification described"
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract names the population only; how patients or bridges were selected for follow-up is not described"
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "some_concerns",
+      "evidence_quote": "The total area of periodontal ligament around the abutment teeth in 60 fixed bridges, inserted in patients treated for advanced periodontal disease, was calculated and compared with the total \"periodontal ligament area\" of the teeth replaced by pontics.",
+      "note": "exposure (abutment PDL area) defined and calculated, but the calculation method is not described in the abstract"
+     },
+     {
+      "domain": "missing data",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no statement of losses, withdrawals or numbers analysed; the result that all bridges functioned is an outcome, not a statement about missing data"
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract reports outcomes (function, attachment loss) but not how or by whom they were measured"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not an RCT"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "all bridges have functioned properly for 8-11 years",
+     "note": "8-11 years is adequate for the survival claim"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 17,
+   "band": "E",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۱۷ از ۱۰۰ و در باند E (سطح پس‌زمینه) برای سؤال THERAPY است و چون فقط abstract در دست بود، نتیجه مقدماتی است.",
+   "interpretation_fa": "این یک case series بدون گروه کنترل است و abstract بیشتر حوزه‌های روش‌شناسی را گزارش نمی‌کند. ارزش بالینی‌اش در پیگیری طولانی ۸ تا ۱۱ ساله است که نشان می‌دهد بریج روی پایه‌هایی با حمایت پریودنتال کاهش‌یافته، در بیماران تحت درمان و نگهداری، می‌تواند پایدار بماند."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Long-term follow-up of cross-arch fixed partial dentures in patients with advanced periodontal destruction. Evaluation of the supporting tissues.",
+    "authors": "Yi SW, Ericsson I, Carlsson GE, Wennström JL",
+    "year": 1995,
+    "journal": "Acta Odontologica Scandinavica",
+    "doi": "10.3109/00016359509005980"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 50,
+    "anchor": "retrospective cohort: recall examination of patients treated more than 10 years earlier, with three prosthesis-design groups compared (THERAPY retrospective cohort row, 50)",
+    "evidence_quote": "The aim of the study was to evaluate the periodontal conditions in patients treated more than 10 years ago for advanced periodontal disease and rehabilitated with cross-arch fixed partial dentures (FPDs)."
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not state any adjustment, matching, restriction or stratification for the design-group comparison; silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "some_concerns",
+      "evidence_quote": "Of 50 randomly selected patients, 34 subjects carrying 43 FPDs agreed to participate",
+      "note": "random selection is described, but only those who agreed took part, so participation may be selective"
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "low",
+      "evidence_quote": "The FPDs were divided into three groups on the basis of prosthesis design (end abutments, unilateral cantilever, and bilateral cantilevers) and amount of supporting tissues at the time of bridge installation.",
+      "note": "groups are defined by explicit prosthesis design categories"
+     },
+     {
+      "domain": "missing data",
+      "rating": "some_concerns",
+      "evidence_quote": "Of 50 randomly selected patients, 34 subjects carrying 43 FPDs agreed to participate",
+      "note": "16 of 50 selected patients were not examined; reasons and handling are not reported"
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "some_concerns",
+      "evidence_quote": "agreed to participate in a clinical and radiographic follow-up examination",
+      "note": "clinical and radiographic measurement is described; examiner blinding and calibration are not reported"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "the average of 15 years of follow-up",
+     "note": "mean 15-year follow-up is adequate for the long-term survival and periodontal outcome claimed"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 28,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۲۸ از ۱۰۰ و در باند D (شواهد ضعیف) برای سؤال THERAPY است و چون فقط بر پایه‌ی abstract محاسبه شده، مقدماتی است.",
+   "interpretation_fa": "این یک retrospective cohort با پیگیری میانگین ۱۵ ساله است که دوام FPDهای cross-arch را در بیماران با تخریب پیشرفته‌ی پریودنتال گزارش می‌کند. شرکت نکردن بخشی از بیماران انتخاب‌شده و نبود اطلاعات درباره‌ی confounding و blinding در abstract، قطعیت نتیجه را پایین می‌آورد. ارزش بالینی آن نشان دادن امکان موفقیت طولانی‌مدت به شرط درمان و مراقبت نگهدارنده‌ی مناسب است، نه برتری یک طرح پروتز بر طرح دیگر."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Long-term prognosis of extensive polyunit cantilevered fixed partial dentures.",
+    "authors": "Laurell L, Lundgren D, Falk H, Hugoson A",
+    "year": 1991,
+    "journal": "The Journal of Prosthetic Dentistry",
+    "doi": "10.1016/0022-3913(91)90521-w"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 30,
+    "anchor": "retrospective single-arm series of treated patients with no comparison group (THERAPY case series row, 30)",
+    "evidence_quote": "The aim of this retrospective study was to elucidate the long-term prognoses of extensive fixed partial dentures"
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not address confounding; single-arm design, no comparative analysis, so the 3b-i confounding threshold does not apply"
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract describes the population but gives no account of how patients were selected or whether all eligible patients were included"
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "low",
+      "evidence_quote": "36 cross-arch fixed partial dentures with two or more cantilever units unilaterally or bilaterally"
+     },
+     {
+      "domain": "missing data",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract gives no enrolled vs analysed numbers and no statement of losses or dropouts during follow-up; outcome counts for every prosthesis are results, not a statement about missing data"
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not describe how periodontal or technical complications were assessed or by whom"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "applies to RCTs only"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "followed up for a period of 5 to 12 years",
+     "note": "5 to 12 years is adequate for the stated long-term prognosis outcome"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 17,
+   "band": "E",
+   "provisional": true,
+   "fact_fa": "این مقاله در DES امتیاز 17 و باند E (سطح پیش‌زمینه) را در نوع سؤال THERAPY گرفته و امتیاز آن مقدماتی است.",
+   "interpretation_fa": "این یک case series گذشته‌نگر از 36 بریج cross-arch با cantilever چندواحدی در 34 بیمار با حمایت پریودنتال کاهش‌یافته ولی سالم است، بدون گروه مقایسه. پیگیری 5 تا 12 ساله و نتایج مطلوب نشان می‌دهد این طراحی در بیماران منتخب با maintenance منظم قابل اجراست، ولی شواهد آن برای تعمیم یا مقایسه با گزینه‌های دیگر محدود است."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Long-term outcomes for cross-arch stabilizing bridges in periodontal maintenance patients--a retrospective study.",
+    "authors": "Fardal O, Linden GJ",
+    "year": 2010,
+    "journal": "Journal of Clinical Periodontology",
+    "doi": "10.1111/j.1600-051X.2009.01528.x"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 50,
+    "anchor": "retrospective cohort of patients from one periodontal practice (THERAPY retrospective cohort row, 50)",
+    "evidence_quote": "All patients treated in a specialist periodontal practice who received cross-arch stabilizing bridgework and were subsequently maintained for at least 7 years were included in the study."
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract reports a comparison with control maintenance patients but says nothing about adjustment, matching, restriction or stratification; not assessable in abstract"
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "some_concerns",
+      "evidence_quote": "All patients treated in a specialist periodontal practice who received cross-arch stabilizing bridgework and were subsequently maintained for at least 7 years were included in the study.",
+      "note": "inclusion of all eligible bridge patients described; selection of the control maintenance patients not described"
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "some_concerns",
+      "evidence_quote": "Bridges retained by teeth or by a combination of teeth and implants were included in the study.",
+      "note": "intervention groups named; criteria for classification not detailed"
+     },
+     {
+      "domain": "missing data",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no statement of losses, exclusions or handling of missing data; inclusion required at least 7 years of maintenance; not assessable in abstract"
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "some_concerns",
+      "evidence_quote": "The bridges were assessed for biological and technical complications.",
+      "note": "outcome assessment stated; method, examiners and blinding not described"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "RCTs only; this is a retrospective cohort"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "were observed for an average of 10 years (range 7-22 years)",
+     "note": "minimum 7 years, mean 10 years is adequate for bridge survival and abutment loss"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 28,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۲۸ از ۱۰۰ و در band D (شواهد ضعیف) برای question type THERAPY است و چون فقط بر پایه‌ی چکیده است، مقدماتی است.",
+   "interpretation_fa": "این مطالعه یک retrospective cohort از یک مطب تخصصی پریودنتال با پیگیری میانگین ۱۰ ساله است و بیشتر حوزه‌های سوگیری از چکیده قابل ارزیابی نیست. داده‌ی آن بقای بالا و عوارض فنی کم bridgeهای cross-arch را در بیماران پریودنتال تحت نگهداری نشان می‌دهد. در چکیده تعدیلی برای مقایسه با گروه کنترل گزارش نشده و یافته‌ی ترکیب دندان و implant فقط بر ۱۷ bridge استوار است."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Technical failures and some related clinical complications in extensive fixed prosthodontics. An epidemiological study of long-term clinical quality.",
+    "authors": "Randow K, Glantz PO, Zöger B",
+    "year": 1986,
+    "journal": "Acta Odontologica Scandinavica",
+    "doi": "10.3109/00016358608997726"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 50,
+    "anchor": "retrospective cohort: questionnaire follow-up of fixed partial dentures placed in 1975-1976, three design groups compared (THERAPY retrospective cohort row, 50)",
+    "evidence_quote": "Three hundred and sixteen fixed partial dentures made in 1975-1976 by 112 general practitioners in Malmö, Sweden, were selected for a questionnaire study of the technical failure rates after 6-7 years."
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not say whether the group comparisons were adjusted, matched, restricted or stratified for any confounder; silence under ABSTRACT_ONLY is NR"
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "some_concerns",
+      "evidence_quote": "Three hundred and sixteen fixed partial dentures made in 1975-1976 by 112 general practitioners in Malmö, Sweden, were selected for a questionnaire study",
+      "note": "source population and period stated; selection criteria and method not described"
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "low",
+      "evidence_quote": "One group consisted of fixed partial dentures with distal abutment teeth, another was formed of fixed prostheses with single cantilever pontic/pontics, and a third consisted of double cantilever pontics.",
+      "note": "exposure groups defined by prosthesis design"
+     },
+     {
+      "domain": "missing data",
+      "rating": "low",
+      "evidence_quote": "Excluding the 26 reconstructions, which had been made for patients who died (24) or emigrated (2) during the observation period, data was obtained for 97% of the selected restorations.",
+      "note": "losses counted with reasons; 97% of remaining restorations analysed"
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "some_concerns",
+      "evidence_quote": "were selected for a questionnaire study of the technical failure rates after 6-7 years",
+      "note": "outcomes collected by questionnaire; who answered, outcome definitions and assessor blinding not described"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement, or manufacturer funding of a tested product",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: observational study, not an RCT"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome plausibly requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "after 6-7 years",
+     "note": "6-7 years of follow-up is adequate for technical failure and complication rates"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 28,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۲۸ است، باند D (شواهد ضعیف) در نوع سؤال THERAPY، و چون فقط abstract در دست بود مقدماتی است.",
+   "interpretation_fa": "این مطالعه‌ی cohort گذشته‌نگر با پرسشنامه از دندانپزشکان عمومی، عوارض بریج‌های وسیع را پس از ۶ تا ۷ سال گزارش می‌کند. پیگیری ۹۷ درصدی نقطه‌ی قوت آن است، اما کنترل confounding و روش سنجش پیامد در abstract روشن نیست. ارزش بالینی‌اش نشان دادن ارتباط طول cantilever و وضعیت پالپ abutment انتهایی با شکست تکنیکی در شرایط واقعی مطب است."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Long-span fixed dental prostheses not meeting Ante's law: a retrospective analysis.",
+    "authors": "Rehmann P, Podhorsky A, Schaaf D, Rudel K, Wöstmann B",
+    "year": 2015,
+    "journal": "Quintessence International",
+    "doi": "10.3290/j.qi.a32816"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 50,
+    "anchor": "retrospective cohort of long-span FDPs (THERAPY retrospective cohort row, 50)",
+    "evidence_quote": "The aim of this retrospective study was to evaluate the long-term outcomes of long-span fixed dental prostheses (LSFDPs) not meeting Ante's law."
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "some_concerns",
+      "evidence_quote": "The influence of the factors (gender, localization, number of abutments, Kennedy Class, dentition of the opposing jaw) were analyzed (log-rank test and Cox regression; P < .05).",
+      "note": "Cox regression over several factors is reported, but the abstract does not state which confounders the abutment-number comparison was adjusted for"
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract gives only the number of patients and prostheses; no account of how patients were selected or of inclusion criteria"
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract does not describe how the exposures (number of abutments, Kennedy Class, etc.) were defined or recorded"
+     },
+     {
+      "domain": "missing data",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no statement of patients or prostheses lost to follow-up, excluded, or analysed versus enrolled; sample size alone does not address the domain"
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "the outcome 'ceased to function' is reported as a result; its definition, assessors and blinding are not described"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "applies to RCTs only; this is a retrospective cohort"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "The calculated outcome probability after 3 years was 88.3%, and 57.4% after 5 years.",
+     "note": "survival is reported to 5 years, not shorter than the 3-year bar for survival claims"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 28,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۲۸ از ۱۰۰ و در باند D (شواهد ضعیف) برای سؤال نوع THERAPY است و چون فقط چکیده در دست بود، مقدماتی است.",
+   "interpretation_fa": "این مطالعه یک کوهورت گذشته‌نگر روی ۴۱ پروتز LSFDP در ۳۶ بیمار است و چکیده بیشتر جنبه‌های روش‌شناسی، مثل انتخاب بیماران و تعریف پیامد، را گزارش نمی‌کند. بقای ۵ ساله ۵۷.۴ درصد و اثر تعداد اباتمنت، داده‌ی بالینی قابل استفاده‌ای است. ادعای نقش تعیین‌کننده‌ی همکاری بیمار بیشتر بر ترکیب با منابع علمی تکیه دارد تا بر تحلیل خود مطالعه."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "Long-term results of short-span versus long-span fixed dental prostheses: an up to 20-year retrospective study.",
+    "authors": "De Backer H, Van Maele G, De Moor N, Van den Berghe L",
+    "year": 2008,
+    "journal": "The International Journal of Prosthodontics",
+    "doi": ""
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 50,
+    "anchor": "retrospective cohort of FDPs made in a university clinic and followed up to 20 years (THERAPY retrospective cohort row, 50)",
+    "evidence_quote": "A total of 236 Ss-FDPs and 86 Ls-FDPs made in an undergraduate university clinic for 149 and 70 patients, respectively, were evaluated over a 20-year period."
+   },
+   "q_method": {
+    "tool": "ROBINS-I",
+    "domains": [
+     {
+      "domain": "confounding",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract describes no adjustment, matching, restriction or stratification as a method. The RCT-group comparisons are reported results, not a described safeguard (3b-ii). Silence under ABSTRACT_ONLY is NR."
+     },
+     {
+      "domain": "selection of participants",
+      "rating": "some_concerns",
+      "evidence_quote": "made in an undergraduate university clinic for 149 and 70 patients",
+      "note": "The source setting is stated. Eligibility, inclusion of consecutive cases and the start of follow-up are not described."
+     },
+     {
+      "domain": "classification of interventions/exposures",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "The abstract does not define short-span vs long-span by unit count; only the conclusion mentions 4 or more units. It is not described as a classification method."
+     },
+     {
+      "domain": "missing data",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "There is no statement of numbers lost, excluded or analysed and no flow account. The FDP and patient counts alone do not address this domain (3b-ii table)."
+     },
+     {
+      "domain": "measurement of the outcome",
+      "rating": "some_concerns",
+      "evidence_quote": "Failures of the FDPs were divided into irreversible (loss of FDPs or finish line involvement) or reversible (FDPs and abutments intact after conservative treatment) complications",
+      "note": "The outcome categories are defined. Examiners, calibration and blinding are not described."
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: not an RCT"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "were evaluated over a 20-year period",
+     "note": "A 20-year follow-up is adequate for the survival claim. The penalty does not fire."
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 28,
+   "band": "D",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۲۸ از ۱۰۰ است، در باند D (شواهد ضعیف) برای سؤال THERAPY.",
+   "interpretation_fa": "طراحی retrospective cohort با پیگیری ۲۰ ساله، داده‌ی بلندمدت و کمیابی درباره‌ی survival بریج‌های کوتاه در برابر بلند می‌دهد. بیشتر حوزه‌های سوگیری از abstract قابل ارزیابی نیست. کنترل confounding هم گزارش نشده است. چند بریج از یک بیمار آمده‌اند و از abstract معلوم نیست این خوشه‌بندی در تحلیل لحاظ شده یا نه. نتیجه موقت است و با متن کامل ممکن است تغییر کند."
+  },
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "THERAPY",
+   "text_basis": "ABSTRACT_ONLY",
+   "citation": {
+    "title": "A systematic review of the survival and complication rates of fixed partial dentures (FPDs) after an observation period of at least 5 years.",
+    "authors": "Pjetursson BE, Tan K, Lang NP, Brägger U, Egger M, Zwahlen M",
+    "year": 2004,
+    "journal": "Clinical Oral Implants Research",
+    "doi": "10.1111/j.1600-0501.2004.01120.x"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR/meta-analysis of prospective and retrospective cohort studies (THERAPY SR/MA row, 100, via Step 2 routing)",
+    "evidence_quote": "to identify prospective and retrospective cohort studies on FPDs with a mean follow-up time of at least 5 years"
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no protocol or registration mentioned; abstract only, silence is NR"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "high",
+      "evidence_quote": "An electronic MEDLINE search supplemented by manual searching was conducted",
+      "note": "present but fails the 3b-i threshold: one bibliographic database (MEDLINE); manual searching is not a database"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "some_concerns",
+      "evidence_quote": "From a yield of 3658 titles and 211 abstracts, 81 articles were selected for full-text analysis, finally resulting in 13 studies that met the inclusion criteria.",
+      "note": "screening account with counts and stated inclusion criteria (cohort studies, mean follow-up at least 5 years, clinical examination at follow-up); no list of excluded full texts with reasons"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "abstract mentions independent assessment of identified studies by two reviewers but does not say it was a quality or risk-of-bias appraisal; abstract only, so NR"
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "low",
+      "evidence_quote": "Failure and complication rates were analyzed using random-effects Poisson regression to obtain summary estimates of 10-year survival proportions."
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "NR",
+      "evidence_quote": "",
+      "note": "no publication bias assessment mentioned; abstract only, silence is NR"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not assessable in abstract"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "RCTs only; not applicable to this design"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "with a mean follow-up time of at least 5 years",
+     "note": "included studies required a mean follow-up of at least 5 years, which is not short for the survival claim made; does not fire"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 55,
+   "band": "C",
+   "provisional": true,
+   "fact_fa": "امتیاز DES این مقاله ۵۵ از ۱۰۰ و در باند C (شواهد محدود) با نوع سؤال THERAPY است و چون فقط abstract بررسی شده، مقدماتی است.",
+   "interpretation_fa": "این systematic review از ۱۳ cohort study، survival ده‌ساله‌ی cantilever FPD را ۸۱٫۸ درصد و success را ۶۳ درصد برآورد کرده است. جستجوی الکترونیک فقط در MEDLINE انجام شده و ارزیابی risk of bias در abstract دیده نمی‌شود. مقایسه با FPD متداول از یک review جداگانه آمده و غیرمستقیم است. ارزش بالینی آن، برآورد شیوع loss of retention و از دست رفتن vitality پالپ است.",
+   "issuing_bodies": null,
+   "issuing_quote": null,
+   "evidence_basis": null,
+   "basis_quote": null
+  }
+ ]
+}

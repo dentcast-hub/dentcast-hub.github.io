@@ -1,0 +1,218 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "sharehub",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "بریج یک‌تکه‌ی کل قوس روی چند دندان باقی‌مانده؛ آیا واقعاً انتخاب خوبی است؟",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "بریج یک‌تکه‌ی کل قوس (راندهاوس) روی چند دندان پراکنده در بعضی مطالعات نتایج طولانی‌مدت خوبی داشته است. این نتایج در چه بیمارانی و با چه شرایطی به دست آمده و آیا می‌شود آن‌ها را به همه‌ی بیماران تعمیم داد؟",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-cross-arch-ceramic-bridge.webp",
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "alt_fa": {
+     "value": "بریج سرامیکی یک‌تکه که کل قوس فک را می‌پوشاند، روی زمینه‌ی قرمز",
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "caption_fa": {
+     "value": "",
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md:3"
+    },
+    "caption_en": {
+     "value": "",
+     "from": "03-تصاویر/تصاویر.md:3 (no caption)"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "references",
+   "items": [
+    {
+     "label_fa": "Nyman و Ericsson، J Clin Periodontol، ۱۹۸۲ (ابسترکت)",
+     "label_en": null,
+     "href": "https://doi.org/10.1111/j.1600-051x.1982.tb02053.x",
+     "from": "04-منبع/منابع.md:28"
+    },
+    {
+     "label_fa": "Yi و همکاران، Acta Odontol Scand، ۱۹۹۵ (ابسترکت)",
+     "label_en": null,
+     "href": "https://doi.org/10.3109/00016359509005980",
+     "from": "04-منبع/منابع.md:29"
+    },
+    {
+     "label_fa": "Laurell و همکاران، J Prosthet Dent، ۱۹۹۱ (ابسترکت)",
+     "label_en": null,
+     "href": "https://doi.org/10.1016/0022-3913(91)90521-w",
+     "from": "04-منبع/منابع.md:30"
+    },
+    {
+     "label_fa": "Fardal و Linden، J Clin Periodontol، ۲۰۱۰ (ابسترکت)",
+     "label_en": null,
+     "href": "https://doi.org/10.1111/j.1600-051X.2009.01528.x",
+     "from": "04-منبع/منابع.md:31"
+    },
+    {
+     "label_fa": "Randow و همکاران، Acta Odontol Scand، ۱۹۸۶ (ابسترکت)",
+     "label_en": null,
+     "href": "https://doi.org/10.3109/00016358608997726",
+     "from": "04-منبع/منابع.md:32"
+    },
+    {
+     "label_fa": "Rehmann و همکاران، Quintessence Int، ۲۰۱۵ (ابسترکت)",
+     "label_en": null,
+     "href": "https://doi.org/10.3290/j.qi.a32816",
+     "from": "04-منبع/منابع.md:33"
+    },
+    {
+     "label_fa": "De Backer و همکاران، Int J Prosthodont، ۲۰۰۸ (ابسترکت)",
+     "label_en": null,
+     "href": "https://pubmed.ncbi.nlm.nih.gov/18350953/",
+     "from": "04-منبع/منابع.md:34"
+    },
+    {
+     "label_fa": "Pjetursson و همکاران، Clin Oral Implants Res، ۲۰۰۴ (ابسترکت)",
+     "label_en": null,
+     "href": "https://doi.org/10.1111/j.1600-0501.2004.01120.x",
+     "from": "04-منبع/منابع.md:35"
+    }
+   ]
+  },
+  "from": "04-منبع/منابع.md:24"
+ },
+ "catalog": {
+  "value": [
+   {
+    "skip": "catalog Part 2 fields are not frozen in the item; nothing is written to the catalog (a follow-up for the founder, never a publish-day guess)"
+   }
+  ],
+  "from": "default: 04-منبع/منابع.md holds no frozen catalog entry"
+ },
+ "landing_credit": {
+  "value": null,
+  "from": "default: the founder"
+ },
+ "landing_paper": {
+  "value": null,
+  "from": "07-ورودی‌ها.md: no paper-abstract line, an ordinary review row"
+ },
+ "hashtags": {
+  "value": [
+   "#مرور_منابع",
+   "#جایگزینی_دندان",
+   "#بریج",
+   "#کانتی_لیور",
+   "#پریودنتال",
+   "#SPT",
+   "#رفتار_بیمار"
+  ],
+  "from": "07-ورودی‌ها.md:16"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "treatment-planning",
+   "subtopic": "replacing-missing-teeth",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:13"
+ },
+ "pulse": {
+  "value": {
+   "text": null,
+   "link_phrase": "بریج یک‌تکه‌ی کل قوس روی چند دندان باقی‌مانده؛ آیا واقعاً انتخاب خوبی است؟"
+  },
+  "from": "07-ورودی‌ها.md:21"
+ },
+ "keywords": {
+  "value": [
+   "بریج یک‌تکه‌ی کل قوس",
+   "راندهاوس (Roundhouse)",
+   "cross-arch fixed partial denture",
+   "بریج روی دندان‌های با ساپورت پریودنتال کم",
+   "بریج کانتیلوردار",
+   "بقای بریج‌های طولانی",
+   "برنامه‌ی نگهداری پریودنتال",
+   "همکاری بیمار و موفقیت بریج",
+   "چند بریج جداگانه به‌جای بریج یک‌تکه"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "گیر",
+    "href": "/glossary/retention.html",
+    "from": "11-لینک‌های-گلاسری.md:12"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:8"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/metanotes/meta-2.html",
+    "label": "نقش رفتار بیمار در درمان پریو",
+    "from": "11-لینک‌های-گلاسری.md:30"
+   },
+   {
+    "href": "/metanotes/meta-18.html",
+    "label": "اسپلینت دندان‌های با قدرت نابرابر",
+    "from": "11-لینک‌های-گلاسری.md:31"
+   },
+   {
+    "href": "/insight/insight-55.html",
+    "label": "اسپلینت پروتزی دندان‌های ریشه‌کوتاه",
+    "from": "11-لینک‌های-گلاسری.md:32"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:26"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
