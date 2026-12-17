@@ -42,7 +42,7 @@
   <script>
     window.dcBrain = function () {
       if (!window.__dcBrainP) {
-        window.__dcBrainP = fetch('/dentcast-brain.json?v=82b2356835').then(function (r) {
+        window.__dcBrainP = fetch('/dentcast-brain.json?v=1ae9451153').then(function (r) {
           if (!r.ok) throw new Error('brain HTTP ' + r.status);
           return r.json();
         });
@@ -5892,7 +5892,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
           <span class="k">ساعت محتوای صوتی</span>
         </div>
         <div class="hero-stat" role="listitem">
-          <span class="v"><!-- COUNTER:CONTENT:START -->۸۵۸<!-- COUNTER:CONTENT:END --></span>
+          <span class="v"><!-- COUNTER:CONTENT:START -->۸۵۹<!-- COUNTER:CONTENT:END --></span>
           <span class="k">مطلب و مدخل آموزشی</span>
         </div>
       </div>
@@ -6317,7 +6317,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
       <!-- HERO: latest episode (showcase) -->
       <div class="dc-home-hero" id="card-episodes" data-href="/episodes/episode-164.html" onclick="window.location.href=this.dataset.href||'episodes.html'" role="link" tabindex="0" aria-label="رفتن به صفحه‌ی تازه‌ترین قسمت">
         <div class="dc-home-hero-top">
-          <img class="dc-home-hero-cover" src="/dentcast-cover-hero.webp" alt="" width="84" height="84" decoding="async">
+          <img class="dc-home-hero-cover" src="/dentcast-cover-hero.webp" alt="" width="84" height="84" decoding="async" loading="lazy">
           <div class="dc-home-hero-info">
             <span class="dc-home-hero-badge"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M3 14a9 9 0 0 1 18 0"/><path d="M5 14h3v7H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"/><path d="M19 14h-3v7h3a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2z"/></svg> قسمت ۱۶۴ · تازه‌ترین</span>
             <h2 class="dc-home-hero-title">Food Impaction in Dentistry: Revisited :part2</h2>
@@ -6356,7 +6356,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
         <a class="dc-exa-cat" href="/chairside/"><span><b>ویزیت</b><i><!-- COUNTER:CAT_CHAIRSIDE:START -->۷۹<!-- COUNTER:CAT_CHAIRSIDE:END --> کیس</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
         <a class="dc-exa-cat" href="/metanotes/"><span><b>ایده‌ها</b><i><!-- COUNTER:CAT_METANOTES:START -->۲۶<!-- COUNTER:CAT_METANOTES:END --> یادداشت</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
         <a class="dc-exa-cat" href="/litecast/"><span><b>پرسش‌های بیماران</b><i><!-- COUNTER:CAT_LITECAST:START -->۵۰<!-- COUNTER:CAT_LITECAST:END --> پرسش</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-        <a class="dc-exa-cat" href="/sharehub/"><span><b>مرور منابع</b><i><!-- COUNTER:CAT_SHAREHUB:START -->۱۱۴<!-- COUNTER:CAT_SHAREHUB:END --> مطلب</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        <a class="dc-exa-cat" href="/sharehub/"><span><b>مرور منابع</b><i><!-- COUNTER:CAT_SHAREHUB:START -->۱۱۵<!-- COUNTER:CAT_SHAREHUB:END --> مطلب</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
         <a class="dc-exa-cat" href="/dentai/promptologist/"><span><b>آموزش هوش مصنوعی</b><i><!-- COUNTER:CAT_PROMPTOLOGIST:START -->۲۸<!-- COUNTER:CAT_PROMPTOLOGIST:END --> مطلب</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
         <a class="dc-exa-cat" href="/dentcast-plus/"><span><b>ویدیوها</b><i><!-- COUNTER:CAT_PLUS:START -->۱۷<!-- COUNTER:CAT_PLUS:END --> ویدیو</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
         <a class="dc-exa-cat" href="/plak-sefr/"><span><b>آموزش ساخت سایت</b><i><!-- COUNTER:CAT_PLAK_SEFR:START -->۱۵<!-- COUNTER:CAT_PLAK_SEFR:END --> قسمت</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
@@ -6400,9 +6400,9 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
           <p class="dc-rail-title">تراز شواهد — نوع مطالعه همه‌ی ماجرا نیست</p>
           <span class="dc-rail-meta">تازه‌ترین مطلب</span>
         </a>
-        <a class="dc-rail-card" data-cat="sharehub" href="/sharehub/share-76.html">
+        <a class="dc-rail-card" data-cat="sharehub" href="/sharehub/share-77.html">
           <span class="dc-type-chip t-share">مرور منابع</span>
-          <p class="dc-rail-title">اسپلینت کردن روکش‌های ایمپلنت مجاور؛ چه زمانی به نفع ماست؟</p>
+          <p class="dc-rail-title">لمینت فک پایین؛ آیا واقعاً به اندازه فک بالا قابل اعتماد است؟</p>
           <span class="dc-rail-meta">تازه‌ترین مطلب</span>
         </a>
         <a class="dc-rail-card" data-cat="dentcast_plus" href="/dentcast-plus/video-17.html">
@@ -6969,7 +6969,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
   <aside class="dcd-col-a" id="dcd-col-a" aria-label="دسته‌بندی‌های DentCast">
 
     <a class="dcd-brand" href="/">
-      <img src="/logo-v2-76.webp" alt="DentCast" width="32" height="32">
+      <img src="/logo-v2-76.webp" alt="DentCast" width="32" height="32" loading="lazy" decoding="async">
       <div>
         <div class="dcd-brand-name">DentCast</div>
         <span class="dcd-brand-sub">دکتر فواد شهابیان</span>
@@ -7181,7 +7181,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
               <span class="k">ساعت محتوای صوتی</span>
             </div>
             <div class="hero-stat" role="listitem">
-              <span class="v"><!-- COUNTER:CONTENT:START -->۸۵۸<!-- COUNTER:CONTENT:END --></span>
+              <span class="v"><!-- COUNTER:CONTENT:START -->۸۵۹<!-- COUNTER:CONTENT:END --></span>
               <span class="k">مطلب و مدخل آموزشی</span>
             </div>
           </div>
@@ -7205,7 +7205,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
                uses. -->
           <div class="dc-home-hero" id="dcd-card-episodes" data-href="/episodes/episode-164.html" role="link" tabindex="0" aria-label="رفتن به صفحه‌ی تازه‌ترین قسمت">
             <div class="dc-home-hero-top">
-              <img class="dc-home-hero-cover" src="/dentcast-cover-hero.webp" alt="" width="84" height="84" decoding="async">
+              <img class="dc-home-hero-cover" src="/dentcast-cover-hero.webp" alt="" width="84" height="84" decoding="async" loading="lazy">
               <div class="dc-home-hero-info">
                 <span class="dc-home-hero-badge"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M3 14a9 9 0 0 1 18 0"/><path d="M5 14h3v7H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"/><path d="M19 14h-3v7h3a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2z"/></svg> قسمت ۱۶۴ · تازه‌ترین</span>
                 <h2 class="dc-home-hero-title">Food Impaction in Dentistry: Revisited :part2</h2>
@@ -7247,7 +7247,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
     <a class="dc-exa-cat" href="/chairside/"><span><b>ویزیت</b><i><!-- COUNTER:CAT_CHAIRSIDE:START -->۷۹<!-- COUNTER:CAT_CHAIRSIDE:END --> کیس</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
     <a class="dc-exa-cat" href="/metanotes/"><span><b>ایده‌ها</b><i><!-- COUNTER:CAT_METANOTES:START -->۲۶<!-- COUNTER:CAT_METANOTES:END --> یادداشت</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
     <a class="dc-exa-cat" href="/litecast/"><span><b>پرسش‌های بیماران</b><i><!-- COUNTER:CAT_LITECAST:START -->۵۰<!-- COUNTER:CAT_LITECAST:END --> پرسش</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-    <a class="dc-exa-cat" href="/sharehub/"><span><b>مرور منابع</b><i><!-- COUNTER:CAT_SHAREHUB:START -->۱۱۴<!-- COUNTER:CAT_SHAREHUB:END --> مطلب</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+    <a class="dc-exa-cat" href="/sharehub/"><span><b>مرور منابع</b><i><!-- COUNTER:CAT_SHAREHUB:START -->۱۱۵<!-- COUNTER:CAT_SHAREHUB:END --> مطلب</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
     <a class="dc-exa-cat" href="/dentai/promptologist/"><span><b>آموزش هوش مصنوعی</b><i><!-- COUNTER:CAT_PROMPTOLOGIST:START -->۲۸<!-- COUNTER:CAT_PROMPTOLOGIST:END --> مطلب</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
     <a class="dc-exa-cat" href="/dentcast-plus/"><span><b>ویدیوها</b><i><!-- COUNTER:CAT_PLUS:START -->۱۷<!-- COUNTER:CAT_PLUS:END --> ویدیو</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
     <a class="dc-exa-cat" href="/plak-sefr/"><span><b>آموزش ساخت سایت</b><i><!-- COUNTER:CAT_PLAK_SEFR:START -->۱۵<!-- COUNTER:CAT_PLAK_SEFR:END --> قسمت</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
