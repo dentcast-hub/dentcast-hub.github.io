@@ -1,0 +1,829 @@
+{
+  "schema": "publish-completion-v1",
+  "state": {
+    "publication": {
+      "blocker": null,
+      "category": "dentcast_plus",
+      "content_id": "dentcast-plus/video-18",
+      "context": {
+        "approvals": [
+          {
+            "decision": "\u067e\u0633\u062a \u062f\u0645 (Post Dam) \u062f\u0631 \u062f\u0646\u0686\u0631 \u06a9\u0627\u0645\u0644\u061b \u0686\u0631\u0627 \u0631\u0648\u06cc \u06a9\u0627\u0645 \u0646\u0631\u0645\u061f",
+            "evidence": [
+              "agent proposal under standing acceptance (Hard Rule 14)"
+            ],
+            "scope": "title",
+            "status": "confirmed"
+          },
+          {
+            "decision": "\u0686\u0631\u0627 \u0644\u0628\u0647\u0654 \u062e\u0644\u0641\u06cc \u062f\u0646\u0686\u0631 \u06a9\u0627\u0645\u0644 \u0628\u0627\u0644\u0627 (Complete Denture) \u0628\u0627\u06cc\u062f \u06a9\u0645\u06cc \u0631\u0648\u06cc \u06a9\u0627\u0645 \u0646\u0631\u0645 (Soft Palate) \u0628\u06cc\u0627\u062f \u0648 \u0646\u0647 \u0631\u0648\u06cc \u06a9\u0627\u0645 \u0633\u062e\u062a (Hard Palate)\u061f\n\n\u067e\u0648\u0633\u062a\u0631\u06cc\u0648\u0631 \u067e\u0627\u0644\u0627\u062a\u0627\u0644 \u0633\u06cc\u0644 (Posterior Palatal Seal) \u06cc\u0647 \u0641\u0634\u0627\u0631 \u06a9\u0646\u062a\u0631\u0644\u200c\u0634\u062f\u0647 \u0631\u0648\u06cc \u0628\u0627\u0641\u062a \u0646\u0631\u0645\u0647. \u0628\u06cc\u0646 \u0648\u0627\u06cc\u0628\u0631\u06cc\u062a\u06cc\u0646\u06af \u0644\u0627\u06cc\u0646 \u0642\u062f\u0627\u0645\u06cc (Anterior Vibrating Line) \u0648 \u0648\u0627\u06cc\u0628\u0631\u06cc\u062a\u06cc\u0646\u06af \u0644\u0627\u06cc\u0646 \u062e\u0644\u0641\u06cc (Posterior Vibrating Line)\u060c \u0631\u0648\u06cc \u06a9\u0633\u062a (Cast) \u06cc\u0647 \u0634\u06cc\u0627\u0631 \u062a\u0631\u0627\u0634 \u0645\u06cc\u200c\u062f\u06cc\u0645. \u0627\u06cc\u0646\u0637\u0648\u0631\u06cc \u062f\u0646\u0686\u0631 \u0627\u0648\u0646\u062c\u0627 \u06cc\u0647 \u0628\u0631\u062c\u0633\u062a\u06af\u06cc (Bead) \u067e\u06cc\u062f\u0627 \u0645\u06cc\u200c\u06a9\u0646\u0647 \u06a9\u0647 \u06a9\u0627\u0645 \u0646\u0631\u0645 \u0631\u0648 \u06a9\u0645\u06cc \u0628\u0627\u0644\u0627 \u0645\u06cc\u200c\u062f\u0647.\n\n\u0627\u06cc\u0646 \u06a9\u0627\u0631 \u0641\u0636\u0627\u06cc \u062e\u0627\u0644\u06cc \u0646\u0627\u0634\u06cc \u0627\u0632 \u0627\u0646\u0642\u0628\u0627\u0636 \u067e\u0644\u06cc\u0645\u0631\u06cc\u0632\u0627\u0633\u06cc\u0648\u0646 (Polymerization Shrinkage) \u0631\u0648 \u062c\u0628\u0631\u0627\u0646 \u0645\u06cc\u200c\u06a9\u0646\u0647\u060c \u0633\u06cc\u0644 \u0644\u0628\u0647\u0654 \u062e\u0644\u0641\u06cc \u0631\u0648 \u06a9\u0627\u0645\u0644 \u0645\u06cc\u200c\u06a9\u0646\u0647 \u0648 \u06af\u06cc\u0631 (Retention) \u062f\u0646\u0686\u0631 \u0631\u0648 \u0628\u0627\u0644\u0627 \u0645\u06cc\u200c\u0628\u0631\u0647.\n\n\u0627\u06af\u0647 \u0647\u0645\u06cc\u0646 \u062a\u0631\u0627\u0634 (Cast Scraping) \u0631\u0648\u06cc \u06a9\u0627\u0645 \u0633\u062e\u062a \u0628\u0627\u0634\u0647\u060c \u0628\u0627\u0641\u062a \u062c\u0627 \u0646\u0645\u06cc\u200c\u062f\u0647. \u0628\u0631\u062c\u0633\u062a\u06af\u06cc \u062f\u0646\u0686\u0631 \u0628\u0647 \u0627\u0633\u062a\u062e\u0648\u0627\u0646 \u0645\u06cc\u200c\u062e\u0648\u0631\u0647\u060c \u062f\u0646\u0686\u0631 \u0644\u0642 \u0645\u06cc\u200c\u0632\u0646\u0647 \u0648 \u0645\u06cc\u200c\u0627\u0641\u062a\u0647.\n\n\u062a\u0648 \u0627\u06cc\u0646 \u0648\u06cc\u062f\u06cc\u0648 \u0622\u0646\u0627\u062a\u0648\u0645\u06cc \u0646\u0627\u062d\u06cc\u0647\u060c \u062a\u0633\u062a \u00ab\u0622\u00bb (Ah Test)\u060c \u0634\u06a9\u0644 \u067e\u0631\u0648\u0627\u0646\u0647\u200c\u0627\u06cc \u067e\u0633\u062a \u062f\u0645 (Butterfly Shape) \u0648 \u062e\u0637\u0627\u0647\u0627\u06cc \u0631\u0627\u06cc\u062c \u0631\u0648 \u0645\u0631\u062d\u0644\u0647 \u0628\u0647 \u0645\u0631\u062d\u0644\u0647 \u0645\u06cc\u200c\u0628\u06cc\u0646\u06cc.",
+            "evidence": [
+              "agent proposal under standing acceptance (Hard Rule 14)"
+            ],
+            "scope": "caption",
+            "status": "confirmed"
+          },
+          {
+            "decision": "agent-authored lead kept",
+            "evidence": [
+              "agent proposal under standing acceptance (Hard Rule 14)"
+            ],
+            "scope": "authored-intro",
+            "status": "confirmed"
+          }
+        ],
+        "decisions": [
+          {
+            "attached_paper": "no",
+            "challenge": "no",
+            "kind": "intake_facts_v1"
+          },
+          {
+            "kind": "ledger_order_v2"
+          },
+          {
+            "kind": "fixed_three_deliveries_v1"
+          },
+          {
+            "kind": "fixed_three_deliveries_v2"
+          },
+          {
+            "answer": "\u0647\u0631 \u0633\u0647 \u062a\u0627\u06cc\u06cc\u062f",
+            "kind": "exam_questions_m2",
+            "questions": [
+              "\u062f\u0631 \u062f\u0646\u0686\u0631 \u06a9\u0627\u0645\u0644 \u0628\u0627\u0644\u0627\u060c \u062a\u0631\u0627\u0634 \u0646\u0627\u062d\u06cc\u0647\u0654 \u067e\u0633\u062a \u062f\u0645 (Post Dam) \u0631\u0648\u06cc \u06a9\u0633\u062a \u062f\u0631 \u06a9\u062c\u0627 \u0627\u0646\u062c\u0627\u0645 \u0645\u06cc\u200c\u0634\u0648\u062f\u061f",
+              "\u0627\u06af\u0631 \u062a\u0631\u0627\u0634 \u067e\u0648\u0633\u062a\u0631\u06cc\u0648\u0631 \u067e\u0627\u0644\u0627\u062a\u0627\u0644 \u0633\u06cc\u0644 \u0631\u0648\u06cc \u06a9\u0633\u062a \u062f\u0631 \u0646\u0627\u062d\u06cc\u0647\u0654 \u06a9\u0627\u0645 \u0633\u062e\u062a \u0627\u0646\u062c\u0627\u0645 \u0634\u0648\u062f\u060c \u0686\u0647 \u0627\u062a\u0641\u0627\u0642\u06cc \u0645\u06cc\u200c\u0627\u0641\u062a\u062f\u061f",
+              "\u0628\u0631\u062c\u0633\u062a\u06af\u06cc \u067e\u0633\u062a \u062f\u0645 \u062f\u0631 \u0644\u0628\u0647\u0654 \u062e\u0644\u0641\u06cc \u062f\u0646\u0686\u0631 \u06a9\u0627\u0645\u0644 \u0628\u0627\u0644\u0627 \u0628\u0631\u0627\u06cc \u062c\u0628\u0631\u0627\u0646 \u0686\u0647 \u0686\u06cc\u0632\u06cc \u0633\u0627\u062e\u062a\u0647 \u0645\u06cc\u200c\u0634\u0648\u062f\u061f"
+            ]
+          },
+          {
+            "evidence": [
+              "first paragraph of dentcast-plus/video-18.html"
+            ],
+            "kind": "first_cut_lead_provenance_v1",
+            "origin": "agent_authored",
+            "source_ref": "lead paragraph written by the agent (module 03)"
+          },
+          {
+            "english": {
+              "evidence": [
+                "no English page (Hard Rule 12)"
+              ],
+              "path": null,
+              "status": "exempt"
+            },
+            "evidence": [
+              "built by `close` from the ledger evidence of the steps through C.5.6-b"
+            ],
+            "kind": "second_cut_editorial_lock_v1",
+            "scopes": [
+              {
+                "evidence": [
+                  "C.4.13: COMMENTARY: des_commentary_block.py \u2192 claude -p (opus, model claude-opus-5-5, tools none, empty dir) system prompt .dentcast/des-v3.7-knowledge.md sha256 709be964\u2026; des_repair usable, 0 repairs, 0 unverified; des_score 12 band E; --des-text ok; interpretation_fa sentence 3 removed (unsupported evaluative claim); no fidelity (basket 1); stored plus/des-scores.json 56 lines"
+                ],
+                "scope": "scientific",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.4.14 skipped: ordinary post, not a Challenge (Question 4.9)"
+                ],
+                "scope": "challenge",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "C.2.4: pillar.primary=removable-pros (clear fit: complete denture posterior palatal seal), subtopic=complete-dentures (clear)"
+                ],
+                "scope": "taxonomy",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.4.7: 4.7: glossary candidates retention (crown retention-form sense, not denture retention; also at cap) and overdenture (tangential; at cap); 0 back-links; no complete-denture term exists",
+                  "C.4.8: 4.8: analyzed body against glossary + brain pages; 0 qualifying candidates (\u06af\u06cc\u0631 in body = denture retention, glossary/retention is crown retention form: sense mismatch, skipped; body names no other page's concept)",
+                  "C.4.9: 4.9: section had 2 capsules, 3 free; added chairside-74 (upper complete denture dislodging, strong) and episode-147-1 (BPS complete denture system, strong same subtopic); skipped episode-118-1 flangeless denture (borderline), chairside-8 (esthetic ridge, borderline); 4/5"
+                ],
+                "scope": "links",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.0: tags: #\u0648\u06cc\u062f\u06cc\u0648 (series), #\u067e\u0633\u062a_\u062f\u0645 (minted, decision tag: where PPS goes; batch video-18-post-dam.json; bridge map \u00ab\u067e\u0633\u062a \u062f\u0645\u00bb -> denture-retention, complete-denture), #\u0628\u06cc\u0645\u0627\u0631_\u0628\u06cc_\u062f\u0646\u062f\u0627\u0646 (specific 8), #\u067e\u0631\u0648\u062a\u0632_\u0645\u062a\u062d\u0631\u06a9 (umbrella), #\u0641\u06cc\u062a_\u067e\u0631\u0648\u062a\u0632 (wrong post dam -> denture rocks/drops); --reach REACHABLE (#\u067e\u0633\u062a_\u062f\u0645 rank 1); no chip row in template"
+                ],
+                "scope": "hashtags",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5: brain entry appended at array end (json_append, numstat 31/0), keyset identical to video-17; hashtags = 5.0 list; pillar removable-pros/complete-dentures; --sync then --check OK"
+                ],
+                "scope": "content_record",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.6: pathway: removable-pros STRONG (core 4/5), --insert after chairside/chairside-8 (index 6); fixed-pros/post-and-core etc ASK, not placed (borderline); coverage 1.53 per item (baseline 1.38). 4.12-\u0628: 3 M2-approved MCQs written r-df6978e7, r-7eb125b8, r-06fd5598; validate_exam_questions 0 errors (12 pre-existing warnings)",
+                  "C.5.6-b: bundle: candidate bundles continuing removable-pros \u2192 \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1: dentcast-plus/ never enters a bundle)"
+                ],
+                "scope": "pathways",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "first Pulse line of index.html links /dentcast-plus/video-18.html"
+                ],
+                "scope": "pulse",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "no English page (Hard Rule 12)"
+                ],
+                "scope": "english",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "pending_questions empty; founder answers recorded as decisions"
+                ],
+                "scope": "author_approvals",
+                "status": "resolved"
+              }
+            ]
+          }
+        ],
+        "delivery": [
+          {
+            "evidence": [
+              "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/50326333782"
+            ],
+            "scope": "GitHub Actions post-Push-2 mechanical continuation"
+          }
+        ],
+        "inputs": [],
+        "pending_questions": [],
+        "unrelated_changes": [],
+        "validation": [
+          {
+            "content_id": "dentcast-plus/video-18",
+            "exit_code": 0,
+            "expected_caption": "\u0686\u0631\u0627 \u0644\u0628\u0647\u0654 \u062e\u0644\u0641\u06cc \u062f\u0646\u0686\u0631 \u06a9\u0627\u0645\u0644 \u0628\u0627\u0644\u0627 (Complete Denture) \u0628\u0627\u06cc\u062f \u06a9\u0645\u06cc \u0631\u0648\u06cc \u06a9\u0627\u0645 \u0646\u0631\u0645 (Soft Palate) \u0628\u06cc\u0627\u062f \u0648 \u0646\u0647 \u0631\u0648\u06cc \u06a9\u0627\u0645 \u0633\u062e\u062a (Hard Palate)\u061f\n\n\u067e\u0648\u0633\u062a\u0631\u06cc\u0648\u0631 \u067e\u0627\u0644\u0627\u062a\u0627\u0644 \u0633\u06cc\u0644 (Posterior Palatal Seal) \u06cc\u0647 \u0641\u0634\u0627\u0631 \u06a9\u0646\u062a\u0631\u0644\u200c\u0634\u062f\u0647 \u0631\u0648\u06cc \u0628\u0627\u0641\u062a \u0646\u0631\u0645\u0647. \u0628\u06cc\u0646 \u0648\u0627\u06cc\u0628\u0631\u06cc\u062a\u06cc\u0646\u06af \u0644\u0627\u06cc\u0646 \u0642\u062f\u0627\u0645\u06cc (Anterior Vibrating Line) \u0648 \u0648\u0627\u06cc\u0628\u0631\u06cc\u062a\u06cc\u0646\u06af \u0644\u0627\u06cc\u0646 \u062e\u0644\u0641\u06cc (Posterior Vibrating Line)\u060c \u0631\u0648\u06cc \u06a9\u0633\u062a (Cast) \u06cc\u0647 \u0634\u06cc\u0627\u0631 \u062a\u0631\u0627\u0634 \u0645\u06cc\u200c\u062f\u06cc\u0645. \u0627\u06cc\u0646\u0637\u0648\u0631\u06cc \u062f\u0646\u0686\u0631 \u0627\u0648\u0646\u062c\u0627 \u06cc\u0647 \u0628\u0631\u062c\u0633\u062a\u06af\u06cc (Bead) \u067e\u06cc\u062f\u0627 \u0645\u06cc\u200c\u06a9\u0646\u0647 \u06a9\u0647 \u06a9\u0627\u0645 \u0646\u0631\u0645 \u0631\u0648 \u06a9\u0645\u06cc \u0628\u0627\u0644\u0627 \u0645\u06cc\u200c\u062f\u0647.\n\n\u0627\u06cc\u0646 \u06a9\u0627\u0631 \u0641\u0636\u0627\u06cc \u062e\u0627\u0644\u06cc \u0646\u0627\u0634\u06cc \u0627\u0632 \u0627\u0646\u0642\u0628\u0627\u0636 \u067e\u0644\u06cc\u0645\u0631\u06cc\u0632\u0627\u0633\u06cc\u0648\u0646 (Polymerization Shrinkage) \u0631\u0648 \u062c\u0628\u0631\u0627\u0646 \u0645\u06cc\u200c\u06a9\u0646\u0647\u060c \u0633\u06cc\u0644 \u0644\u0628\u0647\u0654 \u062e\u0644\u0641\u06cc \u0631\u0648 \u06a9\u0627\u0645\u0644 \u0645\u06cc\u200c\u06a9\u0646\u0647 \u0648 \u06af\u06cc\u0631 (Retention) \u062f\u0646\u0686\u0631 \u0631\u0648 \u0628\u0627\u0644\u0627 \u0645\u06cc\u200c\u0628\u0631\u0647.\n\n\u0627\u06af\u0647 \u0647\u0645\u06cc\u0646 \u062a\u0631\u0627\u0634 (Cast Scraping) \u0631\u0648\u06cc \u06a9\u0627\u0645 \u0633\u062e\u062a \u0628\u0627\u0634\u0647\u060c \u0628\u0627\u0641\u062a \u062c\u0627 \u0646\u0645\u06cc\u200c\u062f\u0647. \u0628\u0631\u062c\u0633\u062a\u06af\u06cc \u062f\u0646\u0686\u0631 \u0628\u0647 \u0627\u0633\u062a\u062e\u0648\u0627\u0646 \u0645\u06cc\u200c\u062e\u0648\u0631\u0647\u060c \u062f\u0646\u0686\u0631 \u0644\u0642 \u0645\u06cc\u200c\u0632\u0646\u0647 \u0648 \u0645\u06cc\u200c\u0627\u0641\u062a\u0647.\n\n\u062a\u0648 \u0627\u06cc\u0646 \u0648\u06cc\u062f\u06cc\u0648 \u0622\u0646\u0627\u062a\u0648\u0645\u06cc \u0646\u0627\u062d\u06cc\u0647\u060c \u062a\u0633\u062a \u00ab\u0622\u00bb (Ah Test)\u060c \u0634\u06a9\u0644 \u067e\u0631\u0648\u0627\u0646\u0647\u200c\u0627\u06cc \u067e\u0633\u062a \u062f\u0645 (Butterfly Shape) \u0648 \u062e\u0637\u0627\u0647\u0627\u06cc \u0631\u0627\u06cc\u062c \u0631\u0648 \u0645\u0631\u062d\u0644\u0647 \u0628\u0647 \u0645\u0631\u062d\u0644\u0647 \u0645\u06cc\u200c\u0628\u06cc\u0646\u06cc.",
+            "expected_title": "\u067e\u0633\u062a \u062f\u0645 (Post Dam) \u062f\u0631 \u062f\u0646\u0686\u0631 \u06a9\u0627\u0645\u0644\u061b \u0686\u0631\u0627 \u0631\u0648\u06cc \u06a9\u0627\u0645 \u0646\u0631\u0645\u061f",
+            "kind": "phase_f",
+            "output_sha256": "28da53f4ea5528ec5a9da54c12c960f0d929947ccb1a89b81f5ea4c00bc0e6a0",
+            "recorded_at": "2026-12-18T15:27:45+00:00",
+            "summary": "91 passed, 0 warned, 0 failed  \u2014 publish is COMPLETE"
+          }
+        ]
+      },
+      "external_actions": [],
+      "status": "in_progress",
+      "steps": [
+        {
+          "evidence": [
+            "readpack dentcast_plus/no paper/no challenge/commentary/isolated-call yes; pack.txt read top to bottom; manifest scratch v18/pack.json"
+          ],
+          "id": "rules",
+          "module": "01-hard-rules.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "text (agent caption) + video media (Arvan+YouTube), no attached paper: normal publish only"
+          ],
+          "id": "0",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "brain parsed once: 699 entries, 17 dentcast_plus, latest video-17 keyset type/video/title/caption/hashtags/keywords/page_url/pillar; template dentcast-plus/video-17.html; live PILLARS read"
+          ],
+          "id": "A",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "dentcast_plus: founder asked to add the video to the site videos section (dentcast-plus/)"
+          ],
+          "id": "B.1",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "series video-1..17 contiguous; next video-18"
+          ],
+          "id": "B.2",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "text of record = title+caption proposed by agent in chat and accepted by founder (standing acceptance); bound by digest"
+          ],
+          "id": "B.3",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Q3.5 pass: \u0645\u062a\u0646 \u0637\u0628\u06cc\u0639\u06cc \u0628\u0647 \u0646\u0638\u0631 \u0645\u06cc\u200c\u0631\u0633\u0647\u060c \u062a\u063a\u06cc\u06cc\u0631\u06cc \u0644\u0627\u0632\u0645 \u0646\u06cc\u0633\u062a (no AI tells found)"
+          ],
+          "id": "B.3.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "media: Arvan VOD player 2G0yV2yNzQ (founder pasted URL) + YouTube jaEbHBGmcQ0 (founder link); thumbnail/HLS from Arvan panel screenshot"
+          ],
+          "id": "B.4",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "no paper attached"
+          ],
+          "id": "B.4.7",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "basket 1 COMMENTARY: page cites no DOI/PubMed/references; text is DentCast's own educational explanation"
+          ],
+          "id": "B.4.8",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "\u0645\u0637\u0644\u0628 \u0645\u0639\u0645\u0648\u0644\u06cc (not a challenge)"
+          ],
+          "id": "B.4.9",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "M2 sent with 3 MCQs; founder: \u00ab\u0647\u0631 \u0633\u0647 \u062a\u0627\u06cc\u06cc\u062f\u00bb (all three approved verbatim). Pulse: agent title-only line. No M1 open facts."
+          ],
+          "id": "B.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.0",
+          "module": "03-litecast-and-page.md",
+          "reason": "not LiteCast: step 0 applies only to LiteCast (module 03)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.1",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.2",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.3",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.4",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "template dentcast-plus/video-17.html (previous dentcast_plus page); checked unchanged with git diff --quiet at C.4"
+          ],
+          "id": "C.1",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "cloned video-17 \u2192 video-18; swapped title/caption surfaces, URLs, Arvan 2G0yV2yNzQ media + YouTube jaEbHBGmcQ0, dates; body = text of record (5 <p>, opening paragraph first); presentation: one dc-key frame; lang-btn \u2192 dc-lang-toggle:off; presentation_lint clean"
+          ],
+          "id": "C.2",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.5",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.6",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "pillar.primary=removable-pros (clear fit: complete denture posterior palatal seal), subtopic=complete-dentures (clear)"
+          ],
+          "id": "C.2.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "kawsh-bishtar capsules: \u062f\u0627\u0646\u0634\u0646\u0627\u0645\u0647 /glossary/ + \u0641\u0647\u0631\u0633\u062a \u0645\u0648\u0636\u0648\u0639\u06cc /pillar/removable-pros/; video-17's three semantic links removed from the clone (4.9 refills)"
+          ],
+          "id": "C.2.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "dentcast-plus/index.html hand-maintained: video-18 card inserted on top with siblings' markup (read_raw/write_raw, CRLF kept, numstat 10/0)"
+          ],
+          "id": "C.2.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "dates: uploadDate/datePublished/dateModified 2026-12-18; no visible body date in template"
+          ],
+          "id": "C.3",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "git diff --quiet -- dentcast-plus/video-17.html: success"
+          ],
+          "id": "C.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "NoteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.5-b",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "NoteCast-only credit step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "Promptologist-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.1",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.2",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.3",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "COMMENTARY: des_commentary_block.py \u2192 claude -p (opus, model claude-opus-5-5, tools none, empty dir) system prompt .dentcast/des-v3.7-knowledge.md sha256 709be964\u2026; des_repair usable, 0 repairs, 0 unverified; des_score 12 band E; --des-text ok; interpretation_fa sentence 3 removed (unsupported evaluative claim); no fidelity (basket 1); stored plus/des-scores.json 56 lines"
+          ],
+          "id": "C.4.13",
+          "module": "08-des-fidelity.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.7: glossary candidates retention (crown retention-form sense, not denture retention; also at cap) and overdenture (tangential; at cap); 0 back-links; no complete-denture term exists"
+          ],
+          "id": "C.4.7",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.7-b",
+          "module": "05-semantic-linking.md",
+          "reason": "glossary-publish-only back-link step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "4.8: analyzed body against glossary + brain pages; 0 qualifying candidates (\u06af\u06cc\u0631 in body = denture retention, glossary/retention is crown retention form: sense mismatch, skipped; body names no other page's concept)"
+          ],
+          "id": "C.4.8",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.9: section had 2 capsules, 3 free; added chairside-74 (upper complete denture dislodging, strong) and episode-147-1 (BPS complete denture system, strong same subtopic); skipped episode-118-1 flangeless denture (borderline), chairside-8 (esthetic ridge, borderline); 4/5"
+          ],
+          "id": "C.4.9",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.11 (DentCast+ optional, run: text supplies concepts): 4 DefinedTerms authored, #flashcards-c1..c4, source authored; none copies a FAQ answer"
+          ],
+          "id": "C.4.11",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.12: FAQPage 3 Q (no deixis); 2 binary with verdict first (\u062e\u06cc\u0631\u061b / \u0628\u0644\u0647\u061b) enter scored bank, 1 open (where-shaped) reference only; 4.12-\u0628: written at 5.6"
+          ],
+          "id": "C.4.12",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.14",
+          "module": "09-challenge.md",
+          "reason": "ordinary post, not a Challenge (Question 4.9)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "tags: #\u0648\u06cc\u062f\u06cc\u0648 (series), #\u067e\u0633\u062a_\u062f\u0645 (minted, decision tag: where PPS goes; batch video-18-post-dam.json; bridge map \u00ab\u067e\u0633\u062a \u062f\u0645\u00bb -> denture-retention, complete-denture), #\u0628\u06cc\u0645\u0627\u0631_\u0628\u06cc_\u062f\u0646\u062f\u0627\u0646 (specific 8), #\u067e\u0631\u0648\u062a\u0632_\u0645\u062a\u062d\u0631\u06a9 (umbrella), #\u0641\u06cc\u062a_\u067e\u0631\u0648\u062a\u0632 (wrong post dam -> denture rocks/drops); --reach REACHABLE (#\u067e\u0633\u062a_\u062f\u0645 rank 1); no chip row in template"
+          ],
+          "id": "C.5.0",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "brain entry appended at array end (json_append, numstat 31/0), keyset identical to video-17; hashtags = 5.0 list; pillar removable-pros/complete-dentures; --sync then --check OK"
+          ],
+          "id": "C.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "pillar verified against live PILLARS; capsule /pillar/removable-pros/ matches; no new subtopic"
+          ],
+          "id": "C.5.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "pathway: removable-pros STRONG (core 4/5), --insert after chairside/chairside-8 (index 6); fixed-pros/post-and-core etc ASK, not placed (borderline); coverage 1.53 per item (baseline 1.38). 4.12-\u0628: 3 M2-approved MCQs written r-df6978e7, r-7eb125b8, r-06fd5598; validate_exam_questions 0 errors (12 pre-existing warnings)"
+          ],
+          "id": "C.5.6",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "bundle: candidate bundles continuing removable-pros \u2192 \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1: dentcast-plus/ never enters a bundle)"
+          ],
+          "id": "C.5.6-b",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "C.6: Pulse line and the ten-scope lock (built by close)"
+          ],
+          "id": "C.6",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "All applicable canonical C.8 builders passed; logs are in the recovery artifact."
+          ],
+          "id": "C.8",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "tools/stamp-version.py passed after C.8"
+          ],
+          "id": "C.7",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Technical hreflang, en-noindex, sitemap, and final version checks passed; logs are in the recovery artifact."
+          ],
+          "id": "D",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Canonical dc-notify marker present exactly once"
+          ],
+          "id": "E",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "phase_f:28da53f4ea5528ec5a9da54c12c960f0d929947ccb1a89b81f5ea4c00bc0e6a0"
+          ],
+          "id": "F",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/50326333782"
+          ],
+          "id": "G",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        }
+      ],
+      "target_paths": [
+        ".dentcast/hashtag-batches/video-18-post-dam.json",
+        "dentcast-brain.json",
+        "dentcast-hashtag-reference.json",
+        "dentcast-plus/index.html",
+        "dentcast-plus/video-18.html",
+        "index.html",
+        "pillar/implantology/index.html",
+        "pillar/implantology/structure.json",
+        "pillar/index.html",
+        "pillar/removable-pros/index.html",
+        "pillar/removable-pros/structure.json",
+        "pillar/structure.json",
+        "player.html",
+        "plus/assistant-tags.json",
+        "plus/cabinet-bridge.json",
+        "plus/content-index.json",
+        "plus/des-scores.json",
+        "plus/des/dentcast-plus/video-18.json",
+        "plus/exam-questions.json",
+        "plus/faq-corpus.json",
+        "plus/flashcards-index.json",
+        "plus/pathways.json",
+        "plus/quiz-index.json",
+        "service-worker.js",
+        "sitemap.xml",
+        "up-board/index.json"
+      ]
+    },
+    "snapshot": {
+      "files": {
+        ".dentcast/hashtag-batches/video-18-post-dam.json": {
+          "kind": "file",
+          "sha256": "35bc440f7c923430ac69f61f7cc95f590bb1bee4e494092f67f9decc1a5c773d",
+          "executable": false
+        },
+        "dentcast-brain.json": {
+          "kind": "file",
+          "sha256": "5410227255832719b9adfa167f8c0954de00aa1db229581a2c33e4ba229fed2e",
+          "executable": false
+        },
+        "dentcast-hashtag-reference.json": {
+          "kind": "file",
+          "sha256": "3dcadbfc4a3fdface85bb81ff92bfb9428f35b687901da08609e7c0bfceed496",
+          "executable": false
+        },
+        "dentcast-plus/index.html": {
+          "kind": "file",
+          "sha256": "3dc533a60aff0e76c09462689924632a107df601be328c8c1a2863f047c366dc",
+          "executable": false
+        },
+        "dentcast-plus/video-18.html": {
+          "kind": "file",
+          "sha256": "ca7981c0cbe1013d8b7dc9644c7e62022915fa85143befc94aa01666ec0556a6",
+          "executable": false
+        },
+        "index.html": {
+          "kind": "file",
+          "sha256": "736b219cd81231758ee102b1a44a9bb9d691be5c73798ef2b8c1a0dcc87acc5c",
+          "executable": false
+        },
+        "pillar/implantology/index.html": {
+          "kind": "file",
+          "sha256": "7dde71489dacaedcda95931bc090455abe653fe4d741106ba5d9d46479755679",
+          "executable": false
+        },
+        "pillar/implantology/structure.json": {
+          "kind": "file",
+          "sha256": "ba575b9cffd361230a4b1220d8e535c22f2ad1b3683960789c0d19569acc2840",
+          "executable": false
+        },
+        "pillar/index.html": {
+          "kind": "file",
+          "sha256": "e490ba96c7587f21499d5732af42e8c95bec1cfa2b5c37c88a39b1c9922c9c47",
+          "executable": false
+        },
+        "pillar/removable-pros/index.html": {
+          "kind": "file",
+          "sha256": "02f8d3950594b3a1586bb578ec9a167f68bc881c2cf7b5ab0e0cc6129cfdd0ae",
+          "executable": false
+        },
+        "pillar/removable-pros/structure.json": {
+          "kind": "file",
+          "sha256": "b3c1b93f84181949fd3e0ddc12ca7c27e946d550208fee90037cc4d48c624e93",
+          "executable": false
+        },
+        "pillar/structure.json": {
+          "kind": "file",
+          "sha256": "9aeaee4858555b3c875fd9c8ae60d036d04a18b7c8089ccebc194df5717cb309",
+          "executable": false
+        },
+        "player.html": {
+          "kind": "file",
+          "sha256": "328ee8576718ac11e55197f4fd8012405d9577f0da43bacb4d0b8ec873930c37",
+          "executable": false
+        },
+        "plus/assistant-tags.json": {
+          "kind": "file",
+          "sha256": "98688ca542d047fa6ee0773d316cb2e91790d4cb5d81f5c8d4e5b742f8d35d7b",
+          "executable": false
+        },
+        "plus/cabinet-bridge.json": {
+          "kind": "file",
+          "sha256": "11d092cc4449ec198667fea0f7595df5841c4270b7dec7f77f7ab2897728f95c",
+          "executable": false
+        },
+        "plus/content-index.json": {
+          "kind": "file",
+          "sha256": "6821a82b748fc2fd18631a8e4f0ace366ea57b98d1eca0fe507410ad2475f0fc",
+          "executable": false
+        },
+        "plus/des-scores.json": {
+          "kind": "file",
+          "sha256": "21eee48269aedd905e5310fe6e34eb0e419ed61f33ec1cc8cc3a7b26b8a5ea07",
+          "executable": false
+        },
+        "plus/des/dentcast-plus/video-18.json": {
+          "kind": "file",
+          "sha256": "f7fbbe22748b3b1a755bec5cd540a4adfae1f40a809dcc643acbb3a5d5137ff9",
+          "executable": false
+        },
+        "plus/exam-questions.json": {
+          "kind": "file",
+          "sha256": "9fad1013cd58dae8efb68a4e6d6bc6c90eb36e9e7e16ed7127cde36846c1e85b",
+          "executable": false
+        },
+        "plus/faq-corpus.json": {
+          "kind": "file",
+          "sha256": "5501e79a129ec496f2dc1c1ce918881843c8b517cf233c2dd980b5004987b2a3",
+          "executable": false
+        },
+        "plus/flashcards-index.json": {
+          "kind": "file",
+          "sha256": "4b368cb12e86750ad98c660854f03cc94e2aa829c2842bee714a15e10c19eee6",
+          "executable": false
+        },
+        "plus/pathways.json": {
+          "kind": "file",
+          "sha256": "5505b94e20ad0c54650e32a1d60f5fa300cf4463fabb01ff17f1119e03932be0",
+          "executable": false
+        },
+        "plus/quiz-index.json": {
+          "kind": "file",
+          "sha256": "20a021226476b390edd09591b12d0aeba859634c9a321ba9e49c2fce9b67b998",
+          "executable": false
+        },
+        "service-worker.js": {
+          "kind": "file",
+          "sha256": "4bc93ffaef262dafffb59fe0c2652f8431a91a637879f2e25ecc6113962bbd68",
+          "executable": false
+        },
+        "sitemap.xml": {
+          "kind": "file",
+          "sha256": "97c0f859cdf0e56c233439c1eb1c1e0ec30ec1d35af1773a88da02d7923bd3b8",
+          "executable": false
+        },
+        "up-board/index.json": {
+          "kind": "file",
+          "sha256": "d36c29a461846dbb6c9f2133dc1c951ebd57d1634d4eb3139e91e50a2a8ce1f2",
+          "executable": false
+        }
+      },
+      "workflow": {
+        ".dentcast/workflows/README.md": "e4a9d863a084af936efc46e245393499ad8228a1569f19190287ccb220697d5f",
+        ".dentcast/workflows/agent-parity.md": "dd8285fca396cdda7848f62239d401742562e22010ba4accdd933c1abb55c715",
+        ".dentcast/workflows/publish-handoff.md": "3a273987d72105de9d1c7e8a3f8584294383f57c35a77c5f70c27df08ae4ac65",
+        ".dentcast/workflows/routing-details.md": "60fce30b6d3e198d4ef4e65e660b8154d90ddd8e9758e12e5da1a373842997c8",
+        ".dentcast/workflows/global/README.md": "aef11a104eb3694f9ca4152bbe5008fd34156ee8d64e6aa91bf6b0a5a8a0f85f",
+        ".dentcast/workflows/global/LOAD-MAP.json": "199d8bc39ee16c050f2f2be17498aef3e90dbd291977b3b1116ad4c08cfb97d7",
+        "tools/dentcast_global_rules.py": "519ddf44d30c323474e2176b03df7bd3eb2c21da57a1ea5b8872426022b95265",
+        ".dentcast/workflows/global/repo-conventions.md": "d05a49275176ae185e06621c06c76247344df919dd981f0f0ece1243bdfc8522",
+        ".dentcast/workflows/global/plus-premium.md": "1e1ece501f7c8ce1aec9d34cc43988bc0a51976bc6fcc8b4a28f9c8d84802d84",
+        ".dentcast/workflows/global/site-invariants.md": "55d4fcd8c566d55011a01eb395d04260e7ca867d78be4b1401acf36a23886feb",
+        "tools/dentcast_publish_handoff.py": "32502736bbd288c4c585413d3c06e937294f6fb705e879f01b8472423365e900",
+        "tools/dentcast_publish_lifecycle.py": "b9962a9de361936a76760c620599384f4a41085308550505feaf4987eb67f6a5",
+        "tools/verify_publish.py": "10e7dc68a5672b377a2c2b4c38f29eed482c15b09e5e547e30c0bea12b7ae1b2",
+        "tools/dentcast_text_io.py": "225c0a696e8ebc5e175b5dd9739210d4624938358af96baeb777f8c4a07726d8",
+        "tools/text_io.mjs": "c6f9208e26983c8eade43d8cf3effe865e6479df903d2cee661cd0a928565536",
+        "tools/dentcast_post_cut2_runner.py": "5cbec2063e313a011804e088c385c50f5072bfbbdafbce2360644daaf2045767",
+        ".github/workflows/post-cut2-mechanical.yml": "cf2d5430e5930988c9c3a338f9b52fbdb6b1c3059969f3bd651ef2903be8429c",
+        ".dentcast/workflows/publish-checkpoints.md": "d0436f2fdd25748d026c0c79f103b89aef3aca6e60c15785ef63f52efa101264",
+        ".dentcast/workflows/publish-after-push2.md": "a98ce097a8f7ab17a7084cfb739dedd40e74ab20218b2f06cd16079cb97e6d10",
+        ".dentcast/workflows/modules/01-hard-rules.md": "47c07f9d2acd4c2b2d40daebe47d65bf013a56b577c68dbe71e6b8f002c60797",
+        ".dentcast/workflows/modules/02-routing-intake.md": "637b08abcf991860c77aa199baf4c8b04f31c548a907db0ce8de6b9b2d44f67a",
+        ".dentcast/workflows/modules/03-litecast-and-page.md": "37900ac3423bdbf54594ec039a97fe69f2c52f9528a98dd6bc942e3151665758",
+        ".dentcast/workflows/modules/04-taxonomy-and-navigation.md": "77c4f9d7b63b55c589bc554fc8314747db3346cecf0f9a9b6c90b661af14bce2",
+        ".dentcast/workflows/modules/05-semantic-linking.md": "28f6382dbbcdd6d1b26038a5220fd0a0fb9f7592f811b449a2d5e89e24ae004a",
+        ".dentcast/workflows/modules/06-paper-ingestion.md": "b03c934d614f0277705a87e95fe24d949bbcefe203edcb2074b5fccead2ba712",
+        ".dentcast/workflows/modules/07-flashcards-and-quiz.md": "bf510df5f48d11ffb6b3f9dc13ad6a0fa0f66505bffc7e55481bfe5064815850",
+        ".dentcast/workflows/modules/08-des-fidelity.md": "83832bc90ef81aeb3a4811a7d1cb81b4a9cb1536e0d96c850c6f9ace08ff9acc",
+        ".dentcast/workflows/modules/09-challenge.md": "298729a41f656516113c3ae1ab371ea22a3b04fd3a22620fa6305bdea2b60276",
+        ".dentcast/workflows/modules/10-brain-and-pathways.md": "ab2bcb50f86e3c86e2034486a4df830ebee603a42ee5f3c9d8f92524cc4833a3",
+        ".dentcast/workflows/modules/11-build-and-version.md": "f2b9728a5c256d6fb81d90eb6637136c8592c36a4b27ee58a2d1af53f252327f",
+        ".dentcast/workflows/modules/12-english-notify-verify.md": "2de620120bec4982e7be770b82703136769cc27314d5ee48b64620782bbbd6a4"
+      }
+    }
+  },
+  "second_delivery_commit": "3c15934681eedd8013ff4f40cce61ae0af66c947",
+  "verification": {
+    "kind": "phase_f",
+    "content_id": "dentcast-plus/video-18",
+    "expected_title": "\u067e\u0633\u062a \u062f\u0645 (Post Dam) \u062f\u0631 \u062f\u0646\u0686\u0631 \u06a9\u0627\u0645\u0644\u061b \u0686\u0631\u0627 \u0631\u0648\u06cc \u06a9\u0627\u0645 \u0646\u0631\u0645\u061f",
+    "expected_caption": "\u0686\u0631\u0627 \u0644\u0628\u0647\u0654 \u062e\u0644\u0641\u06cc \u062f\u0646\u0686\u0631 \u06a9\u0627\u0645\u0644 \u0628\u0627\u0644\u0627 (Complete Denture) \u0628\u0627\u06cc\u062f \u06a9\u0645\u06cc \u0631\u0648\u06cc \u06a9\u0627\u0645 \u0646\u0631\u0645 (Soft Palate) \u0628\u06cc\u0627\u062f \u0648 \u0646\u0647 \u0631\u0648\u06cc \u06a9\u0627\u0645 \u0633\u062e\u062a (Hard Palate)\u061f\n\n\u067e\u0648\u0633\u062a\u0631\u06cc\u0648\u0631 \u067e\u0627\u0644\u0627\u062a\u0627\u0644 \u0633\u06cc\u0644 (Posterior Palatal Seal) \u06cc\u0647 \u0641\u0634\u0627\u0631 \u06a9\u0646\u062a\u0631\u0644\u200c\u0634\u062f\u0647 \u0631\u0648\u06cc \u0628\u0627\u0641\u062a \u0646\u0631\u0645\u0647. \u0628\u06cc\u0646 \u0648\u0627\u06cc\u0628\u0631\u06cc\u062a\u06cc\u0646\u06af \u0644\u0627\u06cc\u0646 \u0642\u062f\u0627\u0645\u06cc (Anterior Vibrating Line) \u0648 \u0648\u0627\u06cc\u0628\u0631\u06cc\u062a\u06cc\u0646\u06af \u0644\u0627\u06cc\u0646 \u062e\u0644\u0641\u06cc (Posterior Vibrating Line)\u060c \u0631\u0648\u06cc \u06a9\u0633\u062a (Cast) \u06cc\u0647 \u0634\u06cc\u0627\u0631 \u062a\u0631\u0627\u0634 \u0645\u06cc\u200c\u062f\u06cc\u0645. \u0627\u06cc\u0646\u0637\u0648\u0631\u06cc \u062f\u0646\u0686\u0631 \u0627\u0648\u0646\u062c\u0627 \u06cc\u0647 \u0628\u0631\u062c\u0633\u062a\u06af\u06cc (Bead) \u067e\u06cc\u062f\u0627 \u0645\u06cc\u200c\u06a9\u0646\u0647 \u06a9\u0647 \u06a9\u0627\u0645 \u0646\u0631\u0645 \u0631\u0648 \u06a9\u0645\u06cc \u0628\u0627\u0644\u0627 \u0645\u06cc\u200c\u062f\u0647.\n\n\u0627\u06cc\u0646 \u06a9\u0627\u0631 \u0641\u0636\u0627\u06cc \u062e\u0627\u0644\u06cc \u0646\u0627\u0634\u06cc \u0627\u0632 \u0627\u0646\u0642\u0628\u0627\u0636 \u067e\u0644\u06cc\u0645\u0631\u06cc\u0632\u0627\u0633\u06cc\u0648\u0646 (Polymerization Shrinkage) \u0631\u0648 \u062c\u0628\u0631\u0627\u0646 \u0645\u06cc\u200c\u06a9\u0646\u0647\u060c \u0633\u06cc\u0644 \u0644\u0628\u0647\u0654 \u062e\u0644\u0641\u06cc \u0631\u0648 \u06a9\u0627\u0645\u0644 \u0645\u06cc\u200c\u06a9\u0646\u0647 \u0648 \u06af\u06cc\u0631 (Retention) \u062f\u0646\u0686\u0631 \u0631\u0648 \u0628\u0627\u0644\u0627 \u0645\u06cc\u200c\u0628\u0631\u0647.\n\n\u0627\u06af\u0647 \u0647\u0645\u06cc\u0646 \u062a\u0631\u0627\u0634 (Cast Scraping) \u0631\u0648\u06cc \u06a9\u0627\u0645 \u0633\u062e\u062a \u0628\u0627\u0634\u0647\u060c \u0628\u0627\u0641\u062a \u062c\u0627 \u0646\u0645\u06cc\u200c\u062f\u0647. \u0628\u0631\u062c\u0633\u062a\u06af\u06cc \u062f\u0646\u0686\u0631 \u0628\u0647 \u0627\u0633\u062a\u062e\u0648\u0627\u0646 \u0645\u06cc\u200c\u062e\u0648\u0631\u0647\u060c \u062f\u0646\u0686\u0631 \u0644\u0642 \u0645\u06cc\u200c\u0632\u0646\u0647 \u0648 \u0645\u06cc\u200c\u0627\u0641\u062a\u0647.\n\n\u062a\u0648 \u0627\u06cc\u0646 \u0648\u06cc\u062f\u06cc\u0648 \u0622\u0646\u0627\u062a\u0648\u0645\u06cc \u0646\u0627\u062d\u06cc\u0647\u060c \u062a\u0633\u062a \u00ab\u0622\u00bb (Ah Test)\u060c \u0634\u06a9\u0644 \u067e\u0631\u0648\u0627\u0646\u0647\u200c\u0627\u06cc \u067e\u0633\u062a \u062f\u0645 (Butterfly Shape) \u0648 \u062e\u0637\u0627\u0647\u0627\u06cc \u0631\u0627\u06cc\u062c \u0631\u0648 \u0645\u0631\u062d\u0644\u0647 \u0628\u0647 \u0645\u0631\u062d\u0644\u0647 \u0645\u06cc\u200c\u0628\u06cc\u0646\u06cc.",
+    "exit_code": 0,
+    "output_sha256": "28da53f4ea5528ec5a9da54c12c960f0d929947ccb1a89b81f5ea4c00bc0e6a0",
+    "summary": "91 passed, 0 warned, 0 failed  \u2014 publish is COMPLETE"
+  }
+}

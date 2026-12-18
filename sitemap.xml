@@ -884,7 +884,7 @@
   </url>
   <url>
     <loc>https://dentcast.org/dentcast-plus/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -939,6 +939,12 @@
   <url>
     <loc>https://dentcast.org/dentcast-plus/video-17.html</loc>
     <lastmod>2026-11-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dentcast.org/dentcast-plus/video-18.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4256,7 +4262,7 @@
   </url>
   <url>
     <loc>https://dentcast.org/pillar/removable-pros/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
