@@ -1216,5 +1216,50 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "sharehub/share-78": {
+    "queue_ref": "queue/55-sharehub-fractured-implant-fragment-retain-or-remove",
+    "record_sha256": "7da15888bf941268ba18b06a60985ef7a5e93de93e2ed9619045cb70c890d7c4",
+    "installed_at": "2026-12-18",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [
+        "u1",
+        "u2",
+        "u3",
+        "u4",
+        "u5",
+        "u6",
+        "u12",
+        "u13",
+        "u14",
+        "u15",
+        "u17",
+        "u19",
+        "u20",
+        "u24",
+        "u25",
+        "u27",
+        "u28",
+        "u29",
+        "u30",
+        "u31",
+        "u32",
+        "u34",
+        "u35",
+        "u36",
+        "u37",
+        "u38"
+      ],
+      "dropped": []
+    }
   }
 }

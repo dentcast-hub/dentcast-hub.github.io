@@ -85187,5 +85187,1589 @@
     "fidelity": [
       null
     ]
+  },
+  "sharehub/share-78": {
+    "scored_at": "2026-12-18",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "The Etiology and Management of Dental Implant Failure: A Review.",
+          "authors": "Kochar SP, Reche A, Paul P",
+          "year": 2022,
+          "journal": "Cureus",
+          "doi": "10.7759/cureus.30455"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 15,
+          "anchor": "narrative review (THERAPY narrative review row, 15)",
+          "evidence_quote": "The aim of this article is to discuss frequent complications of implant failure and its management"
+        },
+        "q_method": {
+          "tool": "AMSTAR-2",
+          "domains": [
+            {
+              "domain": "protocol registered before commencement",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "no protocol or registration (PROSPERO or otherwise) anywhere; read Abstract, Introduction and background, every Review subsection, Conclusions; no Methods section exists; no protocol/registration/registered wording in the text"
+            },
+            {
+              "domain": "adequacy of the literature search",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "no search strategy reported; no database named (no PubMed/MEDLINE/Embase/Cochrane/Scopus wording), no search terms, dates or limits; the text has no Methods section, only topical Review subsections citing references [1]-[61]"
+            },
+            {
+              "domain": "justification for excluding individual studies",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "3b-iii line 3: neither (a) a screening account with counts nor (b) inclusion/exclusion criteria; no PRISMA diagram, no records screened/full texts assessed/included counts, no eligibility criteria in Abstract, Introduction, Review or Conclusions"
+            },
+            {
+              "domain": "risk of bias assessment of included studies",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "no appraisal step anywhere; no quality/bias/appraisal/risk of bias/critical appraisal wording in any section; cited studies are reported without assessment"
+            },
+            {
+              "domain": "appropriateness of meta-analytical methods",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "no quantitative synthesis or statistical methods described anywhere; no pooling, model, heterogeneity or meta-analysis wording; findings are narrated per reference"
+            },
+            {
+              "domain": "assessment of publication bias",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "no publication bias assessment (no funnel plot, Egger test or small-study wording) in any section of the text"
+            }
+          ],
+          "multiplier": 0.3
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 1,
+            "evidence_quote": "",
+            "note": "read the whole text including the end after Conclusions: no conflict-of-interest, disclosure, funding or acknowledgment block and no such wording (also checked for ligature forms such as Conﬂict); fires, scaled max(1, round_half_up(8×15/100)) = 1"
+          },
+          {
+            "item": "clinical trial not prospectively registered (RCTs only)",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: not an RCT"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable to a secondary study"
+          },
+          {
+            "item": "follow-up shorter than the outcome plausibly requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "From 4.3% after five years to 26.4% after 10 years, the frequency of connection-related problems (screw loosening or fracture) increased.",
+            "note": "the survival/complication figures the text reports rest on 5 to 10 year follow-up, not short relative to the claims; does not fire"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 4,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "امتیاز DES این مقاله ۴ از ۱۰۰ و در باند E (سطح پیش‌زمینه و نظر) برای پرسشی از نوع THERAPY است.",
+        "interpretation_fa": "این متن یک narrative review بدون بخش Methods است؛ جست‌وجوی منابع، معیار انتخاب و ارزیابی کیفیت مطالعات در آن گزارش نشده و هر ادعا به یک ارجاع منفرد تکیه دارد. ارزش بالینی‌اش در مرور مرتب علل early و late failure و فهرست گزینه‌های مدیریت مثل CTRT، درمان peri-implantitis و مدیریت membrane exposure است. نقش آن نقشه‌ی راه موضوع است، نه شاهد برای تصمیم درمانی."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "ABSTRACT_ONLY",
+        "citation": {
+          "title": "Managing a fractured implant: A clinical report.",
+          "authors": "Oh SL, Barnes D",
+          "year": 2016,
+          "journal": "The Journal of prosthetic dentistry",
+          "doi": "10.1016/j.prosdent.2015.08.027"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 30,
+          "anchor": "single-patient clinical report (THERAPY case series / case report row, 30)",
+          "evidence_quote": "A custom-made prosthetic post was made to connect the remaining implant fixture and the implant-retained crown"
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "abstract does not address confounding; single case with no comparison group; ABSTRACT_ONLY, so silence is NR"
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "abstract states why this fixture was retained (no infection, adequate length), which is the indication for the technique, not an account of how the patient was selected; ABSTRACT_ONLY, so NR"
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "low",
+              "evidence_quote": "A custom-made prosthetic post was made to connect the remaining implant fixture and the implant-retained crown",
+              "note": "the single intervention is explicitly described"
+            },
+            {
+              "domain": "missing data",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "no statement of losses or follow-up completeness in the abstract; ABSTRACT_ONLY, so NR"
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "no outcome, outcome measure or follow-up assessment reported in the abstract; ABSTRACT_ONLY, so NR"
+            }
+          ],
+          "multiplier": 0.55
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: not an RCT"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract; single-patient report"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract: no follow-up duration or outcome claim stated"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 17,
+        "band": "E",
+        "provisional": true,
+        "fact_fa": "امتیاز DES این مقاله ۱۷ و در باند E (سطح پس‌زمینه و نظر) با نوع سؤال THERAPY است.",
+        "interpretation_fa": "این یک گزارش بالینی تک‌بیمار است و چکیده هیچ پیامد یا مدت follow-up گزارش نمی‌کند، پس امتیاز پایین و مقدماتی است. ارزش عملی آن معرفی یک ایده‌ی درمانی است: حفظ fixture شکسته با یک post سفارشی وقتی عفونت نیست و طول کافی باقی مانده. شاهدی برای موفقیت بلندمدت این روش نیست."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "ABSTRACT_ONLY",
+        "citation": {
+          "title": "Bone behavior around sleeping and non-sleeping implants retaining a mandibular hinging overdenture.",
+          "authors": "Naert I, Gizani S, van Steenberghe D",
+          "year": 1999,
+          "journal": "Clinical oral implants research",
+          "doi": "10.1034/j.1600-0501.1999.100209.x"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 50,
+          "anchor": "retrospective within-patient cohort, 10-year recall of a 1984-1987 treated group (THERAPY retrospective cohort row, 50)",
+          "evidence_quote": "Ten years later half of the patients could still be traced."
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "some_concerns",
+              "evidence_quote": "Between 1984 and 1987 20 completely edentulous patients were provided with 3 implants (Brånemark system), where from 2 were used to retain a hinging overdenture.",
+              "note": "within-patient design compares both implant types in the same patients; no adjustment for implant position (sleeping implant always in the middle, non-sleeping on the sides) is described"
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "abstract gives no eligibility or recruitment criteria; not assessable from an abstract"
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "low",
+              "evidence_quote": "Because this technique was unknown at that time 1 extra implant was installed in between the 2 others and was left submerged (sleeping).",
+              "note": "exposure groups defined by the treatment itself at placement"
+            },
+            {
+              "domain": "missing data",
+              "rating": "some_concerns",
+              "evidence_quote": "Ten years later half of the patients could still be traced.",
+              "note": "losses stated (50% of patients); no handling of missing data or comparison of traced vs untraced patients described"
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "some_concerns",
+              "evidence_quote": "Retroalveolar radiographs were made at the abutment installation and after 10 years.",
+              "note": "radiographic method and timing described; no examiner blinding, calibration or standardisation of projection reported"
+            }
+          ],
+          "multiplier": 0.55
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: not an RCT"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "Retroalveolar radiographs were made at the abutment installation and after 10 years.",
+            "note": "10-year follow-up is adequate for marginal bone change"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 28,
+        "band": "D",
+        "provisional": true,
+        "fact_fa": "امتیاز DES این مقاله ۲۸ از ۱۰۰ و در باند D (شواهد ضعیف) برای سؤال THERAPY است و چون فقط چکیده در دست بود، مقدماتی است.",
+        "interpretation_fa": "این گزارش یک cohort گذشته‌نگر کوچک است که در همان بیماران، ایمپلنت‌های sleeping را با ایمپلنت‌های بارگذاری‌شده مقایسه کرده است. از دست رفتن نیمی از بیماران در ۱۰ سال و نبود توضیح درباره‌ی blinding یا اثر موقعیت ایمپلنت، اطمینان به تفاوت را کم می‌کند. ارزش بالینی آن در حد یک مشاهده‌ی بلندمدت است، با تفاوت‌هایی زیر یک میلی‌متر."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "ABSTRACT_ONLY",
+        "citation": {
+          "title": "Sleeping vs. loaded implants, long-term observations via a retrospective analysis.",
+          "authors": "Marcelis K, Vercruyssen M, Nicu E, Naert I, Quirynen M",
+          "year": 2012,
+          "journal": "Clinical oral implants research",
+          "doi": "10.1111/j.1600-0501.2011.02263.x"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 50,
+          "anchor": "retrospective split-mouth cohort comparison of loaded vs sleeping implants (THERAPY retrospective cohort row, 50); retrospective design stated in the supplied metadata title",
+          "evidence_quote": "This study compared the long-term outcome (up to 12 years) of sleeping with loaded implants in the mandible via a split-mouth concept."
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "some_concerns",
+              "evidence_quote": "via a split-mouth concept",
+              "note": "within-patient comparison controls patient-level confounders, but loaded and sleeping implants sat in different positions (33/43 vs mostly 31/41) and no adjustment for position is described"
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "abstract gives only the number enrolled; no eligibility or selection criteria reported"
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "low",
+              "evidence_quote": "They presented with 28 loaded (position 33/43) and 14 sleeping implants (mostly position 31/41).",
+              "note": ""
+            },
+            {
+              "domain": "missing data",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "no statement of numbers analysed against enrolled, losses or dropouts across 12 years; sample size alone does not address the domain"
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "some_concerns",
+              "evidence_quote": "At several follow-up visits, intra-oral radiographs (long-cone principle) were taken to observe marginal bone level changes.",
+              "note": "standardised radiographic technique described; examiner blinding and calibration not reported"
+            }
+          ],
+          "multiplier": 0.55
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: not an RCT"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "follow-up shorter than outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "up to 12 years",
+            "note": "12-year follow-up is adequate for marginal bone level change"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 28,
+        "band": "D",
+        "provisional": true,
+        "fact_fa": "امتیاز DES این مقاله ۲۸ از ۱۰۰ و در باند D (شواهد ضعیف) برای سؤال THERAPY است و چون فقط چکیده بررسی شده، مقدماتی است.",
+        "interpretation_fa": "طراحی split-mouth گذشته‌نگر با ۱۴ بیمار، مقایسه را درون هر بیمار انجام می‌دهد اما موقعیت ایمپلنت‌های loaded و sleeping یکسان نیست و انتخاب بیماران، ریزش و blinding گزارش نشده است. پیگیری ۱۲ ساله نقطه‌ی قوت آن است. یافته‌ی اصلی، یعنی تمرکز تحلیل استخوان در سال اول بارگذاری، برای درک الگوی bone remodeling در overdenture مندیبل ارزش توضیحی دارد، نه اثبات علّی."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "ABSTRACT_ONLY",
+        "citation": {
+          "title": "A root submergence technique for pontic site development in fixed dental prostheses in the maxillary anterior esthetic zone.",
+          "authors": "Choi S, Yeo IS, Kim SH, Lee JB, Cheong CW, Han JS",
+          "year": 2015,
+          "journal": "Journal of periodontal & implant science",
+          "doi": "10.5051/jpis.2015.45.4.152"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 30,
+          "anchor": "case report (THERAPY case series/case report row, 30)",
+          "evidence_quote": "This case report discusses the effect of a root submergence technique"
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "single-arm case report, no comparative analysis; the abstract does not address confounding"
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "some_concerns",
+              "evidence_quote": "Teeth with less than ideal structural support for fixed retainer abutments were decoronated at the crestal bone level.",
+              "note": "a selection criterion is stated, but not how or from what pool the cases were chosen"
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "low",
+              "evidence_quote": "After soft tissue closure, the final fixed dental prostheses were placed with the pontics over the submerged root area."
+            },
+            {
+              "domain": "missing data",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "no number of patients or sites, and no statement of losses, in the abstract"
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "some_concerns",
+              "evidence_quote": "Radiographic and clinical observations at the pontic sites were documented.",
+              "note": "outcome assessment is described, but no criteria, timing or assessor details are given"
+            }
+          ],
+          "multiplier": 0.55
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: not an RCT"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract: no follow-up duration is stated"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 17,
+        "band": "E",
+        "provisional": true,
+        "fact_fa": "امتیاز DES این مقاله ۱۷ از ۱۰۰ و باند E برای سؤال از نوع THERAPY است. این امتیاز مقدماتی است و بر پایه‌ی abstract محاسبه شده است.",
+        "interpretation_fa": "این یک case report بدون گروه کنترل است. abstract تعداد بیماران، مدت follow-up و معیارهای ارزیابی را گزارش نمی‌کند، پس امتیاز در سطح پایه می‌ماند. ارزش بالینی آن در معرفی تکنیک root submergence برای حفظ ridge و کانتور لثه زیر pontic در ناحیه‌ی زیبایی قدامی است و پیش‌بینی‌پذیری یا برتری آن را نشان نمی‌دهد."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "ABSTRACT_ONLY",
+        "citation": {
+          "title": "Immediate repair of bony defects in the posterior mandibular region following removal of a fractured implant: a feasible treatment?",
+          "authors": "Raghoebar GM, Meijer HJA, Vissink A",
+          "year": 2024,
+          "journal": "International journal of oral and maxillofacial surgery",
+          "doi": "10.1016/j.ijom.2023.11.007"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 30,
+          "anchor": "single-arm case series of 8 consecutive patients (THERAPY case series row, 30)",
+          "evidence_quote": "Eight consecutive patients with a fractured implant neck were included."
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "Single-arm series with no comparison group; the abstract does not address confounding. Critical flaw (no control group where the question requires one): the conclusion draws a comparative claim, 'This approach facilitates rehabilitation, reduces morbidity', from a single arm with no comparator. This forces the multiplier to 0.30."
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "low",
+              "evidence_quote": "Eight consecutive patients with a fractured implant neck were included."
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "low",
+              "evidence_quote": "The implant was removed via osteotomy, following which the site was immediately repaired with a mixture of autogenous bone and bone substitute."
+            },
+            {
+              "domain": "missing data",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "The abstract gives no enrolled-versus-analysed count, no losses or withdrawals and no flow statement. Outcome statements covering all patients are results, not a statement about missing data."
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "some_concerns",
+              "evidence_quote": "Patient satisfaction, the aesthetic outcome, complications, and postoperative morbidity were assessed using standardized clinical and radiographic examinations up to 5 years after crown placement.",
+              "note": "Standardized examinations are described. Assessor blinding and calibration are not stated, and satisfaction is self-reported."
+            }
+          ],
+          "multiplier": 0.3
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: not an RCT"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "The mean marginal bone level change at the 5-year follow-up was - 0.17 ± 0.46 mm.",
+            "note": "5-year follow-up is adequate for the survival and bone-level claims"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 9,
+        "band": "E",
+        "provisional": true,
+        "fact_fa": "این مقاله با امتیاز ۹ در باند E (سطح پس‌زمینه) برای پرسش THERAPY قرار می‌گیرد و این امتیاز مقدماتی و بر پایه‌ی abstract است.",
+        "interpretation_fa": "این یک case series تک‌گروهی با هشت بیمار است که نتیجه‌ی مقایسه‌ای (کاهش morbidity) را بدون گروه کنترل مطرح می‌کند. نتایج پنج‌ساله‌ی خوب نشان می‌دهد بازسازی فوری استخوان پس از خارج کردن implant شکسته در مندیبل خلفی قابل اجراست. این شواهد برتری این روش را نسبت به ترمیم تأخیری ثابت نمی‌کند."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Immediate implant replacement after partial explantation of malpositioned dental implant: Case report and follow-up",
+          "authors": "Espinoza Espinoza DAK, Guerrero ME, Cáceres La Torre OA",
+          "year": 2019,
+          "journal": "Journal of Osseointegration",
+          "doi": "10.23805/JO.2019.11.03.13"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 30,
+          "anchor": "single-patient case report (THERAPY case series / case report row, 30)",
+          "evidence_quote": "Case report In this case, an immediate implant was placed in the"
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "absent: single-arm, single-patient report with no comparator, adjustment, matching or restriction; Introduction, Case report, Treatment planning, Surgical procedure, Follow-up, Discussion and Conclusion read; no confounding/adjustment/control wording anywhere. The Conclusion's claim that the approach 'reduces the duration of the treatment and the number of surgical procedures' is a comparative claim drawn from a single arm, which is also a critical flaw (no control group)"
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "absent: no eligibility criteria and no account of how this patient was chosen for reporting; the Case report section only describes one referred patient, which is a description of the case, not a selection safeguard; Introduction, Case report and Discussion read"
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "low",
+              "evidence_quote": "dental implant (Alvim CM -Neodent™, Brasil), inserted at",
+              "note": "the intervention (partial explantation by osteotomy and counter torque ratchet, immediate placement of a named implant, GBR) is fully specified in the Surgical procedure section"
+            },
+            {
+              "domain": "missing data",
+              "rating": "some_concerns",
+              "evidence_quote": "maintenance therapy every six months. However, she did",
+              "note": "the text states the patient missed the scheduled maintenance visits and returned only at 2 years; the intermediate follow-up data between year 1 and year 2 are missing"
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "some_concerns",
+              "evidence_quote": "scan was taken after six months post rehabilitation",
+              "note": "outcomes measured by CBCT, periapical radiography, clinical examination and oral hygiene index; no examiner calibration, blinding or measurement protocol described"
+            }
+          ],
+          "multiplier": 0.3
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "The authors declare that they have no conflict of",
+            "note": "conflict-of-interest statement present"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: not an RCT"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 2,
+            "evidence_quote": "A 53 year-old caucasian female patient was referred by",
+            "note": "single patient, no justification of sample; not assessed by ROBINS-I; scaled 5 × 30 ÷ 100 = 1.5 → 2"
+          },
+          {
+            "item": "follow-up shorter than the outcome plausibly requires",
+            "base_points": 3,
+            "points": 1,
+            "evidence_quote": "affected the outcome of the treatment after 2 years of follow-up.",
+            "note": "implant success claim resting on 2 years of follow-up (<3y); scaled 3 × 30 ÷ 100 = 0.9 → 1"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 6,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "امتیاز DES این مقاله ۶ و در band E (سطح background / opinion) برای پرسش THERAPY است.",
+        "interpretation_fa": "این یک case report تک‌بیمار بدون گروه کنترل است، پس نتیجه‌ی آن فقط نشان می‌دهد که گذاشتن implant فوری کنار باقی‌مانده‌ی تیتانیوم در یک بیمار تا دو سال مشکل عملکردی نداشته است. ادعای کوتاه‌تر شدن درمان مقایسه‌ای است و از یک بیمار قابل نتیجه‌گیری نیست. ارزش آن در حد نشان دادن امکان‌پذیری یک راه‌حل intraoperative است."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "ETIOLOGY",
+        "text_basis": "ABSTRACT_ONLY",
+        "citation": {
+          "title": "Fracture of dental implants: literature review and report of a case.",
+          "authors": "Tagger Green N, Machtei EE, Horwitz J, Peled M",
+          "year": 2002,
+          "journal": "Implant dentistry",
+          "doi": "10.1097/00008505-200204000-00014"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 30,
+          "anchor": "single case report with an accompanying narrative literature review; scored as a write-up of the case, which carries the paper's new finding (ETIOLOGY case series row, 30; the ETIOLOGY table has no separate case-report row, and THERAPY prices case series and case report on the same row)",
+          "evidence_quote": "This is illustrated by the case of a titanium implant restored with a non-precious porcelain-fused-to-metal cemented crown that fractured 4 years after loading."
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "NR",
+              "evidence_quote": "the use of nonprecious metal alloy for the crown's infrastructure had further contribution to the chain of events that led to the implant's fracture",
+              "note": "Not addressed in the abstract. The 3b-i confounding threshold does not apply because no comparative analysis is reported. Critical flaw (Step 3c): this is a causal claim (the alloy contributed to the fracture) drawn from one case, with no control group. The multiplier is therefore forced to 0.30."
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "The abstract does not address how the case was selected or identified."
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "some_concerns",
+              "evidence_quote": "the crown metal, a nickel-chromium-molybdenum alloy, exhibited corrosion",
+              "note": "The metallurgical analysis identifies the exposure (the crown alloy), but the abstract gives no method for that identification."
+            },
+            {
+              "domain": "missing data",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "The abstract does not address missing data."
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "some_concerns",
+              "evidence_quote": "Metallurgical analysis of the implant indicated that the fracture was caused by metal fatigue",
+              "note": "The outcome mechanism was established by metallurgical analysis, but the abstract does not describe the analysis protocol or blinding."
+            }
+          ],
+          "multiplier": 0.3
+        },
+        "penalties": [
+          {
+            "item": "conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: not an RCT"
+          },
+          {
+            "item": "no sample size justification",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract; a single case report has no sample to power"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "no survival or success-rate claim is made; the fracture occurred at 4 years and is the event being reported"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 9,
+        "band": "E",
+        "provisional": true,
+        "fact_fa": "امتیاز DES این مقاله ۹ از ۱۰۰ و در باند E (سطح پس‌زمینه و نظر) برای پرسش ETIOLOGY است و چون فقط بر پایه‌ی چکیده است، موقت است.",
+        "interpretation_fa": "این مقاله یک مرور روایی همراه با یک گزارش مورد است. فرضیه‌ی نقش galvanic corrosion و یون‌های nickel در شکست implant را از همین یک مورد بیرون می‌کشد. نتیجه‌گیری علّی از یک مورد بدون گروه کنترل، ارزش آن را به سطح ایجاد فرضیه محدود می‌کند. ارزش بالینی‌اش طرح یک ریسک احتمالی در ترکیب base metal alloy با titanium است، نه اثبات آن."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "ABSTRACT_ONLY",
+        "citation": {
+          "title": "Osseintegration following treatment of peri-implantitis and replacement of implant components. An experimental study in the dog.",
+          "authors": "Persson LG, Ericsson I, Berglundh T, Lindhe J",
+          "year": 2001,
+          "journal": "Journal of clinical periodontology",
+          "doi": "10.1034/j.1600-051x.2001.028003258.x"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 65,
+          "anchor": "controlled experimental animal study in dogs, non-randomized, within-animal comparison of standard vs test fixtures (THERAPY prospective cohort / non-randomized trial row, 65)",
+          "evidence_quote": "2 Labrador dogs were used."
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "some_concerns",
+              "evidence_quote": "1 standard fixture and 3, 2-part \"test fixtures\" were installed in each side of the mandible.",
+              "note": "both fixture types placed in the same animals and the same side, so animal-level factors are shared; no explicit statement on other confounders"
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "abstract does not describe how animals or implant sites were selected; the animal count alone does not address this domain"
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "low",
+              "evidence_quote": "A pristine, coronal fixture part was via the connecting screw attached to the apical fixture part of each text fixture."
+            },
+            {
+              "domain": "missing data",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "no statement of fixtures placed vs analysed, losses or exclusions in the abstract"
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "some_concerns",
+              "evidence_quote": "After 4 months, biopsies of the implant sites were dissected and prepared for ground sectioning and analysis.",
+              "note": "histological method described; assessor blinding not reported"
+            }
+          ],
+          "multiplier": 0.55
+        },
+        "penalties": [
+          {
+            "item": "conflict-of-interest / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: not an RCT"
+          },
+          {
+            "item": "no sample size justification",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "outcome is histological re-osseointegration at 4 months, not a survival claim; no flaw affirmatively shown"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 36,
+        "band": "D",
+        "provisional": true,
+        "fact_fa": "امتیاز DES این مقاله ۳۶ از ۱۰۰ و باند D (شواهد ضعیف) در نوع سؤال THERAPY است و چون بر پایه‌ی abstract است، موقت محسوب می‌شود.",
+        "interpretation_fa": "این یک مطالعه‌ی حیوانی روی دو سگ است که به ردیف non-randomized trial ارجاع شده و ترجمه‌ی بالینی آن محدود است. سطح تیتانیومِ آلوده پس از دبریدمان re-osseointegration نشان نداد، اما جزء تازه‌ی جایگزین‌شده نشان داد. ارزشش در پشتوانه‌ی بیولوژیک اهمیت کیفیت سطح است، نه در پیش‌بینی نتیجه‌ی درمان peri-implantitis در بیمار."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "ABSTRACT_ONLY",
+        "citation": {
+          "title": "Microbiological and biochemical effectiveness of an antiseptic gel on the bacterial contamination of the inner space of dental implants: a 3-month human longitudinal study.",
+          "authors": "D'Ercole S, Tetè S, Catamo G, Sammartino G, Femminella B, Tripodi D, Spoto G, Paolantonio M",
+          "year": 2009,
+          "journal": "International journal of immunopathology and pharmacology",
+          "doi": "10.1177/039463200902200417"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 65,
+          "anchor": "non-randomized controlled clinical trial; the abstract states no randomization (THERAPY prospective cohort / non-randomized trial row, 65)",
+          "evidence_quote": "The patients were then divided into two groups: the control (CG; n=10) and test (TG; n=15) groups."
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "abstract does not address adjustment, matching, restriction or baseline comparability between groups; silence under ABSTRACT_ONLY"
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "no eligibility criteria or selection process described; the patient count and age range alone do not address the domain"
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "low",
+              "evidence_quote": "In contrast, before the abutment placement and screw tightening, the TG had the internal part of the fixture filled with a 1 percent chlorhexidine gel.",
+              "note": "intervention and control procedures are defined explicitly and applied at the time of abutment placement"
+            },
+            {
+              "domain": "missing data",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "no statement of losses, withdrawals, or enrolled vs analysed numbers; group sizes alone do not address the domain"
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "some_concerns",
+              "evidence_quote": "Three months later, the same clinical, microbiological and biochemical procedures were repeated in both groups.",
+              "note": "identical measurement procedures in both groups are described; assessor blinding is not mentioned"
+            }
+          ],
+          "multiplier": 0.55
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "applies to RCTs only; design scored as non-randomized trial"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "over a 3-month administration period",
+            "note": "the claim is explicitly bounded to the 3-month period studied; no survival or long-term claim is made"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 36,
+        "band": "D",
+        "provisional": true,
+        "fact_fa": "امتیاز DES این مقاله ۳۶ است، در باند D (شواهد ضعیف) برای پرسش THERAPY، و چون فقط چکیده در دسترس بود نتیجه مقدماتی است.",
+        "interpretation_fa": "این کارآزمایی بالینی کوچک (۲۵ بیمار، یک ایمپلنت برای هر نفر) در چکیده تخصیص تصادفی گروه‌ها را گزارش نمی‌کند و پیگیری‌اش سه ماه است. کاهش بار باکتریایی internal cavity با ژل chlorhexidine یک درصد از نظر زیستی معقول است، اما پیامد بالینی مثل peri-implantitis سنجیده نشده. ارزشش در حد یک سیگنال اولیه است."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Removal and Replacement of a Fractured Dental Implant: Case Report",
+          "authors": "Muroff FI",
+          "year": 2003,
+          "journal": "Implant Dentistry",
+          "doi": "10.1097/01.ID.0000084168.57434.F1"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 30,
+          "anchor": "single-patient case report (THERAPY case series / case report row, 30)",
+          "evidence_quote": "Replacement of a Fractured Implant: Case Report"
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "absence: no statement of any confounder, comparison or control of alternative explanations in the introduction, case description or summary. Read for confounding, adjustment, control or comparison wording; none found. Causes of the fracture are discussed only as the author's attribution, which is not a confounding safeguard."
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "absence: no eligibility criteria and no account of how or why this patient was selected for report. The case description only describes the patient («A 49-year-old male, in good health...»), which is a design or description statement, not a selection safeguard (3b-ii)."
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "low",
+              "evidence_quote": "The fractured fixture was removed with a trephine which created a 4.3 mm osteotomy.",
+              "note": "the intervention is described in full: trephine removal, modified Summers osteotome sinus elevation with Bio-Oss, and insertion of a 5 × 10 mm Mark III fixture."
+            },
+            {
+              "domain": "missing data",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "absence: read the case description, figure legends and summary for any statement on follow-up completeness, losses or data handling. None was found. The report covers one patient to restoration about 6 to 8 months after placement, and it gives no account of later follow-up or of missing outcome data."
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "absence: no outcome criteria, assessor, calibration or blinding is described in the case description or summary. Outcomes appear only as results («A radiograph revealed the altered level...», «satisfied both functional and esthetic requirements»). Under 3b-ii, a result does not address the measurement safeguard."
+            }
+          ],
+          "multiplier": 0.3
+        },
+        "penalties": [
+          {
+            "item": "conflict-of-interest statement",
+            "base_points": 8,
+            "points": 2,
+            "evidence_quote": "",
+            "note": "read the author block, the correspondence block and the end of the text. No conflict-of-interest or funding declaration appears anywhere, although named commercial products (Nobel Biocare, Bio-Oss, Summers Osteotome Kit) are used."
+          },
+          {
+            "item": "prospective trial registration",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "applies to RCTs only; this paper is a case report."
+          },
+          {
+            "item": "sample size justification / power analysis",
+            "base_points": 5,
+            "points": 2,
+            "evidence_quote": "",
+            "note": "this is a primary clinical report with one patient, and the text gives no justification for that sample. The rule is applied as written, not as a judgement on the case-report format."
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 1,
+            "evidence_quote": "Photograph 2 months after the insertion of the final ceramic fused to preciousmetal restoration.",
+            "note": "the paper claims «successfully managed» for the replacement implant, but the last documented follow-up is 2 months after crown insertion (about 8 months after placement). That is well under 3 years for an implant-success claim."
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 4,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "این مقاله امتیاز DES برابر ۴ از ۱۰۰ و band E (سطح پس‌زمینه یا نظر) را در نوع پرسش THERAPY گرفته است.",
+        "interpretation_fa": "این مقاله گزارش یک بیمار است. در آن یک ایمپلنت شکسته با trephine خارج شده، کف سینوس با osteotome و Bio-Oss بالا رفته و در همان جلسه یک fixture پهن‌تر گذاشته شده است. هیچ گروه مقایسه‌ای در کار نیست و پیگیری ثبت‌شده به یک سال هم نمی‌رسد. ارزشش در نشان دادن گام‌به‌گام یک تکنیک ممکن است. دلیلی بر موفقیت یا برتری این روش نیست."
+      },
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "MATERIAL",
+        "text_basis": "ABSTRACT_ONLY",
+        "citation": {
+          "title": "Transfer of Bacteria into the Internal Cavity of Dental Implants After Application of Disinfectant or Sealant Agents In Vitro.",
+          "authors": "Podhorsky A, Biscoping S, Rehmann P, Streckbein P, Domann E, Wöstmann B",
+          "year": 2016,
+          "journal": "The International journal of oral & maxillofacial implants",
+          "doi": "10.11607/jomi.4408"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 65,
+          "anchor": "in-vitro bacterial leakage study of two implant systems with four pretreatment groups, thermocycling in half the specimens and qPCR quantification; no standard or established method is named and no specimen count is given (MATERIAL in-vitro non-standard but described protocol row, 65)",
+          "evidence_quote": "Before the corresponding abutments were fixed, the internal cavities were pretreated in four different ways (application of a 0.2% chlorhexidine gel, a special silicone, or a sealing grease, or no pretreatment). Half of the specimens were subjected to thermocycling."
+        },
+        "q_method": {
+          "tool": "QUIN",
+          "domains": [
+            {
+              "domain": "clearly stated aims",
+              "rating": "low",
+              "evidence_quote": "The aim of this in vitro study was to analyze the bacterial colonization of the implant lumen of two implant systems",
+              "note": ""
+            },
+            {
+              "domain": "sample size justification",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "abstract gives no specimen count and no sample size calculation or stated reason for the count; silence under ABSTRACT_ONLY"
+            },
+            {
+              "domain": "randomization / allocation of specimens",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "abstract does not state how specimens were allocated to the four pretreatment groups or to thermocycling"
+            },
+            {
+              "domain": "operator and assessor blinding",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "abstract does not mention blinding of operators or of the PCR assessment"
+            },
+            {
+              "domain": "appropriate statistical analysis",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "abstract names no statistical test or analysis method; P values in Results report results and do not address the domain (3b-ii)"
+            },
+            {
+              "domain": "conflict of interest / funding",
+              "rating": "NR",
+              "evidence_quote": "",
+              "note": "no funding or conflict-of-interest statement in the abstract; not assessable from an abstract"
+            }
+          ],
+          "multiplier": 0.55
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract"
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: RCTs only, this is an in-vitro study"
+          },
+          {
+            "item": "specimen count per group <10 with no justification",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not assessable in abstract: specimen count per group not reported"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable: in-vitro bench study makes no clinical survival claim"
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 36,
+        "band": "D",
+        "provisional": true,
+        "fact_fa": "امتیاز DES این مقاله ۳۶ است، در band D (شواهد ضعیف) برای question type از نوع MATERIAL، و چون فقط abstract در دست بود موقت است.",
+        "interpretation_fa": "طراحی in-vitro برای این سؤال مناسب است، اما abstract تعداد نمونه، نحوه‌ی تخصیص، blinding و روش آماری را گزارش نمی‌کند و امتیاز را پایین نگه می‌دارد. یافته‌ی اصلی این است که chlorhexidine gel و sealantها بار باکتریایی داخل implant را کم کردند ولی هیچ‌کدام نفوذ را کامل متوقف نکرد. مدل تک‌گونه‌ای E. coli است و ارتباطش با peri-implantitis در بیمار نشان داده نشده است."
+      }
+    ],
+    "fidelity": [
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u7",
+            "claim_quote": "نگه داشتن قطعه و دفن کامل آن زیر بافت نرم (Submergence) در منابع علمی به‌عنوان یکی از گزینه‌های ممکن ذکر شده است [1].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Rearranging the implant’s remnant to allow tissues to cover it or, if the implant was broken at a suitably low level, to allow tissues to repair over it may be prudent if the implant is adjacent to a critical structure, such as a neurovascular bundle or sinus cavity.",
+            "source_ref": null,
+            "note": "the claim presents submergence as one possible option, which keeps the source's own hedge («may be prudent»). The later sentence «may be recontoured ... and permitted to stay submerged» states the same option. It is quoted second because it comes later in the source."
+          },
+          {
+            "id": "u11",
+            "claim_quote": "این استدلال برای قطعه‌ای معنی دارد که کاملاً زیر بافت نرم قرار بگیرد؛ یعنی محل شکستگی در سطح کرست استخوان یا پایین‌تر باشد، عفونتی وجود نداشته باشد و لثه به‌طور کامل روی قطعه بسته شود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Rearranging the implant’s remnant to allow tissues to cover it or, if the implant was broken at a suitably low level, to allow tissues to repair over it may be prudent if the implant is adjacent to a critical structure, such as a neurovascular bundle or sinus cavity.",
+            "source_ref": null,
+            "note": "F1 inference after «یعنی»: judged on the conclusion, the conditions it lists. The low fracture level and the tissue repairing over the fragment are stated by the quoted sentence. «سطح کرست یا پایین‌تر» is a level the source does not specify («suitably low level»). It gives no different magnitude, so this is silence, not alteration. The no-infection condition is not addressed as a condition for leaving the fragment, so that half is silent and is noted, not scored. The source also warns that infection may result from retaining a fractured implant. That sentence does not contradict a condition requiring no infection."
+          },
+          {
+            "id": "u23",
+            "claim_quote": "پس اگر قطعه بدون پاک‌سازی مناسب زیر لثه دفن شود، این باکتری‌ها هم زیر بافت نرم محبوس می‌شوند.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "Inference after «پس», judged on its conclusion: bacteria are trapped under soft tissue when the fragment is buried without cleaning. I read the Management of Implant Fractures section and the peri-implantitis sections. The nearest sentence is «Infection from lingering germs ... may result from failure to accomplish this». It concerns failing to remove the components and the infection that may follow. It does not mention cleaning before burying or bacteria trapped under soft tissue."
+          },
+          {
+            "id": "u33",
+            "claim_quote": "نگه داشتن قطعه وقتی قابل بررسی است که خارج کردن فیکسچر خطر جراحی قابل‌توجهی داشته باشد، مثلاً به دلیل نزدیکی به ساختارهای آناتومیک حساس.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Rearranging the implant’s remnant to allow tissues to cover it or, if the implant was broken at a suitably low level, to allow tissues to repair over it may be prudent if the implant is adjacent to a critical structure, such as a neurovascular bundle or sinus cavity.",
+            "source_ref": null,
+            "note": "«قابل بررسی است» matches the hedge level of «may be prudent». The condition (proximity to a critical structure) is the source's own condition."
+          }
+        ],
+        "counts": {
+          "matches": 3,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 1,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 3,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "Unfortunately, it is all too true that the final examination frequently comes first, followed by the lesson, which is the problem with utilizing experience as a guide.",
+        "fact_fa": "از ۳ ادعایی که منبع به آن پرداخته‌اند، ۳ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "ABSTRACT_ONLY",
+        "claims": [
+          {
+            "id": "u8",
+            "claim_quote": "یکی از دلایل آن این است که خارج کردن فیکسچر شکسته ممکن است با از دست رفتن قابل‌توجه استخوان همراه باشد [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In addition, complete removal of the implant could have resulted in significant bone loss at the site.",
+            "source_ref": null,
+            "note": "both hedged («could» / «ممکن است»); same proposition, direction and scope"
+          }
+        ],
+        "counts": {
+          "matches": 1,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 1,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": true,
+        "source_conclusion": "In addition, complete removal of the implant could have resulted in significant bone loss at the site.",
+        "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "ABSTRACT_ONLY",
+        "claims": [
+          {
+            "id": "u9",
+            "claim_quote": "از طرف دیگر، مطالعات نشان داده‌اند ایمپلنت‌هایی که بدون دریافت بار فانکشنال زیر مخاط دفن شده‌اند، می‌توانند در طولانی‌مدت استخوان اطراف خود را حفظ کنند [3، 4].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "However, sleeping implants lost on average 0.16 mm only.",
+            "source_ref": null,
+            "note": "The abstract reports that submerged (sleeping) implants lost on average only 0.16 mm of bone over 10 years. The unit's «می‌توانند» makes it a hedged generalization from that stated finding, so it is MATCHES under F2-ii item 1. «مطالعات» is a plural attribution, not a relation between sources, so F2 item 4 does not apply. The sentence «None of the non-sleeping or sleeping implants lost … more than 1.6 and 0.7 mm» reports per-implant maxima for both groups together and does not state that bone was preserved, so it is not the quoted sentence."
+          }
+        ],
+        "counts": {
+          "matches": 1,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 1,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": true,
+        "source_conclusion": "Surgical trauma at the abutment connection is believed to be the most plausible cause of marginal bone loss around non-sleeping implants.",
+        "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "ABSTRACT_ONLY",
+        "claims": [
+          {
+            "id": "u9",
+            "claim_quote": "از طرف دیگر، مطالعات نشان داده‌اند ایمپلنت‌هایی که بدون دریافت بار فانکشنال زیر مخاط دفن شده‌اند، می‌توانند در طولانی‌مدت استخوان اطراف خود را حفظ کنند [3، 4].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "At each observation, compared with abutment connection, the submerged non-loaded implants showed less bone loss (P-values: 1st year 0.007, 3 years 0.000, 5 years 0.002, 8 years 0.007, 12 years 0.000) than their neighbouring functional implants.",
+            "source_ref": null,
+            "note": "The claim is a hedged generalization of the source's finding (F2-ii item 1). Up to 12 years of follow-up, the submerged non-loaded implants lost less bone, 0.1 mm against 0.8 mm in the first year. The plural «مطالعات» attributes one finding to the cited studies and states no relation between them, so it is judged on what this source says."
+          }
+        ],
+        "counts": {
+          "matches": 1,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 1,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": true,
+        "source_conclusion": "This initial difference might be explained by the adaptation of the surrounding bone to the loaded implant.",
+        "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "ABSTRACT_ONLY",
+        "claims": [
+          {
+            "id": "u10",
+            "claim_quote": "حفظ ریج زیر پونتیک با باقی گذاشتن ریشه‌ی دندان و پوشاندن آن با بافت نرم نیز در منابع گزارش شده است [5].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The submerged roots at the pontic sites preserved the surrounding periodontium without any periapical pathology.",
+            "source_ref": null,
+            "note": "the PURPOSE sentence only names the topic (\"discusses the effect\"), so it does not state the finding; the RESULTS sentence states preservation at the pontic site plainly, and the METHODS sentences describe the decoronation and soft tissue closure the claim names"
+          }
+        ],
+        "counts": {
+          "matches": 1,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 1,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": true,
+        "source_conclusion": "CONCLUSIONS: The results of this clinical report indicate that a root submergence technique can be successfully applied in pontic site development with fixed dental prostheses, especially in the maxillary anterior esthetic zone.",
+        "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "ABSTRACT_ONLY",
+        "claims": [
+          {
+            "id": "u16",
+            "claim_quote": "اما حجم استخوان را می‌توان با خارج کردن قطعه و پیوند فوری هم بازسازی کرد [6].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In conclusion, immediate reconstruction of the hard tissue after removal of a fractured dental implant is a viable treatment option.",
+            "source_ref": null,
+            "note": "«می‌توان» reports a capability and is not a hedge (F2-ii). The source states the same proposition plainly. The Results sentence on sufficient bone after 4 months supports it but does not name the removal and the immediate grafting, so the conclusion sentence is the one that states the claim whole."
+          }
+        ],
+        "counts": {
+          "matches": 1,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 1,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": true,
+        "source_conclusion": "This approach facilitates rehabilitation, reduces morbidity, and leads to favourable aesthetic outcomes.",
+        "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u18",
+            "claim_quote": "اما این رویکرد در منابع علمی به‌ندرت گزارش شده است [7].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "It is not common to report in the literature about\ncomplications during intraoral dental implant removal and\nits immediate approach during implant surgery.",
+            "source_ref": null,
+            "note": "The source itself makes this statement about the literature, so it is compared normally (F2 item 4). The pointing phrase «این رویکرد» refers to the immediate approach after implant removal. «به‌ندرت» is equivalent to «not common», with the same direction and the same hedge level."
+          }
+        ],
+        "counts": {
+          "matches": 1,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 1,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "As observed in this case report, the osseointegration of the immediate implant placed in the presence of an implant remnant left after its partial explantation did not show any functional or aesthetic alteration that affected the result of the treatment.",
+        "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "ABSTRACT_ONLY",
+        "claims": [
+          {
+            "id": "u22",
+            "claim_quote": "اگر دور قطعه هم استخوان تحلیل رفته باشد [8]، سطح بیرونی آن هم آلوده است و حتی پس از دبریدمان، استخوان جدید به آن نمی‌چسبد [9].",
+            "verdict": "NOT_ASSESSABLE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "The opening clause («if bone has resorbed around the fragment») is only the condition of the unit. The abstract reports bone resorption around this fixture, but it says nothing about it as a condition for the claim. The claim itself has two halves: (1) the outer surface of the fragment is contaminated, and (2) new bone does not attach to it even after debridement. The abstract is silent on both. Read: the whole abstract. It covers causative factors, the case, the radiographs, the metallurgical analysis, the galvanic mechanism, and treatment planning. It contains no wording on surface contamination, debridement or re-osseointegration. The citations [8] and [9] suggest other sources."
+          }
+        ],
+        "counts": {
+          "matches": 0,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 1,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 0,
+        "fidelity_score": null,
+        "level": "INSUFFICIENT_CLAIMS",
+        "provisional": true,
+        "source_conclusion": "Furthermore, the use of nonprecious metal alloy for the crown's infrastructure had further contribution to the chain of events that led to the implant's fracture.",
+        "fact_fa": "از ۰ ادعایی که منبع به آن پرداخته‌اند، ۰ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق ادعای کافی ندارد.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "ABSTRACT_ONLY",
+        "claims": [
+          {
+            "id": "u22",
+            "claim_quote": "اگر دور قطعه هم استخوان تحلیل رفته باشد [8]، سطح بیرونی آن هم آلوده است و حتی پس از دبریدمان، استخوان جدید به آن نمی‌چسبد [9].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "It was demonstrated that re-osseointegration failed to occur to implant surfaces (standard) exposed to bacterial contamination, but did consistently occur at sites where a pristine implant component was placed in the bone defect following surgical debridement.",
+            "source_ref": null,
+            "note": "the outcome half (no new bone on a contaminated surface after debridement) is stated plainly in Results. The premise half (bone loss implies a contaminated outer surface) is addressed only through the peri-implantitis design and the phrase 'exposed to bacterial contamination'. The verdict follows the stated outcome half."
+          }
+        ],
+        "counts": {
+          "matches": 1,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 1,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": true,
+        "source_conclusion": "CONCLUSION: The above findings seem to imply that the quality of the titanium surface is of decisive importance for both osseointegration and re-osseointegration.",
+        "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "ABSTRACT_ONLY",
+        "claims": [
+          {
+            "id": "u21",
+            "claim_quote": "باکتری‌ها به فضای داخلی ایمپلنت نفوذ می‌کنند و در آنجا یک مخزن باکتریایی تشکیل می‌دهند [10].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Microbial penetration inside the implants internal cavity produces a bacterial reservoir that is associated with an area of inflamed connective tissue facing the fixture-abutment junction.",
+            "source_ref": null,
+            "note": ""
+          },
+          {
+            "id": "u39",
+            "claim_quote": "در مطالعات مربوط به ایمپلنت‌های فانکشنال، استفاده از ژل کلرهگزیدین توانسته بار باکتریایی فضای داخلی ایمپلنت را کاهش دهد [10].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "From baseline to the 3-month examination, the total bacterial counts underwent a significant reduction only in the TG.",
+            "source_ref": null,
+            "note": "The results sentence states the reduction plainly, so the hedged conclusion ('appears to be an effective method') does not make the claim HEDGE_REMOVED (F2-ii). The TG is the chlorhexidine-gel group. The plural 'مطالعات' cites one source [10] and states this source's finding, not a relation across studies."
+          }
+        ],
+        "counts": {
+          "matches": 2,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 2,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": true,
+        "source_conclusion": "The administration of a 1% chlorhexidine gel appears to be an effective method for the reduction of bacterial colonization of the implant cavity and for safeguarding the health status of peri-implant tissue over a 3-month administration period.",
+        "fact_fa": "از ۲ ادعایی که منبع به آن پرداخته‌اند، ۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u26",
+            "claim_quote": "پوشیده شدن قطعه با لثه هم لزوماً به معنی سالم ماندن استخوان اطراف آن نیست [11].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Clinical and radiographic examinations revealed that soft tissue had completely covered the coronal threads of the fractured fixture, with a circumferential osseous trough surrounding the coronal aspect of the remaining fragment that extended 2 mm apically.",
+            "source_ref": null,
+            "note": "The claim generalises the reported case with a hedge (لزوماً … نیست): soft tissue fully covered the fragment while a circumferential osseous trough surrounded it. A possibility shown by the finding counts as a hedged generalization (F2-ii item 1), not HEDGE_ADDED."
+          }
+        ],
+        "counts": {
+          "matches": 1,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 1,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "The periodic monitoring for signs of occlusal overload is also essential.",
+        "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      },
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "ABSTRACT_ONLY",
+        "claims": [
+          {
+            "id": "u40",
+            "claim_quote": "همچنین در یک مطالعه‌ی آزمایشگاهی، ژل کلرهگزیدین و مواد سیلنت داخل ایمپلنت توانستند ورود باکتری را کاهش دهند، اما در همه‌ی موارد نتوانستند از آن جلوگیری کنند [12].",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "No pretreatment could hinder bacterial leakage in all cases, but all applied agents could reduce bacterial burden significantly (P < .05).",
+            "source_ref": null,
+            "note": "Two halves. Prevention half: «در همه‌ی موارد نتوانستند جلوگیری کنند» restates «No pretreatment could hinder bacterial leakage in all cases»; the source uses «in all cases» itself, so this is not an added absolute. Reduction half: «could reduce» in Results is a listed hedge, but the Conclusion states the same proposition without one («The application of products to reduce bacterial invasion can help reduce bacterial load to a minimum…»; «can» is not a hedge). Under F2-ii that makes the unhedged claim MATCHES. «مطالعه‌ی آزمایشگاهی» matches «in vitro study», and «ژل کلرهگزیدین و مواد سیلنت» narrows the tested agents (chlorhexidine gel, silicone, sealing grease) without widening them."
+          },
+          {
+            "id": "u41",
+            "claim_quote": "اثر این اقدامات روی قطعات شکسته‌ای که به‌صورت ساب‌مرج باقی گذاشته می‌شوند، مستقیماً بررسی نشده است.",
+            "verdict": "NOT_ASSESSABLE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "The unit claims that the literature has not directly studied broken fragments left submerged. That is a relation across sources (F2 item 4), so it is silent in a one-source call. The abstract also never mentions broken fragments or submerged retention. Under ABSTRACT_ONLY, silence is NOT_ASSESSABLE."
+          }
+        ],
+        "counts": {
+          "matches": 1,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 1,
+          "author_view": 0,
+          "not_a_claim": 0
+        },
+        "assessable": 1,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": true,
+        "source_conclusion": "CONCLUSION: The application of products to reduce bacterial invasion can help reduce bacterial load to a minimum and therefore can be helpful in minimizing the cofactors that contribute to the development of peri-implantitis.",
+        "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      }
+    ]
   }
 }

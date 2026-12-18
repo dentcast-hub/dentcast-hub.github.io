@@ -431,7 +431,7 @@
     "#Implant"
    ],
    "co_tags": [],
-   "count": 101,
+   "count": 102,
    "content_ids": [
     "episodes/episode-23",
     "episodes/episode-24",
@@ -533,7 +533,8 @@
     "sharehub/share-68",
     "sharehub/share-71",
     "sharehub/share-72",
-    "sharehub/share-73"
+    "sharehub/share-73",
+    "sharehub/share-78"
    ]
   },
   {
@@ -645,7 +646,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 68,
+   "count": 69,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -714,7 +715,8 @@
     "sharehub/share-74",
     "sharehub/share-75",
     "sharehub/share-76",
-    "sharehub/share-77"
+    "sharehub/share-77",
+    "sharehub/share-78"
    ]
   },
   {
@@ -7012,6 +7014,37 @@
    ]
   },
   {
+   "key": "عوارض_ایمپلنت",
+   "tag": "#عوارض_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "عوارض بیولوژیک و مکانیکیِ درمان ایمپلنت.",
+   "use_when": "مقاله یک عارضه را تشخیص بدهد یا مدیریت کند.",
+   "aliases": [
+    "کامپلیکیشن ایمپلنت",
+    "مشکلات ایمپلنت",
+    "عارضه ایمپلنت",
+    "Implant Complications",
+    "کمپلیکیشن ایمپلنت"
+   ],
+   "variants": [
+    "#Implant_Complications"
+   ],
+   "co_tags": [
+    "#Implant_Complications"
+   ],
+   "count": 7,
+   "content_ids": [
+    "sharehub/share-1",
+    "insight/insight-22",
+    "episodes/episode-159",
+    "episodes/episode-161",
+    "episodes/episode-162",
+    "sharehub/share-44",
+    "sharehub/share-78"
+   ]
+  },
+  {
    "key": "عوارض_مکانیکی",
    "tag": "#عوارض_مکانیکی",
    "domain": "clinical",
@@ -7347,6 +7380,36 @@
     "notecast/episode-31",
     "insight/insight-78",
     "insight/insight-82"
+   ]
+  },
+  {
+   "key": "استئواینتگریشن",
+   "tag": "#استئواینتگریشن",
+   "domain": null,
+   "words": 1,
+   "definition": "جوش‌خوردنِ ایمپلنت به استخوان.",
+   "use_when": "مقاله این فرایند یا اختلالش را بررسی کند.",
+   "aliases": [
+    "osseointegration",
+    "اسئواینتگریشن",
+    "osteointegration",
+    "اوسئواینتگریشن",
+    "اسیواینتگریشن",
+    "استئواینتگراسیون",
+    "اسئواینتگراسیون",
+    "یکپارچگی استخوانی",
+    "جوش خوردن ایمپلنت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "episodes/episode-130-1",
+    "notecast/episode-23",
+    "notecast/episode-26",
+    "sharehub/share-9",
+    "sharehub/share-13",
+    "sharehub/share-78"
    ]
   },
   {
@@ -7848,36 +7911,6 @@
    ]
   },
   {
-   "key": "عوارض_ایمپلنت",
-   "tag": "#عوارض_ایمپلنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "عوارض بیولوژیک و مکانیکیِ درمان ایمپلنت.",
-   "use_when": "مقاله یک عارضه را تشخیص بدهد یا مدیریت کند.",
-   "aliases": [
-    "کامپلیکیشن ایمپلنت",
-    "مشکلات ایمپلنت",
-    "عارضه ایمپلنت",
-    "Implant Complications",
-    "کمپلیکیشن ایمپلنت"
-   ],
-   "variants": [
-    "#Implant_Complications"
-   ],
-   "co_tags": [
-    "#Implant_Complications"
-   ],
-   "count": 6,
-   "content_ids": [
-    "sharehub/share-1",
-    "insight/insight-22",
-    "episodes/episode-159",
-    "episodes/episode-161",
-    "episodes/episode-162",
-    "sharehub/share-44"
-   ]
-  },
-  {
    "key": "قضاوت_بالینی",
    "tag": "#قضاوت_بالینی",
    "domain": "clinical",
@@ -8190,35 +8223,6 @@
     "metanotes/meta-12",
     "episodes/episode-159",
     "metanotes/meta-25"
-   ]
-  },
-  {
-   "key": "استئواینتگریشن",
-   "tag": "#استئواینتگریشن",
-   "domain": null,
-   "words": 1,
-   "definition": "جوش‌خوردنِ ایمپلنت به استخوان.",
-   "use_when": "مقاله این فرایند یا اختلالش را بررسی کند.",
-   "aliases": [
-    "osseointegration",
-    "اسئواینتگریشن",
-    "osteointegration",
-    "اوسئواینتگریشن",
-    "اسیواینتگریشن",
-    "استئواینتگراسیون",
-    "اسئواینتگراسیون",
-    "یکپارچگی استخوانی",
-    "جوش خوردن ایمپلنت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "episodes/episode-130-1",
-    "notecast/episode-23",
-    "notecast/episode-26",
-    "sharehub/share-9",
-    "sharehub/share-13"
    ]
   },
   {
@@ -13791,6 +13795,32 @@
    ]
   },
   {
+   "key": "اکسپلنت_ایمپلنت",
+   "tag": "#اکسپلنت_ایمپلنت",
+   "domain": null,
+   "words": 2,
+   "definition": "خارج کردنِ ایمپلنتِ کارگذاشته‌شده.",
+   "use_when": "مقاله اکسپلنت را در طرح بگنجاند.",
+   "aliases": [
+    "explant",
+    "خارج کردن ایمپلنت",
+    "برداشتن ایمپلنت",
+    "explantation",
+    "implant removal",
+    "اکسپلنتیشن",
+    "اکسپلنتاسیون",
+    "درآوردن ایمپلنت",
+    "خارج کردن فیکسچر"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "chairside/chairside-24",
+    "sharehub/share-78"
+   ]
+  },
+  {
    "key": "ایجنت_هوش_مصنوعی",
    "tag": "#ایجنت_هوش_مصنوعی",
    "domain": "ai",
@@ -14511,6 +14541,29 @@
    "content_ids": [
     "insight/insight-37",
     "sharehub/share-6"
+   ]
+  },
+  {
+   "key": "حفظ_ریج",
+   "tag": "#حفظ_ریج",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "نگه داشتنِ ارتفاع و عرضِ ریج آلوئولار با باقی گذاشتنِ ریشه در استخوان، به‌جای کشیدنی که ریج را در فاصله تا درمانِ نهایی دچار آتروفی می‌کند.",
+   "use_when": "مقاله حفظِ حجمِ استخوانِ ریج را هدف یا هزینهٔ یک تصمیم بداند.",
+   "aliases": [
+    "ridge preservation",
+    "حفظ حجم ریج",
+    "پرزرویشن ریج",
+    "alveolar ridge preservation",
+    "حفظ استخوان ریج",
+    "ریج پرزرویشن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "chairside/chairside-30",
+    "sharehub/share-78"
    ]
   },
   {
@@ -18379,31 +18432,6 @@
    ]
   },
   {
-   "key": "اکسپلنت_ایمپلنت",
-   "tag": "#اکسپلنت_ایمپلنت",
-   "domain": null,
-   "words": 2,
-   "definition": "خارج کردنِ ایمپلنتِ کارگذاشته‌شده.",
-   "use_when": "مقاله اکسپلنت را در طرح بگنجاند.",
-   "aliases": [
-    "explant",
-    "خارج کردن ایمپلنت",
-    "برداشتن ایمپلنت",
-    "explantation",
-    "implant removal",
-    "اکسپلنتیشن",
-    "اکسپلنتاسیون",
-    "درآوردن ایمپلنت",
-    "خارج کردن فیکسچر"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "chairside/chairside-24"
-   ]
-  },
-  {
    "key": "اکلوزال_ونیر",
    "tag": "#اکلوزال_ونیر",
    "domain": "clinical",
@@ -19896,28 +19924,6 @@
    "count": 1,
    "content_ids": [
     "episodes/episode-126"
-   ]
-  },
-  {
-   "key": "حفظ_ریج",
-   "tag": "#حفظ_ریج",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "نگه داشتنِ ارتفاع و عرضِ ریج آلوئولار با باقی گذاشتنِ ریشه در استخوان، به‌جای کشیدنی که ریج را در فاصله تا درمانِ نهایی دچار آتروفی می‌کند.",
-   "use_when": "مقاله حفظِ حجمِ استخوانِ ریج را هدف یا هزینهٔ یک تصمیم بداند.",
-   "aliases": [
-    "ridge preservation",
-    "حفظ حجم ریج",
-    "پرزرویشن ریج",
-    "alveolar ridge preservation",
-    "حفظ استخوان ریج",
-    "ریج پرزرویشن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "chairside/chairside-30"
    ]
   },
   {
