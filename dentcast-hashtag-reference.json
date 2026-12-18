@@ -2691,6 +2691,52 @@
    ]
   },
   {
+   "key": "پروتز_متحرک",
+   "tag": "#پروتز_متحرک",
+   "domain": null,
+   "words": 2,
+   "definition": "دنچر و پروتزهای برداشتنی.",
+   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
+   "aliases": [
+    "دنچر",
+    "denture",
+    "پروتز کامل",
+    "دست دندان",
+    "removable prosthesis",
+    "removable denture",
+    "complete denture",
+    "دنچر کامل",
+    "removable prosthodontics"
+   ],
+   "variants": [
+    "#دنچر"
+   ],
+   "co_tags": [],
+   "count": 20,
+   "content_ids": [
+    "episodes/episode-118-1",
+    "episodes/episode-147-1",
+    "litecast/lite-CAST2",
+    "notecast/episode-32",
+    "chairside/chairside-8",
+    "notecast/episode-33",
+    "episodes/episode-160",
+    "dentai/dentai-34",
+    "sharehub/share-19",
+    "dentai/dentai-35",
+    "sharehub/share-54",
+    "sharehub/share-55",
+    "sharehub/share-57",
+    "sharehub/share-63",
+    "chairside/chairside-69",
+    "sharehub/share-70",
+    "chairside/chairside-74",
+    "sharehub/share-71",
+    "sharehub/share-74",
+    "dentcast-plus/video-18"
+   ]
+  },
+  {
    "key": "ترمیم_غیرمستقیم",
    "tag": "#ترمیم_غیرمستقیم",
    "domain": "clinical",
@@ -2893,51 +2939,6 @@
    ]
   },
   {
-   "key": "پروتز_متحرک",
-   "tag": "#پروتز_متحرک",
-   "domain": null,
-   "words": 2,
-   "definition": "دنچر و پروتزهای برداشتنی.",
-   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
-   "aliases": [
-    "دنچر",
-    "denture",
-    "پروتز کامل",
-    "دست دندان",
-    "removable prosthesis",
-    "removable denture",
-    "complete denture",
-    "دنچر کامل",
-    "removable prosthodontics"
-   ],
-   "variants": [
-    "#دنچر"
-   ],
-   "co_tags": [],
-   "count": 19,
-   "content_ids": [
-    "episodes/episode-118-1",
-    "episodes/episode-147-1",
-    "litecast/lite-CAST2",
-    "notecast/episode-32",
-    "chairside/chairside-8",
-    "notecast/episode-33",
-    "episodes/episode-160",
-    "dentai/dentai-34",
-    "sharehub/share-19",
-    "dentai/dentai-35",
-    "sharehub/share-54",
-    "sharehub/share-55",
-    "sharehub/share-57",
-    "sharehub/share-63",
-    "chairside/chairside-69",
-    "sharehub/share-70",
-    "chairside/chairside-74",
-    "sharehub/share-71",
-    "sharehub/share-74"
-   ]
-  },
-  {
    "key": "کشیدن_دندان",
    "tag": "#کشیدن_دندان",
    "domain": null,
@@ -3071,6 +3072,43 @@
    ]
   },
   {
+   "key": "ویدیو",
+   "tag": "#ویدیو",
+   "domain": "brand",
+   "words": 1,
+   "definition": "نام بخش ویدیوها (پیش‌تر DentCast+ / دنت‌کست پلاس) — آموزش‌های کوتاه ویدیویی دنت‌کست.",
+   "use_when": "روی هر مدخل ویدیوها (پوشهٔ dentcast-plus/)، و هیچ‌جای دیگر.",
+   "aliases": [
+    "دنتکست پلاس",
+    "dentcast plus"
+   ],
+   "variants": [
+    "#دنتکست_پلاس"
+   ],
+   "co_tags": [],
+   "count": 18,
+   "content_ids": [
+    "dentcast-plus/video-1",
+    "dentcast-plus/video-2",
+    "dentcast-plus/video-3",
+    "dentcast-plus/video-4",
+    "dentcast-plus/video-5",
+    "dentcast-plus/video-6",
+    "dentcast-plus/video-7",
+    "dentcast-plus/video-8",
+    "dentcast-plus/video-9",
+    "dentcast-plus/video-10",
+    "dentcast-plus/video-11",
+    "dentcast-plus/video-12",
+    "dentcast-plus/video-13",
+    "dentcast-plus/video-14",
+    "dentcast-plus/video-15",
+    "dentcast-plus/video-16",
+    "dentcast-plus/video-17",
+    "dentcast-plus/video-18"
+   ]
+  },
+  {
    "key": "اوردنچر",
    "tag": "#اوردنچر",
    "domain": "clinical",
@@ -3188,42 +3226,6 @@
     "sharehub/share-50",
     "sharehub/share-62",
     "chairside/chairside-66"
-   ]
-  },
-  {
-   "key": "ویدیو",
-   "tag": "#ویدیو",
-   "domain": "brand",
-   "words": 1,
-   "definition": "نام بخش ویدیوها (پیش‌تر DentCast+ / دنت‌کست پلاس) — آموزش‌های کوتاه ویدیویی دنت‌کست.",
-   "use_when": "روی هر مدخل ویدیوها (پوشهٔ dentcast-plus/)، و هیچ‌جای دیگر.",
-   "aliases": [
-    "دنتکست پلاس",
-    "dentcast plus"
-   ],
-   "variants": [
-    "#دنتکست_پلاس"
-   ],
-   "co_tags": [],
-   "count": 17,
-   "content_ids": [
-    "dentcast-plus/video-1",
-    "dentcast-plus/video-2",
-    "dentcast-plus/video-3",
-    "dentcast-plus/video-4",
-    "dentcast-plus/video-5",
-    "dentcast-plus/video-6",
-    "dentcast-plus/video-7",
-    "dentcast-plus/video-8",
-    "dentcast-plus/video-9",
-    "dentcast-plus/video-10",
-    "dentcast-plus/video-11",
-    "dentcast-plus/video-12",
-    "dentcast-plus/video-13",
-    "dentcast-plus/video-14",
-    "dentcast-plus/video-15",
-    "dentcast-plus/video-16",
-    "dentcast-plus/video-17"
    ]
   },
   {
@@ -4138,6 +4140,41 @@
    ]
   },
   {
+   "key": "فیت_پروتز",
+   "tag": "#فیت_پروتز",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "نشستنِ کاملِ کار روی تکیه‌گاه.",
+   "use_when": "مقاله فیت را بسنجد یا نبودش را علتِ شکست بداند.",
+   "aliases": [
+    "پسیو فیت",
+    "passive fit",
+    "فیت روکش",
+    "misfit",
+    "prosthesis fit",
+    "فیت پسیو",
+    "میس فیت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 13,
+   "content_ids": [
+    "insight/insight-26",
+    "insight/insight-31",
+    "insight/insight-35",
+    "insight/insight-44",
+    "insight/insight-52",
+    "metanotes/meta-20",
+    "dentcast-plus/video-14",
+    "insight/insight-102",
+    "insight/insight-109",
+    "insight/insight-111",
+    "insight/insight-113",
+    "sharehub/share-57",
+    "dentcast-plus/video-18"
+   ]
+  },
+  {
    "key": "کور_ریختگی",
    "tag": "#کور_ریختگی",
    "domain": "clinical",
@@ -4397,40 +4434,6 @@
     "sharehub/share-41",
     "notecast/episode-44",
     "insight/insight-115"
-   ]
-  },
-  {
-   "key": "فیت_پروتز",
-   "tag": "#فیت_پروتز",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "نشستنِ کاملِ کار روی تکیه‌گاه.",
-   "use_when": "مقاله فیت را بسنجد یا نبودش را علتِ شکست بداند.",
-   "aliases": [
-    "پسیو فیت",
-    "passive fit",
-    "فیت روکش",
-    "misfit",
-    "prosthesis fit",
-    "فیت پسیو",
-    "میس فیت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 12,
-   "content_ids": [
-    "insight/insight-26",
-    "insight/insight-31",
-    "insight/insight-35",
-    "insight/insight-44",
-    "insight/insight-52",
-    "metanotes/meta-20",
-    "dentcast-plus/video-14",
-    "insight/insight-102",
-    "insight/insight-109",
-    "insight/insight-111",
-    "insight/insight-113",
-    "sharehub/share-57"
    ]
   },
   {
@@ -5409,6 +5412,38 @@
    ]
   },
   {
+   "key": "بیمار_بی_دندان",
+   "tag": "#بیمار_بی_دندان",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "بیمارِ کاملاً بی‌دندان و درمانِ فول‌آرچش.",
+   "use_when": "مقاله تصمیمش را برای قوسِ کاملاً بی‌دندان بگیرد.",
+   "aliases": [
+    "edentulous",
+    "بی دندان",
+    "بی دندانی کامل",
+    "edentulism",
+    "ادنچولوس",
+    "ادنتولوس",
+    "فک بی دندان",
+    "بیمار بدون دندان"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 9,
+   "content_ids": [
+    "chairside/chairside-8",
+    "insight/insight-51",
+    "dentai/dentai-35",
+    "sharehub/share-35",
+    "sharehub/share-54",
+    "sharehub/share-63",
+    "sharehub/share-70",
+    "sharehub/share-74",
+    "dentcast-plus/video-18"
+   ]
+  },
+  {
    "key": "تراش_روکش",
    "tag": "#تراش_روکش",
    "domain": "clinical",
@@ -5914,37 +5949,6 @@
     "chairside/chairside-36",
     "insight/insight-114",
     "sharehub/share-60"
-   ]
-  },
-  {
-   "key": "بیمار_بی_دندان",
-   "tag": "#بیمار_بی_دندان",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "بیمارِ کاملاً بی‌دندان و درمانِ فول‌آرچش.",
-   "use_when": "مقاله تصمیمش را برای قوسِ کاملاً بی‌دندان بگیرد.",
-   "aliases": [
-    "edentulous",
-    "بی دندان",
-    "بی دندانی کامل",
-    "edentulism",
-    "ادنچولوس",
-    "ادنتولوس",
-    "فک بی دندان",
-    "بیمار بدون دندان"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 8,
-   "content_ids": [
-    "chairside/chairside-8",
-    "insight/insight-51",
-    "dentai/dentai-35",
-    "sharehub/share-35",
-    "sharehub/share-54",
-    "sharehub/share-63",
-    "sharehub/share-70",
-    "sharehub/share-74"
    ]
   },
   {
@@ -23376,6 +23380,27 @@
    ]
   },
   {
+   "key": "پست_دم",
+   "tag": "#پست_دم",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "پست دم یا پوستریور پالاتال سیل (Posterior Palatal Seal): برجستگی لبهٔ خلفی دنچر کامل بالا که با تراش کست بین وایبریتینگ لاین قدامی و خلفی ساخته می‌شود و با فشار کنترل‌شده روی کام نرم، سیل لبهٔ خلفی و گیر دنچر را کامل می‌کند.",
+   "use_when": "مقاله محل، روش یا علت ساختن پست دم در دنچر کامل بالا را توضیح دهد یا خطای آن را بررسی کند.",
+   "aliases": [
+    "post dam",
+    "posterior palatal seal",
+    "پوستریور پالاتال سیل",
+    "پست‌دام",
+    "سیل خلفی دنچر"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 1,
+   "content_ids": [
+    "dentcast-plus/video-18"
+   ]
+  },
+  {
    "key": "پست_زیرکونیا",
    "tag": "#پست_زیرکونیا",
    "domain": "clinical",
@@ -25066,6 +25091,7 @@
   "peri implant mucositis": "موکوزیت پری ایمپلنت",
   "polyether ether ketone": "peek",
   "pooled effect estimate": "اثر تجمیعی",
+  "posterior palatal seal": "پست دم",
   "preparation guidelines": "اصول تراش",
   "preparation principles": "اصول تراش",
   "process of elimination": "حذف گام به گام",
@@ -25405,6 +25431,7 @@
   "هوش مصنوعی رادیولوژی": "هوش مصنوعی رادیوگرافی",
   "وان اباتمنت وان تایم": "one اباتمنت one time",
   "پروتز ثابت چند واحدی": "بریج",
+  "پوستریور پالاتال سیل": "پست دم",
   "کارآزمایی بدون کنترل": "مطالعه بدون کنترل",
   "کانسپت بیو رستوریتیو": "بیو رستوریتیو",
   "کراون لنتنینگ زیبایی": "افزایش طول تاج",
@@ -27701,6 +27728,7 @@
   "سیستم ایمپلنت": "برند ایمپلنت",
   "سیستم باندینگ": "نسل باندینگ",
   "سیستم بیلدینگ": "سیستم سازی",
+  "سیل خلفی دنچر": "پست دم",
   "شکست رستوریشن": "شکست ترمیم",
   "شکستن درخواست": "شکستن کار",
   "شکستگی سرامیک": "شکست سرامیک",
@@ -29858,6 +29886,7 @@
   "mounjaro": "تیرزپاتاید",
   "notecast": "خلاصه اپیزود",
   "overhang": "اورهنگ",
+  "post dam": "پست دم",
   "premolar": "پرمولر",
   "quietron": "کویترون",
   "referral": "ارجاع تخصصی",
@@ -30287,6 +30316,7 @@
   "پرمولار": "پرمولر",
   "پریمولر": "پرمولر",
   "پریمیلد": "اباتمنت پریمیل",
+  "پست دام": "پست دم",
   "پست کور": "پست و کور",
   "پورسلین": "پرسلن",
   "پیچ هرز": "هرز شدن پیچ",

@@ -50627,6 +50627,76 @@
           ]
         }
       ]
+    },
+    "dentcast-plus/video-18": {
+      "faqPages": [
+        {
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/dentcast-plus/video-18.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا تراش پوستریور پالاتال سیل (Posterior Palatal Seal) روی کست دنچر کامل بالا باید روی کام سخت انجام شود؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ روی کام سخت بافت جا نمی‌دهد و برجستگی دنچر به استخوان می‌خورد، دنچر لق می‌زند و می‌افتد. تراش بین وایبریتینگ لاین قدامی و خلفی انجام می‌شود تا برجستگی، کام نرم را کمی بالا بدهد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا برجستگی پست دم (Post Dam) در دنچر کامل بالا فضای خالی ناشی از انقباض پلیمریزاسیون را جبران می‌کند؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله؛ این برجستگی فضای خالی ناشی از انقباض پلیمریزاسیون را جبران می‌کند، سیل لبهٔ خلفی را کامل می‌کند و گیر دنچر را بالا می‌برد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "در دنچر کامل بالا، شیار پست دم روی کست بین کدام دو خط تراش داده می‌شود؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بین وایبریتینگ لاین قدامی (Anterior Vibrating Line) و وایبریتینگ لاین خلفی (Posterior Vibrating Line)، روی کام نرم."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/dentcast-plus/video-18.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/dentcast-plus/video-18.html#flashcards-c1",
+              "name": "پوستریور پالاتال سیل (Posterior Palatal Seal)",
+              "description": "فشار کنترل‌شده‌ای که لبهٔ خلفی دنچر کامل بالا روی بافت نرم کام وارد می‌کند؛ با تراش یک شیار روی کست، دنچر در آن ناحیه برجستگی پیدا می‌کند و کام نرم را کمی بالا می‌دهد.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/dentcast-plus/video-18.html#flashcards-c2",
+              "name": "محل تراش پست دم روی کست",
+              "description": "ناحیهٔ بین وایبریتینگ لاین قدامی و خلفی، روی کام نرم؛ نه روی کام سخت، چون بافت آنجا جا نمی‌دهد.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/dentcast-plus/video-18.html#flashcards-c3",
+              "name": "پیامد تراش پست دم روی کام سخت",
+              "description": "بافت کام سخت جا نمی‌دهد؛ برجستگی دنچر به استخوان می‌خورد، دنچر لق می‌زند و از جا می‌افتد.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/dentcast-plus/video-18.html#flashcards-c4",
+              "name": "کارکرد برجستگی پست دم",
+              "description": "سه کار دارد: جای خالی‌ای را که انقباض پلیمریزاسیون در لبهٔ خلفی دنچر می‌گذارد پر می‌کند، سیل همین لبه را کامل می‌کند و گیر دنچر را بیشتر می‌کند.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }
