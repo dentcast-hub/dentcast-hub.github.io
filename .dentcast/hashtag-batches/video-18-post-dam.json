@@ -1,0 +1,13 @@
+{
+  "type": "dentcast_plus",
+  "note": "video-18 (پست دم در دنچر کامل). Questions: «پست دم رو کجا روی کست تراش بدم؟»؛ «posterior palatal seal دنچر کامل بالا»؛ «چرا دنچر بالا لق می‌شه و می‌افته؟ سیل خلفی»؛ «تراش کست روی کام سخت یا کام نرم؟». Minted #پست_دم: decision-level (where the posterior palatal seal is placed: soft palate between the vibrating lines, not the hard palate); no other existing page resolves it (searched brain titles/captions for post dam / palatal seal: none). Resolving sentence on video-18: «اگه همین تراش (Cast Scraping) روی کام سخت باشه، بافت جا نمی‌ده. برجستگی دنچر به استخوان می‌خوره، دنچر لق می‌زنه و می‌افته.» Alias checklist: english «post dam», «posterior palatal seal»; finglish «پوستریور پالاتال سیل»; misspelling «پست‌دام»; colloquial «سیل خلفی دنچر». Bridge: map row «پست دم» -> denture-retention, complete-denture (no catalog paper mentions post dam / posterior palatal seal; closest existing tags).",
+  "concepts": [
+    {
+      "tag": "#پست_دم",
+      "domain": "clinical",
+      "definition": "پست دم یا پوستریور پالاتال سیل (Posterior Palatal Seal): برجستگی لبهٔ خلفی دنچر کامل بالا که با تراش کست بین وایبریتینگ لاین قدامی و خلفی ساخته می‌شود و با فشار کنترل‌شده روی کام نرم، سیل لبهٔ خلفی و گیر دنچر را کامل می‌کند.",
+      "use_when": "مقاله محل، روش یا علت ساختن پست دم در دنچر کامل بالا را توضیح دهد یا خطای آن را بررسی کند.",
+      "aliases": ["post dam", "posterior palatal seal", "پوستریور پالاتال سیل", "پست‌دام", "سیل خلفی دنچر"]
+    }
+  ]
+}
