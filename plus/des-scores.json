@@ -86798,33 +86798,33 @@
           {
             "item": "reasoning chain is explicit",
             "points": 4,
-            "evidence_quote": "این کار فضای خالی ناشی از انقباض پلیمریزاسیون رو جبران می‌کنه، سیل لبهٔ خلفی رو کامل می‌کنه و گیر دنچر رو بالا می‌بره.",
-            "note": "the claim is tied to a stated mechanism: compensating polymerization shrinkage, completing the posterior seal and raising retention"
+            "evidence_quote": "یکی از دلایل اصلی این کار، انقباض پلیمریزاسیون آکریل است.",
+            "note": "the polymerization-shrinkage gap and the soft-tissue displacement mechanism are stated as the rationale for the post dam"
           },
           {
             "item": "relationship to published evidence is stated",
             "points": 0,
             "evidence_quote": "",
-            "note": "the text names no study, textbook or guideline. It neither agrees with, extends nor departs from the literature, and it does not state that evidence is absent"
+            "note": "no reference to, agreement with, or departure from published literature anywhere in the text; no statement about the state of the evidence either"
           },
           {
             "item": "scope of the claim is bounded",
             "points": 3,
-            "evidence_quote": "اگه همین تراش روی کام سخت باشه، بافت جا نمی‌ده.",
-            "note": "the text states where the technique applies (soft palate, between the vibrating lines) and where it does not (hard palate), with the consequence"
+            "evidence_quote": "اگر تراش کست روی کام سخت انجام شود، بافت نازک روی استخوان جابه‌جا نمی‌شود و برجستگی دنچر مستقیم روی استخوان می‌نشیند.",
+            "note": "the text states where the retention effect applies (soft palate) and where it fails (hard palate)"
           },
           {
             "item": "explicitly labeled as experience/opinion, not evidence",
             "points": 0,
             "evidence_quote": "",
-            "note": "no sentence in the page labels it as clinical experience or opinion. dentcast-plus/ is not in the closed list of sections whose landing-page declaration satisfies item 4 (only chairside/, metanotes/ and insight/ are)"
+            "note": "no in-page label as experience or opinion; dentcast-plus/ is not in the closed list of sections whose landing-page declaration satisfies item 4"
           }
         ],
         "des_score": 12,
         "band": "E",
         "provisional": false,
-        "fact_fa": "این متن آموزشی دنت‌کست در ترک COMMENTARY امتیاز 12 و باند E (سطح پس‌زمینه و نظر) گرفته است.",
-        "interpretation_fa": "این متن معرفی یک ویدیوی آموزشی است. منطق بالینی post palatal seal را روشن توضیح می‌دهد و مرز کاربرد آن را مشخص می‌کند: کام نرم بله، کام سخت نه. اما به هیچ منبع منتشرشده‌ای ارجاع نمی‌دهد و خودش را هم تجربه یا نظر شخصی معرفی نمی‌کند."
+        "fact_fa": "این متن به‌عنوان Commentary امتیاز ۱۲ و باند E (سطح زمینه و نظر) گرفت.",
+        "interpretation_fa": "متن سازوکار post dam و دلیل ساختن آن روی کام نرم را با یک زنجیرهٔ استدلال روشن توضیح می‌دهد. امتیاز پایین از این می‌آید که متن خود را با منابع منتشرشده مرتبط نکرده و به‌عنوان تجربهٔ بالینی برچسب نخورده است."
       }
     ]
   }
