@@ -86798,33 +86798,33 @@
           {
             "item": "reasoning chain is explicit",
             "points": 4,
-            "evidence_quote": "یکی از دلایل اصلی این کار، انقباض پلیمریزاسیون آکریل است.",
-            "note": "the polymerization-shrinkage gap and the soft-tissue displacement mechanism are stated as the rationale for the post dam"
+            "evidence_quote": "یکی از دلایل اصلی این کار، انقباض پلیمریزاسیون آکریل است. این انقباض در لبهٔ خلفی دنچر فاصلهٔ کمی بین دنچر و کام ایجاد می‌کند و پست دم همین فاصله را جبران می‌کند.",
+            "note": ""
           },
           {
             "item": "relationship to published evidence is stated",
             "points": 0,
             "evidence_quote": "",
-            "note": "no reference to, agreement with, or departure from published literature anywhere in the text; no statement about the state of the evidence either"
+            "note": "the text does not position itself against any published literature and cites no source"
           },
           {
             "item": "scope of the claim is bounded",
             "points": 3,
-            "evidence_quote": "اگر تراش کست روی کام سخت انجام شود، بافت نازک روی استخوان جابه‌جا نمی‌شود و برجستگی دنچر مستقیم روی استخوان می‌نشیند.",
-            "note": "the text states where the retention effect applies (soft palate) and where it fails (hard palate)"
+            "evidence_quote": "اگر تراش جایی انجام شود که مخاط نازک مستقیم روی استخوان کام سخت قرار دارد، بافت جابه‌جا نمی‌شود و برجستگی دنچر مستقیم روی استخوان می‌نشیند.",
+            "note": ""
           },
           {
             "item": "explicitly labeled as experience/opinion, not evidence",
             "points": 0,
             "evidence_quote": "",
-            "note": "no in-page label as experience or opinion; dentcast-plus/ is not in the closed list of sections whose landing-page declaration satisfies item 4"
+            "note": "no in-page label; dentcast-plus/ is not on the closed list of sections with a section-level declaration"
           }
         ],
         "des_score": 12,
         "band": "E",
         "provisional": false,
-        "fact_fa": "این متن به‌عنوان Commentary امتیاز ۱۲ و باند E (سطح زمینه و نظر) گرفت.",
-        "interpretation_fa": "متن سازوکار post dam و دلیل ساختن آن روی کام نرم را با یک زنجیرهٔ استدلال روشن توضیح می‌دهد. امتیاز پایین از این می‌آید که متن خود را با منابع منتشرشده مرتبط نکرده و به‌عنوان تجربهٔ بالینی برچسب نخورده است."
+        "fact_fa": "این متن کامنتری با امتیاز ۱۲ در باند E (سطح پس‌زمینه و نظر) قرار می‌گیرد.",
+        "interpretation_fa": "متن سازوکار post dam را روشن توضیح می‌دهد: جبران انقباض پلیمریزاسیون آکریل با فشار کنترل‌شده روی بافت جابه‌جاشونده. حد کاربرد هم مشخص است، یعنی تراش روی مخاط نازکِ روی کام سخت باعث لق‌زدن دنچر می‌شود. امتیاز پایین از این می‌آید که متن ارجاعی به منابع ندارد و خود را تجربهٔ بالینی معرفی نمی‌کند."
       }
     ]
   }
