@@ -1261,5 +1261,33 @@
       ],
       "dropped": []
     }
+  },
+  "sharehub/share-79": {
+    "queue_ref": "queue/57-sharehub-universal-adhesive-nccl-etching",
+    "record_sha256": "4094f21540b3d0d7efc16a6f769f907df0146cfbe3dd98c54674ebaa95912c84",
+    "installed_at": "2026-12-19",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [
+        "u1",
+        "u6",
+        "u7",
+        "u13",
+        "u14",
+        "u21",
+        "u23",
+        "u24",
+        "u30"
+      ],
+      "dropped": []
+    }
   }
 }
