@@ -326,7 +326,7 @@ export async function certificateRoster(limit = 100): Promise<Array<Certificate 
   return r.rows;
 }
 
-/** One person in the certificate draw: everybody counts once, however many they hold. */
+/** One person in the certificate draw; `certificates` (live ones) is that person's number of chances. */
 export interface CertificateDrawRow {
   user_id: string;
   display_name: string | null;
@@ -340,9 +340,10 @@ export interface CertificateDrawRow {
 /**
  * The pool of the founder's certificate draw (admin «قرعه‌کشی بین
  * گواهی‌گرفته‌ها»): every reader holding at least one LIVE certificate, one
- * row per reader so a second certificate is not a second ticket. A revoked
- * certificate does not count. Read-only; the draw itself happens in the
- * panel, exactly as the presence draw does.
+ * row per reader. Each live certificate is one chance (founder, 1405/09/28):
+ * the panel weights a row by `certificates`, and a row can still win only
+ * once. A revoked certificate does not count. Read-only; the draw itself
+ * happens in the panel, exactly as the presence draw does.
  */
 export async function certificateDrawPool(client: Queryable = pool): Promise<CertificateDrawRow[]> {
   const r = await query<{

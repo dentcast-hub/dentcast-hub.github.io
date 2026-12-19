@@ -1,7 +1,8 @@
 // Drives the «قرعه‌کشی بین گواهی‌گرفته‌ها» block the panel ACTUALLY ships — markup and
 // inline script pulled out of GET /admin and run in a real DOM (the pattern of
 // admin-challenge-paste.dom.test.ts). What is pinned here is the draw: it picks
-// exactly as many as asked, never twice, only from the ticked rows.
+// exactly as many as asked, never twice, only from the ticked rows, and each
+// certificate is one chance (founder, 1405/09/28): a row weighs its count.
 import { describe, it, expect, beforeAll, afterAll } from 'vitest';
 import type { FastifyInstance } from 'fastify';
 import { JSDOM } from 'jsdom';
@@ -38,20 +39,20 @@ const PEOPLE = ['الف', 'ب', 'پ', 'ت', 'ث', 'ج'].map((n, i) => ({
   certificates: 1, pathway_titles: ['مسیر'], last_issued_at: '2026-11-17T10:00:00.000Z',
 }));
 
-async function mount(): Promise<Window & typeof globalThis> {
+async function mount(rows: typeof PEOPLE = PEOPLE): Promise<Window & typeof globalThis> {
   const dom = new JSDOM('<!doctype html><body>' + markup + '</body>', { runScripts: 'outside-only' });
   const win = dom.window as unknown as Window & typeof globalThis;
   const w = win as unknown as Record<string, unknown>;
   w.fetch = () => Promise.resolve({
     ok: true,
-    json: () => Promise.resolve({ ok: true, total: PEOPLE.length, rows: PEOPLE }),
+    json: () => Promise.resolve({ ok: true, total: rows.length, rows }),
   });
   Object.defineProperty(win, 'crypto', { value: webcrypto, configurable: true });
   // The spin is cosmetic; run its timers at once so the test waits on nothing.
   w.setTimeout = (fn: () => void) => { setImmediate(fn); return 0; };
   dom.window.eval(script);
   (win.document.getElementById('cdGo') as HTMLButtonElement).click();
-  await until(() => win.document.querySelectorAll('#cdOut tbody tr').length === PEOPLE.length);
+  await until(() => win.document.querySelectorAll('#cdOut tbody tr').length === rows.length);
   return win;
 }
 
@@ -112,6 +113,28 @@ describe('the certificate draw the panel ships', () => {
     expect(buttons).toHaveLength(2);
     const phones = PEOPLE.map((p) => p.phone);
     for (const b of buttons) expect(phones).toContain(b.getAttribute('data-user'));
+  });
+
+  it('gives one chance per certificate, and still one win per person', async () => {
+    const rows = [
+      { ...PEOPLE[0], certificates: 9 },
+      { ...PEOPLE[1], certificates: 1 },
+    ];
+    const win = await mount(rows);
+    expect(win.document.getElementById('cdPool')!.textContent).toContain('۱۰ شانس');
+    let heavy = 0;
+    const N = 400;
+    for (let i = 0; i < N; i += 1) {
+      const won = await draw(win, '1');
+      expect(won).toHaveLength(1);
+      if (won[0].startsWith(PEOPLE[0].display_name)) heavy += 1;
+    }
+    // Expected 360 of 400 (sd 6); uniform-per-person would give about 200.
+    expect(heavy).toBeGreaterThan(320);
+    expect(heavy).toBeLessThan(N);
+    const both = await draw(win, '2');
+    expect(new Set(both).size).toBe(2);
+    expect(await draw(win, '3')).toHaveLength(0);
   });
 
   it('reaches everybody over many draws', async () => {
