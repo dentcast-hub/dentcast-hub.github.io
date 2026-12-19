@@ -1,0 +1,102 @@
+{
+ "scored_at": "2026-12-19",
+ "sources": [
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "MATERIAL",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "Accuracy of complete-arch implant impression made with occlusal registration material",
+    "authors": "Efstratios Papazoglou, Alvin G. Wee, Alan B. Carr, Istvan Urban, Vasileios Margaritis",
+    "year": 2019,
+    "journal": "The Journal of Prosthetic Dentistry",
+    "doi": "10.1016/j.prosdent.2018.12.011"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 85,
+    "anchor": "in-vitro impression accuracy study on a master cast, established CMM measurement method, n=10 per group with power analysis, defined storage conditions (MATERIAL in-vitro validated-protocol row, 85)",
+    "evidence_quote": "A computerized numerical control 3D coordinate"
+   },
+   "q_method": {
+    "tool": "QUIN",
+    "domains": [
+     {
+      "domain": "clearly stated aims",
+      "rating": "low",
+      "evidence_quote": "The purpose of this in vitro study was to compare the implant impression accuracy of a"
+     },
+     {
+      "domain": "sample size justification",
+      "rating": "low",
+      "evidence_quote": "power, conﬁrming that the sample size of 10 impressions"
+     },
+     {
+      "domain": "randomization / allocation of specimens",
+      "rating": "some_concerns",
+      "evidence_quote": "randomization, 2 impressions of each group were made",
+      "note": "fabrication order was a fixed rotation of 2 impressions per group repeated 5 times, described as randomization but not a random sequence; not an assignment of existing specimens to groups, so no 3b-i threshold applies"
+     },
+     {
+      "domain": "operator and assessor blinding",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "no blinding of the impression operator or the CMM assessor in Material and methods (master cast → groups → trays → impression procedure → storage → casts → CMM measurement → coordinate system → statistics), Results or Discussion/limitations; no blind/mask/unaware wording anywhere; the sentence that all measurements were made by the same experienced operator concerns who measured, not blinding"
+     },
+     {
+      "domain": "appropriate statistical analysis",
+      "rating": "low",
+      "evidence_quote": "Shapiro-Wilk test showed nonnormally distributed data;"
+     },
+     {
+      "domain": "conflict of interest / funding",
+      "rating": "some_concerns",
+      "evidence_quote": "This work was supported in part by a grant from the Section of Operative Dentistry, School of Dentistry, National and Kapodistrian University of Athens and a DENTSPLY",
+      "note": "funding disclosed, including a Dentsply grant while Dentsply Sirona products (Xive analogs, Aquasil Ultra) are tested; no conflict-of-interest declaration and no independent-analysis statement found in the funding block, acknowledgments or elsewhere"
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding of a tested product",
+     "base_points": 8,
+     "points": 0,
+     "evidence_quote": "This work was supported in part by a grant from the Section of Operative Dentistry, School of Dentistry, National and Kapodistrian University of Athens and a DENTSPLY",
+     "note": "covered in Q_method"
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: in-vitro study, not an RCT"
+    },
+    {
+     "item": "no sample size justification / specimen count <10 without justification",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "power, conﬁrming that the sample size of 10 impressions",
+     "note": "power analysis reported and n=10 per group; penalty does not fire"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: bench accuracy measurement makes no survival or longitudinal claim"
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 47,
+   "band": "C",
+   "provisional": false,
+   "fact_fa": "امتیاز DES این مقاله ۴۷ و در باند C (شواهد محدود) با نوع سؤال MATERIAL است.",
+   "interpretation_fa": "این یک مطالعه‌ی in-vitro روی یک master cast با چهار implant است که دقت را با CMM سنجیده و حجم نمونه را با power analysis توجیه کرده است. نبودِ blinding برای اپراتور و ارزیاب، و حمایت مالی بخشی از کار از سوی DENTSPLY، اعتماد به نتیجه را کم می‌کند. یافته‌ی اصلی این است که occlusal registration material با custom open tray در شرایط آزمایشگاهی و دمای اتاق به اندازه‌ی PE با splint دقیق بوده است."
+  }
+ ]
+}

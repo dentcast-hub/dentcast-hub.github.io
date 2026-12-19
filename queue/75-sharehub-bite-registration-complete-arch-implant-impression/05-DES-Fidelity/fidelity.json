@@ -1,0 +1,791 @@
+[
+ {
+  "des_version": "3.7",
+  "mode": "FIDELITY",
+  "scope": "SOURCE",
+  "text_basis": "FULL_TEXT",
+  "claims": [
+   {
+    "id": "u1",
+    "claim_quote": "قالب‌گیری فول‌آرچ ایمپلنت با ماده‌ی ثبت بایت: آیا می‌توان اسپلینت را حذف کرد؟",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "heading only"
+   },
+   {
+    "id": "u2",
+    "claim_quote": "وقتی یک پروتز چندواحدی روی چند ایمپلنت پیچ می‌شود، فریم‌ورک باید بدون اعمال فشار روی همه‌ی ایمپلنت‌ها بنشیند.",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "Introduction, Discussion and Conclusions were read. The source asks only for clinically acceptable fit and notes a biologic tolerance for misfit. It never states that the framework must seat without stress on all implants, which is a neighbouring proposition."
+   },
+   {
+    "id": "u3",
+    "claim_quote": "اگر تطابق کامل وجود نداشته باشد، با بستن پیچ‌ها ممکن است فریم‌ورک سر جای خودش قرار بگیرد، اما بخشی از نیروی پری‌لود (Preload) پیچ‌ها صرف جبران این عدم تطابق می‌شود و تنش در فریم‌ورک، ایمپلنت و استخوان باقی می‌ماند.",
+    "verdict": "ALTERED",
+    "change_kind": "HEDGE_REMOVED",
+    "source_quote": "Misﬁt between thf prosthetic\nframfwprk and thf dental\nimplants may inducf intfrnal\nstrfssfs within the framework,\nimplants, and bone.",
+    "source_ref": null,
+    "note": "The source says misfit may induce stresses, and that screws could reduce discrepancies at the expense of preload. The claim states the residual stress without the hedge."
+   },
+   {
+    "id": "u4",
+    "claim_quote": "این وضعیت در درازمدت می‌تواند با شل شدن یا شکستن پیچ‌ها همراه باشد، و دقت قالب‌گیری یکی از عواملی است که روی این تطابق تأثیر می‌گذارد.",
+    "verdict": "ALTERED",
+    "change_kind": "HEDGE_ADDED",
+    "source_quote": "Despite a\nbiplpgic tplfrancf fpr thf misﬁt\nbftwffn thf framework and\ndental implants, 2-15 studifs\nhave indicatfd that implant\nframfwprk misﬁt is asspciatfd\nwith delayed component fail-\nure, including screw loosening\nand screw fracture.",
+    "source_ref": null,
+    "note": "The source states the association without a hedge, and the claim adds «می‌تواند». The second half, that impression accuracy affects fit, is silent (the source lists factors affecting impression accuracy, not accuracy as a factor of fit)."
+   },
+   {
+    "id": "u5",
+    "claim_quote": "یکی از روش‌های افزایش دقت قالب‌گیری در فک بی‌دندان، اسپلینت کردن ایمپرشن کوپینگ‌ها با رزین آکریلی است.",
+    "verdict": "ALTERED",
+    "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+    "source_quote": "Group PE-OC-S was found to be more\nstatistically accurate than group PE-OC-N, indicating the\nnecessity of splinting for PE impression material.",
+    "source_ref": null,
+    "note": "The source reports the benefit of splinting for PE impression material. The claim drops that condition."
+   },
+   {
+    "id": "u6",
+    "claim_quote": "مشکل این کار زمان است، چون رزین هنگام پلیمریزاسیون منقبض می‌شود و باید صبر کرد، اسپلینت را برش داد و دوباره متصل کرد.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Based on the authors’ experience and pilot\nmeasurements, the splinting process for a complete\nedentulous arch is a time-consuming process requiring at\nleast 40 minutes.",
+    "source_ref": null,
+    "note": "The reason clause matches the source's dimensional instability of resin during polymerization and its instructions to wait 17 minutes, section and rejoin."
+   },
+   {
+    "id": "u7",
+    "claim_quote": "نویسندگان مقاله بر اساس تجربه و اندازه‌گیری‌های مقدماتی خودشان می‌گویند این مراحل در یک فک کامل دست‌کم ۴۰ دقیقه زمان می‌برد، که در بارگذاری فوری (Immediate Loading) زمان قابل توجهی است.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Based on the authors’ experience and pilot\nmeasurements, the splinting process for a complete\nedentulous arch is a time-consuming process requiring at\nleast 40 minutes.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u8",
+    "claim_quote": "در تکنیکی که به‌تازگی مطرح شده، به جای ماده‌ی قالب‌گیری معمول از سیلیکون افزایشی ثبت بایت با روش اپن تری (Open Tray) استفاده می‌شود.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "A recent technique for complete edentulous arch\nimplant impressions involves the sole use of addition\nsilicone occlusal registration material combined with an\nopen tray.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u9",
+    "claim_quote": "این ماده بعد از ست شدن سفت‌تر از مواد قالب‌گیری معمول است و هدف این است که بدون اسپلینت کردن کوپینگ‌ها، قالب دقیقی به دست بیاید.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The results\nof this study conﬁrm that the much stiffer occlusal\nregistration material produces more accurate results than\nPE alone, and the ﬁrst null hypothesis was rejected.",
+    "source_ref": null,
+    "note": "The goal half matches the source's aim of avoiding time-consuming splinting."
+   },
+   {
+    "id": "u10",
+    "claim_quote": "مطالعه چه کرد؟",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "heading only"
+   },
+   {
+    "id": "u11",
+    "claim_quote": "شش روش قالب‌گیری روی یک مدل فک پایین بی‌دندان با چهار ایمپلنت با اتصال داخلی، در نواحی کانین‌ها و مولرهای اول، با هم مقایسه شدند.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "A master cast was fabricated from Type IV gypsum with four 3.8-mm diameter\nimplants with internal hexagon located in the area of mandibular canines and ﬁrst molars.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u12",
+    "claim_quote": "قالب‌ها مستقیماً از روی ایمپلنت‌ها گرفته شدند، نه از روی اباتمنت‌ها.",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "Materials and methods and Discussion were read. Implant analogs and impression pins are described, but the source never states that impressions were implant-level rather than abutment-level."
+   },
+   {
+    "id": "u13",
+    "claim_quote": "برای ارزیابی دقت، شش فاصله‌ی بین مراکز چهار ایمپلنت در کست هر روش با همان فاصله‌ها در مدل اصلی مقایسه شد.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The impression accuracy was examined by comparing\nthe absolute differences of the 6 distances between the\ncentroids of the 4 implants from the casts produced and\nthe distances measured at the master cast (Fig. 2).",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u14",
+    "claim_quote": "تصویر ۱. مدل اصلی مطالعه با چهار ایمپلنت و شش فاصله‌ای که بین مراکز آن‌ها اندازه‌گیری شد.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Figure 2. Six distances measured in master cast and each experimental",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u15",
+    "claim_quote": "منبع: Papazoglou و همکاران 2019، شکل 2",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "figure credit line"
+   },
+   {
+    "id": "u16",
+    "claim_quote": "یافته‌ها",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "heading only"
+   },
+   {
+    "id": "u17",
+    "claim_quote": "جدول زیر شش روش را به ترتیب دقت نشان می‌دهد.",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "signpost to the page's own table"
+   },
+   {
+    "id": "u18",
+    "claim_quote": "عددها میانگین اختلاف فاصله‌ها با مدل اصلی هستند و از خود مقاله گرفته شده‌اند.",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "describes the page's own table"
+   },
+   {
+    "id": "u19",
+    "claim_quote": "ردیف",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table label, no predicate"
+   },
+   {
+    "id": "u20",
+    "claim_quote": "ماده‌ی قالب‌گیری",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table label, no predicate"
+   },
+   {
+    "id": "u21",
+    "claim_quote": "تری",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table label, no predicate"
+   },
+   {
+    "id": "u22",
+    "claim_quote": "روش",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table label, no predicate"
+   },
+   {
+    "id": "u23",
+    "claim_quote": "اسپلینت",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table label, no predicate"
+   },
+   {
+    "id": "u24",
+    "claim_quote": "میانگین اختلاف (میکرون)",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table label, no predicate"
+   },
+   {
+    "id": "u25",
+    "claim_quote": "۱",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u26",
+    "claim_quote": "پلی‌اتر",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u27",
+    "claim_quote": "اختصاصی",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u28",
+    "claim_quote": "اپن تری",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u29",
+    "claim_quote": "دارد",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u30",
+    "claim_quote": "۱۹٫۸",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u31",
+    "claim_quote": "۲",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u32",
+    "claim_quote": "ثبت بایت",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u33",
+    "claim_quote": "اختصاصی",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u34",
+    "claim_quote": "اپن تری",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u35",
+    "claim_quote": "ندارد",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u36",
+    "claim_quote": "۲۴٫۳",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u37",
+    "claim_quote": "۳",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u38",
+    "claim_quote": "PVS",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u39",
+    "claim_quote": "پیش‌ساخته‌ی فلزی",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u40",
+    "claim_quote": "کلوز تری",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u41",
+    "claim_quote": "ندارد",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u42",
+    "claim_quote": "۳۶٫۹",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u43",
+    "claim_quote": "۴",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u44",
+    "claim_quote": "پلی‌اتر",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u45",
+    "claim_quote": "اختصاصی",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u46",
+    "claim_quote": "کلوز تری",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u47",
+    "claim_quote": "ندارد",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u48",
+    "claim_quote": "۳۸٫۳",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u49",
+    "claim_quote": "۵",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u50",
+    "claim_quote": "پلی‌اتر",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u51",
+    "claim_quote": "اختصاصی",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u52",
+    "claim_quote": "اپن تری",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u53",
+    "claim_quote": "ندارد",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u54",
+    "claim_quote": "۳۸٫۷",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u55",
+    "claim_quote": "۶",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u56",
+    "claim_quote": "ثبت بایت",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u57",
+    "claim_quote": "پیش‌ساخته‌ی پلاستیکی",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u58",
+    "claim_quote": "اپن تری",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u59",
+    "claim_quote": "ندارد",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u60",
+    "claim_quote": "۴۷٫۳",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "table cell, no predicate"
+   },
+   {
+    "id": "u61",
+    "claim_quote": "ردیف‌های ۱ و ۲ تفاوت معناداری با هم نداشتند و از چهار روش دیگر دقیق‌تر بودند.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "No signiﬁcant differences were found between the test groups B-OC-N and PE-OC-S, which\nwere more accurate than the other groups.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u62",
+    "claim_quote": "یعنی ماده‌ی ثبت بایت بدون اسپلینت، دقتی مشابه پلی‌اتر با کوپینگ‌های اسپلینت‌شده داشت.",
+    "verdict": "ALTERED",
+    "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+    "source_quote": "For complete edentulism, the use of silicone occlusal registration material with an\nopen custom tray and nonsplinted impression pins resulted in impressions as accurate as those\nproduced with PE open custom tray with splinted impression pins.",
+    "source_ref": null,
+    "note": "The source attaches the open custom tray condition, and the claim drops it. With a stock plastic tray, the same material was the least accurate."
+   },
+   {
+    "id": "u63",
+    "claim_quote": "وقتی فقط ماده عوض شد (ردیف ۲ در برابر ۵)، ماده‌ی ثبت بایت از پلی‌اتر دقیق‌تر بود.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The results\nof this study conﬁrm that the much stiffer occlusal\nregistration material produces more accurate results than\nPE alone, and the ﬁrst null hypothesis was rejected.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u64",
+    "claim_quote": "همین ماده‌ی ثبت بایت با تری پیش‌ساخته‌ی پلاستیکی ضعیف‌ترین نتیجه را داشت.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Group B-OS-N resulted in the least accurate impressions\nof all experimental groups.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u65",
+    "claim_quote": "بنابراین دقت این تکنیک به تری اختصاصی وابسته است.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The results of this\nstudy have shown that for the occlusal registration ma-\nterial, the custom tray group (B-OC-N) showed statisti-\ncally better results than the plastic perforated stock tray\n(B-OS-N).",
+    "source_ref": null,
+    "note": "The conclusion restates the source's custom versus stock plastic tray finding for this material."
+   },
+   {
+    "id": "u66",
+    "claim_quote": "در پلی‌اتر، اسپلینت کردن کوپینگ‌ها دقت را به‌طور معناداری افزایش داد (ردیف ۱ در برابر ۵).",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Group PE-OC-S was found to be more\nstatistically accurate than group PE-OC-N, indicating the\nnecessity of splinting for PE impression material.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u67",
+    "claim_quote": "در پلی‌اتر بدون اسپلینت، بین روش اپن تری و روش کلوز تری تفاوت معناداری دیده نشد (ردیف ۴ و ۵).",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "No statistically signiﬁcant differences were found between groups PE-OC-N and PE-CC-N or\nbetween groups PVS-CS-N and PE-CC-N.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u68",
+    "claim_quote": "البته ایمپرشن کوپینگ‌های این دو گروه هم با هم متفاوت بودند.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The open tray and closed tray techniques were\ncompared in groups PE-OC-N and PE-CC-N with\ndifferent impression pins, and the 2 groups were not\nstatistically signiﬁcant.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u69",
+    "claim_quote": "بین ردیف‌های ۳ و ۴ هم تفاوت معناداری نبود.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "No statistically signiﬁcant differences were found between groups PE-OC-N and PE-CC-N or\nbetween groups PVS-CS-N and PE-CC-N.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u70",
+    "claim_quote": "در این مقایسه ماده و تری با هم عوض شده‌اند، پس از آن نمی‌توان درباره‌ی برابری دقت PVS و پلی‌اتر قضاوت کرد.",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "The inference is judged on its conclusion. The premise matches the Discussion (the tray type and material changed together), but the source never states that PVS and PE equivalence cannot be judged. Discussion and Conclusions were read."
+   },
+   {
+    "id": "u71",
+    "claim_quote": "با افزایش فاصله‌ی بین دو ایمپلنت، اختلاف با مدل اصلی هم تمایل به افزایش داشت.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Line denotes trend toward increased\ndiscrepancies in longer distances.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u72",
+    "claim_quote": "نویسندگان بر اساس این روند مطرح می‌کنند که در فک‌های بزرگ‌تر و ایمپلنت‌های دیستالی‌تر ممکن است خطای قالب‌گیری بیشتر باشد.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Therefore, patients with larger jaws and distally\nplaced implants may experience larger impression\ninaccuracies.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u73",
+    "claim_quote": "طبق گزارش مقاله، اختلاف تک‌تک فاصله‌ها با مدل اصلی در همه‌ی روش‌ها بین ۱۱ تا ۷۵ میکرون بود که نویسندگان آن را در محدوده‌ی قابل قبول می‌دانند.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "In the present study, all linear\ndifferences from the master model were between 11\nm\nand 75 m, which is in the range considered accept-\nable.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u74",
+    "claim_quote": "معنای بالینی",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "heading only"
+   },
+   {
+    "id": "u75",
+    "claim_quote": "در شرایطی که سرعت قالب‌گیری اهمیت دارد، مثل بارگذاری فوری، ماده‌ی ثبت بایت با تری اختصاصی و روش اپن تری می‌تواند گزینه‌ی مناسبی باشد، چون دقت آن در این مطالعه با پلی‌اتر و کوپینگ‌های اسپلینت‌شده قابل مقایسه بود.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "In situations of immediate loading, where\nimpression procedures require an optimal speed,\nocclusal registration material used with a custom\ntray can provide an impression as accurate as the\nbest alternative technique.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u76",
+    "claim_quote": "زمان اجرای دو روش در مطالعه اندازه‌گیری نشده است، اما در این تکنیک مرحله‌ی اسپلینت کردن کوپینگ‌ها حذف می‌شود.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "For complete edentulism, the use of silicone occlusal registration material with an\nopen custom tray and nonsplinted impression pins resulted in impressions as accurate as those\nproduced with PE open custom tray with splinted impression pins.",
+    "source_ref": null,
+    "note": "The half saying the technique uses nonsplinted pins matches. The half saying execution time was not measured is silent; the source reports only pilot timing of splinting."
+   },
+   {
+    "id": "u77",
+    "claim_quote": "محدودیت‌ها",
+    "verdict": "NOT_A_CLAIM",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "heading only"
+   },
+   {
+    "id": "u78",
+    "claim_quote": "این ماده برگشت‌پذیری الاستیک کافی ندارد و از آندرکات‌ها خارج نمی‌شود، بنابراین استفاده از آن به نواحی بی‌دندان محدود است.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The\nocclusal registration impression material used in this\nstudy does not exhibit appropriate resiliency and recovery\nand cannot be removed from undercuts.",
+    "source_ref": null,
+    "note": "The conclusion matches the source's statement that its use should only be applied to edentulous areas."
+   },
+   {
+    "id": "u79",
+    "claim_quote": "تری اختصاصی به یک قالب اولیه و یک مرحله‌ی ساخت اضافه نیاز دارد.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The custom tray requires an initial impression and an\nadditional step for tray fabrication.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u80",
+    "claim_quote": "مطالعه آزمایشگاهی است، فقط روی یک مدل انجام شده و قالب‌ها در دمای اتاق گرفته شده‌اند، نه در دمای دهان.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "A limitation of the study was that the impressions\nwere made at room temperature and not mouth\ntemperature.",
+    "source_ref": null,
+    "note": "The single master cast is stated in Methods, and all impressions were made from it."
+   },
+   {
+    "id": "u81",
+    "claim_quote": "مدل فقط چهار ایمپلنت داشت.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "A master cast was fabricated from Type IV gypsum with four 3.8-mm diameter\nimplants with internal hexagon located in the area of mandibular canines and ﬁrst molars.",
+    "source_ref": null,
+    "note": "The source states the full set of implants, so «فقط» restates it."
+   },
+   {
+    "id": "u82",
+    "claim_quote": "طبق توضیح مقاله دقت قالب‌گیری با تعداد ایمپلنت‌ها رابطه‌ی معکوس دارد، بنابراین نتایج را نمی‌توان به تعداد ایمپلنت بیشتر تعمیم داد.",
+    "verdict": "NOT_IN_SOURCE",
+    "change_kind": null,
+    "source_quote": "",
+    "source_ref": null,
+    "note": "The inference is judged on its conclusion. The premise matches the Discussion sentence on the inverse relation with the number of implants, but the source never states that results cannot be generalized to more implants. Discussion and Conclusions were read."
+   },
+   {
+    "id": "u83",
+    "claim_quote": "ایمپلنت‌ها اتصال داخلی داشتند و قالب‌گیری در سطح ایمپلنت انجام شد.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "A master cast was fabricated from Type IV gypsum with four 3.8-mm diameter\nimplants with internal hexagon located in the area of mandibular canines and ﬁrst molars.",
+    "source_ref": null,
+    "note": "The implant-level half is not stated explicitly and is silent."
+   },
+   {
+    "id": "u84",
+    "claim_quote": "نویسندگان مطالعه‌ای را نمی‌شناسند که دقت قالب‌گیری را بین اتصال داخلی و خارجی، یا بین سطح ایمپلنت و سطح اباتمنت مقایسه کرده باشد.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "In\naddition, the authors are unaware of studies comparing\ninternal versus external connections or implant versus\nabutment level on impression accuracy.",
+    "source_ref": null,
+    "note": ""
+   },
+   {
+    "id": "u85",
+    "claim_quote": "فقط فاصله‌ی سه‌بعدی بین مراکز ایمپلنت‌ها اندازه‌گیری شد و اختلاف در محورهای جداگانه گزارش نشده است.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "The 3D difference in the\ndistances between the 4 implants were measured and\ncompared with that of the master model, rather than the\ndiscrepancies in the x, y, and z axes, given the difﬁculty in\ninterpreting differences in each separate axis.",
+    "source_ref": null,
+    "note": ""
+   }
+  ],
+  "counts": {
+   "matches": 27,
+   "altered": 4,
+   "reversed": 0,
+   "not_in_source": 4,
+   "not_assessable": 0,
+   "author_view": 0,
+   "not_a_claim": 50
+  },
+  "assessable": 31,
+  "fidelity_score": 94,
+  "level": "HIGH",
+  "provisional": false,
+  "source_conclusion": "The use of occlusal registration as an impression material is indicated for situations of immediate loading when impression procedures require an optimal speed.",
+  "fact_fa": "از ۳۱ ادعایی که منبع به آن پرداخته‌اند، ۲۷ مورد مطابق است، ۴ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۴ جمله‌ی دیگر در منبع نیامده است.",
+  "interpretation_fa": "موارد تغییریافته یا برعکس: «اگر تطابق کامل وجود نداشته باشد، با بستن پیچ‌ها مم…» (قاطع‌تر از منبع)؛ «این وضعیت در درازمدت می‌تواند با شل شدن یا شکستن پ…» (محتاط‌تر از منبع)؛ «یکی از روش‌های افزایش دقت قالب‌گیری در فک بی‌دندان…» (دامنه گسترده‌تر از منبع)؛ «یعنی ماده‌ی ثبت بایت بدون اسپلینت، دقتی مشابه پلی‌…» (دامنه گسترده‌تر از منبع)."
+ }
+]
