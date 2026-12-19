@@ -1,0 +1,49 @@
+[
+ {
+  "title": "Accuracy of complete-arch implant impression made with occlusal registration material",
+  "file_name": "Accuracy of complete-arch implant impression made with occlusal registration material.pdf",
+  "topic": "Impression",
+  "topic_path": "Impression",
+  "type": "in vitro study",
+  "local_path": "",
+  "file_size": 869575,
+  "key_finding": "In an in vitro complete-arch model with four implants, addition silicone occlusal registration material in an open custom tray with nonsplinted impression pins was as accurate as polyether in an open custom tray with splinted pins; both were more accurate than the other four techniques, and the same material in a plastic stock tray was the least accurate.",
+  "clinical_bottom_line": "For complete-arch implant impressions where speed matters, such as immediate loading, occlusal registration material with an open custom tray may replace splinting the impression copings; it needs a custom tray and is limited to edentulous areas without undercuts.",
+  "drive_link": "https://drive.google.com/file/d/1pNNxb_xTTG_MipAzIcOkOZWj_kf1rTXd/view",
+  "status": "linked",
+  "drive_download": "https://drive.google.com/uc?export=download&id=1pNNxb_xTTG_MipAzIcOkOZWj_kf1rTXd",
+  "drive_view": "https://drive.google.com/file/d/1pNNxb_xTTG_MipAzIcOkOZWj_kf1rTXd/view",
+  "drive_id": "1pNNxb_xTTG_MipAzIcOkOZWj_kf1rTXd",
+  "tags": [
+   "topic:impression",
+   "dental-implant",
+   "impression",
+   "impression-technique",
+   "impression-coping",
+   "complete-arch-implant",
+   "edentulous",
+   "splinting",
+   "polyether",
+   "accuracy",
+   "in-vitro",
+   "immediate-loading",
+   "accuracy-complete-arch-implant-impression-occlusal-registration-material"
+  ],
+  "name_bucket": "meaningful",
+  "semantic_tagged": true,
+  "real_title": "Accuracy of complete-arch implant impression made with occlusal registration material",
+  "doi": "10.1016/j.prosdent.2018.12.011",
+  "journal": "The Journal of Prosthetic Dentistry",
+  "crossref_year": 2019,
+  "subjects": [],
+  "abstract": "STATEMENT OF PROBLEM: Which impression material, impression tray type, and implant impression technique combination produces the most accurate complete-arch impression is unclear.\n\nPURPOSE: The purpose of this in vitro study was to compare the implant impression accuracy of a completely edentulous arch made with addition silicone occlusal registration material and an open tray with the implant impression accuracy of other conventional impression techniques.\n\nMATERIAL AND METHODS: A master cast was fabricated from Type IV gypsum with four 3.8-mm diameter implants with internal hexagon located in the area of mandibular canines and first molars. Impressions (N=60) were made from the master cast using the 6 techniques investigated: group B-OC-N with occlusal registration impression material (B), open custom tray (OC), and nonsplinted impression pins (N); group B-OS-N with occlusal registration impression material (B), open plastic perforated stock tray (OS), and nonsplinted impression pins (N); group PE-OC-N with polyether medium-body impression material (PE), open custom tray (OC), and nonsplinted impression pins (N); group PE-OC-S with polyether medium-body impression material (PE), open custom tray (OC), and impression pins splinted (S) with autopolymerizing resin cut after 17 minutes and reconnected; group PE-CC-N with polyether medium-body impression material (PE), closed custom tray (CC), and nonsplinted impression pins (N); group PVS-CS-N with simultaneous double-mix polyvinyl siloxane impression material (PVS), closed stock perforated metal tray (CS), and nonsplinted impression pins (N). Type IV gypsum casts were fabricated 24 hours after making the impressions. A computerized numerical control 3D coordinate measuring machine was used to measure the absolute differences of the distances between the centroids of the 4 implants among the casts produced and the distances measured at the master cast. The Kruskal-Wallis test was used to determine differences among the experimental groups (α=.05). The Mann-Whitney U post hoc analysis was used for all group combinations.\n\nRESULTS: No significant differences were found between the test groups B-OC-N and PE-OC-S, which were more accurate than the other groups. Group B-OS-N resulted in the least accurate impressions of all experimental groups. Group PE-OC-S resulted in more accurate impressions than the PE-OC-N group. No statistically significant differences were found between groups PE-OC-N and PE-CC-N or between groups PVS-CS-N and PE-CC-N.\n\nCONCLUSIONS: For complete edentulism, the use of silicone occlusal registration material with an open custom tray and nonsplinted impression pins resulted in impressions as accurate as those produced with PE open custom tray with splinted impression pins. These 2 techniques resulted in more accurate impressions than the other 4 techniques studied.",
+  "display_title": "Accuracy of complete-arch implant impression made with occlusal registration material",
+  "authors": [
+   "Efstratios Papazoglou",
+   "Alvin G. Wee",
+   "Alan B. Carr",
+   "Istvan Urban",
+   "Vasileios Margaritis"
+  ]
+ }
+]
