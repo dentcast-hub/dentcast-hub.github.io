@@ -249,5 +249,27 @@
         "note": "کمپینِ انیمیشنیِ iDesign Center — کارتِ فقط‌عکس، کلیک‌پذیر، اسپانسر (rel=\"sponsored\")، همان لینکِ idc-snapp/idc-scan. انیمیشن: مسیرِ درهمِ A تا B که با iDC صاف می‌شود + «کلیک کن و شروع کن». زمان‌های ۱، ۳ و ۴ از ۴ (زمانِ ۲ پریمیوم). منبع: ویدیوی ۸٫۵ ثانیه‌ای ۱۲۸۰×۶۴۱ (idc-two-page-banner) که کاربر ۱۴۰۵/۰۷/۰۷ داد، به WebP متحرکِ ۸۰۰×۴۰۰ / ۱۵fps / حلقهٔ بی‌پایان تبدیل شد. جایگزینِ idc-snapp/idc-scan"
       }
     ]
-  }
+  },
+  "sheets": [
+    {
+      "id": "cert-prize",
+      "name": "کمپین شاهنامه",
+      "enabled": true,
+      "badge": "کمپین شاهنامه",
+      "title": "گواهی بگیر، شاید شاهنامهٔ مصور مال تو باشه",
+      "text": "تا ۳۰ بهمن بین همهٔ دارندگان گواهی‌نامه، دو نفر به قید قرعه «شاهنامهٔ مصور» انتشارات سایان رو می‌برن. هر گواهی یک شانس؛ اشتراک هم لازم نیست.",
+      "cta": "شروع مسیر رایگان",
+      "url": "/plus/pathway.html?id=evidence-literacy&from=sheet-shahnameh",
+      "image": "/spot/img/cert-shahnameh.webp",
+      "start": "2026-12-19",
+      "end": "2027-02-19",
+      "delay_s": 10,
+      "scroll_pct": 0,
+      "max_views": 2,
+      "gap_days": 3,
+      "audience": ["anon", "plus", "premium"],
+      "exclude": ["/plus/pricing.html", "/plus/pay-result.html", "/plus/exam.html", "/plus/certificate.html", "/plus/auth-error.html", "/plus/pathway.html"],
+      "note": "برگهٔ پایین صفحه (spot.js، بخش «bottom sheets»). end = ۱۴۰۵/۱۱/۳۰ به وقت تهران؛ از فردای آن خودش خاموش است. تاریخ‌ها میلادی‌اند (YYYY-MM-DD)؛ در پنل ادمین شمسی نوشته می‌شوند. فهرستی که در پنل ذخیره شود جای کل این فهرست را می‌گیرد"
+    }
+  ]
 }

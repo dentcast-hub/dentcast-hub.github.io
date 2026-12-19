@@ -3,6 +3,7 @@ import { listMembers, memberCursor, memberPayments } from '../services/admin-mem
 import { one, query } from '../db.js';
 import { isSpotSlot, SPOT_PLACEMENTS, parseSpotCreative, spotControls, saveSpotControl, publishedSpotDefaults,
   MAX_SPOT_IMAGE_BYTES, spotImageExtension, uploadSpotImage, spotCampaign, parseSpotCampaign, saveSpotCampaign } from '../services/spot-controls.js';
+import { parseSheet, parseSheets, type SpotSheet, resetSpotSheets, saveSpotSheets, sheetDayFa, spotSheets, spotSheetStats } from '../services/spot-sheets.js';
 
 // Registered INSIDE adminRoutes, after its onRequest requireAdmin hook. Public
 // settings are a separate encapsulated plugin (spot.ts).
@@ -48,6 +49,34 @@ export async function adminMemberSpotRoutes(app: FastifyInstance): Promise<void>
   });
   app.post('/admin/spot/campaign/reset', async () => {
     await query('update spot_campaign_controls set use_default = true, updated_at = now() where id = true');
+    return { ok: true };
+  });
+  // «برگه‌های پایین صفحه». GET answers the SAVED list (null = the site still
+  // runs the published one, which the panel reads from /admin/spot/defaults),
+  // each sheet with its dates also in Jalali for the form, plus all-time stats.
+  app.get('/admin/spot/sheets', async () => {
+    const [saved, stats] = await Promise.all([spotSheets(), spotSheetStats()]);
+    const fa = (list: SpotSheet[] | null) => list && list.map(s => ({ ...s, start_fa: sheetDayFa(s.start), end_fa: sheetDayFa(s.end) }));
+    // The published list, so the panel starts from what the site runs now.
+    // Each entry goes through the same parser as a save; one it rejects is left
+    // out here rather than shown as something «ذخیره» would then refuse.
+    let published: SpotSheet[] | null = null;
+    if (!saved) {
+      try {
+        const cfg = await publishedSpotDefaults() as { sheets?: unknown };
+        published = Array.isArray(cfg.sheets) ? cfg.sheets.map(parseSheet).filter((s): s is SpotSheet => !!s) : [];
+      } catch { published = null; }
+    }
+    return { sheets: fa(saved), published: fa(published), stats };
+  });
+  app.put('/admin/spot/sheets', async (request, reply) => {
+    const sheets = parseSheets(request.body);
+    if (!sheets) return reply.code(400).send({ error: 'invalid_sheets' });
+    await saveSpotSheets(sheets);
+    return { ok: true };
+  });
+  app.post('/admin/spot/sheets/reset', async () => {
+    await resetSpotSheets();
     return { ok: true };
   });
   app.put('/admin/spot/config/:slot', async (request, reply) => {

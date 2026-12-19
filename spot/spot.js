@@ -69,7 +69,7 @@
 // user-select:none + hidden entirely in study mode (body.dcp-study) so the
 // میز کار experience stays clean.
 
-import { findProseRoot } from '/plus/js/config.js?v=276';
+import { findProseRoot } from '/plus/js/config.js?v=277';
 
 const CONFIG_URL = '/spot/spot-config.json';
 const SPOT_V = new URL(import.meta.url).search; // carry ?v= from the loader onto the config fetch
@@ -117,7 +117,7 @@ let viewerNow = () => 'anon';
 // Authentication refreshes via /me are NOT page views. A new document counts
 // once, and desktop-shell article navigation counts once more per new article.
 function countContentView() {
-  import('/plus/js/api.js?v=276')
+  import('/plus/js/api.js?v=277')
     .then((m) => m.apiBase())
     .then((base) => fetch(base + '/pageview', {
       method: 'POST', credentials: 'include', cache: 'no-store', keepalive: true,
@@ -193,7 +193,7 @@ function sendPending(task) {
     body: JSON.stringify({ [key]: SPOT_EVENT[task.kind],
       content_id: task.slot + ':' + task.creative, event_id: task.id }),
   });
-  import('/plus/js/api.js?v=276').then((m) => m.apiBase()).then((base) => {
+  import('/plus/js/api.js?v=277').then((m) => m.apiBase()).then((base) => {
     if (viewerNow() !== 'plus') return post(base, '/anon/event', 'event');
     return post(base, '/activity', 'action')
       .then((res) => res.status === 401 ? post(base, '/anon/event', 'event') : res);
@@ -218,7 +218,7 @@ function sendPending(task) {
     task.attempts = (task.attempts || 0) + 1;
     task.nextAt = Date.now() + SPOT_RETRY[Math.min(task.attempts - 1, 3)];
     savePending();
-    import('/plus/js/api.js?v=276').then((m) => m.forgetBase()).catch(() => {});
+    import('/plus/js/api.js?v=277').then((m) => m.forgetBase()).catch(() => {});
     if (document.visibilityState === 'visible')
       setTimeout(() => sendPending(task), task.nextAt - Date.now());
   }).finally(() => { spotSending.delete(task.id); });
@@ -1537,7 +1537,7 @@ function classOf(user) {
 // import of it (apiModule) instead of racing two loads of the same URL.
 let apiModuleP = null;
 function apiModule() {
-  if (!apiModuleP) apiModuleP = import('/plus/js/api.js?v=276');
+  if (!apiModuleP) apiModuleP = import('/plus/js/api.js?v=277');
   return apiModuleP;
 }
 function viewerProbe() {
@@ -1582,6 +1582,245 @@ function closeHomeSlotIfEmpty() {
   if (!slots.length || Array.from(slots).some((slot) => slot.querySelector('.dc-spot'))) return;
   document.documentElement.classList.add('dc-spot-none');
   lsSetStr(K_HOME_EMPTY, '1');
+}
+
+// ── bottom sheets («برگه‌های پایین صفحه») ────────────────────────────────────
+// A card that slides up from the bottom of the page, a third of the screen at
+// most, never full-screen (founder, 1405/09/28: a full-screen popup right
+// after a search landing is what Google calls an intrusive interstitial).
+// Every sheet has the same feature set; only its content and rules differ:
+//   start/end   Tehran days, inclusive (null = open) — past `end` it is off
+//   delay_s     seconds after the page opens; scroll_pct (0 = none) also waits
+//               until the reader has scrolled that far down
+//   max_views   how many times ONE device sees it; gap_days between showings
+//   audience    anon / plus / premium — independent of the ad rule that
+//               premium sees nothing: a sheet may be for subscribers too
+//   exclude     path prefixes it never opens on (checkout, exam, …)
+// The list is ordered: at most one sheet per page, the first whose rules all
+// pass. A click on its button ends it for that device; ✕, «بعداً», the scrim,
+// Esc and a swipe down only close it (it counts as one showing).
+// Published list: `sheets` in spot-config.json. A list saved in /admin
+// replaces it as a whole (GET /spot/config → `sheets`).
+// Called by hand: window.DcSheet.show('id'), or any element carrying
+// data-dc-sheet="id" — that opens it now, past delay and frequency, but never
+// outside its dates or its audience.
+const K_SHEET = 'dcSheet.';
+const SHEET_DAY_MS = 86400000;
+let sheetList = [];
+let sheetClass = 'anon';
+let sheetOpen = null;
+
+function sheetState(id) {
+  try { return JSON.parse(localStorage.getItem(K_SHEET + id)) || {}; } catch (_) { return {}; }
+}
+function saveSheetState(id, s) {
+  try { localStorage.setItem(K_SHEET + id, JSON.stringify(s)); } catch (_) { /* private mode */ }
+}
+function tehranDay() {
+  try {
+    return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tehran', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  } catch (_) { return new Date().toISOString().slice(0, 10); }
+}
+// Dates, audience, page — the rules a hand-called sheet still obeys.
+function sheetAllowed(s) {
+  if (!s || !s.enabled || !s.id || !(s.title || s.text)) return false;
+  const day = tehranDay();
+  if (s.start && day < s.start) return false;
+  if (s.end && day > s.end) return false;
+  const aud = Array.isArray(s.audience) && s.audience.length ? s.audience : ['anon', 'plus'];
+  if (!aud.includes(sheetClass)) return false;
+  const path = location.pathname;
+  return !(Array.isArray(s.exclude) && s.exclude.some((p) => typeof p === 'string' && p && path.startsWith(p)));
+}
+// Frequency — the rules only the automatic opening obeys.
+function sheetDue(s) {
+  const st = sheetState(s.id);
+  if (st.done) return false;
+  if ((st.n || 0) >= Math.max(1, Number(s.max_views) || 1)) return false;
+  const gap = Math.max(0, Number(s.gap_days) || 0) * SHEET_DAY_MS;
+  return !(st.last && gap && Date.now() - st.last < gap);
+}
+
+function injectSheetCss() {
+  if (document.getElementById('dc-sheet-css')) return;
+  const style = document.createElement('style');
+  style.id = 'dc-sheet-css';
+  style.textContent = `
+.dc-sheet-scrim { position: fixed; inset: 0; z-index: 9000; background: rgba(10, 26, 51, 0.18); opacity: 0; transition: opacity 0.25s ease; }
+.dc-sheet-scrim.is-open { opacity: 1; }
+.dc-sheet {
+  position: fixed; z-index: 9001; left: 0; right: 0; bottom: 0; margin: 0 auto; max-width: 560px;
+  max-height: 46vh; overflow-y: auto; box-sizing: border-box; direction: rtl;
+  padding: 0.75rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom));
+  background: linear-gradient(135deg, rgba(245, 162, 8, 0.12), rgba(245, 162, 8, 0.04)), var(--card-bg, #ffffff);
+  border-top: 3px solid #f5a208; border-radius: 24px 24px 0 0;
+  box-shadow: 0 -10px 30px rgba(10, 26, 51, 0.18); color: var(--txt, #0a1a33);
+  font-family: inherit; transform: translateY(105%); transition: transform 0.3s cubic-bezier(.2,.8,.2,1);
+}
+.dc-sheet.is-open { transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) { .dc-sheet, .dc-sheet-scrim { transition: none; } }
+[data-theme="dark"] .dc-sheet { background: linear-gradient(135deg, rgba(245, 162, 8, 0.12), rgba(245, 162, 8, 0.04)), var(--card-bg, #1e2c3a); }
+.dc-sheet-grab { width: 44px; height: 5px; border-radius: 3px; background: rgba(120, 100, 60, 0.3); margin: 0 auto 0.75rem; }
+.dc-sheet-x { position: absolute; top: 0.75rem; left: 1rem; width: 32px; height: 32px; border: 0; border-radius: 50%; background: rgba(245, 162, 8, 0.16); color: inherit; font: inherit; font-size: 1rem; line-height: 1; cursor: pointer; }
+.dc-sheet-row { display: flex; gap: 0.875rem; align-items: center; padding-left: 2.25rem; }
+.dc-sheet-img { width: 68px; height: 68px; border-radius: 14px; object-fit: cover; flex: 0 0 auto; }
+.dc-sheet-badge { display: inline-block; font-size: 0.72rem; font-weight: 700; line-height: 1; padding: 0.3rem 0.6rem; border-radius: 999px; margin-bottom: 0.375rem; color: #b07d00; background: rgba(245, 162, 8, 0.16); }
+[data-theme="dark"] .dc-sheet-badge { color: #f5b63e; background: rgba(245, 162, 8, 0.14); }
+.dc-sheet-title { display: block; font-size: 1rem; font-weight: 800; line-height: 1.7; margin: 0; }
+.dc-sheet-text { margin: 0.625rem 0 0; font-size: 0.86rem; line-height: 1.9; opacity: 0.88; }
+.dc-sheet-btns { display: flex; gap: 0.625rem; align-items: center; margin-top: 0.875rem; }
+.dc-sheet-cta { flex: 1 1 auto; text-align: center; font-size: 0.92rem; font-weight: 800; padding: 0.75rem 1rem; border-radius: 999px; color: #fff; background: #f5a208; text-decoration: none; box-shadow: 0 2px 8px rgba(245, 162, 8, 0.35); }
+.dc-sheet-later { flex: 0 0 auto; border: 0; background: transparent; color: inherit; opacity: 0.65; font: inherit; font-size: 0.86rem; padding: 0.75rem 0.875rem; cursor: pointer; }
+`;
+  document.head.appendChild(style);
+}
+
+function closeSheet(how) {
+  const open = sheetOpen;
+  if (!open) return;
+  sheetOpen = null;
+  document.removeEventListener('keydown', open.onKey);
+  open.box.classList.remove('is-open');
+  open.scrim.classList.remove('is-open');
+  setTimeout(() => { open.box.remove(); open.scrim.remove(); }, 320);
+  if (how !== 'click') {
+    try { track('spot_sheet_close', { sheet: open.id, how, viewer: viewerNow() }); } catch (_) { /* never disturb reading */ }
+  }
+}
+
+function openSheet(s) {
+  if (sheetOpen || !document.body) return false;
+  injectSheetCss();
+  const st = sheetState(s.id);
+  saveSheetState(s.id, { ...st, n: (st.n || 0) + 1, last: Date.now() });
+
+  const scrim = document.createElement('div');
+  scrim.className = 'dc-sheet-scrim';
+  const box = document.createElement('aside');
+  box.className = 'dc-sheet';
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-label', s.title || s.badge || 'دنت‌کست');
+  box.setAttribute('data-dc-sheet-id', s.id);
+
+  const grab = document.createElement('div');
+  grab.className = 'dc-sheet-grab';
+  const x = document.createElement('button');
+  x.type = 'button'; x.className = 'dc-sheet-x'; x.setAttribute('aria-label', 'بستن'); x.textContent = '✕';
+  const row = document.createElement('div');
+  row.className = 'dc-sheet-row';
+  if (s.image) {
+    const img = document.createElement('img');
+    img.className = 'dc-sheet-img'; img.src = s.image; img.alt = '';
+    row.appendChild(img);
+  }
+  const head = document.createElement('div');
+  if (s.badge) {
+    const b = document.createElement('span');
+    b.className = 'dc-sheet-badge'; b.textContent = s.badge;
+    head.appendChild(b);
+  }
+  if (s.title) {
+    const t = document.createElement('strong');
+    t.className = 'dc-sheet-title'; t.textContent = s.title;
+    head.appendChild(t);
+  }
+  row.appendChild(head);
+  box.append(grab, x, row);
+  if (s.text) {
+    const p = document.createElement('p');
+    p.className = 'dc-sheet-text'; p.textContent = s.text;
+    box.appendChild(p);
+  }
+  const btns = document.createElement('div');
+  btns.className = 'dc-sheet-btns';
+  if (s.url && s.cta) {
+    const a = document.createElement('a');
+    a.className = 'dc-sheet-cta'; a.href = s.url; a.textContent = s.cta;
+    if (/^https?:\/\//.test(s.url)) { a.target = '_blank'; a.rel = 'noopener'; }
+    a.addEventListener('click', () => {
+      saveSheetState(s.id, { ...sheetState(s.id), done: true });
+      report('click', 'sheet', s.id);
+      try { track('spot_sheet_click', { sheet: s.id, viewer: viewerNow() }); } catch (_) { /* never disturb reading */ }
+      closeSheet('click');
+    });
+    btns.appendChild(a);
+  }
+  const later = document.createElement('button');
+  later.type = 'button'; later.className = 'dc-sheet-later'; later.textContent = 'بعداً';
+  btns.appendChild(later);
+  box.appendChild(btns);
+
+  x.addEventListener('click', () => closeSheet('x'));
+  later.addEventListener('click', () => closeSheet('later'));
+  scrim.addEventListener('click', () => closeSheet('scrim'));
+  const onKey = (e) => { if (e.key === 'Escape') closeSheet('esc'); };
+  document.addEventListener('keydown', onKey);
+  let y0 = null;
+  box.addEventListener('touchstart', (e) => { y0 = box.scrollTop <= 0 ? e.touches[0].clientY : null; }, { passive: true });
+  box.addEventListener('touchmove', (e) => {
+    if (y0 === null) return;
+    const dy = e.touches[0].clientY - y0;
+    if (dy > 0) box.style.transform = 'translateY(' + dy + 'px)';
+  }, { passive: true });
+  box.addEventListener('touchend', (e) => {
+    if (y0 === null) return;
+    const dy = (e.changedTouches[0] ? e.changedTouches[0].clientY : y0) - y0;
+    y0 = null;
+    box.style.transform = '';
+    if (dy > 70) closeSheet('swipe');
+  });
+
+  document.body.append(scrim, box);
+  sheetOpen = { id: s.id, box, scrim, onKey };
+  // Two frames: the closed position has to be painted before the slide starts.
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    box.classList.add('is-open'); scrim.classList.add('is-open');
+  }));
+  report('impression', 'sheet', s.id);
+  try { track('spot_sheet_view', { sheet: s.id, viewer: viewerNow() }); } catch (_) { /* never disturb reading */ }
+  return true;
+}
+
+function scrolledPct() {
+  const doc = document.documentElement;
+  const max = Math.max(1, doc.scrollHeight - window.innerHeight);
+  return Math.min(100, (window.scrollY / max) * 100);
+}
+
+function scheduleSheet(s) {
+  let timeUp = false;
+  const need = Math.max(0, Math.min(90, Number(s.scroll_pct) || 0));
+  const tryOpen = () => {
+    if (!timeUp || (need && scrolledPct() < need)) return;
+    window.removeEventListener('scroll', tryOpen);
+    // Re-checked at the moment of opening: another tab may have used it up.
+    if (sheetAllowed(s) && sheetDue(s)) openSheet(s);
+  };
+  setTimeout(() => { timeUp = true; tryOpen(); }, Math.max(0, Math.min(600, Number(s.delay_s) || 0)) * 1000);
+  if (need) window.addEventListener('scroll', tryOpen, { passive: true });
+}
+
+function showSheetById(id) {
+  const s = sheetList.find((x) => x && x.id === id);
+  return !!(s && sheetAllowed(s) && openSheet(s));
+}
+
+async function startSheets(cfg, probe) {
+  const list = Array.isArray(cfg && cfg.sheets) ? cfg.sheets.filter((s) => s && typeof s.id === 'string') : [];
+  sheetList = list;
+  // The hand-called door exists even when no sheet opens on its own.
+  window.DcSheet = { show: showSheetById, close: () => closeSheet('api') };
+  document.addEventListener('click', (e) => {
+    const el = e.target && e.target.closest ? e.target.closest('[data-dc-sheet]') : null;
+    if (!el) return;
+    if (showSheetById(el.getAttribute('data-dc-sheet'))) e.preventDefault();
+  });
+  if (!list.length) return;
+  // The audience is a real answer, not a guess: a sheet waits seconds anyway.
+  const p = await probe;
+  sheetClass = p && p.status !== 'error' ? classOf(p.user) : hintedClass();
+  const first = list.find((s) => sheetAllowed(s) && sheetDue(s));
+  if (first) scheduleSheet(first);
 }
 
 // ── boot ─────────────────────────────────────────────────────────────────────
@@ -1642,6 +1881,8 @@ async function main() {
       // the schedule is what replaced them, and a paid-only slot or a fallback
       // must not bring one back. Published HOUSE cards stay — they are what the
       // house beat shows.
+      // A sheet list saved in the panel replaces the published one whole.
+      if (Array.isArray(saved.sheets)) cfg.sheets = saved.sheets;
       const sessions = saved.campaign && saved.campaign.sessions;
       if (Array.isArray(sessions) && sessions.length >= 1 && sessions.length <= 8
         && sessions.every((s) => s && typeof s.enabled === 'boolean' && s.creative)) {
@@ -1657,6 +1898,10 @@ async function main() {
       }
     }
   } catch (_) { /* API unavailable: retain the published configuration. */ }
+  // Bottom sheets are their own list, outside the ad master switch and outside
+  // «premium sees no ads» (each sheet names its own audience). Never awaited:
+  // they open seconds later and must not hold the cards up.
+  startSheets(cfg, probe).catch(() => {});
   if (!cfg || !cfg.enabled) return; // master off → zero trace
   paidOnlySlots = Object.keys(cfg.slots || {}).filter((name) => isPaidOnly(cfg, name));
 

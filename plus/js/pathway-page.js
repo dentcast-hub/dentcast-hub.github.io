@@ -1,14 +1,14 @@
 // /plus/pathway.html?id=... — one pathway's detail view (Phase 3). Same
 // premium gate shape as pathways.html/cards.html, drawn per pathway: a pathway
 // open to everybody renders for a free reader too.
-import { el } from './util.js?v=276';
-import { premiumCta, lapsedNote, guestPremiumExtras, unreachableGate } from './premium-cta.js?v=276';
-import { currentUser, meStatus, api } from './api.js?v=276';
-import { openLoginModal } from './login-modal.js?v=276';
-import { renderPathwayDetail } from './pathways.js?v=276';
-import { openPathways } from './pathway-showcase.js?v=276';
-import { registerSW } from './pwa.js?v=276';
-import { wirePageBack } from './page-back.js?v=276';
+import { el } from './util.js?v=277';
+import { premiumCta, lapsedNote, guestPremiumExtras, unreachableGate } from './premium-cta.js?v=277';
+import { currentUser, meStatus, api } from './api.js?v=277';
+import { openLoginModal } from './login-modal.js?v=277';
+import { renderPathwayDetail } from './pathways.js?v=277';
+import { openPathways } from './pathway-showcase.js?v=277';
+import { registerSW } from './pwa.js?v=277';
+import { wirePageBack } from './page-back.js?v=277';
 
 function comingSoonGate(root, me) {
   root.replaceChildren(el('div', { class: 'dcp-gate' }, [

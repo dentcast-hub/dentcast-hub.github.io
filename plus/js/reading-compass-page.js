@@ -1,13 +1,13 @@
 // /plus/reading-compass.html — «قطب‌نمای مطالعه» (Phase 3, premium). Free/
 // anonymous visitors see the same premium-upsell shape pathways.html/cards.html
 // use; signed-in premium users get the real report (reading-compass.js).
-import { el } from './util.js?v=276';
-import { premiumCta, lapsedNote, guestPremiumExtras, unreachableGate } from './premium-cta.js?v=276';
-import { currentUser, meStatus } from './api.js?v=276';
-import { openLoginModal } from './login-modal.js?v=276';
-import { renderReadingCompass } from './reading-compass.js?v=276';
-import { registerSW } from './pwa.js?v=276';
-import { wirePageBack } from './page-back.js?v=276';
+import { el } from './util.js?v=277';
+import { premiumCta, lapsedNote, guestPremiumExtras, unreachableGate } from './premium-cta.js?v=277';
+import { currentUser, meStatus } from './api.js?v=277';
+import { openLoginModal } from './login-modal.js?v=277';
+import { renderReadingCompass } from './reading-compass.js?v=277';
+import { registerSW } from './pwa.js?v=277';
+import { wirePageBack } from './page-back.js?v=277';
 
 function comingSoonGate(root, me) {
   root.replaceChildren(el('div', { class: 'dcp-gate' }, [
