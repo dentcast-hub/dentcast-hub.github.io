@@ -2163,7 +2163,7 @@ ${renderQuickPublish()}
           + '<td>' + when(r.last_issued_at) + '</td></tr>';
       }).join('');
       out.innerHTML = '<div class="tblwrap"><table><thead><tr>'
-        + '<th>در قرعه</th><th>#</th><th>کاربر</th><th>نامِ روی گواهی</th><th>گواهی‌ها</th><th>آخرین گواهی</th>'
+        + '<th>در قرعه</th><th>#</th><th>کاربر</th><th>نامِ روی گواهی</th><th>گواهی‌ها (= شانس)</th><th>آخرین گواهی</th>'
         + '</tr></thead><tbody>' + rows + '</tbody></table></div>';
       poolSize();
     }
@@ -2173,7 +2173,18 @@ ${renderQuickPublish()}
       trs().forEach(function (tr, i) { var c = tr.querySelector('.cdIn'); if (c && c.checked) p.push(i); });
       return p;
     }
-    function poolSize() { poolInfo.textContent = fa(pool().length) + ' نفر در قرعه'; }
+    // Founder, 1405/09/28: one chance per certificate, not per person. A row is
+    // still one person (so nobody can win twice); its weight is its live count.
+    function weight(i) { var c = last && last.rows[i] ? Number(last.rows[i].certificates) : 1; return c > 0 ? c : 1; }
+    function tickets(p) {
+      var t = [];
+      p.forEach(function (i) { for (var n = weight(i); n > 0; n--) t.push(i); });
+      return t;
+    }
+    function poolSize() {
+      var p = pool();
+      poolInfo.textContent = fa(p.length) + ' نفر · ' + fa(tickets(p).length) + ' شانس در قرعه (هر گواهی یک شانس)';
+    }
     out.addEventListener('change', function (e) {
       if (e.target && e.target.className === 'cdIn' && !drawing) poolSize();
     });
@@ -2191,10 +2202,17 @@ ${renderQuickPublish()}
       trs().forEach(function (tr) { tr.style.background = ''; });
       if (k < 1) { spin.textContent = 'تعداد برنده باید یک عدد باشد.'; return; }
       if (k > p.length) { spin.textContent = 'فقط ' + fa(p.length) + ' نفر در قرعه‌اند؛ ' + fa(k) + ' برنده نمی‌شود.'; return; }
-      // Winners are settled here by one Fisher-Yates pass; the spin only reveals them.
-      var i, j, t;
-      for (i = p.length - 1; i > 0; i--) { j = rnd(i + 1); t = p[i]; p[i] = p[j]; p[j] = t; }
-      var winners = p.slice(0, k), rowsEl = trs();
+      // Winners are settled here; the spin only reveals them. One Fisher-Yates
+      // pass over the TICKETS (one per certificate), then the first k distinct
+      // people in that order: each next winner is drawn in proportion to the
+      // certificates of those not yet drawn, and no one wins twice.
+      var tk = tickets(p), i, j, t;
+      for (i = tk.length - 1; i > 0; i--) { j = rnd(i + 1); t = tk[i]; tk[i] = tk[j]; tk[j] = t; }
+      var winners = [], seen = {};
+      for (i = 0; i < tk.length && winners.length < k; i++) {
+        if (!seen[tk[i]]) { seen[tk[i]] = 1; winners.push(tk[i]); }
+      }
+      var rowsEl = trs();
       drawing = true; drawGo.disabled = true; go.disabled = true;
       function reveal(n) {
         var ticks = n === 0 ? 20 : 12, c = 0;
@@ -2213,7 +2231,7 @@ ${renderQuickPublish()}
             drawing = false; drawGo.disabled = false; go.disabled = false;
             return;
           }
-          spin.textContent = who(last.rows[p[rnd(p.length)]]);
+          spin.textContent = who(last.rows[tk[rnd(tk.length)]]);
           c += 1;
           setTimeout(tick, 50 + Math.round(0.6 * c * c));
         }
@@ -6929,7 +6947,8 @@ export async function adminRoutes(app: FastifyInstance): Promise<void> {
   });
 
   // GET /admin/certificates/draw-pool — everybody with a live certificate,
-  // once each, for the panel's certificate draw. Read-only.
+  // one row each with its live count, for the panel's certificate draw (the
+  // panel weights each row by that count: one chance per certificate). Read-only.
   app.get('/admin/certificates/draw-pool', async (_request, reply) => {
     const rows = await certificateDrawPool();
     return reply.send({ ok: true, total: rows.length, rows });

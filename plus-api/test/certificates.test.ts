@@ -375,8 +375,9 @@ describe('the admin panel routes', () => {
 });
 
 // «قرعه‌کشی بین گواهی‌گرفته‌ها» on /admin: the pool is everybody with a LIVE
-// certificate, once each — a second certificate is not a second ticket, and a
-// revoked one is no ticket at all.
+// certificate, one row each carrying its live count — the panel makes that
+// count the row's chances (admin-certificate-draw.dom.test.ts) — and a revoked
+// certificate is no chance at all.
 describe('GET /admin/certificates/draw-pool', () => {
   const OTHER_PATHWAY = getPathways().find((p) => p.id !== PATHWAY_ID && p.kind !== 'bundle' && isCertifiable(p))!.id;
 
