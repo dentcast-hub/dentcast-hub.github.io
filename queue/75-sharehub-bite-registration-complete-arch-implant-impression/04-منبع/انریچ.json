@@ -1,0 +1,45 @@
+[
+ {
+  "doi": "10.1016/j.prosdent.2018.12.011",
+  "ft_tags": [
+   "polyvinyl-siloxane",
+   "splinted-open-tray",
+   "full-arch"
+  ],
+  "new_tags": [],
+  "doc_class": "primary_research",
+  "off_topic": false,
+  "off_topic_reason": null,
+  "catalog_type_ok": true,
+  "suggested_type": null,
+  "text_quality": "good",
+  "facts": {
+   "doi": "10.1016/j.prosdent.2018.12.011",
+   "authors": [
+    "Efstratios Papazoglou",
+    "Alvin G. Wee",
+    "Alan B. Carr",
+    "Istvan Urban",
+    "Vasileios Margaritis"
+   ],
+   "year": 2019,
+   "journal": "The Journal of Prosthetic Dentistry",
+   "population": "Stone master cast of an edentulous arch with four internal-hexagon implant analogs; 60 impressions",
+   "intervention": "Complete-arch implant impression with addition silicone occlusal registration material and open tray, nonsplinted",
+   "comparison": "Polyether (open custom splinted/nonsplinted, closed custom) and PVS closed stock tray techniques; occlusal registration with stock tray",
+   "outcomes": [
+    "3D differences in inter-implant centroid distances versus master cast (CMM)"
+   ],
+   "sample_size": "60 impressions, 10 per group in 6 groups",
+   "materials_brands": [
+    "StoneBite (Dreve Dentamid) occlusal registration material",
+    "Impregum F (3M ESPE) polyether",
+    "Aquasil Ultra XLV (Dentsply Sirona) PVS",
+    "Xive implant analogs (Dentsply Sirona)",
+    "FUJIROCK EP Type IV gypsum (GC)"
+   ],
+   "funding_coi": "Grant from the University of Athens Section of Operative Dentistry and a DENTSPLY Implants Investigator-Initiated Study Grant"
+  },
+  "cites_dois": []
+ }
+]
