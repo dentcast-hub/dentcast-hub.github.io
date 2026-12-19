@@ -1,0 +1,822 @@
+{
+  "schema": "publish-completion-v1",
+  "state": {
+    "publication": {
+      "blocker": null,
+      "category": "clinical",
+      "content_id": "insight/insight-129",
+      "context": {
+        "approvals": [
+          {
+            "decision": "\u062c\u06cc\u06af \u0642\u062f\u0627\u0645\u06cc\u061b \u062d\u0641\u0638 \u0627\u0631\u062a\u0641\u0627\u0639 \u0639\u0645\u0648\u062f\u06cc \u0647\u0646\u06af\u0627\u0645 \u062b\u0628\u062a \u0631\u0627\u0628\u0637\u0647\u200c\u06cc \u0641\u06a9\u06cc",
+            "evidence": [
+              "founder-supplied, copied verbatim (Hard Rule 16)"
+            ],
+            "scope": "title",
+            "status": "confirmed"
+          },
+          {
+            "decision": "\u0648\u0642\u062a\u06cc \u062a\u0645\u0627\u0633 \u062e\u0644\u0641\u06cc \u0627\u0632 \u0628\u06cc\u0646 \u0631\u0641\u062a\u0647\u060c \u062c\u06cc\u06af \u0642\u062f\u0627\u0645\u06cc \u0627\u0632 \u06a9\u0627\u0645\u067e\u0627\u0646\u062f \u0627\u0631\u062a\u0641\u0627\u0639 \u0639\u0645\u0648\u062f\u06cc \u0648 \u0645\u0648\u0642\u0639\u06cc\u062a \u0641\u06a9 \u0631\u0627 \u062d\u0641\u0638 \u0645\u06cc\u200c\u06a9\u0646\u062f \u062a\u0627 \u0645\u0627\u062f\u0647\u200c\u06cc \u062b\u0628\u062a \u0628\u0627\u06cc\u062a \u062e\u0644\u0641\u06cc \u0628\u062f\u0648\u0646 \u062a\u063a\u06cc\u06cc\u0631 \u0627\u0631\u062a\u0641\u0627\u0639 \u062b\u0628\u062a \u0634\u0648\u062f.",
+            "evidence": [
+              "agent proposal under standing acceptance (Hard Rule 14)"
+            ],
+            "scope": "caption",
+            "status": "confirmed"
+          }
+        ],
+        "decisions": [
+          {
+            "attached_paper": "no",
+            "challenge": "no",
+            "kind": "intake_facts_v1"
+          },
+          {
+            "kind": "ledger_order_v2"
+          },
+          {
+            "kind": "fixed_three_deliveries_v1"
+          },
+          {
+            "kind": "fixed_three_deliveries_v2"
+          },
+          {
+            "decision": "founder: \u00ab\u0647\u0645\u0647 \u062a\u0627\u06cc\u06cc\u062f\u00bb \u2014 all 3 drafted MCQs approved verbatim",
+            "evidence": [
+              "chat reply 2026-12-19"
+            ],
+            "kind": "exam_questions_m2"
+          },
+          {
+            "decision": "correction to C.5.6-b evidence: candidates bundle-occlusion-rehab and bundle-crown-prep, both \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1: insight/ folder)",
+            "evidence": [
+              "plus/pathways.json continues_pathway"
+            ],
+            "kind": "bundle_verdicts"
+          },
+          {
+            "evidence": [
+              "first paragraph of insight/insight-129.html"
+            ],
+            "kind": "first_cut_lead_provenance_v1",
+            "origin": "author_original",
+            "source_ref": "the founder's own first paragraph (intake text)"
+          },
+          {
+            "english": {
+              "evidence": [
+                "no English page (Hard Rule 12)"
+              ],
+              "path": null,
+              "status": "exempt"
+            },
+            "evidence": [
+              "built by `close` from the ledger evidence of the steps through C.5.6-b"
+            ],
+            "kind": "second_cut_editorial_lock_v1",
+            "scopes": [
+              {
+                "evidence": [
+                  "C.4.13: DES COMMENTARY: des_commentary_block.py -> claude -p --system-prompt-file .dentcast/des-v3.7-knowledge.md (sha256 709be964\u202694e2e9) --tools \"\" --model opus (modelUsage claude-opus-5-5); des_repair: usable, 0 repairs, 0 unverified; score 15, band E, provisional false; item 4 from insight/index.html declaration; Part 3(6): interpretation_fa sentences 2 and 3 narrowed by agent; fidelity [null] (basket 1); stored plus/des-scores.json (+59 lines)"
+                ],
+                "scope": "scientific",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.4.14 skipped: ordinary post, not a Challenge (Question 4.9)"
+                ],
+                "scope": "challenge",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "C.2.4: pillar occlusion / subtopic vertical-dimension (closest: recording jaw relation at a determined VD; competitor fixed-pros/impression, reason: subject is VD preservation during registration)"
+                ],
+                "scope": "taxonomy",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.4.7: 4.7: related terms vertical-dimension-of-occlusion, centric-relation, intraoral-scanner all at cap (not in --glossary-room list); 0 back-links",
+                  "C.4.8: 4.8: 2 inline links: \u00ab\u0627\u0631\u062a\u0641\u0627\u0639 \u0639\u0645\u0648\u062f\u06cc\u00bb -> /glossary/vertical-dimension-of-occlusion.html; \u00ab\u0627\u0633\u06a9\u0646 \u062f\u0627\u062e\u0644 \u062f\u0647\u0627\u0646\u06cc\u00bb -> /glossary/intraoral-scanner.html; skipped borderline: \u00ab\u062b\u0628\u062a \u0631\u0627\u0628\u0637\u0647\u200c\u06cc \u0641\u06a9\u06cc\u00bb -> insight-125 (covered in 4.9), \u00ab\u0631\u0627\u0628\u0637\u0647\u200c\u06cc \u0635\u062d\u06cc\u062d\u00bb -> centric-relation (text does not name CR)",
+                  "C.4.9: 4.9: 3 free -> added insight-125, insight-60, meta-16 (5/5); skipped: insight-2 cross-mount, share-58/59 OVD change (cap)"
+                ],
+                "scope": "links",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.0: 5.0: reused 6 canonical tags, 0 minted (no other page resolves \u00ab\u062c\u06cc\u06af \u0642\u062f\u0627\u0645\u06cc\u00bb); decision #\u062b\u0628\u062a_\u0631\u0627\u0628\u0637\u0647 (6, specific); --reach REACHABLE via #\u0631\u062c\u06cc\u0633\u062a\u0631\u06cc\u0634\u0646_\u062f\u06cc\u062c\u06cc\u062a\u0627\u0644; --sync, --check OK, build_cabinet_papers --check OK"
+                ],
+                "scope": "hashtags",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5: brain clinical-129 appended at tail; key parity with clinical-128; numstat 30/0"
+                ],
+                "scope": "content_record",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.6: 5.6: STRONG occlusion + fixed-pros placed after insight/insight-60; treatment-planning (STRONG) not placed = would be a third full pathway (agent cap); coverage 1.53/item; 4.12-\u0628: 3 M2-approved MCQs written (r-b3f7adc7, r-c9ffa116, r-91f22dac), validate_exam_questions 0 errors",
+                  "C.5.6-b: bundles: candidate bundle-occlusion-rehab -> \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1: insight/ folder); no other bundle continues occlusion/fixed-pros joined"
+                ],
+                "scope": "pathways",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "first Pulse line of index.html links /insight/insight-129.html"
+                ],
+                "scope": "pulse",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "no English page (Hard Rule 12)"
+                ],
+                "scope": "english",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "pending_questions empty; founder answers recorded as decisions"
+                ],
+                "scope": "author_approvals",
+                "status": "resolved"
+              }
+            ]
+          }
+        ],
+        "delivery": [
+          {
+            "evidence": [
+              "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/50479823747"
+            ],
+            "scope": "GitHub Actions post-Push-2 mechanical continuation"
+          }
+        ],
+        "inputs": [],
+        "pending_questions": [],
+        "unrelated_changes": [],
+        "validation": [
+          {
+            "content_id": "insight/insight-129",
+            "exit_code": 0,
+            "expected_caption": "\u0648\u0642\u062a\u06cc \u062a\u0645\u0627\u0633 \u062e\u0644\u0641\u06cc \u0627\u0632 \u0628\u06cc\u0646 \u0631\u0641\u062a\u0647\u060c \u062c\u06cc\u06af \u0642\u062f\u0627\u0645\u06cc \u0627\u0632 \u06a9\u0627\u0645\u067e\u0627\u0646\u062f \u0627\u0631\u062a\u0641\u0627\u0639 \u0639\u0645\u0648\u062f\u06cc \u0648 \u0645\u0648\u0642\u0639\u06cc\u062a \u0641\u06a9 \u0631\u0627 \u062d\u0641\u0638 \u0645\u06cc\u200c\u06a9\u0646\u062f \u062a\u0627 \u0645\u0627\u062f\u0647\u200c\u06cc \u062b\u0628\u062a \u0628\u0627\u06cc\u062a \u062e\u0644\u0641\u06cc \u0628\u062f\u0648\u0646 \u062a\u063a\u06cc\u06cc\u0631 \u0627\u0631\u062a\u0641\u0627\u0639 \u062b\u0628\u062a \u0634\u0648\u062f.",
+            "expected_title": "\u062c\u06cc\u06af \u0642\u062f\u0627\u0645\u06cc\u061b \u062d\u0641\u0638 \u0627\u0631\u062a\u0641\u0627\u0639 \u0639\u0645\u0648\u062f\u06cc \u0647\u0646\u06af\u0627\u0645 \u062b\u0628\u062a \u0631\u0627\u0628\u0637\u0647\u200c\u06cc \u0641\u06a9\u06cc",
+            "kind": "phase_f",
+            "output_sha256": "f4ea6e5ba7c8de9070ff0b8e9fc5c2577fdc622ba7182e63898e06711f52b3b8",
+            "recorded_at": "2026-12-19T11:08:23+00:00",
+            "summary": "100 passed, 1 warned, 0 failed  \u2014 publish is COMPLETE"
+          }
+        ]
+      },
+      "external_actions": [],
+      "status": "in_progress",
+      "steps": [
+        {
+          "evidence": [
+            "pack.txt read once; readpack --category insight --attached-paper no --challenge no --des-basket commentary --isolated-call yes"
+          ],
+          "id": "rules",
+          "module": "01-hard-rules.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Phase 0: text yes (founder artifact doc), paper no -> normal publish"
+          ],
+          "id": "0",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Phase A: brain parsed; latest clinical = clinical-128; next insight-129; PILLARS read"
+          ],
+          "id": "A",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "type clinical (insight/ folder); founder: \u00ab\u06a9\u0644\u06cc\u0646\u06cc\u06a9\u0627\u0644 \u0627\u06cc\u0646\u0633\u0627\u06cc\u062a\u00bb"
+          ],
+          "id": "B.1",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "next number 129 (max clinical-128 + 1, no gap)"
+          ],
+          "id": "B.2",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "text: founder Claude Doc artifact d6874b38 rev 8 (private input, not stored)"
+          ],
+          "id": "B.3",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "de-AI pass: \u0645\u062a\u0646 \u0637\u0628\u06cc\u0639\u06cc \u0628\u0647 \u0646\u0638\u0631 \u0645\u06cc\u200c\u0631\u0633\u0647\u060c \u062a\u063a\u06cc\u06cc\u0631\u06cc \u0644\u0627\u0632\u0645 \u0646\u06cc\u0633\u062a (0 rewrites)"
+          ],
+          "id": "B.3.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "media: 3 founder images -> insight129-1 (hero, 149684), insight129-2 (frames, 149685), insight129-3 (temporary bridges, 149686); founder image captions copied from doc"
+          ],
+          "id": "B.4",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "no paper attached; step 4.10 inactive"
+          ],
+          "id": "B.4.7",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "basket 1 COMMENTARY: founder clinical reasoning, no DOI/PubMed/references"
+          ],
+          "id": "B.4.8",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "\u0645\u0637\u0644\u0628 \u0645\u0639\u0645\u0648\u0644\u06cc (not a challenge)"
+          ],
+          "id": "B.4.9",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Pulse (agent, title-only): \u06cc\u06a9 \u0646\u06a9\u062a\u0647\u0654 \u06a9\u0644\u06cc\u0646\u06cc\u06a9\u06cc \u0628\u0627 \u0639\u0646\u0648\u0627\u0646\u0650 \u00ab\u062c\u06cc\u06af \u0642\u062f\u0627\u0645\u06cc\u061b \u062d\u0641\u0638 \u0627\u0631\u062a\u0641\u0627\u0639 \u0639\u0645\u0648\u062f\u06cc \u0647\u0646\u06af\u0627\u0645 \u062b\u0628\u062a \u0631\u0627\u0628\u0637\u0647\u200c\u06cc \u0641\u06a9\u06cc\u00bb \u0645\u0646\u062a\u0634\u0631 \u0634\u062f; M2: 3 MCQs approved (\u00ab\u0647\u0645\u0647 \u062a\u0627\u06cc\u06cc\u062f\u00bb), written at 5.6; no M1"
+          ],
+          "id": "B.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "not LiteCast"
+          ],
+          "id": "C.0",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.1",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast only",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.2",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast only",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.3",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast only",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.4",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast only",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "template insight/insight-128.html (git diff --quiet clean)"
+          ],
+          "id": "C.1",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "cloned 128 + patch (count asserts); body = founder doc text verbatim, h3 author headings with marked numbers 1-4, dc-box-tip (shallow indentations), dc-box-bottom (closing para), one dc-key; 3 figures insight129-1..3; toggle marker kept; presentation_lint clean"
+          ],
+          "id": "C.2",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.5",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.6",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "pillar occlusion / subtopic vertical-dimension (closest: recording jaw relation at a determined VD; competitor fixed-pros/impression, reason: subject is VD preservation during registration)"
+          ],
+          "id": "C.2.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "kavosh capsules: /glossary/ + /pillar/occlusion/"
+          ],
+          "id": "C.2.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "insight/index.html hand-maintained: 1 row on top \u00ab\u0646\u06a9\u062a\u0647\u0654 \u06a9\u0644\u06cc\u0646\u06cc\u06a9\u06cc \u06f1\u06f2\u06f9 \u2014 \u2026\u00bb (numstat 1/0)"
+          ],
+          "id": "C.2.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "dates 2026-12-19 everywhere (9 replaced), datePublished=dateModified"
+          ],
+          "id": "C.3",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "git diff --quiet -- insight/insight-128.html OK"
+          ],
+          "id": "C.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "NoteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.5-b",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "NoteCast-only credit step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "Promptologist-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.1",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.2",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.3",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "DES COMMENTARY: des_commentary_block.py -> claude -p --system-prompt-file .dentcast/des-v3.7-knowledge.md (sha256 709be964\u202694e2e9) --tools \"\" --model opus (modelUsage claude-opus-5-5); des_repair: usable, 0 repairs, 0 unverified; score 15, band E, provisional false; item 4 from insight/index.html declaration; Part 3(6): interpretation_fa sentences 2 and 3 narrowed by agent; fidelity [null] (basket 1); stored plus/des-scores.json (+59 lines)"
+          ],
+          "id": "C.4.13",
+          "module": "08-des-fidelity.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.7: related terms vertical-dimension-of-occlusion, centric-relation, intraoral-scanner all at cap (not in --glossary-room list); 0 back-links"
+          ],
+          "id": "C.4.7",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.7-b",
+          "module": "05-semantic-linking.md",
+          "reason": "glossary publish only",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "4.8: 2 inline links: \u00ab\u0627\u0631\u062a\u0641\u0627\u0639 \u0639\u0645\u0648\u062f\u06cc\u00bb -> /glossary/vertical-dimension-of-occlusion.html; \u00ab\u0627\u0633\u06a9\u0646 \u062f\u0627\u062e\u0644 \u062f\u0647\u0627\u0646\u06cc\u00bb -> /glossary/intraoral-scanner.html; skipped borderline: \u00ab\u062b\u0628\u062a \u0631\u0627\u0628\u0637\u0647\u200c\u06cc \u0641\u06a9\u06cc\u00bb -> insight-125 (covered in 4.9), \u00ab\u0631\u0627\u0628\u0637\u0647\u200c\u06cc \u0635\u062d\u06cc\u062d\u00bb -> centric-relation (text does not name CR)"
+          ],
+          "id": "C.4.8",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.9: 3 free -> added insight-125, insight-60, meta-16 (5/5); skipped: insight-2 cross-mount, share-58/59 OVD change (cap)"
+          ],
+          "id": "C.4.9",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.11: 4 authored DefinedTerms #flashcards-c1..c4 in plus/faq-corpus.json (no FAQ-derived; not near-copies)"
+          ],
+          "id": "C.4.11",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4.12: FAQPage 4 binary questions (2 \u0628\u0644\u0647, 2 \u062e\u06cc\u0631), no deixis; 4.12-\u0628: written at 5.6"
+          ],
+          "id": "C.4.12",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.14",
+          "module": "09-challenge.md",
+          "reason": "ordinary post, not a Challenge (Question 4.9)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "5.0: reused 6 canonical tags, 0 minted (no other page resolves \u00ab\u062c\u06cc\u06af \u0642\u062f\u0627\u0645\u06cc\u00bb); decision #\u062b\u0628\u062a_\u0631\u0627\u0628\u0637\u0647 (6, specific); --reach REACHABLE via #\u0631\u062c\u06cc\u0633\u062a\u0631\u06cc\u0634\u0646_\u062f\u06cc\u062c\u06cc\u062a\u0627\u0644; --sync, --check OK, build_cabinet_papers --check OK"
+          ],
+          "id": "C.5.0",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "brain clinical-129 appended at tail; key parity with clinical-128; numstat 30/0"
+          ],
+          "id": "C.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "pillar occlusion/vertical-dimension matches capsule /pillar/occlusion/; no new subtopic"
+          ],
+          "id": "C.5.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "5.6: STRONG occlusion + fixed-pros placed after insight/insight-60; treatment-planning (STRONG) not placed = would be a third full pathway (agent cap); coverage 1.53/item; 4.12-\u0628: 3 M2-approved MCQs written (r-b3f7adc7, r-c9ffa116, r-91f22dac), validate_exam_questions 0 errors"
+          ],
+          "id": "C.5.6",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "bundles: candidate bundle-occlusion-rehab -> \u0631\u062f \u0634\u062f (\u06af\u06cc\u062a \u06f1: insight/ folder); no other bundle continues occlusion/fixed-pros joined"
+          ],
+          "id": "C.5.6-b",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "C.6: Pulse line and the ten-scope lock (built by close)"
+          ],
+          "id": "C.6",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "All applicable canonical C.8 builders passed; logs are in the recovery artifact."
+          ],
+          "id": "C.8",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "tools/stamp-version.py passed after C.8"
+          ],
+          "id": "C.7",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Technical hreflang, en-noindex, sitemap, and final version checks passed; logs are in the recovery artifact."
+          ],
+          "id": "D",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Canonical dc-notify marker present exactly once"
+          ],
+          "id": "E",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "phase_f:f4ea6e5ba7c8de9070ff0b8e9fc5c2577fdc622ba7182e63898e06711f52b3b8"
+          ],
+          "id": "F",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/50479823747"
+          ],
+          "id": "G",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        }
+      ],
+      "target_paths": [
+        "dentcast-brain.json",
+        "dentcast-hashtag-reference.json",
+        "index.html",
+        "insight/index.html",
+        "insight/insight-129.html",
+        "insight/insight129-1.webp",
+        "insight/insight129-2.webp",
+        "insight/insight129-3.webp",
+        "pillar/index.html",
+        "pillar/occlusion/index.html",
+        "pillar/occlusion/structure.json",
+        "pillar/structure.json",
+        "player.html",
+        "plus/assistant-tags.json",
+        "plus/content-index.json",
+        "plus/des-scores.json",
+        "plus/des/insight/insight-129.json",
+        "plus/exam-questions.json",
+        "plus/faq-corpus.json",
+        "plus/flashcards-index.json",
+        "plus/pathways.json",
+        "plus/quiz-index.json",
+        "service-worker.js",
+        "sitemap.xml",
+        "up-board/index.json"
+      ]
+    },
+    "snapshot": {
+      "files": {
+        "dentcast-brain.json": {
+          "kind": "file",
+          "sha256": "63ac52b55189874442520a7691c2b3746123a0b87d8b4a0899181f0072f96f34",
+          "executable": false
+        },
+        "dentcast-hashtag-reference.json": {
+          "kind": "file",
+          "sha256": "0ca757261564d8fd14613c337abdcdf803b75a2e61a0fa6e58aa243c6a3a25b4",
+          "executable": false
+        },
+        "index.html": {
+          "kind": "file",
+          "sha256": "8c062d4b3662586398b9cbeebe1da523f162c7d6deebf0aa036d8486e7cdb719",
+          "executable": false
+        },
+        "insight/index.html": {
+          "kind": "file",
+          "sha256": "c4200fe69aef95aa4a1ea6d432eb64c340cc23402306f84146305ce3d0d3f0dd",
+          "executable": false
+        },
+        "insight/insight-129.html": {
+          "kind": "file",
+          "sha256": "bac8d728acb8dae531d75285afb044c1d8877cbbec807dc785e73a540bd3bf20",
+          "executable": false
+        },
+        "insight/insight129-1.webp": {
+          "kind": "file",
+          "sha256": "50a806689eae6d3751cb0149c3c31617b6a2d04917b0d3889bd0eed11b81b480",
+          "executable": false
+        },
+        "insight/insight129-2.webp": {
+          "kind": "file",
+          "sha256": "972c21aca44f8abd1bd35299c053ba44d7845b5f7ba70343ebe66b67d0ea26be",
+          "executable": false
+        },
+        "insight/insight129-3.webp": {
+          "kind": "file",
+          "sha256": "67f6c46314bfef4afcaa2c344ed9a3979e63e7f2eb41005338ba346022d7841e",
+          "executable": false
+        },
+        "pillar/index.html": {
+          "kind": "file",
+          "sha256": "e03e3debb59671f127d362d3120899cacab8fe7f6b897e835a099a79af134ea4",
+          "executable": false
+        },
+        "pillar/occlusion/index.html": {
+          "kind": "file",
+          "sha256": "7f9556b631f878bad7a4effcd1835a190b27cc5d5ab02a89db4243fd93292df1",
+          "executable": false
+        },
+        "pillar/occlusion/structure.json": {
+          "kind": "file",
+          "sha256": "91175b4fcb5bac886beae8b9b25cb130d20727d859ccfb488c024799ac4b4f6a",
+          "executable": false
+        },
+        "pillar/structure.json": {
+          "kind": "file",
+          "sha256": "0bcc7c3331ce48d20fb75bdf81bde697be4137f92b803603c987b4221aa653a3",
+          "executable": false
+        },
+        "player.html": {
+          "kind": "file",
+          "sha256": "d7048c4b16a0eda2a21a50e35f21be0e7571800d4067c673997c27aaa5e2c3ce",
+          "executable": false
+        },
+        "plus/assistant-tags.json": {
+          "kind": "file",
+          "sha256": "d301119a324eec0767d6b7841e33e106768a522186f44e6be15297e9996d4bb1",
+          "executable": false
+        },
+        "plus/content-index.json": {
+          "kind": "file",
+          "sha256": "0fe7f14082df986e619959210237aca417f7519c58185de5ebe119ca2e89452b",
+          "executable": false
+        },
+        "plus/des-scores.json": {
+          "kind": "file",
+          "sha256": "66dfb14ebb0e8fbb528ef0dac91be6309861b3e8b9b0d16440a30d272aa86d62",
+          "executable": false
+        },
+        "plus/des/insight/insight-129.json": {
+          "kind": "file",
+          "sha256": "a24c0310593c93b92a3bae36e97d585bfdd8d0aebfb373e011ca5c7d2c189d6b",
+          "executable": false
+        },
+        "plus/exam-questions.json": {
+          "kind": "file",
+          "sha256": "40dba236659e7bdc6176728d9cc9b4e24a356ee130c5a7772a64be763a1de38c",
+          "executable": false
+        },
+        "plus/faq-corpus.json": {
+          "kind": "file",
+          "sha256": "2f42706cdc2244581a13a4d680642567ec8b38dcea6848f0680ca163255ca73a",
+          "executable": false
+        },
+        "plus/flashcards-index.json": {
+          "kind": "file",
+          "sha256": "6d583c78500a16b771a71053aaa19b38d7b7dcdaa6ca0bc32dc9c747aaef8bb4",
+          "executable": false
+        },
+        "plus/pathways.json": {
+          "kind": "file",
+          "sha256": "a88b194337fb7df64b11e0885d362e447064e01e3d6f9c0964fff27cc6e01acd",
+          "executable": false
+        },
+        "plus/quiz-index.json": {
+          "kind": "file",
+          "sha256": "141f5d0d6d222cd0403b6fa93fe8943d5aded598fa53a3252d95757bd56abac7",
+          "executable": false
+        },
+        "service-worker.js": {
+          "kind": "file",
+          "sha256": "7b4eb4efe5694c5ea996c6ef9072b407d1f8840ecf8390a2c49fc4eb14dabbcf",
+          "executable": false
+        },
+        "sitemap.xml": {
+          "kind": "file",
+          "sha256": "029fe6a7b931aeb14f2c46c78e77e64b3e975831287c7293f29f953ec94890b7",
+          "executable": false
+        },
+        "up-board/index.json": {
+          "kind": "file",
+          "sha256": "af10ac9193a9f1f46c5ba9e6f9f8c9cf4bd6934735d2652b4281ada316f061ae",
+          "executable": false
+        }
+      },
+      "workflow": {
+        ".dentcast/workflows/README.md": "e4a9d863a084af936efc46e245393499ad8228a1569f19190287ccb220697d5f",
+        ".dentcast/workflows/agent-parity.md": "dd8285fca396cdda7848f62239d401742562e22010ba4accdd933c1abb55c715",
+        ".dentcast/workflows/publish-handoff.md": "3a273987d72105de9d1c7e8a3f8584294383f57c35a77c5f70c27df08ae4ac65",
+        ".dentcast/workflows/routing-details.md": "60fce30b6d3e198d4ef4e65e660b8154d90ddd8e9758e12e5da1a373842997c8",
+        ".dentcast/workflows/global/README.md": "aef11a104eb3694f9ca4152bbe5008fd34156ee8d64e6aa91bf6b0a5a8a0f85f",
+        ".dentcast/workflows/global/LOAD-MAP.json": "199d8bc39ee16c050f2f2be17498aef3e90dbd291977b3b1116ad4c08cfb97d7",
+        "tools/dentcast_global_rules.py": "519ddf44d30c323474e2176b03df7bd3eb2c21da57a1ea5b8872426022b95265",
+        ".dentcast/workflows/global/repo-conventions.md": "d05a49275176ae185e06621c06c76247344df919dd981f0f0ece1243bdfc8522",
+        ".dentcast/workflows/global/plus-premium.md": "1e1ece501f7c8ce1aec9d34cc43988bc0a51976bc6fcc8b4a28f9c8d84802d84",
+        ".dentcast/workflows/global/site-invariants.md": "55d4fcd8c566d55011a01eb395d04260e7ca867d78be4b1401acf36a23886feb",
+        "tools/dentcast_publish_handoff.py": "32502736bbd288c4c585413d3c06e937294f6fb705e879f01b8472423365e900",
+        "tools/dentcast_publish_lifecycle.py": "b9962a9de361936a76760c620599384f4a41085308550505feaf4987eb67f6a5",
+        "tools/verify_publish.py": "10e7dc68a5672b377a2c2b4c38f29eed482c15b09e5e547e30c0bea12b7ae1b2",
+        "tools/dentcast_text_io.py": "225c0a696e8ebc5e175b5dd9739210d4624938358af96baeb777f8c4a07726d8",
+        "tools/text_io.mjs": "c6f9208e26983c8eade43d8cf3effe865e6479df903d2cee661cd0a928565536",
+        "tools/dentcast_post_cut2_runner.py": "5cbec2063e313a011804e088c385c50f5072bfbbdafbce2360644daaf2045767",
+        ".github/workflows/post-cut2-mechanical.yml": "cf2d5430e5930988c9c3a338f9b52fbdb6b1c3059969f3bd651ef2903be8429c",
+        ".dentcast/workflows/publish-checkpoints.md": "d0436f2fdd25748d026c0c79f103b89aef3aca6e60c15785ef63f52efa101264",
+        ".dentcast/workflows/publish-after-push2.md": "a98ce097a8f7ab17a7084cfb739dedd40e74ab20218b2f06cd16079cb97e6d10",
+        ".dentcast/workflows/modules/01-hard-rules.md": "47c07f9d2acd4c2b2d40daebe47d65bf013a56b577c68dbe71e6b8f002c60797",
+        ".dentcast/workflows/modules/02-routing-intake.md": "637b08abcf991860c77aa199baf4c8b04f31c548a907db0ce8de6b9b2d44f67a",
+        ".dentcast/workflows/modules/03-litecast-and-page.md": "37900ac3423bdbf54594ec039a97fe69f2c52f9528a98dd6bc942e3151665758",
+        ".dentcast/workflows/modules/04-taxonomy-and-navigation.md": "77c4f9d7b63b55c589bc554fc8314747db3346cecf0f9a9b6c90b661af14bce2",
+        ".dentcast/workflows/modules/05-semantic-linking.md": "28f6382dbbcdd6d1b26038a5220fd0a0fb9f7592f811b449a2d5e89e24ae004a",
+        ".dentcast/workflows/modules/06-paper-ingestion.md": "b03c934d614f0277705a87e95fe24d949bbcefe203edcb2074b5fccead2ba712",
+        ".dentcast/workflows/modules/07-flashcards-and-quiz.md": "bf510df5f48d11ffb6b3f9dc13ad6a0fa0f66505bffc7e55481bfe5064815850",
+        ".dentcast/workflows/modules/08-des-fidelity.md": "83832bc90ef81aeb3a4811a7d1cb81b4a9cb1536e0d96c850c6f9ace08ff9acc",
+        ".dentcast/workflows/modules/09-challenge.md": "298729a41f656516113c3ae1ab371ea22a3b04fd3a22620fa6305bdea2b60276",
+        ".dentcast/workflows/modules/10-brain-and-pathways.md": "ab2bcb50f86e3c86e2034486a4df830ebee603a42ee5f3c9d8f92524cc4833a3",
+        ".dentcast/workflows/modules/11-build-and-version.md": "f2b9728a5c256d6fb81d90eb6637136c8592c36a4b27ee58a2d1af53f252327f",
+        ".dentcast/workflows/modules/12-english-notify-verify.md": "2de620120bec4982e7be770b82703136769cc27314d5ee48b64620782bbbd6a4"
+      }
+    }
+  },
+  "second_delivery_commit": "7e46d3b60dbd6f5364c5522ee901e45b39b32ea7",
+  "verification": {
+    "kind": "phase_f",
+    "content_id": "insight/insight-129",
+    "expected_title": "\u062c\u06cc\u06af \u0642\u062f\u0627\u0645\u06cc\u061b \u062d\u0641\u0638 \u0627\u0631\u062a\u0641\u0627\u0639 \u0639\u0645\u0648\u062f\u06cc \u0647\u0646\u06af\u0627\u0645 \u062b\u0628\u062a \u0631\u0627\u0628\u0637\u0647\u200c\u06cc \u0641\u06a9\u06cc",
+    "expected_caption": "\u0648\u0642\u062a\u06cc \u062a\u0645\u0627\u0633 \u062e\u0644\u0641\u06cc \u0627\u0632 \u0628\u06cc\u0646 \u0631\u0641\u062a\u0647\u060c \u062c\u06cc\u06af \u0642\u062f\u0627\u0645\u06cc \u0627\u0632 \u06a9\u0627\u0645\u067e\u0627\u0646\u062f \u0627\u0631\u062a\u0641\u0627\u0639 \u0639\u0645\u0648\u062f\u06cc \u0648 \u0645\u0648\u0642\u0639\u06cc\u062a \u0641\u06a9 \u0631\u0627 \u062d\u0641\u0638 \u0645\u06cc\u200c\u06a9\u0646\u062f \u062a\u0627 \u0645\u0627\u062f\u0647\u200c\u06cc \u062b\u0628\u062a \u0628\u0627\u06cc\u062a \u062e\u0644\u0641\u06cc \u0628\u062f\u0648\u0646 \u062a\u063a\u06cc\u06cc\u0631 \u0627\u0631\u062a\u0641\u0627\u0639 \u062b\u0628\u062a \u0634\u0648\u062f.",
+    "exit_code": 0,
+    "output_sha256": "f4ea6e5ba7c8de9070ff0b8e9fc5c2577fdc622ba7182e63898e06711f52b3b8",
+    "summary": "100 passed, 1 warned, 0 failed  \u2014 publish is COMPLETE"
+  }
+}
