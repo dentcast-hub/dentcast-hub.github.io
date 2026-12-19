@@ -1,0 +1,50 @@
+[
+ {
+  "doi": "10.3290/j.jad.b4646943",
+  "ft_tags": [
+   "feldspathic-porcelain",
+   "zirconia-reinforced-lithium-silicate",
+   "polymer-infiltrated-ceramic-network"
+  ],
+  "new_tags": [],
+  "doc_class": "systematic_review",
+  "off_topic": false,
+  "off_topic_reason": null,
+  "catalog_type_ok": true,
+  "suggested_type": null,
+  "text_quality": "good",
+  "facts": {
+   "doi": "10.3290/j.jad.b4646943",
+   "authors": [
+    "Vitaliano Gomes de Araújo-Neto",
+    "Caio Felipe de Almeida Nobre",
+    "Mariana Itaborai Moreira Freitas",
+    "Renally Bezerra Wanderley Lima",
+    "Mario Alexandre Coelho Sinhoreti",
+    "Altair Antoninha Del Bel Cury",
+    "Marcelo Giannini"
+   ],
+   "year": 2023,
+   "journal": "The Journal of Adhesive Dentistry",
+   "population": "In-vitro studies of bond strength to glass-ceramics (17 included, 12 in meta-analysis)",
+   "intervention": "Lower-concentration (<5%) hydrofluoric acid etching of glass-ceramics",
+   "comparison": "Higher-concentration (>5%) hydrofluoric acid etching",
+   "outcomes": [
+    "bond strength (shear, microshear, tensile, microtensile)",
+    "effect of aging"
+   ],
+   "main_result": "Bond strength with 4-5% HF did not differ from 7-10% HF for lithium disilicate (20 s), feldspathic (60 s) and leucite (60 s) ceramics.",
+   "sample_size": "943 records found; 17 studies qualitative, 12 meta-analysis",
+   "follow_up": "Aging in included studies 1 to 190 days and 10,000 to 12,000 thermocycles",
+   "materials_brands": [
+    "IPS e.max CAD",
+    "VITA Mark II",
+    "RelyX Ceramic Primer"
+   ],
+   "funding_coi": "Supported by CAPES",
+   "key_finding": "A systematic review and meta-analysis found that 4-5% hydrofluoric acid gave bond strength to lithium disilicate, feldspathic and leucite ceramics similar to 7-10% HF, in short-term evaluations. Aging could not be meta-analyzed because the studies were too heterogeneous.",
+   "clinical_bottom_line": "Lower-concentration (<5%) HF is a reliable etchant for adhesive bonding to glass-ceramics, with satisfactory short-term bond strength."
+  },
+  "cites_dois": []
+ }
+]

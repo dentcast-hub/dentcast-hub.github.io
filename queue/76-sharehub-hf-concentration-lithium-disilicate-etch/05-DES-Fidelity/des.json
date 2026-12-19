@@ -1,0 +1,105 @@
+{
+ "scored_at": "2026-12-19",
+ "sources": [
+  {
+   "des_version": "3.7",
+   "content_type": "RESEARCH",
+   "question_type": "MATERIAL",
+   "text_basis": "FULL_TEXT",
+   "citation": {
+    "title": "Effect of Hydrofluoric Acid Concentration on Bond Strength to Glass-Ceramics: A Systematic Review and Meta-Analysis of In-Vitro Studies",
+    "authors": "Araújo-Neto VG, Nobre CFA, Freitas MIM, Lima RBW, Sinhoreti MAC, Del Bel Cury AA, Giannini M",
+    "year": 2023,
+    "journal": "The Journal of Adhesive Dentistry",
+    "doi": "10.3290/j.jad.b4646943"
+   },
+   "journal_quartile": {
+    "value": "NR",
+    "source": "NR"
+   },
+   "s_design": {
+    "value": 100,
+    "anchor": "SR/meta-analysis of in-vitro bond strength studies (MATERIAL SR/MA row, 100)",
+    "evidence_quote": "SYSTEMATIC REVIEW AND META-ANALYSIS"
+   },
+   "q_method": {
+    "tool": "AMSTAR-2",
+    "domains": [
+     {
+      "domain": "protocol registered before commencement",
+      "rating": "some_concerns",
+      "evidence_quote": "the OFS database under the DOI number 10.17605/OSF.IO/",
+      "note": "registration on OSF is reported, but the text does not state that it was registered before the review commenced"
+     },
+     {
+      "domain": "adequacy of the literature search",
+      "rating": "low",
+      "evidence_quote": "Four electronic databases (PubMed, Scopus, LILACS, and Web",
+      "note": "four bibliographic databases searched, plus manual reference screening; meets the 3b-i threshold of at least 2 databases"
+     },
+     {
+      "domain": "justification for excluding individual studies",
+      "rating": "some_concerns",
+      "evidence_quote": "leaving 138 articles for full-text reading",
+      "note": "no list of individually identified excluded full-text studies, but a PRISMA flowchart with counts (943 → 482 screened → 138 assessed → 17 included, exclusion reasons as aggregate counts) and explicit inclusion and exclusion criteria are both reported (3b-iii line 2)"
+     },
+     {
+      "domain": "risk of bias assessment of included studies",
+      "rating": "low",
+      "evidence_quote": "The risk of bias was evaluated by two authors according to the",
+      "note": "named parameters, two assessors, low/high/unclear classification, with results shown in Fig 2"
+     },
+     {
+      "domain": "appropriateness of meta-analytical methods",
+      "rating": "low",
+      "evidence_quote": "The global analysis was carried out using a random-effects",
+      "note": "random-effects model with standardized mean difference in Review Manager 5.4; materials with substantial methodological heterogeneity were not pooled"
+     },
+     {
+      "domain": "assessment of publication bias",
+      "rating": "high",
+      "evidence_quote": "",
+      "note": "Read all of Methods (eligibility, search strategy, selection, data collection, risk of bias, data analysis), all of Results and the Discussion/limitations. There is no funnel plot, no Egger or Begg test, and no small-study or publication-bias wording anywhere in the text."
+     }
+    ],
+    "multiplier": 0.55
+   },
+   "penalties": [
+    {
+     "item": "no conflict-of-interest statement / manufacturer funding",
+     "base_points": 8,
+     "points": 8,
+     "evidence_quote": "",
+     "note": "Read the author affiliations, the correspondence block and the Acknowledgements. There is no conflict-of-interest, competing-interest or disclosure statement anywhere in the text. Funding is declared from CAPES, a public research agency and not a manufacturer."
+    },
+    {
+     "item": "clinical trial not prospectively registered",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable: RCTs only"
+    },
+    {
+     "item": "no sample size justification / power analysis",
+     "base_points": 5,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "not applicable to a secondary study"
+    },
+    {
+     "item": "follow-up shorter than the outcome requires",
+     "base_points": 3,
+     "points": 0,
+     "evidence_quote": "",
+     "note": "The stated outcome and conclusion are explicitly limited to short-term bond strength (\"in short-term evaluations\"), so the follow-up matches the claim made. No survival or longevity claim is drawn."
+    }
+   ],
+   "commentary_checklist": null,
+   "des_score": 47,
+   "band": "C",
+   "provisional": false,
+   "fact_fa": "امتیاز DES این مقاله ۴۷ است و در باند C (شواهد محدود) برای نوع سؤال MATERIAL قرار می‌گیرد.",
+   "interpretation_fa": "این مرور سیستماتیک از مطالعات آزمایشگاهی چهار پایگاه داده را جستجو کرده، خطر سوگیری (risk of bias) را ارزیابی کرده و از مدل اثرات تصادفی (random-effects) استفاده کرده است. با این حال بررسی سوگیری انتشار (publication bias) را گزارش نکرده و بیانیه‌ی تعارض منافع ندارد. یافته‌ی اصلی، نبود تفاوت در استحکام باند بین HF با غلظت ۴ تا ۵ درصد و ۷ تا ۱۰ درصد در سرامیک‌های فلدسپاتیک، لوسایت و لیتیوم دی‌سیلیکات است. این یافته فقط به ارزیابی کوتاه‌مدت آزمایشگاهی محدود است و دوام بالینی باند را نشان نمی‌دهد."
+  }
+ ]
+}
