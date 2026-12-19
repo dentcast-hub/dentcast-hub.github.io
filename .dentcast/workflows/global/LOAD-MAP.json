@@ -163,7 +163,7 @@
     },
     {
       "path": ".dentcast/workflows/global/site-invariants.md",
-      "sha256": "55d4fcd8c566d55011a01eb395d04260e7ca867d78be4b1401acf36a23886feb",
+      "sha256": "bfc64ecc66a33db069c8b338dbc9e9d899c79662351e323b550b407267a65fa6",
       "sections": [
         {
           "id": "site-invariants",
