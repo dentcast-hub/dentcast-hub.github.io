@@ -25,30 +25,30 @@
    },
    {
     "id": "u3",
-    "claim_quote": "اگر تطابق کامل وجود نداشته باشد، با بستن پیچ‌ها ممکن است فریم‌ورک سر جای خودش قرار بگیرد، اما بخشی از نیروی پری‌لود (Preload) پیچ‌ها صرف جبران این عدم تطابق می‌شود و تنش در فریم‌ورک، ایمپلنت و استخوان باقی می‌ماند.",
-    "verdict": "ALTERED",
-    "change_kind": "HEDGE_REMOVED",
+    "claim_quote": "اگر تطابق کامل وجود نداشته باشد، با بستن پیچ‌ها ممکن است فریم‌ورک سر جای خودش قرار بگیرد، اما بخشی از نیروی پری‌لود (Preload) پیچ‌ها صرف جبران این عدم تطابق می‌شود و ممکن است تنش در فریم‌ورک، ایمپلنت و استخوان باقی بماند.",
+    "verdict": "MATCHES",
+    "change_kind": null,
     "source_quote": "Misﬁt between thf prosthetic\nframfwprk and thf dental\nimplants may inducf intfrnal\nstrfssfs within the framework,\nimplants, and bone.",
     "source_ref": null,
-    "note": "The source says misfit may induce stresses, and that screws could reduce discrepancies at the expense of preload. The claim states the residual stress without the hedge."
+    "note": "F3: the half on screws compensating misfit at the cost of preload also matches 'Both could be reduced by screws at the expense of preload, increasing the risk of loosening.' Both halves are MATCHES."
    },
    {
     "id": "u4",
-    "claim_quote": "این وضعیت در درازمدت می‌تواند با شل شدن یا شکستن پیچ‌ها همراه باشد، و دقت قالب‌گیری یکی از عواملی است که روی این تطابق تأثیر می‌گذارد.",
-    "verdict": "ALTERED",
-    "change_kind": "HEDGE_ADDED",
+    "claim_quote": "طبق مطالعات، این وضعیت در درازمدت با شل شدن یا شکستن پیچ‌ها همراه است، و دقت قالب‌گیری یکی از عواملی است که روی این تطابق تأثیر می‌گذارد.",
+    "verdict": "MATCHES",
+    "change_kind": null,
     "source_quote": "Despite a\nbiplpgic tplfrancf fpr thf misﬁt\nbftwffn thf framework and\ndental implants, 2-15 studifs\nhave indicatfd that implant\nframfwprk misﬁt is asspciatfd\nwith delayed component fail-\nure, including screw loosening\nand screw fracture.",
     "source_ref": null,
-    "note": "The source states the association without a hedge, and the claim adds «می‌تواند». The second half, that impression accuracy affects fit, is silent (the source lists factors affecting impression accuracy, not accuracy as a factor of fit)."
+    "note": "F3: the second half (impression accuracy as a factor affecting fit) is not stated as such in the source, so it is NOT_IN_SOURCE. Silence does not outrank the addressed half."
    },
    {
     "id": "u5",
-    "claim_quote": "یکی از روش‌های افزایش دقت قالب‌گیری در فک بی‌دندان، اسپلینت کردن ایمپرشن کوپینگ‌ها با رزین آکریلی است.",
-    "verdict": "ALTERED",
-    "change_kind": "POPULATION_OR_CONDITION_CHANGED",
-    "source_quote": "Group PE-OC-S was found to be more\nstatistically accurate than group PE-OC-N, indicating the\nnecessity of splinting for PE impression material.",
+    "claim_quote": "یکی از روش‌های افزایش دقت قالب‌گیری با پلی‌اتر در فک بی‌دندان، اسپلینت کردن ایمپرشن کوپینگ‌ها با رزین آکریلی است.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "Group PE-OC-S resulted in more accurate impressions than the PE-OC-N\ngroup.",
     "source_ref": null,
-    "note": "The source reports the benefit of splinting for PE impression material. The claim drops that condition."
+    "note": ""
    },
    {
     "id": "u6",
@@ -556,12 +556,12 @@
    },
    {
     "id": "u62",
-    "claim_quote": "یعنی ماده‌ی ثبت بایت بدون اسپلینت، دقتی مشابه پلی‌اتر با کوپینگ‌های اسپلینت‌شده داشت.",
-    "verdict": "ALTERED",
-    "change_kind": "POPULATION_OR_CONDITION_CHANGED",
-    "source_quote": "For complete edentulism, the use of silicone occlusal registration material with an\nopen custom tray and nonsplinted impression pins resulted in impressions as accurate as those\nproduced with PE open custom tray with splinted impression pins.",
+    "claim_quote": "یعنی ماده‌ی ثبت بایت با تری اختصاصی و بدون اسپلینت، دقتی مشابه پلی‌اتر با کوپینگ‌های اسپلینت‌شده داشت.",
+    "verdict": "MATCHES",
+    "change_kind": null,
+    "source_quote": "No signiﬁcant differences were found between the test groups B-OC-N and PE-OC-S, which\nwere more accurate than the other groups.",
     "source_ref": null,
-    "note": "The source attaches the open custom tray condition, and the claim drops it. With a stock plastic tray, the same material was the least accurate."
+    "note": "Inference (یعنی): the conclusion restates the source's own finding and is judged on it."
    },
    {
     "id": "u63",
@@ -772,8 +772,8 @@
    }
   ],
   "counts": {
-   "matches": 27,
-   "altered": 4,
+   "matches": 31,
+   "altered": 0,
    "reversed": 0,
    "not_in_source": 4,
    "not_assessable": 0,
@@ -781,11 +781,11 @@
    "not_a_claim": 50
   },
   "assessable": 31,
-  "fidelity_score": 94,
+  "fidelity_score": 100,
   "level": "HIGH",
   "provisional": false,
   "source_conclusion": "The use of occlusal registration as an impression material is indicated for situations of immediate loading when impression procedures require an optimal speed.",
-  "fact_fa": "از ۳۱ ادعایی که منبع به آن پرداخته‌اند، ۲۷ مورد مطابق است، ۴ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۴ جمله‌ی دیگر در منبع نیامده است.",
-  "interpretation_fa": "موارد تغییریافته یا برعکس: «اگر تطابق کامل وجود نداشته باشد، با بستن پیچ‌ها مم…» (قاطع‌تر از منبع)؛ «این وضعیت در درازمدت می‌تواند با شل شدن یا شکستن پ…» (محتاط‌تر از منبع)؛ «یکی از روش‌های افزایش دقت قالب‌گیری در فک بی‌دندان…» (دامنه گسترده‌تر از منبع)؛ «یعنی ماده‌ی ثبت بایت بدون اسپلینت، دقتی مشابه پلی‌…» (دامنه گسترده‌تر از منبع)."
+  "fact_fa": "از ۳۱ ادعایی که منبع به آن پرداخته‌اند، ۳۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۴ جمله‌ی دیگر در منبع نیامده است.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
  }
 ]
