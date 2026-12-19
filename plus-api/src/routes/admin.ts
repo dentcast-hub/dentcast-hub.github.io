@@ -1,5 +1,6 @@
 import { adminMemberSpotRoutes } from './admin-member-spot.js';
 import { renderMemberSpotControls } from './admin-member-spot-ui.js';
+import { renderSpotSheets } from './admin-spot-sheets-ui.js';
 import { adminQuickPublishRoutes, renderQuickPublish } from './admin-quick-publish.js';
 import { adminCabinetFulltextRoutes } from './cabinet.js';
 import type { FastifyInstance, FastifyReply } from 'fastify';
@@ -426,6 +427,7 @@ function renderHtml(
   <p class="muted" style="margin-top:14px">KPI ها از user_activity و anon_events محاسبه می‌شوند. تبدیل KPI 1 تقریبی است چون رویدادهای ناشناس هویت‌محور نیستند.</p>
 
 ${renderMemberSpotControls()}
+${renderSpotSheets()}
 ${renderQuickPublish()}
   <h3 style="margin-top:26px">گزارش کاربران — پرمیوم و اشتراک</h3>
   <div class="muted">«چند ماهه» یعنی ماهِ اولین شروعِ اشتراک (started_at) — تمدید ماه شروع را عوض نمی‌کند، پس هر ردیف یک کوهورتِ واقعیِ جذب است، نه شمارشِ تمدیدها. «پرمیومِ لیگی» معمولاً فقط از premium_grants است؛ اگر برنده‌ی لیگ از قبل اشتراک پولی داشته باشد، روزهای جایزه روی همان اشتراک هم می‌نشیند.</div>
@@ -4276,7 +4278,8 @@ ${renderQuickPublish()}
         ['challenge-report', 'گزارش چالش‌ها', 'گزارش چالش', 'chRepCount', 0, 'چالش آمار'],
         ['challenge-edit', 'ثبت/ویرایش چالش', 'ثبت/ویرایش', '', 0, 'چالش کلید نکته'],
         ['des-library', 'افزودن به کتابخانهٔ DES', 'افزودنِ مستقیم', '', 0, 'des کتابخانه json pmid'],
-        ['spot-controls', 'برنامهٔ تبلیغ‌ها (چهار زمان)', 'برنامهٔ چهارزمانه', '', 0, 'آگهی تبلیغ اسپانسر زمان چرخش جایگاه تصویر spot']
+        ['spot-controls', 'برنامهٔ تبلیغ‌ها (چهار زمان)', 'برنامهٔ چهارزمانه', '', 0, 'آگهی تبلیغ اسپانسر زمان چرخش جایگاه تصویر spot'],
+        ['spot-sheets', 'برگه‌های پایین صفحه', 'برگه‌های پایین صفحه', '', 0, 'برگه پنجره پایین بازشو پاپ‌آپ کمپین شیت sheet']
       ] },
       { id: 'rep', name: 'گزارش‌ها', icon: '📈', tint: 't-rep', items: [
         ['league', 'گزارش لیگ', 'گزارش لیگ', '', 0, 'لیگ رده هفته'],

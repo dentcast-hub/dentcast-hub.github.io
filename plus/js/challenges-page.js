@@ -22,9 +22,9 @@
 // reader's own attempt row). Answering is premium and gated ON the challenge
 // page itself (challenge.js) — this page only lists, and says once, at the
 // end, who may answer.
-import { el } from './util.js?v=276';
-import { api, currentUser, meStatus } from './api.js?v=276';
-import { pricingHref } from './premium-cta.js?v=276';
+import { el } from './util.js?v=277';
+import { api, currentUser, meStatus } from './api.js?v=277';
+import { pricingHref } from './premium-cta.js?v=277';
 
 /** Which gate sent a buyer, for the pricing page's ?from= report. */
 const FROM = 'gate-challenges';

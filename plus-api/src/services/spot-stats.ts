@@ -47,6 +47,10 @@ export const SPOT_SLOTS = new Set([
   // fix: a closed vocabulary is only safe if it is widened in the SAME change
   // that widens spot-config.json.
   'sidebar',
+  // Added 2026-12-19 with the bottom sheets (spot.js «dc-sheet»). Not a slot of
+  // spot-config.json `slots`: sheets are their own list (`sheets`), and every
+  // sheet reports under this one slot with its own id as the creative.
+  'sheet',
 ]);
 
 // Creative ids come from spot-config.json (`premium`, sponsor ids). Open-ended by

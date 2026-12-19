@@ -3,10 +3,10 @@
 // tool, so unlike pathways.html this page never gates itself outright.
 // Only how FAR the resulting flowchart goes depends on tier — handled inside
 // wayfinder.js, not here.
-import { currentUser, meStatus } from './api.js?v=276';
-import { renderWayfinder } from './wayfinder.js?v=276';
-import { registerSW } from './pwa.js?v=276';
-import { wirePageBack } from './page-back.js?v=276';
+import { currentUser, meStatus } from './api.js?v=277';
+import { renderWayfinder } from './wayfinder.js?v=277';
+import { registerSW } from './pwa.js?v=277';
+import { wirePageBack } from './page-back.js?v=277';
 
 async function main() {
   registerSW();
