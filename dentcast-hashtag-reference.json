@@ -264,7 +264,7 @@
     "#اینسایت"
    ],
    "co_tags": [],
-   "count": 144,
+   "count": 145,
    "content_ids": [
     "episodes/episode-122-1",
     "episodes/episode-122-2",
@@ -409,7 +409,8 @@
     "insight/insight-125",
     "insight/insight-126",
     "insight/insight-127",
-    "insight/insight-128"
+    "insight/insight-128",
+    "insight/insight-129"
    ]
   },
   {
@@ -3037,6 +3038,51 @@
    ]
   },
   {
+   "key": "بعد_عمودی",
+   "tag": "#بعد_عمودی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "Vertical Dimension — ارتفاع عمودی صورت در اکلوژن؛ متغیری که تغییرش کل بازسازی را جابه‌جا می‌کند.",
+   "use_when": "مقاله بعد عمودی را بسنجد، تغییر بدهد، یا درباره‌ی تغییرش تصمیم بگیرد.",
+   "aliases": [
+    "ارتفاع عمودی",
+    "دایمنشن عمودی",
+    "بعد عمودی صورت",
+    "Vertical Dimension",
+    "ورتیکال دایمنشن",
+    "ورتیکال دیمنشن"
+   ],
+   "variants": [
+    "#VerticalDimension",
+    "#Vertical_Dimension"
+   ],
+   "co_tags": [
+    "#Vertical_Dimension",
+    "#VDO"
+   ],
+   "count": 18,
+   "content_ids": [
+    "episodes/episode-14",
+    "insight/insight-2",
+    "insight/insight-6",
+    "insight/insight-12",
+    "notecast/episode-14",
+    "episodes/episode-154",
+    "episodes/episode-155",
+    "insight/insight-43",
+    "notecast/episode-34",
+    "notecast/episode-35",
+    "insight/insight-51",
+    "insight/insight-60",
+    "metanotes/meta-22",
+    "sharehub/share-53",
+    "sharehub/share-58",
+    "sharehub/share-59",
+    "chairside/chairside-73",
+    "insight/insight-129"
+   ]
+  },
+  {
    "key": "درمان_محافظه_کارانه",
    "tag": "#درمان_محافظه‌کارانه",
    "domain": "clinical",
@@ -3147,50 +3193,6 @@
     "chairside/chairside-66",
     "chairside/chairside-69",
     "sharehub/share-74"
-   ]
-  },
-  {
-   "key": "بعد_عمودی",
-   "tag": "#بعد_عمودی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "Vertical Dimension — ارتفاع عمودی صورت در اکلوژن؛ متغیری که تغییرش کل بازسازی را جابه‌جا می‌کند.",
-   "use_when": "مقاله بعد عمودی را بسنجد، تغییر بدهد، یا درباره‌ی تغییرش تصمیم بگیرد.",
-   "aliases": [
-    "ارتفاع عمودی",
-    "دایمنشن عمودی",
-    "بعد عمودی صورت",
-    "Vertical Dimension",
-    "ورتیکال دایمنشن",
-    "ورتیکال دیمنشن"
-   ],
-   "variants": [
-    "#VerticalDimension",
-    "#Vertical_Dimension"
-   ],
-   "co_tags": [
-    "#Vertical_Dimension",
-    "#VDO"
-   ],
-   "count": 17,
-   "content_ids": [
-    "episodes/episode-14",
-    "insight/insight-2",
-    "insight/insight-6",
-    "insight/insight-12",
-    "notecast/episode-14",
-    "episodes/episode-154",
-    "episodes/episode-155",
-    "insight/insight-43",
-    "notecast/episode-34",
-    "notecast/episode-35",
-    "insight/insight-51",
-    "insight/insight-60",
-    "metanotes/meta-22",
-    "sharehub/share-53",
-    "sharehub/share-58",
-    "sharehub/share-59",
-    "chairside/chairside-73"
    ]
   },
   {
@@ -3942,6 +3944,42 @@
    ]
   },
   {
+   "key": "ارتباط_با_لابراتوار",
+   "tag": "#ارتباط_با_لابراتوار",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "انتقال اطلاعاتی که تکنسین برای ساخت کار لازم دارد و خودش نمی‌تواند در بیمار ببیند، مثل رنگ، شفافیت، لکه‌ها و ویژگی‌های سطح دندان، از طریق عکس، نوشته یا مرجع مشترک.",
+   "use_when": "مقاله توضیح دهد چه اطلاعاتی و چطور باید از مطب به لابراتوار برسد.",
+   "aliases": [
+    "lab communication",
+    "laboratory communication",
+    "shade communication",
+    "ارتباط با تکنسین",
+    "ارسال رنگ به لابراتوار",
+    "dentist technician communication",
+    "ارتباط دندانپزشک و لابراتوار",
+    "ارتباط با لابراتور"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 13,
+   "content_ids": [
+    "sharehub/share-26",
+    "insight/insight-101",
+    "insight/insight-103",
+    "sharehub/share-47",
+    "insight/insight-108",
+    "insight/insight-113",
+    "sharehub/share-55",
+    "sharehub/share-65",
+    "metanotes/meta-26",
+    "insight/insight-125",
+    "insight/insight-126",
+    "insight/insight-128",
+    "insight/insight-129"
+   ]
+  },
+  {
    "key": "افتادن_روکش",
    "tag": "#افتادن_روکش",
    "domain": "clinical",
@@ -4303,41 +4341,6 @@
    ]
   },
   {
-   "key": "ارتباط_با_لابراتوار",
-   "tag": "#ارتباط_با_لابراتوار",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "انتقال اطلاعاتی که تکنسین برای ساخت کار لازم دارد و خودش نمی‌تواند در بیمار ببیند، مثل رنگ، شفافیت، لکه‌ها و ویژگی‌های سطح دندان، از طریق عکس، نوشته یا مرجع مشترک.",
-   "use_when": "مقاله توضیح دهد چه اطلاعاتی و چطور باید از مطب به لابراتوار برسد.",
-   "aliases": [
-    "lab communication",
-    "laboratory communication",
-    "shade communication",
-    "ارتباط با تکنسین",
-    "ارسال رنگ به لابراتوار",
-    "dentist technician communication",
-    "ارتباط دندانپزشک و لابراتوار",
-    "ارتباط با لابراتور"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 12,
-   "content_ids": [
-    "sharehub/share-26",
-    "insight/insight-101",
-    "insight/insight-103",
-    "sharehub/share-47",
-    "insight/insight-108",
-    "insight/insight-113",
-    "sharehub/share-55",
-    "sharehub/share-65",
-    "metanotes/meta-26",
-    "insight/insight-125",
-    "insight/insight-126",
-    "insight/insight-128"
-   ]
-  },
-  {
    "key": "انتخاب_shade",
    "tag": "#انتخاب_shade",
    "domain": "clinical",
@@ -4372,6 +4375,45 @@
     "insight/insight-98",
     "insight/insight-107",
     "sharehub/share-65"
+   ]
+  },
+  {
+   "key": "بازسازی_کامل_دهان",
+   "tag": "#بازسازی_کامل_دهان",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "Full mouth rehabilitation — بازسازی همه‌ی دندان‌ها در یک طرح واحد.",
+   "use_when": "مقاله تصمیمش را در مقیاس کل دهان بگیرد، نه یک دندان.",
+   "aliases": [
+    "فول ماوس",
+    "ریهبیلیتیشن دهان",
+    "Full Mouth Rehabilitation",
+    "full mouth reconstruction",
+    "fmr",
+    "بازسازی کل دهان",
+    "بازسازی تمام دهان"
+   ],
+   "variants": [
+    "#FullMouthRehabilitation",
+    "#Full_Mouth_Rehabilitation"
+   ],
+   "co_tags": [
+    "#Full_Mouth_Rehabilitation"
+   ],
+   "count": 12,
+   "content_ids": [
+    "episodes/episode-131",
+    "insight/insight-2",
+    "insight/insight-21",
+    "episodes/episode-155",
+    "metanotes/meta-17",
+    "insight/insight-60",
+    "insight/insight-87",
+    "insight/insight-95",
+    "sharehub/share-36",
+    "chairside/chairside-64",
+    "chairside/chairside-73",
+    "insight/insight-129"
    ]
   },
   {
@@ -4615,44 +4657,6 @@
     "sharehub/share-32",
     "sharehub/share-41",
     "insight/insight-115"
-   ]
-  },
-  {
-   "key": "بازسازی_کامل_دهان",
-   "tag": "#بازسازی_کامل_دهان",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "Full mouth rehabilitation — بازسازی همه‌ی دندان‌ها در یک طرح واحد.",
-   "use_when": "مقاله تصمیمش را در مقیاس کل دهان بگیرد، نه یک دندان.",
-   "aliases": [
-    "فول ماوس",
-    "ریهبیلیتیشن دهان",
-    "Full Mouth Rehabilitation",
-    "full mouth reconstruction",
-    "fmr",
-    "بازسازی کل دهان",
-    "بازسازی تمام دهان"
-   ],
-   "variants": [
-    "#FullMouthRehabilitation",
-    "#Full_Mouth_Rehabilitation"
-   ],
-   "co_tags": [
-    "#Full_Mouth_Rehabilitation"
-   ],
-   "count": 11,
-   "content_ids": [
-    "episodes/episode-131",
-    "insight/insight-2",
-    "insight/insight-21",
-    "episodes/episode-155",
-    "metanotes/meta-17",
-    "insight/insight-60",
-    "insight/insight-87",
-    "insight/insight-95",
-    "sharehub/share-36",
-    "chairside/chairside-64",
-    "chairside/chairside-73"
    ]
   },
   {
@@ -6667,6 +6671,40 @@
    ]
   },
   {
+   "key": "ثبت_رابطه",
+   "tag": "#ثبت_رابطه",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "ثبتِ رابطه‌ی فکین.",
+   "use_when": "مقاله روش یا خطای ثبت رابطه را بررسی کند.",
+   "aliases": [
+    "bite registration",
+    "ثبت اکلوژن",
+    "رکورد گیری",
+    "ثبت رابطه فکین",
+    "jaw relation record",
+    "interocclusal record",
+    "بایت رجیستریشن",
+    "ثبت بایت",
+    "بایت گیری",
+    "رکورد بایت",
+    "ثبت روابط فکی",
+    "ثبت رابطه فکی"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "insight/insight-2",
+    "metanotes/meta-16",
+    "insight/insight-60",
+    "sharehub/share-47",
+    "sharehub/share-59",
+    "insight/insight-125",
+    "insight/insight-129"
+   ]
+  },
+  {
    "key": "جستجوپذیری_محتوا",
    "tag": "#جستجوپذیری_محتوا",
    "domain": "web",
@@ -7655,39 +7693,6 @@
     "dentai/dentai-31",
     "insight/insight-82",
     "notecast/episode-45"
-   ]
-  },
-  {
-   "key": "ثبت_رابطه",
-   "tag": "#ثبت_رابطه",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "ثبتِ رابطه‌ی فکین.",
-   "use_when": "مقاله روش یا خطای ثبت رابطه را بررسی کند.",
-   "aliases": [
-    "bite registration",
-    "ثبت اکلوژن",
-    "رکورد گیری",
-    "ثبت رابطه فکین",
-    "jaw relation record",
-    "interocclusal record",
-    "بایت رجیستریشن",
-    "ثبت بایت",
-    "بایت گیری",
-    "رکورد بایت",
-    "ثبت روابط فکی",
-    "ثبت رابطه فکی"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "insight/insight-2",
-    "metanotes/meta-16",
-    "insight/insight-60",
-    "sharehub/share-47",
-    "sharehub/share-59",
-    "insight/insight-125"
    ]
   },
   {
@@ -14911,6 +14916,29 @@
    ]
   },
   {
+   "key": "رجیستریشن_دیجیتال",
+   "tag": "#رجیستریشن_دیجیتال",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "ثبت رابطه با اسکنر، و ترتیبی که دقتش را تعیین می‌کند.",
+   "use_when": "مقاله درباره‌ی همین روش دیجیتال باشد.",
+   "aliases": [
+    "digital registration",
+    "رجیستری دیجیتال",
+    "ثبت رابطه دیجیتال",
+    "digital bite registration",
+    "bite scan",
+    "اسکن بایت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "metanotes/meta-16",
+    "insight/insight-129"
+   ]
+  },
+  {
    "key": "رزین_اینفیلتریشن",
    "tag": "#رزین_اینفیلتریشن",
    "domain": null,
@@ -20443,28 +20471,6 @@
    "count": 1,
    "content_ids": [
     "insight/insight-52"
-   ]
-  },
-  {
-   "key": "رجیستریشن_دیجیتال",
-   "tag": "#رجیستریشن_دیجیتال",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "ثبت رابطه با اسکنر، و ترتیبی که دقتش را تعیین می‌کند.",
-   "use_when": "مقاله درباره‌ی همین روش دیجیتال باشد.",
-   "aliases": [
-    "digital registration",
-    "رجیستری دیجیتال",
-    "ثبت رابطه دیجیتال",
-    "digital bite registration",
-    "bite scan",
-    "اسکن بایت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "metanotes/meta-16"
    ]
   },
   {
