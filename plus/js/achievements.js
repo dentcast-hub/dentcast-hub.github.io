@@ -1,6 +1,6 @@
-import { el, faNum } from './util.js?v=277';
-import { api } from './api.js?v=277';
-import { openSheet, closeSheet } from './sheet.js?v=277';
+import { el, faNum } from './util.js?v=278';
+import { api } from './api.js?v=278';
+import { openSheet, closeSheet } from './sheet.js?v=278';
 
 /**
  * The profile's «افتخارات» section: two league medals and the badge wall.

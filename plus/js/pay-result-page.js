@@ -9,11 +9,11 @@
 // gateway did not answer, the payment stays pending and this page says so
 // plainly, because telling someone who has just been charged that their payment
 // failed is the single worst thing this flow can do.
-import { el } from './util.js?v=277';
-import { api, currentUser } from './api.js?v=277';
-import { registerSW } from './pwa.js?v=277';
-import { wirePageBack } from './page-back.js?v=277';
-import { paymentsNeedIrHost, paymentsIrUrl } from './config.js?v=277';
+import { el } from './util.js?v=278';
+import { api, currentUser } from './api.js?v=278';
+import { registerSW } from './pwa.js?v=278';
+import { wirePageBack } from './page-back.js?v=278';
+import { paymentsNeedIrHost, paymentsIrUrl } from './config.js?v=278';
 
 const FA_DIGITS = '۰۱۲۳۴۵۶۷۸۹';
 const toFa = (s) => String(s).replace(/\d/g, (d) => FA_DIGITS[Number(d)]);
