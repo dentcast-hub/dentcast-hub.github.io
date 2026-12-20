@@ -1,6 +1,6 @@
-import { el, faNum } from './util.js?v=278';
-import { api } from './api.js?v=278';
-import { sameMirrorUrl } from './config.js?v=278';
+import { el, faNum } from './util.js?v=279';
+import { api } from './api.js?v=279';
+import { sameMirrorUrl } from './config.js?v=279';
 
 /**
  * اطلاعیه — the in-app inbox, opened from the account menu.

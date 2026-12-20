@@ -1,14 +1,14 @@
 // Controller for the standalone /plus/profile.html page. Renders the same
 // profile the header overlay uses. Requires login.
-import { currentUser, meStatus } from './api.js?v=278';
-import { unreachableGate } from './premium-cta.js?v=278';
-import { openLoginModal } from './login-modal.js?v=278';
-import { renderProfile } from './profile.js?v=278';
-import { el } from './util.js?v=278';
-import { openSheet } from './sheet.js?v=278';
-import { certificateTerms } from './certificate-terms.js?v=278';
-import { registerSW } from './pwa.js?v=278';
-import { wirePageBack } from './page-back.js?v=278';
+import { currentUser, meStatus } from './api.js?v=279';
+import { unreachableGate } from './premium-cta.js?v=279';
+import { openLoginModal } from './login-modal.js?v=279';
+import { renderProfile } from './profile.js?v=279';
+import { el } from './util.js?v=279';
+import { openSheet } from './sheet.js?v=279';
+import { certificateTerms } from './certificate-terms.js?v=279';
+import { registerSW } from './pwa.js?v=279';
+import { wirePageBack } from './page-back.js?v=279';
 
 /**
  * A GATE THAT SAYS WHAT IS BEHIND THE DOOR.

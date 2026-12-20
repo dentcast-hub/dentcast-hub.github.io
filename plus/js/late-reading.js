@@ -1,4 +1,4 @@
-import { currentUser, meStatus } from './api.js?v=278';
+import { currentUser, meStatus } from './api.js?v=279';
 
 // Late start for the reading tracker (plus.js setupWorkbench).
 //
