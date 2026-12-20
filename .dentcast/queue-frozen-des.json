@@ -1289,5 +1289,23 @@
       ],
       "dropped": []
     }
+  },
+  "sharehub/share-80": {
+    "queue_ref": "queue/58-sharehub-tilted-implant-angled-multiunit",
+    "record_sha256": "e69592e416cac26f52fddba8b4fff85905539dbf0bfcc2d54099c8e5f64caf22",
+    "installed_at": "2026-12-20",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }
