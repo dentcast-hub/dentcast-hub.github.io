@@ -550,7 +550,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 76,
+   "count": 77,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -627,7 +627,8 @@
     "chairside/chairside-77",
     "chairside/chairside-78",
     "chairside/chairside-79",
-    "chairside/chairside-80"
+    "chairside/chairside-80",
+    "chairside/chairside-81"
    ]
   },
   {
@@ -741,7 +742,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 65,
+   "count": 66,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -807,7 +808,8 @@
     "chairside/chairside-77",
     "chairside/chairside-78",
     "chairside/chairside-79",
-    "chairside/chairside-80"
+    "chairside/chairside-80",
+    "chairside/chairside-81"
    ]
   },
   {
@@ -3316,6 +3318,56 @@
    ]
   },
   {
+   "key": "فضای_رستوریتیو",
+   "tag": "#فضای_رستوریتیو",
+   "domain": null,
+   "words": 2,
+   "definition": "فضای عمودیِ لازم برای بازسازی.",
+   "use_when": "مقاله کمبود یا اشغالِ این فضا را مسئله بداند.",
+   "aliases": [
+    "فضای بازسازی",
+    "restorative space",
+    "فضای پروتزی",
+    "فضای بین فکی",
+    "interocclusal space",
+    "کمبود فضای عمودی",
+    "فضای عمودی کم",
+    "فضای عمودی",
+    "فضای اینتراکلوزال",
+    "فضای بین اکلوزالی",
+    "فضای اکلوزالی",
+    "کمبود فضای بازسازی",
+    "interocclusal clearance",
+    "prosthetic space",
+    "crown height space",
+    "interarch space",
+    "فضای ترمیمی"
+   ],
+   "variants": [
+    "#کمبود_فضای_عمودی"
+   ],
+   "co_tags": [],
+   "count": 16,
+   "content_ids": [
+    "insight/insight-6",
+    "insight/insight-10",
+    "insight/insight-19",
+    "insight/insight-43",
+    "notecast/episode-34",
+    "insight/insight-46",
+    "chairside/chairside-19",
+    "insight/insight-57",
+    "chairside/chairside-31",
+    "insight/insight-78",
+    "sharehub/share-53",
+    "sharehub/share-58",
+    "chairside/chairside-64",
+    "chairside/chairside-72",
+    "chairside/chairside-78",
+    "chairside/chairside-81"
+   ]
+  },
+  {
    "key": "قالبگیری",
    "tag": "#قالبگیری",
    "domain": "clinical",
@@ -3590,55 +3642,6 @@
    ]
   },
   {
-   "key": "فضای_رستوریتیو",
-   "tag": "#فضای_رستوریتیو",
-   "domain": null,
-   "words": 2,
-   "definition": "فضای عمودیِ لازم برای بازسازی.",
-   "use_when": "مقاله کمبود یا اشغالِ این فضا را مسئله بداند.",
-   "aliases": [
-    "فضای بازسازی",
-    "restorative space",
-    "فضای پروتزی",
-    "فضای بین فکی",
-    "interocclusal space",
-    "کمبود فضای عمودی",
-    "فضای عمودی کم",
-    "فضای عمودی",
-    "فضای اینتراکلوزال",
-    "فضای بین اکلوزالی",
-    "فضای اکلوزالی",
-    "کمبود فضای بازسازی",
-    "interocclusal clearance",
-    "prosthetic space",
-    "crown height space",
-    "interarch space",
-    "فضای ترمیمی"
-   ],
-   "variants": [
-    "#کمبود_فضای_عمودی"
-   ],
-   "co_tags": [],
-   "count": 15,
-   "content_ids": [
-    "insight/insight-6",
-    "insight/insight-10",
-    "insight/insight-19",
-    "insight/insight-43",
-    "notecast/episode-34",
-    "insight/insight-46",
-    "chairside/chairside-19",
-    "insight/insight-57",
-    "chairside/chairside-31",
-    "insight/insight-78",
-    "sharehub/share-53",
-    "sharehub/share-58",
-    "chairside/chairside-64",
-    "chairside/chairside-72",
-    "chairside/chairside-78"
-   ]
-  },
-  {
    "key": "فینیش_لاین",
    "tag": "#فینیش_لاین",
    "domain": "clinical",
@@ -3744,6 +3747,44 @@
     "notecast/episode-6",
     "dentai/dentai-8",
     "dentai/dentai-16"
+   ]
+  },
+  {
+   "key": "افزایش_vd",
+   "tag": "#افزایش_VD",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "بالا بردن بعد عمودی — تصمیمی که فضا می‌سازد و همزمان ریسک می‌آورد.",
+   "use_when": "مقاله درباره‌ی خودِ افزایش VD تصمیم بگیرد: اندیکاسیون، مقدار، یا ریسک.",
+   "aliases": [
+    "بالا بردن بعد عمودی",
+    "افزایش بعد عمودی",
+    "افزایش دایمنشن عمودی",
+    "افزایش ورتیکال",
+    "افزایش ارتفاع عمودی",
+    "افزایش vdo",
+    "increasing vdo",
+    "bite raising",
+    "بایت ریزینگ"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 14,
+   "content_ids": [
+    "episodes/episode-14",
+    "episodes/episode-34",
+    "episodes/episode-35",
+    "insight/insight-12",
+    "notecast/episode-14",
+    "episodes/episode-154",
+    "episodes/episode-155",
+    "insight/insight-43",
+    "notecast/episode-35",
+    "insight/insight-77",
+    "insight/insight-88",
+    "sharehub/share-58",
+    "sharehub/share-59",
+    "chairside/chairside-81"
    ]
   },
   {
@@ -4062,43 +4103,6 @@
     "insight/insight-85",
     "insight/insight-86",
     "chairside/chairside-47"
-   ]
-  },
-  {
-   "key": "افزایش_vd",
-   "tag": "#افزایش_VD",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "بالا بردن بعد عمودی — تصمیمی که فضا می‌سازد و همزمان ریسک می‌آورد.",
-   "use_when": "مقاله درباره‌ی خودِ افزایش VD تصمیم بگیرد: اندیکاسیون، مقدار، یا ریسک.",
-   "aliases": [
-    "بالا بردن بعد عمودی",
-    "افزایش بعد عمودی",
-    "افزایش دایمنشن عمودی",
-    "افزایش ورتیکال",
-    "افزایش ارتفاع عمودی",
-    "افزایش vdo",
-    "increasing vdo",
-    "bite raising",
-    "بایت ریزینگ"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 13,
-   "content_ids": [
-    "episodes/episode-14",
-    "episodes/episode-34",
-    "episodes/episode-35",
-    "insight/insight-12",
-    "notecast/episode-14",
-    "episodes/episode-154",
-    "episodes/episode-155",
-    "insight/insight-43",
-    "notecast/episode-35",
-    "insight/insight-77",
-    "insight/insight-88",
-    "sharehub/share-58",
-    "sharehub/share-59"
    ]
   },
   {
@@ -6202,6 +6206,44 @@
    ]
   },
   {
+   "key": "پوزیشن_ایمپلنت",
+   "tag": "#پوزیشن_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "موقعیت سه‌بعدی فیکسچر در استخوان — عمق، زاویه و جهت.",
+   "use_when": "مقاله درباره‌ی جایگذاری و پیامدهای پوزیشن تصمیم بگیرد.",
+   "aliases": [
+    "موقعیت ایمپلنت",
+    "جای گذاری سه بعدی",
+    "3D Implant Positioning",
+    "implant position",
+    "موقعیت فیکسچر",
+    "موقعیت سه بعدی ایمپلنت",
+    "پوزیشن سه بعدی ایمپلنت",
+    "پوزیشنینگ ایمپلنت",
+    "جایگذاری سه بعدی ایمپلنت",
+    "three dimensional implant position"
+   ],
+   "variants": [
+    "#3DImplantPositioning",
+    "#3D_Implant_Positioning"
+   ],
+   "co_tags": [
+    "#3D_Implant_Positioning"
+   ],
+   "count": 8,
+   "content_ids": [
+    "sharehub/share-3",
+    "chairside/chairside-10",
+    "episodes/episode-157",
+    "sharehub/share-45",
+    "sharehub/share-71",
+    "sharehub/share-72",
+    "chairside/chairside-79",
+    "chairside/chairside-81"
+   ]
+  },
+  {
    "key": "پوسیدگی",
    "tag": "#پوسیدگی",
    "domain": "clinical",
@@ -6766,6 +6808,39 @@
    ]
   },
   {
+   "key": "تیتانیوم_بیس",
+   "tag": "#تیتانیوم_بیس",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "Ti-Base — پایه‌ی تیتانیومیِ پیش‌ساخته که مزوستراکچرِ سرامیکی روی آن سمان می‌شود؛ اتصالِ فلز-ایمپلنت و زیباییِ سرامیک را جمع می‌کند.",
+   "use_when": "مقاله Ti-Base را انتخاب، مقایسه یا کاربردش را موضوع داشته باشد.",
+   "aliases": [
+    "ti base",
+    "ti-base",
+    "تیتانیوم بیس",
+    "تای بیس",
+    "tibase",
+    "titanium base",
+    "تی بیس",
+    "تایتانیوم بیس",
+    "تی آی بیس"
+   ],
+   "variants": [
+    "#TiBase"
+   ],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "episodes/episode-103",
+    "episodes/episode-104",
+    "episodes/episode-105",
+    "episodes/episode-106",
+    "insight/insight-10",
+    "insight/insight-31",
+    "chairside/chairside-81"
+   ]
+  },
+  {
    "key": "ثبت_رابطه",
    "tag": "#ثبت_رابطه",
    "domain": "clinical",
@@ -7244,43 +7319,6 @@
    ]
   },
   {
-   "key": "پوزیشن_ایمپلنت",
-   "tag": "#پوزیشن_ایمپلنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "موقعیت سه‌بعدی فیکسچر در استخوان — عمق، زاویه و جهت.",
-   "use_when": "مقاله درباره‌ی جایگذاری و پیامدهای پوزیشن تصمیم بگیرد.",
-   "aliases": [
-    "موقعیت ایمپلنت",
-    "جای گذاری سه بعدی",
-    "3D Implant Positioning",
-    "implant position",
-    "موقعیت فیکسچر",
-    "موقعیت سه بعدی ایمپلنت",
-    "پوزیشن سه بعدی ایمپلنت",
-    "پوزیشنینگ ایمپلنت",
-    "جایگذاری سه بعدی ایمپلنت",
-    "three dimensional implant position"
-   ],
-   "variants": [
-    "#3DImplantPositioning",
-    "#3D_Implant_Positioning"
-   ],
-   "co_tags": [
-    "#3D_Implant_Positioning"
-   ],
-   "count": 7,
-   "content_ids": [
-    "sharehub/share-3",
-    "chairside/chairside-10",
-    "episodes/episode-157",
-    "sharehub/share-45",
-    "sharehub/share-71",
-    "sharehub/share-72",
-    "chairside/chairside-79"
-   ]
-  },
-  {
    "key": "کانتکت_پروگزیمال",
    "tag": "#کانتکت_پروگزیمال",
    "domain": "clinical",
@@ -7639,38 +7677,6 @@
     "insight/insight-22",
     "insight/insight-48",
     "insight/insight-82"
-   ]
-  },
-  {
-   "key": "تیتانیوم_بیس",
-   "tag": "#تیتانیوم_بیس",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "Ti-Base — پایه‌ی تیتانیومیِ پیش‌ساخته که مزوستراکچرِ سرامیکی روی آن سمان می‌شود؛ اتصالِ فلز-ایمپلنت و زیباییِ سرامیک را جمع می‌کند.",
-   "use_when": "مقاله Ti-Base را انتخاب، مقایسه یا کاربردش را موضوع داشته باشد.",
-   "aliases": [
-    "ti base",
-    "ti-base",
-    "تیتانیوم بیس",
-    "تای بیس",
-    "tibase",
-    "titanium base",
-    "تی بیس",
-    "تایتانیوم بیس",
-    "تی آی بیس"
-   ],
-   "variants": [
-    "#TiBase"
-   ],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "episodes/episode-103",
-    "episodes/episode-104",
-    "episodes/episode-105",
-    "episodes/episode-106",
-    "insight/insight-10",
-    "insight/insight-31"
    ]
   },
   {
@@ -10210,6 +10216,31 @@
    ]
   },
   {
+   "key": "دیپ_بایت",
+   "tag": "#دیپ_بایت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "همپوشانیِ عمودیِ زیادِ قدامی که فضای رستوریتیو را می‌بندد.",
+   "use_when": "مقاله دیپ‌بایت را محدودیتِ فضا بداند.",
+   "aliases": [
+    "deep bite",
+    "بایت عمیق",
+    "اوربایت عمیق",
+    "دیپ بایت شدید",
+    "deep overbite",
+    "دیپ اوربایت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "insight/insight-10",
+    "insight/insight-66",
+    "chairside/chairside-44",
+    "chairside/chairside-81"
+   ]
+  },
+  {
    "key": "رابردم",
    "tag": "#رابردم",
    "domain": "clinical",
@@ -11944,6 +11975,31 @@
    ]
   },
   {
+   "key": "جایگذاری_ایمپلنت",
+   "tag": "#جایگذاری_ایمپلنت",
+   "domain": null,
+   "words": 2,
+   "definition": "عمق، زاویه و موقعیتِ قرار دادن فیکسچر.",
+   "use_when": "مقاله خطای جایگذاری را عاملِ مشکلِ پروتزی بداند.",
+   "aliases": [
+    "قرارگیری ایمپلنت",
+    "پوزیشن فیکسچر",
+    "عمق ایمپلنت",
+    "قرار دادن ایمپلنت",
+    "جاگذاری ایمپلنت",
+    "جایگزاری ایمپلنت",
+    "جایگذاری فیکسچر"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "chairside/chairside-10",
+    "insight/insight-78",
+    "chairside/chairside-81"
+   ]
+  },
+  {
    "key": "جمینای",
    "tag": "#جمینای",
    "domain": "ai",
@@ -12155,30 +12211,6 @@
     "sharehub/share-7",
     "sharehub/share-13",
     "sharehub/share-16"
-   ]
-  },
-  {
-   "key": "دیپ_بایت",
-   "tag": "#دیپ_بایت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "همپوشانیِ عمودیِ زیادِ قدامی که فضای رستوریتیو را می‌بندد.",
-   "use_when": "مقاله دیپ‌بایت را محدودیتِ فضا بداند.",
-   "aliases": [
-    "deep bite",
-    "بایت عمیق",
-    "اوربایت عمیق",
-    "دیپ بایت شدید",
-    "deep overbite",
-    "دیپ اوربایت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "insight/insight-10",
-    "insight/insight-66",
-    "chairside/chairside-44"
    ]
   },
   {
@@ -14472,30 +14504,6 @@
    "content_ids": [
     "dentcast-plus/video-4",
     "dentcast-plus/video-5"
-   ]
-  },
-  {
-   "key": "جایگذاری_ایمپلنت",
-   "tag": "#جایگذاری_ایمپلنت",
-   "domain": null,
-   "words": 2,
-   "definition": "عمق، زاویه و موقعیتِ قرار دادن فیکسچر.",
-   "use_when": "مقاله خطای جایگذاری را عاملِ مشکلِ پروتزی بداند.",
-   "aliases": [
-    "قرارگیری ایمپلنت",
-    "پوزیشن فیکسچر",
-    "عمق ایمپلنت",
-    "قرار دادن ایمپلنت",
-    "جاگذاری ایمپلنت",
-    "جایگزاری ایمپلنت",
-    "جایگذاری فیکسچر"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "chairside/chairside-10",
-    "insight/insight-78"
    ]
   },
   {
