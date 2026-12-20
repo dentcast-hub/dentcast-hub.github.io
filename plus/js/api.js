@@ -1,5 +1,5 @@
 // DentCast Plus API client. Health-checked base with failover, cookie sessions.
-import * as CFG from './config.js?v=278';
+import * as CFG from './config.js?v=279';
 
 const API_BASES = CFG.API_BASES;
 

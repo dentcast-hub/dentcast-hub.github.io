@@ -1,13 +1,13 @@
 // /plus/highlights.html — the premium highlight library. Same gate shape as
 // collections.html / cards.html / pathways.html: anonymous -> login, free ->
 // premium upsell, premium -> the real view.
-import { el } from './util.js?v=278';
-import { premiumCta, lapsedNote, guestPremiumExtras, unreachableGate } from './premium-cta.js?v=278';
-import { currentUser, meStatus } from './api.js?v=278';
-import { openLoginModal } from './login-modal.js?v=278';
-import { renderHighlightLibrary } from './highlights.js?v=278';
-import { registerSW } from './pwa.js?v=278';
-import { wirePageBack } from './page-back.js?v=278';
+import { el } from './util.js?v=279';
+import { premiumCta, lapsedNote, guestPremiumExtras, unreachableGate } from './premium-cta.js?v=279';
+import { currentUser, meStatus } from './api.js?v=279';
+import { openLoginModal } from './login-modal.js?v=279';
+import { renderHighlightLibrary } from './highlights.js?v=279';
+import { registerSW } from './pwa.js?v=279';
+import { wirePageBack } from './page-back.js?v=279';
 
 function upsellGate(root, me) {
   root.replaceChildren(el('div', { class: 'dcp-gate' }, [

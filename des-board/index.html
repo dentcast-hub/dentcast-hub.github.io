@@ -339,15 +339,15 @@ a{color:inherit}
 
 </main>
 
-<script src="/global-search.js?v=33"></script>
+<script src="/global-search.js?v=34"></script>
 <script src="/global-search-ui.js?v=5"></script>
-<script src="/dc-nav.js?v=383" defer></script>
+<script src="/dc-nav.js?v=384" defer></script>
 <!-- The ?v= is not decoration: the module carries its own stamp onto the two
      catalogs it fetches (ASSET_V in desboard-page.js), so one bump invalidates
      the code and the data together. Managed by tools/asset_version.py, which
      reads stamped paths out of the page text — an inline import counts. -->
 <script type="module">
-  import { initDesBoard } from '/plus/js/desboard-page.js?v=50';
+  import { initDesBoard } from '/plus/js/desboard-page.js?v=51';
   initDesBoard(document.getElementById('dbRoot'));
 </script>
 
