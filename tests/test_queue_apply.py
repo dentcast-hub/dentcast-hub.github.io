@@ -530,15 +530,17 @@ class LinkerAndTemplateTests(unittest.TestCase):
             self.assertFalse(f"chairside-{tpl}.html" in page, lang)
 
     def test_probe_matches_the_builder(self):
-        """presentation_lint probes the newest visit before Push 2 (chairside-81 closed
-        its last box right on the disclaimer and the contract test went red after
+        """presentation_lint probes each section's newest page before Push 2 (chairside-81
+        closed its last box right on the disclaimer and the contract test went red after
         delivery 3, when the page could no longer change)."""
+        for cat in qa.CATEGORIES:
+            prev = qa.next_number(cat)[1]
+            self.assertIsNone(qa.probe_template(cat, prev), cat)
         prev = qa.next_number("chairside")[1]
-        self.assertIsNone(qa.probe_chairside_template(prev))
         real = qa.read_template
         try:
             qa.read_template = lambda rel: real(rel).replace('<p class="dc-disclaimer">', '<p class="x">')
-            self.assertIn("TEMPLATE_REGION", qa.probe_chairside_template(prev))
+            self.assertIn("TEMPLATE_REGION", qa.probe_template("chairside", prev))
         finally:
             qa.read_template = real
 

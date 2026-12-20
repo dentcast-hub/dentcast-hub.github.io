@@ -294,21 +294,22 @@ def layered_pages():
 
 
 def queue_template_problem(p):
-    """The newest Persian visit is the publish queue's clone template, and the contract
-    tests build from it; a page the builder cannot clone turns every later PR red, and
-    after delivery 3 the page can no longer change. So probe it before Push 2."""
-    m = re.fullmatch(r"chairside-(\d+)\.html", p.name)
-    if not m or p.parent != ROOT / "chairside":
-        return None
-    n = int(m.group(1))
-    newest = max(int(k.group(1)) for f in p.parent.glob("chairside-*.html")
-                 if (k := re.fullmatch(r"chairside-(\d+)\.html", f.name)))
-    if n != newest:
-        return None
+    """The newest Persian page of each queue section is the publish queue's clone
+    template (and, for a visit, what the contract tests build from); a page the builder
+    cannot clone blocks the next queue item or turns every later PR red, and after
+    delivery 3 the page can no longer change. So probe it before Push 2."""
     import queue_apply as qa
-    problem = qa.probe_chairside_template(n)
-    return problem and (problem + " (the publish queue clones the newest visit: give the page the "
-                        "canonical shape, blank line after the toggle and before the disclaimer)")
+    for cat, c in qa.CATEGORIES.items():
+        m = re.fullmatch(re.escape(c["stem"]) + r"(\d+)\.html", p.name)
+        if m and p.parent == ROOT / c["dir"]:
+            break
+    else:
+        return None
+    if int(m.group(1)) != qa.next_number(cat)[1]:
+        return None
+    problem = qa.probe_template(cat, int(m.group(1)))
+    return problem and (problem + f" (the publish queue clones the newest {cat} page: give this page the "
+                        "same structure as the previous one)")
 
 
 def main(argv=None):
