@@ -2,8 +2,9 @@
  * /admin «برگه‌های پایین صفحه» — the bottom sheets of spot.js (`dc-sheet`).
  * One ordered list: the order is the priority, at most one sheet opens per
  * page. Nothing changes on the site until «ذخیره»; «برگشتن به فهرست خود سایت»
- * resumes the published `sheets` of spot/spot-config.json. A sheet is never
- * deleted from here, only switched off (spot rule: nothing is thrown away).
+ * resumes the published `sheets` of spot/spot-config.json. ✕ removes a sheet
+ * from the list (founder's ask: a sheet made by mistake has to be removable);
+ * like every other change it reaches the site only with «ذخیره».
  */
 export function renderSpotSheets(): string {
   return String.raw`
@@ -22,6 +23,9 @@ export function renderSpotSheets(): string {
   .sh-form{margin-top:12px;padding:14px 16px;border:1px solid #dce4f2;border-radius:16px;background:#fff;display:grid;grid-template-columns:1fr 1fr;gap:12px}
   .sh-form[hidden]{display:none}
   .sh-form h4{grid-column:1/-1;margin:0;font-size:1.02rem}
+  .sh-f{min-width:0}
+  .sh-li button.sh-del{border-color:#f1c4c4;color:#b42318;margin-inline-start:auto}
+  @media (max-width:700px){.sh-form{grid-template-columns:1fr;padding:12px}.sh-li .sh-meta{flex-basis:100%;order:2}.sh-li label,.sh-li button{order:3}}
   .sh-f label{display:block;font-size:.82rem;color:#62779a;margin-bottom:4px}
   .sh-f input:not([type=file]):not([type=checkbox]),.sh-f textarea{width:100%;box-sizing:border-box;padding:9px 11px;border:1px solid #cfd9ea;border-radius:10px;font:inherit;background:#fff;color:#0a1a33}
   .sh-f textarea{min-height:64px;resize:vertical}
@@ -116,7 +120,14 @@ export function renderSpotSheets(): string {
         down.onclick = function () { var t = list[i + 1]; list[i + 1] = s; list[i] = t; if (cur === i) cur++; else if (cur === i + 1) cur--; dirty(true); drawList(); };
         var edit = document.createElement('button'); edit.type = 'button'; edit.textContent = 'ویرایش';
         edit.onclick = function () { openForm(i); };
-        row.append(name, meta, on, up, down, edit);
+        var del = document.createElement('button'); del.type = 'button'; del.className = 'sh-del'; del.textContent = '✕'; del.title = 'حذف از فهرست'; del.setAttribute('aria-label', 'حذف «' + (s.name || s.id) + '»');
+        del.onclick = function () {
+          if (!confirm('«' + (s.name || s.id) + '» از فهرست حذف شود؟ با «ذخیره» روی سایت هم اعمال می‌شود.')) return;
+          list.splice(i, 1);
+          if (cur === i) { cur = -1; el('sheetForm').hidden = true; } else if (cur > i) cur--;
+          dirty(true); drawList();
+        };
+        row.append(name, meta, on, up, down, edit, del);
         box.appendChild(row);
       });
     }
