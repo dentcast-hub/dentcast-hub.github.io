@@ -17,18 +17,18 @@
 //      scrolls to the mark).
 //   4. Every filter lives in the URL, so a filtered view survives a refresh,
 //      the back button, and being sent to yourself.
-import { el, faNum, debounce } from './util.js?v=277';
-import { api } from './api.js?v=277';
-import { FOLDER_EN } from './content-index.js?v=277';
-import { openCollectionPicker } from './collections.js?v=277';
-import { LABELS, PALETTE } from './config.js?v=277';
+import { el, faNum, debounce } from './util.js?v=278';
+import { api } from './api.js?v=278';
+import { FOLDER_EN } from './content-index.js?v=278';
+import { openCollectionPicker } from './collections.js?v=278';
+import { LABELS, PALETTE } from './config.js?v=278';
 import {
   foldFa, highlightHref, hlMark, noteBlock, labelChip, actionBtn, asText,
   copyToClipboard, toast, skeleton, confirmStrip, inlineEditor,
-} from './hl-view.js?v=277';
+} from './hl-view.js?v=278';
 // قطعه‌های صوتی ride in the same library: a clip is a highlight in time, so it
 // sits in its episode's group beside the caption highlights (clip-view.js).
-import { clipCard, createClipPlayer, clipAsText } from './clip-view.js?v=277';
+import { clipCard, createClipPlayer, clipAsText } from './clip-view.js?v=278';
 
 // How many article groups (or flat cards) are drawn before the "load more"
 // sentinel takes over. A library of a few thousand highlights must not build a

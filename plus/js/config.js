@@ -40,7 +40,10 @@ export const API_BASES = OVERRIDE.apiBases || defaultBases();
 // which is in the module graph: run `python3 tools/asset_version.py --bump`
 // in the same commit or returning browsers keep the old copy.
 // Manual: .dentcast/offline-publish.md
-export const STATIC_HOSTS = [];
+// ON since 2026-12-20: the API container answers Iranian IPs only, so the
+// Cloudflare Worker behind api.dentcast.org gets no answer (504). Paired with
+// the .org gate below. Back to [] once the container takes traffic from abroad.
+export const STATIC_HOSTS = ['dentcast.org'];
 
 export function staticMode() {
   if (OVERRIDE.staticMode === true) return true;
@@ -58,8 +61,17 @@ export function staticMode() {
 // only if api.dentcast.org is ever down.
 export const ORG_HOSTS = ['dentcast.org', 'www.dentcast.org'];
 
+// RE-ENABLED 2026-12-20 (api.dentcast.org down, see STATIC_HOSTS): every Plus
+// entry point on .org opens the «ادامه در dentcast.ir» notice, and a /plus/
+// page opened on .org moves to the same path on .ir at once. To retire again:
+// return false here, STATIC_HOSTS = [], asset_version.py --bump.
 export function isOrgHost() {
-  return false;
+  const h = (typeof location !== 'undefined' && location.hostname) || '';
+  return ORG_HOSTS.indexOf(h) !== -1;
+}
+
+if (isOrgHost() && location.pathname.indexOf('/plus/') === 0) {
+  location.replace(irMirrorUrl());
 }
 
 // The same path on the .ir host, so the reader is not thrown out of their
