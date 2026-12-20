@@ -1,0 +1,284 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "sharehub",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "اچ لیتیوم دی‌سیلیکات: HF با غلظت پایین یا بالا؟",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "caption_fa": {
+  "value": "آیا HF با غلظت بالاتر استحکام باند سمان رزینی به لیتیوم دی‌سیلیکات و دیگر گلس سرامیک‌ها را بیشتر می‌کند؟ مروری بر یک متاآنالیز از مطالعات آزمایشگاهی.",
+  "from": "02-عنوان-کپشن.md:9"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-emax-press-hf-etch-sem.webp",
+     "from": "03-تصاویر/تصاویر.md:8"
+    },
+    "alt_fa": {
+     "value": "تصویر SEM الگوی اچ e.max Press پس از ۲۰ ثانیه با HF ۹٫۵ درصد (چپ) و ۵ درصد (راست)",
+     "from": "03-تصاویر/تصاویر.md:9"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۱. e.max Press: HF با غلظت ۹٫۵ درصد (چپ) و ۵ درصد (راست)",
+     "from": "03-تصاویر/تصاویر.md:10"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "02",
+    "file": {
+     "value": "03-تصاویر/02-emax-cad-hf-etch-sem.webp",
+     "from": "03-تصاویر/تصاویر.md:18"
+    },
+    "alt_fa": {
+     "value": "تصویر SEM الگوی اچ e.max CAD پس از ۲۰ ثانیه با HF ۹٫۵ درصد (چپ) و ۵ درصد (راست)",
+     "from": "03-تصاویر/تصاویر.md:19"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۲. e.max CAD: HF با غلظت ۹٫۵ درصد (چپ) و ۵ درصد (راست)",
+     "from": "03-تصاویر/تصاویر.md:20"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "author-doi",
+   "label_fa": "Vitaliano Gomes de Araújo-Neto",
+   "label_en": "Vitaliano Gomes de Araújo-Neto",
+   "href": "https://doi.org/10.3290/j.jad.b4646943"
+  },
+  "from": "07-ورودی‌ها.md:28"
+ },
+ "catalog": {
+  "value": [
+   {
+    "title": "Effect of Hydrofluoric Acid Concentration on Bond Strength to Glass-Ceramics: A Systematic Review and Meta-Analysis of In-Vitro Studies",
+    "file_name": "Effect of Hydrofluoric Acid Concentration on Bond Strength to Glass-Ceramics - A Systematic Review and Meta-Analysis of In-Vitro Studies.pdf",
+    "topic": "lithium disilicate",
+    "topic_path": "lithium disilicate",
+    "type": "systematic review + meta-analysis",
+    "local_path": "",
+    "file_size": 298268,
+    "key_finding": "A systematic review and meta-analysis found that 4-5% hydrofluoric acid gave bond strength to lithium disilicate, feldspathic and leucite ceramics similar to 7-10% HF, in short-term evaluations. Aging could not be meta-analyzed because the studies were too heterogeneous.",
+    "clinical_bottom_line": "Lower-concentration (<5%) HF is a reliable etchant for adhesive bonding to glass-ceramics, with satisfactory short-term bond strength.",
+    "drive_link": "https://drive.google.com/file/d/17uVnYMlScQ8nYLErIG5EG1uNQFT5UcPB/view",
+    "status": "linked",
+    "drive_download": "https://drive.google.com/uc?export=download&id=17uVnYMlScQ8nYLErIG5EG1uNQFT5UcPB",
+    "drive_view": "https://drive.google.com/file/d/17uVnYMlScQ8nYLErIG5EG1uNQFT5UcPB/view",
+    "drive_id": "17uVnYMlScQ8nYLErIG5EG1uNQFT5UcPB",
+    "tags": [
+     "topic:lithium-disilicate",
+     "hydrofluoric-acid-etching",
+     "glass-ceramic",
+     "lithium-disilicate",
+     "leucite-reinforced-ceramic",
+     "bond-strength",
+     "resin-cement",
+     "silane",
+     "surface-treatment",
+     "in-vitro",
+     "systematic-review",
+     "meta-analysis",
+     "effect-hydrofluoric-acid-concentration-bond-strength-glass-ceramics"
+    ],
+    "name_bucket": "meaningful",
+    "semantic_tagged": true,
+    "real_title": "Effect of Hydrofluoric Acid Concentration on Bond Strength to Glass-Ceramics: A Systematic Review and Meta-Analysis of In-Vitro Studies",
+    "doi": "10.3290/j.jad.b4646943",
+    "journal": "The Journal of Adhesive Dentistry",
+    "crossref_year": 2023,
+    "subjects": [],
+    "abstract": "PURPOSE: To conduct a systematic review and meta-analysis of in-vitro bond strength to glass-ceramics using hydrofluoric acid (HF) at lower (<5%) and higher (>5%) concentrations ([HF]) to treat ceramic surfaces.\n\nMETHODS: Systematic searches were carried out in PubMed, Scopus, LILACS, and Web of Science for articles published through July 2021, and a meta-analysis was performed to estimate the combined effect by comparing the differences between the standardized means of the bond strengths of the evaluated materials.\n\nRESULTS: In total, 943 articles were found, of which 17 studies were selected for qualitative analysis and 12 for quantitative analysis. The bond strength to glass-ceramics using 4% to 5% HF did not differ from that using 7% to 10% HF for the following HF etching times and glass-ceramic materials: 20 s for lithium-disilicate (Z = 0.65, p = 0.51), 60 s for feldspathic (Z = 0.53, p = 0.60), and 60 s for leucite (Z = 0.72, p = 0.35).\n\nCONCLUSION: The lower concentration HF (<5%) etchant is a reliable surface treatment for adhesive bonding to glass-ceramics with satisfactory bond strength in short-term evaluations.",
+    "display_title": "Effect of Hydrofluoric Acid Concentration on Bond Strength to Glass-Ceramics: A Systematic Review and Meta-Analysis of In-Vitro Studies",
+    "authors": [
+     "Vitaliano Gomes de Araújo-Neto",
+     "Caio Felipe de Almeida Nobre",
+     "Mariana Itaborai Moreira Freitas",
+     "Renally Bezerra Wanderley Lima",
+     "Mario Alexandre Coelho Sinhoreti",
+     "Altair Antoninha Del Bel Cury",
+     "Marcelo Giannini"
+    ]
+   }
+  ],
+  "from": "04-منبع/کاتالوگ.json"
+ },
+ "landing_credit": {
+  "value": null,
+  "from": "default: the founder"
+ },
+ "landing_paper": {
+  "value": null,
+  "from": "07-ورودی‌ها.md: no paper-abstract line, an ordinary review row"
+ },
+ "hashtags": {
+  "value": [
+   "#مرور_منابع",
+   "#آماده_سازی_سرامیک",
+   "#اچ_سرامیک",
+   "#گلاس_سرامیک",
+   "#باندینگ_سرامیک",
+   "#قدرت_باند",
+   "#لیتیوم_دی_سیلیکات"
+  ],
+  "from": "07-ورودی‌ها.md:16"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "ceramics",
+   "subtopic": "surface-prep",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:13"
+ },
+ "pulse": {
+  "value": {
+   "text": null,
+   "link_phrase": "اچ لیتیوم دی‌سیلیکات: HF با غلظت پایین یا بالا؟"
+  },
+  "from": "07-ورودی‌ها.md:22"
+ },
+ "keywords": {
+  "value": [
+   "اچ لیتیوم دی‌سیلیکات",
+   "اسید هیدروفلوئوریک (HF)",
+   "غلظت HF",
+   "اچ گلس سرامیک",
+   "الگوی اچ",
+   "فاز شیشه‌ای سرامیک",
+   "گیر میکرومکانیکی",
+   "استحکام باند سمان رزینی",
+   "سایلن",
+   "e.max Press",
+   "e.max CAD",
+   "Aging"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "گلس سرامیک‌ها",
+    "href": "/glossary/glass-ceramics.html",
+    "from": "11-لینک‌های-گلاسری.md:12"
+   },
+   {
+    "phrase": "استحکام باند",
+    "href": "/glossary/bond-strength.html",
+    "from": "11-لینک‌های-گلاسری.md:13"
+   },
+   {
+    "phrase": "سمان رزینی",
+    "href": "/glossary/resin-cements.html",
+    "from": "11-لینک‌های-گلاسری.md:14"
+   },
+   {
+    "phrase": "فاز شیشه‌ای",
+    "href": "/glossary/glass-phase.html",
+    "from": "11-لینک‌های-گلاسری.md:15"
+   },
+   {
+    "phrase": "سایلن",
+    "href": "/glossary/silane.html",
+    "from": "11-لینک‌های-گلاسری.md:16"
+   },
+   {
+    "phrase": "لیتیوم دی‌سیلیکات",
+    "href": "/glossary/lithium-disilicate.html",
+    "from": "11-لینک‌های-گلاسری.md:17"
+   },
+   {
+    "phrase": "زیرکونیا لیتیوم سیلیکات",
+    "href": "/glossary/zls.html",
+    "from": "11-لینک‌های-گلاسری.md:18"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:8"
+ },
+ "backlinks_47": {
+  "value": [
+   {
+    "term": "glass-phase",
+    "anchor": "غلظت HF و اچ فاز گلاس",
+    "from": "11-لینک‌های-گلاسری.md:29"
+   },
+   {
+    "term": "silica-based-ceramics",
+    "anchor": "غلظت HF در اچ گلس سرامیک",
+    "from": "11-لینک‌های-گلاسری.md:30"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:25"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/notecast/episode-9.html",
+    "label": "آماده‌سازی سطحی سرامیک",
+    "from": "11-لینک‌های-گلاسری.md:41"
+   },
+   {
+    "href": "/notecast/episode-10.html",
+    "label": "نقش سایلان در باند سرامیک",
+    "from": "11-لینک‌های-گلاسری.md:42"
+   },
+   {
+    "href": "/notecast/episode-12.html",
+    "label": "پاکسازی گلاس‌سرامیک پیش از باند",
+    "from": "11-لینک‌های-گلاسری.md:43"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:37"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}

@@ -520,12 +520,12 @@
    },
    {
     "id": "u58",
-    "claim_quote": "البته HF سه درصد تغییر سطحی محدودی ایجاد می‌کند و استفاده از آن باید با احتیاط باشد.",
-    "verdict": "ALTERED",
-    "change_kind": "HEDGE_REMOVED",
+    "claim_quote": "البته HF سه درصد در ۲۰ ثانیه تغییر سطحی محدودی ایجاد می‌کند و بهتر است با احتیاط از آن استفاده شود.",
+    "verdict": "MATCHES",
+    "change_kind": null,
     "source_quote": "However, the use\nof 3% HF for 20 s should be considered with caution, because it\npromotes slight topographical changes on the ceramic sur-\nface.44",
     "source_ref": null,
-    "note": "surface-change half matches; the source's caution is «should be considered» and attached to 20 s, the page states «باید» and drops the 20 s condition"
+    "note": "both halves (slight surface change; cautious use) are stated in the same sentence; «بهتر است» is advice of the same strength as «should be considered with caution»"
    },
    {
     "id": "u59",
@@ -583,12 +583,12 @@
    },
    {
     "id": "u65",
-    "claim_quote": "در لیتیوم دی‌سیلیکات، بر اساس مطالعات آزمایشگاهی و از نظر استحکام باند کوتاه‌مدت، HF با غلظت ۴ تا ۵ درصد عملکردی مشابه غلظت‌های ۷ تا ۱۰ درصد دارد.",
-    "verdict": "ALTERED",
-    "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+    "claim_quote": "در لیتیوم دی‌سیلیکات، بر اساس مطالعات آزمایشگاهی و از نظر استحکام باند کوتاه‌مدت، HF با غلظت ۴ تا ۵ درصد با زمان اچ ۲۰ ثانیه عملکردی مشابه غلظت‌های ۷ تا ۱۰ درصد دارد.",
+    "verdict": "MATCHES",
+    "change_kind": null,
     "source_quote": "The bond strength to glass-ceramics using 4% to 5% HF did not differ from that using 7% to 10% HF for the following\nHF etching times and glass-ceramic materials: 20 s for lithium-disilicate (Z = 0.65, p = 0.51), 60 s for feldspathic (Z = 0.53,\np = 0.60), and 60 s for leucite (Z = 0.72, p = 0.35).",
     "source_ref": null,
-    "note": "the sentence naming lithium disilicate governs (F2-v step 2) and attaches the finding to 20 s etching; the page drops that condition. The general Discussion sentence naming no material is dropped from the comparison"
+    "note": "the in-vitro and short-term qualifiers narrow the claim to what the source studied; the source restates the short-term scope in its Discussion and Conclusion"
    },
    {
     "id": "u66",
@@ -610,8 +610,8 @@
    }
   ],
   "counts": {
-   "matches": 24,
-   "altered": 2,
+   "matches": 26,
+   "altered": 0,
    "reversed": 0,
    "not_in_source": 2,
    "not_assessable": 0,
@@ -619,11 +619,11 @@
    "not_a_claim": 39
   },
   "assessable": 26,
-  "fidelity_score": 96,
+  "fidelity_score": 100,
   "level": "HIGH",
   "provisional": false,
   "source_conclusion": "Based on our meta-analysis, the bond strength produced by the etching of glass-ceramics with lower HF concentrations (<5%) does not differ from that of higher HF concentrations (>5%) in short-term evaluations.",
-  "fact_fa": "از ۲۶ ادعایی که منبع به آن پرداخته‌اند، ۲۴ مورد مطابق است، ۲ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۲ جمله‌ی دیگر در منبع نیامده است.",
-  "interpretation_fa": "موارد تغییریافته یا برعکس: «البته HF سه درصد تغییر سطحی محدودی ایجاد می‌کند و …» (قاطع‌تر از منبع)؛ «در لیتیوم دی‌سیلیکات، بر اساس مطالعات آزمایشگاهی و…» (دامنه گسترده‌تر از منبع)."
+  "fact_fa": "از ۲۶ ادعایی که منبع به آن پرداخته‌اند، ۲۶ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۲ جمله‌ی دیگر در منبع نیامده است.",
+  "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
  }
 ]
