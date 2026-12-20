@@ -1347,6 +1347,50 @@ def render_metanote(md, imgs, img_url, linker, lang):
     return "\n\n".join(out)
 
 
+def probe_chairside_template(prev):
+    """Build a throwaway Persian visit from chairside-<prev>, as the queue will once that
+    page is the newest visit, and return None or the refusal/shape problem as a string.
+
+    The contract test builds from the newest visit, so a hand-published page the builder
+    cannot clone blocks every later PR; presentation_lint runs this before Push 2. The
+    page's brain entry may not exist yet at that point, so its own headline and
+    description stand in for it."""
+    import tempfile
+    item = Path(tempfile.mkdtemp()) / "90-chairside-probe"
+    item.mkdir()
+    (item / "01-متن.md").write_text("پاراگراف آغازین این ویزیت آزمایشی است.\n\nپاراگراف دوم.\n", encoding="utf-8")
+    m = {"category": "chairside", "title_fa": "عنوان آزمایشی ویزیت", "caption_fa": "کپشن آزمایشی ویزیت",
+         "title_en": "A test visit title", "caption_en": "A test visit caption", "body_en": "First paragraph.\n\nSecond.",
+         "keywords": ["کلیدواژه"], "credit": {"mode": "none"}, "images": [], "links_48": [],
+         "pillar": {"primary": "treatment-planning", "subtopic": None, "secondary": []}, "explore_49": []}
+    global template_facts
+    real = template_facts
+
+    def facts_or_page(cat, prev_n):
+        try:
+            return real(cat, prev_n)
+        except qm.QueueRefusal as r:
+            if r.code != "TEMPLATE_NOT_IN_BRAIN":
+                raise
+            cid = f"chairside/chairside-{prev_n}"
+            return cid, read_template(f"{cid}.html"), {}
+    template_facts = facts_or_page
+    try:
+        page, _, _ = build_chairside_page(prev + 1, prev, m, "2026-01-01", item, "fa")
+    except qm.QueueRefusal as r:
+        return str(r)
+    finally:
+        template_facts = real
+    page = page.replace("\r\n", "\n")
+    if not re.search(r'(?s)<a class="lang-btn".*?\n  </a>\n\n<p>', page):
+        return "TEMPLATE_SHAPE: the built page has no blank line between the toggle and the body"
+    if '\n\n  <p class="dc-disclaimer">' not in page:
+        return "TEMPLATE_SHAPE: the built page has no blank line before the disclaimer"
+    if f"chairside-{prev}.html" in page:
+        return f"TEMPLATE_RESIDUE: chairside-{prev}.html is still referenced in the built page"
+    return None
+
+
 def build_metanote_page(n, prev, m, date, item, lang="fa"):
     """metanotes/meta-<n>.html (and en/) cloned from meta-<prev>: identity
     strings, headline / alternativeHeadline / description, Persian page

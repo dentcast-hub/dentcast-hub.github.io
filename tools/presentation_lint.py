@@ -293,6 +293,24 @@ def layered_pages():
     return out
 
 
+def queue_template_problem(p):
+    """The newest Persian visit is the publish queue's clone template, and the contract
+    tests build from it; a page the builder cannot clone turns every later PR red, and
+    after delivery 3 the page can no longer change. So probe it before Push 2."""
+    m = re.fullmatch(r"chairside-(\d+)\.html", p.name)
+    if not m or p.parent != ROOT / "chairside":
+        return None
+    n = int(m.group(1))
+    newest = max(int(k.group(1)) for f in p.parent.glob("chairside-*.html")
+                 if (k := re.fullmatch(r"chairside-(\d+)\.html", f.name)))
+    if n != newest:
+        return None
+    import queue_apply as qa
+    problem = qa.probe_chairside_template(n)
+    return problem and (problem + " (the publish queue clones the newest visit: give the page the "
+                        "canonical shape, blank line after the toggle and before the disclaimer)")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("pages", nargs="*")
@@ -310,6 +328,9 @@ def main(argv=None):
                                  src.read_text(encoding="utf-8") if src is not None and src.exists() else None,
                                  paper_item=is_paper_item(p)):
             findings.append({"page": str(p.relative_to(ROOT)), "code": code, "detail": detail})
+        problem = queue_template_problem(p)
+        if problem:
+            findings.append({"page": str(p.relative_to(ROOT)), "code": "QUEUE_TEMPLATE", "detail": problem})
     print(json.dumps({"status": "clean" if not findings else "findings", "pages": len(pages),
                       "count": len(findings), "findings": findings}, ensure_ascii=False, indent=1))
     return 0 if not findings else 3
