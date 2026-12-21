@@ -90024,15 +90024,24 @@
         },
         {
           "id": "u22",
-          "claim_quote": "زیرکونیا ولی کمتر از آلیاژهای PFM منقبض می‌شود.",
-          "verdict": "ALTERED",
-          "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+          "claim_quote": "زیرکونیا ولی خیلی کمتر از آلیاژهای نوبل PFM منقبض می‌شود [۳].",
+          "verdict": "MATCHES",
+          "change_kind": null,
           "source_quote": "Leucite is not needed for thermal expansion purposes in the PFZ veneering ceramic since the thermal expansion of zirconia is much less than of dental noble metals.",
           "source_ref": "S3",
-          "note": "the source compares zirconia with dental noble metals; the claim widens the comparison to PFM alloys in general"
+          "note": "same comparison (zirconia vs dental noble metals), same direction and magnitude («much less» / «خیلی کمتر»), no hedge in either; thermal contraction on cooling restates the thermal expansion the source compares"
         },
         {
           "id": "u23",
+          "claim_quote": "(نظر دنت‌کست: این برای همه‌ی آلیاژهای رایج PFM، چه نوبل و چه بیس‌متال، درست است و فقط تیتانیوم استثناست.)",
+          "verdict": "AUTHOR_VIEW",
+          "change_kind": null,
+          "source_quote": "",
+          "source_ref": null,
+          "note": "opinion marker: نظر دنت‌کست"
+        },
+        {
+          "id": "u24",
           "claim_quote": "اگر پرسلن PFM روی زیرکونیا پخته شود، قاعده برعکس می‌شود و این بار پرسلن بیشتر از کور جمع می‌شود.",
           "verdict": "NOT_IN_SOURCE",
           "change_kind": null,
@@ -90041,7 +90050,7 @@
           "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
         },
         {
-          "id": "u24",
+          "id": "u25",
           "claim_quote": "شاید به نظر برسد این‌طوری پرسلن محکم‌تر دور کور می‌نشیند.",
           "verdict": "NOT_IN_SOURCE",
           "change_kind": null,
@@ -90050,7 +90059,7 @@
           "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
         },
         {
-          "id": "u25",
+          "id": "u26",
           "claim_quote": "ولی پرسلن می‌خواهد کوچک‌تر از اندازه‌ای شود که کورِ زیرش اجازه می‌دهد، و کور جلوی آن را می‌گیرد.",
           "verdict": "NOT_IN_SOURCE",
           "change_kind": null,
@@ -90059,7 +90068,7 @@
           "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
         },
         {
-          "id": "u26",
+          "id": "u27",
           "claim_quote": "پس در پرسلن نیروی کششی (Tensile) می‌ماند، مثل کش تنگی که دور چیزی بزرگ‌تر از خودش افتاده باشد.",
           "verdict": "NOT_IN_SOURCE",
           "change_kind": null,
@@ -90068,7 +90077,7 @@
           "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
         },
         {
-          "id": "u27",
+          "id": "u28",
           "claim_quote": "کش این کشیدگی را تحمل می‌کند، ولی پرسلن کش نمی‌آید و می‌شکند.",
           "verdict": "NOT_IN_SOURCE",
           "change_kind": null,
@@ -90077,7 +90086,7 @@
           "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
         },
         {
-          "id": "u28",
+          "id": "u29",
           "claim_quote": "نتیجه‌اش می‌تواند ترک و چیپ شدن پرسلن روی زیرکونیا باشد.",
           "verdict": "MATCHES",
           "change_kind": null,
@@ -90086,7 +90095,7 @@
           "note": "same hedge level; the source attributes these tensile stresses to cooling gradients with YZ, the page to a CTE reversal, which is the premise and is not compared"
         },
         {
-          "id": "u29",
+          "id": "u30",
           "claim_quote": "تصویر ۳. پرسلن PFM روی زیرکونیا: نیروی کششی در پرسلن و ترک.",
           "verdict": "NOT_A_CLAIM",
           "change_kind": null,
@@ -90095,7 +90104,7 @@
           "note": "figure caption, label with no predicate"
         },
         {
-          "id": "u30",
+          "id": "u31",
           "claim_quote": "انتخاب درست",
           "verdict": "NOT_A_CLAIM",
           "change_kind": null,
@@ -90104,7 +90113,7 @@
           "note": "heading only"
         },
         {
-          "id": "u31",
+          "id": "u32",
           "claim_quote": "برای اجرای این کانسپت باید پرسلنی انتخاب شود که هم برای زیرکونیا ساخته شده باشد و هم بتوان لمینیت را با آن ساخت.",
           "verdict": "MATCHES",
           "change_kind": null,
@@ -90113,7 +90122,7 @@
           "note": "instruction judged by F2-iii way 2 against a favourable reported use; the half that the porcelain is made for zirconia is not addressed (silent)"
         },
         {
-          "id": "u32",
+          "id": "u33",
           "claim_quote": "در همان گزارش موردی که اول مقاله به آن اشاره کردم هم دقیقاً همین کار انجام شده است.",
           "verdict": "MATCHES",
           "change_kind": null,
@@ -90122,7 +90131,7 @@
           "note": "that the porcelain was made for zirconia is not stated by the source (silent half)"
         },
         {
-          "id": "u33",
+          "id": "u34",
           "claim_quote": "در آن گزارش، لمینیت‌ها و لایه‌ی روی زیرکونیا هر دو با یک پرسلن، CZR نوریتاکه، ساخته شده‌اند، نه پرسلن PFM [۱].",
           "verdict": "MATCHES",
           "change_kind": null,
@@ -90131,7 +90140,7 @@
           "note": "the half 'not PFM porcelain' is not addressed (silent)"
         },
         {
-          "id": "u34",
+          "id": "u35",
           "claim_quote": "این نیاز آن‌قدر شناخته‌شده است که برایش پرسلن اختصاصی هم طراحی شده است.",
           "verdict": "NOT_IN_SOURCE",
           "change_kind": null,
@@ -90140,7 +90149,7 @@
           "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
         },
         {
-          "id": "u35",
+          "id": "u36",
           "claim_quote": "در یک اختراع ثبت‌شده در آمریکا (پتنت)، پرسلنی معرفی شده که می‌توان آن را هم روی زیرکونیا و هم روی لیتیوم دی‌سیلیکات پخت، با این هدف که رنگ این دو نوع رستوریشن کنار هم یکدست شود.",
           "verdict": "NOT_IN_SOURCE",
           "change_kind": null,
@@ -90149,7 +90158,7 @@
           "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
         },
         {
-          "id": "u36",
+          "id": "u37",
           "claim_quote": "CTE این پرسلن ۹.۰ تا ۹.۵ ppm/°C (در ۵۰۰ درجه) است [۴].",
           "verdict": "NOT_IN_SOURCE",
           "change_kind": null,
@@ -90158,7 +90167,7 @@
           "note": "no source addresses it: S1: NOT_IN_SOURCE, S2: NOT_IN_SOURCE, S3: NOT_IN_SOURCE"
         },
         {
-          "id": "u37",
+          "id": "u38",
           "claim_quote": "تصویر ۴. انتخاب درست: یک پرسلن مخصوص زیرکونیا برای هر دو.",
           "verdict": "NOT_A_CLAIM",
           "change_kind": null,
@@ -90168,21 +90177,40 @@
         }
       ],
       "counts": {
-        "matches": 15,
-        "altered": 1,
+        "matches": 16,
+        "altered": 0,
         "reversed": 0,
         "not_in_source": 13,
         "not_assessable": 0,
-        "author_view": 0,
+        "author_view": 1,
         "not_a_claim": 8
       },
       "assessable": 16,
-      "fidelity_score": 97,
+      "fidelity_score": 100,
       "level": "HIGH",
       "provisional": false,
       "source_conclusion": "[S1] Nash reports no conflicts of interest.\n[S2] ** Quantitative data from YZ-FT group was not included in the statistical analysis.\n[S3] 5 Precracks in the veneer for the PFZ system (a), (b), (c), and ((d) and (e).",
-      "fact_fa": "از ۱۶ ادعایی که منابع به آن پرداخته‌اند، ۱۵ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱۳ جمله‌ی دیگر در منابع نیامده است.",
-      "interpretation_fa": "موارد تغییریافته یا برعکس: «زیرکونیا ولی کمتر از آلیاژهای PFM منقبض می‌شود.…» (دامنه گسترده‌تر از منبع)."
+      "fact_fa": "از ۱۶ ادعایی که منابع به آن پرداخته‌اند، ۱۶ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱۳ جمله‌ی دیگر در منابع نیامده است.",
+      "interpretation_fa": "هر ادعای قابل‌بررسی با دست‌کم یکی از منابع مطابق است.",
+      "recheck": [
+        {
+          "rejudged": {
+            "S1": [
+              "u22",
+              "u23"
+            ],
+            "S2": [
+              "u22",
+              "u23"
+            ],
+            "S3": [
+              "u22",
+              "u23"
+            ]
+          },
+          "carried": 36
+        }
+      ]
     }
   }
 }
