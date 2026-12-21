@@ -1347,47 +1347,61 @@ def render_metanote(md, imgs, img_url, linker, lang):
     return "\n\n".join(out)
 
 
-def probe_chairside_template(prev):
-    """Build a throwaway Persian visit from chairside-<prev>, as the queue will once that
-    page is the newest visit, and return None or the refusal/shape problem as a string.
+def probe_template(cat, prev):
+    """Build a throwaway Persian page of `cat` from page <prev>, as the queue will once
+    that page is the section's newest, and return None or the refusal/shape problem.
 
-    The contract test builds from the newest visit, so a hand-published page the builder
-    cannot clone blocks every later PR; presentation_lint runs this before Push 2. The
+    The queue clones every new page from the section's newest page, so a hand-published
+    page the builder cannot clone blocks the next queue item (and, for a visit, the
+    contract test of every later PR); presentation_lint runs this before Push 2. The
     page's brain entry may not exist yet at that point, so its own headline and
-    description stand in for it."""
+    description stand in for it. The manifest is inert: what is probed is the
+    template, not the item."""
     import tempfile
-    item = Path(tempfile.mkdtemp()) / "90-chairside-probe"
+    c = CATEGORIES[cat]
+    n = prev + 1
+    item = Path(tempfile.mkdtemp()) / f"90-{cat}-probe"
     item.mkdir()
-    (item / "01-متن.md").write_text("پاراگراف آغازین این ویزیت آزمایشی است.\n\nپاراگراف دوم.\n", encoding="utf-8")
-    m = {"category": "chairside", "title_fa": "عنوان آزمایشی ویزیت", "caption_fa": "کپشن آزمایشی ویزیت",
-         "title_en": "A test visit title", "caption_en": "A test visit caption", "body_en": "First paragraph.\n\nSecond.",
-         "keywords": ["کلیدواژه"], "credit": {"mode": "none"}, "images": [], "links_48": [],
-         "pillar": {"primary": "treatment-planning", "subtopic": None, "secondary": []}, "explore_49": []}
+    (item / "01-متن.md").write_text("پاراگراف آغازین این مطلب آزمایشی است.\n\nپاراگراف دوم.\n", encoding="utf-8")
+    credit = ({"mode": "author-doi", "label_fa": "Author", "label_en": "Author", "href": "https://doi.org/10.1000/probe"}
+              if cat == "notecast" else {"mode": "none"})
+    m = {"category": cat, "title_fa": "عنوان آزمایشی", "caption_fa": "کپشن آزمایشی",
+         "title_en": "A test title", "caption_en": "A test caption", "body_en": "First paragraph.\n\nSecond.",
+         "keywords": ["کلیدواژه"], "keywords_fa": ["کلیدواژه"], "keywords_en": ["keyword"],
+         "alt_headline_fa": "عنوان فرعی آزمایشی", "alt_headline_en": "A test subtitle", "article_section": "آزمایش",
+         "credit": credit, "images": [], "links_48": [], "explore_49": [], "backlinks_47": [],
+         "pillar": {"primary": "treatment-planning", "subtopic": None, "secondary": []}, "_english": False}
+    if c.get("parent"):
+        m["parent_episode"] = c["parent"].format(n=n)
+    builder = {"notecast": build_notecast_page, "insight": build_insight_page, "chairside": build_chairside_page,
+               "metanote": build_metanote_page}.get(cat) or (lambda *x: build_page(cat, *x))
     global template_facts
     real = template_facts
 
-    def facts_or_page(cat, prev_n):
+    def facts_or_page(cat_, prev_n):
         try:
-            return real(cat, prev_n)
-        except qm.QueueRefusal as r:
+            return real(cat_, prev_n)
+        except QueueRefusal as r:
             if r.code != "TEMPLATE_NOT_IN_BRAIN":
                 raise
-            cid = f"chairside/chairside-{prev_n}"
+            cid = f"{CATEGORIES[cat_]['dir']}/{CATEGORIES[cat_]['stem']}{prev_n}"
             return cid, read_template(f"{cid}.html"), {}
     template_facts = facts_or_page
     try:
-        page, _, _ = build_chairside_page(prev + 1, prev, m, "2026-01-01", item, "fa")
-    except qm.QueueRefusal as r:
+        page, _, _ = builder(n, prev, m, "2026-01-01", item, "fa")
+    except QueueRefusal as r:
         return str(r)
     finally:
         template_facts = real
-    page = page.replace("\r\n", "\n")
-    if not re.search(r'(?s)<a class="lang-btn".*?\n  </a>\n\n<p>', page):
-        return "TEMPLATE_SHAPE: the built page has no blank line between the toggle and the body"
-    if '\n\n  <p class="dc-disclaimer">' not in page:
-        return "TEMPLATE_SHAPE: the built page has no blank line before the disclaimer"
-    if f"chairside-{prev}.html" in page:
-        return f"TEMPLATE_RESIDUE: chairside-{prev}.html is still referenced in the built page"
+    if cat == "chairside":
+        # the canonical shape the contract test asserts on the newest visit
+        page = page.replace("\r\n", "\n")
+        if not re.search(r'(?s)<a class="lang-btn".*?\n  </a>\n\n<p>', page):
+            return "TEMPLATE_SHAPE: the built page has no blank line between the toggle and the body"
+        if '\n\n  <p class="dc-disclaimer">' not in page:
+            return "TEMPLATE_SHAPE: the built page has no blank line before the disclaimer"
+        if f"chairside-{prev}.html" in page:
+            return f"TEMPLATE_RESIDUE: chairside-{prev}.html is still referenced in the built page"
     return None
 
 
