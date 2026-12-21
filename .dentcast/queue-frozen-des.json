@@ -1307,5 +1307,23 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "sharehub/share-81": {
+    "queue_ref": "queue/59-sharehub-zirconia-laminate-shared-porcelain",
+    "record_sha256": "4f10327d70a279bc671c8ab797c8f92b22e295bf208f887233ebfa19114be12c",
+    "installed_at": "2026-12-21",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }

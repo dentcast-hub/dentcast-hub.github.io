@@ -648,7 +648,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 71,
+   "count": 72,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -720,7 +720,8 @@
     "sharehub/share-77",
     "sharehub/share-78",
     "sharehub/share-79",
-    "sharehub/share-80"
+    "sharehub/share-80",
+    "sharehub/share-81"
    ]
   },
   {
@@ -1357,6 +1358,90 @@
    ]
   },
   {
+   "key": "لمینیت_سرامیکی",
+   "tag": "#لمینیت_سرامیکی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "ونیر/لمینیتِ سرامیکی — رستوریشنِ نازکِ باندشونده‌ی زیبایی.",
+   "use_when": "مقاله لمینیتِ سرامیکی را موضوع داشته باشد.",
+   "aliases": [
+    "ceramic laminate",
+    "لامینیت",
+    "لمینت",
+    "لامینیت سرامیکی",
+    "veneer laminate",
+    "Laminate Veneer",
+    "laminate veneer",
+    "ونیر سرامیکی",
+    "ceramic veneer",
+    "ونیر سرامیک",
+    "ونیر پرسلن",
+    "veneer",
+    "ونیر دندان",
+    "روکش ونیر",
+    "لامینت",
+    "لمینیت",
+    "لمینیت دندان",
+    "laminate",
+    "porcelain veneer",
+    "porcelain laminate veneer",
+    "لمینیت سرامیک",
+    "پرسلن لمینیت",
+    "لمینیت پرسلن"
+   ],
+   "variants": [
+    "#لمینیت",
+    "#LaminateVeneer",
+    "#Laminate_Veneer",
+    "#ونیر",
+    "#ونیر_سرامیکی"
+   ],
+   "co_tags": [
+    "#Laminate_Veneer"
+   ],
+   "count": 38,
+   "content_ids": [
+    "episodes/episode-9",
+    "episodes/episode-19",
+    "episodes/episode-37",
+    "episodes/episode-38",
+    "episodes/episode-39",
+    "episodes/episode-122-3",
+    "episodes/episode-124-1",
+    "episodes/episode-148",
+    "episodes/episode-149",
+    "litecast/lite-CAST7",
+    "notecast/episode-19",
+    "metanotes/meta-1",
+    "dentai/dentai-10",
+    "chairside/chairside-1",
+    "insight/insight-36",
+    "insight/insight-37",
+    "sharehub/share-6",
+    "sharehub/share-8",
+    "notecast/episode-37",
+    "notecast/episode-38",
+    "chairside/chairside-32",
+    "dentai/dentai-29",
+    "dentai/dentai-30",
+    "chairside/chairside-35",
+    "sharehub/share-22",
+    "insight/insight-79",
+    "sharehub/share-27",
+    "insight/insight-92",
+    "sharehub/share-40",
+    "chairside/chairside-45",
+    "insight/insight-107",
+    "dentcast-plus/video-15",
+    "insight/insight-120",
+    "insight/insight-121",
+    "sharehub/share-60",
+    "insight/insight-124",
+    "sharehub/share-77",
+    "sharehub/share-81"
+   ]
+  },
+  {
    "key": "روکش_ایمپلنت",
    "tag": "#روکش_ایمپلنت",
    "domain": "clinical",
@@ -1412,89 +1497,6 @@
     "insight/insight-104",
     "insight/insight-126",
     "sharehub/share-73"
-   ]
-  },
-  {
-   "key": "لمینیت_سرامیکی",
-   "tag": "#لمینیت_سرامیکی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "ونیر/لمینیتِ سرامیکی — رستوریشنِ نازکِ باندشونده‌ی زیبایی.",
-   "use_when": "مقاله لمینیتِ سرامیکی را موضوع داشته باشد.",
-   "aliases": [
-    "ceramic laminate",
-    "لامینیت",
-    "لمینت",
-    "لامینیت سرامیکی",
-    "veneer laminate",
-    "Laminate Veneer",
-    "laminate veneer",
-    "ونیر سرامیکی",
-    "ceramic veneer",
-    "ونیر سرامیک",
-    "ونیر پرسلن",
-    "veneer",
-    "ونیر دندان",
-    "روکش ونیر",
-    "لامینت",
-    "لمینیت",
-    "لمینیت دندان",
-    "laminate",
-    "porcelain veneer",
-    "porcelain laminate veneer",
-    "لمینیت سرامیک",
-    "پرسلن لمینیت",
-    "لمینیت پرسلن"
-   ],
-   "variants": [
-    "#لمینیت",
-    "#LaminateVeneer",
-    "#Laminate_Veneer",
-    "#ونیر",
-    "#ونیر_سرامیکی"
-   ],
-   "co_tags": [
-    "#Laminate_Veneer"
-   ],
-   "count": 37,
-   "content_ids": [
-    "episodes/episode-9",
-    "episodes/episode-19",
-    "episodes/episode-37",
-    "episodes/episode-38",
-    "episodes/episode-39",
-    "episodes/episode-122-3",
-    "episodes/episode-124-1",
-    "episodes/episode-148",
-    "episodes/episode-149",
-    "litecast/lite-CAST7",
-    "notecast/episode-19",
-    "metanotes/meta-1",
-    "dentai/dentai-10",
-    "chairside/chairside-1",
-    "insight/insight-36",
-    "insight/insight-37",
-    "sharehub/share-6",
-    "sharehub/share-8",
-    "notecast/episode-37",
-    "notecast/episode-38",
-    "chairside/chairside-32",
-    "dentai/dentai-29",
-    "dentai/dentai-30",
-    "chairside/chairside-35",
-    "sharehub/share-22",
-    "insight/insight-79",
-    "sharehub/share-27",
-    "insight/insight-92",
-    "sharehub/share-40",
-    "chairside/chairside-45",
-    "insight/insight-107",
-    "dentcast-plus/video-15",
-    "insight/insight-120",
-    "insight/insight-121",
-    "sharehub/share-60",
-    "insight/insight-124",
-    "sharehub/share-77"
    ]
   },
   {
@@ -1684,7 +1686,7 @@
    ],
    "variants": [],
    "co_tags": [],
-   "count": 34,
+   "count": 35,
    "content_ids": [
     "episodes/episode-11",
     "episodes/episode-17",
@@ -1719,7 +1721,8 @@
     "sharehub/share-39",
     "sharehub/share-41",
     "insight/insight-107",
-    "insight/insight-121"
+    "insight/insight-121",
+    "sharehub/share-81"
    ]
   },
   {
@@ -2439,6 +2442,47 @@
    ]
   },
   {
+   "key": "انتخاب_متریال",
+   "tag": "#انتخاب_متریال",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "انتخاب جنس رستوریشن بر اساس شرایط کیس.",
+   "use_when": "مقاله بین متریال‌ها انتخاب کند.",
+   "aliases": [
+    "material selection",
+    "انتخاب ماده",
+    "انتخاب جنس رستوریشن",
+    "متریال سلکشن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 22,
+   "content_ids": [
+    "episodes/episode-15",
+    "episodes/episode-18",
+    "episodes/episode-41",
+    "episodes/episode-69",
+    "episodes/episode-89",
+    "episodes/episode-98",
+    "episodes/episode-141",
+    "dentai/dentai-6",
+    "insight/insight-10",
+    "notecast/episode-8",
+    "notecast/episode-29",
+    "notecast/episode-30",
+    "insight/insight-27",
+    "insight/insight-42",
+    "episodes/episode-158",
+    "episodes/episode-159-1",
+    "insight/insight-57",
+    "notecast/episode-41",
+    "sharehub/share-37",
+    "sharehub/share-46",
+    "sharehub/share-60",
+    "sharehub/share-81"
+   ]
+  },
+  {
    "key": "دکتر_شهابیان",
    "tag": "#دکتر_شهابیان",
    "domain": "brand",
@@ -2572,46 +2616,6 @@
     "chairside/chairside-58",
     "chairside/chairside-62",
     "chairside/chairside-76"
-   ]
-  },
-  {
-   "key": "انتخاب_متریال",
-   "tag": "#انتخاب_متریال",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "انتخاب جنس رستوریشن بر اساس شرایط کیس.",
-   "use_when": "مقاله بین متریال‌ها انتخاب کند.",
-   "aliases": [
-    "material selection",
-    "انتخاب ماده",
-    "انتخاب جنس رستوریشن",
-    "متریال سلکشن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 21,
-   "content_ids": [
-    "episodes/episode-15",
-    "episodes/episode-18",
-    "episodes/episode-41",
-    "episodes/episode-69",
-    "episodes/episode-89",
-    "episodes/episode-98",
-    "episodes/episode-141",
-    "dentai/dentai-6",
-    "insight/insight-10",
-    "notecast/episode-8",
-    "notecast/episode-29",
-    "notecast/episode-30",
-    "insight/insight-27",
-    "insight/insight-42",
-    "episodes/episode-158",
-    "episodes/episode-159-1",
-    "insight/insight-57",
-    "notecast/episode-41",
-    "sharehub/share-37",
-    "sharehub/share-46",
-    "sharehub/share-60"
    ]
   },
   {
@@ -4106,6 +4110,44 @@
    ]
   },
   {
+   "key": "انتخاب_shade",
+   "tag": "#انتخاب_shade",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "انتخابِ رنگِ کار، شامل رنگِ سمان.",
+   "use_when": "مقاله رنگ را متغیرِ تصمیم بداند.",
+   "aliases": [
+    "shade selection",
+    "انتخاب رنگ",
+    "shade",
+    "شید",
+    "انتخاب شید",
+    "shade taking",
+    "رنگ گیری",
+    "تعیین رنگ",
+    "شید سلکشن",
+    "shade matching"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 13,
+   "content_ids": [
+    "episodes/episode-68",
+    "episodes/episode-147-4",
+    "insight/insight-5",
+    "insight/insight-42",
+    "sharehub/share-26",
+    "sharehub/share-29",
+    "insight/insight-91",
+    "insight/insight-92",
+    "chairside/chairside-40",
+    "insight/insight-98",
+    "insight/insight-107",
+    "sharehub/share-65",
+    "sharehub/share-81"
+   ]
+  },
+  {
    "key": "بریج",
    "tag": "#بریج",
    "domain": "clinical",
@@ -4345,43 +4387,6 @@
     "sharehub/share-27",
     "sharehub/share-32",
     "sharehub/share-63"
-   ]
-  },
-  {
-   "key": "انتخاب_shade",
-   "tag": "#انتخاب_shade",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "انتخابِ رنگِ کار، شامل رنگِ سمان.",
-   "use_when": "مقاله رنگ را متغیرِ تصمیم بداند.",
-   "aliases": [
-    "shade selection",
-    "انتخاب رنگ",
-    "shade",
-    "شید",
-    "انتخاب شید",
-    "shade taking",
-    "رنگ گیری",
-    "تعیین رنگ",
-    "شید سلکشن",
-    "shade matching"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 12,
-   "content_ids": [
-    "episodes/episode-68",
-    "episodes/episode-147-4",
-    "insight/insight-5",
-    "insight/insight-42",
-    "sharehub/share-26",
-    "sharehub/share-29",
-    "insight/insight-91",
-    "insight/insight-92",
-    "chairside/chairside-40",
-    "insight/insight-98",
-    "insight/insight-107",
-    "sharehub/share-65"
    ]
   },
   {
@@ -10549,6 +10554,31 @@
    ]
   },
   {
+   "key": "شکست_پرسلن",
+   "tag": "#شکست_پرسلن",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "چیپ یا شکست لایه‌ی پرسلن رستوریشن.",
+   "use_when": "مقاله علت شکست پرسلن را توضیح بدهد یا از آن پیشگیری کند.",
+   "aliases": [
+    "porcelain fracture",
+    "چیپ پرسلن",
+    "شکست چینی",
+    "porcelain chipping",
+    "چیپینگ پرسلن",
+    "پریدگی پرسلن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "dentcast-plus/video-2",
+    "sharehub/share-8",
+    "sharehub/share-17",
+    "sharehub/share-81"
+   ]
+  },
+  {
    "key": "شیب_کاسپی",
    "tag": "#شیب_کاسپی",
    "domain": "clinical",
@@ -12429,30 +12459,6 @@
     "episodes/episode-43",
     "notecast/episode-3",
     "notecast/episode-43"
-   ]
-  },
-  {
-   "key": "شکست_پرسلن",
-   "tag": "#شکست_پرسلن",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "چیپ یا شکست لایه‌ی پرسلن رستوریشن.",
-   "use_when": "مقاله علت شکست پرسلن را توضیح بدهد یا از آن پیشگیری کند.",
-   "aliases": [
-    "porcelain fracture",
-    "چیپ پرسلن",
-    "شکست چینی",
-    "porcelain chipping",
-    "چیپینگ پرسلن",
-    "پریدگی پرسلن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "dentcast-plus/video-2",
-    "sharehub/share-8",
-    "sharehub/share-17"
    ]
   },
   {
@@ -16243,6 +16249,29 @@
    "content_ids": [
     "insight/insight-51",
     "insight/insight-60"
+   ]
+  },
+  {
+   "key": "پرسلن",
+   "tag": "#پرسلن",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "پرسلنِ دندانی — سرامیکِ شیشه‌ایِ کلاسیک که با HF اچ و سایلانیزه می‌شود.",
+   "use_when": "مقاله رفتار یا آماده‌سازی پرسلن را مشخصاً موضوع داشته باشد.",
+   "aliases": [
+    "porcelain",
+    "پرسلین",
+    "پرسلان",
+    "پورسلن",
+    "پورسلین",
+    "چینی دندانی"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "episodes/episode-16",
+    "sharehub/share-81"
    ]
   },
   {
@@ -23331,28 +23360,6 @@
    "count": 1,
    "content_ids": [
     "dentai/dentai-26"
-   ]
-  },
-  {
-   "key": "پرسلن",
-   "tag": "#پرسلن",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "پرسلنِ دندانی — سرامیکِ شیشه‌ایِ کلاسیک که با HF اچ و سایلانیزه می‌شود.",
-   "use_when": "مقاله رفتار یا آماده‌سازی پرسلن را مشخصاً موضوع داشته باشد.",
-   "aliases": [
-    "porcelain",
-    "پرسلین",
-    "پرسلان",
-    "پورسلن",
-    "پورسلین",
-    "چینی دندانی"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "episodes/episode-16"
    ]
   },
   {
