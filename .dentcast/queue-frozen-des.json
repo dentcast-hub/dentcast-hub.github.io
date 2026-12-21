@@ -1310,7 +1310,7 @@
   },
   "sharehub/share-81": {
     "queue_ref": "queue/59-sharehub-zirconia-laminate-shared-porcelain",
-    "record_sha256": "4f10327d70a279bc671c8ab797c8f92b22e295bf208f887233ebfa19114be12c",
+    "record_sha256": "112630f0f327f2b3be59ed3b517240699b4d6b9502073880fa782a43669976ab",
     "installed_at": "2026-12-21",
     "approval": {
       "status": "confirmed",
@@ -1324,6 +1324,7 @@
       "added": [],
       "unassigned": [],
       "dropped": []
-    }
+    },
+    "founder_text_change": "ببین نسخه بدون عدد بهتره نظر منم به عنوان نظر دنکست که اینجوری رفرنسم اضافه نشه"
   }
 }
