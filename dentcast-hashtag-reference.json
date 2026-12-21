@@ -550,7 +550,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 77,
+   "count": 78,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -628,7 +628,8 @@
     "chairside/chairside-78",
     "chairside/chairside-79",
     "chairside/chairside-80",
-    "chairside/chairside-81"
+    "chairside/chairside-81",
+    "chairside/chairside-82"
    ]
   },
   {
@@ -743,7 +744,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 66,
+   "count": 67,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -810,7 +811,8 @@
     "chairside/chairside-78",
     "chairside/chairside-79",
     "chairside/chairside-80",
-    "chairside/chairside-81"
+    "chairside/chairside-81",
+    "chairside/chairside-82"
    ]
   },
   {
@@ -833,7 +835,7 @@
    ],
    "variants": [],
    "co_tags": [],
-   "count": 61,
+   "count": 62,
    "content_ids": [
     "episodes/episode-14",
     "episodes/episode-25",
@@ -895,7 +897,8 @@
     "chairside/chairside-73",
     "chairside/chairside-74",
     "chairside/chairside-75",
-    "chairside/chairside-80"
+    "chairside/chairside-80",
+    "chairside/chairside-82"
    ]
   },
   {
@@ -3241,6 +3244,57 @@
    ]
   },
   {
+   "key": "فضای_رستوریتیو",
+   "tag": "#فضای_رستوریتیو",
+   "domain": null,
+   "words": 2,
+   "definition": "فضای عمودیِ لازم برای بازسازی.",
+   "use_when": "مقاله کمبود یا اشغالِ این فضا را مسئله بداند.",
+   "aliases": [
+    "فضای بازسازی",
+    "restorative space",
+    "فضای پروتزی",
+    "فضای بین فکی",
+    "interocclusal space",
+    "کمبود فضای عمودی",
+    "فضای عمودی کم",
+    "فضای عمودی",
+    "فضای اینتراکلوزال",
+    "فضای بین اکلوزالی",
+    "فضای اکلوزالی",
+    "کمبود فضای بازسازی",
+    "interocclusal clearance",
+    "prosthetic space",
+    "crown height space",
+    "interarch space",
+    "فضای ترمیمی"
+   ],
+   "variants": [
+    "#کمبود_فضای_عمودی"
+   ],
+   "co_tags": [],
+   "count": 17,
+   "content_ids": [
+    "insight/insight-6",
+    "insight/insight-10",
+    "insight/insight-19",
+    "insight/insight-43",
+    "notecast/episode-34",
+    "insight/insight-46",
+    "chairside/chairside-19",
+    "insight/insight-57",
+    "chairside/chairside-31",
+    "insight/insight-78",
+    "sharehub/share-53",
+    "sharehub/share-58",
+    "chairside/chairside-64",
+    "chairside/chairside-72",
+    "chairside/chairside-78",
+    "chairside/chairside-81",
+    "chairside/chairside-82"
+   ]
+  },
+  {
    "key": "تنظیم_اکلوژن",
    "tag": "#تنظیم_اکلوژن",
    "domain": "clinical",
@@ -3319,56 +3373,6 @@
     "sharehub/share-24",
     "sharehub/share-53",
     "sharehub/share-58"
-   ]
-  },
-  {
-   "key": "فضای_رستوریتیو",
-   "tag": "#فضای_رستوریتیو",
-   "domain": null,
-   "words": 2,
-   "definition": "فضای عمودیِ لازم برای بازسازی.",
-   "use_when": "مقاله کمبود یا اشغالِ این فضا را مسئله بداند.",
-   "aliases": [
-    "فضای بازسازی",
-    "restorative space",
-    "فضای پروتزی",
-    "فضای بین فکی",
-    "interocclusal space",
-    "کمبود فضای عمودی",
-    "فضای عمودی کم",
-    "فضای عمودی",
-    "فضای اینتراکلوزال",
-    "فضای بین اکلوزالی",
-    "فضای اکلوزالی",
-    "کمبود فضای بازسازی",
-    "interocclusal clearance",
-    "prosthetic space",
-    "crown height space",
-    "interarch space",
-    "فضای ترمیمی"
-   ],
-   "variants": [
-    "#کمبود_فضای_عمودی"
-   ],
-   "co_tags": [],
-   "count": 16,
-   "content_ids": [
-    "insight/insight-6",
-    "insight/insight-10",
-    "insight/insight-19",
-    "insight/insight-43",
-    "notecast/episode-34",
-    "insight/insight-46",
-    "chairside/chairside-19",
-    "insight/insight-57",
-    "chairside/chairside-31",
-    "insight/insight-78",
-    "sharehub/share-53",
-    "sharehub/share-58",
-    "chairside/chairside-64",
-    "chairside/chairside-72",
-    "chairside/chairside-78",
-    "chairside/chairside-81"
    ]
   },
   {
@@ -3529,6 +3533,45 @@
     "insight/insight-74",
     "insight/insight-88",
     "sharehub/share-57"
+   ]
+  },
+  {
+   "key": "افزایش_vd",
+   "tag": "#افزایش_VD",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "بالا بردن بعد عمودی — تصمیمی که فضا می‌سازد و همزمان ریسک می‌آورد.",
+   "use_when": "مقاله درباره‌ی خودِ افزایش VD تصمیم بگیرد: اندیکاسیون، مقدار، یا ریسک.",
+   "aliases": [
+    "بالا بردن بعد عمودی",
+    "افزایش بعد عمودی",
+    "افزایش دایمنشن عمودی",
+    "افزایش ورتیکال",
+    "افزایش ارتفاع عمودی",
+    "افزایش vdo",
+    "increasing vdo",
+    "bite raising",
+    "بایت ریزینگ"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 15,
+   "content_ids": [
+    "episodes/episode-14",
+    "episodes/episode-34",
+    "episodes/episode-35",
+    "insight/insight-12",
+    "notecast/episode-14",
+    "episodes/episode-154",
+    "episodes/episode-155",
+    "insight/insight-43",
+    "notecast/episode-35",
+    "insight/insight-77",
+    "insight/insight-88",
+    "sharehub/share-58",
+    "sharehub/share-59",
+    "chairside/chairside-81",
+    "chairside/chairside-82"
    ]
   },
   {
@@ -3751,44 +3794,6 @@
     "notecast/episode-6",
     "dentai/dentai-8",
     "dentai/dentai-16"
-   ]
-  },
-  {
-   "key": "افزایش_vd",
-   "tag": "#افزایش_VD",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "بالا بردن بعد عمودی — تصمیمی که فضا می‌سازد و همزمان ریسک می‌آورد.",
-   "use_when": "مقاله درباره‌ی خودِ افزایش VD تصمیم بگیرد: اندیکاسیون، مقدار، یا ریسک.",
-   "aliases": [
-    "بالا بردن بعد عمودی",
-    "افزایش بعد عمودی",
-    "افزایش دایمنشن عمودی",
-    "افزایش ورتیکال",
-    "افزایش ارتفاع عمودی",
-    "افزایش vdo",
-    "increasing vdo",
-    "bite raising",
-    "بایت ریزینگ"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 14,
-   "content_ids": [
-    "episodes/episode-14",
-    "episodes/episode-34",
-    "episodes/episode-35",
-    "insight/insight-12",
-    "notecast/episode-14",
-    "episodes/episode-154",
-    "episodes/episode-155",
-    "insight/insight-43",
-    "notecast/episode-35",
-    "insight/insight-77",
-    "insight/insight-88",
-    "sharehub/share-58",
-    "sharehub/share-59",
-    "chairside/chairside-81"
    ]
   },
   {
@@ -8229,6 +8234,41 @@
    ]
   },
   {
+   "key": "dahl_concept",
+   "tag": "#Dahl_Concept",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "Dahl Concept — ایجادِ فضای بین‌دندانیِ موضعی برای بازسازیِ دندان‌های ساییده بدون تراشِ گسترده، با بهره از رویشِ جبرانی.",
+   "use_when": "مقاله اصل دال یا کاربردش در سایش را موضوع داشته باشد.",
+   "aliases": [
+    "کانسپت دال",
+    "dahl",
+    "دال کانسپت",
+    "dahl concept",
+    "اصل دال",
+    "اثر دال",
+    "تکنیک دال",
+    "دال اپلاینس",
+    "روش دال",
+    "dahl principle",
+    "dahl appliance"
+   ],
+   "variants": [
+    "#DahlConcept",
+    "#کانسپت_دال",
+    "#Dahl"
+   ],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "episodes/episode-34",
+    "episodes/episode-35",
+    "notecast/episode-34",
+    "notecast/episode-35",
+    "chairside/chairside-82"
+   ]
+  },
+  {
    "key": "nccl",
    "tag": "#NCCL",
    "domain": null,
@@ -8703,6 +8743,32 @@
     "insight/insight-84",
     "metanotes/meta-23",
     "notecast/episode-47"
+   ]
+  },
+  {
+   "key": "دیپ_بایت",
+   "tag": "#دیپ_بایت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "همپوشانیِ عمودیِ زیادِ قدامی که فضای رستوریتیو را می‌بندد.",
+   "use_when": "مقاله دیپ‌بایت را محدودیتِ فضا بداند.",
+   "aliases": [
+    "deep bite",
+    "بایت عمیق",
+    "اوربایت عمیق",
+    "دیپ بایت شدید",
+    "deep overbite",
+    "دیپ اوربایت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "insight/insight-10",
+    "insight/insight-66",
+    "chairside/chairside-44",
+    "chairside/chairside-81",
+    "chairside/chairside-82"
    ]
   },
   {
@@ -9356,40 +9422,6 @@
     "insight/insight-49",
     "insight/insight-76",
     "chairside/chairside-68"
-   ]
-  },
-  {
-   "key": "dahl_concept",
-   "tag": "#Dahl_Concept",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "Dahl Concept — ایجادِ فضای بین‌دندانیِ موضعی برای بازسازیِ دندان‌های ساییده بدون تراشِ گسترده، با بهره از رویشِ جبرانی.",
-   "use_when": "مقاله اصل دال یا کاربردش در سایش را موضوع داشته باشد.",
-   "aliases": [
-    "کانسپت دال",
-    "dahl",
-    "دال کانسپت",
-    "dahl concept",
-    "اصل دال",
-    "اثر دال",
-    "تکنیک دال",
-    "دال اپلاینس",
-    "روش دال",
-    "dahl principle",
-    "dahl appliance"
-   ],
-   "variants": [
-    "#DahlConcept",
-    "#کانسپت_دال",
-    "#Dahl"
-   ],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "episodes/episode-34",
-    "episodes/episode-35",
-    "notecast/episode-34",
-    "notecast/episode-35"
    ]
   },
   {
@@ -10218,31 +10250,6 @@
     "plak-sefr/plak1-13",
     "plak-sefr/plak1-14",
     "plak-sefr/plak1-15"
-   ]
-  },
-  {
-   "key": "دیپ_بایت",
-   "tag": "#دیپ_بایت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "همپوشانیِ عمودیِ زیادِ قدامی که فضای رستوریتیو را می‌بندد.",
-   "use_when": "مقاله دیپ‌بایت را محدودیتِ فضا بداند.",
-   "aliases": [
-    "deep bite",
-    "بایت عمیق",
-    "اوربایت عمیق",
-    "دیپ بایت شدید",
-    "deep overbite",
-    "دیپ اوربایت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "insight/insight-10",
-    "insight/insight-66",
-    "chairside/chairside-44",
-    "chairside/chairside-81"
    ]
   },
   {
@@ -13154,6 +13161,32 @@
     "dentai/promptologist/prompt1-append1",
     "dentai/promptologist/prompt6-1",
     "dentai/promptologist/prompt6-2"
+   ]
+  },
+  {
+   "key": "کلیرنس_دینامیک",
+   "tag": "#کلیرنس_دینامیک",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "فضای باقی‌مانده بین رستوریشن و دندان مقابل، سنجیده‌شده در سرتاسر مسیر حرکات طرفی و پروتروزیو به‌جای یک موقعیت ثابت اکلوزال؛ معیار کفایتش ضخامت متریال رستوریشن نهایی در هر نقطه از آن مسیر است. با فضای رستوریتیو، که فضای عمودی در حالت ایستا است، اشتباه گرفته نشود.",
+   "use_when": "مقاله کفایت فضا را در طول مسیر حرکت فک بسنجد، نه فقط در تماس استاتیک.",
+   "aliases": [
+    "dynamic clearance",
+    "کلیرنس دینامیک",
+    "کلیرنس در حرکات",
+    "فضای حرکتی",
+    "excursive clearance",
+    "کلیرنس داینامیک",
+    "داینامیک کلیرنس",
+    "دینامیک کلیرنس"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "insight/insight-66",
+    "chairside/chairside-41",
+    "chairside/chairside-82"
    ]
   },
   {
@@ -16472,31 +16505,6 @@
    "content_ids": [
     "insight/insight-34",
     "insight/insight-75"
-   ]
-  },
-  {
-   "key": "کلیرنس_دینامیک",
-   "tag": "#کلیرنس_دینامیک",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "فضای باقی‌مانده بین رستوریشن و دندان مقابل، سنجیده‌شده در سرتاسر مسیر حرکات طرفی و پروتروزیو به‌جای یک موقعیت ثابت اکلوزال؛ معیار کفایتش ضخامت متریال رستوریشن نهایی در هر نقطه از آن مسیر است. با فضای رستوریتیو، که فضای عمودی در حالت ایستا است، اشتباه گرفته نشود.",
-   "use_when": "مقاله کفایت فضا را در طول مسیر حرکت فک بسنجد، نه فقط در تماس استاتیک.",
-   "aliases": [
-    "dynamic clearance",
-    "کلیرنس دینامیک",
-    "کلیرنس در حرکات",
-    "فضای حرکتی",
-    "excursive clearance",
-    "کلیرنس داینامیک",
-    "داینامیک کلیرنس",
-    "دینامیک کلیرنس"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "insight/insight-66",
-    "chairside/chairside-41"
    ]
   },
   {
