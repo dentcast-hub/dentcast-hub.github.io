@@ -649,7 +649,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 72,
+   "count": 73,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -722,7 +722,8 @@
     "sharehub/share-78",
     "sharehub/share-79",
     "sharehub/share-80",
-    "sharehub/share-81"
+    "sharehub/share-81",
+    "sharehub/share-82"
    ]
   },
   {
@@ -2664,6 +2665,64 @@
    ]
   },
   {
+   "key": "ایمپلنت_فول_آرچ",
+   "tag": "#ایمپلنت_فول_آرچ",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "بازسازیِ تمامِ قوسِ فک روی ایمپلنت — از جمله پروتکل‌هایی مثل All-on-4/All-on-6.",
+   "use_when": "مقاله درمانِ فول‌آرچِ ایمپلنت را موضوع داشته باشد.",
+   "aliases": [
+    "all on 4",
+    "all-on-4",
+    "آل آن فور",
+    "allon4",
+    "ایمپلنت تمام فک",
+    "all on 6",
+    "all on four",
+    "all-on-four",
+    "allonfour",
+    "Full Arch Implant",
+    "ایمپلنت فول ماوس",
+    "full mouth implant",
+    "ایمپلنت تمام دهان",
+    "فول ماوس ایمپلنت",
+    "all on x",
+    "آل آن سیکس",
+    "all on six"
+   ],
+   "variants": [
+    "#AllOn4",
+    "#Full_Arch_Implant",
+    "#ایمپلنت_فول_ماوس"
+   ],
+   "co_tags": [
+    "#Full_Arch_Implant"
+   ],
+   "count": 20,
+   "content_ids": [
+    "episodes/episode-108",
+    "episodes/episode-123-4",
+    "episodes/episode-144-1",
+    "insight/insight-51",
+    "metanotes/meta-17",
+    "sharehub/share-11",
+    "insight/insight-60",
+    "dentai/dentai-31",
+    "insight/insight-80",
+    "insight/insight-82",
+    "sharehub/share-38",
+    "sharehub/share-46",
+    "insight/insight-113",
+    "sharehub/share-56",
+    "insight/insight-114",
+    "dentcast-plus/video-16",
+    "sharehub/share-61",
+    "chairside/chairside-71",
+    "sharehub/share-80",
+    "sharehub/share-82"
+   ]
+  },
+  {
    "key": "دقت_اسکن",
    "tag": "#دقت_اسکن",
    "domain": null,
@@ -2747,63 +2806,6 @@
     "sharehub/share-71",
     "sharehub/share-74",
     "dentcast-plus/video-18"
-   ]
-  },
-  {
-   "key": "ایمپلنت_فول_آرچ",
-   "tag": "#ایمپلنت_فول_آرچ",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "بازسازیِ تمامِ قوسِ فک روی ایمپلنت — از جمله پروتکل‌هایی مثل All-on-4/All-on-6.",
-   "use_when": "مقاله درمانِ فول‌آرچِ ایمپلنت را موضوع داشته باشد.",
-   "aliases": [
-    "all on 4",
-    "all-on-4",
-    "آل آن فور",
-    "allon4",
-    "ایمپلنت تمام فک",
-    "all on 6",
-    "all on four",
-    "all-on-four",
-    "allonfour",
-    "Full Arch Implant",
-    "ایمپلنت فول ماوس",
-    "full mouth implant",
-    "ایمپلنت تمام دهان",
-    "فول ماوس ایمپلنت",
-    "all on x",
-    "آل آن سیکس",
-    "all on six"
-   ],
-   "variants": [
-    "#AllOn4",
-    "#Full_Arch_Implant",
-    "#ایمپلنت_فول_ماوس"
-   ],
-   "co_tags": [
-    "#Full_Arch_Implant"
-   ],
-   "count": 19,
-   "content_ids": [
-    "episodes/episode-108",
-    "episodes/episode-123-4",
-    "episodes/episode-144-1",
-    "insight/insight-51",
-    "metanotes/meta-17",
-    "sharehub/share-11",
-    "insight/insight-60",
-    "dentai/dentai-31",
-    "insight/insight-80",
-    "insight/insight-82",
-    "sharehub/share-38",
-    "sharehub/share-46",
-    "insight/insight-113",
-    "sharehub/share-56",
-    "insight/insight-114",
-    "dentcast-plus/video-16",
-    "sharehub/share-61",
-    "chairside/chairside-71",
-    "sharehub/share-80"
    ]
   },
   {
@@ -3946,6 +3948,42 @@
    ]
   },
   {
+   "key": "فیت_پروتز",
+   "tag": "#فیت_پروتز",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "نشستنِ کاملِ کار روی تکیه‌گاه.",
+   "use_when": "مقاله فیت را بسنجد یا نبودش را علتِ شکست بداند.",
+   "aliases": [
+    "پسیو فیت",
+    "passive fit",
+    "فیت روکش",
+    "misfit",
+    "prosthesis fit",
+    "فیت پسیو",
+    "میس فیت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 14,
+   "content_ids": [
+    "insight/insight-26",
+    "insight/insight-31",
+    "insight/insight-35",
+    "insight/insight-44",
+    "insight/insight-52",
+    "metanotes/meta-20",
+    "dentcast-plus/video-14",
+    "insight/insight-102",
+    "insight/insight-109",
+    "insight/insight-111",
+    "insight/insight-113",
+    "sharehub/share-57",
+    "dentcast-plus/video-18",
+    "sharehub/share-82"
+   ]
+  },
+  {
    "key": "لیتیوم_دی_سیلیکات",
    "tag": "#لیتیوم_دی_سیلیکات",
    "domain": "clinical",
@@ -4231,41 +4269,6 @@
     "chairside/chairside-56",
     "chairside/chairside-65",
     "chairside/chairside-79"
-   ]
-  },
-  {
-   "key": "فیت_پروتز",
-   "tag": "#فیت_پروتز",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "نشستنِ کاملِ کار روی تکیه‌گاه.",
-   "use_when": "مقاله فیت را بسنجد یا نبودش را علتِ شکست بداند.",
-   "aliases": [
-    "پسیو فیت",
-    "passive fit",
-    "فیت روکش",
-    "misfit",
-    "prosthesis fit",
-    "فیت پسیو",
-    "میس فیت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 13,
-   "content_ids": [
-    "insight/insight-26",
-    "insight/insight-31",
-    "insight/insight-35",
-    "insight/insight-44",
-    "insight/insight-52",
-    "metanotes/meta-20",
-    "dentcast-plus/video-14",
-    "insight/insight-102",
-    "insight/insight-109",
-    "insight/insight-111",
-    "insight/insight-113",
-    "sharehub/share-57",
-    "dentcast-plus/video-18"
    ]
   },
   {
@@ -7264,6 +7267,32 @@
    ]
   },
   {
+   "key": "متریال_پروتزی",
+   "tag": "#متریال_پروتزی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "موادِ ساختِ پروتز و معیارهای انتخابشان.",
+   "use_when": "مقاله جنسِ ماده‌ی پروتز را متغیرِ تصمیم قرار دهد.",
+   "aliases": [
+    "prosthetic material",
+    "متریال پروتز",
+    "مواد پروتزی",
+    "ماده پروتز"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "episodes/episode-115",
+    "episodes/episode-139",
+    "episodes/episode-140",
+    "episodes/episode-141",
+    "episodes/episode-146",
+    "sharehub/share-46",
+    "sharehub/share-82"
+   ]
+  },
+  {
    "key": "نسل_زیرکونیا",
    "tag": "#نسل_زیرکونیا",
    "domain": "clinical",
@@ -8023,31 +8052,6 @@
     "dentai/promptologist/prompt5-2",
     "dentai/promptologist/prompt5-3",
     "dentai/promptologist/prompt6-3"
-   ]
-  },
-  {
-   "key": "متریال_پروتزی",
-   "tag": "#متریال_پروتزی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "موادِ ساختِ پروتز و معیارهای انتخابشان.",
-   "use_when": "مقاله جنسِ ماده‌ی پروتز را متغیرِ تصمیم قرار دهد.",
-   "aliases": [
-    "prosthetic material",
-    "متریال پروتز",
-    "مواد پروتزی",
-    "ماده پروتز"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "episodes/episode-115",
-    "episodes/episode-139",
-    "episodes/episode-140",
-    "episodes/episode-141",
-    "episodes/episode-146",
-    "sharehub/share-46"
    ]
   },
   {
@@ -14831,6 +14835,26 @@
    ]
   },
   {
+   "key": "دقت_پروتزی",
+   "tag": "#دقت_پروتزی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "دقتِ قابل احرازِ کار پروتزی در برابر صرفه‌جوییِ زمانی.",
+   "use_when": "مقاله دقت را در برابر سرعت بگذارد.",
+   "aliases": [
+    "prosthetic accuracy",
+    "دقت کار پروتز",
+    "دقت پروتز"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "metanotes/meta-9",
+    "sharehub/share-82"
+   ]
+  },
+  {
    "key": "دندان_مصنوعی",
    "tag": "#دندان_مصنوعی",
    "domain": "clinical",
@@ -20261,25 +20285,6 @@
    "count": 1,
    "content_ids": [
     "dentai/promptologist/prompt4-2"
-   ]
-  },
-  {
-   "key": "دقت_پروتزی",
-   "tag": "#دقت_پروتزی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "دقتِ قابل احرازِ کار پروتزی در برابر صرفه‌جوییِ زمانی.",
-   "use_when": "مقاله دقت را در برابر سرعت بگذارد.",
-   "aliases": [
-    "prosthetic accuracy",
-    "دقت کار پروتز",
-    "دقت پروتز"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "metanotes/meta-9"
    ]
   },
   {

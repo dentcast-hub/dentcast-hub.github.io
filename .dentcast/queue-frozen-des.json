@@ -1326,5 +1326,23 @@
       "dropped": []
     },
     "founder_text_change": "ببین نسخه بدون عدد بهتره نظر منم به عنوان نظر دنکست که اینجوری رفرنسم اضافه نشه"
+  },
+  "sharehub/share-82": {
+    "queue_ref": "queue/78-sharehub-full-arch-pickup-material-removal-time",
+    "record_sha256": "ff4f3774c22cf92f64b1a58d05785b53aff3653b1e7c0a400f67a31237f830fb",
+    "installed_at": "2026-12-22",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }
