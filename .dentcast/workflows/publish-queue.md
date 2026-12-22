@@ -40,17 +40,15 @@
   صف فقط یک worktree کنار آن است:
   `git fetch origin queue:refs/remotes/origin/queue && git worktree add ../dentcast-queue origin/queue`
   (سندباکسی که بیرون پروژه نمی‌نویسد: `.queue-wt/` داخل پروژه، در `.git/info/exclude`).
-- **push به `queue` برای آماده‌سازی مجاز است** (اجازهٔ ایستای بنیان‌گذار). آماده‌سازی جز `queue` به هیچ برنچی
-  نمی‌نویسد، پس این push همان کار خواسته‌شده است؛ ایجنتی که دستور سیستمی‌اش push را به برنچ کاری محدود
-  می‌کند، اول امتحان می‌کند:
-  1. برنچ کاری از `origin/queue` (`git switch -c <برنچ‌کاری> origin/queue`)، کامیت‌های `queue: NN …` روی آن؛
-  2. `git push origin <برنچ‌کاری>:queue` (fast-forward؛ non-fast-forward: `git pull --rebase origin queue` و دوباره؛
-     هرگز force)؛
-  3. فقط اگر push واقعاً رد شد (403، protected branch، permission denied؛ خط خطا عیناً در `00`): همان برنچ را
-     push کن و PR با base `queue` باز کن. مطلب تا مرج آن PR «آماده» نیست.
-
-  حدس «ممکن نیست» بی امتحان، و PR بی خطای واقعی، خطای رویه است. اگر هیچ push ممکن نیست، `PUSH_FAILED` عیناً
-  گزارش می‌شود و کار می‌ایستد؛ بازسازی از راه API ممنوع است.
+- **انتقال به `queue` برای آماده‌سازی مجاز است** (اجازهٔ ایستای بنیان‌گذار).
+  1. از `origin/queue` کامیت محلی `queue: NN …` بساز؛ اول `git push origin <work-branch>:queue` (fast-forward).
+  2. اگر CLI مسدود است (خطا در `00`؛ خطای اثبات‌شده نیاز به تکرار ندارد)، GitHub API مجاز است: از بایت‌های
+     محلی blob (باینری: base64)، tree و یک commit با همان parent بساز؛ tree SHA عین tree محلی، سپس ref با
+     expected SHA همان parent و بدون force. بازسازی فایل و کامیت فایل‌به‌فایل ممنوع؛ حریم شامل blob هم هست.
+  3. اگر tip تغییر کرد، rebase و چک دوباره؛ هرگز force. فقط پس از رد واقعی انتقال مستقیم، برنچ کاری و PR به
+     base `queue`. اگر هیچ راه مجاز نرسید، `PUSH_FAILED`.
+  پس از انتقال (یا مرج PR)، tree SHA مقصد را با محلی و `SHA256SUMS` بستهٔ منجمد را با بایت‌های مقصد تطبیق
+  بده؛ تا تأیید، «آماده» گزارش نشود. استثنای API فقط آماده‌سازی صف است، نه روز انتشار یا main.
 - ریشهٔ برنچ: `README.md` و پوشهٔ `queue/`. هر مطلب یک پوشه `queue/NN-<دسته>-<slug-لاتین>/`. NN دورقمی است و
   هرگز تکرار یا عوض نمی‌شود: بزرگ‌ترین NN در پوشه‌های `queue/`، نام فایل‌های `queue/_logs/`، کامیت‌های
   `queue: NN …` (`git log --oneline origin/queue`) و برنچ‌های `queue-publish/NN-*` روی origin
