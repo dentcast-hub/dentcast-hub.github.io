@@ -1,0 +1,157 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "chairside",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "حفظ دندان یا حفظ استخوان؛ کدام اولویت دارد؟",
+  "from": "02-عنوان-کپشن.md:2"
+ },
+ "caption_fa": {
+  "value": "در تصمیم‌گیری برای حفظ یک دندان، پروگنوز استخوان اطراف آن هم اهمیت دارد؛ ویزیت دندان ۶ پایین با ترمیم آمالگام وسیع و تحلیل استخوان.",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-mandibular-molar-bone-loss.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "رادیوگرافی دندان ۶ فک پایین با ترمیم آمالگام وسیع و تحلیل استخوان در دیستال و فورکیشن",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۱. رادیوگرافی دندان ۶ پایین؛ امتداد آمالگام روی سطح ریشه و تحلیل استخوان در دیستال و فورکیشن.",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ویزیت",
+   "#کیس_بالینی",
+   "#حفظ_دندان",
+   "#کشیدن_دندان",
+   "#معماری_استخوان",
+   "#تحلیل_استخوان",
+   "#پروگنوز_دندان"
+  ],
+  "from": "07-ورودی‌ها.md:22"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "treatment-planning",
+   "subtopic": "extraction-vs-preservation",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:13"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک ویزیت با عنوانِ «حفظ دندان یا حفظ استخوان؛ کدام اولویت دارد؟» منتشر شد",
+   "link_phrase": "حفظ دندان یا حفظ استخوان؛ کدام اولویت دارد؟"
+  },
+  "from": "07-ورودی‌ها.md:18"
+ },
+ "keywords": {
+  "value": [
+   "حفظ دندان",
+   "حفظ استخوان",
+   "کشیدن به‌موقع دندان",
+   "پروگنوز دندان",
+   "تحلیل استخوان",
+   "ترمیم آمالگام",
+   "پرفوریشن",
+   "فورکیشن",
+   "جایگزینی دندان با ایمپلنت",
+   "دندانپزشکی محافظه‌کارانه"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "تقابل حفظ دندان و حفظ استخوان",
+    "href": "/chairside/chairside-16.html",
+    "from": "11-لینک‌های-گلاسری.md:11"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/chairside/chairside-16.html",
+    "label": "حفظ دندان به قیمت از دست رفتن استخوان",
+    "from": "11-لینک‌های-گلاسری.md:22"
+   },
+   {
+    "href": "/chairside/chairside-30.html",
+    "label": "سرنوشت دندان فراتر از معیارهای رستوریتیو",
+    "from": "11-لینک‌های-گلاسری.md:23"
+   },
+   {
+    "href": "/episodes/episode-150-2.html",
+    "label": "حفظ دندان یا ایمپلنت؟",
+    "from": "11-لینک‌های-گلاسری.md:24"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:19"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
