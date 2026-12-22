@@ -589,6 +589,9 @@ class LiveQueuePrepTests(unittest.TestCase):
                                      des_basket='commentary', isolated_call='yes')
         self.assertNotIn('#### Part 2b — Run the FIDELITY call', com)
         self.assertIn('#### Part 2 — Run the prompt file', com)
+        for pack in (text, com):
+            self.assertIn('bounded transport chunks are allowed', pack)
+            self.assertIn('No other reads, searches, tool', pack)
         with self.assertRaises(rp.UnsafeSelection):
             rp.build_queue_prep(root, attached_paper='no', category='litecast')
 
@@ -599,4 +602,6 @@ class LiveQueuePrepTests(unittest.TestCase):
                            des_basket='research', isolated_call='yes', sources='one')
         self.assertIn("The user turn is the spec's Step 0 input block, **one block per source**", text)
         self.assertIn('**`journal_quartile` has no source anywhere in this repo.**', text)
+        self.assertIn('bounded transport chunks are allowed', text)
+        self.assertIn('No other reads, searches, tool', text)
         self.assertNotIn('**The COMMENTARY track has one carve-out.**', text)
