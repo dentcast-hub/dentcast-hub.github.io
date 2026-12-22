@@ -3,7 +3,7 @@
 #
 # post-cut2-mechanical.yml (and queue-publish.yml for a queue item) deliver the
 # publication and open the PR. When the PR's contract checks finish, this workflow
-# merges it if every check on the head commit is green, or leaves one comment on the
+# merges it if every current check on the head commit is green, or leaves one comment on the
 # PR saying what is red. It spends no agent time: it runs entirely on GitHub.
 #
 # Only publication PRs are touched: the title must be the one those two workflows
@@ -43,6 +43,7 @@ jobs:
       BASE: ${{ github.event.repository.default_branch }}
       CONCLUSION: ${{ github.event.workflow_run.conclusion }}
       RUN_URL: ${{ github.event.workflow_run.html_url }}
+      WORKFLOW_SHA: ${{ github.sha }}
     steps:
       - name: Find the publication PR for this commit
         id: pr
@@ -81,25 +82,31 @@ jobs:
             say "مرج خودکار انجام نشد: چک‌های قرارداد انتشار قرمز است ($CONCLUSION). لاگ: $RUN_URL"
             echo "Contracts concluded $CONCLUSION: not merged." >> "$GITHUB_STEP_SUMMARY"; exit 0
           fi
+          # Fetch the gate from this trusted workflow's default-branch SHA, never the PR head.
+          gate="$RUNNER_TEMP/publication_check_gate.py"
+          gh api "repos/$GH_REPO/contents/.github/scripts/publication_check_gate.py?ref=$WORKFLOW_SHA" --jq .content | base64 --decode > "$gate"
           bad=""; pending="x"
           for _ in $(seq 1 40); do
-            runs="$(gh api "repos/$GH_REPO/commits/$SHA/check-runs?per_page=100" --jq '[.check_runs[] | select(.name != "merge")]')"
+            gh api "repos/$GH_REPO/commits/$SHA/check-runs?filter=latest&per_page=100" --paginate | jq -s . > "$RUNNER_TEMP/checks.json"
+            gh api "repos/$GH_REPO/actions/runs?head_sha=$SHA&per_page=100" --paginate | jq -s . > "$RUNNER_TEMP/workflow-runs.json"
+            runs="$(python3 "$gate" "$RUNNER_TEMP/checks.json" "$RUNNER_TEMP/workflow-runs.json" "$SHA" "$BRANCH")"
             pending="$(jq -r '[.[] | select(.status != "completed") | .name] | join(", ")' <<<"$runs")"
             bad="$(jq -r '[.[] | select(.status == "completed" and (.conclusion | IN("success","skipped","neutral") | not)) | "\(.name) (\(.conclusion))"] | join(", ")' <<<"$runs")"
-            [[ -n "$bad" || -z "$pending" ]] && break
+            # A newer run may still be replacing older failures; wait for its result.
+            [[ -z "$pending" ]] && break
             sleep 15
           done
           if [[ -n "$bad" ]]; then
             say "مرج خودکار انجام نشد: این چک‌ها قرمزند: $bad"
-            echo "Red checks: $bad" >> "$GITHUB_STEP_SUMMARY"; exit 0
+            echo "Red checks: $bad" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
           fi
           if [[ -n "$pending" ]]; then
             say "مرج خودکار انجام نشد: این چک‌ها بعد از ۱۰ دقیقه هنوز تمام نشده‌اند: $pending"
-            echo "Still pending: $pending" >> "$GITHUB_STEP_SUMMARY"; exit 0
+            echo "Still pending: $pending" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0
           fi
           if out="$(gh api -X PUT "repos/$GH_REPO/pulls/$NUMBER/merge" -f sha="$SHA" -f merge_method=merge 2>&1)"; then
-            echo "Merged PR #$NUMBER at $SHA." >> "$GITHUB_STEP_SUMMARY"
+            echo "Merged PR #$NUMBER at $SHA." | tee -a "$GITHUB_STEP_SUMMARY"
           else
             say "مرج خودکار انجام نشد (همهٔ چک‌ها سبز بود): $(jq -r '.message // empty' <<<"$out" 2>/dev/null || true) احتمالاً main جلو رفته و تعارض هست؛ به یک ایجنت بگو «PR #$NUMBER را با main یکی کن و مرج کن»."
-            echo "Merge refused: $out" >> "$GITHUB_STEP_SUMMARY"
+            echo "Merge refused: $out" | tee -a "$GITHUB_STEP_SUMMARY"
           fi

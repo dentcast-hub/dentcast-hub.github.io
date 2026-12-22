@@ -143,7 +143,9 @@ jobs:
           BASE_REF: ${{ github.base_ref }}
         run: python3 tools/check_publish_merge_gate.py
       - name: Check publication merge gate and builder ordering
-        run: python3 -m unittest discover -s tests -p test_publish_merge_gate.py -v
+        run: |
+          python3 -m unittest discover -s tests -p test_publish_merge_gate.py -v
+          python3 -m unittest discover -s tests -p test_publication_auto_merge.py -v
       - name: Check exact scoped global-rule coverage
         run: python3 -m unittest discover -s tests -p test_dentcast_global_rules.py -v
       - name: Protocol files hold current rules only (no history, byte ceilings)
