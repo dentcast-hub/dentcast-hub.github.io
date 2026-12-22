@@ -268,31 +268,34 @@ editing the echo in the run outputs afterwards.
 
 #### Part 2 — Run the prompt file
 
-**Load `.dentcast/dentcast-evidence-score-v3.7.md` as the system prompt — the whole
-file, verbatim, minus the appendix.** That cut already exists:
-`.dentcast/des-v3.7-knowledge.md`, byte for byte. Pass that file; never cut the
-appendix yourself (a hand cut keeps a trailing blank line, so its digest differs
-from every other run's).
+**Use the complete, verbatim scoring instructions, without the appendix.**
+The canonical cut is `.dentcast/des-v3.7-knowledge.md`; never cut or paraphrase it.
 
 <!-- des-system-prompt-run:v1 -->
-**How the SOURCE call is run: the spec file IS the system prompt.** One fresh,
-tool-less process per input block, started in an empty directory, with
-`.dentcast/des-v3.7-knowledge.md` as its system prompt and the Step 0 block (below)
-as its only user turn. The model is the strongest reasoning model the environment exposes (Part 2c's table).
-Claude Code (flags as in `claude --help`):
+**One independent context per input block.** For SOURCE, FIDELITY and an optional
+judge, prefer a native system-prompt slot with tools disabled when available.
+The scientific requirement is a fresh context, no inherited authoring or scoring
+history, the complete canonical instruction and only the prepared input for that
+role. If a client cannot set a literal system prompt or disable tools, its
+independent agent may receive the same bytes as governing instructions in a
+single message or a dedicated `relay_call.py pack` packet. Reading that one packet
+is allowed; bounded transport chunks are allowed if all are read once in order,
+without truncation or omissions, before scoring. No other reads, searches, tool
+calls, outside context or prior scores inform the judgment. Only return the raw
+JSON. The roles, source basis and scoring rules are unchanged.
+
+Claude Code (preferred where available):
 
 ```bash
 cd "$(mktemp -d)" && claude -p --system-prompt-file <repo>/.dentcast/des-v3.7-knowledge.md \
   --tools "" --model <stronger model, e.g. opus> --no-session-persistence --output-format json \
-  < block.txt > out.json        # the object is out.json's "result"; the model actually used is in "modelUsage"
+  < block.txt > out.json
 ```
 
-Another provider: the same contract (empty directory, the whole file as the system
-instruction, no tools, the role's model; Codex: `agent-parity.md` «اجرای ایزوله»).
-**Never** hand the spec to an agent as a file it reads with a file tool: an agent that
-reads 1,400 lines in pieces does not hold the rules the way a system prompt does. When no such process can be started, the step stops under
-the «توانمندی ندارم» protocol; it is never simulated. Record in the run report (queue:
-`اجرا.md`) the command, the model the run reports, and the sha256 of the system-prompt file.
+Record the actual mode, model (or UNVERIFIED), and canonical instruction sha256
+in the run report. Prompt transport and the availability of a tool-disable switch
+are not publication gates. Part 3 validates the result as always; missing a full
+packet or a genuinely independent context means use the relay, never simulate.
 
 <!-- /des-system-prompt-run:v1 -->
 
@@ -523,16 +526,15 @@ These are role examples, not fixed versions or quality equivalences; verify the
 actual model ids before starting and write them in the publish report
 (`UNVERIFIED` when the runtime does not show them). A lighter model is never
 chosen when a stronger one is exposed; with none, the available one runs, and that is
-not a reason to stop or to ask. **Price is never a gate.** The call runs in a tool-less
-process of its own (`agent-parity.md` «اجرای ایزوله»); a judge, when run, is a second
-such process, never the context that made the sweep. A runtime with no separate
-context at all (ChatGPT, a cloud agent with no CLI) uses the relay route
+not a reason to stop or to ask. **Price is never a gate.** Each call uses the independent context contract in
+Part 2; a judge, when run, is a second independent context, never the context
+that made the sweep. A runtime with no independent context uses the relay route
 (`agent-parity.md` «مسیر رله», `tools/relay_call.py pack-paper`): one file per paper;
 only if the founder declines it, «توانمندی ندارم».
 
 1. **Sweeper — one full run per input block.** The spec file
-   (`.dentcast/des-v3.7-knowledge.md`) as the system prompt, the block
-   (`<dir>/input-src<k>.json` from `--build`) as the only user turn, saved as
+   (`.dentcast/des-v3.7-knowledge.md`) and the block
+   (`<dir>/input-src<k>.json` from `--build`) via Part 2, saved as
    `<dir>/out-src<k>-1.json`. Exactly one run file per source; it answers every
    unit of the block.
 2. **Judge — the tool builds its input, never the agent.**
@@ -540,7 +542,7 @@ only if the founder declines it, «توانمندی ندارم».
    `<dir>/judge-system.md` (the judge instruction + the spec's FIDELITY track,
    verbatim) and `<dir>/judge-input-src<k>.json` (source text, basis, conclusion,
    every unit with the sweeper's verdict, kind, quote and note). Run it in a fresh
-   tool-less process like the sweeper (the tool prints the command) and save the
+   independent context under Part 2 like the sweeper and save the
    answer as `<dir>/judge-src<k>.json`: **one entry for every unit the sweeper
    judged** — `{"agree": true}`, or `{"agree": false, "reason", "verdict",
    "change_kind", "source_quote", "note"}`. The judge disagrees in both
@@ -924,7 +926,7 @@ from (cabinet hit / MCP lookup / WebFetch / pasted by the user); the `text_basis
 why; the resulting `des_score`, `band`, `question_type` and whether `provisional` is
 true; and the outcome of each of the five Part-3 checks and of Part 3(7). The Part 1
 `lookup` result (reused from where, or newly scored) and any `compare` difference; the
-run command, model and system-prompt sha256 (Part 2); and every repair and `UNVERIFIED` quote `des_repair.py` listed. Per FIDELITY slot: the
+actual run mode, model and canonical instruction sha256 (Part 2); and every repair and `UNVERIFIED` quote `des_repair.py` listed. Per FIDELITY slot: the
 `level` and the word the reader will see for it («تطابق خیلی بالا», spec v2.8
 appendix rule 5), the count line («۵۰ از ۵۲ ادعایی که منابع به آن پرداخته‌اند
 مطابق است؛ ۴ جملهٔ دیگر در منابع نیامده»), every `ALTERED` and `REVERSED` unit

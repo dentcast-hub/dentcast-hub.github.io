@@ -214,7 +214,7 @@ def main(argv=None):
             return fail("BLOCK_FAILED", "des_commentary_block.py failed", stderr=r.stderr[-2000:], checkout=str(copy))
         print(json.dumps({"status": "commentary_block", "not_for_publish": True, "block": str(out),
                           "content_id": cid, "checkout": str(copy), "work": str(work),
-                          "next": "isolated SOURCE call (spec as system prompt, this block as the only user turn); "
+                          "next": "isolated SOURCE call (module 08 Part 2: complete spec and only this block); "
                                   f"des_repair.py ANSWER --block {out} -o <tmp>; store "
                                   '{"scored_at": "<YYYY-MM-DD>", "sources": [<that object>]} as '
                                   "05-DES-Fidelity/des.json; then --cleanup " + str(work)},
