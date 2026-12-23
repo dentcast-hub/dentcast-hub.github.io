@@ -1,0 +1,65 @@
+{
+  "definedTermSets": [
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTermSet",
+      "@id": "{{PAGE_URL}}#flashcards",
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "@id": "{{PAGE_URL}}#flashcards-c1",
+          "name": "ضخامت سرامیک و اختلاف رنگ لمینیت",
+          "description": "ناهمگونی ضخامت می‌تواند حتی با رنگ یکسان سمان و دندان، ظاهر بخش‌های لمینیت را متفاوت کند.",
+          "source": "authored"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "{{PAGE_URL}}#flashcards-c2",
+          "name": "نمایان شدن رنگ زمینه در لمینیت نازک",
+          "description": "وقتی زمینه تیره‌تر از سرامیک است، ناحیهٔ نازک‌تر ممکن است به شکل لکهٔ تیره دیده شود.",
+          "source": "authored"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "{{PAGE_URL}}#flashcards-c3",
+          "name": "تراش محافظه‌کارانهٔ لمینیت",
+          "description": "حفظ حداکثری مینا در کنار تأمین فضای کافی برای سرامیک.",
+          "source": "authored"
+        }
+      ]
+    }
+  ],
+  "faqPages": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "{{PAGE_URL}}#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "آیا تفاوت ضخامت سرامیک می‌تواند با وجود رنگ یکنواخت دندان زیرین و سمان، اختلاف رنگ موضعی لمینیت ایجاد کند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله؛ تغییر موضعی ضخامت سرامیک می‌تواند رنگ نهایی بخش‌های مختلف لمینیت را متفاوت کند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "اگر دندان زیرین از سرامیک تیره‌تر باشد، چرا بخش نازک‌تر لمینیت ممکن است تیره‌تر به نظر برسد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "در ناحیهٔ نازک‌تر سرامیک، رنگ دندان زیرین بیشتر خودش را نشان می‌دهد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا تراش ناکافی در بعضی نقاط دندان می‌تواند باعث کاهش موضعی ضخامت لمینیت شود؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله؛ در تراش محافظه‌کارانه، علاوه بر حفظ مینا، فضای کافی برای سرامیک نیز باید در نظر گرفته شود."
+          }
+        }
+      ]
+    }
+  ]
+}

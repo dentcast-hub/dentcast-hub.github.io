@@ -1,0 +1,54 @@
+{
+  "scored_at": "2026-12-23",
+  "sources": [
+    {
+      "des_version": "3.7",
+      "content_type": "COMMENTARY",
+      "question_type": null,
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "نکتهٔ کلینیکی ۱۳۰ — لکهٔ تیره روی لمینیت سرامیکی؛ آیا مشکل همیشه از سمان است؟",
+        "authors": "دکتر فواد شهابیان",
+        "year": 2026,
+        "journal": "",
+        "doi": ""
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": null,
+      "q_method": null,
+      "penalties": null,
+      "commentary_checklist": [
+        {
+          "item": "reasoning chain is explicit",
+          "evidence_quote": "در قسمت‌هایی که سرامیک نازک‌تر است، رنگ دندان زیرین بیشتر خودش را نشان می‌دهد. اگر رنگ دندان از سرامیک تیره‌تر باشد، این نواحی ممکن است به‌صورت لکه‌های تیره دیده شوند.",
+          "points": 4
+        },
+        {
+          "item": "relationship to published evidence is stated",
+          "evidence_quote": "",
+          "points": 0,
+          "note": "متن ارتباط خود را با شواهد منتشرشده بیان نکرده است."
+        },
+        {
+          "item": "scope of the claim is bounded",
+          "evidence_quote": "اگر رنگ دندان از سرامیک تیره‌تر باشد، این نواحی ممکن است به‌صورت لکه‌های تیره دیده شوند.",
+          "points": 3
+        },
+        {
+          "item": "explicitly labeled as experience/opinion, not evidence",
+          "evidence_quote": "Insightها نکته‌های شخصی‌اند؛ مبنایشان علمی است اما به رفرنس مشخصی ارجاع نمی‌دهند، پس تجربه و تحلیل‌اند نه گزارش یک یافته‌ی پژوهشی.",
+          "points": 3,
+          "note": "اعلانِ سطحِ بخش، از insight/index.html"
+        }
+      ],
+      "des_score": 15,
+      "band": "E",
+      "provisional": false,
+      "fact_fa": "این نکتهٔ کلینیکی در DES امتیاز ۱۵ از ۱۰۰ و ردهٔ E را دارد.",
+      "interpretation_fa": "این متن یک توضیح بالینی برای لکه‌های تیرهٔ لمینیت ارائه می‌دهد و نقش ضخامت سرامیک و رنگ دندان زیرین را در ظاهر نهایی روشن می‌کند. ارزش آن در توجه به فضای کافی سرامیک در تراش محافظه‌کارانه است، نه اثبات میزان تأثیر این عوامل با داده‌های پژوهشی."
+    }
+  ]
+}
