@@ -189,11 +189,24 @@ python3 tools/dentcast_publish_handoff.py stage-delivery   # every enrolled path
 
 `stage-delivery` stages the scoped work, refreshes the checkpoint in the index, stages the handoff
 and runs the pre-commit guard; it refuses paths outside the publication or bytes the checkpoint has
-not recorded. It never commits or pushes. Then one commit and one push. At the save point that is
-all: no read-back, no readiness check, and the next write needs nothing. At Push 2 a fresh remote
-read-back follows (`inspect --check-remote`); a failed push blocks the cut; retrying the same
-delivery is not a new milestone; never pretend a push succeeded or force-push. A commit that holds
-the handoff is refused before C.4.13 starts (`COMMIT_ONLY_AT_SAVE_POINT_OR_PUSH_2`).
+not recorded. It never commits or pushes. Then one commit and one push. If git push is refused
+for CLI authentication or permission, the same reviewed commit may be delivered by GitHub API:
+run `delivery-plan --base-ref <observed-base> --max-blob-bytes <tool-limit>` on the clean committed checkout. Transfer its
+changed blobs (including removals and modes) into one tree based on the exact observed remote
+parent; require every returned blob SHA and the complete tree SHA to equal the local plan.
+Create one commit with that tree, the observed parent and the original message. Update only the
+publication branch, with expected old SHA and without force. A new ref starts at the exact
+origin/main base; compare-and-swap before every advance. Fetch the exact resulting commit/ref,
+verify parent, tree and handoff bytes; use a fresh checkout of that delivered branch for continuation
+if the server commit SHA differs, keeping the original checkout untouched. Never write directly
+to main, change scope, skip stage-delivery, forge receipts, or bypass runner/CI.
+At the save point normal git push needs no read-back or readiness check; API delivery needs the
+identity checks above. Failure at the save point is reported once; Push 2 can transfer the cumulative reviewed tree from the last observed remote parent.
+At Push 2 confirm the actual remote SHA (`inspect --check-remote` on its checkout, or verify its
+tree/parent and handoff in an exact fetched checkout); a failed transfer blocks the cut. Retry is
+not a new milestone. If the push event has not started the runner, use the existing exact-branch,
+expected-head workflow_dispatch or ask the founder to run it; never run builders/merge locally.
+A commit holding the handoff is refused before C.4.13 starts (`COMMIT_ONLY_AT_SAVE_POINT_OR_PUSH_2`).
 
 After Push 2 the first write is starting the next step; anything else is refused with
 `RECORD_AFTER_DELIVERED_CUT_START_NEXT_STEP_FIRST`. A handoff changed after the push makes the next
