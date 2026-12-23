@@ -1,0 +1,57 @@
+{
+  "faqPages": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "{{PAGE_URL}}#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "آیا مورس تیپر نوعی کانکشن مخروطی است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله؛ در این مرور مورس تیپر و کونیکال به صورت دو گروه جدا بررسی شده‌اند."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا ۲۳٫۹ درصد کاهش تورک یعنی همین درصد پیچ‌ها در دهان شل می‌شوند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر؛ این عدد کاهش تورک باز کردن پیچ در آزمایشگاه است، نه نرخ شل شدن پیچ در بیمار."
+          }
+        }
+      ]
+    }
+  ],
+  "definedTermSets": [
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTermSet",
+      "@id": "{{PAGE_URL}}#flashcards",
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "@id": "{{PAGE_URL}}#flashcards-c1",
+          "name": "پری‌لود",
+          "description": "نیروی کششی ایجادشده در پیچ پس از بستن آن که با نیروی فشاری متناظر، اباتمنت و فیکسچر را کنار هم نگه می‌دارد.",
+          "source": "authored"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "{{PAGE_URL}}#flashcards-c2",
+          "name": "کانکشن اکسترنال هگز",
+          "description": "قسمت شش‌ضلعی بیرون از سطح فیکسچر قرار دارد.",
+          "source": "authored"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "{{PAGE_URL}}#flashcards-c3",
+          "name": "کانکشن اینترنال هگز",
+          "description": "قسمت شش‌ضلعی داخل فیکسچر قرار دارد.",
+          "source": "authored"
+        }
+      ]
+    }
+  ]
+}

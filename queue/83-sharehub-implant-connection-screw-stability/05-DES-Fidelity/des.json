@@ -1,0 +1,103 @@
+{
+  "scored_at": "2026-12-23",
+  "sources": [
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "MATERIAL",
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Impact of implant abutment connection designs and cyclic loading on screw stability in dental implants: A systematic review and meta-analysis",
+        "authors": "Sara Reda Sammour, Xie Ziqi, Toru Ogawa, Nobuhiro Yoda",
+        "year": 2026,
+        "journal": "Journal of Prosthetic Dentistry",
+        "doi": "10.1016/j.prosdent.2025.09.035"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 100,
+        "anchor": "Systematic review and meta-analysis of in-vitro studies (MATERIAL)",
+        "evidence_quote": "Electronic searches were conducted\nin the PubMed, Scopus, and Web of Science databases for in vitro studies assessing screw\nloosening after cyclic loading."
+      },
+      "q_method": {
+        "tool": "AMSTAR-2",
+        "domains": [
+          {
+            "domain": "protocol registered before commencement",
+            "rating": "some_concerns",
+            "evidence_quote": "The review was conducted in accordance with the\nPreferred Reporting Items for Systematic Reviews and\nMeta-Analyses (PRISMA) guidelines and was registered\nwith the Open Science Framework.",
+            "note": "Registration in OSF is stated, but timing before commencement is not specified."
+          },
+          {
+            "domain": "adequacy of the literature search",
+            "rating": "low",
+            "evidence_quote": "A comprehensive search of the PubMed, Scopus, and\nWeb of Science databases was performed without date\nrestrictions."
+          },
+          {
+            "domain": "justification for excluding individual studies",
+            "rating": "some_concerns",
+            "evidence_quote": "Records screened\nand abstract\n(n=77)\n(n=30)\nFull articles excluded based\nSelected studies for\non exclusion and inclusion\nfull-text searching\ncriteria:\n(n=47)\n(n=26)",
+            "note": "Figure 1 supplies screening, full-text and exclusion counts plus the included count; Methods specifies eligibility and exclusions. No excluded full-text studies are individually identified with reasons."
+          },
+          {
+            "domain": "risk of bias assessment of included studies",
+            "rating": "low",
+            "evidence_quote": "The methodological quality of the included studies\nwas independently assessed by 2 reviewers (S.R.S., X.Z.)\nusing a custom tool adapted from Marchionatti et al.13"
+          },
+          {
+            "domain": "appropriateness of meta-analytical methods",
+            "rating": "low",
+            "evidence_quote": "Separate random-effects single-arm meta-ana-\nlyses were performed for each connection design using a\nsoftware program (JASP; The JASP Team). Between-\nstudy heterogeneity was evaluated with the Cochran Q\ntest, the I² statistic, and τ².",
+            "note": "The methods specify separate pooled estimates, heterogeneity assessment and moderator meta-regression. They report that direct comparative pooling was not feasible and interpret differences narratively; several included primary studies directly compare designs, so the review is not an unmistakable single-arm-only comparison or unit-of-analysis error."
+          },
+          {
+            "domain": "assessment of publication bias",
+            "rating": "high",
+            "evidence_quote": "",
+            "note": "Read Methods from eligibility, search, data extraction and quality appraisal through torque loss calculation, meta-analysis, heterogeneity and meta-regression; also checked Results (risk of bias, forest plots, numerical estimates), Discussion and Limitations. No publication-bias assessment, small-study effects analysis, funnel plot or equivalent reported."
+          }
+        ],
+        "multiplier": 0.55
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.",
+          "note": "A conflict-of-interest declaration is present; no funding by a manufacturer of a tested product is stated."
+        },
+        {
+          "item": "prospective clinical trial registration",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "Not an RCT."
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not applicable to a secondary study"
+        },
+        {
+          "item": "inadequate follow-up",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "Measured mechanical outcome is removal torque loss after cyclic loading rather than a clinical survival or success rate; the short-term cyclic loading is acknowledged as a limit to generalizability, but no clinical survival-rate outcome is being pooled."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 55,
+      "band": "C",
+      "provisional": false,
+      "fact_fa": "امتیاز DES این مرور سیستماتیک ۵۵ و سطح شواهد C در گروه مطالعات مواد و عملکرد مکانیکی (MATERIAL) است.",
+      "interpretation_fa": "این مرور مطالعات آزمایشگاهی، از دست رفتن تورک پیچ در اتصال‌های مختلف را بررسی کرده است. تفاوت پروتکل‌های بارگذاری، محدودیت مقایسه مستقیم و نااطمینانی روش‌شناختی، قطعیت نتیجه را کاهش می‌دهند. یافته‌ها برای شناخت رفتار مکانیکی اتصال‌ها مفیدند، اما میزان شل شدن پیچ در بیماران یا برتری قطعی بالینی یک اتصال را مشخص نمی‌کنند."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "doi": "10.1016/j.prosdent.2025.09.035",
+  "ft_tags": [
+   "conical-connection",
+   "morse-taper",
+   "internal-connection",
+   "external-connection",
+   "abutment-screw",
+   "removal-torque",
+   "tightening-torque",
+   "in-vitro"
+  ],
+  "new_tags": [],
+  "doc_class": "systematic_review",
+  "off_topic": false,
+  "off_topic_reason": null,
+  "catalog_type_ok": true,
+  "suggested_type": null,
+  "text_quality": "good",
+  "facts": {
+   "authors": [
+    "Sara Reda Sammour",
+    "Xie Ziqi",
+    "Toru Ogawa",
+    "Nobuhiro Yoda"
+   ],
+   "year": 2026,
+   "journal": "Journal of Prosthetic Dentistry",
+   "population": "Commercial dental implant–abutment assemblies tested under in vitro laboratory conditions",
+   "intervention": "Cyclic mechanical loading to simulate mastication; most protocols used 50,000–3,000,000 cycles at 100–300 N",
+   "comparison": "External hexagon, internal hexagon, Morse taper and conical implant–abutment connections were pooled separately rather than compared directly",
+   "outcomes": [
+    "Removal torque loss ratio",
+    "Preload loss after cyclic loading"
+   ],
+   "main_result": "Separately pooled torque loss was 23.9% in external hexagon (P=.016; I²=87.6%), 19.2% in internal hexagon, 16.6% in Morse taper and 16.0% in conical connections; the latter three estimates were not statistically significant.",
+   "sample_size": "21 in vitro studies",
+   "materials_brands": [
+    "Straumann",
+    "Astra Tech",
+    "Zimmer",
+    "SIC Invent"
+   ],
+   "funding_coi": "Authors declared no known competing financial interests or personal relationships",
+   "limitations": "Direct meta-analytic comparisons were not feasible because few studies compared identical connection designs under comparable conditions and many evaluated only one connection type."
+  },
+  "cites_dois": []
+ }
+]

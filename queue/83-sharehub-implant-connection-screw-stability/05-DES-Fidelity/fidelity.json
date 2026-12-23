@@ -1,0 +1,422 @@
+[
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u1",
+        "claim_quote": "نوع کانکشن ایمپلنت چه تأثیری بر شل شدن پیچ اباتمنت دارد؟",
+        "verdict": "NOT_A_CLAIM",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "heading only"
+      },
+      {
+        "id": "u2",
+        "claim_quote": "وقتی پیچ اباتمنت را می‌بندیم، پیچ به مقدار بسیار کمی در محدوده الاستیک کشیده می‌شود.",
+        "verdict": "MATCHES",
+        "source_quote": "Part of the tightening\ntorque overcomes friction be-\ntween the screw threads and\nimplant threads, as well as\nunder the screw head, while\nthe remainder causes elastic\nelongation of the screw, gen-\nerating preload, and resisting\nfunctional forces attempting to",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "Explicit elastic elongation; the PDF extraction interrupts the introduction sentence before its last words; the qualifier «very small» is not quantified in the source."
+      },
+      {
+        "id": "u3",
+        "claim_quote": "در نتیجه در پیچ نیروی کششی ایجاد می‌شود که به آن پری‌لود (Preload) می‌گوییم.",
+        "verdict": "MATCHES",
+        "source_quote": "Part of the tightening\ntorque overcomes friction be-\ntween the screw threads and\nimplant threads, as well as\nunder the screw head, while\nthe remainder causes elastic\nelongation of the screw, gen-\nerating preload, and resisting\nfunctional forces attempting to",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "Conclusion (elastic elongation generates preload) is stated; tensile force is not explicitly distinguished from the corresponding clamping force."
+      },
+      {
+        "id": "u4",
+        "claim_quote": "نیروی فشاری متناظر با آن، اباتمنت و فیکسچر را محکم کنار هم نگه می‌دارد.",
+        "verdict": "MATCHES",
+        "source_quote": "Screw tightening is a me-\nchanical process that converts\napplied torque into a clamping\nforce, or preload, between the\nabutment and implant fix-\nture.3",
+        "source_ref": null,
+        "change_kind": null,
+        "note": ""
+      },
+      {
+        "id": "u5",
+        "claim_quote": "با وارد شدن نیروهای جویدن، ممکن است پری‌لود کاهش پیدا کند و احتمال شل شدن پیچ افزایش یابد.",
+        "verdict": "MATCHES",
+        "source_quote": "Insufficient or lost preload can\ncause micromovement at the implant-abutment inter-\nface, leading to gradual screw loosening.4",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "Hedged generalization of the reported relation; the paper also states loss under cyclic loading."
+      },
+      {
+        "id": "u6",
+        "claim_quote": "یکی از عواملی که در این اتفاق نقش دارد، نوع اتصال اباتمنت به فیکسچر یا همان کانکشن ایمپلنت است.",
+        "verdict": "MATCHES",
+        "source_quote": "Implant-abutment\nconnection design and cyclic loading influence load transfer, preload retention, and joint\nstability; however, their specific contributions to screw loosening under functional conditions\nremain unclear.",
+        "source_ref": null,
+        "change_kind": null,
+        "note": ""
+      },
+      {
+        "id": "u7",
+        "claim_quote": "انواع کانکشن ایمپلنت",
+        "verdict": "NOT_A_CLAIM",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "heading only"
+      },
+      {
+        "id": "u8",
+        "claim_quote": "اکسترنال هگز (External Hex): قسمت شش‌ضلعی از سطح فیکسچر بیرون زده و اباتمنت روی آن قرار می‌گیرد.",
+        "verdict": "NOT_IN_SOURCE",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "The source names external hexagon and describes its flat-to-flat interface but does not state that its hexagon protrudes above the fixture or that the abutment sits over it."
+      },
+      {
+        "id": "u9",
+        "claim_quote": "اینترنال هگز (Internal Hex): قسمت شش‌ضلعی داخل فیکسچر است و بخشی از اباتمنت وارد فیکسچر می‌شود.",
+        "verdict": "MATCHES",
+        "source_quote": "Their deeper abutment engagement\nenhances antirotational stability and axial force dis-\ntribution, supporting preload maintenance and joint\nstability.18",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "The source explicitly describes deeper internal engagement; exact position of the hexagon within the fixture is not separately described."
+      },
+      {
+        "id": "u10",
+        "claim_quote": "کونیکال (Conical): بخشی از اباتمنت به شکل مخروط وارد فیکسچر می‌شود و تماس اصطکاکی میان دو سطح به پایداری اتصال کمک می‌کند.",
+        "verdict": "MATCHES",
+        "source_quote": "Conical connections, particularly those based on\nthe Morse taper principle, feature a self-locking, friction-\nfit interface in which the abutment is seated into the\nFigure 4.Forest plot of meta-analysis results for mean torque loss ratio in external hexagon implant–abutment connections.\nSammour et al THE JOURNAL OF PROSTHETIC DENTISTRY\n317.e12 Volume 135 Issue 2\nFigure 5.Forest plot of meta-analysis results for mean torque loss ratio in internal hexagon implant–abutment connections.\nFigure 6.Forest plot of meta-analysis results for mean torque loss ratio in Morse taper implant–abutment connections.\nFigure 7.Forest plot of meta-analysis results for mean torque loss ratio in conical implant–abutment connections.\nimplant via a slight tapered cone angle.",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "The following source sentence further states the frictional reduction in micromotion."
+      },
+      {
+        "id": "u11",
+        "claim_quote": "مورس تیپر (Morse Taper): نوعی اتصال مخروطی است که با هدف ایجاد گیر اصطکاکی و قفل شدن اتصال طراحی شده است.",
+        "verdict": "MATCHES",
+        "source_quote": "Conical connections, particularly those based on\nthe Morse taper principle, feature a self-locking, friction-\nfit interface in which the abutment is seated into the\nFigure 4.Forest plot of meta-analysis results for mean torque loss ratio in external hexagon implant–abutment connections.\nSammour et al THE JOURNAL OF PROSTHETIC DENTISTRY\n317.e12 Volume 135 Issue 2\nFigure 5.Forest plot of meta-analysis results for mean torque loss ratio in internal hexagon implant–abutment connections.\nFigure 6.Forest plot of meta-analysis results for mean torque loss ratio in Morse taper implant–abutment connections.\nFigure 7.Forest plot of meta-analysis results for mean torque loss ratio in conical implant–abutment connections.\nimplant via a slight tapered cone angle.",
+        "source_ref": null,
+        "change_kind": null,
+        "note": ""
+      },
+      {
+        "id": "u12",
+        "claim_quote": "مورس تیپر و کونیکال دو خانواده کاملاً جدا از هم نیستند.",
+        "verdict": "MATCHES",
+        "source_quote": "Conical connections, particularly those based on\nthe Morse taper principle, feature a self-locking, friction-\nfit interface in which the abutment is seated into the\nFigure 4.Forest plot of meta-analysis results for mean torque loss ratio in external hexagon implant–abutment connections.\nSammour et al THE JOURNAL OF PROSTHETIC DENTISTRY\n317.e12 Volume 135 Issue 2\nFigure 5.Forest plot of meta-analysis results for mean torque loss ratio in internal hexagon implant–abutment connections.\nFigure 6.Forest plot of meta-analysis results for mean torque loss ratio in Morse taper implant–abutment connections.\nFigure 7.Forest plot of meta-analysis results for mean torque loss ratio in conical implant–abutment connections.\nimplant via a slight tapered cone angle.",
+        "source_ref": null,
+        "change_kind": null,
+        "note": ""
+      },
+      {
+        "id": "u13",
+        "claim_quote": "مورس تیپر خودش نوعی کانکشن مخروطی است، اما نویسندگان این مقاله آن‌ها را در دو گروه جداگانه بررسی کرده‌اند.",
+        "verdict": "MATCHES",
+        "source_quote": "Conical connections, particularly those based on\nthe Morse taper principle, feature a self-locking, friction-\nfit interface in which the abutment is seated into the\nFigure 4.Forest plot of meta-analysis results for mean torque loss ratio in external hexagon implant–abutment connections.\nSammour et al THE JOURNAL OF PROSTHETIC DENTISTRY\n317.e12 Volume 135 Issue 2\nFigure 5.Forest plot of meta-analysis results for mean torque loss ratio in internal hexagon implant–abutment connections.\nFigure 6.Forest plot of meta-analysis results for mean torque loss ratio in Morse taper implant–abutment connections.\nFigure 7.Forest plot of meta-analysis results for mean torque loss ratio in conical implant–abutment connections.\nimplant via a slight tapered cone angle.",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "The Methods and Results also describe separate single-arm analyses for Morse taper and conical groups."
+      },
+      {
+        "id": "u14",
+        "claim_quote": "تصویر 1. مقایسه شماتیک چهار کانکشن ایمپلنت؛ طراحی اختصاصی دنت‌کست.",
+        "verdict": "NOT_A_CLAIM",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "Figure caption identifying the illustration and its provenance, not a finding."
+      },
+      {
+        "id": "u15",
+        "claim_quote": "تصویر 2. نمای شماتیک کانکشن اکسترنال هگز؛ طراحی اختصاصی دنت‌کست.",
+        "verdict": "NOT_A_CLAIM",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "Figure caption identifying the illustration and its provenance, not a finding."
+      },
+      {
+        "id": "u16",
+        "claim_quote": "تصویر 3. نمای شماتیک کانکشن اینترنال هگز؛ طراحی اختصاصی دنت‌کست.",
+        "verdict": "NOT_A_CLAIM",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "Figure caption identifying the illustration and its provenance, not a finding."
+      },
+      {
+        "id": "u17",
+        "claim_quote": "تصویر 4. نمای شماتیک کانکشن مورس تیپر؛ طراحی اختصاصی دنت‌کست.",
+        "verdict": "NOT_A_CLAIM",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "Figure caption identifying the illustration and its provenance, not a finding."
+      },
+      {
+        "id": "u18",
+        "claim_quote": "تصویر 5. نمای شماتیک کانکشن کونیکال؛ طراحی اختصاصی دنت‌کست.",
+        "verdict": "NOT_A_CLAIM",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "Figure caption identifying the illustration and its provenance, not a finding."
+      },
+      {
+        "id": "u19",
+        "claim_quote": "مطالعه چگونه انجام شد؟",
+        "verdict": "NOT_A_CLAIM",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "heading only"
+      },
+      {
+        "id": "u20",
+        "claim_quote": "در این مرور سیستماتیک و متاآنالیز، نتایج ۲۱ مطالعه آزمایشگاهی بررسی شد.",
+        "verdict": "MATCHES",
+        "source_quote": "A total of 21 in vitro studies met the inclusion criteria.",
+        "source_ref": null,
+        "change_kind": null,
+        "note": ""
+      },
+      {
+        "id": "u21",
+        "claim_quote": "در این مطالعات، مجموعه فیکسچر و اباتمنت تحت نیروهای تکرارشونده قرار می‌گرفت تا شرایط جویدن شبیه‌سازی شود.",
+        "verdict": "MATCHES",
+        "source_quote": "Cyclic loading, which simulates the functional forces\nexperienced by dental implants during mastication, is\nanother critical factor influencing screw stability.9",
+        "source_ref": null,
+        "change_kind": null,
+        "note": ""
+      },
+      {
+        "id": "u22",
+        "claim_quote": "برای ارزیابی پایداری پیچ، محققان بررسی کردند که قبل و بعد از بارگذاری، چه میزان تورک برای باز کردن پیچ لازم است.",
+        "verdict": "MATCHES",
+        "source_quote": "The primary outcome was the torque loss ratio, cal-\nculated as the difference between postloading and pre-\nloading removal torque relative to the initial tightening\ntorque.",
+        "source_ref": null,
+        "change_kind": null,
+        "note": ""
+      },
+      {
+        "id": "u23",
+        "claim_quote": "کاهش تورک لازم برای باز کردن پیچ، یکی از شاخص‌های بررسی پایداری اتصال بود.",
+        "verdict": "MATCHES",
+        "source_quote": "The primary outcomes were removal\ntorque loss ratio and preload loss after cyclic loading.",
+        "source_ref": null,
+        "change_kind": null,
+        "note": ""
+      },
+      {
+        "id": "u24",
+        "claim_quote": "نتایج چه بود؟",
+        "verdict": "NOT_A_CLAIM",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "heading only"
+      },
+      {
+        "id": "u25",
+        "claim_quote": "میانگین کاهش تورک باز کردن پیچ در چهار گروه به این صورت بود:",
+        "verdict": "NOT_A_CLAIM",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "Colon-introduction of the results listed in subsequent units."
+      },
+      {
+        "id": "u26",
+        "claim_quote": "اکسترنال هگز: ۲۳٫۹٪",
+        "verdict": "MATCHES",
+        "source_quote": "Meta-analysis of\nstudies on external hexagon connections revealed a significant pooled torque loss of 23.9%\n(P=.016) with high heterogeneity (I²=87.6%).",
+        "source_ref": null,
+        "change_kind": null,
+        "note": ""
+      },
+      {
+        "id": "u27",
+        "claim_quote": "اینترنال هگز: ۱۹٫۲٪",
+        "verdict": "MATCHES",
+        "source_quote": "The pooled torque loss was 19.2% for the internal\nhexagon (P=.074), 16.6% for Morse taper (P=.057), and 16.0% for conical connections (P>.05).",
+        "source_ref": null,
+        "change_kind": null,
+        "note": ""
+      },
+      {
+        "id": "u28",
+        "claim_quote": "مورس تیپر: ۱۶٫۶٪",
+        "verdict": "MATCHES",
+        "source_quote": "The pooled torque loss was 19.2% for the internal\nhexagon (P=.074), 16.6% for Morse taper (P=.057), and 16.0% for conical connections (P>.05).",
+        "source_ref": null,
+        "change_kind": null,
+        "note": ""
+      },
+      {
+        "id": "u29",
+        "claim_quote": "کونیکال: ۱۶٪",
+        "verdict": "MATCHES",
+        "source_quote": "The pooled torque loss was 19.2% for the internal\nhexagon (P=.074), 16.6% for Morse taper (P=.057), and 16.0% for conical connections (P>.05).",
+        "source_ref": null,
+        "change_kind": null,
+        "note": ""
+      },
+      {
+        "id": "u30",
+        "claim_quote": "تصویر ۶. میانگین کاهش تورک باز کردن پیچ در کانکشن‌های مختلف، بر اساس نتایج Sammour و همکاران (۲۰۲۶)، طراحی دنت‌کست.",
+        "verdict": "NOT_A_CLAIM",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "Figure caption labeling graphical display and its provenance; actual values stated in the body."
+      },
+      {
+        "id": "u31",
+        "claim_quote": "از نظر عددی، اتصالات مخروطی و مورس تیپر کاهش تورک کمتری داشتند.",
+        "verdict": "MATCHES",
+        "source_quote": "Morse taper and conical connections demonstrated\nlower and more consistent torque loss (16.6% and\n16.0%, respectively), with lower heterogeneity.",
+        "source_ref": null,
+        "change_kind": null,
+        "note": ""
+      },
+      {
+        "id": "u32",
+        "claim_quote": "یکی از دلایل احتمالی این است که در اتصالات مخروطی، گیر اصطکاکی میان اباتمنت و فیکسچر به محدود کردن حرکات کوچک اباتمنت کمک می‌کند.",
+        "verdict": "AUTHOR_VIEW",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "Author offers a possible explanation of the finding («دلایل احتمالی»), F1(c)."
+      },
+      {
+        "id": "u33",
+        "claim_quote": "در نتیجه پایداری اتصال فقط به پیچ متکی نیست.",
+        "verdict": "NOT_IN_SOURCE",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "Inference conclusion: the stability is not dependent on the screw alone. The paper describes reduction in micromotion through frictional contact and lists multiple determinants, but does not explicitly state the conclusion about dependence on the screw alone."
+      },
+      {
+        "id": "u34",
+        "claim_quote": "آیا نوع کانکشن تنها عامل تعیین‌کننده است؟",
+        "verdict": "NOT_A_CLAIM",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "heading only"
+      },
+      {
+        "id": "u35",
+        "claim_quote": "خیر.",
+        "verdict": "MATCHES",
+        "source_quote": "Beyond connection geometry, several mechanical\nand material factors influence preload maintenance.",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "The negative answer refers to the preceding question whether geometry is the only factor."
+      },
+      {
+        "id": "u36",
+        "claim_quote": "زاویه اباتمنت، جنس و طراحی پیچ، ویژگی‌های سطح پیچ و میزان تطابق اباتمنت با فیکسچر نیز می‌توانند بر حفظ پری‌لود تأثیر بگذارند.",
+        "verdict": "MATCHES",
+        "source_quote": "Preload magnitude depends on the\napplied torque, surface finish, lubrication, and screw\nmaterial properties.4",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "The paper separately addresses abutment angulation, screw design and abutment fit in the Discussion; no unsupported conclusion."
+      },
+      {
+        "id": "u37",
+        "claim_quote": "در برخی مطالعات حتی تأثیر این عوامل از نوع کانکشن بیشتر بود.",
+        "verdict": "MATCHES",
+        "source_quote": "Surface treat-\nments and abutment angulation sometimes had a\ngreater effect than connection type.",
+        "source_ref": null,
+        "change_kind": null,
+        "note": ""
+      },
+      {
+        "id": "u38",
+        "claim_quote": "برداشت بالینی",
+        "verdict": "NOT_A_CLAIM",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "heading only; not a first-person or explicit opinion marker"
+      },
+      {
+        "id": "u39",
+        "claim_quote": "عدد ۲۳٫۹ درصد برای اکسترنال هگز به این معنا نیست که ۲۳٫۹ درصد پیچ‌های این سیستم در دهان بیمار شل می‌شوند.",
+        "verdict": "NOT_IN_SOURCE",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "The reported pooled torque loss is not a clinical frequency; the source does not explicitly address the proposition that the external-hex percentage is not the fraction of clinically loosened screws."
+      },
+      {
+        "id": "u40",
+        "claim_quote": "این عدد مربوط به کاهش تورک باز کردن پیچ در شرایط آزمایشگاهی است.",
+        "verdict": "MATCHES",
+        "source_quote": "Meta-analysis of\nstudies on external hexagon connections revealed a significant pooled torque loss of 23.9%\n(P=.016) with high heterogeneity (I²=87.6%).",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "The Methods explicitly state the in vitro conditions."
+      },
+      {
+        "id": "u41",
+        "claim_quote": "از طرف دیگر، نتایج هر نوع کانکشن جداگانه تجمیع شده‌اند و مقایسه آماری مستقیم میان هر چهار گروه انجام نشده است.",
+        "verdict": "MATCHES",
+        "source_quote": "Direct comparisons of implant–abutment con-\nnection designs in the meta-analysis were not feasible\nbecause few studies investigated identical connection\ndesigns under comparable conditions, and many eval-\nuated only a single connection type.",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "The next sentence confirms pooling separately by design."
+      },
+      {
+        "id": "u42",
+        "claim_quote": "بنابراین نمی‌توان صرفاً از روی این اعداد درباره برتری قطعی یک کانکشن نسبت به دیگری حکم داد.",
+        "verdict": "NOT_IN_SOURCE",
+        "source_quote": "",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "Inference conclusion about whether one may make a definitive superiority judgment from these numbers is not stated explicitly; the Methods report that direct comparisons were infeasible."
+      },
+      {
+        "id": "u43",
+        "claim_quote": "با این حال، نتایج کلی نشان می‌دهند که اتصالات مخروطی و مورس تیپر در حفظ تورک پیچ عملکرد امیدوارکننده‌ای دارند.",
+        "verdict": "MATCHES",
+        "source_quote": "Conical and Morse taper connections showed\nbetter torque retention, potentially reducing the\nrisk of screw loosening.",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "The article states the better retention plainly; «promising» evaluates the observed retention without claiming a quantifiable clinical effect."
+      },
+      {
+        "id": "u44",
+        "claim_quote": "هنگام انتخاب سیستم ایمپلنت هم باید به نوع کانکشن توجه کرد و هم به طراحی پیچ، تطابق قطعات و تورک توصیه‌شده توسط سازنده.",
+        "verdict": "MATCHES",
+        "source_quote": "These findings emphasized the clinical importance\nof selecting appropriate connection type and screw\nmaterial and of ensuring precise fit to maintain\nlong-term stability.",
+        "source_ref": null,
+        "change_kind": null,
+        "note": "The paper separately highlights screw design and reports use of manufacturer-specified initial torque; it does not explicitly recommend a manufacturer-specific torque as part of system selection."
+      }
+    ],
+    "counts": {
+      "matches": 26,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 4,
+      "not_assessable": 0,
+      "author_view": 1,
+      "not_a_claim": 13
+    },
+    "assessable": 26,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "These findings emphasized the clinical importance of selecting appropriate connection type and screw material and of ensuring precise fit to maintain long-term stability.",
+    "fact_fa": "از ۲۶ ادعایی که منبع به آن پرداخته‌اند، ۲۶ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۴ جمله‌ی دیگر در منبع نیامده است.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  }
+]
