@@ -1,0 +1,43 @@
+[
+ {
+  "doi": "10.1097/01.don.0000137646.07662.8e",
+  "ft_tags": [
+   "endodontically-treated-teeth",
+   "periodontal-ligament",
+   "cementation"
+  ],
+  "new_tags": [],
+  "doc_class": "primary_research",
+  "off_topic": false,
+  "off_topic_reason": null,
+  "catalog_type_ok": true,
+  "suggested_type": null,
+  "text_quality": "good",
+  "facts": {
+   "authors": [
+    "Joshua Moshonov",
+    "Iris Slutzky-Goldberg",
+    "Ayelet Gottlieb",
+    "Benny Peretz"
+   ],
+   "year": 2005,
+   "population": "Endodontically treated teeth restored with a post and core at an undergraduate dental clinic, with patients aged 23–88 years.",
+   "intervention": "Retrospective radiographic evaluation of the gap between posts and residual gutta-percha after post-and-core restoration.",
+   "comparison": "No gap, >0–2 mm gap, or >2 mm gap.",
+   "outcomes": [
+    "Radiographic normal versus diseased periapical status (radiolucency or widening of the periodontal ligament space)",
+    "Association with tooth type, arch, and timing of post preparation/cementation"
+   ],
+   "main_result": "Radiographic normal outcomes were reported in 83.3% of teeth with no gap, 53.6% with a >0–2 mm gap, and 29.4% with a >2 mm gap.",
+   "sample_size": "94 endodontically treated teeth",
+   "follow_up": "1–5 years",
+   "materials_brands": [
+    "Gutta-percha and AH-26 sealer"
+   ],
+   "limitations": "The authors state that the effect of post placement timing requires further research.",
+   "key_finding": "A larger gap between the post and the residual gutta-percha was associated with more new periapical disease. The reported normal radiographic outcomes were 83.3% with no gap, 53.6% with a gap of >0–2 mm, and 29.4% with a gap of >2 mm.",
+   "clinical_bottom_line": "When restoring an endodontically treated tooth with a post, aim for contact with the residual gutta-percha rather than leaving a gap."
+  },
+  "cites_dois": []
+ }
+]

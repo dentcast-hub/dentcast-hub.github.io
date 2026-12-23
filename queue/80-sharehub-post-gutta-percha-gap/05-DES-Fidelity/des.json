@@ -1,0 +1,96 @@
+{
+  "scored_at": "2026-12-23",
+  "sources": [
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "ETIOLOGY",
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "The Effect of the Distance Between Post and Residual Gutta-Percha on the Clinical Outcome of Endodontic Treatment",
+        "authors": "Joshua Moshonov, Iris Slutzky-Goldberg, Ayelet Gottlieb, Benny Peretz",
+        "year": 2005,
+        "journal": "Journal of Endodontics",
+        "doi": "10.1097/01.don.0000137646.07662.8e"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 60,
+        "anchor": "Retrospective cohort (ETIOLOGY case-control row, 60, via Step 2 routing)",
+        "evidence_quote": "A total of 700 files of patients who underwent endodontic treatment and whose\nteeth were restored with a post and core were randomly retrieved from the Hadassah\nSchool of Dental Medicine Archives. Only files containing two full-mouth radiographs\ntaken immediately after treatment and at least 1 yr after treatment were selected."
+      },
+      "q_method": {
+        "tool": "ROBINS-I",
+        "domains": [
+          {
+            "domain": "confounding",
+            "rating": "some_concerns",
+            "evidence_quote": "Cases in which there were additional factors that could influence\nthe outcome of the root-canal treatment, such as a residual root-canal\nfilling of ⬍3 mm., broken instruments in the root canal, over or un-\nderextension of the root-canal filling or root fracture, were excluded.",
+            "note": "The study restricted the sample and stratified analyses by tooth type, arch and timing, but explicitly did not distinguish post types or cements and did not account for residual filling length beyond its exclusion criterion."
+          },
+          {
+            "domain": "selection of participants",
+            "rating": "low",
+            "evidence_quote": "A total of 700 files of patients who underwent endodontic treatment and whose\nteeth were restored with a post and core were randomly retrieved from the Hadassah\nSchool of Dental Medicine Archives. Only files containing two full-mouth radiographs\ntaken immediately after treatment and at least 1 yr after treatment were selected."
+          },
+          {
+            "domain": "classification of interventions/exposures",
+            "rating": "low",
+            "evidence_quote": "The selected cases were divided into three groups, according to\nthe radiographs taken immediately after post placement:\nGroup I: no gap between the gutta-percha and the post.\n⬎0\nGroup II: a gap of to 2 mm between the gutta-percha and the post.\n⬎2\nGroup III: a gap of mm between the gutta-percha and the post."
+          },
+          {
+            "domain": "missing data",
+            "rating": "some_concerns",
+            "evidence_quote": "The 94 cases evaluated comprised 26 males and 68 females aged\n23 to 88 yr.",
+            "note": "Methods reports 94 files selected and Results reports 94 cases evaluated, but the group counts in Table 1 add to 84 and the discrepancy is not explained; no explicit account of losses or missing observations resolves it."
+          },
+          {
+            "domain": "measurement of the outcome",
+            "rating": "low",
+            "evidence_quote": "Follow-up radiographs, made at least 1 yr after treatment and up to\n5 yr post treatment, with the coronal part of all radiographs covered\nwith a cardboard to prevent bias, were evaluated according to the fol-\nlowing criteria:\nNormal: no radiolucency in the periapical area and intact periodontal\nligament (PDL).\nDisease: periapical radiolucency or widening of the PDL space."
+          }
+        ],
+        "multiplier": 0.8
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / manufacturer funding",
+          "base_points": 8,
+          "points": 5,
+          "evidence_quote": "",
+          "note": "No conflict-of-interest statement in the authorship and affiliation block, Materials and Methods, Discussion, Conclusions or end matter before the references."
+        },
+        {
+          "item": "prospective trial registration",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "Not applicable to a retrospective observational study."
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 3,
+          "evidence_quote": "",
+          "note": "Materials and Methods gives the number of retrieved and selected files and eligibility criteria, followed by statistical testing; no sample size justification or power calculation is reported."
+        },
+        {
+          "item": "insufficient follow-up",
+          "base_points": 3,
+          "points": 2,
+          "evidence_quote": "In the present study there was a 1 yr follow-up, although the estimated\nperiod of time required for evaluation of the success rate varies among\nresearchers.",
+          "note": "Follow-up ranges from one to five years; the authors explicitly acknowledge that a longer observation period may produce different outcomes and that three to four years may be required for stable treatment outcomes."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 38,
+      "band": "D",
+      "provisional": false,
+      "fact_fa": "امتیاز این مطالعه در سؤال اتیولوژی ۳۸ از ۱۰۰ و در سطح D (شواهد ضعیف) است.",
+      "interpretation_fa": "این مطالعه گذشته‌نگر بین فاصله پست و گوتاپرکای باقیمانده و وضعیت پری‌اپیکال ارتباط نشان داد، اما نمی‌تواند رابطه علت و معلولی را ثابت کند. تعداد محدود نمونه‌ها، تفاوت‌های کنترل‌نشده درمان و مدت پیگیری، قطعیت نتیجه را محدود می‌کنند."
+    }
+  ]
+}
