@@ -132724,6 +132724,51 @@
         "Jeong Hun Lee",
         "Du-Hyeong Lee"
       ]
+    },
+    {
+      "id": "P2995",
+      "title": "The Effect of the Distance Between Post and Residual Gutta-Percha on the Clinical Outcome of Endodontic Treatment",
+      "file_name": "The Effect of the Distance Between Post and Residual Gutta-Percha on the Clinical Outcome of Endodontic Treatment.pdf",
+      "topic": "Post & core",
+      "topic_path": "Post & core",
+      "type": "retrospective study",
+      "local_path": "",
+      "file_size": 75305,
+      "key_finding": "A larger gap between the post and the residual gutta-percha was associated with more new periapical disease. The reported normal radiographic outcomes were 83.3% with no gap, 53.6% with a gap of >0–2 mm, and 29.4% with a gap of >2 mm.",
+      "clinical_bottom_line": "When restoring an endodontically treated tooth with a post, aim for contact with the residual gutta-percha rather than leaving a gap.",
+      "linked_episodes": [
+        "sharehub/share-83"
+      ],
+      "drive_link": "https://drive.google.com/file/d/1XcDYhRd2ycK6h7qffQYNGMCGgDgo78tc/view",
+      "status": "linked",
+      "drive_download": "https://drive.google.com/uc?export=download&id=1XcDYhRd2ycK6h7qffQYNGMCGgDgo78tc",
+      "drive_view": "https://drive.google.com/file/d/1XcDYhRd2ycK6h7qffQYNGMCGgDgo78tc/view",
+      "drive_id": "1XcDYhRd2ycK6h7qffQYNGMCGgDgo78tc",
+      "tags": [
+        "post-and-core",
+        "gutta-percha",
+        "periapical-lesion",
+        "endodontic-treatment",
+        "coronal-microleakage",
+        "retrospective-study",
+        "topic:post-core",
+        "effect-of-distance-between-post-and-residual-gutta-percha"
+      ],
+      "name_bucket": "meaningful",
+      "semantic_tagged": true,
+      "real_title": "The Effect of the Distance Between Post and Residual Gutta-Percha on the Clinical Outcome of Endodontic Treatment",
+      "doi": "10.1097/01.don.0000137646.07662.8e",
+      "journal": "Journal of Endodontics",
+      "crossref_year": 2005,
+      "subjects": [],
+      "abstract": "To determine whether the distance between the post and the residual gutta-percha influences the clinical outcome of endodontic treatment, 94 endodontically treated teeth following post and core restoration were evaluated radiographically. The teeth were divided into three groups: (I) no gap between the gutta-percha and the post; (II) a gap of >0 to 2 mm; (III) a gap of >2 mm. Treatment outcome was evaluated in follow-up radiographs, taken 1 yr after treatment and up to 5 yr posttreatment. In group I, 83.3% of the teeth were evaluated normal, 53.6% of group II, and only 29.4% of group III. A gap between the gutta-percha and the post was related to an increased rate of emerged disease in endodontically treated teeth restored with a post and core.",
+      "display_title": "The Effect of the Distance Between Post and Residual Gutta-Percha on the Clinical Outcome of Endodontic Treatment",
+      "authors": [
+        "Joshua Moshonov",
+        "Iris Slutzky-Goldberg",
+        "Ayelet Gottlieb",
+        "Benny Peretz"
+      ]
     }
   ],
   "drive_matched": 2849,
@@ -132871,7 +132916,7 @@
     "emergence-profile": 42,
     "topic:biological-width": 41,
     "endodontics": 41,
-    "post-and-core": 41,
+    "post-and-core": 42,
     "translucency": 41,
     "topic:bonding": 42,
     "monolithic-restoration": 40,
@@ -132886,7 +132931,7 @@
     "esthetic-outcome": 38,
     "topic:platform-switch": 38,
     "topic:papilla": 38,
-    "topic:post-core": 38,
+    "topic:post-core": 39,
     "airborne-abrasion": 38,
     "vertical-augmentation": 38,
     "treatment-planning": 38,
@@ -134856,7 +134901,13 @@
     "extended-heat-pressed-veneers-7-years": 1,
     "extended-glass-ceramic-veneers-10-years": 1,
     "adhesive-strategies-etching-approaches-nccl-network-meta-analysis": 1,
-    "implant-pickup-material-filling-backfill-removal-time": 1
+    "implant-pickup-material-filling-backfill-removal-time": 1,
+    "gutta-percha": 1,
+    "periapical-lesion": 1,
+    "endodontic-treatment": 1,
+    "coronal-microleakage": 1,
+    "retrospective-study": 1,
+    "effect-of-distance-between-post-and-residual-gutta-percha": 1
   },
   "semantic_pass": {
     "ontology_concepts": 204,
@@ -134870,7 +134921,7 @@
     "note": "682 content-unidentified papers moved to private quarantine file",
     "quarantined_unidentified": 682
   },
-  "total_papers": 2159,
+  "total_papers": 2160,
   "tag_aliases": {
     "additive-manufacturing": "3d-printing",
     "adhesion": "bonding",

@@ -90604,5 +90604,292 @@
         "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       }
     ]
+  },
+  "sharehub/share-83": {
+    "scored_at": "2026-12-23",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "ETIOLOGY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "The Effect of the Distance Between Post and Residual Gutta-Percha on the Clinical Outcome of Endodontic Treatment",
+          "authors": "Joshua Moshonov, Iris Slutzky-Goldberg, Ayelet Gottlieb, Benny Peretz",
+          "year": 2005,
+          "journal": "Journal of Endodontics",
+          "doi": "10.1097/01.don.0000137646.07662.8e"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 60,
+          "anchor": "Retrospective cohort (ETIOLOGY case-control row, 60, via Step 2 routing)",
+          "evidence_quote": "A total of 700 files of patients who underwent endodontic treatment and whose\nteeth were restored with a post and core were randomly retrieved from the Hadassah\nSchool of Dental Medicine Archives. Only files containing two full-mouth radiographs\ntaken immediately after treatment and at least 1 yr after treatment were selected."
+        },
+        "q_method": {
+          "tool": "ROBINS-I",
+          "domains": [
+            {
+              "domain": "confounding",
+              "rating": "some_concerns",
+              "evidence_quote": "Cases in which there were additional factors that could influence\nthe outcome of the root-canal treatment, such as a residual root-canal\nfilling of ⬍3 mm., broken instruments in the root canal, over or un-\nderextension of the root-canal filling or root fracture, were excluded.",
+              "note": "The study restricted the sample and stratified analyses by tooth type, arch and timing, but explicitly did not distinguish post types or cements and did not account for residual filling length beyond its exclusion criterion."
+            },
+            {
+              "domain": "selection of participants",
+              "rating": "low",
+              "evidence_quote": "A total of 700 files of patients who underwent endodontic treatment and whose\nteeth were restored with a post and core were randomly retrieved from the Hadassah\nSchool of Dental Medicine Archives. Only files containing two full-mouth radiographs\ntaken immediately after treatment and at least 1 yr after treatment were selected."
+            },
+            {
+              "domain": "classification of interventions/exposures",
+              "rating": "low",
+              "evidence_quote": "The selected cases were divided into three groups, according to\nthe radiographs taken immediately after post placement:\nGroup I: no gap between the gutta-percha and the post.\n⬎0\nGroup II: a gap of to 2 mm between the gutta-percha and the post.\n⬎2\nGroup III: a gap of mm between the gutta-percha and the post."
+            },
+            {
+              "domain": "missing data",
+              "rating": "some_concerns",
+              "evidence_quote": "The 94 cases evaluated comprised 26 males and 68 females aged\n23 to 88 yr.",
+              "note": "Methods reports 94 files selected and Results reports 94 cases evaluated, but the group counts in Table 1 add to 84 and the discrepancy is not explained; no explicit account of losses or missing observations resolves it."
+            },
+            {
+              "domain": "measurement of the outcome",
+              "rating": "low",
+              "evidence_quote": "Follow-up radiographs, made at least 1 yr after treatment and up to\n5 yr post treatment, with the coronal part of all radiographs covered\nwith a cardboard to prevent bias, were evaluated according to the fol-\nlowing criteria:\nNormal: no radiolucency in the periapical area and intact periodontal\nligament (PDL).\nDisease: periapical radiolucency or widening of the PDL space."
+            }
+          ],
+          "multiplier": 0.8
+        },
+        "penalties": [
+          {
+            "item": "conflict of interest / manufacturer funding",
+            "base_points": 8,
+            "points": 5,
+            "evidence_quote": "",
+            "note": "No conflict-of-interest statement in the authorship and affiliation block, Materials and Methods, Discussion, Conclusions or end matter before the references."
+          },
+          {
+            "item": "prospective trial registration",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "Not applicable to a retrospective observational study."
+          },
+          {
+            "item": "sample size justification / power analysis",
+            "base_points": 5,
+            "points": 3,
+            "evidence_quote": "",
+            "note": "Materials and Methods gives the number of retrieved and selected files and eligibility criteria, followed by statistical testing; no sample size justification or power calculation is reported."
+          },
+          {
+            "item": "insufficient follow-up",
+            "base_points": 3,
+            "points": 2,
+            "evidence_quote": "In the present study there was a 1 yr follow-up, although the estimated\nperiod of time required for evaluation of the success rate varies among\nresearchers.",
+            "note": "Follow-up ranges from one to five years; the authors explicitly acknowledge that a longer observation period may produce different outcomes and that three to four years may be required for stable treatment outcomes."
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 38,
+        "band": "D",
+        "provisional": false,
+        "fact_fa": "امتیاز این مطالعه در سؤال اتیولوژی ۳۸ از ۱۰۰ و در سطح D (شواهد ضعیف) است.",
+        "interpretation_fa": "این مطالعه گذشته‌نگر بین فاصله پست و گوتاپرکای باقیمانده و وضعیت پری‌اپیکال ارتباط نشان داد، اما نمی‌تواند رابطه علت و معلولی را ثابت کند. تعداد محدود نمونه‌ها، تفاوت‌های کنترل‌نشده درمان و مدت پیگیری، قطعیت نتیجه را محدود می‌کنند."
+      }
+    ],
+    "fidelity": [
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u1",
+            "claim_quote": "فاصله‌ی بین پست و گوتاپرکا؛ آیا در موفقیت درمان ریشه اهمیت دارد؟",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "عنوان"
+          },
+          {
+            "id": "u2",
+            "claim_quote": "وقتی برای یک دندان درمان ریشه‌شده پست می‌سازیم، ممکن است بین انتهای پست و گوتاپرکای باقی‌مانده در کانال فاصله‌ای وجود داشته باشد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "It is not uncommon to find a gap between the apical end of the post and the most\ncoronal portion of the gutta-percha remaining in the root canal after preparation for the\npost space.",
+            "source_ref": null
+          },
+          {
+            "id": "u3",
+            "claim_quote": "سؤال این است که آیا این فضای خالی روی پیش‌آگهی درمان ریشه تأثیر دارد یا نه.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "طرح پرسش بدون ارائه‌ی پاسخ"
+          },
+          {
+            "id": "u4",
+            "claim_quote": "∆ مطالعه چه چیزی را بررسی کرد؟",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "تیتر"
+          },
+          {
+            "id": "u5",
+            "claim_quote": "در مطالعه‌ای که در سال ۲۰۰۵ در Journal of Endodontics منتشر شد، پژوهشگران ۹۴ دندان درمان ریشه‌شده را که با پست و کور بازسازی شده بودند، بررسی کردند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "To determine whether the distance between the post\nand the residual gutta-percha influences the clinical\noutcome of endodontic treatment, 94 endodontically\ntreated teeth following post and core restoration were\nevaluated radiographically.",
+            "source_ref": null
+          },
+          {
+            "id": "u6",
+            "claim_quote": "دندان‌ها قبل از درمان ریشه ضایعه‌ی پری‌آپیکال نداشتند و بر اساس فاصله‌ی انتهای پست از گوتاپرکا به سه گروه تقسیم شدند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The teeth were divided into\nthree groups: (I) no gap between the gutta-percha and\nthe post; (II) a gap of ⬎0 to 2 mm; (III) a gap of ⬎2\nmm.",
+            "source_ref": null,
+            "note": "شرط وضعیت طبیعی بافت پری‌آپیکال پیش از درمان نیز در معیارهای انتخاب نمونه تأیید شده است."
+          },
+          {
+            "id": "u7",
+            "claim_quote": "وضعیت پری‌آپیکال دندان‌ها در پیگیری یک تا پنج ساله ارزیابی شد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Treatment outcome was evaluated in follow-up\nradiographs, taken 1 yr after treatment and up to 5 yr\nposttreatment.",
+            "source_ref": null
+          },
+          {
+            "id": "u8",
+            "claim_quote": "∆ نتایج",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "تیتر"
+          },
+          {
+            "id": "u9",
+            "claim_quote": "درصد دندان‌هایی که در پیگیری وضعیت پری‌آپیکال طبیعی داشتند:",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "معرفی اعداد در واحدهای بعدی بدون بیان یافته‌ای مستقل"
+          },
+          {
+            "id": "u10",
+            "claim_quote": "بدون فاصله: ۸۳٫۳٪",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In group I, 83.3% of the teeth were\nevaluated normal, 53.6% of group II, and only 29.4% of\ngroup III.",
+            "source_ref": null,
+            "note": "درصد چکیده و درصد گزارش‌شده در جدول اول یکسان‌اند، هرچند تعداد نمونه‌های جدول اول با درصد گروه بدون فاصله هم‌خوان نیست."
+          },
+          {
+            "id": "u11",
+            "claim_quote": "فاصله بیش از صفر تا ۲ میلی‌متر: ۵۳٫۶٪",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In group I, 83.3% of the teeth were\nevaluated normal, 53.6% of group II, and only 29.4% of\ngroup III.",
+            "source_ref": null
+          },
+          {
+            "id": "u12",
+            "claim_quote": "فاصله بیش از ۲ میلی‌متر: ۲۹٫۴٪",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In group I, 83.3% of the teeth were\nevaluated normal, 53.6% of group II, and only 29.4% of\ngroup III.",
+            "source_ref": null
+          },
+          {
+            "id": "u13",
+            "claim_quote": "با افزایش فاصله، وضعیت پری‌آپیکال دندان‌ها نامطلوب‌تر بود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The larger the gap is, the higher the disease rate.",
+            "source_ref": null
+          },
+          {
+            "id": "u14",
+            "claim_quote": "∆ برداشت کلینیکی",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "تیتر بدون نشانگر صریح نظر شخصی"
+          },
+          {
+            "id": "u15",
+            "claim_quote": "هنگام امتحان و سمان کردن پست، فقط به تطابق آن با دیواره‌های کانال توجه نکنیم.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "مقاله تماس پست با گوتاپرکا را توصیه می‌کند، اما دستور مشخصی درباره توجه به تطابق پست با دیواره‌های کانال ندارد."
+          },
+          {
+            "id": "u16",
+            "claim_quote": "فاصله‌ی بین انتهای پست و گوتاپرکا هم اهمیت دارد.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "بیان اهمیت موضوع بدون بیان یافته یا جهت اثر مستقل"
+          },
+          {
+            "id": "u17",
+            "claim_quote": "البته مطالعه گذشته‌نگر بود و نوع پست و سمان را به‌صورت جداگانه بررسی نکرد.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "A distinction between prefabricated posts and custom\nposts or between different cements was not made.",
+            "source_ref": null,
+            "note": "بخش روش‌ها نیز انتخاب پرونده‌ها و رادیوگرافی‌های قبلی از آرشیو را توضیح می‌دهد."
+          },
+          {
+            "id": "u18",
+            "claim_quote": "بنابراین ارتباط مشاهده‌شده را نباید به‌عنوان اثبات رابطه‌ی علت و معلولی در نظر گرفت.",
+            "verdict": "NOT_IN_SOURCE",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "نتیجه‌گیری درباره اثبات یا عدم اثبات رابطه علت و معلولی به‌صراحت در متن مقاله بیان نشده است."
+          },
+          {
+            "id": "u19",
+            "claim_quote": "در جدول اول متن کامل مقاله، تعداد نمونه‌های گروه بدون فاصله با درصدهای گزارش‌شده هم‌خوانی ندارد؛ درصدهای بالا مطابق چکیده و گزارش اصلی نویسندگان آورده شده‌اند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In group I, 83.3% of the teeth were\nevaluated normal, 53.6% of group II, and only 29.4% of\ngroup III.",
+            "source_ref": null,
+            "note": "درصدهای گزارش‌شده در متن با چکیده تطابق دارند؛ ناسازگاری تعداد و درصد گروه بدون فاصله از اعداد جدول اول قابل مشاهده است، نه از یک تصریح نویسندگان درباره خطای جدول."
+          }
+        ],
+        "counts": {
+          "matches": 10,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 2,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 7
+        },
+        "assessable": 10,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "Further research is indicated to deter- mine the effect of post placement timing on the clinical outcome of endodontically treated teeth.",
+        "fact_fa": "از ۱۰ ادعایی که منبع به آن پرداخته‌اند، ۱۰ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۲ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      }
+    ]
   }
 }

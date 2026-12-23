@@ -649,7 +649,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 73,
+   "count": 74,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -723,7 +723,8 @@
     "sharehub/share-79",
     "sharehub/share-80",
     "sharehub/share-81",
-    "sharehub/share-82"
+    "sharehub/share-82",
+    "sharehub/share-83"
    ]
   },
   {
@@ -1162,7 +1163,7 @@
     "#پست_و_روکش"
    ],
    "co_tags": [],
-   "count": 49,
+   "count": 50,
    "content_ids": [
     "episodes/episode-36",
     "episodes/episode-42",
@@ -1212,7 +1213,8 @@
     "insight/insight-97",
     "sharehub/share-52",
     "chairside/chairside-70",
-    "notecast/episode-47"
+    "notecast/episode-47",
+    "sharehub/share-83"
    ]
   },
   {
@@ -5124,6 +5126,42 @@
    ]
   },
   {
+   "key": "درمان_ریشه",
+   "tag": "#درمان_ریشه",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "",
+   "use_when": "",
+   "aliases": [
+    "root canal",
+    "روت کانال",
+    "عصب کشی",
+    "درمان کانال ریشه",
+    "root canal treatment",
+    "root canal therapy",
+    "عصبکشی",
+    "endodontic treatment",
+    "endodontic therapy",
+    "درمان اندودنتیک",
+    "روت کانال تراپی"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 10,
+   "content_ids": [
+    "insight/insight-17",
+    "insight/insight-20",
+    "chairside/chairside-4",
+    "metanotes/meta-11",
+    "sharehub/share-19",
+    "metanotes/meta-21",
+    "chairside/chairside-49",
+    "sharehub/share-51",
+    "insight/insight-120",
+    "sharehub/share-83"
+   ]
+  },
+  {
    "key": "زمان_لود_ایمپلنت",
    "tag": "#زمان_لود_ایمپلنت",
    "domain": "clinical",
@@ -5561,41 +5599,6 @@
     "chairside/chairside-58",
     "chairside/chairside-62",
     "chairside/chairside-64"
-   ]
-  },
-  {
-   "key": "درمان_ریشه",
-   "tag": "#درمان_ریشه",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "",
-   "use_when": "",
-   "aliases": [
-    "root canal",
-    "روت کانال",
-    "عصب کشی",
-    "درمان کانال ریشه",
-    "root canal treatment",
-    "root canal therapy",
-    "عصبکشی",
-    "endodontic treatment",
-    "endodontic therapy",
-    "درمان اندودنتیک",
-    "روت کانال تراپی"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 9,
-   "content_ids": [
-    "insight/insight-17",
-    "insight/insight-20",
-    "chairside/chairside-4",
-    "metanotes/meta-11",
-    "sharehub/share-19",
-    "metanotes/meta-21",
-    "chairside/chairside-49",
-    "sharehub/share-51",
-    "insight/insight-120"
    ]
   },
   {
@@ -9276,6 +9279,30 @@
    ]
   },
   {
+   "key": "پیش_آگهی",
+   "tag": "#پیش_آگهی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "پیش‌بینیِ سرنوشتِ دندان یا درمان، و شرط‌هایی که آن پیش‌بینی رویشان بنا شده.",
+   "use_when": "مقاله اعتبار یا شرط‌های یک پیش‌آگهی را بررسی کند.",
+   "aliases": [
+    "پروگنوز درمان",
+    "پیش بینی درمان",
+    "پیش آگهی درمان",
+    "treatment prognosis"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "metanotes/meta-1",
+    "metanotes/meta-2",
+    "metanotes/meta-3",
+    "insight/insight-120",
+    "sharehub/share-83"
+   ]
+  },
+  {
    "key": "کانکشن_ایمپلنت",
    "tag": "#کانکشن_ایمپلنت",
    "domain": "clinical",
@@ -11127,29 +11154,6 @@
     "sharehub/share-37",
     "sharehub/share-57",
     "sharehub/share-63"
-   ]
-  },
-  {
-   "key": "پیش_آگهی",
-   "tag": "#پیش_آگهی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "پیش‌بینیِ سرنوشتِ دندان یا درمان، و شرط‌هایی که آن پیش‌بینی رویشان بنا شده.",
-   "use_when": "مقاله اعتبار یا شرط‌های یک پیش‌آگهی را بررسی کند.",
-   "aliases": [
-    "پروگنوز درمان",
-    "پیش بینی درمان",
-    "پیش آگهی درمان",
-    "treatment prognosis"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "metanotes/meta-1",
-    "metanotes/meta-2",
-    "metanotes/meta-3",
-    "insight/insight-120"
    ]
   },
   {
@@ -16750,6 +16754,32 @@
    "content_ids": [
     "dentai/promptologist/prompt3-1",
     "dentai/promptologist/prompt6-5"
+   ]
+  },
+  {
+   "key": "گپ_پست_و_گوتا",
+   "tag": "#گپ_پست_و_گوتا",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "فاصله‌ی بین انتهای پست و گوتاپرکای باقی‌مانده.",
+   "use_when": "مقاله درباره‌ی اهمیت یا بی‌اهمیتیِ همین فاصله باشد.",
+   "aliases": [
+    "post gutta gap",
+    "فاصله پست و گوتا",
+    "گپ پست گوتاپرکا",
+    "گپ بین پست و گوتا",
+    "گپ زیر پست",
+    "فاصله پست و گوتاپرکا",
+    "post gutta percha gap",
+    "gap between post and gutta percha",
+    "فضای خالی زیر پست"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "metanotes/meta-11",
+    "sharehub/share-83"
    ]
   },
   {
@@ -24263,31 +24293,6 @@
    "count": 1,
    "content_ids": [
     "dentai/promptologist/prompt1-append1"
-   ]
-  },
-  {
-   "key": "گپ_پست_و_گوتا",
-   "tag": "#گپ_پست_و_گوتا",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "فاصله‌ی بین انتهای پست و گوتاپرکای باقی‌مانده.",
-   "use_when": "مقاله درباره‌ی اهمیت یا بی‌اهمیتیِ همین فاصله باشد.",
-   "aliases": [
-    "post gutta gap",
-    "فاصله پست و گوتا",
-    "گپ پست گوتاپرکا",
-    "گپ بین پست و گوتا",
-    "گپ زیر پست",
-    "فاصله پست و گوتاپرکا",
-    "post gutta percha gap",
-    "gap between post and gutta percha",
-    "فضای خالی زیر پست"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "metanotes/meta-11"
    ]
   },
   {

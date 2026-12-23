@@ -1344,5 +1344,23 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "sharehub/share-83": {
+    "queue_ref": "queue/80-sharehub-post-gutta-percha-gap",
+    "record_sha256": "c95d1b22cb7d8c132f025767df80df40cf7f7918511a2c455647afddf6a74f76",
+    "installed_at": "2026-12-23",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }
