@@ -10,5 +10,29 @@
         "founder chat 2026-11-13: «همون فود ایمپکشن بنویسی بهتره» — founder-authored question"
       ]
     }
+  },
+  "chairside/chairside-5#r-de418b1b": {
+    "content_id": "chairside/chairside-5",
+    "question_id": "r-de418b1b",
+    "row_sha256": "d3bbdf7c28413b096660dbbd287ba7f5ef245a70c11f0d3a54b92ae3dbc4b37c",
+    "approval": {
+      "status": "confirmed",
+      "decision": "Update the two reviewed MCQs to match the revised clinical interpretation; preserve IDs and DES independent.",
+      "evidence": [
+        "Founder chat 2026-12-23: «اصلاح سؤال‌ها و DES مستقل» — explicitly approved both displayed replacements."
+      ]
+    }
+  },
+  "chairside/chairside-5#r-5f9cca44": {
+    "content_id": "chairside/chairside-5",
+    "question_id": "r-5f9cca44",
+    "row_sha256": "9aa8e8d862d8739d5f304788ed589eec0b5e54216d9b3b21e510406c6cd374b4",
+    "approval": {
+      "status": "confirmed",
+      "decision": "Update the two reviewed MCQs to match the revised clinical interpretation; preserve IDs and DES independent.",
+      "evidence": [
+        "Founder chat 2026-12-23: «اصلاح سؤال‌ها و DES مستقل» — explicitly approved both displayed replacements."
+      ]
+    }
   }
 }
