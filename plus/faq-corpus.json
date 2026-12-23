@@ -51343,6 +51343,71 @@
           ]
         }
       ]
+    },
+    "sharehub/share-83": {
+      "faqPages": [
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/sharehub/share-83.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا فاصلهٔ بیشتر انتهای پست از گوتاپرکا با وضعیت پری‌آپیکال نامطلوب‌تر همراه است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله؛ در ارزیابی بالینی رادیوگرافیکِ دندان‌های دارای پست و کور، با افزایش فاصله وضعیت پری‌آپیکال نامطلوب‌تر بود."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا ارتباط مشاهده‌شده در ارزیابی گذشته‌نگر فاصلهٔ پست از گوتاپرکا، ثابت می‌کند خود فاصله تنها علت ایجاد ضایعه است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ رابطهٔ مشاهده‌شده به‌تنهایی علت و معلول را ثابت نمی‌کند و جنس پست و سمان نیز جداگانه ارزیابی نشده بود."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "هنگام امتحان پست در دندان درمان ریشه‌شده چه فاصله‌ای علاوه بر تطابق دیواره‌ها بررسی می‌شود؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "فاصلهٔ انتهای پست با گوتاپرکای باقی‌مانده در کانال."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/sharehub/share-83.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-83.html#flashcards-c1",
+              "name": "گپ انتهای پست تا گوتاپرکا",
+              "description": "فضای بین انتهای پست و بخش کرونالی گوتاپرکای باقی‌مانده پس از آماده‌سازی کانال؛ افزایش آن در پژوهش گذشته‌نگر با پیامد پری‌آپیکال نامطلوب‌تر همراه بود.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-83.html#flashcards-c2",
+              "name": "ارزیابی تطابق پست",
+              "description": "در امتحان و سمان پست، تطابق دیواره‌های کانال کافی برای ارزیابی همهٔ ابعاد نشست نیست؛ نسبت انتهای پست با مادهٔ پرکنندهٔ باقی‌مانده نیز باید بررسی شود.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/sharehub/share-83.html#flashcards-c3",
+              "name": "تفاوت ارتباط بالینی با علیت",
+              "description": "مشاهدهٔ همراهی دو متغیر در داده‌های گذشته‌نگر نشان‌دهندهٔ ارتباط است، ولی بدون کنترل عوامل مؤثر دیگر نمی‌توان آن را علت قطعیِ پیامد دانست.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }
