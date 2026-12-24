@@ -165,3 +165,21 @@ describe('verdictFor', () => {
     expect(verdictFor('anything-else', null).kind).toBe('unreachable');
   });
 });
+
+describe('the optional English rendering', () => {
+  it('leaves old certificates Persian-only and switches the same new certificate between languages', async () => {
+    await mount('DC-K4M-7QA');
+    expect(document.getElementById('certLanguage')).toBeNull();
+    expect(sheetEl()!.querySelector('.dc-cert-holder')!.textContent).toBe('دکتر مهسا رضایی');
+    verifyImpl = () => Promise.resolve({ certificate: { ...LIVE.certificate, holder_name_en: 'Mahsa Rezaei', pathway_title_en: 'Dental Ceramics: From Material Selection to Cementation' } });
+    await mount('DC-K4M-7QA');
+    document.getElementById('certLanguage')!.click();
+    expect(sheetEl()!.getAttribute('lang')).toBe('en');
+    expect(sheetEl()!.querySelector('.dc-cert-holder')!.textContent).toBe('Mahsa Rezaei');
+    expect(sheetEl()!.querySelector('.dc-cert-pathway')!.textContent).toBe('Dental Ceramics: From Material Selection to Cementation');
+    expect(sheetEl()!.querySelector('.dc-cert-ver-id')!.textContent).toBe('DC-K4M-7QA');
+    document.getElementById('certLanguage')!.click();
+    expect(sheetEl()!.getAttribute('lang')).toBe('fa');
+    expect(sheetEl()!.querySelector('.dc-cert-holder')!.textContent).toBe('دکتر مهسا رضایی');
+  });
+});

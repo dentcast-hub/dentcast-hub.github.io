@@ -410,3 +410,30 @@ describe('GET /admin/certificates/draw-pool', () => {
     expect(page.body).toContain("fetch('/admin/certificates/draw-pool'");
   });
 });
+
+describe('optional English certificate spelling', () => {
+  it('adds only an alternate name, preserves the Persian certificate, date, code and credits', async () => {
+    const uid = await userId();
+    const issued = await issueCertificate(uid, PATHWAY_ID, { holderName: 'مهسا رضایی', notify: false });
+    const code = issued.certificate.verify_code;
+    const url = '/certificates/' + code + '/english-name';
+    const before = await verifyCertificate(code);
+    expect(before!.holder_name_en).toBeNull();
+    const send = (name: string, c = cookie) => app.inject({ method: 'POST', url, headers: { cookie: c }, payload: { holder_name_en: name } });
+    expect((await send('مهسا رضایی')).statusCode).toBe(400);
+    expect((await send('M')).statusCode).toBe(400);
+    expect((await send('Mahsa Rezaei')).statusCode).toBe(200);
+    expect((await send('Mahsa Rezaei')).statusCode).toBe(200);
+    expect((await send('Sara Karimi')).statusCode).toBe(409);
+    const after = await verifyCertificate(code);
+    expect(after).toEqual({ ...before, holder_name_en: 'Mahsa Rezaei' });
+    expect(after!.pathway_title_en).toBe('Digital Dentistry: Scanning, CAD/CAM, and Clinical Workflows');
+    expect((await listCertificates(uid))).toHaveLength(1);
+    expect((await pool.query('select count(*)::int as n from discount_grants where user_id = $1', [uid])).rows[0].n).toBe(1);
+    const other = await loginAs(app, '09121200092');
+    expect((await send('Other Person', other)).statusCode).toBe(404);
+    await revokeCertificate(issued.certificate.id);
+    expect((await send('Mahsa Rezaei')).statusCode).toBe(404);
+    expect((await verifyCertificate(code))!.holder_name_en).toBe('Mahsa Rezaei');
+  });
+});

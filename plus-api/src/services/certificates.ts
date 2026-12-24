@@ -5,7 +5,7 @@ import { isCertifiable, getPathwayById } from '../pathways.js';
 import { mintReference, normalizeReference } from './reference.js';
 import { insertGrant, CREDIT_CAP_PERCENT, FIRST_PURCHASE_KIND } from './discount-credits.js';
 import { sendCapped } from './notify-policy.js';
-import { assertHolderName } from './holder-name.js';
+import { assertHolderName, normalizeEnglishHolderName } from './holder-name.js';
 
 /**
  * THE PATHWAY COMPLETION CERTIFICATE.
@@ -61,6 +61,7 @@ export interface Certificate {
   pathway_id: string;
   verify_code: string;
   holder_name: string | null;
+  holder_name_en: string | null;
   exam_id: string | null;
   attempt_id: string | null;
   issued_at: Date;
@@ -72,6 +73,8 @@ export interface Certificate {
 export interface CertificateVerification {
   verify_code: string;
   holder_name: string;
+  holder_name_en: string | null;
+  pathway_title_en: string | null;
   pathway_id: string;
   pathway_title_fa: string;
   issued_at: Date;
@@ -82,7 +85,7 @@ export interface CertificateVerification {
 const PREFIX = 'DC';
 const MINT_TRIES = 8;
 
-const CERT_SELECT = `select id, user_id, pathway_id, verify_code, holder_name, exam_id, attempt_id,
+const CERT_SELECT = `select id, user_id, pathway_id, verify_code, holder_name, holder_name_en, exam_id, attempt_id,
                             issued_at, revoked_at, discount_grant_id
                        from certificates`;
 
@@ -238,7 +241,7 @@ async function insertWithFreshCode(
       const inserted = await one<Certificate>(
         `insert into certificates (user_id, pathway_id, verify_code, holder_name, exam_id, attempt_id, discount_grant_id)
          values ($1, $2, $3, $4, $5, $6, $7)
-         returning id, user_id, pathway_id, verify_code, holder_name, exam_id, attempt_id,
+         returning id, user_id, pathway_id, verify_code, holder_name, holder_name_en, exam_id, attempt_id,
                    issued_at, revoked_at, discount_grant_id`,
         [row.userId, row.pathwayId, code, row.holderName, row.examId, row.attemptId, row.grantId],
         client,
@@ -306,6 +309,8 @@ export async function verifyCertificate(
   return {
     verify_code: cert.verify_code,
     holder_name: cert.holder_name ?? '',
+    holder_name_en: cert.holder_name_en,
+    pathway_title_en: pathway?.title_en ?? null,
     pathway_id: cert.pathway_id,
     pathway_title_fa: pathway?.title_fa ?? cert.pathway_id,
     issued_at: cert.issued_at,
@@ -314,10 +319,33 @@ export async function verifyCertificate(
   };
 }
 
+/** First-time opt-in by the authenticated holder; immutable thereafter, like
+ * the Persian name. Ownership, revocation and the compare-and-set are checked
+ * together. No issuance, notifications, or discount grants occur. */
+export async function setCertificateEnglishName(
+  userId: string, rawCode: string, rawName: unknown, client: Queryable = pool,
+): Promise<{ ok: true; holder_name_en: string } | { ok: false; error: 'invalid_name' | 'not_found' | 'name_locked' }> {
+  const name = normalizeEnglishHolderName(rawName);
+  if (!name) return { ok: false, error: 'invalid_name' };
+  const code = normalizeReference(rawCode);
+  const updated = await one<{ holder_name_en: string }>(
+    `update certificates set holder_name_en = $3
+       where user_id = $1 and verify_code = $2 and revoked_at is null and holder_name_en is null
+       returning holder_name_en`, [userId, code, name], client,
+  );
+  if (updated) return { ok: true, holder_name_en: updated.holder_name_en };
+  const row = await one<{ holder_name_en: string | null }>(
+    `select holder_name_en from certificates where user_id = $1 and verify_code = $2 and revoked_at is null`,
+    [userId, code], client,
+  );
+  if (!row) return { ok: false, error: 'not_found' };
+  return row.holder_name_en === name ? { ok: true, holder_name_en: name } : { ok: false, error: 'name_locked' };
+}
+
 /** The founder's read: every certificate ever issued, newest first, with who. */
 export async function certificateRoster(limit = 100): Promise<Array<Certificate & { display_name: string }>> {
   const r = await query<Certificate & { display_name: string }>(
-    `select c.id, c.user_id, c.pathway_id, c.verify_code, c.holder_name, c.exam_id, c.attempt_id,
+    `select c.id, c.user_id, c.pathway_id, c.verify_code, c.holder_name, c.holder_name_en, c.exam_id, c.attempt_id,
             c.issued_at, c.revoked_at, c.discount_grant_id, p.display_name
        from certificates c join profiles p on p.id = c.user_id
       order by c.issued_at desc limit $1`,

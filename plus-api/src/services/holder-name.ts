@@ -129,3 +129,14 @@ export function holderNameFrom(input: {
   }
   return assertHolderName(input.holder_name);
 }
+
+/** Latin-script passport spelling for the optional English rendering.
+ * Never changes the original holder_name and never auto-transliterates it. */
+export function normalizeEnglishHolderName(raw: unknown): string | null {
+  if (typeof raw !== 'string' || raw.length > 120 || /[\p{C}\p{N}]/u.test(raw)) return null;
+  const name = raw.normalize('NFC').replace(/\s+/gu, ' ').trim();
+  if (!name || !/^[\p{Script=Latin}\p{M}][\p{Script=Latin}\p{M} '\u2019-]*$/u.test(name)) return null;
+  const parts = name.split(' ');
+  if (parts.length < 2 || parts.some(p => (p.match(/\p{Script=Latin}/gu) || []).length < 2)) return null;
+  return normalizeHolderName(name).ok ? name : null;
+}

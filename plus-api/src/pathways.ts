@@ -37,6 +37,8 @@ export interface Pathway {
    */
   certificate?: 'pending';
   title_fa: string;
+  /** Optional, founder-approved title for the English certificate only. */
+  title_en?: string;
   /** The label a tile uses when the full title will not fit — the profile's
    * certificate wall, where a 56px disc sits under it. Every one is a slice
    * of `title_fa`'s own words, never a re-wording (added 2026-09-12). Absent

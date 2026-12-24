@@ -62,69 +62,70 @@
     @font-face { font-family: 'Vazirmatn'; src: url('/fonts/Vazirmatn[wght].woff2') format('woff2'); font-display:optional; }
     @font-face { font-family: 'Amiri'; font-weight: 700; src: url('/fonts/Amiri-Bold-arabic.woff2') format('woff2'); font-display: swap; }
 
-    /* ── The certificate. Approved design (2026-09-12): white, quiet,
-       start-aligned, no frame, no seal, navy ink and one blue mark. It stays
-       white in the dark theme — it is a document, not a panel — the same rule
-       the E-NAMAD seal chip follows. Every colour is a literal on purpose:
-       the sheet is the one thing on this page the viewer's theme must not
-       repaint. Sized in container units so it scales as one object. */
+    /* The document's colours are deliberately independent of the site's theme.
+       Centered A4 landscape sheet, geometric DentCast frame; the canvas uses
+       the same typography, hierarchy and data. */
     .dc-cert-shell { container-type: inline-size; width: 100%; }
     .dc-cert {
-      /* border-box: the padding used to sit OUTSIDE width:100%, so the sheet
-         was 114% of its shell — a sideways scroll on every phone and a print
-         wider than A4. Every unit is the approved one divided by 1.14, and the
-         ratio is the old outer box's, so the sheet looks exactly as before. */
-      position: relative; box-sizing: border-box; aspect-ratio: 1.14 / .8151; width: 100%;
-      background: #ffffff; color: #022360;
-      box-shadow: 0 1px 2px rgba(2,35,96,.10), 0 22px 54px rgba(2,35,96,.14);
-      padding: 5.44cqw 6.14cqw 4.04cqw;
-      font-family: Vazirmatn, system-ui, sans-serif;
-      font-size: 1.14cqw; line-height: 1.7;
-      display: grid; grid-template-rows: auto 1fr auto auto; row-gap: 1.6em;
-      direction: rtl; text-align: start;
+      position: relative; isolation: isolate; overflow: hidden; box-sizing: border-box;
+      aspect-ratio: 1754 / 1240; width: 100%; background: #fff; color: #132b43;
+      box-shadow: 0 1px 2px rgba(19,43,67,.10), 0 22px 54px rgba(19,43,67,.14);
+      padding: 5.8cqw 7.3cqw 6.9cqw; font-family: Vazirmatn, system-ui, sans-serif;
+      font-size: 1.45cqw; line-height: 1.5; text-align: center;
+      display: grid; grid-template-rows: auto minmax(0,1fr) auto auto; row-gap: .55em;
+      print-color-adjust: exact; -webkit-print-color-adjust: exact;
     }
-    .dc-cert-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 1em; }
-    .dc-cert-mark { display: flex; align-items: center; gap: .7em; }
-    .dc-cert-mark img { width: 2.3em; height: auto; display: block; }
-    .dc-cert-mark b { font-size: 1.28em; font-weight: 700; letter-spacing: -.01em; }
-    .dc-cert-kicker {
-      border: 1px solid rgba(2,35,96,.14); border-radius: 4px;
-      padding: .35em .9em; font-size: .78em; font-weight: 500; color: #5b6f92; white-space: nowrap;
+    .dc-cert::before {
+      content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+      background: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%201754%201240%22%20preserveAspectRatio=%22none%22%3E%3Cpath%20fill=%22%23132b43%22%20d=%22M0%200H540L250%2086H0ZM1754%200H1214L1504%2086H1754ZM0%201240V1132L307%201240ZM1754%201240V1132L1447%201240Z%22/%3E%3Cpath%20fill=%22%23245475%22%20d=%22M0%200H392L177%2063H0ZM1754%200H1362L1577%2063H1754ZM0%201240V1166L214%201240ZM1754%201240V1166L1540%201240Z%22/%3E%3Cpath%20fill=%22%2375a6bf%22%20d=%22M0%200H194L0%2059ZM1754%200H1560L1754%2059ZM0%201240V1203L105%201240ZM1754%201240V1203L1649%201240Z%22/%3E%3Cpath%20d=%22M40%20118V1100M1714%20118V1100%22%20stroke=%22%2393aebb%22%20stroke-width=%222.5%22%20opacity=%22.8%22/%3E%3Cpath%20d=%22M52%20416c148%2080%20148%20331%200%20411M52%20464c110%2060%20110%20252%200%20312M52%20512c70%2044%2070%20176%200%20218M1702%20416c-148%2080-148%20331%200%20411M1702%20464c-110%2060-110%20252%200%20312M1702%20512c-70%2044-70%20176%200%20218%22%20stroke=%22%23d7e6ed%22%20stroke-width=%222%22%20fill=%22none%22%20opacity=%22.55%22/%3E%3C/svg%3E") center/100% 100% no-repeat;
     }
-    .dc-cert-body { display: flex; flex-direction: column; justify-content: center; gap: .1em; }
-    .dc-cert-date { font-size: .86em; color: #5b6f92; margin-bottom: .6em; }
+    .dc-cert::after { content: ''; position: absolute; inset: 2.1cqw;
+      border: .09cqw solid #d7e1ea; outline: .05cqw solid #e8edf1; outline-offset: -.85cqw;
+      pointer-events: none; z-index: -1; }
+    .dc-cert-top { display: flex; flex-direction: column; align-items: center; gap: .33em; }
+    .dc-cert-mark { display: flex; align-items: center; justify-content: center; gap: .58em; margin-bottom: .95em; }
+    .dc-cert-mark img { width: 3.35em; height: auto; display: block; }
+    .dc-cert-mark b { display: block; font-size: 1.65em; font-weight: 800; line-height: 1.12; color: #132b43; }
+    .dc-cert-mark small { display: block; font-size: .73em; letter-spacing: .16em; font-weight: 600; color: #46728e; }
+    .dc-cert-kicker { font-size: 2.05em; font-weight: 800; line-height: 1.55; color: #17364f; }
+    .dc-cert-english-kicker { font-family: Arial, sans-serif; font-size: .75em; font-weight: 600; letter-spacing: .24em; color: #516c81; }
+    .dc-cert-divider { width: 11.6em; height: 1px; background: #d3dfe7; margin: .8em auto .15em; position: relative; }
+    .dc-cert-divider::after { content: ''; width: .43em; height: .43em; display: block; position: absolute; left: 50%; top: 50%; background: #2e7194; transform: translate(-50%,-50%) rotate(45deg); box-shadow: 0 0 0 .45em #fff; }
+    .dc-cert-body { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: .27em; min-height: 0; }
     .dc-cert-holder {
-      font-family: Amiri, 'Noto Naskh Arabic', serif;
-      font-size: 3.6em; font-weight: 700; line-height: 1.25;
-      margin-bottom: .18em; text-wrap: balance; overflow-wrap: anywhere;
+      font-family: Amiri, 'Noto Naskh Arabic', serif; font-size: 3.9em; font-weight: 700;
+      color: #132b43; line-height: 1.25; max-width: 100%; text-wrap: balance; overflow-wrap: anywhere;
+      margin: .1em 0 .13em;
     }
-    .dc-cert-lead { font-size: 1.06em; color: #1c3560; line-height: 1.9; }
-    .dc-cert-pathway {
-      font-size: 1.85em; font-weight: 700; line-height: 1.45; color: #022360;
-      margin: .12em 0 .1em; max-width: 24em; text-wrap: balance;
-    }
-    .dc-cert-offered { font-size: .9em; color: #5b6f92; margin-top: .35em; }
-    .dc-cert-foot {
-      display: flex; align-items: flex-end; justify-content: space-between; gap: 2em;
-      padding-top: 1.4em; border-top: 1px solid rgba(2,35,96,.14);
-    }
-    .dc-cert-sig { display: flex; flex-direction: column; gap: .05em; }
-    .dc-cert-sig-line { width: 13em; height: 1px; background: #022360; opacity: .55; margin-bottom: .55em; }
-    .dc-cert-sig-name { font-size: 1em; font-weight: 600; }
-    .dc-cert-sig-role { font-size: .8em; color: #5b6f92; }
-    .dc-cert-ver { display: flex; flex-direction: column; align-items: flex-end; gap: .12em; direction: ltr; text-align: left; }
-    .dc-cert-ver-badge { display: flex; align-items: center; gap: .45em; font-size: .82em; font-weight: 600; color: #022360; direction: rtl; }
-    .dc-cert-ver-badge i {
-      width: 1.35em; height: 1.35em; border-radius: 50%; background: #0b5fff; color: #fff;
-      display: inline-grid; place-items: center; font-style: normal; font-size: .85em;
-    }
-    .dc-cert-ver-id { font-size: .9em; font-weight: 600; letter-spacing: .12em; color: #022360; }
-    .dc-cert-ver-url { font-size: .76em; color: #5b6f92; }
-    .dc-cert-fine { font-size: .68em; color: #8a9bb8; line-height: 1.7; }
-
-    /* a revoked certificate is still shown — it is a record — but says so */
-    .dc-cert.is-revoked { filter: grayscale(1); opacity: .72; }
-    .dc-cert.is-revoked .dc-cert-kicker { border-color: #8a2c2c; color: #8a2c2c; font-weight: 700; }
+    .dc-cert.is-english .dc-cert-holder { font-family: Vazirmatn, system-ui, sans-serif; font-size: 3.1em; }
+    .dc-cert-holder.is-long { font-size: 2.4em; }
+    .dc-cert.is-english .dc-cert-holder.is-long { font-size: 2.1em; }
+    .dc-cert-lead { font-size: 1.18em; color: #253f53; line-height: 1.6; }
+    .dc-cert-pathway { font-size: 2.05em; font-weight: 800; line-height: 1.38; color: #1b5276;
+      margin: .08em 0 .1em; max-width: 100%; text-wrap: balance; overflow-wrap: anywhere; }
+    .dc-cert-pathway.is-long { font-size: 1.5em; }
+    .dc-cert-offered { font-size: .89em; color: #64798b; margin-top: .2em; }
+    .dc-cert-foot { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.4em; align-items: start;
+      padding-top: 1em; border-top: 1px solid #d6e0e8; }
+    .dc-cert-sig { display: flex; flex-direction: column; align-items: flex-start; text-align: start; gap: .08em; }
+    .dc-cert-sig-line { width: 8.8em; max-width: 100%; height: 1px; background: #b0c1d0; margin-bottom: .42em; }
+    .dc-cert-sig-name { font-size: 1.15em; font-weight: 700; }
+    .dc-cert-sig-role { font-size: .8em; color: #64798b; }
+    .dc-cert-date { display: flex; flex-direction: column; justify-content: center; border-inline: 1px solid #e1e8ed;
+      min-height: 4.1em; color: #617588; font-size: .82em; }
+    .dc-cert-date b { color:#132b43; font-size:1.35em; font-weight:700; margin-top:.32em; }
+    .dc-cert-ver { display: flex; flex-direction: column; align-items: flex-start; gap: .15em; direction: ltr; text-align: left; }
+    .dc-cert.is-english .dc-cert-ver { align-items:flex-end; text-align:right; }
+    .dc-cert-ver-badge { display: flex; align-items: center; gap: .42em; font-size: .87em; font-weight: 700; color: #1b5276; }
+    .dc-cert-ver-badge i { width: 1.25em; height: 1.25em; border-radius: 50%; background: #1b5276; color: #fff;
+      display: inline-grid; place-items: center; font-style: normal; font-size: .85em; }
+    .dc-cert-ver-id { font-size: 1.15em; font-weight: 700; letter-spacing: .07em; color: #132b43; white-space: nowrap; }
+    .dc-cert-ver-url { font-size: .71em; color: #64798b; overflow-wrap: anywhere; }
+    .dc-cert-fine { font-size: .73em; color: #526b80; line-height: 1.65; text-align: center; margin-top: 1.25em; }
+    .dc-cert-render { display:flex; flex-direction:column; gap:22px; }
+    .dc-cert.is-revoked { filter: grayscale(1); opacity: .8; }
+    .dc-cert.is-revoked .dc-cert-kicker,.dc-cert.is-revoked .dc-cert-ver-badge { color: #8a2c2c; }
+    .dc-cert.is-revoked .dc-cert-ver-badge i { background:#8a2c2c; }
 
     /* ── Around the sheet: the lookup and the verdict. Theme-aware. ── */
     .dc-cert-page { display: flex; flex-direction: column; gap: 22px; max-width: 980px; margin: 0 auto; }
@@ -158,9 +159,9 @@
       body { background: #fff !important; padding: 0 !important; margin: 0 !important; }
       .dcp-page-header, .dc-cert-lookup, .dc-cert-verdict, .dc-cert-actions, .dc-cert-intro { display: none !important; }
       .dcp-page-main { padding: 0 !important; margin: 0 !important; max-width: none !important; }
-      .dc-cert-page { max-width: none; gap: 0; }
+      .dc-cert-page, .dc-cert-render { max-width: none; gap: 0; }
       .dc-cert-shell { width: 297mm; }
-      .dc-cert { box-shadow: none; width: 297mm; height: 210mm; font-size: 3.39mm; padding: 16.1mm 18.2mm 12mm; }
+      .dc-cert { box-shadow: none; width: 297mm; height: 210mm; }
       .dc-cert.is-revoked { filter: none; opacity: 1; }
     }
   </style>
@@ -173,6 +174,6 @@
   <main class="dcp-page-main">
     <div id="dcp-root"></div>
   </main>
-  <script type="module" src="/plus/js/certificate-page.js?v=45"></script>
+  <script type="module" src="/plus/js/certificate-page.js?v=47"></script>
 </body>
 </html>
