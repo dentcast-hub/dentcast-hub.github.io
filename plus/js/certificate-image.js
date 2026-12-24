@@ -22,30 +22,55 @@
 // load falls back to Vazirmatn rather than to a Latin default — a certificate
 // with tofu on it is worse than one in the wrong Persian face.
 
-const NAVY = '#022360';
-const NAVY_SOFT = '#1c3560';
-const MUTED = '#5b6f92';
-const FAINT = '#8a9bb8';
-const HAIR = 'rgba(2,35,96,.14)';
-const BLUE = '#0b5fff';
+const NAVY = '#132b43';
+const NAVY_SOFT = '#253f53';
+const MUTED = '#526b80';
+const FAINT = '#64798b';
+const HAIR = '#d6e0e8';
+const BLUE = '#1b5276';
 
-/** Every word on the certificate, shared with the DOM renderer. */
 export const CERT_TEXT = {
   brand: 'دنت‌کست',
   kicker: 'گواهی‌نامهٔ تکمیل مسیر یادگیری',
   revoked: 'باطل شده',
+  intro: 'بدین‌وسیله گواهی می‌شود که',
   lead1: 'مسیر یادگیریِ',
   lead2: 'را با موفقیت به پایان رسانده و آزمون پایانی آن را گذرانده است.',
-  offered: 'یک مسیر یادگیری در دنت‌کست — جامع‌ترین منبع فارسی پروتز',
+  offered: 'دنت‌کست، جامع‌ترین منبع فارسی پروتز',
   signer: 'دکتر فواد شهابیان',
   signerRole: 'بنیان‌گذار دنت‌کست',
   verified: 'گواهی تأییدشده',
+  dateLabel: 'تاریخ صدور',
   host: 'dentcast.ir/plus/certificate.html',
   fine: 'دنت‌کست تکمیل این مسیر و قبولی در آزمون پایانی آن را تأیید می‌کند. این گواهی امتیاز بازآموزی یا مدرک رسمی محسوب نمی‌شود.',
 };
+export const CERT_TEXT_EN = {
+  brand: 'DentCast',
+  kicker: 'Certificate of Completion',
+  revoked: 'REVOKED',
+  intro: 'This is to certify that',
+  lead1: 'has successfully completed the learning pathway',
+  lead2: 'and passed its final assessment.',
+  offered: 'DentCast • Persian-language resource for prosthodontics',
+  signer: 'Dr. Foad Shahabian',
+  signerRole: 'Founder, DentCast',
+  verified: 'Verified certificate',
+  dateLabel: 'Date of issue',
+  host: CERT_TEXT.host,
+  fine: 'DentCast confirms completion of this learning pathway and its final assessment. This certificate does not confer continuing education credits or a formal academic qualification.',
+};
 
-const FA_DATE = new Intl.DateTimeFormat('fa-IR', { year: 'numeric', month: 'long', day: 'numeric' });
-const when = (iso) => { try { return FA_DATE.format(new Date(iso)); } catch (_) { return ''; } };
+const FA_DATE = new Intl.DateTimeFormat('fa-IR', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Tehran' });
+const EN_DATE = new Intl.DateTimeFormat('en-GB', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Tehran' });
+export function certificateDate(iso, language = 'fa') {
+  try { return (language === 'en' ? EN_DATE : FA_DATE).format(new Date(iso)); } catch (_) { return ''; }
+}
+export function certificateFields(v, language = 'fa') {
+  const en = language === 'en';
+  if (en && (!v.holder_name_en || !v.pathway_title_en)) throw new Error('english_certificate_not_ready');
+  return { en, t: en ? CERT_TEXT_EN : CERT_TEXT, name: en ? v.holder_name_en : (v.holder_name || '—'),
+    pathway: en ? v.pathway_title_en : v.pathway_title_fa, date: certificateDate(v.issued_at, language) };
+}
 
 /* ------------------------------------------------------------- assets -- */
 
@@ -118,130 +143,90 @@ function wrap(ctx, str, max, font) {
  * `u` is one design unit — the DOM sheet's `font-size: 1.3cqw` — so every
  * number below is the same multiple of it that the CSS uses in `em`.
  */
-function drawSheet(ctx, v, { w, h, mark, amiri, square }) {
-  const u = square ? w * 0.030 : w * 0.013;
-  const padX = square ? w * 0.08 : w * 0.07;
-  const padTop = square ? w * 0.08 : h * 0.088;
-  const padBottom = square ? w * 0.08 : h * 0.065;
-  const right = w - padX;             // the RTL start edge
-  const left = padX;
-  const nameFamily = amiri ? 'Amiri' : 'Vazirmatn';
-
-  ctx.fillStyle = '#ffffff';
-  ctx.fillRect(0, 0, w, h);
-
-  /* ---- top: mark at the start, kicker at the end ---- */
-  let y = padTop + u * 1.6;
-  const markSize = u * 2.3;
-  if (mark) ctx.drawImage(mark, right - markSize, y - markSize * 0.92, markSize, markSize * (mark.height / mark.width));
-  text(ctx, CERT_TEXT.brand, right - markSize - u * 0.7, y, { size: u * 1.28, weight: '700' });
-
-  const kick = v.revoked ? CERT_TEXT.revoked : CERT_TEXT.kicker;
-  ctx.save();
-  ctx.font = `500 ${u * 0.78}px Vazirmatn, sans-serif`;
-  const kw = ctx.measureText(kick).width + u * 1.8;
-  const kh = u * 1.9;
-  ctx.strokeStyle = v.revoked ? '#8a2c2c' : HAIR;
-  ctx.lineWidth = Math.max(1, u * 0.06);
-  ctx.beginPath();
-  ctx.roundRect(left, y - kh * 0.72, kw, kh, u * 0.3);
-  ctx.stroke();
-  ctx.restore();
-  text(ctx, kick, left + kw / 2, y, {
-    size: u * 0.78, weight: v.revoked ? '700' : '500',
-    color: v.revoked ? '#8a2c2c' : MUTED, align: 'center',
+function drawSheet(ctx, v, { w, h, mark, amiri, square, language }) {
+  const { en, t, name, pathway, date } = certificateFields(v, language);
+  const u = w / 1754;
+  const X = (x) => x * u;
+  const Y = (y) => y * h / 1240;
+  const draw = (str, x, y, opts) => text(ctx, str, X(x), Y(y), {
+    ...opts, size: X(opts.size), ltr: en || opts.ltr === true,
+    align: opts.align || 'center',
   });
-
-  /* ---- body, vertically centred like the DOM's 1fr row ---- */
-  const bodyTop = padTop + u * 5.2;
-  const bodyBottom = h - padBottom - (square ? u * 5.4 : u * 8.2);
-  const maxText = w - padX * 2;
-
-  const pathLines = wrap(ctx, v.pathway_title_fa, Math.min(maxText, u * 24), `700 ${u * 1.85}px Vazirmatn, sans-serif`);
-  const blockH = u * (0.86 + 1.1) + u * 3.6 * 1.25 + u * 1.06 * 1.9 * 2
-    + pathLines.length * u * 1.85 * 1.45 + u * 0.9 * 1.9;
-  let by = bodyTop + Math.max(0, (bodyBottom - bodyTop - blockH) / 2);
-
-  by += u * 0.86;
-  text(ctx, when(v.issued_at), right, by, { size: u * 0.86, color: MUTED });
-
-  by += u * 3.6 * 1.05;
-  text(ctx, v.holder_name || '—', right, by, { size: u * 3.6, weight: '700', family: nameFamily });
-
-  by += u * 1.06 * 1.9;
-  text(ctx, CERT_TEXT.lead1, right, by, { size: u * 1.06, color: NAVY_SOFT });
-
-  for (const line of pathLines) {
-    by += u * 1.85 * 1.45;
-    text(ctx, line, right, by, { size: u * 1.85, weight: '700' });
+  const poly = (pts, color) => {
+    ctx.fillStyle = color; ctx.beginPath();
+    pts.forEach(([x, y], i) => i ? ctx.lineTo(X(x), Y(y)) : ctx.moveTo(X(x), Y(y)));
+    ctx.closePath(); ctx.fill();
+  };
+  ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, w, h);
+  for (const [extent, depth, cut, color] of [[540, 86, 250, NAVY], [392, 63, 177, '#245475'], [194, 59, 0, '#75a6bf']]) {
+    poly([[0,0],[extent,0],[cut,depth],[0,depth]],color);
+    poly([[1754,0],[1754-extent,0],[1754-cut,depth],[1754,depth]],color);
   }
-
-  by += u * 1.06 * 1.9;
-  text(ctx, CERT_TEXT.lead2, right, by, { size: u * 1.06, color: NAVY_SOFT });
-
-  by += u * 0.9 * 1.9;
-  text(ctx, CERT_TEXT.offered, right, by, { size: u * 0.9, color: MUTED });
-
-  /* ---- foot: signature, verification, fine print ---- */
-  const fineH = square ? 0 : u * 0.68 * 1.7 * 2;
-  const footBase = h - padBottom - fineH;
-
-  // The A4 sheet's «گواهی تأییدشده» badge is centred at sigY − 2.3u, which is
-  // exactly where the rule used to run (footBase − 4.4u) — the line went
-  // through the badge. One unit higher clears its disc and its text.
-  const ruleY = footBase - u * (square ? 4.4 : 5.4);
-  ctx.strokeStyle = HAIR;
-  ctx.lineWidth = Math.max(1, u * 0.05);
-  ctx.beginPath();
-  ctx.moveTo(left, ruleY);
-  ctx.lineTo(right, ruleY);
-  ctx.stroke();
-
-  // signature (start edge)
-  const sigY = footBase - u * 2.1;
-  ctx.save();
-  ctx.strokeStyle = NAVY;
-  ctx.globalAlpha = 0.55;
-  ctx.lineWidth = Math.max(1, u * 0.05);
-  ctx.beginPath();
-  ctx.moveTo(right - u * 13, sigY - u * 1.5);
-  ctx.lineTo(right, sigY - u * 1.5);
-  ctx.stroke();
-  ctx.restore();
-  text(ctx, CERT_TEXT.signer, right, sigY, { size: u, weight: '600' });
-  text(ctx, CERT_TEXT.signerRole, right, sigY + u * 1.25, { size: u * 0.8, color: MUTED });
-
-  // verification (end edge)
-  if (!square) {
-    const bx = left + u * 0.68;
-    ctx.save();
-    ctx.fillStyle = BLUE;
-    ctx.beginPath();
-    ctx.arc(bx, sigY - u * 2.3, u * 0.62, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.restore();
-    text(ctx, '✓', bx, sigY - u * 2.08, { size: u * 0.7, weight: '700', color: '#fff', align: 'center' });
-    text(ctx, CERT_TEXT.verified, left + u * 1.55, sigY - u * 2.08, { size: u * 0.82, weight: '600', align: 'left' });
+  for (const [extent, depth, color] of [[307,108,NAVY],[214,74,'#245475'],[105,37,'#75a6bf']]) {
+    poly([[0,1240],[0,1240-depth],[extent,1240]],color);
+    poly([[1754,1240],[1754,1240-depth],[1754-extent,1240]],color);
   }
-  text(ctx, v.verify_code, left, sigY, { size: u * 0.9, weight: '600', align: 'left', ltr: true });
-  text(ctx, CERT_TEXT.host, left, sigY + u * 1.25, { size: u * 0.76, color: MUTED, align: 'left', ltr: true });
+  ctx.strokeStyle = HAIR; ctx.lineWidth = X(1.6); ctx.strokeRect(X(37),Y(37),w-X(74),h-Y(74));
+  ctx.strokeStyle = '#e8edf1'; ctx.lineWidth = X(1); ctx.strokeRect(X(52),Y(52),w-X(104),h-Y(104));
+  ctx.strokeStyle='#93aebb';ctx.lineWidth=X(2.5);ctx.beginPath();
+  ctx.moveTo(X(40),Y(118));ctx.lineTo(X(40),Y(1100));
+  ctx.moveTo(X(1714),Y(118));ctx.lineTo(X(1714),Y(1100));ctx.stroke();
+  ctx.save();ctx.globalAlpha=.55;ctx.strokeStyle='#d7e6ed';ctx.lineWidth=X(2);
+  for(const [rx,ry] of [[175,205],[132,155],[84,107]]){
+    ctx.beginPath();ctx.ellipse(X(52),Y(622),X(rx),Y(ry),0,-Math.PI/2,Math.PI/2);ctx.stroke();
+    ctx.beginPath();ctx.ellipse(X(1702),Y(622),X(rx),Y(ry),0,Math.PI/2,3*Math.PI/2);ctx.stroke();
+  }ctx.restore();
 
-  // fine print, full width, wrapped
-  if (!square) {
-    const fineLines = wrap(ctx, CERT_TEXT.fine, maxText, `400 ${u * 0.68}px Vazirmatn, sans-serif`);
-    let fy = footBase + u * 0.68 * 1.7;
-    for (const line of fineLines) {
-      text(ctx, line, right, fy, { size: u * 0.68, color: FAINT });
-      fy += u * 0.68 * 1.7;
-    }
+  const fontFamily = en ? 'Vazirmatn' : (amiri ? 'Amiri' : 'Vazirmatn');
+  if (mark) ctx.drawImage(mark,X(955),Y(101),X(85),X(85)*mark.height/mark.width);
+  draw(t.brand,850,142,{size:en?40:43,weight:'800'});
+  draw(en ? 'LEARNING PATHWAYS' : 'DENTCAST',850,176,{size:19,weight:'600',color:'#46728e',ltr:true});
+  draw(v.revoked ? t.revoked : t.kicker,877,293,{size:en?54:52,weight:'800',color:v.revoked?'#8a2c2c':'#17364f'});
+  if (!en) draw('CERTIFICATE OF COMPLETION',877,339,{size:19,weight:'600',color:'#516c81',ltr:true});
+  ctx.strokeStyle=HAIR;ctx.lineWidth=X(2);ctx.beginPath();
+  ctx.moveTo(X(727),Y(382));ctx.lineTo(X(855),Y(382));ctx.moveTo(X(899),Y(382));ctx.lineTo(X(1027),Y(382));ctx.stroke();
+  poly([[877,375],[884,382],[877,389],[870,382]],'#2e7194');
+  draw(t.intro,877,444,{size:31,color:MUTED});
+  // One line with fitting, to keep even long passport names inside the frame.
+  const fit = (str,max,preferred,min,weight,family) => {
+    ctx.save();let size=preferred;
+    for (;size>min;size-=1) {ctx.font=`${weight} ${X(size)}px ${family}, sans-serif`;if(ctx.measureText(str).width<=X(max))break;}
+    ctx.restore();return size;
+  };
+  const nsize=fit(name,1450,en?86:100,44,'700',fontFamily);
+  const nameLines = wrap(ctx,name,X(1450),`700 ${X(nsize)}px ${fontFamily}, sans-serif`);
+  if (nameLines.length > 1) {
+    const size = fit(name,2800,en?64:72,25,'700',fontFamily);
+    const lines = wrap(ctx,name,X(1450),`700 ${X(size)}px ${fontFamily}, sans-serif`);
+    lines.forEach((line,i)=>draw(line,877,572+(i-(lines.length-1)/2)*(size*.98),{size,weight:'700',family:fontFamily}));
+  } else draw(name,877,580,{size:nsize,weight:'700',family:fontFamily});
+  draw(t.lead1,877,644,{size:27,weight:'500',color:MUTED});
+  const psize=fit(pathway,1400,en?53:54,28,'800','Vazirmatn');
+  const lines=wrap(ctx,pathway,X(1400),`800 ${X(psize)}px Vazirmatn, sans-serif`);
+  lines.slice(0,2).forEach((line,i)=>draw(line,877,711+(i-(lines.length-1)/2)*62,{size:psize,weight:'800',color:BLUE}));
+  draw(t.lead2,877,793,{size:en?29:31,color:NAVY_SOFT});
+  draw(t.offered,877,839,{size:23,color:FAINT});
+  ctx.strokeStyle=HAIR;ctx.lineWidth=X(1.5);ctx.beginPath();ctx.moveTo(X(128),Y(911));ctx.lineTo(X(1626),Y(911));ctx.stroke();
+  const signerX=en?128:1626,signerAlign=en?'left':'right';
+  const codeX=en?1626:128,codeAlign=en?'right':'left';
+  ctx.strokeStyle='#b0c1d0';ctx.lineWidth=X(2);ctx.beginPath();
+  ctx.moveTo(X(en?128:1400),Y(944));ctx.lineTo(X(en?354:1626),Y(944));ctx.stroke();
+  draw(t.signer,signerX,985,{size:29,weight:'700',align:signerAlign});
+  draw(t.signerRole,signerX,1023,{size:20,color:FAINT,align:signerAlign});
+  ctx.strokeStyle='#e1e8ed';ctx.lineWidth=X(1.5);ctx.beginPath();
+  for(const x of [647,1107]){ctx.moveTo(X(x),Y(943));ctx.lineTo(X(x),Y(1054));}ctx.stroke();
+  draw(t.dateLabel,877,965,{size:21,color:FAINT});
+  draw(date,877,1011,{size:29,weight:'700'});
+  if(!en){
+    ctx.fillStyle=v.revoked?'#8a2c2c':BLUE;ctx.beginPath();ctx.arc(X(141),Y(961),X(13),0,Math.PI*2);ctx.fill();
+    draw(v.revoked?'✕':'✓',141,967,{size:18,weight:'700',color:'#fff',ltr:true});
   }
-
-  if (v.revoked) {
-    ctx.save();
-    ctx.fillStyle = 'rgba(255,255,255,.34)';
-    ctx.fillRect(0, 0, w, h);
-    ctx.restore();
-  }
+  draw(v.revoked?t.revoked:t.verified,en?codeX:167,963,{size:22,weight:'700',align:codeAlign,color:v.revoked?'#8a2c2c':BLUE});
+  draw(v.verify_code,codeX,1007,{size:30,weight:'700',align:codeAlign,ltr:true});
+  draw(t.host,codeX,1041,{size:18,color:FAINT,align:codeAlign,ltr:true});
+  const fine=wrap(ctx,t.fine,X(1500),`400 ${X(19)}px Vazirmatn, sans-serif`);
+  fine.forEach((line,i)=>draw(line,877,1118+i*26,{size:19,color:MUTED}));
+  if (v.revoked) { ctx.fillStyle='rgba(255,255,255,.2)';ctx.fillRect(0,0,w,h); }
 }
 
 /* -------------------------------------------------------------- public -- */
@@ -253,21 +238,21 @@ export const FORMATS = {
 };
 
 /** Render the certificate to a canvas. Exported so a test can measure it. */
-export async function certificateCanvas(v, format = 'a4') {
+export async function certificateCanvas(v, format = 'a4', language = 'fa') {
   const f = FORMATS[format] || FORMATS.a4;
   const { mark, amiri } = await loadAssets();
   const canvas = document.createElement('canvas');
   canvas.width = f.w;
   canvas.height = f.h;
   const ctx = canvas.getContext('2d');
-  drawSheet(ctx, v, { w: f.w, h: f.h, mark, amiri, square: f.square });
+  drawSheet(ctx, v, { w: f.w, h: f.h, mark, amiri, square: f.square, language });
   return canvas;
 }
 
 /** `certificate-DC-K4M-7QA-a4.png` — the code is what makes the file findable. */
-export function certificateFilename(v, format = 'a4') {
+export function certificateFilename(v, format = 'a4', language = 'fa') {
   const f = FORMATS[format] || FORMATS.a4;
-  return `dentcast-certificate-${v.verify_code}-${f.suffix}.png`;
+  return `dentcast-certificate-${v.verify_code}-${f.suffix}${language === 'en' ? '-en' : ''}.png`;
 }
 
 /**
@@ -278,14 +263,14 @@ export function certificateFilename(v, format = 'a4') {
  * one. The object URL is revoked on the next frame, after the click has been
  * dispatched — revoking synchronously cancels the download in Firefox.
  */
-export async function downloadCertificate(v, format = 'a4') {
-  const canvas = await certificateCanvas(v, format);
+export async function downloadCertificate(v, format = 'a4', language = 'fa') {
+  const canvas = await certificateCanvas(v, format, language);
   const blob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/png'));
   if (!blob) throw new Error('could_not_render');
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = certificateFilename(v, format);
+  a.download = certificateFilename(v, format, language);
   document.body.appendChild(a);
   a.click();
   a.remove();

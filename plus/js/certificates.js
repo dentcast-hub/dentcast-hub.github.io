@@ -16,10 +16,11 @@
 // A revoked certificate does NOT tick its pathway. The wall shows what stands
 // today; the record of a revoked one lives in the API's `certificates` list
 // and on its own verify page, which still answers for the code.
-import { el, faNum, icon } from './util.js?v=279';
-import { openSheet, closeSheet } from './sheet.js?v=279';
-import { certificateTerms } from './certificate-terms.js?v=279';
-import { downloadCertificate } from './certificate-image.js?v=279';
+import { el, faNum, icon } from './util.js?v=281';
+import { openSheet, closeSheet } from './sheet.js?v=281';
+import { certificateTerms } from './certificate-terms.js?v=281';
+import { downloadCertificate } from './certificate-image.js?v=281';
+import { api } from './api.js?v=281';
 
 const FA_DATE = new Intl.DateTimeFormat('fa-IR', { year: 'numeric', month: 'long', day: 'numeric' });
 const when = (iso) => { try { return FA_DATE.format(new Date(iso)); } catch (_) { return ''; } };
@@ -67,7 +68,7 @@ function copyRow(label, value, { ltr = false } = {}) {
 function linkedinFields(c) {
   return el('div', { class: 'dcp-cert-linkedin' }, [
     el('div', { class: 'dcp-cert-sub' }, 'برای افزودن به لینکدین (بخش Licenses & certifications):'),
-    copyRow('Name', `${c.pathway_title_fa} — گواهی‌نامهٔ تکمیل مسیر یادگیری`),
+    copyRow('Name', c.holder_name_en && c.pathway_title_en ? c.pathway_title_en + ' — Certificate of Completion' : `${c.pathway_title_fa} — گواهی‌نامهٔ تکمیل مسیر یادگیری`),
     copyRow('Issuing organization', 'دنت‌کست'),
     copyRow('Credential ID', c.verify_code, { ltr: true }),
     copyRow('Credential URL', absoluteVerifyUrl(c), { ltr: true }),
@@ -92,12 +93,60 @@ function downloadRow(c) {
     return btn;
   };
   return el('div', { class: 'dcp-cert-actions' }, [
-    mk('دانلود گواهی (PNG)', 'a4'),
+    mk(c.pathway_title_en ? 'دانلود گواهی فارسی (PNG)' : 'دانلود گواهی (PNG)', 'a4'),
     mk('نسخهٔ مربع برای استوری', 'square'),
     el('a', {
       class: 'dcp-btn dcp-btn-ghost', href: c.verify_url, target: '_blank', rel: 'noopener',
     }, 'صفحهٔ تأیید ›'),
   ]);
+}
+
+/** The alternate name is entered by the authenticated holder only once.
+ * It remains separate from the original Persian name. */
+function englishPanel(c) {
+  if (!c.pathway_title_en || c.revoked_at) return null;
+  const panel = el('div', { class: 'dcp-cert-linkedin', 'data-cert-english': '' });
+  const render = () => {
+    if (c.holder_name_en) {
+      const btn = el('button', { type: 'button', class: 'dcp-btn dcp-btn-primary' }, 'دانلود گواهی انگلیسی (PNG)');
+      btn.addEventListener('click', async () => {
+        btn.disabled = true;
+        try { await downloadCertificate(c, 'a4', 'en'); btn.textContent = 'دانلود شد ✓'; }
+        catch (_) { btn.textContent = 'ساخته نشد'; }
+        setTimeout(() => { btn.disabled = false; btn.textContent = 'دانلود گواهی انگلیسی (PNG)'; }, 1800);
+      });
+      panel.replaceChildren(el('div', { class: 'dcp-cert-sub' }, 'نسخهٔ انگلیسی'),
+        el('p', { class: 'dcp-cert-card-lead', dir: 'ltr' }, c.holder_name_en), btn,
+        el('a', { class: 'dcp-btn dcp-btn-ghost', href: c.verify_url + '&lang=en', target: '_blank', rel: 'noopener' }, 'نمایش / چاپ انگلیسی ›'));
+      return;
+    }
+    const show = el('button', { type: 'button', class: 'dcp-btn dcp-btn-ghost dcp-btn-primary' }, 'دریافت نسخهٔ انگلیسی');
+    const first = el('input', { class: 'dcp-input', type: 'text', dir: 'ltr', required: '', maxlength: '60', autocomplete: 'given-name', placeholder: 'First name', 'aria-label': 'نام انگلیسی' });
+    const last = el('input', { class: 'dcp-input', type: 'text', dir: 'ltr', required: '', maxlength: '60', autocomplete: 'family-name', placeholder: 'Last name', 'aria-label': 'نام خانوادگی انگلیسی' });
+    const note = el('p', { class: 'dcp-cert-card-lead' }, 'نام و نام خانوادگی خود را به حروف لاتین، مطابق نام روی گواهی فارسی و پاسپورت، وارد کن. پس از ثبت روی همین گواهی نمی‌توانی آن را تغییر دهی.');
+    const consent = el('input', { type: 'checkbox', required: '', 'aria-label':'تأیید نام لاتین' });
+    const confirm = el('label', {}, [consent, ' تأیید می‌کنم این املای لاتین نام من است و در صفحهٔ عمومی استعلام نمایش داده می‌شود.']);
+    const msg = el('p', { class: 'dcp-cert-card-lead', role: 'status' });
+    const save = el('button', { type: 'submit', class: 'dcp-btn dcp-btn-primary' }, 'ثبت و آماده‌سازی نسخهٔ انگلیسی');
+    const form = el('form', { hidden: '', class: 'dcp-cert-linkedin' }, [note, first, last, confirm, save, msg]);
+    form.style.display = 'none';
+    show.addEventListener('click', () => { form.hidden = false; form.style.display = ''; show.hidden = true; show.style.display = 'none'; first.focus(); });
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault(); if (!consent.checked || !first.value.trim() || !last.value.trim()) return;
+      save.disabled = true; msg.textContent = 'در حال ثبت…';
+      try {
+        const r = await api.certificateEnglishName(c.verify_code, first.value.trim() + ' ' + last.value.trim());
+        if (!r.holder_name_en) throw new Error('english_certificate_not_ready');
+        c.holder_name_en = r.holder_name_en;
+        render();
+      } catch (_) {
+        msg.textContent = 'نام انگلیسی ثبت نشد. اگر قبلاً ثبت شده، صفحه را تازه کن؛ در غیر این صورت املای نام را بررسی کن.';
+        save.disabled = false;
+      }
+    });
+    panel.replaceChildren(show, form);
+  };
+  render(); return panel;
 }
 
 /** The card a held certificate opens. */
@@ -121,6 +170,7 @@ export function heldCard(c) {
       })(),
     ]),
     downloadRow(c),
+    englishPanel(c),
     linkedinFields(c),
     el('button', {
       class: 'dcp-btn dcp-btn-ghost dcp-ach-close', type: 'button', onclick: () => closeSheet(),

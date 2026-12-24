@@ -28,19 +28,15 @@
 //                        than guessing.
 //   · anything else    → «نتوانستیم بررسی کنیم» — a dead API is not a forged
 //                        certificate, and must never be printed as one.
-import { el } from './util.js?v=279';
-import { api } from './api.js?v=279';
-import { registerSW } from './pwa.js?v=279';
-import { wirePageBack } from './page-back.js?v=279';
-import { downloadCertificate, CERT_TEXT } from './certificate-image.js?v=279';
+import { el } from './util.js?v=281';
+import { api } from './api.js?v=281';
+import { registerSW } from './pwa.js?v=281';
+import { wirePageBack } from './page-back.js?v=281';
+import { downloadCertificate, certificateFields, certificateDate } from './certificate-image.js?v=281';
 
 const LOGO = '/logo-v2.png';
-const VERIFY_HOST = 'dentcast.ir/plus/certificate.html';
-const SIGNER = { name: 'دکتر فواد شهابیان', role: 'بنیان‌گذار دنت‌کست' };
-const OFFERED = 'یک مسیر یادگیری در دنت‌کست — جامع‌ترین منبع فارسی پروتز';
 
-const FA_DATE = new Intl.DateTimeFormat('fa-IR', { year: 'numeric', month: 'long', day: 'numeric' });
-export const when = (iso) => { try { return FA_DATE.format(new Date(iso)); } catch (_) { return ''; } };
+export const when = (iso) => certificateDate(iso);
 
 /** Normalise what a human typed: case, spaces, a missing or doubled dash. */
 export function cleanCode(raw) {
@@ -65,37 +61,44 @@ function codeFromUrl() {
 /* ------------------------------------------------------------ the sheet -- */
 
 /** The certificate as approved. `v` is the verify payload; nothing else. */
-export function sheet(v) {
+export function sheet(v, language = 'fa') {
+  const { en, t, name, pathway, date } = certificateFields(v, language);
   return el('div', { class: 'dc-cert-shell' }, [
-    el('div', { class: 'dc-cert' + (v.revoked ? ' is-revoked' : ''), 'data-cert-sheet': '' }, [
+    el('div', { class: 'dc-cert' + (v.revoked ? ' is-revoked' : '') + (en ? ' is-english' : ''),
+      lang: en ? 'en' : 'fa', dir: en ? 'ltr' : 'rtl', 'data-cert-sheet': '' }, [
       el('div', { class: 'dc-cert-top' }, [
         el('div', { class: 'dc-cert-mark' }, [
           el('img', { src: LOGO, alt: '' }),
-          el('b', {}, 'دنت‌کست'),
+          el('div', {}, [el('b', {}, t.brand), el('small', { dir: 'ltr' }, en ? 'LEARNING PATHWAYS' : 'DENTCAST')]),
         ]),
-        el('div', { class: 'dc-cert-kicker' }, v.revoked ? 'باطل شده' : 'گواهی‌نامهٔ تکمیل مسیر یادگیری'),
+        el('div', { class: 'dc-cert-kicker' }, v.revoked ? t.revoked : t.kicker),
+        !en && el('div', { class: 'dc-cert-english-kicker', dir: 'ltr' }, 'CERTIFICATE OF COMPLETION') || null,
+        el('div', { class: 'dc-cert-divider', 'aria-hidden': 'true' }),
       ]),
       el('div', { class: 'dc-cert-body' }, [
-        el('div', { class: 'dc-cert-date' }, when(v.issued_at)),
-        el('div', { class: 'dc-cert-holder' }, v.holder_name || '—'),
-        el('div', { class: 'dc-cert-lead' }, 'مسیر یادگیریِ'),
-        el('div', { class: 'dc-cert-pathway' }, v.pathway_title_fa),
-        el('div', { class: 'dc-cert-lead' }, 'را با موفقیت به پایان رسانده و آزمون پایانی آن را گذرانده است.'),
-        el('div', { class: 'dc-cert-offered' }, OFFERED),
+        el('div', { class: 'dc-cert-lead' }, t.intro),
+        el('div', { class: 'dc-cert-holder' + (name.length > 33 ? ' is-long' : '') }, name),
+        el('div', { class: 'dc-cert-lead' }, t.lead1),
+        el('div', { class: 'dc-cert-pathway' + (pathway.length > 62 ? ' is-long' : '') }, pathway),
+        el('div', { class: 'dc-cert-lead' }, t.lead2),
+        el('div', { class: 'dc-cert-offered' }, t.offered),
       ]),
       el('div', { class: 'dc-cert-foot' }, [
         el('div', { class: 'dc-cert-sig' }, [
           el('div', { class: 'dc-cert-sig-line' }),
-          el('div', { class: 'dc-cert-sig-name' }, SIGNER.name),
-          el('div', { class: 'dc-cert-sig-role' }, SIGNER.role),
+          el('div', { class: 'dc-cert-sig-name' }, t.signer),
+          el('div', { class: 'dc-cert-sig-role' }, t.signerRole),
+        ]),
+        el('div', { class: 'dc-cert-date' }, [
+          el('span', {}, t.dateLabel), el('b', {}, date),
         ]),
         el('div', { class: 'dc-cert-ver' }, [
-          el('div', { class: 'dc-cert-ver-badge' }, [el('i', {}, '✓'), ' گواهی تأییدشده']),
+          el('div', { class: 'dc-cert-ver-badge' }, [el('i', {}, v.revoked ? '✕' : '✓'), v.revoked ? t.revoked : t.verified]),
           el('div', { class: 'dc-cert-ver-id' }, v.verify_code),
-          el('div', { class: 'dc-cert-ver-url' }, VERIFY_HOST),
+          el('div', { class: 'dc-cert-ver-url' }, t.host),
         ]),
       ]),
-      el('div', { class: 'dc-cert-fine' }, CERT_TEXT.fine),
+      el('div', { class: 'dc-cert-fine' }, t.fine),
     ]),
   ]);
 }
@@ -107,12 +110,14 @@ export function verdictFor(state, v) {
   if (state === 'ok') {
     return {
       kind: 'ok', title: 'این گواهی اصل است.',
-      text: `دنت‌کست تأیید می‌کند که ${v.holder_name} مسیر یادگیریِ «${v.pathway_title_fa}» را با موفقیت به پایان رسانده و آزمون پایانی آن را گذرانده است. صادر شده در ${when(v.issued_at)}.`,
+      english: v.holder_name_en && v.pathway_title_en ? `Valid certificate. DentCast confirms that ${v.holder_name_en} completed ${v.pathway_title_en} and passed the final assessment. Issued ${certificateDate(v.issued_at, 'en')}.` : null,
+      text: `دنت‌کست تأیید می‌کند که ${v.holder_name}${v.holder_name_en ? ' (' + v.holder_name_en + ')' : ''} مسیر یادگیریِ «${v.pathway_title_fa}» را با موفقیت به پایان رسانده و آزمون پایانی آن را گذرانده است. صادر شده در ${when(v.issued_at)}.`,
     };
   }
   if (state === 'revoked') {
     return {
       kind: 'revoked', title: 'این گواهی باطل شده است.',
+      english: v.holder_name_en ? 'This certificate has been revoked and is no longer valid.' : null,
       text: `شمارهٔ ${v.verify_code} زمانی معتبر بوده، اما دنت‌کست آن را${v.revoked_at ? ` در ${when(v.revoked_at)}` : ''} باطل کرده است و دیگر تأییدش نمی‌کند.`,
     };
   }
@@ -132,7 +137,7 @@ function verdictBlock(vd) {
   const glyph = vd.kind === 'ok' ? '✓' : vd.kind === 'revoked' ? '✕' : '?';
   return el('div', { class: `dc-cert-verdict ${vd.kind}`, role: 'status', 'data-cert-verdict': vd.kind }, [
     el('i', {}, glyph),
-    el('div', {}, [el('b', {}, vd.title), el('p', {}, vd.text)]),
+    el('div', {}, [el('b', {}, vd.title), el('p', {}, vd.text), vd.english ? el('p', { dir: 'ltr', lang: 'en' }, vd.english) : null]),
   ]);
 }
 
@@ -172,7 +177,7 @@ function intro() {
  * round trip. Print stays beside it because a PNG is what goes on LinkedIn
  * and a PDF is what gets attached to an email; neither replaces the other.
  */
-function downloadBtn(label, v, format, id) {
+function downloadBtn(label, v, format, id, language = 'fa') {
   const btn = el('button', {
     id, class: 'dcp-btn' + (format === 'a4' ? '' : ' dcp-btn-ghost'), type: 'button',
   }, label);
@@ -181,7 +186,7 @@ function downloadBtn(label, v, format, id) {
     btn.disabled = true;
     btn.textContent = 'در حال ساخت…';
     try {
-      await downloadCertificate(v, format);
+      await (language === 'en' ? downloadCertificate(v, format, language) : downloadCertificate(v, format));
       btn.textContent = 'دانلود شد ✓';
     } catch (_) {
       btn.textContent = 'ساخته نشد';
@@ -203,7 +208,7 @@ function printBtn() {
  * Render the page into `root` for `code` (empty = the lookup alone).
  * Exported for the DOM test; the page itself boots at the bottom.
  */
-export async function renderCertificate(root, code) {
+export async function renderCertificate(root, code, initialLanguage = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'fa') {
   const go = (c) => {
     const url = new URL(location.href);
     url.searchParams.set('c', c);
@@ -240,11 +245,27 @@ export async function renderCertificate(root, code) {
 
   const parts = [intro(), lookupForm(code, go), verdictBlock(verdictFor(state, v))];
   if (v) {
-    parts.push(sheet(v), el('div', { class: 'dc-cert-actions' }, [
-      downloadBtn('دانلود گواهی (PNG)', v, 'a4', 'certDownload'),
-      downloadBtn('نسخهٔ مربع برای استوری', v, 'square', 'certDownloadSquare'),
-      printBtn(),
-    ]));
+    const hasEnglish = !!(v.holder_name_en && v.pathway_title_en);
+    let language = hasEnglish && initialLanguage === 'en' ? 'en' : 'fa';
+    const panel = el('div', { class: 'dc-cert-render' });
+    const draw = () => {
+      const languageToggle = hasEnglish ? el('button', { type: 'button', class: 'dcp-btn dcp-btn-ghost', id: 'certLanguage' },
+        language === 'en' ? 'نسخهٔ فارسی' : 'English version') : null;
+      if (languageToggle) languageToggle.addEventListener('click', () => {
+        language = language === 'en' ? 'fa' : 'en';
+        const url = new URL(location.href);
+        if (language === 'en') url.searchParams.set('lang', 'en'); else url.searchParams.delete('lang');
+        history.replaceState(null, '', url);
+        draw();
+      });
+      panel.replaceChildren(sheet(v, language), el('div', { class: 'dc-cert-actions' }, [
+        downloadBtn(language === 'en' ? 'دانلود نسخهٔ انگلیسی (PNG)' : 'دانلود گواهی (PNG)', v, 'a4', 'certDownload', language),
+        downloadBtn('نسخهٔ مربع برای استوری', v, 'square', 'certDownloadSquare', language),
+        printBtn(), languageToggle,
+      ]));
+    };
+    draw();
+    parts.push(panel);
   }
   root.replaceChildren(el('div', { class: 'dc-cert-page' }, parts));
 }

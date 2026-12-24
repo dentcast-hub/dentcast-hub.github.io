@@ -1,6 +1,6 @@
 import type { FastifyInstance } from 'fastify';
 import { requireAuth } from '../middleware/auth.js';
-import { verifyCertificate, listCertificates } from '../services/certificates.js';
+import { verifyCertificate, listCertificates, setCertificateEnglishName } from '../services/certificates.js';
 import { getPathwayById, getPathways, isCertifiable } from '../pathways.js';
 import { examStates, examUrl } from '../services/pathway-exams.js';
 
@@ -30,6 +30,17 @@ export async function certificateRoutes(app: FastifyInstance): Promise<void> {
 
   await app.register(async (scoped) => {
     scoped.addHook('preHandler', requireAuth);
+
+    scoped.post('/certificates/:code/english-name', async (request, reply) => {
+      const { code } = request.params as { code: string };
+      const { holder_name_en } = (request.body ?? {}) as { holder_name_en?: unknown };
+      const result = await setCertificateEnglishName(request.user!.id, code, holder_name_en);
+      if (!result.ok) {
+        const status = result.error === 'invalid_name' ? 400 : result.error === 'not_found' ? 404 : 409;
+        return reply.code(status).send(result);
+      }
+      return reply.send(result);
+    });
 
     /**
      * GET /certificates — mine, plus the wall to hang them on.
@@ -63,6 +74,8 @@ export async function certificateRoutes(app: FastifyInstance): Promise<void> {
         pathway_title_fa: getPathwayById(c.pathway_id)?.title_fa ?? c.pathway_id,
         verify_code: c.verify_code,
         holder_name: c.holder_name,
+        holder_name_en: c.holder_name_en,
+        pathway_title_en: getPathwayById(c.pathway_id)?.title_en ?? null,
         issued_at: c.issued_at,
         revoked_at: c.revoked_at,
         verify_url: `/plus/certificate.html?c=${c.verify_code}`,

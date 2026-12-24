@@ -3,10 +3,10 @@
 // the card text expands to the whole sentence around the highlight, and the
 // highlighted piece becomes the cloze blank (revealable). Manual review logs
 // card_reviewed_manual and never touches card_state.
-import { el, faNum, signalStreakActivity, renderNoteLines } from './util.js?v=279';
-import { api } from './api.js?v=279';
-import { getModel, contentInfo } from './content-index.js?v=279';
-import { LABELS, PALETTE } from './config.js?v=279';
+import { el, faNum, signalStreakActivity, renderNoteLines } from './util.js?v=281';
+import { api } from './api.js?v=281';
+import { getModel, contentInfo } from './content-index.js?v=281';
+import { LABELS, PALETTE } from './config.js?v=281';
 
 const labelFa = (k) => (LABELS.find((l) => l.key === k) || {}).fa || '';
 const colorCss = (k) => (PALETTE.find((p) => p.key === k) || {}).css || 'transparent';

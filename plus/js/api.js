@@ -1,5 +1,5 @@
 // DentCast Plus API client. Health-checked base with failover, cookie sessions.
-import * as CFG from './config.js?v=279';
+import * as CFG from './config.js?v=281';
 
 const API_BASES = CFG.API_BASES;
 
@@ -517,6 +517,7 @@ export const api = {
   // premium (the exam sits behind the pathway), looking at one is not.
   certificates: () => request('/certificates'),
   certificateVerify: (code) => request('/certificates/verify/' + encodeURIComponent(code)),
+  certificateEnglishName: (code, holder_name_en) => request('/certificates/' + encodeURIComponent(code) + '/english-name', { method: 'POST', body: { holder_name_en } }),
 
   // آزمون مسیر — services/pathway-exams.ts. Premium, all three: where I
   // stand, open an attempt (draws and snapshots the questions), submit it.

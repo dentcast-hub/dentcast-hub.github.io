@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  normalizeHolderName, isRealHolderName, assertHolderName, holderNameFrom, holderNameMessageFa,
+  normalizeHolderName, normalizeEnglishHolderName, isRealHolderName, assertHolderName, holderNameFrom, holderNameMessageFa,
 } from '../src/services/holder-name.js';
 import { generatePseudonym } from '../src/services/pseudonym.js';
 
@@ -71,5 +71,16 @@ describe('the name on a certificate', () => {
     expect(() => holderNameFrom({ holder_last_name: 'رضایی' })).toThrow('holder_name_incomplete');
     // One string is still read — the founder's single field on the queue row.
     expect(holderNameFrom({ holder_name: 'مهسا رضایی' })).toBe('مهسا رضایی');
+  });
+});
+
+describe('optional Latin spelling', () => {
+  it('accepts names with Latin accents, spaces, apostrophes and hyphens but not a Persian name or code', () => {
+    expect(normalizeEnglishHolderName('  Mahsa   Rezaei  ')).toBe('Mahsa Rezaei');
+    expect(normalizeEnglishHolderName("Élodie O’Connor")).toBe("Élodie O’Connor");
+    expect(normalizeEnglishHolderName('Anne-Marie Li')).toBe('Anne-Marie Li');
+    for (const invalid of ['مهسا رضایی','Mahsa','Dr Mahsa','M Rezaei','Name 123','<b>Name</b>','A'.repeat(121)]) {
+      expect(normalizeEnglishHolderName(invalid)).toBeNull();
+    }
   });
 });
