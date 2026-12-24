@@ -226,11 +226,11 @@ def read_page_meta(file_path):
 #
 # A page earns <image:image> entries only when it declares a real picture in its
 # own JSON-LD: an ImageObject with a `contentUrl` that points at an image file.
-# That is the exact signal the LiteCast pages that carry an illustration already
-# write (lite-CAST40, lite-CAST42), and it is deliberately narrow: the other
-# ImageObject nodes on the site are publisher logos or have no contentUrl, and the
-# `contentUrl`s that exist elsewhere are audio/video embeds. Nothing is inferred
-# from og:image, which most pages point at the shared site cover.
+# Also accept explicit MedicalWebPage.image URLs within the same LiteCast
+# directory. They identify editorial images with no verified licensing metadata
+# (e.g. a third-party screenshot); don't force an ImageObject to imply ownership.
+# The other ImageObject nodes are publisher logos or have no contentUrl.
+# Nothing is inferred from og:image or from audio/video content URLs.
 IMAGE_EXT_RE = re.compile(r"\.(?:webp|jpe?g|png|gif|avif)(?:\?.*)?$", re.IGNORECASE)
 LDJSON_RE = re.compile(
     r'<script\b[^>]*type\s*=\s*["\']application/ld\+json["\'][^>]*>(.*?)</script>',
@@ -245,6 +245,12 @@ def _walk_image_objects(node, out):
         url = node.get("contentUrl")
         if "ImageObject" in types and isinstance(url, str) and IMAGE_EXT_RE.search(url):
             out.append(url.strip())
+        page_url = node.get("url")
+        if "MedicalWebPage" in types and isinstance(page_url, str) and page_url.startswith(DOMAIN_IR + "/litecast/"):
+            images = node.get("image", [])
+            for image in images if isinstance(images, list) else [images]:
+                if isinstance(image, str) and image.startswith(DOMAIN_IR + "/litecast/") and IMAGE_EXT_RE.search(image):
+                    out.append(image)
         for v in node.values():
             _walk_image_objects(v, out)
     elif isinstance(node, list):

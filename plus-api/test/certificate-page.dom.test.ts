@@ -70,8 +70,10 @@ describe('the verdict', () => {
     expect(s.querySelector('.dc-cert-pathway')!.textContent).toBe('سرامیک دندانی: از انتخاب ماده تا سمان');
     expect(s.querySelector('.dc-cert-ver-id')!.textContent).toBe('DC-K4M-7QA');
     expect(s.querySelector('.dc-cert-kicker')!.textContent).toBe('گواهی‌نامهٔ تکمیل مسیر یادگیری');
-    // the honest line is on the document itself
-    expect(s.querySelector('.dc-cert-fine')!.textContent).toContain('امتیاز بازآموزی');
+    // founder-approved footer is exactly the brand line
+    expect(s.querySelector('.dc-cert-fine')!.textContent).toBe('دنت‌کست؛ همراه دندانپزشکان در مسیر یادگیری');
+    expect(s.querySelector('.dc-cert-ver-badge')!.textContent).toContain('کد استعلام گواهینامه');
+    expect(s.querySelector('.dc-cert-sig-role')!.textContent).toBe('بنیان‌گذار دنت‌کست');
     // no step count anywhere: a permanent document must not carry a number
     // that the next publish changes
     expect(s.textContent).not.toMatch(/قدم/);

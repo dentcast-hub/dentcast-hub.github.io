@@ -39,10 +39,10 @@ export const CERT_TEXT = {
   offered: 'دنت‌کست، جامع‌ترین منبع فارسی پروتز',
   signer: 'دکتر فواد شهابیان',
   signerRole: 'بنیان‌گذار دنت‌کست',
-  verified: 'گواهی تأییدشده',
+  verified: 'کد استعلام گواهینامه',
   dateLabel: 'تاریخ صدور',
   host: 'dentcast.ir/plus/certificate.html',
-  fine: 'دنت‌کست تکمیل این مسیر و قبولی در آزمون پایانی آن را تأیید می‌کند. این گواهی امتیاز بازآموزی یا مدرک رسمی محسوب نمی‌شود.',
+  fine: 'دنت‌کست؛ همراه دندانپزشکان در مسیر یادگیری',
 };
 export const CERT_TEXT_EN = {
   brand: 'DentCast',
@@ -54,10 +54,10 @@ export const CERT_TEXT_EN = {
   offered: 'DentCast • Persian-language resource for prosthodontics',
   signer: 'Dr. Foad Shahabian',
   signerRole: 'Founder, DentCast',
-  verified: 'Verified certificate',
+  verified: 'Verification code',
   dateLabel: 'Date of issue',
   host: CERT_TEXT.host,
-  fine: 'DentCast confirms completion of this learning pathway and its final assessment. This certificate does not confer continuing education credits or a formal academic qualification.',
+  fine: 'DentCast — supporting lifelong learning in dentistry',
 };
 
 const FA_DATE = new Intl.DateTimeFormat('fa-IR', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Tehran' });

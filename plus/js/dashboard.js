@@ -1,20 +1,20 @@
 // Reusable dashboard renderer. Used by the /plus/ page AND the header overlay, so
 // the dashboard opens the same way from anywhere. Site design language (light),
 // not a separate dark theme (prototype-feedback override).
-import { el, faNum, sectionIcon, streakIsActiveToday } from './util.js?v=283';
-import { api } from './api.js?v=283';
-import { flushPendingReads } from './reading.js?v=283';
-import { getModel, contentInfo, FOLDER_EN } from './content-index.js?v=283';
-import { leagueEntryButton } from './league.js?v=283';
-import { openCollectionPicker, boardCover } from './collections.js?v=283';
-import { bundleRailCard, intentRow } from './pathways.js?v=283';
-import { LABELS, PALETTE, PREMIUM_FEATURES, PROGRESS_EXCLUDE } from './config.js?v=283';
-import { currentMonthKey } from './jalali-month.js?v=283';
-import { renewalBanner } from './renewal-banner.js?v=283';
-import { openPathways } from './pathway-showcase.js?v=283';
-import { premiumCta } from './premium-cta.js?v=283';
-import { maybeCelebrate } from './achievements.js?v=283';
-import { markReturnTrail } from './return-trail.js?v=283';
+import { el, faNum, sectionIcon, streakIsActiveToday } from './util.js?v=284';
+import { api } from './api.js?v=284';
+import { flushPendingReads } from './reading.js?v=284';
+import { getModel, contentInfo, FOLDER_EN } from './content-index.js?v=284';
+import { leagueEntryButton } from './league.js?v=284';
+import { openCollectionPicker, boardCover } from './collections.js?v=284';
+import { bundleRailCard, intentRow } from './pathways.js?v=284';
+import { LABELS, PALETTE, PREMIUM_FEATURES, PROGRESS_EXCLUDE } from './config.js?v=284';
+import { currentMonthKey } from './jalali-month.js?v=284';
+import { renewalBanner } from './renewal-banner.js?v=284';
+import { openPathways } from './pathway-showcase.js?v=284';
+import { premiumCta } from './premium-cta.js?v=284';
+import { maybeCelebrate } from './achievements.js?v=284';
+import { markReturnTrail } from './return-trail.js?v=284';
 
 const returnToDashboard = () => markReturnTrail({
   url: '/plus/', eyebrow: 'پیشخوان', title: 'پیشخوان', iconId: 'icon-monitor',

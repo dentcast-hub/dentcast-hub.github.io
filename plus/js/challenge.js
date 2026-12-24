@@ -18,9 +18,9 @@
 // inserted until BOTH checks confirm there is something to show — a
 // half-published چالش (page markup + challenges.json entry, but no admin
 // paste yet) must be invisible, never a box that 404s on submit.
-import { api, currentUser, meStatus } from './api.js?v=283';
-import { el, faNum } from './util.js?v=283';
-import { premiumCta } from './premium-cta.js?v=283';
+import { api, currentUser, meStatus } from './api.js?v=284';
+import { el, faNum } from './util.js?v=284';
+import { premiumCta } from './premium-cta.js?v=284';
 
 let filePromise = null;
 
