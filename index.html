@@ -42,7 +42,7 @@
   <script>
     window.dcBrain = function () {
       if (!window.__dcBrainP) {
-        window.__dcBrainP = fetch('/dentcast-brain.json?v=b00caf15c2').then(function (r) {
+        window.__dcBrainP = fetch('/dentcast-brain.json?v=6713d401c2').then(function (r) {
           if (!r.ok) throw new Error('brain HTTP ' + r.status);
           return r.json();
         });
