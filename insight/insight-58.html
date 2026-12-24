@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "ضرورت تعویض روکش‌های قدیمی در دندان‌های پایه پارسیل: بررسی ریسک پنهان",
       "description": "حفظ روکش قدیمی سالم روی دندان پایه‌ی پروتز پارسیل به‌قصد کاهش هزینه‌ی بیمار، یک ریسک بیومکانیکی پنهان است؛ تا وقتی روکش خارج نشود، ارزیابی فرول، پوسیدگی‌های ثانویه و کیفیت سمان ممکن نیست.",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -155,22 +158,34 @@
   "name": "ضرورت تعویض روکش‌های قدیمی در دندان‌های پایه پارسیل: بررسی ریسک پنهان | دنت‌کست",
   "description": "حفظ روکش قدیمی سالم روی دندان پایه‌ی پروتز پارسیل به‌قصد کاهش هزینه‌ی بیمار، یک ریسک بیومکانیکی پنهان است؛ تا وقتی روکش خارج نشود، ارزیابی فرول، پوسیدگی‌های ثانویه و کیفیت سمان ممکن نیست.",
   "datePublished": "2026-07-28",
-      "dateModified": "2026-07-28",
+  "dateModified": "2026-07-28",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-07-28",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Abutment Tooth Crown Replacement in Removable Partial Denture"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Abutment Tooth Crown Replacement in Removable Partial Denture"
+  }
 }
 </script>
 <script type="application/ld+json">

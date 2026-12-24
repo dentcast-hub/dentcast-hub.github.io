@@ -83,7 +83,7 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "کوتاه دیده شدن اباتمنت؛ تمایز خطای جهت از خطای ارتفاع",
       "description": "در این کیس با وجود تطابق کامل زاویه و چرخش اباتمنت داخل دهان با نسخه پرینت‌شده، فقط ارتفاع کمتر دیده شد. این الگوی خطا نشان می‌دهد مشکل از دیتای فضایی نیست و بیشتر به خطای عمودی مانند تفسیر نادرست ارتفاع اسکن بادی یا کاهش ارتفاع در مرحله میلینگ مربوط می‌شود.",
       "image": "https://dentcast.org/insight/insight35.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -155,22 +158,34 @@
   "name": "کوتاه دیده شدن اباتمنت؛ تمایز خطای جهت از خطای ارتفاع | دنت‌کست",
   "description": "در این نکته کلینیکی با مقایسه اباتمنت داخل دهان و نسخه پرینت‌شده روی کست مشخص می‌شود که کوتاه دیده شدن اباتمنت معمولاً ناشی از خطای ساخت در لابراتوار است نه اسکن. این روش ساده به تشخیص سریع منشأ خطا کمک کرده و از تکرار بی‌مورد اسکن جلوگیری می‌کند.",
   "datePublished": "2026-04-20",
-      "dateModified": "2026-04-20",
+  "dateModified": "2026-04-20",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-04-20",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

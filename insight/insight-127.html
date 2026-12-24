@@ -82,7 +82,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "ساخت روکش موقت قدامی وقتی فرم قبلی دندان در دست نیست",
       "description": "وقتی از فرم قبلی دندان قدامی چیزی در دست نیست، می‌توان با یک شل پیش‌ساخته و قالب پوتی فرم بیرونی را ساخت و روکش موقت کامپوزیتی را همان جلسه تحویل داد.",
       "author": {
@@ -96,7 +96,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "image": "https://dentcast.org/insight/insight127-1.webp",
       "mainEntityOfPage": {
@@ -150,22 +153,34 @@
   "name": "ساخت روکش موقت قدامی وقتی فرم قبلی دندان در دست نیست | دنت‌کست",
   "description": "وقتی از فرم قبلی دندان قدامی چیزی در دست نیست، می‌توان با یک شل پیش‌ساخته و قالب پوتی فرم بیرونی را ساخت و روکش موقت کامپوزیتی را همان جلسه تحویل داد.",
   "datePublished": "2026-12-11",
-      "dateModified": "2026-12-11",
+  "dateModified": "2026-12-11",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-12-11",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Making an Anterior Provisional Crown When the Tooth's Previous Form Is Not Available"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Making an Anterior Provisional Crown When the Tooth's Previous Form Is Not Available"
+  }
 }
 </script>
 <script type="application/ld+json">

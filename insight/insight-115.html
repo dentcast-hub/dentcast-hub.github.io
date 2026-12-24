@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "کامپوزیت را به دندان اضافه کنیم یا به روکش؟",
       "description": "برای بستن کانتکت به‌صورت چیرساید، بهتر است کامپوزیت را به سطح پرسلن فلدسپاتیک روکش اضافه کنیم: باند کمی بهتر است و آماده‌سازی بیرون دهان انجام می‌شود.",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "کامپوزیت را به دندان اضافه کنیم یا به روکش؟ | دنت‌کست",
   "description": "برای بستن کانتکت به‌صورت چیرساید، بهتر است کامپوزیت را به سطح پرسلن فلدسپاتیک روکش اضافه کنیم: باند کمی بهتر است و آماده‌سازی بیرون دهان انجام می‌شود.",
   "datePublished": "2026-11-20",
-      "dateModified": "2026-11-20",
+  "dateModified": "2026-11-20",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-11-20",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Add the composite to the tooth or to the crown?"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Add the composite to the tooth or to the crown?"
+  }
 }
 </script>
 <script type="application/ld+json">

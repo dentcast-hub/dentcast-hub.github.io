@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "وقتی راه میانه به نفع بیمار است",
       "description": "وقتی تعویض لابراتوار در میانه‌ی درمان، ساخت روکش نهایی از روی اسکن قبلی را غیرممکن می‌کند، انتخاب فقط بین «گران و امن» و «ارزان و پرریسک» نیست. اجرای نیم‌فک به نیم‌فک، اباتمنتِ موجود را حفظ می‌کند و ساپورت خلفی و VD در هیچ مرحله‌ای از دست نمی‌رود.",
       "image": "https://dentcast.org/insight/insight77.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "وقتی راه میانه به نفع بیمار است | دنت‌کست",
   "description": "وقتی تعویض لابراتوار در میانه‌ی درمان، ساخت روکش نهایی از روی اسکن قبلی را غیرممکن می‌کند، انتخاب فقط بین «گران و امن» و «ارزان و پرریسک» نیست. اجرای نیم‌فک به نیم‌فک، اباتمنتِ موجود را حفظ می‌کند و ساپورت خلفی و VD در هیچ مرحله‌ای از دست نمی‌رود.",
   "datePublished": "2026-09-16",
-      "dateModified": "2026-09-16",
+  "dateModified": "2026-09-16",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-09-16",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Preservation of Increased Vertical Dimension During Implant Prosthetic Sequencing"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Preservation of Increased Vertical Dimension During Implant Prosthetic Sequencing"
+  }
 }
 </script>
 <script type="application/ld+json">

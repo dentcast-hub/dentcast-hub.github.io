@@ -106,7 +106,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "ارزیابی واقعی دندان فقط بعد از برداشتن روکش",
       "description": "اهمیت احتیاط بالینی در تعویض روکش‌های اسپلینت شده و احتمال وجود دندان‌های غیرقابل نگهداری (Hopeless) زیر بریج‌های قدیمی. تحلیل دکتر فواد شهابیان.",
       "image": "https://dentcast.org/insight/insight14.webp",
@@ -121,7 +121,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -178,22 +181,34 @@
   "name": "ارزیابی واقعی دندان فقط بعد از برداشتن روکش | دنت‌کست",
   "description": "چرا در تعویض روکش‌های اسپلینت‌ شده باید محتاط بود؟ بررسی اهمیت برداشتن روکش برای ارزیابی واقعی دندان و احتمال وجود دندان‌های Hopless زیر بریج‌های قدیمی.",
   "datePublished": "2025-12-19",
-      "dateModified": "2025-12-19",
+  "dateModified": "2025-12-19",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2025-12-19",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

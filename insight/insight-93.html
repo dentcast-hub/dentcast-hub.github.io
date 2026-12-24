@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "دندان قدامی با تخریب وسیع؛ کامپوزیت، روکش یا ایمپلنت؟",
       "description": "در دندان‌های قدامی با تخریب وسیع، چطور تشخیص بدهیم که بهتر است با کامپوزیت بازسازی شوند، روکش شوند یا اصلاً کشیده و با ایمپلنت جایگزین شوند؟",
       "image": "https://dentcast.org/insight/insight93.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "دندان قدامی با تخریب وسیع؛ کامپوزیت، روکش یا ایمپلنت؟ | دنت‌کست",
   "description": "در دندان‌های قدامی با تخریب وسیع، چطور تشخیص بدهیم که بهتر است با کامپوزیت بازسازی شوند، روکش شوند یا اصلاً کشیده و با ایمپلنت جایگزین شوند؟",
   "datePublished": "2026-10-14",
-      "dateModified": "2026-10-14",
+  "dateModified": "2026-10-14",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-10-14",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Extensive Anterior Tooth Destruction"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Extensive Anterior Tooth Destruction"
+  }
 }
 </script>
 <script type="application/ld+json">

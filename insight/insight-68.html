@@ -56,7 +56,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "به نظرتون علت شل شدن زودهنگام پیچ در بیمار زیر چیه",
       "description": "بیمار روکش ایمپلنت کانین را تحویل گرفته است. تنها یک هفته پس از تحویل، بیمار با شکایت از شل شدن پیچ روکش مراجعه کرده است. به نظر شما علت این شل شدن زودهنگام چیست؟",
       "image": "https://dentcast.org/insight/insight68.webp",
@@ -71,7 +71,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -128,22 +131,34 @@
   "name": "به نظرتون علت شل شدن زودهنگام پیچ در بیمار زیر چیه | دنت‌کست",
   "description": "بیمار روکش ایمپلنت کانین را تحویل گرفته است. تنها یک هفته پس از تحویل، بیمار با شکایت از شل شدن پیچ روکش مراجعه کرده است. به نظر شما علت این شل شدن زودهنگام چیست؟",
   "datePublished": "2026-08-28",
-      "dateModified": "2026-08-28",
+  "dateModified": "2026-08-28",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-08-28",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Early Screw Loosening in an Implant-Supported Canine Crown due to Occlusal Interference"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Early Screw Loosening in an Implant-Supported Canine Crown due to Occlusal Interference"
+  }
 }
 </script>
 <script type="application/ld+json">

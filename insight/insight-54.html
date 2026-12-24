@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "مدیریت افتادن مکرر روکش: رویکرد حذف گام‌به‌گام علل",
       "description": "روکشی که با وجود سمان دائم می‌افتد را نباید با نگرانی یا تصمیم عجولانه پاسخ داد؛ علل را باید دسته‌بندی و قدم‌به‌قدم حذف کرد: ایرادهای حین کار (تکنیک سمان و اکلوژن) و ایرادهای ساختاری (تراش دندان و ساختار روکش).",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -155,22 +158,34 @@
   "name": "مدیریت افتادن مکرر روکش: رویکرد حذف گام‌به‌گام علل | دنت‌کست",
   "description": "روکشی که با وجود سمان دائم می‌افتد را نباید با نگرانی یا تصمیم عجولانه پاسخ داد؛ علل را باید دسته‌بندی و قدم‌به‌قدم حذف کرد: ایرادهای حین کار (تکنیک سمان و اکلوژن) و ایرادهای ساختاری (تراش دندان و ساختار روکش).",
   "datePublished": "2026-07-11",
-      "dateModified": "2026-07-11",
+  "dateModified": "2026-07-11",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-07-11",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Recurrent Crown Dislodgement Requiring Systematic Cementation and Preparation Troubleshooting"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Recurrent Crown Dislodgement Requiring Systematic Cementation and Preparation Troubleshooting"
+  }
 }
 </script>
 <script type="application/ld+json">

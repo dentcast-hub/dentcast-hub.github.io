@@ -84,7 +84,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "کنترل جریان ماده قالب‌گیری با Posterior Damming",
       "description": "در قالب‌گیری با تری‌های استوک یا اختصاصی، فرار ماده از انتهای تری می‌تواند باعث کاهش فشار هیدرولیک، نازک شدن ماده در اطراف دندان‌ها و ایجاد کشیدگی در دندان‌های خلفی شود. با ایجاد یک سد مومی در انتهای تری (Posterior Damming) مسیر فرار ماده بسته شده و کیفیت ثبت دندان‌های انتهایی به‌طور قابل توجهی افزایش می‌یابد.",
       "image": "https://dentcast.org/insight/insight34.webp",
@@ -99,7 +99,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -156,22 +159,34 @@
   "name": "کنترل جریان ماده قالب‌گیری با Posterior Damming | دنت‌کست",
   "description": "در این نکته کلینیکی به نقش Posterior Damming در قالب‌گیری پرداخته می‌شود. با ایجاد یک سد مومی در انتهای تری می‌توان از فرار ماده جلوگیری کرد، فشار هیدرولیک را افزایش داد و دقت ثبت دندان‌های خلفی را به‌طور چشمگیری بهبود بخشید.",
   "datePublished": "2026-04-13",
-      "dateModified": "2026-04-13",
+  "dateModified": "2026-04-13",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-04-13",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

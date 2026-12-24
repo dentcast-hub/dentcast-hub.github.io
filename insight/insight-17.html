@@ -99,7 +99,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "یک عدد مهم در آماده سازی کانال دندان",
       "description": "بررسی ابعاد پیزوتیپ‌ها و اهمیت عدد ۹ میلی‌متر در ایجاد Safe Zone هنگام آماده‌سازی اوریفیس کانال. نکته بالینی از دکتر فواد شهابیان.",
       "image": "https://dentcast.org/insight/insight17.webp",
@@ -114,7 +114,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -173,22 +176,34 @@
   "name": "یک عدد مهم در آماده سازی کانال دندان | دنت‌کست",
   "description": "اعداد و اندازه‌های مهم پیزو تیپ‌ها؛ طول قسمت برنده و Safe Zone در خالی‌کردن کانال از اوریفیس.",
   "datePublished": "2025-12-19",
-      "dateModified": "2025-12-19",
+  "dateModified": "2025-12-19",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2025-12-19",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

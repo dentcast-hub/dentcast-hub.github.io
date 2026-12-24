@@ -149,7 +149,7 @@ main.article-content-wrap>h1{color:var(--txt);}
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "Is a Retraction Cord Still Needed for an Intraoral Scan?",
       "description": "A scanner records only the surface it can see; wherever the finish line is subgingival, the margin is not captured reliably in the scan without a retraction cord and a dry field.",
       "author": {
@@ -205,22 +205,28 @@ main.article-content-wrap>h1{color:var(--txt);}
   "name": "Is a Retraction Cord Still Needed for an Intraoral Scan? | DentCast",
   "description": "A scanner records only the surface it can see; wherever the finish line is subgingival, the margin is not captured reliably in the scan without a retraction cord and a dry field.",
   "datePublished": "2026-11-23",
-      "dateModified": "2026-11-23",
+  "dateModified": "2026-11-23",
   "inLanguage": "en",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@id": "https://dentcast.org/#person-foad" },
-  "reviewedBy": { "@id": "https://dentcast.org/#person-foad" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
+  "reviewedBy": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
   "lastReviewed": "2026-11-23",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Is a Retraction Cord Still Needed for an Intraoral Scan?"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Is a Retraction Cord Still Needed for an Intraoral Scan?"
+  }
 }
 </script>
 <script type="application/ld+json">

@@ -149,7 +149,7 @@ main.article-content-wrap>h1{color:var(--txt);}
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "Why Does a Titanium Bar Break Right Through the Screw Channel?",
       "description": "The titanium bar of an implant-supported full-arch fixed prosthesis fractured through the screw channel of the last abutment, not at the cantilever. Why was this point at greater risk than the rest of the bar, and what should change in the new design?",
       "author": {
@@ -205,22 +205,28 @@ main.article-content-wrap>h1{color:var(--txt);}
   "name": "Why Does a Titanium Bar Break Right Through the Screw Channel? | DentCast",
   "description": "The titanium bar of an implant-supported full-arch fixed prosthesis fractured through the screw channel of the last abutment, not at the cantilever. Why was this point at greater risk than the rest of the bar, and what should change in the new design?",
   "datePublished": "2026-11-19",
-      "dateModified": "2026-11-19",
+  "dateModified": "2026-11-19",
   "inLanguage": "en",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@id": "https://dentcast.org/#person-foad" },
-  "reviewedBy": { "@id": "https://dentcast.org/#person-foad" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
+  "reviewedBy": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
   "lastReviewed": "2026-11-19",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Titanium Bar Fracture at the Screw Channel"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Titanium Bar Fracture at the Screw Channel"
+  }
 }
 </script>
 <script type="application/ld+json">

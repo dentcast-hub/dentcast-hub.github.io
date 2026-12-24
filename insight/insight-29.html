@@ -84,7 +84,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "راهکار مدیریت کانتکت بین روکش‌های دندان ۶ و ۷",
       "description": "یک نکته کلینیکی در پروتزهای ثابت درباره مدیریت کانتکت بین روکش‌های دندان شش و هفت. در مواردی که هر دو روکش همزمان ساخته می‌شوند، سمان کردن مرحله‌ای (سمان دائمی برای دندان ۷ و سمان موقت برای دندان ۶) می‌تواند به پایش باز شدن کانتکت و اصلاح احتمالی قبل از سمان دائمی کمک کند.",
       "image": "https://dentcast.org/insight/insight29.webp",
@@ -99,7 +99,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -156,22 +159,34 @@
   "name": "راهکار مدیریت کانتکت بین روکش‌های دندان ۶ و ۷ | دنت‌کست",
   "description": "خیلی وقتها تماس و کانتکت بین روکشهای شش و هفت باز میشه و اینجا یه راهکار برای مدیریت این مساله میگیم",
   "datePublished": "2026-03-14",
-      "dateModified": "2026-03-14",
+  "dateModified": "2026-03-14",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-03-14",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

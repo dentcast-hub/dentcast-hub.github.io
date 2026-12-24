@@ -84,7 +84,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "وقتی دندان مجاور نیست، روکش بزرگ‌تر به نظر می‌رسد",
       "description": "Insight دنت‌کست درباره ادراک بزرگ‌تر دیده شدن روکش در فقدان دندان مزیالی؛ وضعیتی که افزایش سطح قابل رؤیت تاج باعث تغییر ادراک حجم می‌شود و می‌تواند با overcontour واقعی اشتباه گرفته شود.",
       "image": "https://dentcast.org/insight/insight25.webp",
@@ -99,7 +99,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -156,22 +159,34 @@
   "name": "وقتی دندان مجاور نیست، روکش بزرگ‌تر به نظر می‌رسد | دنت‌کست",
   "description": "Insight دنت‌کست درباره ادراک بزرگ‌تر دیده شدن روکش در فقدان دندان مجاور؛ وضعیتی که افزایش سطح قابل رؤیت تاج می‌تواند با اورکانتور واقعی اشتباه گرفته شود و تصمیم درمانی را تحت تأثیر قرار دهد.",
   "datePublished": "2026-02-23",
-      "dateModified": "2026-02-23",
+  "dateModified": "2026-02-23",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-02-23",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

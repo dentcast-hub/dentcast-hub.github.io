@@ -56,7 +56,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "این طراحی دیجیتال روکش مولر رو تایید می‌کنید؟",
       "description": "لابراتوار طراحی دیجیتال روکش مولر فک پایین را برای تایید فرستاده است (تصویر پیوست). آیا این طراحی را تایید می‌کنید؟ اگر نه، ایراد آن را توضیح دهید.",
       "image": "https://dentcast.org/insight/insight70.webp",
@@ -71,7 +71,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -128,22 +131,34 @@
   "name": "این طراحی دیجیتال روکش مولر رو تایید می‌کنید؟ | دنت‌کست",
   "description": "لابراتوار طراحی دیجیتال روکش مولر فک پایین را برای تایید فرستاده است (تصویر پیوست). آیا این طراحی را تایید می‌کنید؟ اگر نه، ایراد آن را توضیح دهید.",
   "datePublished": "2026-08-30",
-      "dateModified": "2026-08-30",
+  "dateModified": "2026-08-30",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-08-30",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Missing Buccal Fluting Causing Cervical Axial Overcontour in a Mandibular Molar Crown Design"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Missing Buccal Fluting Causing Cervical Axial Overcontour in a Mandibular Molar Crown Design"
+  }
 }
 </script>
 <script type="application/ld+json">

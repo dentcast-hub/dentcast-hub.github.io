@@ -86,7 +86,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "Low Temperature Degradation در زیرکونیا و نکات کلینیکی آن",
       "description": "مرور کاربردی برای دندانپزشک عمومی درباره Low Temperature Degradation (LTD) در زیرکونیا: پدیده‌ای مرتبط با رطوبت که از سطح شروع می‌شود و در صورت پرداخت نامناسب، ضخامت کم یا نیروهای اکلوزالی بالا می‌تواند در بلندمدت اهمیت بالینی پیدا کند.",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -101,7 +101,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -156,22 +159,34 @@
   "name": "Low Temperature Degradation در زیرکونیا و نکات کلینیکی آن | دنت‌کست",
   "description": "مرور کاربردی برای دندانپزشکان درباره Low Temperature Degradation (LTD) در زیرکونیا؛ پدیده‌ای مرتبط با رطوبت دهان که از سطح آغاز می‌شود و در صورت پرداخت نامناسب، ضخامت کم یا نیروهای بالا می‌تواند در بلندمدت اهمیت بالینی پیدا کند.",
   "datePublished": "2026-02-28",
-      "dateModified": "2026-02-28",
+  "dateModified": "2026-02-28",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-02-28",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

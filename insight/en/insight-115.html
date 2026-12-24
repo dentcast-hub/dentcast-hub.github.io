@@ -149,7 +149,7 @@ main.article-content-wrap>h1{color:var(--txt);}
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "Add the composite to the tooth or to the crown?",
       "description": "When closing a contact chairside, it is better to add the composite to the surface of the crown's feldspathic porcelain: the bond is slightly better and the preparation is done outside the mouth.",
       "author": {
@@ -205,22 +205,28 @@ main.article-content-wrap>h1{color:var(--txt);}
   "name": "Add the composite to the tooth or to the crown? | DentCast",
   "description": "When closing a contact chairside, it is better to add the composite to the surface of the crown's feldspathic porcelain: the bond is slightly better and the preparation is done outside the mouth.",
   "datePublished": "2026-11-20",
-      "dateModified": "2026-11-20",
+  "dateModified": "2026-11-20",
   "inLanguage": "en",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@id": "https://dentcast.org/#person-foad" },
-  "reviewedBy": { "@id": "https://dentcast.org/#person-foad" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
+  "reviewedBy": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
   "lastReviewed": "2026-11-20",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Add the composite to the tooth or to the crown?"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Add the composite to the tooth or to the crown?"
+  }
 }
 </script>
 <script type="application/ld+json">

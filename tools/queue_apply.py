@@ -831,9 +831,10 @@ def own_links_out(doc, page, explore, linker, body_md):
 
 
 def drop_cloned_paper_source(doc):
-    """A cloned page never keeps its template's `isBasedOn` (journal-abstract.md): it names another page's
-    paper. Only a journal-abstract item gets one back (paper_source_ld). NoteCast pages do not come through here."""
-    pat = re.compile(r'\n[ \t]*"isBasedOn": \{[^\n]*\}(,?)(?=\n)')
+    """A cloned page never keeps the template's paper source or citations.
+    The actual credit supplies these fields for the new article. NoteCast pages
+    do not come through here. Source-bound fields use one compact JSON line."""
+    pat = re.compile(r'\n[ \t]*"(?:isBasedOn|citation)": (?:\{[^\n]*\}|\[[^\n]*\]|"[^"\n]*")(,?)(?=\n)')
     while True:
         m = pat.search(doc)
         if not m:
@@ -860,6 +861,61 @@ def paper_source_ld(doc, doi_href):
     if k != 1:
         refuse("TEMPLATE_REGION", "template region «JSON-LD dateModified» not found for the paper source")
     return doc
+
+
+def sharehub_article_details(doc, credit, image_urls):
+    """Populate only the new Share Hub article's sources and actual figures.
+    The generic WebPage, any cited article, and the visible body are untouched."""
+    links = ([credit.get("href")] if credit["mode"] == "author-doi" else
+             [i["href"] for i in credit.get("items", [])] if credit["mode"] == "references" else [])
+    citations = list(dict.fromkeys(u for u in links if u and
+        (re.fullmatch(r"https://doi\.org/10\.\S+", u) or
+         re.fullmatch(r"https://pubmed\.ncbi\.nlm\.nih\.gov/\d+/?", u))))
+    # The current Share Hub primary schema has the stable #creativework ID
+    # (now Article). Keep that ID and don't touch a paper nested in isBasedOn.
+    count = 0
+    def update(match):
+        nonlocal count
+        block = match.group(0)
+        start = block.index(">") + 1
+        end = block.rfind("</script>")
+        data = json.loads(block[start:end])
+        graph = data.get("@graph", [data]) if isinstance(data, dict) else data
+        nodes = [n for n in graph if isinstance(n, dict) and
+                 n.get("@type") in ("Article", "CreativeWork") and
+                 n.get("@id", "").endswith("#creativework")]
+        if not nodes:
+            return block
+        if len(nodes) != 1:
+            refuse("TEMPLATE_REGION", "Share Hub requires one primary article")
+        node = nodes[0]
+        if node.get("@type") != "Article":
+            return block  # legacy third-party CreativeWork: preserve its authorship
+        count += 1
+        # The previous item's own figure must not leak into a new article.
+        current_image = node.pop("image", None)
+        current_citations = node.pop("citation", None)
+        if image_urls:
+            node["image"] = list(dict.fromkeys(image_urls))
+        if citations:
+            node["citation"] = citations
+        if current_image is None and current_citations is None and not image_urls and not citations:
+            return block
+        old = block[start:end]
+        lead = re.match(r"^\s*", old).group()
+        trail = re.search(r"\s*$", old).group()
+        body = json.dumps(data, ensure_ascii=False, indent=2)
+        # Keep the source fields compact for drop_cloned_paper_source on the next clone.
+        for key in ("isBasedOn", "citation"):
+            m = re.search(r'(?m)^([ \t]*)"' + key + r'": ', body)
+            if m:
+                value, size = json.JSONDecoder().raw_decode(body[m.end():])
+                body = body[:m.end()] + json.dumps(value, ensure_ascii=False) + body[m.end()+size:]
+        return block[:start] + lead + body + trail + block[end:]
+    out = LD_JSON_BLOCK_RE.sub(update, doc)
+    if count > 1:
+        refuse("TEMPLATE_REGION", "Share Hub primary article is ambiguous")
+    return out
 
 
 def build_page(cat, n, prev_n, m, date, item, lang="fa"):
@@ -940,6 +996,8 @@ def build_page(cat, n, prev_n, m, date, item, lang="fa"):
         doc = re.sub(r'<div class="author">\n.*?</div>\n', "", doc, count=1, flags=re.S)
     if lang == "fa" and m.get("landing_paper") and credit["mode"] == "author-doi":
         doc = paper_source_ld(doc, credit["href"])
+    if cat == "sharehub":
+        doc = sharehub_article_details(doc, credit, [SITE + img_url(k) for k in sorted(imgs)])
     # 7. «کاوش بیشتر» (fa only)
     explore = []
     if lang == "fa" and '<div class="dc-related-capsules">' in doc:
@@ -1145,7 +1203,12 @@ def build_insight_page(n, prev, m, date, item, lang="fa"):
         refuse("INSIGHT_CREDIT", "an Insight queue item with a paper credit has no page precedent; use the interactive route")
     old_title = html.unescape(re.search(r'"headline": "([^"]*)"', doc).group(1))
     old_desc = html.unescape(re.search(r'<meta name="description" content="([^"]*)"', doc).group(1))
-    old_topic = re.search(r'"healthCondition": \{[^}]*"name": "([^"]*)"', doc, re.S).group(1)
+    topic_pattern = re.compile(
+        r'("(?:healthCondition|about)": \{\s*"@type": "(?:MedicalCondition|Thing)",\s*"name": )"((?:\\.|[^"\\])*)"', re.S)
+    topic_match = topic_pattern.search(doc)
+    if not topic_match:
+        refuse("TEMPLATE_REGION", "Insight topic metadata not found")
+    old_topic = json.loads('"' + topic_match.group(2) + '"')
     old_kw = re.search(r'"keywords": "([^"]*)"', doc).group(1)
     old_sec = re.search(r'"articleSection": "([^"]*)"', doc).group(1)
     title = m["title_fa"] if lang == "fa" else m["title_en"]
@@ -1163,8 +1226,8 @@ def build_insight_page(n, prev, m, date, item, lang="fa"):
     doc = doc.replace(f'"keywords": "{old_kw}"', '"keywords": ' + json.dumps(", ".join(kw), ensure_ascii=False))
     doc = doc.replace(f'"articleSection": "{old_sec}"', '"articleSection": ' + json.dumps(
         m.get("article_section") or article_section(m["pillar"]["primary"]), ensure_ascii=False))
-    doc = re.sub(r'("healthCondition": \{[^}]*"name": )"[^"]*"', lambda mm: mm.group(1) + json.dumps(
-        m.get("topic_en") or m.get("title_en") or m["title_fa"], ensure_ascii=False), doc, flags=re.S)
+    doc = topic_pattern.sub(lambda mm: mm.group(1) + json.dumps(
+        m.get("topic_en") or m.get("title_en") or m["title_fa"], ensure_ascii=False), doc, count=1)
     for k in ("datePublished", "dateModified", "lastReviewed"):
         doc = re.sub(r'("%s": ")\d{4}-\d\d-\d\d(")' % k, r"\g<1>" + date + r"\2", doc)
     doc = re.sub(r'<time datetime="\d{4}-\d\d-\d\d">\d{4}-\d\d-\d\d</time>', f'<time datetime="{date}">{date}</time>', doc)

@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "آیا در اسکن داخل‌دهانی هم نخ‌گذاری لازم است؟",
       "description": "اسکنر فقط سطحی را ثبت می‌کند که می‌بیند؛ هرجا فینیش لاین زیر لثه است، بدون نخ‌گذاری و خشک بودن ناحیه، مارجین در اسکن قابل‌اعتماد ثبت نمی‌شود.",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "آیا در اسکن داخل‌دهانی هم نخ‌گذاری لازم است؟ | دنت‌کست",
   "description": "اسکنر فقط سطحی را ثبت می‌کند که می‌بیند؛ هرجا فینیش لاین زیر لثه است، بدون نخ‌گذاری و خشک بودن ناحیه، مارجین در اسکن قابل‌اعتماد ثبت نمی‌شود.",
   "datePublished": "2026-11-23",
-      "dateModified": "2026-11-23",
+  "dateModified": "2026-11-23",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-11-23",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Is a Retraction Cord Still Needed for an Intraoral Scan?"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Is a Retraction Cord Still Needed for an Intraoral Scan?"
+  }
 }
 </script>
 <script type="application/ld+json">

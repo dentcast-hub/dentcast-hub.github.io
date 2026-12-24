@@ -106,7 +106,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "مدیریت فضا در ایمپلنت سانترال بیمار Deep Bite",
       "description": "تحلیل راهکارهای پروتزی در بیماران دیپ‌بایت شدید؛ بررسی مزایای PFM با سطح پالاتال فلزی، کاربرد Ti-base و نقش اناملوپلاستی در ایجاد فضای فانکشنال توسط دکتر فواد شهابیان.",
       "image": "https://dentcast.org/insight/insight10.webp",
@@ -121,7 +121,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -178,22 +181,34 @@
   "name": "مدیریت فضا در ایمپلنت سانترال بیمار Deep Bite | دنت‌کست",
   "description": "بررسی چالش‌های بازسازی ایمپلنت سانترال در بیمار دیپ بایت (Deep Bite)، انتخاب بین PFM و تمام سرامیک، مزایای Ti-base و نقش اناملوپلاستی در مدیریت فضا.",
   "datePublished": "2025-12-19",
-      "dateModified": "2025-12-19",
+  "dateModified": "2025-12-19",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2025-12-19",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

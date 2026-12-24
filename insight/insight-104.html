@@ -87,7 +87,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "روکش کوتاه یا تماس زودرس؟",
       "description": "روکش ایمپلنت کاملاً سر جایش نشسته، اما با دندان مقابل تماس کافی ندارد.\n\nآیا باید برای اصلاح ارتفاع آن را به لابراتوار برگردانیم؟\n\nگاهی بررسی دقیق‌تر اکلوژن می‌تواند مسیر درمان را تغییر بدهد.",
       "image": "https://dentcast.org/insight/insight104-1.webp",
@@ -102,7 +102,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -163,22 +166,34 @@
   "name": "روکش کوتاه یا تماس زودرس؟ | دنت‌کست",
   "description": "روکش ایمپلنت کاملاً سر جایش نشسته، اما با دندان مقابل تماس کافی ندارد.\n\nآیا باید برای اصلاح ارتفاع آن را به لابراتوار برگردانیم؟\n\nگاهی بررسی دقیق‌تر اکلوژن می‌تواند مسیر درمان را تغییر بدهد.",
   "datePublished": "2026-11-06",
-      "dateModified": "2026-11-06",
+  "dateModified": "2026-11-06",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-11-06",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Short Crown or Premature Contact?"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Short Crown or Premature Contact?"
+  }
 }
 </script>
 <script type="application/ld+json">

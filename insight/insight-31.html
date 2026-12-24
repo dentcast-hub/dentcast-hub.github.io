@@ -100,7 +100,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "آیا اسکن‌بادی و Ti‑Base باید از یک برند باشند؟",
       "description": "در سیستم دیجیتال ایمپلنت، هماهنگی بین اسکن‌بادی، لایبرری نرم‌افزار و Ti‑Base اهمیت زیادی دارد. عدم تطابق برند این قطعات می‌تواند باعث فیت نامناسب روکش روی Ti‑Base و بروز خطا در طراحی دیجیتال شود.",
       "image": "https://dentcast.org/insight/insight31.webp",
@@ -115,7 +115,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -172,22 +175,34 @@
   "name": "آیا اسکن‌بادی و Ti‑Base باید از یک برند باشند؟ | دنت‌کست",
   "description": "در درمان‌های ایمپلنت دیجیتال، هماهنگی بین اسکن‌بادی، لایبرری نرم‌افزار و Ti‑Base ضروری است. در این نکته کلینیکی بررسی می‌کنیم که چرا استفاده از برندهای متفاوت می‌تواند باعث فیت نامناسب روکش روی Ti‑Base شود و چگونه انتخاب صحیح قطعات از بروز این مشکل جلوگیری می‌کند.",
   "datePublished": "2026-03-19",
-      "dateModified": "2026-03-19",
+  "dateModified": "2026-03-19",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-03-19",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

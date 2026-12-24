@@ -108,7 +108,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "آبسه‌ی ایمپلنت در ناحیه‌ی زیبایی؛ مقصر پنهان: سمان باقیمانده",
       "description": "تحلیل موردی آبسه ایمپلنت ناشی از سمان باقیمانده در کانکشن؛ آموزش تریس آبسه و حفظ ایمپلنت در ناحیه زیبایی بدون نیاز به جراحی خارج‌سازی توسط دکتر فواد شهابیان.",
       "image": [
@@ -127,7 +127,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -184,22 +187,34 @@
   "name": "آبسه‌ی ایمپلنت در ناحیه‌ی زیبایی؛ مقصر پنهان: سمان باقیمانده | دنت‌کست",
   "description": "تحلیل یک مورد آبسه‌ی ایمپلنت در ناحیه‌ی زیبایی و نقش سمان باقیمانده در ایجاد التهاب مزمن؛ همراه با نکات بالینی برای تریس آبسه و حفظ فیکسچر بدون جراحی.",
   "datePublished": "2025-11-19",
-      "dateModified": "2025-12-19",
+  "dateModified": "2025-12-19",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2025-12-19",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

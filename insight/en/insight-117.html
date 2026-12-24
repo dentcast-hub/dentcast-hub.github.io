@@ -149,7 +149,7 @@ main.article-content-wrap>h1{color:var(--txt);}
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "Implant Abutment Hex Does Not Engage: A Wrong-System Choice in the Laboratory",
       "description": "The laboratory-made abutment seated lower in the mouth than on the cast, and its hex did not engage. The cause was a part and library from another system chosen instead of Ufit, not the scan.",
       "author": {
@@ -205,22 +205,28 @@ main.article-content-wrap>h1{color:var(--txt);}
   "name": "Implant Abutment Hex Does Not Engage: A Wrong-System Choice in the Laboratory | DentCast",
   "description": "The laboratory-made abutment seated lower in the mouth than on the cast, and its hex did not engage. The cause was a part and library from another system chosen instead of Ufit, not the scan.",
   "datePublished": "2026-11-22",
-      "dateModified": "2026-11-22",
+  "dateModified": "2026-11-22",
   "inLanguage": "en",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@id": "https://dentcast.org/#person-foad" },
-  "reviewedBy": { "@id": "https://dentcast.org/#person-foad" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
+  "reviewedBy": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
   "lastReviewed": "2026-11-22",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Implant Abutment Hex Does Not Engage: A Wrong-System Choice in the Laboratory"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Implant Abutment Hex Does Not Engage: A Wrong-System Choice in the Laboratory"
+  }
 }
 </script>
 <script type="application/ld+json">

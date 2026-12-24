@@ -149,7 +149,7 @@ main.article-content-wrap>h1{color:var(--txt);}
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "Adjusting the Occlusion of an Implant Crown: Before or After Cementation?",
       "description": "An implant crown looks slightly high at try-in and we are not sure it has fully seated; should we adjust the occlusion right there or after cementation?",
       "author": {
@@ -205,22 +205,28 @@ main.article-content-wrap>h1{color:var(--txt);}
   "name": "Adjusting the Occlusion of an Implant Crown: Before or After Cementation? | DentCast",
   "description": "An implant crown looks slightly high at try-in and we are not sure it has fully seated; should we adjust the occlusion right there or after cementation?",
   "datePublished": "2026-10-30",
-      "dateModified": "2026-10-30",
+  "dateModified": "2026-10-30",
   "inLanguage": "en",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@id": "https://dentcast.org/#person-foad" },
-  "reviewedBy": { "@id": "https://dentcast.org/#person-foad" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
+  "reviewedBy": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
   "lastReviewed": "2026-10-30",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Implant Crown Occlusal Adjustment"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Implant Crown Occlusal Adjustment"
+  }
 }
 </script>
 <script type="application/ld+json">

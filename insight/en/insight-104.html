@@ -153,7 +153,7 @@ main.article-content-wrap>h1{color:var(--txt);}
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "Short Crown or Premature Contact?",
       "description": "The implant crown is fully seated, but it does not make adequate contact with the opposing tooth.\n\nShould it be sent back to the laboratory to correct its height?\n\nA closer occlusal assessment can sometimes change the treatment plan.",
       "author": {
@@ -217,22 +217,28 @@ A closer occlusal assessment can sometimes change the treatment plan.">
   "name": "Short Crown or Premature Contact? | DentCast",
   "description": "The implant crown is fully seated, but it does not make adequate contact with the opposing tooth.\n\nShould it be sent back to the laboratory to correct its height?\n\nA closer occlusal assessment can sometimes change the treatment plan.",
   "datePublished": "2026-11-06",
-      "dateModified": "2026-11-06",
+  "dateModified": "2026-11-06",
   "inLanguage": "en",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@id": "https://dentcast.org/#person-foad" },
-  "reviewedBy": { "@id": "https://dentcast.org/#person-foad" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
+  "reviewedBy": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
   "lastReviewed": "2026-11-06",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Short Crown or Premature Contact?"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Short Crown or Premature Contact?"
+  }
 }
 </script>
 <script type="application/ld+json">

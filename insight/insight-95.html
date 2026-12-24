@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "بازسازی کامل دهان؛ درمان را از کجا شروع کنیم؟",
       "description": "نقشه راه بازسازی کامل دهان در بیماری با تخریب شدید دندان‌ها، بی‌دندانی‌های متعدد و نیاز به هماهنگی درمان‌های پروتزی، جراحی و اکلوزالی.",
       "image": "https://dentcast.org/insight/insight95-1.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "بازسازی کامل دهان؛ درمان را از کجا شروع کنیم؟ | دنت‌کست",
   "description": "نقشه راه بازسازی کامل دهان در بیماری با تخریب شدید دندان‌ها، بی‌دندانی‌های متعدد و نیاز به هماهنگی درمان‌های پروتزی، جراحی و اکلوزالی.",
   "datePublished": "2026-10-16",
-      "dateModified": "2026-10-16",
+  "dateModified": "2026-10-16",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-10-16",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Full Mouth Rehabilitation"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Full Mouth Rehabilitation"
+  }
 }
 </script>
 <script type="application/ld+json">

@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "اختلاف سطح لثه در دو سانترال: کوتاه نشان دادن روکش با لاین انگل",
       "description": "لثه‌ی یکی از دو سانترال بالاتر است و تاج بالینی آن بلندتر دیده می‌شود. روکش را چطور طراحی کنیم تا اختلاف طول دو دندان کمتر به چشم بیاید؟",
       "image": "https://dentcast.org/insight/insight101-1.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "اختلاف سطح لثه در دو سانترال: کوتاه نشان دادن روکش با لاین انگل | دنت‌کست",
   "description": "لثه‌ی یکی از دو سانترال بالاتر است و تاج بالینی آن بلندتر دیده می‌شود. روکش را چطور طراحی کنیم تا اختلاف طول دو دندان کمتر به چشم بیاید؟",
   "datePublished": "2026-11-01",
-      "dateModified": "2026-11-01",
+  "dateModified": "2026-11-01",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-11-01",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Gingival Level Difference Between Central Incisors"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Gingival Level Difference Between Central Incisors"
+  }
 }
 </script>
 <script type="application/ld+json">

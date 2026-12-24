@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "فرول در دندان پایه پارسیل: چرا روکش قدیمی را باید درآورد",
       "description": "دندان پایه پارسیل زیر نیروی مایل و اهرمی کار می‌کند؛ همان جایی که فرول تعیین‌کننده است. روکش قدیمی‌ای که سال‌ها بی‌مشکل بوده، چیز زیادی درباره‌ی فرول زیرش نمی‌گوید.",
       "image": "https://dentcast.org/insight/insight105-1.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "فرول در دندان پایه پارسیل: چرا روکش قدیمی را باید درآورد | دنت‌کست",
   "description": "دندان پایه پارسیل زیر نیروی مایل و اهرمی کار می‌کند؛ همان جایی که فرول تعیین‌کننده است. روکش قدیمی‌ای که سال‌ها بی‌مشکل بوده، چیز زیادی درباره‌ی فرول زیرش نمی‌گوید.",
   "datePublished": "2026-11-07",
-      "dateModified": "2026-11-07",
+  "dateModified": "2026-11-07",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-11-07",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Ferrule in a Partial Denture Abutment: Why the Old Crown Has to Come Off"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Ferrule in a Partial Denture Abutment: Why the Old Crown Has to Come Off"
+  }
 }
 </script>
 <script type="application/ld+json">

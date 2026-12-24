@@ -154,7 +154,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "نظم در بستن مجدد هیلینگ‌ها؛ جزئیاتی برای راحتی بیمار در درمان‌های ایمپلنت",
       "description": "اهمیت بستن هیلینگ اباتمنت‌ها در محل دقیق خودشان برای کاهش درد بیمار در مراحل قالب‌گیری یا اسکن داخل دهانی ایمپلنت‌های متعدد.",
       "image": "https://dentcast.org/insight/insight3.webp",
@@ -169,7 +169,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -225,22 +228,34 @@
   "name": "نظم در بستن مجدد هیلینگ‌ها؛ جزئیاتی برای راحتی بیمار در درمان‌های ایمپلنت",
   "description": "اهمیت بستن هیلینگ اباتمنت‌ها (Healing Abutments) در محل دقیق خودشان برای کاهش درد و ناراحتی بیمار در مراحل قالب‌گیری یا اسکن داخل دهانی ایمپلنت‌های متعدد.",
   "datePublished": "2025-11-19",
-      "dateModified": "2025-12-19",
+  "dateModified": "2025-12-19",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2025-12-19",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

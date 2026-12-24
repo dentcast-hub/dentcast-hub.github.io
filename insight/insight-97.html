@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "آیا میتوان پست و کور ریختگی را سمان موقت کرد",
       "description": "گاهی درباره کیفیت اندو مطمئن نیستیم، اما دندان هم برای رستوریشن به پست نیاز دارد. در این شرایط، آیا سمان موقت پست و کور ریختگی می‌تواند راهی برای حفظ امکان دسترسی مجدد به کانال باشد؟",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "آیا میتوان پست و کور ریختگی را سمان موقت کرد | دنت‌کست",
   "description": "گاهی درباره کیفیت اندو مطمئن نیستیم، اما دندان هم برای رستوریشن به پست نیاز دارد. در این شرایط، آیا سمان موقت پست و کور ریختگی می‌تواند راهی برای حفظ امکان دسترسی مجدد به کانال باشد؟",
   "datePublished": "2026-10-21",
-      "dateModified": "2026-10-21",
+  "dateModified": "2026-10-21",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-10-21",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Endodontically Treated Tooth"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Endodontically Treated Tooth"
+  }
 }
 </script>
 <script type="application/ld+json">

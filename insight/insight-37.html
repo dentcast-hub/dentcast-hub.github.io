@@ -84,7 +84,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "پریدگی دیستال لمینیت ۲؛ تداخل فانکشنال پنهان در حرکات پروتروزیو",
       "description": "یکی از نقاط حساس در لمینیت‌های قدامی، ناحیه دیستال لترال بالا است که در صورت تنظیم نادرست هدایت قدامی یا وجود over-contour، در مسیر حرکات پروتروزیو کانین پایین قرار می‌گیرد. این تماس پنهان استاتیک دیده نمی‌شود و می‌تواند موجب اعمال نیرو به لبه نازک سرامیک و ایجاد چیپینگ شود. ارزیابی حرکتی اکلوژن برای جلوگیری از شکست‌های این ناحیه ضروری است.",
       "image": "https://dentcast.org/insight/insight37.webp",
@@ -99,7 +99,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -156,22 +159,34 @@
   "name": "پریدگی دیستال لمینیت ۲؛ تداخل فانکشنال پنهان در حرکات پروتروزیو | دنت‌کست",
   "description": "یکی از علل شایع پریدگی دیستال لمینیت ۲، تداخل فانکشنال پنهان در حرکات پروتروزیو است. تنظیم نادرست هدایت قدامی و over-contour دیستال لترال می‌تواند کانین پایین را در مسیر حرکتی با سرامیک تماس دهد و موجب شکست یا چیپینگ شود. بررسی دقیق اکلوژن دینامیک برای پیشگیری ضروری است.",
   "datePublished": "2026-04-24",
-      "dateModified": "2026-04-24",
+  "dateModified": "2026-04-24",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-04-24",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

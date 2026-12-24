@@ -1005,6 +1005,33 @@ class JournalAbstractQueueTests(unittest.TestCase):
             self.assertIn("drop_cloned_paper_source(doc)", inspect.getsource(fn), fn.__name__)
         self.assertNotIn("drop_cloned_paper_source", inspect.getsource(qa.build_notecast_page))
 
+    def test_sharehub_article_schema_uses_only_current_credit_and_figures(self):
+        doc = (ROOT / "sharehub/share-84.html").read_text(encoding="utf-8")
+        def article(text):
+            return next(n for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)
+                        for n in json.loads(b).get("@graph", [])
+                        if n.get("@id", "").endswith("#creativework"))
+        before = article(doc)
+        self.assertEqual(before["@type"], "Article")
+        self.assertIn("citation", before)
+        self.assertIn("image", before)
+        self.assertEqual(before["author"][0]["@id"], "https://dentcast.org/#person-foad")
+        without = qa.sharehub_article_details(qa.drop_cloned_paper_source(doc), {"mode": "none"}, [])
+        self.assertNotIn("citation", article(without))
+        self.assertNotIn("image", article(without))
+        credit = {"mode": "references", "items": [
+            {"href": "https://doi.org/10.1016/j.prosdent.2026.99.001"},
+            {"href": "https://example.com/not-a-verified-paper-link"},
+            {"href": "https://doi.org/10.1016/j.prosdent.2026.99.001"},
+        ]}
+        figure = "https://dentcast.org/sharehub/share999-fig1.webp"
+        out = qa.sharehub_article_details(qa.drop_cloned_paper_source(doc), credit, [figure])
+        self.assertEqual(article(out)["citation"], ["https://doi.org/10.1016/j.prosdent.2026.99.001"])
+        self.assertEqual(article(out)["image"], [figure])
+        self.assertEqual(article(out)["@id"], before["@id"])
+        self.assertEqual(qa.LD_JSON_BLOCK_RE.sub("", doc), qa.LD_JSON_BLOCK_RE.sub("", out))
+        self.assertNotIn("citation", article(qa.drop_cloned_paper_source(out)))
+
     def test_pathway_journal_abstract_without_strong_places_nowhere(self):
         self.assertEqual(self.placed(self.ASK_ONLY, {"landing_paper": self.PAPER}), [])
 

@@ -192,7 +192,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "Notes on digitally treating the fully edentulous patient; why I don't trust the raw full-arch scan | DentCast",
       "description": "A clinical insight by Dr. Foad Shahabian: in the digital full-arch treatment of a fully edentulous patient, I don't treat the VD captured during scanning as definitive — I regard it as an estimate to be confirmed or corrected later with a physical intermediary. Ridge parallelism is only a visual cue, I keep the restoration segmented and low in unit count to contain the cumulative stitching error of the full-arch scan, and I re-scan the adjusted pattern resin in the mouth to obtain the final data for the crowns.",
       "image": "https://dentcast.org/insight/insight51.webp",
@@ -238,22 +238,28 @@
   "name": "Notes on digitally treating the fully edentulous patient; why I don't trust the raw full-arch scan | DentCast",
   "description": "A clinical insight by Dr. Foad Shahabian: in the digital full-arch treatment of a fully edentulous patient, I don't treat the VD captured during scanning as definitive — I regard it as an estimate to be confirmed or corrected later with a physical intermediary. Ridge parallelism is only a visual cue, I keep the restoration segmented and low in unit count to contain the cumulative stitching error of the full-arch scan, and I re-scan the adjusted pattern resin in the mouth to obtain the final data for the crowns.",
   "datePublished": "2026-07-02",
-      "dateModified": "2026-07-02",
+  "dateModified": "2026-07-02",
   "inLanguage": "en",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@id": "https://dentcast.org/#person-foad" },
-  "reviewedBy": { "@id": "https://dentcast.org/#person-foad" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
+  "reviewedBy": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
   "lastReviewed": "2026-07-02",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Complete Edentulism Requiring Digital Full-Arch Implant Rehabilitation"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Complete Edentulism Requiring Digital Full-Arch Implant Rehabilitation"
+  }
 }
 </script>
 <script type="application/ld+json">

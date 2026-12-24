@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "اینجوری هم میشه به فرول نگاه کرد،یه استفاده ی معکوس از مقاله معروف در مورد فرول",
       "description": "دندان خلفیِ اندوشده‌ای که برای افزایش طول تاج ارجاع می‌شود: به‌جای فرولِ کاملِ ۳۶۰ درجه، برای جراح می‌نویسم تمرکز روی باکال و لینگوال باشد و در پروگزیمال‌ها حدود ۱ میلی‌متر کافی است. مبنای این اغماض، خواندنِ معکوسِ مقاله‌ی Rethinking Ferrule است — معیارِ پذیرشِ یک وضعیتِ باقی‌مانده را هدفِ جراحی گذاشتن، تا استخوانِ اینترپروگزیمال و پاپیلا حفظ شود.",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "اینجوری هم میشه به فرول نگاه کرد،یه استفاده ی معکوس از مقاله معروف در مورد فرول | دنت‌کست",
   "description": "دندان خلفیِ اندوشده‌ای که برای افزایش طول تاج ارجاع می‌شود: به‌جای فرولِ کاملِ ۳۶۰ درجه، برای جراح می‌نویسم تمرکز روی باکال و لینگوال باشد و در پروگزیمال‌ها حدود ۱ میلی‌متر کافی است. مبنای این اغماض، خواندنِ معکوسِ مقاله‌ی Rethinking Ferrule است — معیارِ پذیرشِ یک وضعیتِ باقی‌مانده را هدفِ جراحی گذاشتن، تا استخوانِ اینترپروگزیمال و پاپیلا حفظ شود.",
   "datePublished": "2026-08-10",
-      "dateModified": "2026-08-10",
+  "dateModified": "2026-08-10",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-08-10",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Insufficient Ferrule in a Posterior Endodontically Treated Tooth Referred for Crown Lengthening"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Insufficient Ferrule in a Posterior Endodontically Treated Tooth Referred for Crown Lengthening"
+  }
 }
 </script>
 <script type="application/ld+json">

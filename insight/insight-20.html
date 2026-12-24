@@ -88,7 +88,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "وقتی به درمان ریشه مطمئن نیستیم؛ طراحی کور و پست به‌عنوان تصمیم درمانی",
       "description": "تحلیل بالینی تصمیم‌گیری در طراحی کور و پست زمانی که کیفیت درمان ریشه قابل اطمینان نیست؛ با تمرکز بر حفظ امکان درمان مجدد و مدیریت ریسک در بازسازی کرونال.",
       "image": "https://dentcast.org/insight/insight20.webp",
@@ -103,7 +103,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -160,22 +163,34 @@
   "name": "وقتی به درمان ریشه مطمئن نیستیم؛ طراحی کور و پست به‌عنوان تصمیم درمانی | دنت‌کست",
   "description": "در مواردی که کیفیت درمان ریشه قابل اطمینان نیست، طراحی کور و پست فقط یک انتخاب ترمیمی نیست، بلکه بخشی از استراتژی مدیریت ریسک و حفظ امکان درمان مجدد محسوب می‌شود.",
   "datePublished": "2025-12-29",
-      "dateModified": "2025-12-29",
+  "dateModified": "2025-12-29",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2025-12-29",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

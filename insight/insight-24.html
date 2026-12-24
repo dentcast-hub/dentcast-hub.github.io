@@ -85,7 +85,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "وقتی دندان کنار ایمپلنت مثل یک «Living Pontic» رفتار می‌کند",
       "description": "Insight دنت‌کست درباره مفهوم Living Pontic در بریج‌های دندان-ایمپلنت؛ زمانی که اختلاف حرکت فیزیولوژیک دندان طبیعی با ایمپلنت باعث تغییر رفتار بیومکانیکی سیستم می‌شود و در طراحی و مدیریت نیروها باید دیده شود.",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -100,7 +100,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -156,22 +159,34 @@
   "name": "وقتی دندان کنار ایمپلنت مثل یک «Living Pontic» رفتار می‌کند | دنت‌کست",
   "description": "Insight دنت‌کست درباره مفهوم Living Pontic در بریج‌های دندان-ایمپلنت؛ زمانی که اختلاف حرکت فیزیولوژیک دندان طبیعی با ایمپلنت رفتار بیومکانیکی سیستم را تغییر می‌دهد و باید در طراحی و مدیریت نیروها دیده شود.",
   "datePublished": "2026-02-22",
-      "dateModified": "2026-02-22",
+  "dateModified": "2026-02-22",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-02-22",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

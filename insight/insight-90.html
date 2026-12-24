@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "روش من برای تزریق بی‌حسی بدون درد",
       "description": "روشی سه‌مرحله‌ای برای کم کردن درد تزریق بی‌حسی در نواحی پرعصب: تکان دادن آینه روی مخاط، تزریق سطحی و آهسته‌ی چند قطره، و حدود ۳۰ ثانیه صبر پیش از ادامه‌ی تزریق.",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "روش من برای تزریق بی‌حسی بدون درد | دنت‌کست",
   "description": "روشی سه‌مرحله‌ای برای کم کردن درد تزریق بی‌حسی در نواحی پرعصب: تکان دادن آینه روی مخاط، تزریق سطحی و آهسته‌ی چند قطره، و حدود ۳۰ ثانیه صبر پیش از ادامه‌ی تزریق.",
   "datePublished": "2026-10-06",
-      "dateModified": "2026-10-06",
+  "dateModified": "2026-10-06",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-10-06",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Pain during Dental Local Anesthetic Injection"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Pain during Dental Local Anesthetic Injection"
+  }
 }
 </script>
 <script type="application/ld+json">
