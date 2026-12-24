@@ -1362,5 +1362,23 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "insight/insight-130": {
+    "queue_ref": "queue/81-insight-empty-post-space",
+    "record_sha256": "88784a530508e83ed579f80b1620f58dcde5d4a338a77e47b19454a90850132a",
+    "installed_at": "2026-12-24",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }
