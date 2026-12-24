@@ -91852,12 +91852,12 @@
         "claims": [
           {
             "id": "u4",
-            "claim_quote": "در بیماری که فیلر یا بوتولینوم توکسین (بوتاکس) تزریق کرده، لب در وضعیت طبیعی خودش نیست و چند ماه بعد هم به همین شکل نمی‌ماند [1، 2، 4].",
+            "claim_quote": "فیلر می‌تواند فرم طبیعی لب را تغییر دهد [1، 4]؛ بوتاکس نیز حرکت لب را به‌طور موقت تغییر می‌دهد [2].",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "Upper lip volume increased by\n0.79 mm 3 at follow-up (p <0:001).",
+            "source_quote": "These ﬁndings provide\nquantitative evidence of the soft tissue changes that occur after HA\nlip augmentation and their subtle effects on smile parameters.",
             "source_ref": null,
-            "note": "F3 precedence: the half that the lip is changed after filler is stated by this source (upper lip volume increased at follow-up). Three parts of the unit are silent and do not decide the verdict. (1) Botulinum toxin: this study tested only HA filler, so that half belongs to the unit's other cited sources and is silence here. (2) Months later: the source says the 4-week follow-up does not capture longer-term behavior of HA fillers, so 'months later' is silence (NOT_IN_SOURCE). (3) The lip not staying the same: the partial decrease of volume over the first month is noted but not compared."
+            "note": "تغییر بافت نرم لب پس از تزریق فیلر HA بیان شده است؛ تعمیم احتمالی این تغییر به فرم طبیعی لب وفادار است. اثر موقت بوتاکس بر حرکت لب در این منبع بیان نشده است."
           },
           {
             "id": "u5",
@@ -91924,12 +91924,12 @@
           },
           {
             "id": "u14",
-            "claim_quote": "معنی این اعداد آن است که فیلر در روزهای اول دندان‌ها را به شکل محسوسی کوتاه‌تر نشان می‌دهد، ولی بعد از فروکش کردن تورم، اثر باقی‌مانده بسیار کوچک است.",
-            "verdict": "ALTERED",
-            "change_kind": "HEDGE_REMOVED",
-            "source_quote": "The immediate\ndecrease in tooth exposure could also be attributed to soft tissue\nswelling and the anesthetic effect of lidocaine in the syringe.",
+            "claim_quote": "بلافاصله بعد از تزریق، دندان‌ها کوتاه‌تر دیده شدند، ولی چهار هفته بعد اثر باقی‌مانده بسیار کوچک بود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The ﬁndings indicate a signiﬁcant reduction in central incisor\nand canine exposure immediately post-procedure compared to\npre-treatment, with partial recovery at follow-up.",
             "source_ref": null,
-            "note": "the unit presents the early drop as swelling that subsides, which the source offers only as a possible explanation (could); the small residual effect agrees with the source's modest-magnitude finding"
+            "note": "کاهش بلافاصله پس از تزریق و بازگشت نسبی در پیگیری گزارش شده است؛ کاهش باقیمانده در چهار هفته نسبت به قبل از تزریق برای سانترال و کانین در نتایج ۰٫۱ میلی‌متر گزارش شده است."
           },
           {
             "id": "u15",
@@ -91951,8 +91951,8 @@
           }
         ],
         "counts": {
-          "matches": 7,
-          "altered": 1,
+          "matches": 8,
+          "altered": 0,
           "reversed": 0,
           "not_in_source": 1,
           "not_assessable": 0,
@@ -91960,12 +91960,12 @@
           "not_a_claim": 2
         },
         "assessable": 8,
-        "fidelity_score": 94,
+        "fidelity_score": 100,
         "level": "HIGH",
         "provisional": false,
         "source_conclusion": "Larger, controlled, and longer-term studies are needed to conﬁrm these observations and to better deﬁne their clinical relevance in esthetic dental planning.",
-        "fact_fa": "از ۸ ادعایی که منبع به آن پرداخته‌اند، ۷ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
-        "interpretation_fa": "موارد تغییریافته یا برعکس: «معنی این اعداد آن است که فیلر در روزهای اول دندان‌…» (قاطع‌تر از منبع)."
+        "fact_fa": "از ۸ ادعایی که منبع به آن پرداخته‌اند، ۸ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       },
       {
         "des_version": "3.7",
@@ -91975,12 +91975,12 @@
         "claims": [
           {
             "id": "u4",
-            "claim_quote": "در بیماری که فیلر یا بوتولینوم توکسین (بوتاکس) تزریق کرده، لب در وضعیت طبیعی خودش نیست و چند ماه بعد هم به همین شکل نمی‌ماند [1، 2، 4].",
+            "claim_quote": "فیلر می‌تواند فرم طبیعی لب را تغییر دهد [1، 4]؛ بوتاکس نیز حرکت لب را به‌طور موقت تغییر می‌دهد [2].",
             "verdict": "MATCHES",
             "change_kind": null,
-            "source_quote": "By temporarily paralyzing these muscles, BoNT-A can smooth out facial lines and enhance overall facial aesthetics [28, 29].",
+            "source_quote": "By temporarily paralyzing these muscles, BoNT-A can smooth out facial lines and enhance overall\nfacial aesthetics [28, 29].",
             "source_ref": null,
-            "note": "The source states that BoNT-A injected into the orbicularis and mentalis muscles alters the perioral area, and only temporarily. Table 1 also gives limited durations: lip volume with hyaluronic acid lasts 6 - 8 months and orbicularis oris relaxation with BoNT-A lasts 4 - 6 months. The words 'natural state' add no absolute from the closed list."
+            "note": "The unit attributes the filler claim to references 1 and 4; only the second clause (BoNT-A) is assessed against reference 2. The preceding source sentence identifies the orbicularis and mentalis muscles."
           },
           {
             "id": "u17",
@@ -92149,12 +92149,12 @@
         "claims": [
           {
             "id": "u4",
-            "claim_quote": "در بیماری که فیلر یا بوتولینوم توکسین (بوتاکس) تزریق کرده، لب در وضعیت طبیعی خودش نیست و چند ماه بعد هم به همین شکل نمی‌ماند [1، 2، 4].",
-            "verdict": "ALTERED",
-            "change_kind": "POPULATION_OR_CONDITION_CHANGED",
+            "claim_quote": "فیلر می‌تواند فرم طبیعی لب را تغییر دهد [1، 4]؛ بوتاکس نیز حرکت لب را به‌طور موقت تغییر می‌دهد [2].",
+            "verdict": "MATCHES",
+            "change_kind": null,
             "source_quote": "The presence of lip fillers can alter the natural lip contour, affecting smile aesthetics and the overall facial profile.",
             "source_ref": null,
-            "note": "Two claims in one unit (F3). The first claim is that the lip is not in its natural state. The source states this for lip fillers only, and the unit extends it to botulinum toxin, which the source does not mention. «can» is not a hedge under F2-ii, so the change is scope, not hedge. The second claim is that the lip will not keep this shape months later. The abstract only says the paper gives recommendations on «timing of assessments relative to filler placement», which is a topic sentence. That half is silent (NOT_ASSESSABLE) and does not decide the verdict."
+            "note": "The filler clause matches; the separate Botox clause is cited to source 2 and is NOT_ASSESSABLE against this source's abstract."
           },
           {
             "id": "u5",
@@ -92185,8 +92185,8 @@
           }
         ],
         "counts": {
-          "matches": 0,
-          "altered": 1,
+          "matches": 1,
+          "altered": 0,
           "reversed": 0,
           "not_in_source": 0,
           "not_assessable": 3,
@@ -92194,12 +92194,12 @@
           "not_a_claim": 0
         },
         "assessable": 1,
-        "fidelity_score": 50,
-        "level": "LOW",
+        "fidelity_score": 100,
+        "level": "HIGH",
         "provisional": true,
         "source_conclusion": "The paper provides practical clinical recommendations for identifying patients with lip augmentation, timing of assessments relative to filler placement, and strategies for interdisciplinary communication.",
-        "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۰ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق پایین.",
-        "interpretation_fa": "موارد تغییریافته یا برعکس: «در بیماری که فیلر یا بوتولینوم توکسین (بوتاکس) تزر…» (دامنه گسترده‌تر از منبع)."
+        "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       },
       {
         "des_version": "3.7",
@@ -92209,12 +92209,11 @@
         "claims": [
           {
             "id": "u34",
-            "claim_quote": "بوتاکس فقط علت عضلانی را اصلاح می‌کند.",
-            "verdict": "ALTERED",
-            "change_kind": "HEDGE_REMOVED",
+            "claim_quote": "بوتاکس در کاهش نمایش لثه ناشی از پرکاری عضلات بالابرندهٔ لب مؤثر است [5].",
+            "verdict": "MATCHES",
+            "change_kind": null,
             "source_quote": "The data from this study elucidated that botulinum toxin is an effective treatment for all types of EGD caused by hyperfunctional smile muscles.",
-            "source_ref": null,
-            "note": "The unit adds the absolute «فقط» (F2-i). The source reports effectiveness for EGD caused by hyperfunctional muscles. It says nothing about other causes, so it states no exclusion. Its «all» ranges over the types within the muscular cause, not over the causes."
+            "source_ref": null
           },
           {
             "id": "u38",
@@ -92245,8 +92244,8 @@
           }
         ],
         "counts": {
-          "matches": 2,
-          "altered": 1,
+          "matches": 3,
+          "altered": 0,
           "reversed": 0,
           "not_in_source": 0,
           "not_assessable": 1,
@@ -92254,12 +92253,12 @@
           "not_a_claim": 0
         },
         "assessable": 3,
-        "fidelity_score": 83,
+        "fidelity_score": 100,
         "level": "HIGH",
         "provisional": true,
         "source_conclusion": "Botulinum toxin was confirmed to be useful as a diagnostic tool and palliative treatment, as well as an adjunctive therapy in the treatment of a gummy smile.",
-        "fact_fa": "از ۳ ادعایی که منبع به آن پرداخته‌اند، ۲ مورد مطابق است، ۱ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
-        "interpretation_fa": "موارد تغییریافته یا برعکس: «بوتاکس فقط علت عضلانی را اصلاح می‌کند.…» (قاطع‌تر از منبع)."
+        "fact_fa": "از ۳ ادعایی که منبع به آن پرداخته‌اند، ۳ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       },
       {
         "des_version": "3.7",

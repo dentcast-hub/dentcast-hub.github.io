@@ -1383,7 +1383,7 @@
   },
   "sharehub/share-84": {
     "queue_ref": "queue/60-sharehub-filler-botox-smile-design",
-    "record_sha256": "fd3feaabcdcb3eb9c01d665fe52181f221e253f0dd138e70442216044aa75e07",
+    "record_sha256": "8503cc8efe2398838c5fcc7b305cd59399712e8471cf95db908f0bc36cc64d47",
     "installed_at": "2026-12-24",
     "approval": {
       "status": "confirmed",
@@ -1416,6 +1416,12 @@
         "u51"
       ],
       "dropped": []
-    }
+    },
+    "founder_text_change": "انجام بده مرج کن",
+    "text_changes": [
+      "line of 01-متن.md not on the page: «وقتی لبخند بیمار را طراحی می‌کنیم، بلندی دندان‌ها و محل مارجین لثه را »",
+      "line of 01-متن.md not on the page: «معنی این اعداد آن است که فیلر در روزهای اول دندان‌ها را به شکل محسوسی »",
+      "line of 01-متن.md not on the page: «بوتاکس فقط علت عضلانی را اصلاح می‌کند. نمایش زیاد لثه در بیشتر موارد ا»"
+    ]
   }
 }
