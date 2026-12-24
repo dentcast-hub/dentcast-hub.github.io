@@ -2,13 +2,13 @@
 // reading-compass-page.js: a stranger is asked to sign in, a free reader sees
 // the upsell, an unreachable API is NOT a missing subscription, and a premium
 // reader gets the report (report.js).
-import { el } from './util.js?v=282';
-import { premiumCta, lapsedNote, guestPremiumExtras, unreachableGate } from './premium-cta.js?v=282';
-import { currentUser, meStatus } from './api.js?v=282';
-import { openLoginModal } from './login-modal.js?v=282';
-import { renderReportPage, monthFromUrl } from './report.js?v=282';
-import { registerSW } from './pwa.js?v=282';
-import { wirePageBack } from './page-back.js?v=282';
+import { el } from './util.js?v=283';
+import { premiumCta, lapsedNote, guestPremiumExtras, unreachableGate } from './premium-cta.js?v=283';
+import { currentUser, meStatus } from './api.js?v=283';
+import { openLoginModal } from './login-modal.js?v=283';
+import { renderReportPage, monthFromUrl } from './report.js?v=283';
+import { registerSW } from './pwa.js?v=283';
+import { wirePageBack } from './page-back.js?v=283';
 
 function premiumGate(root, me) {
   root.replaceChildren(el('div', { class: 'dcp-gate' }, [

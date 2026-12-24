@@ -16,11 +16,11 @@
 // A revoked certificate does NOT tick its pathway. The wall shows what stands
 // today; the record of a revoked one lives in the API's `certificates` list
 // and on its own verify page, which still answers for the code.
-import { el, faNum, icon } from './util.js?v=282';
-import { openSheet, closeSheet } from './sheet.js?v=282';
-import { certificateTerms } from './certificate-terms.js?v=282';
-import { downloadCertificate } from './certificate-image.js?v=282';
-import { api } from './api.js?v=282';
+import { el, faNum, icon } from './util.js?v=283';
+import { openSheet, closeSheet } from './sheet.js?v=283';
+import { certificateTerms } from './certificate-terms.js?v=283';
+import { downloadCertificate } from './certificate-image.js?v=283';
+import { api } from './api.js?v=283';
 
 const FA_DATE = new Intl.DateTimeFormat('fa-IR', { year: 'numeric', month: 'long', day: 'numeric' });
 const when = (iso) => { try { return FA_DATE.format(new Date(iso)); } catch (_) { return ''; } };
@@ -118,7 +118,7 @@ function englishPanel(c) {
         el('a', { class: 'dcp-btn dcp-btn-ghost', href: c.verify_url + '&lang=en', target: '_blank', rel: 'noopener' }, 'نمایش نسخهٔ انگلیسی ›'));
       return;
     }
-    const show = el('button', { type: 'button', class: 'dcp-btn dcp-btn-ghost dcp-btn-primary' }, 'دریافت نسخهٔ انگلیسی');
+    const show = el('button', { type: 'button', class: 'dcp-btn dcp-btn-primary' }, 'دریافت نسخهٔ انگلیسی');
     const first = el('input', { class: 'dcp-input', type: 'text', dir: 'ltr', required: '', maxlength: '60', autocomplete: 'given-name', placeholder: 'First name', 'aria-label': 'نام انگلیسی' });
     const last = el('input', { class: 'dcp-input', type: 'text', dir: 'ltr', required: '', maxlength: '60', autocomplete: 'family-name', placeholder: 'Last name', 'aria-label': 'نام خانوادگی انگلیسی' });
     const note = el('p', { class: 'dcp-cert-card-lead' }, 'نام و نام خانوادگی خود را به حروف لاتین، مطابق نام روی گواهی فارسی و پاسپورت، وارد کن. پس از ثبت روی همین گواهی نمی‌توانی آن را تغییر دهی.');

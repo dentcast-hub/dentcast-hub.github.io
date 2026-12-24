@@ -27,11 +27,11 @@
 //                        than guessing.
 //   · anything else    → «نتوانستیم بررسی کنیم» — a dead API is not a forged
 //                        certificate, and must never be printed as one.
-import { el } from './util.js?v=282';
-import { api } from './api.js?v=282';
-import { registerSW } from './pwa.js?v=282';
-import { wirePageBack } from './page-back.js?v=282';
-import { downloadCertificate, certificateFields, certificateDate } from './certificate-image.js?v=282';
+import { el } from './util.js?v=283';
+import { api } from './api.js?v=283';
+import { registerSW } from './pwa.js?v=283';
+import { wirePageBack } from './page-back.js?v=283';
+import { downloadCertificate, certificateFields, certificateDate } from './certificate-image.js?v=283';
 
 const LOGO = '/logo-v2.png';
 

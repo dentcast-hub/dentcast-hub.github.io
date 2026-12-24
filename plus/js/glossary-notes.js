@@ -19,11 +19,11 @@
 // an IntersectionObserver like article-threads.js, and directly under the
 // prose (mounted just before the bottom action row, so the row still comes
 // first). The cards are read-only on purpose: editing lives in the دفترچه.
-import { el, faNum } from './util.js?v=282';
-import { api, currentUser } from './api.js?v=282';
-import { hlMark, noteBlock, highlightHref } from './hl-view.js?v=282';
-import { premiumCta } from './premium-cta.js?v=282';
-import { FOLDER_EN } from './content-index.js?v=282';
+import { el, faNum } from './util.js?v=283';
+import { api, currentUser } from './api.js?v=283';
+import { hlMark, noteBlock, highlightHref } from './hl-view.js?v=283';
+import { premiumCta } from './premium-cta.js?v=283';
+import { FOLDER_EN } from './content-index.js?v=283';
 
 const SHOWN = 3;
 
