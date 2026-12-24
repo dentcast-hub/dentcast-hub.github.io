@@ -90891,5 +90891,60 @@
         "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
       }
     ]
+  },
+  "insight/insight-130": {
+    "scored_at": "2026-12-24",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "COMMENTARY",
+        "question_type": null,
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "نکتهٔ کلینیکی ۱۳۰ — فضای خالی پست بعد از درمان ریشه؛ اگر پست لازم نباشد چه کنیم؟",
+          "authors": "دکتر فواد شهابیان",
+          "year": 2026,
+          "journal": "",
+          "doi": ""
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": null,
+        "q_method": null,
+        "penalties": null,
+        "commentary_checklist": [
+          {
+            "item": "reasoning chain is explicit",
+            "evidence_quote": "این فضا ممکن است در حین مراحل پروتزی آلوده شده باشد. بنابراین برخلاف حالتی که پست و سمان فضای کانال را اشغال می‌کنند، اینجا فضای قابل‌توجهی برای باقی ماندن و فعالیت میکروبی وجود دارد.",
+            "points": 4
+          },
+          {
+            "item": "relationship to published evidence is stated",
+            "evidence_quote": "در مطلبی از مرور منابع درباره‌ی فاصله‌ی بین پست و گوتاپرکا، دیدیم که حتی در دندان‌هایی که پست سمان شده، با افزایش فاصله‌ی انتهای پست از گوتاپرکا، میزان مشکلات پری‌آپیکال بیشتر می‌شود.",
+            "points": 4
+          },
+          {
+            "item": "scope of the claim is bounded",
+            "evidence_quote": "اگر دندان به پست نیاز ندارد، صرف آماده بودن فضای پست دلیل مناسبی برای گذاشتن آن نیست؛ اما نباید این فضا را هم زیر رستوریشن خالی رها کنیم.",
+            "points": 3
+          },
+          {
+            "item": "explicitly labeled as experience/opinion, not evidence",
+            "evidence_quote": "یک تجربه‌ی بالینی؛ تحلیل خارجی ریشه",
+            "points": 3
+          }
+        ],
+        "des_score": 19,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "این یادداشت بالینی امتیاز DES برابر با ۱۹ از ۱۰۰ و رتبه‌ی E را دارد.",
+        "interpretation_fa": "این یادداشت مسئله‌ای کاربردی در هماهنگی درمان اندودنتیک و پروتزی مطرح می‌کند. ارزش بالینی آن در توجه به فضای خالی کانال در دندان‌هایی است که به پست نیاز ندارند، اما رابطه‌ی علّی میان خالی ماندن این فضا و تحلیل خارجی ریشه را اثبات نمی‌کند."
+      }
+    ],
+    "fidelity": [
+      null
+    ]
   }
 }

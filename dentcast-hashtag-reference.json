@@ -264,7 +264,7 @@
     "#اینسایت"
    ],
    "co_tags": [],
-   "count": 145,
+   "count": 146,
    "content_ids": [
     "episodes/episode-122-1",
     "episodes/episode-122-2",
@@ -410,7 +410,8 @@
     "insight/insight-126",
     "insight/insight-127",
     "insight/insight-128",
-    "insight/insight-129"
+    "insight/insight-129",
+    "insight/insight-130"
    ]
   },
   {
@@ -1163,7 +1164,7 @@
     "#پست_و_روکش"
    ],
    "co_tags": [],
-   "count": 50,
+   "count": 51,
    "content_ids": [
     "episodes/episode-36",
     "episodes/episode-42",
@@ -1214,7 +1215,8 @@
     "sharehub/share-52",
     "chairside/chairside-70",
     "notecast/episode-47",
-    "sharehub/share-83"
+    "sharehub/share-83",
+    "insight/insight-130"
    ]
   },
   {
@@ -4741,6 +4743,43 @@
    ]
   },
   {
+   "key": "درمان_ریشه",
+   "tag": "#درمان_ریشه",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "",
+   "use_when": "",
+   "aliases": [
+    "root canal",
+    "روت کانال",
+    "عصب کشی",
+    "درمان کانال ریشه",
+    "root canal treatment",
+    "root canal therapy",
+    "عصبکشی",
+    "endodontic treatment",
+    "endodontic therapy",
+    "درمان اندودنتیک",
+    "روت کانال تراپی"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 11,
+   "content_ids": [
+    "insight/insight-17",
+    "insight/insight-20",
+    "chairside/chairside-4",
+    "metanotes/meta-11",
+    "sharehub/share-19",
+    "metanotes/meta-21",
+    "chairside/chairside-49",
+    "sharehub/share-51",
+    "insight/insight-120",
+    "sharehub/share-83",
+    "insight/insight-130"
+   ]
+  },
+  {
    "key": "دیاستم",
    "tag": "#دیاستم",
    "domain": null,
@@ -5123,42 +5162,6 @@
     "sharehub/share-27",
     "insight/insight-124",
     "sharehub/share-77"
-   ]
-  },
-  {
-   "key": "درمان_ریشه",
-   "tag": "#درمان_ریشه",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "",
-   "use_when": "",
-   "aliases": [
-    "root canal",
-    "روت کانال",
-    "عصب کشی",
-    "درمان کانال ریشه",
-    "root canal treatment",
-    "root canal therapy",
-    "عصبکشی",
-    "endodontic treatment",
-    "endodontic therapy",
-    "درمان اندودنتیک",
-    "روت کانال تراپی"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 10,
-   "content_ids": [
-    "insight/insight-17",
-    "insight/insight-20",
-    "chairside/chairside-4",
-    "metanotes/meta-11",
-    "sharehub/share-19",
-    "metanotes/meta-21",
-    "chairside/chairside-49",
-    "sharehub/share-51",
-    "insight/insight-120",
-    "sharehub/share-83"
    ]
   },
   {
@@ -8540,6 +8543,34 @@
    ]
   },
   {
+   "key": "اندیکاسیون_پست",
+   "tag": "#اندیکاسیون_پست",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "تصمیمِ اینکه دندانِ اندوشده اصلاً پست لازم دارد یا نه: پست فقط گیرِ کور را تأمین می‌کند و ریشه را تقویت نمی‌کند، پس وقتی ساختارِ تاجیِ باقی‌مانده برای نگه‌داشتنِ کور کافی است اندیکاسیون ندارد.",
+   "use_when": "مقاله بگوید کِی پست لازم است و کِی نه، یا الگوریتمِ انتخابِ پست/بدون پست را بدهد؛ نه برای مقاله‌ای که فقط ساخت، سمان یا متریالِ پست را شرح می‌دهد.",
+   "aliases": [
+    "post indication",
+    "نیاز به پست",
+    "ضرورت پست",
+    "پست لازم",
+    "کی پست لازمه",
+    "need for a post",
+    "indications for post",
+    "post or no post"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "episodes/episode-128",
+    "episodes/episode-147-7",
+    "metanotes/meta-7",
+    "insight/insight-76",
+    "insight/insight-130"
+   ]
+  },
+  {
    "key": "اورلود_اکلوزالی",
    "tag": "#اورلود_اکلوزالی",
    "domain": null,
@@ -9739,33 +9770,6 @@
     "episodes/episode-103",
     "episodes/episode-115",
     "metanotes/meta-26"
-   ]
-  },
-  {
-   "key": "اندیکاسیون_پست",
-   "tag": "#اندیکاسیون_پست",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "تصمیمِ اینکه دندانِ اندوشده اصلاً پست لازم دارد یا نه: پست فقط گیرِ کور را تأمین می‌کند و ریشه را تقویت نمی‌کند، پس وقتی ساختارِ تاجیِ باقی‌مانده برای نگه‌داشتنِ کور کافی است اندیکاسیون ندارد.",
-   "use_when": "مقاله بگوید کِی پست لازم است و کِی نه، یا الگوریتمِ انتخابِ پست/بدون پست را بدهد؛ نه برای مقاله‌ای که فقط ساخت، سمان یا متریالِ پست را شرح می‌دهد.",
-   "aliases": [
-    "post indication",
-    "نیاز به پست",
-    "ضرورت پست",
-    "پست لازم",
-    "کی پست لازمه",
-    "need for a post",
-    "indications for post",
-    "post or no post"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "episodes/episode-128",
-    "episodes/episode-147-7",
-    "metanotes/meta-7",
-    "insight/insight-76"
    ]
   },
   {
@@ -13241,6 +13245,33 @@
     "notecast/episode-8",
     "notecast/episode-12",
     "notecast/episode-29"
+   ]
+  },
+  {
+   "key": "گپ_پست_و_گوتا",
+   "tag": "#گپ_پست_و_گوتا",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "فاصله‌ی بین انتهای پست و گوتاپرکای باقی‌مانده.",
+   "use_when": "مقاله درباره‌ی اهمیت یا بی‌اهمیتیِ همین فاصله باشد.",
+   "aliases": [
+    "post gutta gap",
+    "فاصله پست و گوتا",
+    "گپ پست گوتاپرکا",
+    "گپ بین پست و گوتا",
+    "گپ زیر پست",
+    "فاصله پست و گوتاپرکا",
+    "post gutta percha gap",
+    "gap between post and gutta percha",
+    "فضای خالی زیر پست"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "metanotes/meta-11",
+    "sharehub/share-83",
+    "insight/insight-130"
    ]
   },
   {
@@ -16754,32 +16785,6 @@
    "content_ids": [
     "dentai/promptologist/prompt3-1",
     "dentai/promptologist/prompt6-5"
-   ]
-  },
-  {
-   "key": "گپ_پست_و_گوتا",
-   "tag": "#گپ_پست_و_گوتا",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "فاصله‌ی بین انتهای پست و گوتاپرکای باقی‌مانده.",
-   "use_when": "مقاله درباره‌ی اهمیت یا بی‌اهمیتیِ همین فاصله باشد.",
-   "aliases": [
-    "post gutta gap",
-    "فاصله پست و گوتا",
-    "گپ پست گوتاپرکا",
-    "گپ بین پست و گوتا",
-    "گپ زیر پست",
-    "فاصله پست و گوتاپرکا",
-    "post gutta percha gap",
-    "gap between post and gutta percha",
-    "فضای خالی زیر پست"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "metanotes/meta-11",
-    "sharehub/share-83"
    ]
   },
   {
