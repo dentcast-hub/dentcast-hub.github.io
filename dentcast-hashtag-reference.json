@@ -3459,6 +3459,40 @@
    ]
   },
   {
+   "key": "پلاک_صفر",
+   "tag": "#پلاک_صفر",
+   "domain": "brand",
+   "words": 2,
+   "definition": "نام سری «پلاک صفر».",
+   "use_when": "روی هر مدخل این سری، و هیچ‌جای دیگر.",
+   "aliases": [
+    "plak sefr",
+    "پلاک‌صفر",
+    "plak-e sefr"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 16,
+   "content_ids": [
+    "plak-sefr/plak1-1",
+    "plak-sefr/plak1-2",
+    "plak-sefr/plak1-3",
+    "plak-sefr/plak1-4",
+    "plak-sefr/plak1-5",
+    "plak-sefr/plak1-6",
+    "plak-sefr/plak1-7",
+    "plak-sefr/plak1-8",
+    "plak-sefr/plak1-9",
+    "plak-sefr/plak1-10",
+    "plak-sefr/plak1-11",
+    "plak-sefr/plak1-12",
+    "plak-sefr/plak1-13",
+    "plak-sefr/plak1-14",
+    "plak-sefr/plak1-15",
+    "plak-sefr/plak1-16"
+   ]
+  },
+  {
    "key": "کامپوزیت",
    "tag": "#کامپوزیت",
    "domain": "clinical",
@@ -3655,6 +3689,44 @@
    ]
   },
   {
+   "key": "سایت_مطب",
+   "tag": "#سایت_مطب",
+   "domain": "web",
+   "words": 2,
+   "definition": "سایتِ خودِ مطب به‌عنوان یک شیء با کارکردِ مشخص — نه کارتِ ویزیتِ کسی که از قبل تصمیم گرفته بیاید، بلکه جایی که به سؤالِ کسی جواب می‌دهد که هنوز اسمِ شما را نمی‌داند، و چیزی که تمام‌شده نیست و در جریان می‌ماند.",
+   "use_when": "مقاله موضوعش خودِ سایتِ مطب باشد — اینکه برای چه کاری ساخته شده، چه چیزی در آن اتفاق می‌افتد، یا چرا داشتنش به‌تنهایی کافی نیست.",
+   "aliases": [
+    "practice website",
+    "وب‌سایت مطب",
+    "سایت دندانپزشکی",
+    "dental practice website",
+    "سایت شخصی دندانپزشک",
+    "clinic website",
+    "سایت کلینیک",
+    "dental website"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 15,
+   "content_ids": [
+    "plak-sefr/plak1-2",
+    "plak-sefr/plak1-3",
+    "plak-sefr/plak1-4",
+    "plak-sefr/plak1-5",
+    "plak-sefr/plak1-6",
+    "plak-sefr/plak1-7",
+    "plak-sefr/plak1-8",
+    "plak-sefr/plak1-9",
+    "plak-sefr/plak1-10",
+    "plak-sefr/plak1-11",
+    "plak-sefr/plak1-12",
+    "plak-sefr/plak1-13",
+    "plak-sefr/plak1-14",
+    "plak-sefr/plak1-15",
+    "plak-sefr/plak1-16"
+   ]
+  },
+  {
    "key": "فایبر_پست",
    "tag": "#فایبر_پست",
    "domain": "clinical",
@@ -3736,39 +3808,6 @@
     "insight/insight-85",
     "insight/insight-119",
     "chairside/chairside-60"
-   ]
-  },
-  {
-   "key": "پلاک_صفر",
-   "tag": "#پلاک_صفر",
-   "domain": "brand",
-   "words": 2,
-   "definition": "نام سری «پلاک صفر».",
-   "use_when": "روی هر مدخل این سری، و هیچ‌جای دیگر.",
-   "aliases": [
-    "plak sefr",
-    "پلاک‌صفر",
-    "plak-e sefr"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 15,
-   "content_ids": [
-    "plak-sefr/plak1-1",
-    "plak-sefr/plak1-2",
-    "plak-sefr/plak1-3",
-    "plak-sefr/plak1-4",
-    "plak-sefr/plak1-5",
-    "plak-sefr/plak1-6",
-    "plak-sefr/plak1-7",
-    "plak-sefr/plak1-8",
-    "plak-sefr/plak1-9",
-    "plak-sefr/plak1-10",
-    "plak-sefr/plak1-11",
-    "plak-sefr/plak1-12",
-    "plak-sefr/plak1-13",
-    "plak-sefr/plak1-14",
-    "plak-sefr/plak1-15"
    ]
   },
   {
@@ -3880,43 +3919,6 @@
     "metanotes/meta-14",
     "notecast/episode-41",
     "insight/insight-99"
-   ]
-  },
-  {
-   "key": "سایت_مطب",
-   "tag": "#سایت_مطب",
-   "domain": "web",
-   "words": 2,
-   "definition": "سایتِ خودِ مطب به‌عنوان یک شیء با کارکردِ مشخص — نه کارتِ ویزیتِ کسی که از قبل تصمیم گرفته بیاید، بلکه جایی که به سؤالِ کسی جواب می‌دهد که هنوز اسمِ شما را نمی‌داند، و چیزی که تمام‌شده نیست و در جریان می‌ماند.",
-   "use_when": "مقاله موضوعش خودِ سایتِ مطب باشد — اینکه برای چه کاری ساخته شده، چه چیزی در آن اتفاق می‌افتد، یا چرا داشتنش به‌تنهایی کافی نیست.",
-   "aliases": [
-    "practice website",
-    "وب‌سایت مطب",
-    "سایت دندانپزشکی",
-    "dental practice website",
-    "سایت شخصی دندانپزشک",
-    "clinic website",
-    "سایت کلینیک",
-    "dental website"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 14,
-   "content_ids": [
-    "plak-sefr/plak1-2",
-    "plak-sefr/plak1-3",
-    "plak-sefr/plak1-4",
-    "plak-sefr/plak1-5",
-    "plak-sefr/plak1-6",
-    "plak-sefr/plak1-7",
-    "plak-sefr/plak1-8",
-    "plak-sefr/plak1-9",
-    "plak-sefr/plak1-10",
-    "plak-sefr/plak1-11",
-    "plak-sefr/plak1-12",
-    "plak-sefr/plak1-13",
-    "plak-sefr/plak1-14",
-    "plak-sefr/plak1-15"
    ]
   },
   {
@@ -6042,6 +6044,39 @@
    ]
   },
   {
+   "key": "جستجوپذیری_محتوا",
+   "tag": "#جستجوپذیری_محتوا",
+   "domain": "web",
+   "words": 2,
+   "definition": "اینکه یک مطلب اصلاً قابلِ پیداشدن باشد — مخاطبی که اسم شما را نمی‌داند سؤالش را تایپ می‌کند، پس چیزی که در جستجو نیاید عملاً وجود ندارد.",
+   "use_when": "مقاله به پیداشدن از راهِ جستجو، ایندکس‌شدن، یا نبودِ سرچِ درست در یک پلتفرم بپردازد.",
+   "aliases": [
+    "findability",
+    "searchability",
+    "سئو",
+    "SEO",
+    "دیده شدن در گوگل",
+    "جستجوپذیری",
+    "ایندکس شدن",
+    "search engine optimization",
+    "بهینه سازی موتور جستجو",
+    "discoverability"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 8,
+   "content_ids": [
+    "plak-sefr/plak1-1",
+    "plak-sefr/plak1-2",
+    "plak-sefr/plak1-3",
+    "plak-sefr/plak1-4",
+    "plak-sefr/plak1-5",
+    "plak-sefr/plak1-6",
+    "plak-sefr/plak1-15",
+    "plak-sefr/plak1-16"
+   ]
+  },
+  {
    "key": "حفظ_مینا",
    "tag": "#حفظ_مینا",
    "domain": "clinical",
@@ -6893,38 +6928,6 @@
     "sharehub/share-59",
     "insight/insight-125",
     "insight/insight-129"
-   ]
-  },
-  {
-   "key": "جستجوپذیری_محتوا",
-   "tag": "#جستجوپذیری_محتوا",
-   "domain": "web",
-   "words": 2,
-   "definition": "اینکه یک مطلب اصلاً قابلِ پیداشدن باشد — مخاطبی که اسم شما را نمی‌داند سؤالش را تایپ می‌کند، پس چیزی که در جستجو نیاید عملاً وجود ندارد.",
-   "use_when": "مقاله به پیداشدن از راهِ جستجو، ایندکس‌شدن، یا نبودِ سرچِ درست در یک پلتفرم بپردازد.",
-   "aliases": [
-    "findability",
-    "searchability",
-    "سئو",
-    "SEO",
-    "دیده شدن در گوگل",
-    "جستجوپذیری",
-    "ایندکس شدن",
-    "search engine optimization",
-    "بهینه سازی موتور جستجو",
-    "discoverability"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 7,
-   "content_ids": [
-    "plak-sefr/plak1-1",
-    "plak-sefr/plak1-2",
-    "plak-sefr/plak1-3",
-    "plak-sefr/plak1-4",
-    "plak-sefr/plak1-5",
-    "plak-sefr/plak1-6",
-    "plak-sefr/plak1-15"
    ]
   },
   {
@@ -12459,6 +12462,33 @@
    ]
   },
   {
+   "key": "سرچ_کنسول",
+   "tag": "#سرچ_کنسول",
+   "domain": "web",
+   "words": 2,
+   "definition": "ابزار رایگان گوگل (Google Search Console) که فقط به صاحب تأییدشده‌ی یک سایت نشان می‌دهد سایتش در چه جست‌وجوهایی دیده شده، چند بار در نتیجه‌ها آمده و چند بار رویش زده‌اند؛ دسترسی به آن با اثبات مالکیت دامنه داده می‌شود.",
+   "use_when": "مطلب درباره‌ی دیدن وضعیت سایت در گوگل از نگاه صاحب سایت، جست‌وجوهایی که به سایت رسیده‌اند، یا اثبات مالکیت سایت نزد گوگل باشد.",
+   "aliases": [
+    "Search Console",
+    "Google Search Console",
+    "سرچ کنسول گوگل",
+    "کنسول جستجوی گوگل",
+    "GSC",
+    "گوگل سرچ کنسول",
+    "webmaster tools",
+    "وبمستر تولز",
+    "کنسول جستجو"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "plak-sefr/plak1-9",
+    "plak-sefr/plak1-15",
+    "plak-sefr/plak1-16"
+   ]
+  },
+  {
    "key": "سمان_دائم",
    "tag": "#سمان_دائم",
    "domain": "clinical",
@@ -15344,32 +15374,6 @@
    "content_ids": [
     "insight/insight-55",
     "metanotes/meta-18"
-   ]
-  },
-  {
-   "key": "سرچ_کنسول",
-   "tag": "#سرچ_کنسول",
-   "domain": "web",
-   "words": 2,
-   "definition": "ابزار رایگان گوگل (Google Search Console) که فقط به صاحب تأییدشده‌ی یک سایت نشان می‌دهد سایتش در چه جست‌وجوهایی دیده شده، چند بار در نتیجه‌ها آمده و چند بار رویش زده‌اند؛ دسترسی به آن با اثبات مالکیت دامنه داده می‌شود.",
-   "use_when": "مطلب درباره‌ی دیدن وضعیت سایت در گوگل از نگاه صاحب سایت، جست‌وجوهایی که به سایت رسیده‌اند، یا اثبات مالکیت سایت نزد گوگل باشد.",
-   "aliases": [
-    "Search Console",
-    "Google Search Console",
-    "سرچ کنسول گوگل",
-    "کنسول جستجوی گوگل",
-    "GSC",
-    "گوگل سرچ کنسول",
-    "webmaster tools",
-    "وبمستر تولز",
-    "کنسول جستجو"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "plak-sefr/plak1-9",
-    "plak-sefr/plak1-15"
    ]
   },
   {

@@ -86,5 +86,17 @@
         "founder chat 2026-12-22: «پلاک صفر برای دریت کردن سایته نه هوش مصنوعی موافقی حذفش کنیم»"
       ]
     }
+  },
+  "plak-sefr/plak1-16": {
+    "content_id": "plak-sefr/plak1-16",
+    "reason": "founder_no_pathway",
+    "approval": {
+      "status": "confirmed",
+      "decision": "قسمت ۱۶ بدون مسیر و بدون سؤال منتشر شود.",
+      "evidence": [
+        "Founder chat: «خب پس وقتی مسیر نداره سوال برا چیه» after being informed episode 16 has no pathway.",
+        "Founder chat 2026-12-22: «پلاک صفر برای دریت کردن سایته نه هوش مصنوعی موافقی حذفش کنیم»"
+      ]
+    }
   }
 }
