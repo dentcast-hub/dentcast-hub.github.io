@@ -238,13 +238,14 @@ export const FORMATS = {
 };
 
 /** Render the certificate to a canvas. Exported so a test can measure it. */
-export async function certificateCanvas(v, format = 'a4', language = 'fa') {
+export async function certificateCanvas(v, format = 'a4', language = 'fa', scale = 1) {
   const f = FORMATS[format] || FORMATS.a4;
   const { mark, amiri } = await loadAssets();
   const canvas = document.createElement('canvas');
-  canvas.width = f.w;
-  canvas.height = f.h;
+  canvas.width = f.w * scale;
+  canvas.height = f.h * scale;
   const ctx = canvas.getContext('2d');
+  ctx.scale(scale, scale);
   drawSheet(ctx, v, { w: f.w, h: f.h, mark, amiri, square: f.square, language });
   return canvas;
 }
@@ -252,21 +253,53 @@ export async function certificateCanvas(v, format = 'a4', language = 'fa') {
 /** `certificate-DC-K4M-7QA-a4.png` — the code is what makes the file findable. */
 export function certificateFilename(v, format = 'a4', language = 'fa') {
   const f = FORMATS[format] || FORMATS.a4;
-  return `dentcast-certificate-${v.verify_code}-${f.suffix}${language === 'en' ? '-en' : ''}.png`;
+  return `dentcast-certificate-${v.verify_code}-${f.suffix}${language === 'en' ? '-en' : ''}.${format === 'pdf' ? 'pdf' : 'png'}`;
 }
 
-/**
- * Download the certificate as a PNG.
- *
- * `toBlob` rather than a `toDataURL` href: a 1754×1240 data URL is a
- * multi-megabyte string in the DOM, and Safari has refused to navigate to
- * one. The object URL is revoked on the next frame, after the click has been
- * dispatched — revoking synchronously cancels the download in Firefox.
+/** Wrap the already-shaped certificate JPEG in one exact A4 landscape PDF.
+ * PDF coordinates are points (72/in). The image fills the fixed MediaBox;
+ * neither Safari's paper orientation nor browser print margins can change it.
+ * This intentionally embeds just one RGB bitmap, no external PDF dependency.
+ * Byte offsets, including the binary image, are counted for the xref table.
  */
+export function certificatePdfBlob(jpeg, width, height) {
+  const pageW = 841.889764, pageH = 595.275591;
+  const parts = [], offsets = [0];
+  const enc = new TextEncoder();
+  let length = 0;
+  const append = (value) => {
+    const bytes = typeof value === 'string' ? enc.encode(value) : value;
+    parts.push(bytes);
+    length += bytes.byteLength;
+  };
+  const object = (number, ...body) => {
+    offsets[number] = length;
+    append(`${number} 0 obj\n`);
+    body.forEach(append);
+    append('\nendobj\n');
+  };
+  append('%PDF-1.4\n');
+  append(new Uint8Array([37,226,227,207,211,10]));
+  object(1, '<< /Type /Catalog /Pages 2 0 R >>');
+  object(2, '<< /Type /Pages /Kids [3 0 R] /Count 1 >>');
+  object(3, `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${pageW} ${pageH}] /Resources << /XObject << /Certificate 4 0 R >> >> /Contents 5 0 R >>`);
+  object(4, `<< /Type /XObject /Subtype /Image /Width ${width} /Height ${height} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${jpeg.byteLength} >>\nstream\n`, jpeg, '\nendstream');
+  const paint = `q\n${pageW} 0 0 ${pageH} 0 0 cm\n/Certificate Do\nQ\n`;
+  object(5, `<< /Length ${enc.encode(paint).byteLength} >>\nstream\n${paint}endstream`);
+  const xref = length;
+  append('xref\n0 6\n0000000000 65535 f \n');
+  for (const offset of offsets.slice(1)) append(`${String(offset).padStart(10, '0')} 00000 n \n`);
+  append(`trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`);
+  return new Blob(parts, { type: 'application/pdf' });
+}
+
+/** Download the same approved sheet as PNG or a fixed, 300dpi A4 PDF. */
 export async function downloadCertificate(v, format = 'a4', language = 'fa') {
-  const canvas = await certificateCanvas(v, format, language);
-  const blob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/png'));
-  if (!blob) throw new Error('could_not_render');
+  const pdf = format === 'pdf';
+  const canvas = await certificateCanvas(v, pdf ? 'a4' : format, language, pdf ? 2 : 1);
+  const rendered = await new Promise((resolve) => canvas.toBlob(resolve, pdf ? 'image/jpeg' : 'image/png', pdf ? 0.97 : undefined));
+  if (!rendered || (pdf && rendered.type !== 'image/jpeg')) throw new Error('could_not_render');
+  const blob = pdf ? certificatePdfBlob(new Uint8Array(await rendered.arrayBuffer()), canvas.width, canvas.height) : rendered;
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
@@ -274,6 +307,7 @@ export async function downloadCertificate(v, format = 'a4', language = 'fa') {
   document.body.appendChild(a);
   a.click();
   a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 0);
+  // Give mobile Safari's download/preview time to consume the URL.
+  setTimeout(() => URL.revokeObjectURL(url), 60_000);
   return blob;
 }

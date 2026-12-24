@@ -14,9 +14,8 @@
 //      sheet is a picture and pictures can be faked; the verdict is what the
 //      site says.
 //   2. the SHEET — the certificate as approved (2026-09-12): white, quiet,
-//      start-aligned, no frame, the name in Amiri, one blue mark. Printable
-//      to A4 landscape from the button under it — the browser's own print
-//      does Persian shaping, which is why there is no PDF library.
+//      with the approved frame and the name in Amiri. Downloadable as a
+//      fixed A4 landscape PDF from the same canvas used for PNG.
 //
 // Four states, and conflating any two is the bug:
 //   · found + live     → «این گواهی اصل است» + the sheet.
@@ -28,11 +27,11 @@
 //                        than guessing.
 //   · anything else    → «نتوانستیم بررسی کنیم» — a dead API is not a forged
 //                        certificate, and must never be printed as one.
-import { el } from './util.js?v=281';
-import { api } from './api.js?v=281';
-import { registerSW } from './pwa.js?v=281';
-import { wirePageBack } from './page-back.js?v=281';
-import { downloadCertificate, certificateFields, certificateDate } from './certificate-image.js?v=281';
+import { el } from './util.js?v=282';
+import { api } from './api.js?v=282';
+import { registerSW } from './pwa.js?v=282';
+import { wirePageBack } from './page-back.js?v=282';
+import { downloadCertificate, certificateFields, certificateDate } from './certificate-image.js?v=282';
 
 const LOGO = '/logo-v2.png';
 
@@ -174,8 +173,8 @@ function intro() {
 
 /**
  * PNG, drawn on a canvas by certificate-image.js — no library, and no server
- * round trip. Print stays beside it because a PNG is what goes on LinkedIn
- * and a PDF is what gets attached to an email; neither replaces the other.
+ * round trip. PDF uses the same renderer with a fixed A4 landscape page;
+ * it does not invoke the browser print dialog.
  */
 function downloadBtn(label, v, format, id, language = 'fa') {
   const btn = el('button', {
@@ -193,12 +192,6 @@ function downloadBtn(label, v, format, id, language = 'fa') {
     }
     setTimeout(() => { btn.disabled = false; btn.textContent = original; }, 1800);
   });
-  return btn;
-}
-
-function printBtn() {
-  const btn = el('button', { id: 'certPrint', class: 'dcp-btn dcp-btn-ghost', type: 'button' }, 'چاپ / ذخیره به PDF');
-  btn.addEventListener('click', () => window.print());
   return btn;
 }
 
@@ -261,7 +254,7 @@ export async function renderCertificate(root, code, initialLanguage = new URLSea
       panel.replaceChildren(sheet(v, language), el('div', { class: 'dc-cert-actions' }, [
         downloadBtn(language === 'en' ? 'دانلود نسخهٔ انگلیسی (PNG)' : 'دانلود گواهی (PNG)', v, 'a4', 'certDownload', language),
         downloadBtn('نسخهٔ مربع برای استوری', v, 'square', 'certDownloadSquare', language),
-        printBtn(), languageToggle,
+        downloadBtn(language === 'en' ? 'دانلود PDF انگلیسی' : 'دانلود PDF (A4 افقی)', v, 'pdf', 'certDownloadPDF', language), languageToggle,
       ]));
     };
     draw();

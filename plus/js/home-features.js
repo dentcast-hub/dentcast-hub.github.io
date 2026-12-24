@@ -31,12 +31,12 @@
 // with no coordination between the modules. When there is no ad — a premium
 // visitor, or the slot switched off — the section simply moves up under the
 // Pulse and nothing else changes.
-import { el, faNum } from './util.js?v=281';
-import { currentUser, api } from './api.js?v=281';
-import { PREMIUM_FEATURES } from './config.js?v=281';
-import { pricingHref } from './premium-cta.js?v=281';
-import { currentMonthKey, shiftMonth, monthName } from './jalali-month.js?v=281';
-import { loadShowcase, pathwayShowcase } from './pathway-showcase.js?v=281';
+import { el, faNum } from './util.js?v=282';
+import { currentUser, api } from './api.js?v=282';
+import { PREMIUM_FEATURES } from './config.js?v=282';
+import { pricingHref } from './premium-cta.js?v=282';
+import { currentMonthKey, shiftMonth, monthName } from './jalali-month.js?v=282';
+import { loadShowcase, pathwayShowcase } from './pathway-showcase.js?v=282';
 
 // Crafted inline icons, one per feature (same reasoning as home-card.js's promo
 // chips: emoji would sit at a different weight than the site's own stroke icons).
