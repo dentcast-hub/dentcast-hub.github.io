@@ -16,11 +16,9 @@
 // construction. Everything here is what does not change.
 import { el } from './util.js?v=284';
 import { closeSheet } from './sheet.js?v=284';
-// The certificate's own words live in ONE place (CERT_TEXT) and are imported
-// by every renderer — the DOM sheet, the canvas download, and now this. The
-// «امتیاز بازآموزی نیست» line in particular belongs in front of the decision,
-// not only under a certificate already issued.
-import { CERT_TEXT } from './certificate-image.js?v=284';
+// The terms explain what the reader receives before their decision. This
+// is intentionally separate from the founder-approved document footer.
+const CERT_TERMS_NOTICE = 'دنت‌کست تکمیل این مسیر و قبولی در آزمون پایانی آن را تأیید می‌کند. این گواهی امتیاز بازآموزی یا مدرک رسمی محسوب نمی‌شود.';
 
 /** What must be true — identical for every pathway, which is why it is stated once. */
 const EARN = [
@@ -67,7 +65,7 @@ export function certificateTerms(titleFa, onBack) {
     // Deliberately says WHERE the numbers are rather than what they are.
     el('p', { class: 'dcp-terms-pend' },
       'تعداد سؤال، نصاب قبولی و تعداد تلاش‌ها برای هر مسیر جداگانه تعیین می‌شود و در صفحهٔ آزمونِ همان مسیر — وقتی باز شود — نوشته شده است.'),
-    el('p', { class: 'dcp-terms-fine' }, CERT_TEXT.fine),
+    el('p', { class: 'dcp-terms-fine' }, CERT_TERMS_NOTICE),
     el('button', {
       class: 'dcp-btn dcp-btn-ghost dcp-ach-close', type: 'button',
       onclick: () => (onBack ? onBack() : closeSheet()),
