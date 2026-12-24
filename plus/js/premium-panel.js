@@ -40,17 +40,17 @@
 // chips need (highlight total, collection count) wait behind an
 // IntersectionObserver — the pattern article-threads.js uses. Everything /me already carries (active pathway, due
 // cards, the report month) is painted at render for free.
-import { el, faNum, streakIsActiveToday } from './util.js?v=282';
-import { currentUser, meStatus, api } from './api.js?v=282';
-import { pricingHref, premiumCta } from './premium-cta.js?v=282';
-import { openSheet, gateCard } from './sheet.js?v=282';
-import { openLoginModal } from './login-modal.js?v=282';
-import { PREMIUM_GROUPS, PREMIUM_ENTRIES } from './premium-catalog.js?v=282';
-import { bundleRail, installTapGate, fillBundlesLive, BUNDLES_HREF } from './home-bundles.js?v=282';
-import { armDesTool } from './des-scorer.js?v=282';
-import { loadShowcase, pathwayShowcase } from './pathway-showcase.js?v=282';
-import { reportChip } from './home-features.js?v=282';
-import { getModel, freshFolders } from './content-index.js?v=282';
+import { el, faNum, streakIsActiveToday } from './util.js?v=283';
+import { currentUser, meStatus, api } from './api.js?v=283';
+import { pricingHref, premiumCta } from './premium-cta.js?v=283';
+import { openSheet, gateCard } from './sheet.js?v=283';
+import { openLoginModal } from './login-modal.js?v=283';
+import { PREMIUM_GROUPS, PREMIUM_ENTRIES } from './premium-catalog.js?v=283';
+import { bundleRail, installTapGate, fillBundlesLive, BUNDLES_HREF } from './home-bundles.js?v=283';
+import { armDesTool } from './des-scorer.js?v=283';
+import { loadShowcase, pathwayShowcase } from './pathway-showcase.js?v=283';
+import { reportChip } from './home-features.js?v=283';
+import { getModel, freshFolders } from './content-index.js?v=283';
 
 // The two slots index.html carries — one per homepage layout — same shape as
 // home-features.js's SLOT_IDS. Both are filled; only the displayed one shows.

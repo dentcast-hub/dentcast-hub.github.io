@@ -7,22 +7,22 @@
 // opens into a masonry grid of "pins." This module is shared by
 // /plus/collections.html, /plus/collection.html, the workbench's two
 // single-purpose collection buttons, and the dashboard.
-import { el, faNum } from './util.js?v=282';
-import { openSheet, closeSheet, gateCard } from './sheet.js?v=282';
-import { premiumCta } from './premium-cta.js?v=282';
-import { api, currentUser, apiBase } from './api.js?v=282';
-import { openLoginModal } from './login-modal.js?v=282';
-import { FOLDER_EN } from './content-index.js?v=282';
-import { markReturnTrail } from './return-trail.js?v=282';
-import { PALETTE } from './config.js?v=282';
+import { el, faNum } from './util.js?v=283';
+import { openSheet, closeSheet, gateCard } from './sheet.js?v=283';
+import { premiumCta } from './premium-cta.js?v=283';
+import { api, currentUser, apiBase } from './api.js?v=283';
+import { openLoginModal } from './login-modal.js?v=283';
+import { FOLDER_EN } from './content-index.js?v=283';
+import { markReturnTrail } from './return-trail.js?v=283';
+import { PALETTE } from './config.js?v=283';
 import {
   foldFa, highlightHref, hlMark, noteBlock, labelChip, actionBtn, asText,
   copyToClipboard, toast, skeleton, confirmStrip, inlineEditor,
   kindChip, snippetInlineEditor, referenceNoteEditor, looksLatin,
-} from './hl-view.js?v=282';
+} from './hl-view.js?v=283';
 // A قطعه‌ی صوتی pin draws the same playable body the دفترچه draws
 // (clip-view.js) — one vocabulary, so a clip never looks like two things.
-import { clipBody, clipInlineEditor, clipHref, clipAsText, createClipPlayer, clipDownloadBtn } from './clip-view.js?v=282';
+import { clipBody, clipInlineEditor, clipHref, clipAsText, createClipPlayer, clipDownloadBtn } from './clip-view.js?v=283';
 
 const hlColorCss = (key) => (PALETTE.find((p) => p.key === key) || {}).css || '#eaecf5';
 

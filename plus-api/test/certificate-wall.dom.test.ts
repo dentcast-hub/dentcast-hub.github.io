@@ -172,6 +172,26 @@ describe('the sheet a disc opens', () => {
     expect((downloads[0][0] as { verify_code: string }).verify_code).toBe('DC-K4M-7QA');
   });
 
+  it('makes the English opt-in a visible solid primary button before name registration', async () => {
+    const cert = { ...CERT, holder_name_en: null, pathway_title_en: 'Dental Ceramics' };
+    await mountWall({ ...DATA, certificates: [cert], pathways: [{ ...DATA.pathways[0], certificate: cert }] });
+    (tiles()[0] as HTMLElement).click();
+    await settle();
+    const panel = sheet()!.querySelector('[data-cert-english]')!;
+    const show = Array.from(panel.querySelectorAll('button')).find(b => b.textContent === 'دریافت نسخهٔ انگلیسی')!;
+    expect(show.classList.contains('dcp-btn-primary')).toBe(true);
+    // The ghost rule wins background while primary retains white foreground.
+    expect(show.classList.contains('dcp-btn-ghost')).toBe(false);
+    expect(show.hidden).toBe(false);
+    const form = panel.querySelector('form')!;
+    expect(form.hidden).toBe(true);
+    show.click();
+    expect(form.hidden).toBe(false);
+    expect(form.style.display).not.toBe('none');
+    expect(panel.querySelector('input[autocomplete="given-name"]')).not.toBeNull();
+    expect(panel.querySelector('input[autocomplete="family-name"]')).not.toBeNull();
+  });
+
   it('offers the English PDF only after the Latin name is available', async () => {
     const cert = { ...CERT, holder_name_en: 'Mahsa Rezaei', pathway_title_en: 'Dental Ceramics' };
     await mountWall({ ...DATA, certificates: [cert], pathways: [{ ...DATA.pathways[0], certificate: cert }] });

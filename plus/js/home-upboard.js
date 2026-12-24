@@ -15,11 +15,11 @@
 //     to drift — and no race with a script that fills the same <ul> we do.
 //
 // It is only ever the top five. The box is a doorway, not the board.
-import { api, currentUser, meStatus } from './api.js?v=282';
-import { el, faNum } from './util.js?v=282';
-import { openSheet, closeSheet, gateCard } from './sheet.js?v=282';
-import { premiumCta, guestPremiumExtras } from './premium-cta.js?v=282';
-import { openLoginModal } from './login-modal.js?v=282';
+import { api, currentUser, meStatus } from './api.js?v=283';
+import { el, faNum } from './util.js?v=283';
+import { openSheet, closeSheet, gateCard } from './sheet.js?v=283';
+import { premiumCta, guestPremiumExtras } from './premium-cta.js?v=283';
+import { openLoginModal } from './login-modal.js?v=283';
 
 const FROM = 'home-upboard';
 
