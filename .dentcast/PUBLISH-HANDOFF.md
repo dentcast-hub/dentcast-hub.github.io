@@ -4,7 +4,7 @@ Semantic progress and evidence; current Git facts are read from Git.
 - Schema: publish-handoff-v3
 - Content: "plak-sefr/plak1-16"
 - Status: in_progress
-- Next canonical step: "C.4.7"
+- Next canonical step: "C.8"
 - Blocker: null
 
 The structured record preserves semantic decisions, approvals, scientific results, step outcomes and external actions.
@@ -25,6 +25,22 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
             "Founder response: \u062e\u0628 \u067e\u0633 \u0648\u0642\u062a\u06cc \u0645\u0633\u06cc\u0631 \u0646\u062f\u0627\u0631\u0647 \u0633\u0648\u0627\u0644 \u0628\u0631\u0627 \u0686\u06cc\u0647; parent confirmed no pathway and no exam."
           ],
           "scope": "exam-questions",
+          "status": "confirmed"
+        },
+        {
+          "decision": "\u067e\u0644\u0627\u06a9 \u0635\u0641\u0631 \u2014 \u0627\u0633\u06a9\u06cc\u0645\u0627\u061b \u0686\u0637\u0648\u0631 \u0628\u0647 \u06af\u0648\u06af\u0644 \u0628\u06af\u0648\u06cc\u06cc\u0645 \u0627\u06cc\u0646\u062c\u0627 \u06cc\u06a9 \u0645\u0637\u0628 \u062f\u0646\u062f\u0627\u0646\u067e\u0632\u0634\u06a9\u06cc \u0627\u0633\u062a\u061f",
+          "evidence": [
+            "founder-supplied, copied verbatim (Hard Rule 16)"
+          ],
+          "scope": "title",
+          "status": "confirmed"
+        },
+        {
+          "decision": "\u062f\u0641\u0639\u0647\u200c\u06cc \u0642\u0628\u0644 \u0633\u0627\u06cc\u062a\u062a\u0627\u0646 \u0631\u0627 \u0628\u0647 \u06af\u0648\u06af\u0644 \u0645\u0639\u0631\u0641\u06cc \u06a9\u0631\u062f\u06cc\u062f. \u062d\u0627\u0644\u0627 <a href=",
+          "evidence": [
+            "agent proposal under standing acceptance (Hard Rule 14)"
+          ],
+          "scope": "caption",
           "status": "confirmed"
         }
       ],
@@ -63,6 +79,102 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
           ],
           "kind": "series-navigation",
           "predecessor": "plak-sefr/plak1-15.html"
+        },
+        {
+          "evidence": [
+            "first paragraph of plak-sefr/plak1-16.html"
+          ],
+          "kind": "first_cut_lead_provenance_v1",
+          "origin": "author_original",
+          "source_ref": "the founder's own first paragraph (intake text)"
+        },
+        {
+          "english": {
+            "evidence": [
+              "no English page (Hard Rule 12)"
+            ],
+            "path": null,
+            "status": "exempt"
+          },
+          "evidence": [
+            "built by `close` from the ledger evidence of the steps through C.5.6-b"
+          ],
+          "kind": "second_cut_editorial_lock_v1",
+          "scopes": [
+            {
+              "evidence": [
+                "C.4.13: Isolated scorer /tmp/plak16-pack/scorer-answer.json, exact spec and generated Step0 block; repaired without changes, 0 unverified quotes, 12/E COMMENTARY; des-text verified; stored plus/des-scores.json. No Fidelity because commentary."
+              ],
+              "scope": "scientific",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.4.14 skipped: no challenge"
+              ],
+              "scope": "challenge",
+              "status": "not_applicable"
+            },
+            {
+              "evidence": [
+                "C.2.4: Live PILLARS practice-infrastructure / site-ownership; clear fit for website and its findability."
+              ],
+              "scope": "taxonomy",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.4.7: Checked all 112 glossary terms and 42 eligible pages: no semantic term for schema/structured data/search console; no backlinks justified.",
+                "C.4.8: First explicit references to previous part and card creation linked to plak1-15 and plak1-12, no text alteration; no glossary terms relevant.",
+                "C.4.9: 5 capsules: two fixed + part 15 indexing prerequisite, part 12 card construction, part 4 search engine discoverability; replaced predecessor inherited related links. No unrelated clinical pages."
+              ],
+              "scope": "links",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.5.0: No mint: existing canonical #\u067e\u0644\u0627\u06a9_\u0635\u0641\u0631 (series), #\u0633\u0627\u06cc\u062a_\u0645\u0637\u0628 (\u0642\u062f\u0631\u062a \u062a\u0634\u062e\u06cc\u0635 \u0627\u0637\u0644\u0627\u0639\u0627\u062a \u0645\u0637\u0628), #\u0633\u0631\u0686_\u06a9\u0646\u0633\u0648\u0644 (\u062f\u0631\u062e\u0648\u0627\u0633\u062a \u0627\u06cc\u0646\u062f\u06a9\u0633 \u0635\u0641\u062d\u0647\u0654 \u0627\u0635\u0644\u0627\u062d\u200c\u0634\u062f\u0647), #\u062c\u0633\u062a\u062c\u0648\u067e\u0630\u06cc\u0631\u06cc_\u0645\u062d\u062a\u0648\u0627 (\u0627\u0633\u06a9\u06cc\u0645\u0627 \u06a9\u0645\u06a9 \u0628\u0647 \u0641\u0647\u0645\u060c \u0646\u0647 \u062a\u0636\u0645\u06cc\u0646 \u0631\u062a\u0628\u0647). Questions: how does Google understand the practice, how to check schema, how to re-index and whether rank guaranteed. Existing reach: new item rank 3/3 under #\u0633\u0631\u0686_\u06a9\u0646\u0633\u0648\u0644. Four tags, one series and three semantic."
+              ],
+              "scope": "hashtags",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.5: Brain appended in exact latest same-category eight-key shape; tags synced and checked; cabinet papers check."
+              ],
+              "scope": "content_record",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "C.5.6: No strong pathway (all ASK, irrelevant foundational website subject); founder confirmed no pathway and no exam, explicit exclusion written. Exam bank untouched.",
+                "C.5.6-b: No candidate bundle; page not added to any full pathway."
+              ],
+              "scope": "pathways",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "first Pulse line of index.html links /plak-sefr/plak1-16.html"
+              ],
+              "scope": "pulse",
+              "status": "resolved"
+            },
+            {
+              "evidence": [
+                "no English page (Hard Rule 12)"
+              ],
+              "scope": "english",
+              "status": "not_applicable"
+            },
+            {
+              "evidence": [
+                "pending_questions empty; founder answers recorded as decisions"
+              ],
+              "scope": "author_approvals",
+              "status": "resolved"
+            }
+          ]
         }
       ],
       "delivery": [],
@@ -348,11 +460,117 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
         "status": "completed"
       },
       {
-        "evidence": [],
+        "evidence": [
+          "Checked all 112 glossary terms and 42 eligible pages: no semantic term for schema/structured data/search console; no backlinks justified."
+        ],
         "id": "C.4.7",
         "module": "05-semantic-linking.md",
         "reason": null,
-        "status": "started"
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.7-b",
+        "module": "05-semantic-linking.md",
+        "reason": "not a glossary publish",
+        "status": "skipped"
+      },
+      {
+        "evidence": [
+          "First explicit references to previous part and card creation linked to plak1-15 and plak1-12, no text alteration; no glossary terms relevant."
+        ],
+        "id": "C.4.8",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "5 capsules: two fixed + part 15 indexing prerequisite, part 12 card construction, part 4 search engine discoverability; replaced predecessor inherited related links. No unrelated clinical pages."
+        ],
+        "id": "C.4.9",
+        "module": "05-semantic-linking.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "Two atomic authored recall cards: Structured Data; schema validation. IDs c1/c2, not replicated FAQ answers."
+        ],
+        "id": "C.4.11",
+        "module": "07-flashcards-and-quiz.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "Three self-contained open FAQ explanations in corpus only; no binary scored questions, no article schema FAQ. User explicitly chose no exam."
+        ],
+        "id": "C.4.12",
+        "module": "07-flashcards-and-quiz.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [],
+        "id": "C.4.14",
+        "module": "09-challenge.md",
+        "reason": "no challenge",
+        "status": "skipped"
+      },
+      {
+        "evidence": [
+          "No mint: existing canonical #\u067e\u0644\u0627\u06a9_\u0635\u0641\u0631 (series), #\u0633\u0627\u06cc\u062a_\u0645\u0637\u0628 (\u0642\u062f\u0631\u062a \u062a\u0634\u062e\u06cc\u0635 \u0627\u0637\u0644\u0627\u0639\u0627\u062a \u0645\u0637\u0628), #\u0633\u0631\u0686_\u06a9\u0646\u0633\u0648\u0644 (\u062f\u0631\u062e\u0648\u0627\u0633\u062a \u0627\u06cc\u0646\u062f\u06a9\u0633 \u0635\u0641\u062d\u0647\u0654 \u0627\u0635\u0644\u0627\u062d\u200c\u0634\u062f\u0647), #\u062c\u0633\u062a\u062c\u0648\u067e\u0630\u06cc\u0631\u06cc_\u0645\u062d\u062a\u0648\u0627 (\u0627\u0633\u06a9\u06cc\u0645\u0627 \u06a9\u0645\u06a9 \u0628\u0647 \u0641\u0647\u0645\u060c \u0646\u0647 \u062a\u0636\u0645\u06cc\u0646 \u0631\u062a\u0628\u0647). Questions: how does Google understand the practice, how to check schema, how to re-index and whether rank guaranteed. Existing reach: new item rank 3/3 under #\u0633\u0631\u0686_\u06a9\u0646\u0633\u0648\u0644. Four tags, one series and three semantic."
+        ],
+        "id": "C.5.0",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "Brain appended in exact latest same-category eight-key shape; tags synced and checked; cabinet papers check."
+        ],
+        "id": "C.5",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "Previously locked practice-infrastructure / site-ownership retained; capsule matches; no taxonomy edit."
+        ],
+        "id": "C.5.5",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "No strong pathway (all ASK, irrelevant foundational website subject); founder confirmed no pathway and no exam, explicit exclusion written. Exam bank untouched."
+        ],
+        "id": "C.5.6",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "No candidate bundle; page not added to any full pathway."
+        ],
+        "id": "C.5.6-b",
+        "module": "10-brain-and-pathways.md",
+        "reason": null,
+        "status": "completed"
+      },
+      {
+        "evidence": [
+          "C.6: Pulse line and the ten-scope lock (built by close)"
+        ],
+        "id": "C.6",
+        "module": "11-build-and-version.md",
+        "reason": null,
+        "status": "completed"
       }
     ],
     "target_paths": [

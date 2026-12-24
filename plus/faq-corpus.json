@@ -51573,6 +51573,63 @@
           ]
         }
       ]
+    },
+    "plak-sefr/plak1-16": {
+      "faqPages": [
+        {
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/plak-sefr/plak1-16.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "اسکیما در سایت مطب چیست؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "شیوه‌ای استاندارد برای معرفی معنای اطلاعات صفحه به گوگل است؛ مثلاً مشخص می‌کند کدام تلفن متعلق به مطب است و ساعات درج‌شده به چه فعالیتی مربوط است."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "کار ابزار Schema Markup Validator چیست؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "داده‌های ساختاریافته‌ای را که در کد صفحه نوشته شده‌اند شناسایی می‌کند و خطاها و هشدارهای ساختاری را گزارش می‌دهد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "پس از اصلاح اسکیمای صفحه‌ی مطب چه کاری لازم است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "صحت اطلاعات مطب و نبود خطا یا هشدار را کنترل کنید و سپس در سرچ کنسول درخواست ایندکس صفحه‌ی تغییرکرده را بفرستید."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/plak-sefr/plak1-16.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/plak-sefr/plak1-16.html#flashcards-c1",
+              "name": "داده‌های ساختاریافته (Structured Data)",
+              "description": "اطلاعاتی که نوع و معنای هر مقدار در آن به‌صورت مشخص بیان می‌شود، به‌جای آنکه موتور جست‌وجو نقش شماره‌ها و عبارت‌ها را صرفاً از متن تشخیص دهد.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/plak-sefr/plak1-16.html#flashcards-c2",
+              "name": "اعتبارسنجی اسکیما",
+              "description": "کنترل فنیِ ساختار داده‌ها و جایگاه مشخصه‌ها. اعتبار ساختار به معنی تأیید واقعیت خارجی داده‌ها نیست؛ دندانپزشک باید درستی نام، ساعات و شماره تلفن را بررسی کند.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }
