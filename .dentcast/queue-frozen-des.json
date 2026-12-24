@@ -1380,5 +1380,42 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "sharehub/share-84": {
+    "queue_ref": "queue/60-sharehub-filler-botox-smile-design",
+    "record_sha256": "fd3feaabcdcb3eb9c01d665fe52181f221e253f0dd138e70442216044aa75e07",
+    "installed_at": "2026-12-24",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [
+        "u1",
+        "u2",
+        "u3",
+        "u6",
+        "u12",
+        "u19",
+        "u22",
+        "u29",
+        "u30",
+        "u31",
+        "u32",
+        "u33",
+        "u44",
+        "u45",
+        "u48",
+        "u49",
+        "u50",
+        "u51"
+      ],
+      "dropped": []
+    }
   }
 }
