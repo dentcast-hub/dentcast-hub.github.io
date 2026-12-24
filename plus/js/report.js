@@ -21,12 +21,12 @@
 //     you did; the compass is where what you have never done belongs.
 //   · Zero is never printed as a section. A month with no league weeks has no
 //     league section, not a «۰ هفته» one — same rule as the heart count.
-import { el, faNum, sectionIcon } from './util.js?v=283';
-import { api } from './api.js?v=283';
-import { FOLDER_EN } from './content-index.js?v=283';
-import { markReturnTrail } from './return-trail.js?v=283';
-import { monthName, shiftMonth } from './jalali-month.js?v=283';
-import { badgeIcon } from './achievements.js?v=283';
+import { el, faNum, sectionIcon } from './util.js?v=284';
+import { api } from './api.js?v=284';
+import { FOLDER_EN } from './content-index.js?v=284';
+import { markReturnTrail } from './return-trail.js?v=284';
+import { monthName, shiftMonth } from './jalali-month.js?v=284';
+import { badgeIcon } from './achievements.js?v=284';
 
 const RETURN = { url: '/plus/report.html', eyebrow: 'گزارش ماهانه', title: 'گزارش ماهانه', iconId: 'icon-chart-bar' };
 
