@@ -24,17 +24,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#022360">
 
-  <!-- Patient-facing contact card behind the clinic QR code.
-       .ir-canonical island (same pattern as LiteCast) + noindex:
-       a navigation/contact page with no independent search value,
-       deliberately kept off the canonical Person graph. -->
-  <meta name="robots" content="noindex">
+  <!-- Patient-facing clinic card: canonical on .ir, including the .org mirror. -->
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://dentcast.ir/card/">
 
-  <!-- Messenger previews when patients forward the card link (noindex pages still get unfurled) -->
-  <meta property="og:type" content="profile">
-  <meta property="og:title" content="دکتر فؤاد شهابیان · متخصص پروتزهای دندانی">
-  <meta property="og:description" content="کارت تماس مطب — مسیریابی، تماس، هماهنگی نوبت و ذخیرهٔ شماره‌ها.">
+  <!-- Messenger previews when patients forward the card link -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="مطب دکتر فواد شهابیان | متخصص پروتز دندانی در اهواز">
+  <meta property="og:description" content="آدرس، تلفن، ساعات کاری و مسیریابی مطب دکتر فواد شهابیان، متخصص پروتزهای دندانی در اهواز (کیانپارس)؛ تماس و هماهنگی نوبت.">
   <meta property="og:image" content="https://dentcast.ir/author.webp">
   <meta property="og:url" content="https://dentcast.ir/card/">
   <meta property="og:locale" content="fa_IR">
@@ -42,8 +39,101 @@
 
   <link rel="icon" href="/logo-v2.png" type="image/png">
   <link rel="preload" as="font" href="/fonts/Vazirmatn[wght].woff2" type="font/woff2" crossorigin>
-  <title>دکتر فؤاد شهابیان · کارت تماس</title>
-  <meta name="description" content="کارت تماس دکتر فؤاد شهابیان، متخصص پروتزهای دندانی — مسیریابی مطب، تماس و هماهنگی نوبت.">
+  <title>مطب دکتر فواد شهابیان | متخصص پروتز دندانی در اهواز</title>
+  <meta name="description" content="آدرس، تلفن، ساعات کاری و مسیریابی مطب دکتر فواد شهابیان، متخصص پروتزهای دندانی در اهواز (کیانپارس)؛ تماس و هماهنگی نوبت.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ContactPage",
+        "@id": "https://dentcast.ir/card/#webpage",
+        "url": "https://dentcast.ir/card/",
+        "name": "مطب دکتر فواد شهابیان | متخصص پروتز دندانی در اهواز",
+        "description": "آدرس، تلفن، ساعات کاری و مسیریابی مطب دکتر فواد شهابیان، متخصص پروتزهای دندانی در اهواز (کیانپارس)؛ تماس و هماهنگی نوبت.",
+        "inLanguage": "fa",
+        "mainEntity": {
+          "@id": "https://dentcast.org/#dentist-ahvaz"
+        },
+        "about": {
+          "@id": "https://dentcast.org/#person-foad"
+        }
+      },
+      {
+        "@type": "Dentist",
+        "@id": "https://dentcast.org/#dentist-ahvaz",
+        "name": "مطب دکتر فواد شهابیان",
+        "url": "https://dentcast.ir/card/",
+        "telephone": [
+          "+986133380090",
+          "+986133380091"
+        ],
+        "medicalSpecialty": "https://schema.org/Dentistry",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "کیانپارس، خیابان ۶ غربی، مجتمع ایران نگین، طبقه ۴، واحد ۱",
+          "addressLocality": "اهواز",
+          "addressRegion": "خوزستان",
+          "postalCode": "6155836857",
+          "addressCountry": "IR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 31.3449817,
+          "longitude": 48.6000736
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "https://schema.org/Saturday",
+              "https://schema.org/Sunday",
+              "https://schema.org/Monday",
+              "https://schema.org/Tuesday",
+              "https://schema.org/Wednesday"
+            ],
+            "opens": "12:30",
+            "closes": "19:00"
+          }
+        ],
+        "founder": {
+          "@id": "https://dentcast.org/#person-foad"
+        },
+        "employee": {
+          "@id": "https://dentcast.org/#person-foad"
+        },
+        "hasMap": "https://nshn.ir/32sbkzKEOBbXR4"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://dentcast.org/#person-foad",
+        "name": "Foad Shahabian",
+        "alternateName": [
+          "فواد شهابیان",
+          "Foad Shahabian Moghaddam",
+          "فواد شهابیان مقدم"
+        ],
+        "url": "https://dentcast.org/about.html",
+        "image": "https://dentcast.org/author.webp",
+        "jobTitle": "متخصص پروتزهای دندانی",
+        "workLocation": {
+          "@id": "https://dentcast.org/#dentist-ahvaz"
+        },
+        "alumniOf": [
+          {
+            "@type": "EducationalOrganization",
+            "name": "دانشگاه علوم پزشکی شهید بهشتی"
+          },
+          {
+            "@type": "EducationalOrganization",
+            "name": "دانشگاه علوم پزشکی مشهد"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <!-- Vazirmatn (same faces as the main site) -->
   <style>
@@ -266,6 +356,12 @@
 
   /* ===== 3 · ADDRESS ===== */
   .address{ margin-top:1.125rem; }
+  .clinic-detail{
+    margin:0.4375rem 0 0;
+    font-size:.83rem;
+    color:var(--muted);
+    line-height:1.65;
+  }
   .addr-panel{
     display:flex;
     align-items:flex-start;
@@ -597,8 +693,10 @@
       <div class="addr-panel">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
         <span class="addr-txt">
-          <span class="addr-label">آدرس مطب</span>
+          <span class="addr-label">آدرس مطب دکتر فواد شهابیان</span>
           <span class="addr-value" id="addr-text">اهواز، کیانپارس، خیابان ۶ غربی، مجتمع ایران نگین، طبقه ۴، واحد ۱</span>
+          <span class="addr-value clinic-detail">کد پستی: ۶۱۵۵۸۳۶۸۵۷</span>
+          <span class="addr-value clinic-detail">ساعات معمول مطب: شنبه تا چهارشنبه، ۱۲:۳۰ تا ۱۹:۰۰</span>
         </span>
         <button class="copy-btn" type="button" id="copy-addr" data-track="copy_address" aria-label="کپی آدرس مطب">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
@@ -769,7 +867,7 @@
 
     /* --- Open/closed pill ---
        Two sources, in this order. The page itself computes the ORDINARY week
-       (Sat-Wed, 12:30-19:00 Asia/Tehran, matching the openingHoursSpecification
+       (Sat-Wed, 12:30-19:00 Asia/Tehran, matching the Dentist openingHoursSpecification
        in /about.html — update both together). The API's GET /clinic/status is
        asked whether today falls inside an announced closure, and if it does its
        sentence replaces the calculation outright.
