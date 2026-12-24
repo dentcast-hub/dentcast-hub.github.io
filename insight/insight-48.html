@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "همه‌ی سیستم‌های کره‌ای یک سایز نیستند؛ تفاوتِ سایزِ گلِ پیچ و آچار در سیستم‌های ایمپلنتِ کره‌ای",
       "description": "بیشترِ ما سیستم‌های کره‌ای را یک خانواده‌ی هم‌سایز فرض می‌کنیم، اما گلِ پیچشان دو گروه است: ۱.۲ میلی‌متر (مگاژن و اوستم) و ۱.۲۵ میلی‌متر (دنتیس، دنتیوم، MIS). همین اختلافِ ۰.۰۵ میلی‌متری باعث می‌شود آچار روی پیچِ سالم لق بزند یا تا ته ننشیند، و اگر گشتاور بدهی پیچِ سالم واقعاً هرز می‌شود. این نکتهٔ کلینیکی توضیح می‌دهد چطور آچار را با سیستمِ پیچ ست کنیم و در کارِ اباتمنت کاستوم منشأ پیچ را پیدا کنیم.",
       "image": "https://dentcast.org/insight/insight48.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -155,22 +158,34 @@
   "name": "همه‌ی سیستم‌های کره‌ای یک سایز نیستند؛ تفاوتِ سایزِ گلِ پیچ و آچار در سیستم‌های ایمپلنتِ کره‌ای | دنت‌کست",
   "description": "بیشترِ ما سیستم‌های کره‌ای را یک خانواده‌ی هم‌سایز فرض می‌کنیم، اما گلِ پیچشان دو گروه است: ۱.۲ میلی‌متر (مگاژن و اوستم) و ۱.۲۵ میلی‌متر (دنتیس، دنتیوم، MIS). همین اختلافِ ۰.۰۵ میلی‌متری باعث می‌شود آچار روی پیچِ سالم لق بزند یا تا ته ننشیند، و اگر گشتاور بدهی پیچِ سالم واقعاً هرز می‌شود. این نکتهٔ کلینیکی توضیح می‌دهد چطور آچار را با سیستمِ پیچ ست کنیم و در کارِ اباتمنت کاستوم منشأ پیچ را پیدا کنیم.",
   "datePublished": "2026-06-14",
-      "dateModified": "2026-06-14",
+  "dateModified": "2026-06-14",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-06-14",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Korean Implant System Screw–Driver Size Mismatch and Screw Stripping"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Korean Implant System Screw–Driver Size Mismatch and Screw Stripping"
+  }
 }
 </script>
 <script type="application/ld+json">

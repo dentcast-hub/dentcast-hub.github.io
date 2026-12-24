@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "کش اومدن قالب دندان یعنی چی؟ چرا لابراتوار می‌گه واش کش اومده و باید دوباره قالب بگیرید؟",
       "description": "وقتی لابراتوار می‌گوید قالب یا واش «کش آمده»، منظورش این است که ماده پیش از ست شدن کامل از دهان خارج شده و هنگام بیرون آوردن دفرمه شده؛ پس قالب شکل واقعی دندان را ثبت نکرده و هر چیزی که روی آن ساخته شود روی دندان نمی‌نشیند. قالب‌گیری دستی روش دقیقی است به شرط رعایت اصولش، و یکی از آن اصول فرصت دادن به ماده برای ست شدن کامل است: تست ناخن روی پوتی نباید ردی باقی بگذارد، و واش نباید به دست یا دستکش بچسبد.",
       "image": "https://dentcast.org/insight/insight75.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "کش اومدن قالب دندان یعنی چی؟ چرا لابراتوار می‌گه واش کش اومده و باید دوباره قالب بگیرید؟ | دنت‌کست",
   "description": "وقتی لابراتوار می‌گوید قالب یا واش «کش آمده»، منظورش این است که ماده پیش از ست شدن کامل از دهان خارج شده و هنگام بیرون آوردن دفرمه شده؛ پس قالب شکل واقعی دندان را ثبت نکرده و هر چیزی که روی آن ساخته شود روی دندان نمی‌نشیند. قالب‌گیری دستی روش دقیقی است به شرط رعایت اصولش، و یکی از آن اصول فرصت دادن به ماده برای ست شدن کامل است: تست ناخن روی پوتی نباید ردی باقی بگذارد، و واش نباید به دست یا دستکش بچسبد.",
   "datePublished": "2026-09-15",
-      "dateModified": "2026-09-15",
+  "dateModified": "2026-09-15",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-09-15",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Distorted Dental Impression Due to Premature Removal Before Complete Setting"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Distorted Dental Impression Due to Premature Removal Before Complete Setting"
+  }
 }
 </script>
 <script type="application/ld+json">

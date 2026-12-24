@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "اصلاح اکلوژن رستوریشن‌های کوتاه با کمک بایت رجیستریشن و اسکن دیجیتال",
       "description": "وقتی اکلوژن یک رستوریشن کوتاه است، چطور می‌توانیم اصلاح آن را برای لابراتوار دقیق‌تر و قابل‌پیش‌بینی‌تر کنیم؟",
       "image": "https://dentcast.org/insight/insight103-1.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "اصلاح اکلوژن رستوریشن‌های کوتاه با کمک بایت رجیستریشن و اسکن دیجیتال | دنت‌کست",
   "description": "وقتی اکلوژن یک رستوریشن کوتاه است، چطور می‌توانیم اصلاح آن را برای لابراتوار دقیق‌تر و قابل‌پیش‌بینی‌تر کنیم؟",
   "datePublished": "2026-11-06",
-      "dateModified": "2026-11-06",
+  "dateModified": "2026-11-06",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-11-06",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Correcting Short Restorations with Bite Registration and Digital Scanning"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Correcting Short Restorations with Bite Registration and Digital Scanning"
+  }
 }
 </script>
 <script type="application/ld+json">

@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "قالب پیک‌آپ چیه؟ کاربردهاش چیه؟",
       "description": "قالب پیک‌آپ یعنی رستوریشن یا پروتز را در دهان بنشانیم و از آن قالب بگیریم تا داخل قالب بماند و همراهش بیرون بیاید؛ به این ترتیب لابراتوار علاوه بر فرم بافت‌ها، رابطه‌ی واقعی پروتز با دندان‌های مجاور و بافت نرم را هم دریافت می‌کند. کاربرد رایجش اصلاح کانتکت باز روکش است، و در انتقال فرم بافتِ شکل‌گرفته با موقت، ساخت روکش برای دندان پایه‌ی پارسیل موجود، پروتز تلسکوپیک و فریم‌ورک فول‌آرچ ایمپلنت هم به کار می‌رود.",
       "image": "https://dentcast.org/insight/insight80.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "قالب پیک‌آپ چیه؟ کاربردهاش چیه؟ | دنت‌کست",
   "description": "قالب پیک‌آپ یعنی رستوریشن یا پروتز را در دهان بنشانیم و از آن قالب بگیریم تا داخل قالب بماند و همراهش بیرون بیاید؛ به این ترتیب لابراتوار علاوه بر فرم بافت‌ها، رابطه‌ی واقعی پروتز با دندان‌های مجاور و بافت نرم را هم دریافت می‌کند. کاربرد رایجش اصلاح کانتکت باز روکش است، و در انتقال فرم بافتِ شکل‌گرفته با موقت، ساخت روکش برای دندان پایه‌ی پارسیل موجود، پروتز تلسکوپیک و فریم‌ورک فول‌آرچ ایمپلنت هم به کار می‌رود.",
   "datePublished": "2026-09-23",
-      "dateModified": "2026-09-23",
+  "dateModified": "2026-09-23",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-09-23",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Pick-up Impression Technique in Fixed, Removable and Implant Prosthodontics"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Pick-up Impression Technique in Fixed, Removable and Implant Prosthodontics"
+  }
 }
 </script>
 <script type="application/ld+json">

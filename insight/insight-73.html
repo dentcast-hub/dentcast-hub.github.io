@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "تعویض روکش و مدیریت بافت نرم در حضور التهاب ناشی از فودایمپکشن",
       "description": "روکش قبلی به دلیل کانتکت پروگزیمال نادرست، فود ایمپکشن و التهاب لثه ساخته بود. تراش به دلیل ایرادِ خودش اصلاح شد نه به دلیل شکایت بیمار، و نخ ریترکشن فقط در لینگوال قرار گرفت — تنها ناحیه‌ای که سالکوس قابل ریترکت داشت؛ خونریزی با ژل هموستاتیک کنترل شد و اسکن گرفته شد.",
       "image": "https://dentcast.org/insight/insight73.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "تعویض روکش و مدیریت بافت نرم در حضور التهاب ناشی از فودایمپکشن | دنت‌کست",
   "description": "روکش قبلی به دلیل کانتکت پروگزیمال نادرست، فود ایمپکشن و التهاب لثه ساخته بود. تراش به دلیل ایرادِ خودش اصلاح شد نه به دلیل شکایت بیمار، و نخ ریترکشن فقط در لینگوال قرار گرفت — تنها ناحیه‌ای که سالکوس قابل ریترکت داشت؛ خونریزی با ژل هموستاتیک کنترل شد و اسکن گرفته شد.",
   "datePublished": "2026-09-14",
-      "dateModified": "2026-09-14",
+  "dateModified": "2026-09-14",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-09-14",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Gingival Inflammation from Food Impaction Under a Defective Crown"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Gingival Inflammation from Food Impaction Under a Defective Crown"
+  }
 }
 </script>
 <script type="application/ld+json">

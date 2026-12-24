@@ -82,7 +82,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "فرم کانین روی ایمپلنت؛ اهمیت جهت ریج لبیال",
       "description": "در روکش پترن کانین روی ایمپلنت، ریج لبیال عمودی تاج را بدون شیب مزیالی و ناهماهنگ با قوس نشان می‌دهد؛ معیار اصلاح، شیب کانین در چیدمان پروتز کامل است.",
       "author": {
@@ -96,7 +96,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "image": "https://dentcast.org/insight/insight126-1.webp",
       "mainEntityOfPage": {
@@ -150,22 +153,34 @@
   "name": "فرم کانین روی ایمپلنت؛ اهمیت جهت ریج لبیال | دنت‌کست",
   "description": "در روکش پترن کانین روی ایمپلنت، ریج لبیال عمودی تاج را بدون شیب مزیالی و ناهماهنگ با قوس نشان می‌دهد؛ معیار اصلاح، شیب کانین در چیدمان پروتز کامل است.",
   "datePublished": "2026-12-09",
-      "dateModified": "2026-12-09",
+  "dateModified": "2026-12-09",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-12-09",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Missing Maxillary Canine Restored with a Dental Implant"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Missing Maxillary Canine Restored with a Dental Implant"
+  }
 }
 </script>
 <script type="application/ld+json">

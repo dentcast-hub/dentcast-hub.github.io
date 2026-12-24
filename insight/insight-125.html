@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "ثبت رابطه‌ی فکی: قالب تمام فک و چیزی بیشتر از یک تکه پوتی",
       "description": "در اکلوژن پایدار، تکه پوتی یا موم بین دندان‌ها کمکی به مانت نمی‌کند و ممکن است مضر باشد؛ در اکلوژن ناپایدار، قالب تمام فک و ثبت رابطه روی رکورد بیس و وکس ریم لازم است.",
       "author": {
@@ -97,7 +97,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "image": "https://dentcast.org/insight/insight125-1.webp",
       "mainEntityOfPage": {
@@ -151,22 +154,34 @@
   "name": "ثبت رابطه‌ی فکی: قالب تمام فک و چیزی بیشتر از یک تکه پوتی | دنت‌کست",
   "description": "در اکلوژن پایدار، تکه پوتی یا موم بین دندان‌ها کمکی به مانت نمی‌کند و ممکن است مضر باشد؛ در اکلوژن ناپایدار، قالب تمام فک و ثبت رابطه روی رکورد بیس و وکس ریم لازم است.",
   "datePublished": "2026-12-06",
-      "dateModified": "2026-12-06",
+  "dateModified": "2026-12-06",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-12-06",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Unstable Occlusion in Partial Edentulism"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Unstable Occlusion in Partial Edentulism"
+  }
 }
 </script>
 <script type="application/ld+json">

@@ -149,7 +149,7 @@ main.article-content-wrap>h1{color:var(--txt);}
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "Gingival Level Difference Between Two Central Incisors: Making a Crown Look Shorter with Line Angles",
       "description": "The gingiva of one of two central incisors sits higher, and its clinical crown looks longer. How should the crown be designed so that the difference in length between the two teeth is less noticeable?",
       "author": {
@@ -205,22 +205,28 @@ main.article-content-wrap>h1{color:var(--txt);}
   "name": "Gingival Level Difference Between Two Central Incisors: Making a Crown Look Shorter with Line Angles | DentCast",
   "description": "The gingiva of one of two central incisors sits higher, and its clinical crown looks longer. How should the crown be designed so that the difference in length between the two teeth is less noticeable?",
   "datePublished": "2026-11-01",
-      "dateModified": "2026-11-01",
+  "dateModified": "2026-11-01",
   "inLanguage": "en",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@id": "https://dentcast.org/#person-foad" },
-  "reviewedBy": { "@id": "https://dentcast.org/#person-foad" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
+  "reviewedBy": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
   "lastReviewed": "2026-11-01",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Gingival Level Difference Between Central Incisors"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Gingival Level Difference Between Central Incisors"
+  }
 }
 </script>
 <script type="application/ld+json">

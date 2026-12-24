@@ -170,7 +170,7 @@ main.article-content-wrap>h1{color:var(--txt);}
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "Can a Cast Post and Core Be Temporarily Cemented?",
       "description": "Sometimes, the quality of the root canal treatment is uncertain, yet the tooth needs a post to retain the restoration. Could temporary cementation of a cast post and core preserve access to the canal?",
       "author": {
@@ -211,22 +211,28 @@ main.article-content-wrap>h1{color:var(--txt);}
   "name": "Can a Cast Post and Core Be Temporarily Cemented? | DentCast",
   "description": "Sometimes, the quality of the root canal treatment is uncertain, yet the tooth needs a post to retain the restoration. Could temporary cementation of a cast post and core preserve access to the canal?",
   "datePublished": "2026-10-21",
-      "dateModified": "2026-10-21",
+  "dateModified": "2026-10-21",
   "inLanguage": "en",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@id": "https://dentcast.org/#person-foad" },
-  "reviewedBy": { "@id": "https://dentcast.org/#person-foad" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
+  "reviewedBy": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
   "lastReviewed": "2026-10-21",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Endodontically Treated Tooth"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Endodontically Treated Tooth"
+  }
 }
 </script>
 <script type="application/ld+json">

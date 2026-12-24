@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "وقتی روکش قدیمی بیمار، خودش روکش موقت میشه",
       "description": "وقتی تراش دندانی که روکش قبلی دارد اصلاح می‌شود، اگر روکش قبلی سالم خارج شده باشد، می‌توان همان را با رزین ریلاین کرد و به عنوان روکش موقت به بیمار تحویل داد: سطح داخلی با رزین پر می‌شود، روکش روی تراش جدید می‌نشیند تا فرم آن را ثبت کند، و بعد از ست شدن رزین، اضافه‌ها برداشته و مارجین‌ها تمیز می‌شوند. بیمار با روکشی می‌رود که فرم و اکلوژنش برایش آشناست و ساخت موقت به چند دقیقه ریلاین خلاصه می‌شود.",
       "image": "https://dentcast.org/insight/insight81.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "وقتی روکش قدیمی بیمار، خودش روکش موقت میشه | دنت‌کست",
   "description": "وقتی تراش دندانی که روکش قبلی دارد اصلاح می‌شود، اگر روکش قبلی سالم خارج شده باشد، می‌توان همان را با رزین ریلاین کرد و به عنوان روکش موقت به بیمار تحویل داد: سطح داخلی با رزین پر می‌شود، روکش روی تراش جدید می‌نشیند تا فرم آن را ثبت کند، و بعد از ست شدن رزین، اضافه‌ها برداشته و مارجین‌ها تمیز می‌شوند. بیمار با روکشی می‌رود که فرم و اکلوژنش برایش آشناست و ساخت موقت به چند دقیقه ریلاین خلاصه می‌شود.",
   "datePublished": "2026-09-23",
-      "dateModified": "2026-09-23",
+  "dateModified": "2026-09-23",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-09-23",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Chairside Resin Relining of an Existing Crown as a Provisional Restoration"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Chairside Resin Relining of an Existing Crown as a Provisional Restoration"
+  }
 }
 </script>
 <script type="application/ld+json">

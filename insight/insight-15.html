@@ -103,7 +103,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "گیر کردن پست‌وکور بعد از ساخت؛ ترفند خارج‌سازی",
       "description": "آموزش یک ترفند کلینیکی ساده با استفاده از فرز نیف‌اِج برای خارج کردن پست‌وکورهایی که به دلیل اصطکاک بالا در ریشه گیر کرده‌اند. نوشته دکتر فواد شهابیان.",
       "image": "https://dentcast.org/insight/insight15.webp",
@@ -118,7 +118,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -175,22 +178,34 @@
   "name": "گیر کردن پست‌وکور بعد از ساخت؛ ترفند خارج‌سازی | دنت‌کست",
   "description": "وقتی پست‌وکور بعد از امتحان کردن گیر می‌کند چه باید کرد؟ آموزش یک ترفند ساده با فرز نیف‌اِج برای خارج‌سازی بدون آسیب به کور یا دندان.",
   "datePublished": "2025-12-19",
-      "dateModified": "2025-12-19",
+  "dateModified": "2025-12-19",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2025-12-19",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

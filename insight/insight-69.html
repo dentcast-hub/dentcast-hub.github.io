@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "مدیریت کانتکت پروگزیمال باز در تحویل روکش: یک راهکار عملی در مطب",
       "description": "در مواقعی که روکش از نظر تطابق مارجینال و اکلوژن ایده‌آل است اما کانتکت آن با دندان مجاور باز یا ضعیف است، ارسال مجدد کار به لابراتوار تنها گزینه پیش رو نیست. اصلاح فرم دندان طبیعی مجاور با کامپوزیت، می‌تواند در کیس‌های منتخب به عنوان یک رویکرد جایگزین و کاربردی در نظر گرفته شود.",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "مدیریت کانتکت پروگزیمال باز در تحویل روکش: یک راهکار عملی در مطب | دنت‌کست",
   "description": "در مواقعی که روکش از نظر تطابق مارجینال و اکلوژن ایده‌آل است اما کانتکت آن با دندان مجاور باز یا ضعیف است، ارسال مجدد کار به لابراتوار تنها گزینه پیش رو نیست. اصلاح فرم دندان طبیعی مجاور با کامپوزیت، می‌تواند در کیس‌های منتخب به عنوان یک رویکرد جایگزین و کاربردی در نظر گرفته شود.",
   "datePublished": "2026-08-30",
-      "dateModified": "2026-08-30",
+  "dateModified": "2026-08-30",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-08-30",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Open Proximal Contact at Crown Delivery"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Open Proximal Contact at Crown Delivery"
+  }
 }
 </script>
 <script type="application/ld+json">

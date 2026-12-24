@@ -165,7 +165,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "My Method for Pain-Free Local Anesthetic Injection",
       "description": "A three-step method for reducing injection pain in richly innervated areas: vibrating a mirror on the mucosa, a shallow, slow deposit of a few drops, and a wait of about 30 seconds before completing the injection.",
       "author": {
@@ -206,22 +206,28 @@
   "name": "My Method for Pain-Free Local Anesthetic Injection | DentCast",
   "description": "A three-step method for reducing injection pain in richly innervated areas: vibrating a mirror on the mucosa, a shallow, slow deposit of a few drops, and a wait of about 30 seconds before completing the injection.",
   "datePublished": "2026-10-06",
-      "dateModified": "2026-10-06",
+  "dateModified": "2026-10-06",
   "inLanguage": "en",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@id": "https://dentcast.org/#person-foad" },
-  "reviewedBy": { "@id": "https://dentcast.org/#person-foad" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
+  "reviewedBy": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
   "lastReviewed": "2026-10-06",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Pain during Dental Local Anesthetic Injection"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Pain during Dental Local Anesthetic Injection"
+  }
 }
 </script>
 <script type="application/ld+json">

@@ -149,7 +149,7 @@ main.article-content-wrap>h1{color:var(--txt);}
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "Reverse Smile Arc in a Lab Mock-up Design",
       "description": "In the lab's mock-up, the centrals were shorter than the canines and the posterior teeth, so the smile arc came out reversed; the reason was that I had not told the lab the central length.",
       "author": {
@@ -205,22 +205,28 @@ main.article-content-wrap>h1{color:var(--txt);}
   "name": "Reverse Smile Arc in a Lab Mock-up Design | DentCast",
   "description": "In the lab's mock-up, the centrals were shorter than the canines and the posterior teeth, so the smile arc came out reversed; the reason was that I had not told the lab the central length.",
   "datePublished": "2026-11-15",
-      "dateModified": "2026-11-15",
+  "dateModified": "2026-11-15",
   "inLanguage": "en",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@id": "https://dentcast.org/#person-foad" },
-  "reviewedBy": { "@id": "https://dentcast.org/#person-foad" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
+  "reviewedBy": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
   "lastReviewed": "2026-11-15",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Reverse Smile Arc in a Lab Mock-up Design"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Reverse Smile Arc in a Lab Mock-up Design"
+  }
 }
 </script>
 <script type="application/ld+json">

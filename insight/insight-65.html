@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "چرا بعد هر بار سمان مجدد اکلوژن رو چک میکنم؟",
       "description": "بعد از هر بار سمان کردن مجدد روکش، اکلوژن را دوباره چک می‌کنم — چه دلیلش فاصله‌ی زمانی بین دو سمان و پویاییِ طبیعیِ سیستمِ دندانی باشد، چه فقط تعویضِ نوعِ سمان با فیلم‌تیکنسِ متفاوت. این حساسیت به‌خصوص در طرحِ گروپ‌فانکشن اهمیت دارد، جایی که کوچک‌ترین تغییر می‌تواند در حرکاتِ طرفی تداخل ایجاد کند.",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "چرا بعد هر بار سمان مجدد اکلوژن رو چک میکنم؟ | دنت‌کست",
   "description": "بعد از هر بار سمان کردن مجدد روکش، اکلوژن را دوباره چک می‌کنم — چه دلیلش فاصله‌ی زمانی بین دو سمان و پویاییِ طبیعیِ سیستمِ دندانی باشد، چه فقط تعویضِ نوعِ سمان با فیلم‌تیکنسِ متفاوت. این حساسیت به‌خصوص در طرحِ گروپ‌فانکشن اهمیت دارد، جایی که کوچک‌ترین تغییر می‌تواند در حرکاتِ طرفی تداخل ایجاد کند.",
   "datePublished": "2026-08-16",
-      "dateModified": "2026-08-16",
+  "dateModified": "2026-08-16",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-08-16",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Occlusal Change After Recementation Due to Elapsed Time or a Different Cement Film Thickness"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Occlusal Change After Recementation Due to Elapsed Time or a Different Cement Film Thickness"
+  }
 }
 </script>
 <script type="application/ld+json">

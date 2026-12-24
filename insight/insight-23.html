@@ -84,7 +84,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "وقتی رادیولوسنسی منظم زیر ترمیم، پوسیدگی نیست",
       "description": "تجربهٔ کلینیکی در تفسیر رادیولوسنسی منظم زیر ترمیم‌های دندانی و تمایز آن از پوسیدگی ثانویه؛ با تأکید بر نقش لاینرها و کامپوزیت‌های رادیولوسنت در ایجاد این الگو.",
       "image": "https://dentcast.org/insight/insight23.webp",
@@ -99,7 +99,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -156,22 +159,34 @@
   "name": "وقتی رادیولوسنسی منظم زیر ترمیم، پوسیدگی نیست | دنت‌کست",
   "description": "تجربهٔ کلینیکی در تفسیر رادیولوسنسی منظم زیر ترمیم‌های دندانی و تمایز آن از پوسیدگی ثانویه؛ با تأکید بر نقش لاینرها و کامپوزیت‌های رادیولوسنت در ایجاد این الگو.",
   "datePublished": "2026-02-21",
-      "dateModified": "2026-02-21",
+  "dateModified": "2026-02-21",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-02-21",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "شکست مکرر کانکتور روکش‌های ایمپلنتی زیرکونیا در بیمار پارافانکشنال",
       "description": "روکش‌های ایمپلنتی متصل زیرکونیا در بیمار پارافانکشنال دو بار از کانکتور شکستند. مسئله نیروست؛ تنظیم اکلوژن، روکش‌های جدا از هم، زیرکونیای 3Y و کنترل نیرو باید با هم دیده شوند.",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "شکست مکرر کانکتور روکش‌های ایمپلنتی زیرکونیا در بیمار پارافانکشنال | دنت‌کست",
   "description": "روکش‌های ایمپلنتی متصل زیرکونیا در بیمار پارافانکشنال دو بار از کانکتور شکستند. مسئله نیروست؛ تنظیم اکلوژن، روکش‌های جدا از هم، زیرکونیای 3Y و کنترل نیرو باید با هم دیده شوند.",
   "datePublished": "2026-11-22",
-      "dateModified": "2026-11-22",
+  "dateModified": "2026-11-22",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-11-22",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Repeated Connector Fracture of Zirconia Implant Crowns in a Parafunctional Patient"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Repeated Connector Fracture of Zirconia Implant Crowns in a Parafunctional Patient"
+  }
 }
 </script>
 <script type="application/ld+json">

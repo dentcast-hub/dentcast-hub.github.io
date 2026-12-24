@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "وقتی علتِ درد روشن نیست؛ منطقِ درمان از طریقِ تفریق",
       "description": "گاهی تصمیمِ درمانیِ درست از یک تشخیصِ قطعی شروع نمی‌شود، بلکه از حذفِ متغیری که نگه‌داشتنش هیچ سودی ندارد. این نکتهٔ کلینیکی رویکرد به یک دندان‌دردِ مولر با علتِ نامشخص را شرح می‌دهد: حذفِ دندانِ عقلِ بدونِ آنتاگونیست به‌عنوان یک متغیرِ بی‌ارزش برای کوچک‌کردنِ فضای احتمالات، و سپردنِ تشخیصِ افتراقیِ پالپی به متخصصِ ریشه، به‌جای قمار روی علت.",
       "image": "https://dentcast.org/insight/insight45.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -155,22 +158,34 @@
   "name": "وقتی علتِ درد روشن نیست؛ منطقِ درمان از طریقِ تفریق | دنت‌کست",
   "description": "گاهی تصمیمِ درمانیِ درست از یک تشخیصِ قطعی شروع نمی‌شود، بلکه از حذفِ متغیری که نگه‌داشتنش هیچ سودی ندارد. این نکتهٔ کلینیکی رویکرد به یک دندان‌دردِ مولر با علتِ نامشخص را شرح می‌دهد: حذفِ دندانِ عقلِ بدونِ آنتاگونیست به‌عنوان یک متغیرِ بی‌ارزش برای کوچک‌کردنِ فضای احتمالات، و سپردنِ تشخیصِ افتراقیِ پالپی به متخصصِ ریشه، به‌جای قمار روی علت.",
   "datePublished": "2026-06-08",
-      "dateModified": "2026-06-08",
+  "dateModified": "2026-06-08",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-06-08",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Orofacial Pain and Pulpal Diagnosis"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Orofacial Pain and Pulpal Diagnosis"
+  }
 }
 </script>
 <script type="application/ld+json">

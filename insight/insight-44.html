@@ -84,7 +84,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "وقتی روکش روی دندان ثبات ندارد؛ یک ترفند ساده برای تثبیت موقت",
       "description": "گاهی روکش روی دندان یا اباتمنت ثبات و موقعیت درست ندارد و همین، چک ظاهر و فیت، چک و تنظیم اکلوژن و سایر ارزیابی‌ها را غیرقابل‌اعتماد می‌کند—چون آنچه می‌بینی، روکش در جای اشتباه است. این نکتهٔ کلینیکی یک راه‌حل ساده را شرح می‌دهد: قرار دادن یک تکه دستمال کاغذی کوچک و خیس‌شده زیر سطح داخلی روکش تا یک واسطه‌ی ویسکوز موقت ایجاد شود که روکش را بدون قفل‌کردن در موقعیت درستش نگه می‌دارد و سپس به‌سادگی برداشته می‌شود.",
       "image": "https://dentcast.org/insight/insight44.webp",
@@ -99,7 +99,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -156,22 +159,34 @@
   "name": "وقتی روکش روی دندان ثبات ندارد؛ یک ترفند ساده برای تثبیت موقت | دنت‌کست",
   "description": "گاهی روکش روی دندان یا اباتمنت ثبات و موقعیت درست ندارد و همین، چک ظاهر و فیت، چک و تنظیم اکلوژن و سایر ارزیابی‌ها را غیرقابل‌اعتماد می‌کند—چون آنچه می‌بینی، روکش در جای اشتباه است. این نکتهٔ کلینیکی یک راه‌حل ساده را شرح می‌دهد: قرار دادن یک تکه دستمال کاغذی کوچک و خیس‌شده زیر سطح داخلی روکش تا یک واسطه‌ی ویسکوز موقت ایجاد شود که روکش را بدون قفل‌کردن در موقعیت درستش نگه می‌دارد و سپس به‌سادگی برداشته می‌شود.",
   "datePublished": "2026-05-30",
-      "dateModified": "2026-05-30",
+  "dateModified": "2026-05-30",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-05-30",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

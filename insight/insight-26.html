@@ -86,7 +86,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "انتقال صحیح اطلاعات Scan Body و نقش آن در موفقیت پروتز ایمپلنتی",
       "description": "تجربهٔ کلینیکی در پروتز ایمپلنتی دیجیتال درباره اهمیت انتقال دقیق اطلاعات Scan Body و انتخاب صحیح فایل کتابخانه‌ای؛ خطا در این مرحله می‌تواند به ساخت اباتمنت نامتناسب، عدم نشستن روکش و افزایش ریسک شکست در کانکتور/جوینت منجر شود.",
       "image": "https://dentcast.org/insight/insight26.webp",
@@ -101,7 +101,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -156,22 +159,34 @@
   "name": "انتقال صحیح اطلاعات Scan Body و نقش آن در موفقیت پروتز ایمپلنتی | دنت‌کست",
   "description": "تجربهٔ کلینیکی در پروتز ایمپلنتی دیجیتال درباره اهمیت انتقال دقیق اطلاعات Scan Body و انتخاب صحیح فایل کتابخانه‌ای؛ خطا در این مرحله می‌تواند به ساخت اباتمنت نامتناسب، عدم نشستن روکش و افزایش ریسک شکست در کانکتور/جوینت منجر شود.",
   "datePublished": "2026-02-25",
-      "dateModified": "2026-02-25",
+  "dateModified": "2026-02-25",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-02-25",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Dental Prosthetics and Implantology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Dental Prosthetics and Implantology"
+  }
 }
 </script>
 <script type="application/ld+json">

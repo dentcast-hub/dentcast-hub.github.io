@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "فریب خطای دید روی کست؛ راهکاری برای تنظیم روکش تک‌واحدی سانترال",
       "description": "روکش تک‌واحدی سانترال هنگام صحبت کردن نسبت به خط لب کوتاه به نظر می‌رسید، بدون آنکه واقعاً کوتاه ساخته شده باشد: لبه‌ی شیب‌دار سانترال مجاور و اختلاف سطح لثه‌ی لترال‌ها روی کست گچی خطای دید می‌ساختند. راه‌حل این بود که تکنسین این لندمارک‌ها را نادیده بگیرد و فقط تقارن امبراژورهای اینسایزال و دیستالِ دو سانترال را یکسان دربیاورد؛ تنظیم نهایی طول داخل دهان انجام شد.",
       "image": "https://dentcast.org/insight/insight61.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -155,22 +158,34 @@
   "name": "فریب خطای دید روی کست؛ راهکاری برای تنظیم روکش تک‌واحدی سانترال | دنت‌کست",
   "description": "روکش تک‌واحدی سانترال هنگام صحبت کردن نسبت به خط لب کوتاه به نظر می‌رسید، بدون آنکه واقعاً کوتاه ساخته شده باشد: لبه‌ی شیب‌دار سانترال مجاور و اختلاف سطح لثه‌ی لترال‌ها روی کست گچی خطای دید می‌ساختند. راه‌حل این بود که تکنسین این لندمارک‌ها را نادیده بگیرد و فقط تقارن امبراژورهای اینسایزال و دیستالِ دو سانترال را یکسان دربیاورد؛ تنظیم نهایی طول داخل دهان انجام شد.",
   "datePublished": "2026-08-06",
-      "dateModified": "2026-08-06",
+  "dateModified": "2026-08-06",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-08-06",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Anterior Single-Unit Crown Length and Symmetry Discrepancy"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Anterior Single-Unit Crown Length and Symmetry Discrepancy"
+  }
 }
 </script>
 <script type="application/ld+json">

@@ -165,7 +165,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "A Simple Clue for Better Crown Design",
       "description": "One of the keys to crown design is matching its cusp inclinations to those of the patient’s own teeth.",
       "author": {
@@ -206,22 +206,28 @@
   "name": "A Simple Clue for Better Crown Design | DentCast",
   "description": "One of the keys to crown design is matching its cusp inclinations to those of the patient’s own teeth.",
   "datePublished": "2026-10-14",
-      "dateModified": "2026-10-14",
+  "dateModified": "2026-10-14",
   "inLanguage": "en",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@id": "https://dentcast.org/#person-foad" },
-  "reviewedBy": { "@id": "https://dentcast.org/#person-foad" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
+  "reviewedBy": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
   "lastReviewed": "2026-10-14",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Occlusal Morphology"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Occlusal Morphology"
+  }
 }
 </script>
 <script type="application/ld+json">

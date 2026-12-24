@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "قالب‌گیری ایمپلنت: اسکن دیجیتال",
       "description": "در قالب‌گیری دیجیتال، اسکن بادی روی ایمپلنت بسته می‌شود و نرم‌افزار موقعیت ایمپلنت را از شکل آن حساب می‌کند؛ نشستن کامل، لایبرری درست، سالم بودن اسکن بادی و ثبت امرجنس پروفایل دقت کار را تعیین می‌کنند.",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "قالب‌گیری ایمپلنت: اسکن دیجیتال | دنت‌کست",
   "description": "در قالب‌گیری دیجیتال، اسکن بادی روی ایمپلنت بسته می‌شود و نرم‌افزار موقعیت ایمپلنت را از شکل آن حساب می‌کند؛ نشستن کامل، لایبرری درست، سالم بودن اسکن بادی و ثبت امرجنس پروفایل دقت کار را تعیین می‌کنند.",
   "datePublished": "2026-11-17",
-      "dateModified": "2026-11-17",
+  "dateModified": "2026-11-17",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-11-17",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Implant Impression: Digital Scanning"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Implant Impression: Digital Scanning"
+  }
 }
 </script>
 <script type="application/ld+json">

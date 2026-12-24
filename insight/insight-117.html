@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "هگز اباتمنت ایمپلنت درگیر نمی‌شود؛ خطای انتخاب سیستم در لابراتوار",
       "description": "اباتمنت ساخت لابراتوار در دهان پایین‌تر از کست می‌نشست و هگزش درگیر نمی‌شد. علت، انتخاب قطعه و لایبرری یک سیستم دیگر به‌جای Ufit بود، نه اسکن.",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "هگز اباتمنت ایمپلنت درگیر نمی‌شود؛ خطای انتخاب سیستم در لابراتوار | دنت‌کست",
   "description": "اباتمنت ساخت لابراتوار در دهان پایین‌تر از کست می‌نشست و هگزش درگیر نمی‌شد. علت، انتخاب قطعه و لایبرری یک سیستم دیگر به‌جای Ufit بود، نه اسکن.",
   "datePublished": "2026-11-22",
-      "dateModified": "2026-11-22",
+  "dateModified": "2026-11-22",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-11-22",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Non-engaging Hex of an Implant Abutment from a Wrong-System Laboratory Component"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Non-engaging Hex of an Implant Abutment from a Wrong-System Laboratory Component"
+  }
 }
 </script>
 <script type="application/ld+json">

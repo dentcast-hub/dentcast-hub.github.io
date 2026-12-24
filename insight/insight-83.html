@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "کیس: دو ایمپلنت با زاویه‌ی نامناسب نسبت به هم، چطور قالب بگیریم؟",
       "description": "دو ایمپلنت کنار هم با زاویه‌ی نامناسب نسبت به هم کار شده‌اند و ایمپرشن کوپینگ‌ها همزمان جا نمی‌افتند. بدون اسکنر دو راه هست: یا اول اباتمنت ایمپلنتِ بدزاویه ساخته و در دهان بسته شود، با رزین به ایمپرشن کوپینگ ایمپلنت دوم اسپلینت شود و قالب open tray گرفته شود؛ یا از هر ایمپلنت جدا قالب گرفته شود و فریم‌ها در دهان پیکاپ شوند، به شرط اینکه لابراتوار برای زاویه‌ی دو اباتمنت نسبت به هم معیار داشته باشد.",
       "image": "https://dentcast.org/insight/insight83.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "کیس: دو ایمپلنت با زاویه‌ی نامناسب نسبت به هم، چطور قالب بگیریم؟ | دنت‌کست",
   "description": "دو ایمپلنت کنار هم با زاویه‌ی نامناسب نسبت به هم کار شده‌اند و ایمپرشن کوپینگ‌ها همزمان جا نمی‌افتند. بدون اسکنر دو راه هست: یا اول اباتمنت ایمپلنتِ بدزاویه ساخته و در دهان بسته شود، با رزین به ایمپرشن کوپینگ ایمپلنت دوم اسپلینت شود و قالب open tray گرفته شود؛ یا از هر ایمپلنت جدا قالب گرفته شود و فریم‌ها در دهان پیکاپ شوند، به شرط اینکه لابراتوار برای زاویه‌ی دو اباتمنت نسبت به هم معیار داشته باشد.",
   "datePublished": "2026-09-27",
-      "dateModified": "2026-09-27",
+  "dateModified": "2026-09-27",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-09-27",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Impression Making for Two Adjacent Non-Parallel Implants"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Impression Making for Two Adjacent Non-Parallel Implants"
+  }
 }
 </script>
 <script type="application/ld+json">

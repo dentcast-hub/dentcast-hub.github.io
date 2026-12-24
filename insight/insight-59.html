@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "چرا برای مطبم زینک فسفات می‌خرم",
       "description": "زینک فسفات از قفسه‌ی بیشتر مطب‌ها حذف شده، اما هنوز خریداری می‌شود؛ چون تنها سمانی است که هم‌زمان گیر جدی می‌دهد، روی رادیوگرافی دیده می‌شود و درآوردن روکش را غیرممکن نمی‌کند.",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -155,22 +158,34 @@
   "name": "چرا برای مطبم زینک فسفات می‌خرم | دنت‌کست",
   "description": "زینک فسفات از قفسه‌ی بیشتر مطب‌ها حذف شده، اما هنوز خریداری می‌شود؛ چون تنها سمانی است که هم‌زمان گیر جدی می‌دهد، روی رادیوگرافی دیده می‌شود و درآوردن روکش را غیرممکن نمی‌کند.",
   "datePublished": "2026-07-29",
-      "dateModified": "2026-07-29",
+  "dateModified": "2026-07-29",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-07-29",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Cement Selection for Crown Retention and Retrievability"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Cement Selection for Crown Retention and Retrievability"
+  }
 }
 </script>
 <script type="application/ld+json">

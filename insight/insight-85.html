@@ -83,7 +83,7 @@
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "چرا روکش ایمپلنت با سمان موقت مدام می‌افتد؟",
       "description": "روکش ایمپلنتی که با سمان موقت تحویل شده دو بار پشت سر هم افتاده و همکاری پرسیده آیا مشکل از فیت روکش است. در قالب پرسش و پاسخ مرور می‌کنیم علت را به چه ترتیبی باید پیدا کرد، چه چیزی باید تکرار شود و بلیچ شدن لثه موقع نشاندن روکش چه معنایی دارد.",
       "image": "https://dentcast.org/dentcast-cover.webp",
@@ -98,7 +98,10 @@
         "@id": "https://dentcast.org/#org-dentcast",
         "name": "DentCast",
         "url": "https://dentcast.org/",
-        "logo": {"@type": "ImageObject", "url": "https://dentcast.org/logo-v2.png"}
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://dentcast.org/logo-v2.png"
+        }
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -151,22 +154,34 @@
   "name": "چرا روکش ایمپلنت با سمان موقت مدام می‌افتد؟ | دنت‌کست",
   "description": "روکش ایمپلنتی که با سمان موقت تحویل شده دو بار پشت سر هم افتاده و همکاری پرسیده آیا مشکل از فیت روکش است. در قالب پرسش و پاسخ مرور می‌کنیم علت را به چه ترتیبی باید پیدا کرد، چه چیزی باید تکرار شود و بلیچ شدن لثه موقع نشاندن روکش چه معنایی دارد.",
   "datePublished": "2026-09-28",
-      "dateModified": "2026-09-28",
+  "dateModified": "2026-09-28",
   "inLanguage": "fa",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
-  "reviewedBy": { "@type": "Person", "@id": "https://dentcast.org/#person-foad", "name": "Foad Shahabian", "url": "https://dentcast.org/about.html" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
+  "reviewedBy": {
+    "@type": "Person",
+    "@id": "https://dentcast.org/#person-foad",
+    "name": "Foad Shahabian",
+    "url": "https://dentcast.org/about.html"
+  },
   "lastReviewed": "2026-09-28",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "Repeated Debonding of a Temporarily Cemented Implant Crown"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "Repeated Debonding of a Temporarily Cemented Implant Crown"
+  }
 }
 </script>
 <script type="application/ld+json">

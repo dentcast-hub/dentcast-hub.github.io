@@ -149,7 +149,7 @@ main.article-content-wrap>h1{color:var(--txt);}
   "@graph": [
     {
       "@context": "https://schema.org",
-      "@type": "BlogPosting",
+      "@type": "TechArticle",
       "headline": "The probe caught; does that mean the tooth is carious?",
       "description": "A probe catch is a mechanical observation, not a definitive diagnosis of caries; the main diagnosis rests on a careful visual examination of a clean, dry tooth surface.",
       "author": {
@@ -205,22 +205,28 @@ main.article-content-wrap>h1{color:var(--txt);}
   "name": "The probe caught; does that mean the tooth is carious? | DentCast",
   "description": "A probe catch is a mechanical observation, not a definitive diagnosis of caries; the main diagnosis rests on a careful visual examination of a clean, dry tooth surface.",
   "datePublished": "2026-11-23",
-      "dateModified": "2026-11-23",
+  "dateModified": "2026-11-23",
   "inLanguage": "en",
-  "isPartOf": { "@id": "https://dentcast.org/#website" },
-  "author": { "@id": "https://dentcast.org/#person-foad" },
-  "reviewedBy": { "@id": "https://dentcast.org/#person-foad" },
+  "isPartOf": {
+    "@id": "https://dentcast.org/#website"
+  },
+  "author": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
+  "reviewedBy": {
+    "@id": "https://dentcast.org/#person-foad"
+  },
   "lastReviewed": "2026-11-23",
   "audience": {
     "@type": "MedicalAudience",
-    "audienceType": "Dentist",
-    "healthCondition": {
-      "@type": "MedicalCondition",
-      "name": "The probe caught; does that mean the tooth is carious?"
-    }
+    "audienceType": "Dentist"
   },
   "specialty": "Dentistry",
-  "medicalAudience": "Dentist"
+  "medicalAudience": "https://schema.org/Clinician",
+  "about": {
+    "@type": "Thing",
+    "name": "The probe caught; does that mean the tooth is carious?"
+  }
 }
 </script>
 <script type="application/ld+json">
