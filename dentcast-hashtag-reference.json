@@ -650,7 +650,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 74,
+   "count": 75,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -725,7 +725,8 @@
     "sharehub/share-80",
     "sharehub/share-81",
     "sharehub/share-82",
-    "sharehub/share-83"
+    "sharehub/share-83",
+    "sharehub/share-84"
    ]
   },
   {
@@ -4874,6 +4875,44 @@
    ]
   },
   {
+   "key": "طراحی_لبخند",
+   "tag": "#طراحی_لبخند",
+   "domain": null,
+   "words": 2,
+   "definition": "آنالیز و طراحیِ نسبت‌های لبخند.",
+   "use_when": "مقاله قاعده‌ای برای طراحی لبخند بدهد.",
+   "aliases": [
+    "smile design",
+    "دیزاین لبخند",
+    "آنالیز لبخند",
+    "DSD",
+    "digital smile design",
+    "دی اس دی",
+    "اسمایل دیزاین",
+    "اصلاح طرح لبخند"
+   ],
+   "variants": [
+    "#آنالیز_لبخند",
+    "#SmileDesign",
+    "#Smile_Design"
+   ],
+   "co_tags": [],
+   "count": 11,
+   "content_ids": [
+    "episodes/episode-28",
+    "episodes/episode-38",
+    "episodes/episode-46",
+    "episodes/episode-118",
+    "episodes/episode-150-1",
+    "litecast/lite-CAST7",
+    "notecast/episode-28",
+    "insight/insight-72",
+    "insight/insight-108",
+    "notecast/episode-46",
+    "sharehub/share-84"
+   ]
+  },
+  {
    "key": "متاآنالیز",
    "tag": "#متاآنالیز",
    "domain": null,
@@ -5213,43 +5252,6 @@
     "insight/insight-82",
     "sharehub/share-35",
     "notecast/episode-45"
-   ]
-  },
-  {
-   "key": "طراحی_لبخند",
-   "tag": "#طراحی_لبخند",
-   "domain": null,
-   "words": 2,
-   "definition": "آنالیز و طراحیِ نسبت‌های لبخند.",
-   "use_when": "مقاله قاعده‌ای برای طراحی لبخند بدهد.",
-   "aliases": [
-    "smile design",
-    "دیزاین لبخند",
-    "آنالیز لبخند",
-    "DSD",
-    "digital smile design",
-    "دی اس دی",
-    "اسمایل دیزاین",
-    "اصلاح طرح لبخند"
-   ],
-   "variants": [
-    "#آنالیز_لبخند",
-    "#SmileDesign",
-    "#Smile_Design"
-   ],
-   "co_tags": [],
-   "count": 10,
-   "content_ids": [
-    "episodes/episode-28",
-    "episodes/episode-38",
-    "episodes/episode-46",
-    "episodes/episode-118",
-    "episodes/episode-150-1",
-    "litecast/lite-CAST7",
-    "notecast/episode-28",
-    "insight/insight-72",
-    "insight/insight-108",
-    "notecast/episode-46"
    ]
   },
   {
@@ -6926,6 +6928,40 @@
    ]
   },
   {
+   "key": "خط_لب",
+   "tag": "#خط_لب",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "مرزی که لبِ بالا یا پایین هنگام صحبت کردن و خندیدن روی دندان‌ها می‌سازد و تعیین می‌کند چه مقدار از تاجِ دندان دیده شود؛ یک رفرنسِ داینامیکِ صورت که فقط در دهان قابل ارزیابی است و روی کستِ گچی وجود ندارد.",
+   "use_when": "مقاله طول یا نمایشِ دندانِ قدامی را نسبت به لب بسنجد — تعیینِ طولِ اینسایزال، ارزیابیِ نمایشِ دندان در گفتار یا لبخند، یا مقایسه‌ی مرجعِ داینامیک با مرجعِ استاتیکِ کست.",
+   "aliases": [
+    "lip line",
+    "خط لبخند",
+    "smile line",
+    "نمایش دندان",
+    "tooth display",
+    "خط لب بالا",
+    "high lip line",
+    "لیپ لاین",
+    "اسمایل لاین",
+    "خط خنده",
+    "incisal display",
+    "نمایش انسیزال"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "insight/insight-61",
+    "insight/insight-71",
+    "metanotes/meta-22",
+    "insight/insight-108",
+    "chairside/chairside-75",
+    "chairside/chairside-80",
+    "sharehub/share-84"
+   ]
+  },
+  {
    "key": "خطای_قالبگیری",
    "tag": "#خطای_قالبگیری",
    "domain": null,
@@ -7751,39 +7787,6 @@
     "dentai/dentai-31",
     "insight/insight-82",
     "notecast/episode-45"
-   ]
-  },
-  {
-   "key": "خط_لب",
-   "tag": "#خط_لب",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "مرزی که لبِ بالا یا پایین هنگام صحبت کردن و خندیدن روی دندان‌ها می‌سازد و تعیین می‌کند چه مقدار از تاجِ دندان دیده شود؛ یک رفرنسِ داینامیکِ صورت که فقط در دهان قابل ارزیابی است و روی کستِ گچی وجود ندارد.",
-   "use_when": "مقاله طول یا نمایشِ دندانِ قدامی را نسبت به لب بسنجد — تعیینِ طولِ اینسایزال، ارزیابیِ نمایشِ دندان در گفتار یا لبخند، یا مقایسه‌ی مرجعِ داینامیک با مرجعِ استاتیکِ کست.",
-   "aliases": [
-    "lip line",
-    "خط لبخند",
-    "smile line",
-    "نمایش دندان",
-    "tooth display",
-    "خط لب بالا",
-    "high lip line",
-    "لیپ لاین",
-    "اسمایل لاین",
-    "خط خنده",
-    "incisal display",
-    "نمایش انسیزال"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "insight/insight-61",
-    "insight/insight-71",
-    "metanotes/meta-22",
-    "insight/insight-108",
-    "chairside/chairside-75",
-    "chairside/chairside-80"
    ]
   },
   {
@@ -12237,6 +12240,29 @@
    ]
   },
   {
+   "key": "دندانپزشکی_زیبایی",
+   "tag": "#دندانپزشکی_زیبایی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "درمان‌هایی که هدف اصلی‌شان زیبایی است.",
+   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
+   "aliases": [
+    "cosmetic dentistry",
+    "esthetic dentistry",
+    "دندانپزشکی کازمتیک",
+    "aesthetic dentistry",
+    "دندانپزشکی استتیک"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "metanotes/meta-1",
+    "sharehub/share-8",
+    "sharehub/share-84"
+   ]
+  },
+  {
    "key": "دیابت",
    "tag": "#دیابت",
    "domain": "clinical",
@@ -14242,6 +14268,30 @@
    ]
   },
   {
+   "key": "بوتاکس",
+   "tag": "#بوتاکس",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "تزریقِ بوتولینوم توکسین A به عضلاتِ بالابرنده‌ی لبِ بالا برای کاهشِ نمایشِ لثه؛ اثری موقت با میانگینِ دوامِ چهار تا شش ماه.",
+   "use_when": "مقاله تزریقِ بوتاکس را برای درمان یا استتارِ لبخند لثه‌ای یا لبِ هایپرموبایل بررسی کند.",
+   "aliases": [
+    "botox",
+    "botulinum toxin",
+    "بوتاکس لب",
+    "تزریق بوتاکس",
+    "botulinum toxin A",
+    "بوتولینوم توکسین",
+    "سم بوتولینوم"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "sharehub/share-14",
+    "sharehub/share-84"
+   ]
+  },
+  {
    "key": "تحلیل_مفهومی",
    "tag": "#تحلیل_مفهومی",
    "domain": "clinical",
@@ -14907,28 +14957,6 @@
    "content_ids": [
     "litecast/lite-CAST2",
     "litecast/lite-CAST4"
-   ]
-  },
-  {
-   "key": "دندانپزشکی_زیبایی",
-   "tag": "#دندانپزشکی_زیبایی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "درمان‌هایی که هدف اصلی‌شان زیبایی است.",
-   "use_when": "همراه یک تگ مشخص‌تر بیاید.",
-   "aliases": [
-    "cosmetic dentistry",
-    "esthetic dentistry",
-    "دندانپزشکی کازمتیک",
-    "aesthetic dentistry",
-    "دندانپزشکی استتیک"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "metanotes/meta-1",
-    "sharehub/share-8"
    ]
   },
   {
@@ -15819,6 +15847,33 @@
    "content_ids": [
     "dentai/dentai-8",
     "dentai/dentai-18"
+   ]
+  },
+  {
+   "key": "لبخند_لثه_ای",
+   "tag": "#لبخند_لثه‌ای",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "نمایش بیش‌ازحدِ لثه در بالای دندان‌های قدامیِ بالا هنگام لبخندِ کامل؛ آستانه‌ی بالینی طبق Global Diagnosis بیش از ۲ میلی‌متر بین حاشیه‌ی آزادِ لثه‌ی سانترال و لبه‌ی پایینیِ لب.",
+   "use_when": "مقاله علتِ نمایشِ لثه، اندازه‌گیریِ آن، یا انتخابِ درمان بر اساسِ علت را موضوع قرار دهد.",
+   "aliases": [
+    "گامی اسمایل",
+    "gummy smile",
+    "excessive gingival display",
+    "نمایش بیش از حد لثه",
+    "gingival display",
+    "gingival smile",
+    "لبخند لثه نما",
+    "خنده لثه ای",
+    "لبخند گامی",
+    "نمایش لثه"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "sharehub/share-14",
+    "sharehub/share-84"
    ]
   },
   {
@@ -19186,29 +19241,6 @@
    ]
   },
   {
-   "key": "بوتاکس",
-   "tag": "#بوتاکس",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "تزریقِ بوتولینوم توکسین A به عضلاتِ بالابرنده‌ی لبِ بالا برای کاهشِ نمایشِ لثه؛ اثری موقت با میانگینِ دوامِ چهار تا شش ماه.",
-   "use_when": "مقاله تزریقِ بوتاکس را برای درمان یا استتارِ لبخند لثه‌ای یا لبِ هایپرموبایل بررسی کند.",
-   "aliases": [
-    "botox",
-    "botulinum toxin",
-    "بوتاکس لب",
-    "تزریق بوتاکس",
-    "botulinum toxin A",
-    "بوتولینوم توکسین",
-    "سم بوتولینوم"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "sharehub/share-14"
-   ]
-  },
-  {
    "key": "بی_نام_سازی",
    "tag": "#بی‌نام‌سازی",
    "domain": "clinical",
@@ -22236,32 +22268,6 @@
    "count": 1,
    "content_ids": [
     "insight/insight-23"
-   ]
-  },
-  {
-   "key": "لبخند_لثه_ای",
-   "tag": "#لبخند_لثه‌ای",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "نمایش بیش‌ازحدِ لثه در بالای دندان‌های قدامیِ بالا هنگام لبخندِ کامل؛ آستانه‌ی بالینی طبق Global Diagnosis بیش از ۲ میلی‌متر بین حاشیه‌ی آزادِ لثه‌ی سانترال و لبه‌ی پایینیِ لب.",
-   "use_when": "مقاله علتِ نمایشِ لثه، اندازه‌گیریِ آن، یا انتخابِ درمان بر اساسِ علت را موضوع قرار دهد.",
-   "aliases": [
-    "گامی اسمایل",
-    "gummy smile",
-    "excessive gingival display",
-    "نمایش بیش از حد لثه",
-    "gingival display",
-    "gingival smile",
-    "لبخند لثه نما",
-    "خنده لثه ای",
-    "لبخند گامی",
-    "نمایش لثه"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "sharehub/share-14"
    ]
   },
   {
