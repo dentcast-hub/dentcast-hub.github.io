@@ -49,7 +49,7 @@
   },
   "/plus/js/certificate-page.js": {
     "v": 49,
-    "hash": "18c1ff0d13c630d7"
+    "hash": "31202160f61c02dc"
   },
   "/plus/js/challenges-page.js": {
     "v": 26,
@@ -65,7 +65,7 @@
   },
   "/plus/js/dashboard-page.js": {
     "v": 134,
-    "hash": "f69fa4824b6986c2"
+    "hash": "3e6699720c0b5069"
   },
   "/plus/js/desboard-page.js": {
     "v": 52,
@@ -73,7 +73,7 @@
   },
   "/plus/js/exam-page.js": {
     "v": 66,
-    "hash": "5122b7fef73da957"
+    "hash": "5586a5cd3de2408a"
   },
   "/plus/js/highlights-page.js": {
     "v": 100,
@@ -81,11 +81,11 @@
   },
   "/plus/js/pathway-page.js": {
     "v": 104,
-    "hash": "67a2e4d1f4efa8a5"
+    "hash": "b7e9ae65a9ad5d28"
   },
   "/plus/js/pathways-page.js": {
     "v": 104,
-    "hash": "7307ff2af5e20e04"
+    "hash": "9763fb6174143359"
   },
   "/plus/js/pay-result-page.js": {
     "v": 73,
@@ -97,7 +97,7 @@
   },
   "/plus/js/profile-page.js": {
     "v": 110,
-    "hash": "e478ac7d20cf29e8"
+    "hash": "8c206b7e12c4e1cc"
   },
   "/plus/js/reading-compass-page.js": {
     "v": 89,
@@ -133,11 +133,11 @@
   },
   "dc-nav.js:V": {
     "v": 342,
-    "hash": "e5d418068058d962"
+    "hash": "b25a617e20d3ffac"
   },
   "modules:M": {
     "v": 284,
-    "hash": "a108a3b08da974d8"
+    "hash": "e18db1ecab253d09"
   },
   "spot.js:SPOT_V": {
     "v": 107,

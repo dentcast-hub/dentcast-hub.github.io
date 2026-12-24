@@ -42,7 +42,7 @@ export const CERT_TEXT = {
   verified: 'کد استعلام گواهینامه',
   dateLabel: 'تاریخ صدور',
   host: 'dentcast.ir/plus/certificate.html',
-  fine: 'دنت‌کست؛ همراه دندانپزشکان در مسیر یادگیری. این گواهینامه امتیاز بازآموزی یا مدرک رسمی محسوب نمی‌شود.',
+  fine: 'دنت‌کست؛ همراه دندانپزشکان در مسیر یادگیری',
 };
 export const CERT_TEXT_EN = {
   brand: 'DentCast',
@@ -57,7 +57,7 @@ export const CERT_TEXT_EN = {
   verified: 'Verification code',
   dateLabel: 'Date of issue',
   host: CERT_TEXT.host,
-  fine: 'DentCast — supporting lifelong learning in dentistry. This certificate does not confer continuing education credits or a formal academic qualification.',
+  fine: 'DentCast — supporting lifelong learning in dentistry',
 };
 
 const FA_DATE = new Intl.DateTimeFormat('fa-IR', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Tehran' });
