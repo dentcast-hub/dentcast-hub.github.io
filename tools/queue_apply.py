@@ -2277,12 +2277,13 @@ def assemble(a):
 
 
 def finish_writes(a, w, base, item, cid, m, cat, date, report, entry, pre):
-    chk = run([sys.executable, "tools/queue_install_des.py", "--check-text", str(item), cid], check=False)
+    supplement = ["--supplement", a.supplement] if a.supplement else []
+    chk = run([sys.executable, "tools/queue_install_des.py", "--check-text", str(item), cid] + supplement, check=False)
     if chk.returncode != 0 and not a.founder_text_change:
-        refuse("TEXT_MOVED", "page body does not carry 01-متن.md verbatim (every written byte was restored; "
+        refuse("TEXT_MOVED", "page body or figure captions differ from frozen 01/03/12 (every written byte was restored; "
                "rerun with --dry-run to inspect the staged page)",
                output=json.loads(chk.stdout))
-    des = [sys.executable, "tools/queue_install_des.py", str(item), cid, "--date", date]
+    des = [sys.executable, "tools/queue_install_des.py", str(item), cid, "--date", date] + supplement
     if a.founder_text_change:
         des += ["--founder-text-change", a.founder_text_change]
     des_r = json.loads(run(des).stdout)

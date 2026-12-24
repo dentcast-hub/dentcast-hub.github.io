@@ -8,10 +8,10 @@ never re-scored, never re-checked against the paper, never a reason to stop.
 What this tool does, deterministically (no model call, no source text):
 
   1. reads 05-DES-Fidelity/{des,fidelity,plan,markers}.json of the queue item;
-  2. checks the page body against 01-متن.md (queue-maintainer.md «روز انتشار صف»:
-     the text does not move — only the date may differ). A missing, reworded or
-     inserted body line (a new subtitle) stops the tool with exit 3
-     and nothing written; the fix is rebuilding the body from the queue files,
+  2. checks the page body against 01-متن.md and figure captions separately
+     against their frozen 01/03/12 text (queue-maintainer.md «روز انتشار صف»).
+     A missing, reworded or inserted body line or changed caption stops the
+     tool with exit 3 and nothing written; rebuild from the queue files,
      never a question. --check-text runs only this check (use it after C.2);
      --founder-text-change "<his words>" records a founder-ordered change;
   2b. splits the REAL page into units with tools/des_fidelity_units.py and
@@ -46,6 +46,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import des_fidelity_units as U  # noqa: E402
 import verify_publish as vp  # noqa: E402
+import queue_manifest as qm  # noqa: E402
+import queue_apply as qa  # noqa: E402
 from queue_manifest import split_sources_tail, strip_presentation_md  # noqa: E402
 
 DES_SCORES = ROOT / "plus/des-scores.json"
@@ -157,7 +159,38 @@ def body_lines(item):
     return out
 
 
-def body_guard(item, cid, units, synced, added):
+def caption_problems(item, cid, region, supplement=None):
+    """Compare complete rendered figure captions, in image-marker order, with
+    the frozen captions. 03/12 (or the approved italic line in 01) owns the
+    caption, not the body. Do not exempt arbitrary text merely because it was
+    put inside a <figcaption>. Use the assembler's own caption precedence."""
+    md, _ = split_sources_tail((item / "01-متن.md").read_text(encoding="utf-8"))
+    image_blocks = [b for b in qa.blocks(md) if b[0] == "img"]
+    expected = []
+    if image_blocks:
+        d = qm.draft(item)
+        if supplement is not None:
+            d = qm.merge_supplement(item, d, supplement)
+        images = {i["n"]: i for i in qm.plain(d).get("images") or []}
+        # ShareHub emits inline markdown in captions; other figure renderers
+        # escape literal caption text. Use precisely the same text projection.
+        render = qa.inline if cid.startswith("sharehub/") else qa.esc
+        for b in image_blocks:
+            img = images.get(b[1])
+            if img is None:
+                return [f"image {b[1]} has no frozen caption record"]
+            cap = qa.figure_caption(b, img, "fa")
+            if cap:
+                expected.append(norm(vp.text_of(render(cap))))
+    actual = [norm(vp.text_of(x)) for x in re.findall(
+        r"(?is)<figcaption\b[^>]*>(.*?)</figcaption>", region)]
+    if actual != expected:
+        return ["figure captions differ from the frozen image captions (01/03/12): "
+                f"expected {expected!r}, found {actual!r}"]
+    return []
+
+
+def body_guard(item, cid, units, synced, added, supplement=None):
     """queue-maintainer.md «روز انتشار صف»: the text does not move. Every line of
     01-متن.md must sit verbatim on the page and nothing may be inserted among
     them (no new subtitle). A stored claim whose text differs from the page is a
@@ -169,15 +202,19 @@ def body_guard(item, cid, units, synced, added):
         return []
     doc = (ROOT / f"{cid}.html").read_text(encoding="utf-8")
     h1 = re.search(r"<h1[^>]*>(.*?)</h1>", doc, re.S)
-    page = norm(vp.text_of(h1.group(1)) + " " + vp.text_of(vp.article_region(doc))) if h1 else norm(vp.text_of(vp.article_region(doc)))
+    region = vp.article_region(doc)
+    page = norm(vp.text_of(h1.group(1)) + " " + vp.text_of(region)) if h1 else norm(vp.text_of(region))
     body = " \n ".join(lines)
-    problems = [f"line of 01-متن.md not on the page: «{l[:70]}»" for l in lines if l not in page]
+    caption_errors = caption_problems(item, cid, region, supplement)
+    problems = caption_errors + [f"line of 01-متن.md not on the page: «{l[:70]}»" for l in lines if l not in page]
     in_body = [i for i, u in enumerate(units) if norm(u["text"]) and norm(u["text"]) in body]
     if in_body:
         lo, hi = in_body[0], in_body[-1]
         for uid in added:
             k = next(i for i, u in enumerate(units) if u["id"] == uid)
             if lo < k < hi and norm(units[k]["text"]) not in body:
+                if units[k].get("caption") and not caption_errors:
+                    continue  # approved figure caption, not an inserted body sentence
                 problems.append(f"text inserted into the body that is not in 01-متن.md: «{units[k]['text'][:70]}» ({uid})")
     for x in synced:
         if (DATE_RE.sub("D", x["before"]) != DATE_RE.sub("D", x["after"])
@@ -198,7 +235,8 @@ def main():
                     help="print the date the frozen Fidelity was scored on (the preparation date, for the report); "
                          "the page carries the publish day and --date syncs the record's date lines")
     ap.add_argument("--check-text", action="store_true",
-                    help="only check that the built page carries 01-متن.md unchanged (run right after C.2)")
+                    help="only check that the built page carries the frozen body and image captions unchanged (run right after C.2)")
+    ap.add_argument("--supplement", help="the same approved manifest supplement used by queue_apply, when supplied")
     ap.add_argument("--founder-text-change", metavar="WORDS",
                     help="the founder's own words ordering a text change on publish day (recorded, then allowed)")
     a = ap.parse_args()
@@ -289,13 +327,13 @@ def main():
     covered_all = bool(old_ids) and [num(i) for i in old_ids] == list(range(1, len(old_ids) + 1))
     unassigned = [] if covered_all else list(added)
     joining = list(added) if covered_all else []
-    problems = body_guard(item, cid, units, synced, added)
+    problems = body_guard(item, cid, units, synced, added, load_json(a.supplement) if a.supplement else None)
     if a.check_text or (problems and not a.founder_text_change):
         print(json.dumps({"status": "text_ok" if not problems else "text_moved", "content_id": cid,
                           "problems": problems,
                           "fix": None if not problems else
-                          "the page body must be 01-متن.md verbatim (queue-maintainer.md «روز انتشار صف»): rebuild the body "
-                          "mechanically from the queue files — no new subtitle, no rewrite, no question to the founder"},
+                          "the page body and figure captions must match frozen 01/03/12 (queue-maintainer.md «روز انتشار صف»): "
+                          "rebuild mechanically from the queue files — no new subtitle, no rewrite, no question to the founder"},
                          ensure_ascii=False, indent=1))
         return 0 if not problems else 3
     renumbered = [o for o, n in mapping.items() if o != n]

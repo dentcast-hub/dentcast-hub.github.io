@@ -94,6 +94,62 @@ class FrozenTextTests(unittest.TestCase):
         self.assertEqual(self.guard(TEXT_01, synced=s), [])
 
 
+class FrozenFigureCaptionTests(unittest.TestCase):
+    """The figure caption has its own frozen text; it is not inserted prose."""
+    CID = "sharehub/share-999"
+    CAP = ("تصویر ۱. نمونهٔ یک بیمار از مطالعه. "
+           "اعداد روی تصویر مربوط به همین یک بیمار است و با میانگین کل بیماران فرق دارد. "
+           "منبع: نویسنده، شکل ۱")
+    MD = "متن اول.\n\n[[تصویر:01]]\n\nمتن بعد."
+
+    def guard(self, page, md=None, frozen=None):
+        import tempfile
+        with tempfile.TemporaryDirectory() as t:
+            root = Path(t)
+            item = root / "60-sharehub-caption"
+            item.mkdir()
+            (item / "01-متن.md").write_text(md or self.MD, encoding="utf-8")
+            (item / "12-انتشار.json").write_text(json.dumps({
+                "schema": "dentcast-queue-manifest/1",
+                "images": {"value": [{"n": "01", "caption_fa": {"value": frozen or self.CAP}}]}
+            }), encoding="utf-8")
+            doc = "<h1>عنوان</h1><main>" + page + "</main>"
+            target = root / (self.CID + ".html")
+            target.parent.mkdir()
+            target.write_text(doc, encoding="utf-8")
+            units = qi.U.split_html(doc, [])
+            # Simulate gaps in an older multi-source Fidelity record: the
+            # second sentence of a caption can be new to the alignment.
+            added = [u["id"] for u in units if u.get("caption") or "اضافی" in u["text"]]
+            with mock.patch.object(qi, "ROOT", root):
+                return qi.body_guard(item, self.CID, units, [], added)
+
+    def page(self, cap=None, extra=""):
+        return ('<p>متن اول.</p><figure><img src="/real.webp">'
+                + ("<figcaption>" + cap + "</figcaption>" if cap else "")
+                + "</figure>" + extra + "<p>متن بعد.</p>")
+
+    def test_confirmed_multi_sentence_caption_passes_body_guard(self):
+        self.assertEqual(self.guard(self.page(self.CAP)), [])
+
+    def test_modified_caption_is_refused(self):
+        self.assertTrue(self.guard(self.page(self.CAP + " جملهٔ اضافی.")))
+
+    def test_missing_caption_is_refused(self):
+        self.assertTrue(self.guard(self.page()))
+
+    def test_approved_caption_cannot_be_moved_to_prose(self):
+        self.assertTrue(self.guard(self.page(extra="<p>" + self.CAP + "</p>")))
+
+    def test_extra_body_sentence_still_refused_with_valid_caption(self):
+        self.assertTrue(self.guard(self.page(self.CAP, "<p>جملهٔ اضافی.</p>")))
+
+    def test_inline_approved_caption_takes_precedence_over_image_metadata(self):
+        inline = "تصویر: زیرنویس تأییدشدهٔ متن."
+        md = "متن اول.\n\n[[تصویر:01]]\n\n*" + inline + "*\n\nمتن بعد."
+        self.assertEqual(self.guard(self.page(inline), md=md), [])
+
+
 class AppendEntriesRunnerPythonTests(unittest.TestCase):
     """append_entries must run on the Actions runner's Python (3.11): it once used
     Path.read_text(newline=...), a 3.13-only keyword, which refused every queue
