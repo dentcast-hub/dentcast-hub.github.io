@@ -12,8 +12,8 @@
     "hash": "6cddfb4bade90d11"
   },
   "/dc-nav.js": {
-    "v": 386,
-    "hash": "5409e4ee22ce931b"
+    "v": 387,
+    "hash": "952bdec7170f681b"
   },
   "/dc-theme.css": {
     "v": 30,
@@ -48,8 +48,8 @@
     "hash": "78ec24399b686f66"
   },
   "/plus/js/certificate-page.js": {
-    "v": 47,
-    "hash": "c3974a66a3755d08"
+    "v": 48,
+    "hash": "e6517ff16cfca5dc"
   },
   "/plus/js/challenges-page.js": {
     "v": 26,
@@ -64,28 +64,28 @@
     "hash": "e6799994fc43305a"
   },
   "/plus/js/dashboard-page.js": {
-    "v": 132,
-    "hash": "a3c938632b17ec8d"
+    "v": 133,
+    "hash": "72c968a0a82e05fa"
   },
   "/plus/js/desboard-page.js": {
     "v": 52,
     "hash": "bff1708663699301"
   },
   "/plus/js/exam-page.js": {
-    "v": 64,
-    "hash": "ff06145db52fd3d5"
+    "v": 65,
+    "hash": "3923a2a77341acd5"
   },
   "/plus/js/highlights-page.js": {
     "v": 100,
     "hash": "fc2e3e6d84432a76"
   },
   "/plus/js/pathway-page.js": {
-    "v": 102,
-    "hash": "42cbbe38821d04fe"
+    "v": 103,
+    "hash": "2821c004988a7e0b"
   },
   "/plus/js/pathways-page.js": {
-    "v": 102,
-    "hash": "bdcb33ff68ecea22"
+    "v": 103,
+    "hash": "336dbc696ecd9328"
   },
   "/plus/js/pay-result-page.js": {
     "v": 73,
@@ -96,8 +96,8 @@
     "hash": "4ae87b1bb5420930"
   },
   "/plus/js/profile-page.js": {
-    "v": 107,
-    "hash": "4f28c76c4845272b"
+    "v": 108,
+    "hash": "73ec0c47036e15a3"
   },
   "/plus/js/reading-compass-page.js": {
     "v": 89,
@@ -132,12 +132,12 @@
     "hash": "b10a5a624e723b24"
   },
   "dc-nav.js:V": {
-    "v": 339,
-    "hash": "4ae72a515f3ecdc5"
+    "v": 340,
+    "hash": "8ddb5b91eba713e7"
   },
   "modules:M": {
-    "v": 281,
-    "hash": "3da8b306448eb002"
+    "v": 282,
+    "hash": "7cc4b2175d318da2"
   },
   "spot.js:SPOT_V": {
     "v": 107,

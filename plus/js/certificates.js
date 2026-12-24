@@ -16,11 +16,11 @@
 // A revoked certificate does NOT tick its pathway. The wall shows what stands
 // today; the record of a revoked one lives in the API's `certificates` list
 // and on its own verify page, which still answers for the code.
-import { el, faNum, icon } from './util.js?v=281';
-import { openSheet, closeSheet } from './sheet.js?v=281';
-import { certificateTerms } from './certificate-terms.js?v=281';
-import { downloadCertificate } from './certificate-image.js?v=281';
-import { api } from './api.js?v=281';
+import { el, faNum, icon } from './util.js?v=282';
+import { openSheet, closeSheet } from './sheet.js?v=282';
+import { certificateTerms } from './certificate-terms.js?v=282';
+import { downloadCertificate } from './certificate-image.js?v=282';
+import { api } from './api.js?v=282';
 
 const FA_DATE = new Intl.DateTimeFormat('fa-IR', { year: 'numeric', month: 'long', day: 'numeric' });
 const when = (iso) => { try { return FA_DATE.format(new Date(iso)); } catch (_) { return ''; } };
@@ -75,15 +75,14 @@ function linkedinFields(c) {
   ]);
 }
 
-function downloadRow(c) {
-  const mk = (label, format) => {
+function downloadButton(c, label, format, language = 'fa') {
     const btn = el('button', { class: 'dcp-btn' + (format === 'a4' ? '' : ' dcp-btn-ghost'), type: 'button' }, label);
     btn.addEventListener('click', async () => {
       const original = btn.textContent;
       btn.disabled = true;
       btn.textContent = 'در حال ساخت…';
       try {
-        await downloadCertificate(c, format);
+        await (language === 'en' ? downloadCertificate(c, format, language) : downloadCertificate(c, format));
         btn.textContent = 'دانلود شد ✓';
       } catch (_) {
         btn.textContent = 'ساخته نشد';
@@ -91,9 +90,13 @@ function downloadRow(c) {
       setTimeout(() => { btn.disabled = false; btn.textContent = original; }, 1800);
     });
     return btn;
-  };
+}
+
+function downloadRow(c) {
+  const mk = (label, format) => downloadButton(c, label, format);
   return el('div', { class: 'dcp-cert-actions' }, [
     mk(c.pathway_title_en ? 'دانلود گواهی فارسی (PNG)' : 'دانلود گواهی (PNG)', 'a4'),
+    mk('دانلود PDF فارسی', 'pdf'),
     mk('نسخهٔ مربع برای استوری', 'square'),
     el('a', {
       class: 'dcp-btn dcp-btn-ghost', href: c.verify_url, target: '_blank', rel: 'noopener',
@@ -108,16 +111,11 @@ function englishPanel(c) {
   const panel = el('div', { class: 'dcp-cert-linkedin', 'data-cert-english': '' });
   const render = () => {
     if (c.holder_name_en) {
-      const btn = el('button', { type: 'button', class: 'dcp-btn dcp-btn-primary' }, 'دانلود گواهی انگلیسی (PNG)');
-      btn.addEventListener('click', async () => {
-        btn.disabled = true;
-        try { await downloadCertificate(c, 'a4', 'en'); btn.textContent = 'دانلود شد ✓'; }
-        catch (_) { btn.textContent = 'ساخته نشد'; }
-        setTimeout(() => { btn.disabled = false; btn.textContent = 'دانلود گواهی انگلیسی (PNG)'; }, 1800);
-      });
       panel.replaceChildren(el('div', { class: 'dcp-cert-sub' }, 'نسخهٔ انگلیسی'),
-        el('p', { class: 'dcp-cert-card-lead', dir: 'ltr' }, c.holder_name_en), btn,
-        el('a', { class: 'dcp-btn dcp-btn-ghost', href: c.verify_url + '&lang=en', target: '_blank', rel: 'noopener' }, 'نمایش / چاپ انگلیسی ›'));
+        el('p', { class: 'dcp-cert-card-lead', dir: 'ltr' }, c.holder_name_en),
+        downloadButton(c, 'دانلود گواهی انگلیسی (PNG)', 'a4', 'en'),
+        downloadButton(c, 'دانلود PDF انگلیسی', 'pdf', 'en'),
+        el('a', { class: 'dcp-btn dcp-btn-ghost', href: c.verify_url + '&lang=en', target: '_blank', rel: 'noopener' }, 'نمایش نسخهٔ انگلیسی ›'));
       return;
     }
     const show = el('button', { type: 'button', class: 'dcp-btn dcp-btn-ghost dcp-btn-primary' }, 'دریافت نسخهٔ انگلیسی');

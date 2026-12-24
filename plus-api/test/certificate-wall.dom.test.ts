@@ -150,6 +150,7 @@ describe('the sheet a disc opens', () => {
     const buttons = Array.from(sheet()!.querySelectorAll('button')).map((b) => b.textContent);
     expect(buttons).toContain('دانلود گواهی (PNG)');
     expect(buttons).toContain('نسخهٔ مربع برای استوری');
+    expect(buttons).toContain('دانلود PDF فارسی');
   });
 
   it('downloads the a4 and the square from their own buttons', async () => {
@@ -165,8 +166,21 @@ describe('the sheet a disc opens', () => {
     btn('نسخهٔ مربع برای استوری').click();
     await settle();
 
-    expect(downloads.map((d) => d[1])).toEqual(['a4', 'square']);
+    btn('دانلود PDF فارسی').click();
+    await settle();
+    expect(downloads.map((d) => d[1])).toEqual(['a4', 'square', 'pdf']);
     expect((downloads[0][0] as { verify_code: string }).verify_code).toBe('DC-K4M-7QA');
+  });
+
+  it('offers the English PDF only after the Latin name is available', async () => {
+    const cert = { ...CERT, holder_name_en: 'Mahsa Rezaei', pathway_title_en: 'Dental Ceramics' };
+    await mountWall({ ...DATA, certificates: [cert], pathways: [{ ...DATA.pathways[0], certificate: cert }] });
+    (tiles()[0] as HTMLElement).click();
+    await settle();
+    const btn = Array.from(sheet()!.querySelectorAll('button')).find(b => b.textContent === 'دانلود PDF انگلیسی')!;
+    btn.click();
+    await settle();
+    expect(downloads[0].slice(1)).toEqual(['pdf', 'en']);
   });
 
   it('gives an unearned pathway the way in, and no download', async () => {

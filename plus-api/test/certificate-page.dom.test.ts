@@ -9,6 +9,11 @@
 import { describe, it, expect, beforeEach, vi } from 'vitest';
 
 let verifyImpl: (code: string) => Promise<unknown>;
+const { downloads } = vi.hoisted(() => ({ downloads: [] as unknown[][] }));
+vi.mock('/plus/js/certificate-image.js', async (importOriginal) => ({
+  ...await importOriginal<object>(),
+  downloadCertificate: (...args: unknown[]) => { downloads.push(args); return Promise.resolve(new Blob()); },
+}));
 vi.mock('/plus/js/api.js', () => ({
   api: { certificateVerify: (code: string) => verifyImpl(code) },
 }));
@@ -46,6 +51,8 @@ const sheetEl = () => document.querySelector('[data-cert-sheet]') as HTMLElement
 
 beforeEach(() => {
   vi.resetModules();
+  downloads.length = 0;
+  history.replaceState(null, "", "/");
   verifyImpl = () => Promise.resolve(LIVE);
 });
 
@@ -68,7 +75,22 @@ describe('the verdict', () => {
     // no step count anywhere: a permanent document must not carry a number
     // that the next publish changes
     expect(s.textContent).not.toMatch(/قدم/);
-    expect(document.getElementById('certPrint')).not.toBeNull();
+    expect(document.getElementById('certDownloadPDF')).not.toBeNull();
+    expect(document.getElementById('certPrint')).toBeNull();
+  });
+
+  it('downloads the fixed PDF in the selected language without printing', async () => {
+    verifyImpl = () => Promise.resolve({ certificate: { ...LIVE.certificate, holder_name_en: 'Mahsa Rezaei', pathway_title_en: 'Dental Ceramics' } });
+    const print = vi.spyOn(window, 'print');
+    await mount('DC-K4M-7QA');
+    document.getElementById('certDownloadPDF')!.click();
+    await settle();
+    document.getElementById('certLanguage')!.click();
+    document.getElementById('certDownloadPDF')!.click();
+    await settle();
+    expect(downloads.map(d => d.slice(1))).toEqual([['pdf'], ['pdf', 'en']]);
+    expect(print).not.toHaveBeenCalled();
+    print.mockRestore();
   });
 
   it('says revoked, and still shows the sheet — greyed and marked', async () => {
