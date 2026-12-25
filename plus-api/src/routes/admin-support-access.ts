@@ -125,7 +125,7 @@ export function supportAdminPage(html: string, request: FastifyRequest, reply: F
   return html.replace(/<script>/g, '<script nonce="' + nonce + '">')
     .replace(/ onsubmit="return false"/g, '')
     .replace('</head>', adapter + '</head>')
-    .replace('پیشخوان بنیان‌گذار', 'پیشخوان پشتیبانی')
+    .replaceAll('پیشخوان بنیان‌گذار', 'پیشخوان پشتیبانی')
     .replace('<title>KPI ادمین | دنت‌کست پلاس</title>', '<title>پشتیبانی | دنت‌کست پلاس</title>')
     .replace('<div class="wrap">', '<div class="wrap"><div class="muted" style="padding:8px"><a href="/support-desk">صندوق ساده و خروج</a> · 🟢 مشاهده · 🟡 عملیات مجاز با تأیید · 🔴 فقط مشاهده؛ عملیات در پنل اصلی</div>')
     // Drawing happens entirely in the founder's browser, with no server
