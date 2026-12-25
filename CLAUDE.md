@@ -2,6 +2,26 @@
 
 > **Publish-queue check — first, before anything else.** If the request mentions the publish queue («صف انتشار», branch `queue` of this repo), then: to **publish** from it («از صف انتشار منتشر کن», «قدیمی‌ترین مقالهٔ صف رو منتشر کن», «یه مقاله تو صف انتشار دارم» with no article or paper attached), read only `.dentcast/workflows/queue-route.md` and follow it (publish day runs on GitHub Actions: dispatch `.github/workflows/queue-publish.yml` and stop, never push or upload publication files from the agent sandbox; a fresh session runs `python3 tools/queue_publish.py status` first; two deliveries; the PR is merged by `publish-auto-merge.yml`, not by the agent; nothing else is read or done); to **report** the queue's status («صف انتشار چی داره؟»), read only `.dentcast/workflows/publish-queue.md`; to **prepare** an item («بذارش تو صف انتشار», «برای صف انتشار آماده‌اش کن», an article or paper attached), read `.dentcast/workflows/publish-queue.md` completely, settle the publication's intake facts and read, once and completely, the queue-prep pack it names (`tools/dentcast_publish_readpack.py --queue-prep` with those facts, cut as a publication's pack is); questions go first, in one message (open facts and exam questions); preparation writes only to `queue`: git push first; if blocked, verified single-commit API transfer; PR to `queue` only after direct refusal (`publish-queue.md`, «جای صف»). Queue work reads no global sections (the «Before content changes» rule below is for site files); `agent-parity.md` applies to it only through «اجرای ایزوله» and its «توانمندی ندارم» protocol. Otherwise ignore this note.
 
+## Repository routing — DentCast vs. personal shared memory
+
+- All work concerning DentCast (website, clinical content, publications, queue,
+  podcasts, Toons, social posts for DentCast, design, code, SEO, tools and
+  project decisions) belongs in `dentcast-hub/dentcast-hub.github.io`.
+  Follow this repository's existing workflows without changing them.
+- Foad's non-DentCast personal interests, reading history, personal book posts,
+  preferences and other approved durable personal knowledge belong in
+  [dentcast-hub/dentcast-ai](https://github.com/dentcast-hub/dentcast-ai).
+  Read its [AGENTS.md](https://github.com/dentcast-hub/dentcast-ai/blob/main/AGENTS.md)
+  and the relevant file in `knowledge/` before using or updating that memory.
+  Do not add personal knowledge to the website repository.
+- Route by subject, not by whether the request mentions Instagram or AI.
+  For mixed requests, keep the two scopes separate. Both repositories are
+  public: do not store confidential, sensitive or unrelated personal inputs.
+  A new assistant must actually have access to and read the appropriate repo.
+  If access is missing, report that rather than guessing.
+- This is a repository-selection rule only; the publication queue and all
+  existing scientific, technical and release gates are unchanged.
+
 **LIVE_MODULAR_PUBLISHING_ENABLED.** There is exactly one live route per task — the table below — and no legacy, staging or draft copy of these instructions exists in the tree. An older version lives only in Git history and is never execution authority.
 
 **New publication: read one file.** From the request settle four facts: the category, whether a paper is attached, whether it is a Challenge, and the DES basket (`commentary` for the founder's own experience with no cited source, `research` otherwise); a fact that is not settled is `unknown`. Add `--isolated-call yes` when you run each DES/Fidelity call yourself in a separate context and the founder supplied no result, and `--sources one` when the page cites exactly one source. For a journal-abstract item add `--journal-abstract yes`. Run `python3 tools/dentcast_publish_readpack.py --category <cat> --attached-paper <yes|no> --challenge <yes|no> --des-basket <commentary|research> [--isolated-call yes] [--sources one] --output <scratch>/pack.txt --manifest <scratch>/pack.json` and read `pack.txt` once, top to bottom, in bounded chunks. It is the whole rule set of this publication, copied byte for byte: the router (`.dentcast/workflows/README.md`), the global rules, agent parity, the checkpoints and the applicable parts of the twelve modules. Open no other rule file; a tool that refuses names the one file to read. No AI summaries. Agent proposals are built and reported, not asked; the founder gets at most two messages (M1 open facts, M2 exam questions) plus real decisions. Preserve source-dependent DES/Fidelity, category exceptions, the Persian-only language state (Hard Rule 12) and final Phase F.
