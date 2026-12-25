@@ -2692,3 +2692,28 @@ body.dcp-has-abar #dc-theme-toggle { bottom: max(76px, calc(var(--dcp-abar-top, 
 }
 :is(.dcp-sheet, .dcp-modal-card) .dcp-btn { box-shadow: none; }
 :is(.dcp-sheet, .dcp-modal-card) .dcp-btn.dc-plus-cta:hover { box-shadow: none; transform: none; }
+
+
+/* First-action onboarding: only the two approved inline cards; existing
+   dashboard sections, toolbar controls and their behavior remain untouched. */
+.dcp-first-action {
+  margin: 0 0 16px; padding: 18px 16px; border-radius: 20px;
+  background: color-mix(in srgb, var(--dcp-accent) 8%, var(--dcp-surface));
+  color: var(--dcp-ink);
+}
+.dcp-first-action h2 { margin: 0 0 8px; font-size: 1.12rem; font-weight: 900; }
+.dcp-first-action p { margin: 0 0 14px; color: var(--dcp-muted); line-height: 1.8; }
+.dcp-first-action .dcp-btn { display: flex; justify-content: center; width: 100%; box-sizing: border-box; }
+.dcp-first-action .dcp-first-pathway {
+  display: block; text-align: center; margin: 12px 0 0; font-size: .85rem;
+  font-weight: 800; color: var(--dcp-accent);
+}
+.dcp-first-hint {
+  flex: 0 0 100%; box-sizing: border-box; max-width: 640px; padding: 10px 14px;
+  border-radius: 12px; background: color-mix(in srgb, var(--dcp-accent) 8%, var(--dcp-surface));
+  color: var(--dcp-accent); text-align: start; font-size: .86rem; line-height: 1.65;
+}
+.dcp-first-hint p { margin: 2px 0; color: var(--dcp-ink); }
+.dcp-first-hint.is-saved { color: var(--dcp-cert); background: var(--dcp-cert-bg); }
+.dcp-first-hint.is-saved a { color: inherit; font-weight: 800; }
+body.dcp-study:has(.dcp-first-hint) { padding-bottom: calc(var(--dcp-editor-dock, 96px) + 12px); }

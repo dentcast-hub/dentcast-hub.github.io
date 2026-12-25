@@ -1,20 +1,20 @@
 // Reusable dashboard renderer. Used by the /plus/ page AND the header overlay, so
 // the dashboard opens the same way from anywhere. Site design language (light),
 // not a separate dark theme (prototype-feedback override).
-import { el, faNum, sectionIcon, streakIsActiveToday } from './util.js?v=284';
-import { api } from './api.js?v=284';
-import { flushPendingReads } from './reading.js?v=284';
-import { getModel, contentInfo, FOLDER_EN } from './content-index.js?v=284';
-import { leagueEntryButton } from './league.js?v=284';
-import { openCollectionPicker, boardCover } from './collections.js?v=284';
-import { bundleRailCard, intentRow } from './pathways.js?v=284';
-import { LABELS, PALETTE, PREMIUM_FEATURES, PROGRESS_EXCLUDE } from './config.js?v=284';
-import { currentMonthKey } from './jalali-month.js?v=284';
-import { renewalBanner } from './renewal-banner.js?v=284';
-import { openPathways } from './pathway-showcase.js?v=284';
-import { premiumCta } from './premium-cta.js?v=284';
-import { maybeCelebrate } from './achievements.js?v=284';
-import { markReturnTrail } from './return-trail.js?v=284';
+import { el, faNum, sectionIcon, streakIsActiveToday } from './util.js?v=285';
+import { api } from './api.js?v=285';
+import { flushPendingReads } from './reading.js?v=285';
+import { getModel, contentInfo, FOLDER_EN } from './content-index.js?v=285';
+import { leagueEntryButton } from './league.js?v=285';
+import { openCollectionPicker, boardCover } from './collections.js?v=285';
+import { bundleRailCard, intentRow } from './pathways.js?v=285';
+import { LABELS, PALETTE, PREMIUM_FEATURES, PROGRESS_EXCLUDE, SS_MODE } from './config.js?v=285';
+import { currentMonthKey } from './jalali-month.js?v=285';
+import { renewalBanner } from './renewal-banner.js?v=285';
+import { openPathways } from './pathway-showcase.js?v=285';
+import { premiumCta } from './premium-cta.js?v=285';
+import { maybeCelebrate } from './achievements.js?v=285';
+import { markReturnTrail } from './return-trail.js?v=285';
 
 const returnToDashboard = () => markReturnTrail({
   url: '/plus/', eyebrow: 'پیشخوان', title: 'پیشخوان', iconId: 'icon-monitor',
@@ -301,6 +301,31 @@ function premiumGrantBanner(grant) {
   return banner;
 }
 
+// A zero score and zero highlights must be confirmed by /progress; an
+// unavailable API is not evidence that a reader is new.
+export function needsFirstAction(me, progress) {
+  return progress.score === 0 && progress.total_highlights === 0
+    && !progress.last_content_id && !me.last_active_day && !me.longest_streak;
+}
+
+const FIRST_ARTICLE = { id: 'chairside/chairside-5', url: '/chairside/chairside-5.html' };
+function firstArticleLink(text, className = '') {
+  return el('a', { class: className, href: FIRST_ARTICLE.url, onclick: () => {
+    returnToDashboard();
+    try { sessionStorage.setItem(SS_MODE + FIRST_ARTICLE.id, 'study'); } catch (_) {}
+  } }, text);
+}
+
+export function firstActionCard() {
+  return el('section', { class: 'dcp-first-action' }, [
+    el('h2', {}, 'از همین‌جا شروع کن'),
+    el('p', {}, 'اول یک نکتهٔ کاربردی بخوان و آن را برای خودت ذخیره کن.'),
+    firstArticleLink('خواندن اولین مطلب ›', 'dcp-btn dcp-btn-primary'),
+    el('a', { class: 'dcp-first-pathway', href: '/plus/pathway.html?id=evidence-literacy' },
+      'یا شروع مسیر رایگان ارزیابی شواهد'),
+  ]);
+}
+
 function reviewDueBlock(me) {
   const count = me.due_card_count || 0;
   if (count > 0) {
@@ -309,7 +334,7 @@ function reviewDueBlock(me) {
   }
   return el('div', { class: 'dcp-muted' }, [
     'امروز چیزی برای مرور نداری. ',
-    el('a', { href: '/plus/cards.html' }, 'هایلایت کردن رو شروع کن'),
+    firstArticleLink('هایلایت کردن رو شروع کن'),
   ]);
 }
 
@@ -535,7 +560,7 @@ export async function renderDashboard(root, { me: preMe } = {}) {
   ]);
   if (!me) { root.replaceChildren(el('div', { class: 'dcp-gate' }, 'برای دیدن پیشخوان وارد شوید.')); return; }
 
-  const recentWrap = el('div', {}, el('div', { class: 'dcp-loading' }, '...'));
+  const recentWrap = el('div', { id: 'dcp-recent-highlights' }, el('div', { class: 'dcp-loading' }, '...'));
   const collectionsWrap = el('div', {}, el('div', { class: 'dcp-loading' }, '...'));
   const compassWrap = el('div', {}, el('div', { class: 'dcp-loading' }, '...'));
   const reportWrap = el('div', {}, el('div', { class: 'dcp-loading' }, '...'));
@@ -550,6 +575,7 @@ export async function renderDashboard(root, { me: preMe } = {}) {
   const renew = renewalBanner(me, 'dashboard');
   if (renew) children.push(renew);
   children.push(el('div', { class: 'dcp-dash-hello' }, 'سلام، ' + (me.display_name || '')));
+  if (needsFirstAction(me, progress)) children.push(firstActionCard());
 
   const isPremium = me.tier === 'premium';
   // A pathway OPEN to every account (`premium: false` in pathways.json —
@@ -645,6 +671,7 @@ export async function renderDashboard(root, { me: preMe } = {}) {
   // is its own layer and does not wait on them.
   maybeCelebrate(me);
   recentWrap.replaceChildren(await recentBlock(model, isPremium));
+  if (location.hash === '#dcp-recent-highlights') recentWrap.scrollIntoView?.({ block: 'center' });
   if (isPremium) collectionsWrap.replaceChildren(await collectionsBlock());
   if (isPremium) compassWrap.replaceChildren(await compassBlock());
   if (isPremium) reportWrap.replaceChildren(await reportBlock());

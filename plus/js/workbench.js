@@ -1,11 +1,11 @@
 // Study mode controller. A mode of the article page, not a separate page. It
 // inherits the site's typography (styles live in plus.css and reference the
 // site's own CSS variables). Never auto-enters; the caller decides when.
-import { el, faNum, debounce, signalStreakActivity, renderNoteLines } from './util.js?v=284';
-import { api } from './api.js?v=284';
-import { PALETTE, LABELS, SS_MODE } from './config.js?v=284';
-import { serializeRange, anchorQuote, wrapRange, unwrapMarks, fullText, hashText } from './anchor.js?v=284';
-import { openCollectionPicker } from './collections.js?v=284';
+import { el, faNum, debounce, signalStreakActivity, renderNoteLines } from './util.js?v=285';
+import { api } from './api.js?v=285';
+import { PALETTE, LABELS, SS_MODE } from './config.js?v=285';
+import { serializeRange, anchorQuote, wrapRange, unwrapMarks, fullText, hashText } from './anchor.js?v=285';
+import { openCollectionPicker } from './collections.js?v=285';
 
 /**
  * The workbench's history — undo/redo over SERVER writes.
@@ -100,6 +100,8 @@ export class Workbench {
     // of setting the default for the NEXT mark — otherwise «highlight A, then
     // press green meaning the next one» would silently repaint A.
     this._currentBy = null;
+    this._firstHint = null;
+    this._enterGeneration = 0;
   }
 
   isActive() { return this.active; }
@@ -121,6 +123,11 @@ export class Workbench {
     // default tool (yellow highlight) + label («مهم») are set in the constructor,
     // so the first selection highlights immediately.
     this._bindSelection();
+    const generation = ++this._enterGeneration;
+    // The global recent count (every plan), not just this article's marks,
+    // determines whether this really is a first highlight. Network failures
+    // leave the normal toolbar alone. Do not delay the existing study flow.
+    this._offerFirstHighlight(generation).catch(() => {});
     await this._loadAndRender();
     // The article note (one per article, independent of highlights) is loaded up
     // front so the یادداشت button opens instantly with the saved text.
@@ -131,6 +138,8 @@ export class Workbench {
   exit() {
     if (!this.active) return;
     this.active = false;
+    this._enterGeneration++;
+    this._firstHint = null;
     this._notify();
     document.body.classList.remove('dcp-study');
     sessionStorage.removeItem(SS_MODE + this.contentId);
@@ -150,6 +159,47 @@ export class Workbench {
     this.history.clear();
     this._currentHl = null;
     this._currentBy = null;
+  }
+
+  async _offerFirstHighlight(generation) {
+    if (this._firstCreated) return;
+    const data = await api.recentHighlights(1);
+    if (!this.active || generation !== this._enterGeneration
+      || data.total !== 0 || this.items.size || this._firstCreated || this._firstWritePending) return;
+    this._firstHint = 'select';
+    this._drawFirstHint();
+  }
+
+  _clearFirstHint() {
+    this.ui.firstHint?.remove();
+    delete this.ui.firstHint;
+    this._firstHint = null;
+    this._syncDock();
+  }
+
+  _drawFirstHint() {
+    if (!this.active || !this.ui.toolbar) return;
+    const state = this._firstHint;
+    if (!state) return;
+    const done = state === 'done';
+    const body = done
+      ? 'این جمله برایتان ذخیره شد؛ در پیشخوان، هایلایت‌های اخیر را ببینید.'
+      : this._pendingQuote ? 'جمله انتخاب شده. روی دکمهٔ «هایلایت» بزنید؛ همین!'
+        : 'یک جمله از متن انتخاب کنید و روی دکمهٔ «هایلایت» بزنید؛ همین!';
+    const card = this.ui.firstHint || el('div', {
+      class: 'dcp-first-hint', role: 'status', 'aria-live': 'polite',
+    });
+    card.classList.toggle('is-saved', done);
+    card.replaceChildren(
+      el('strong', {}, done ? 'اولین هایلایت ثبت شد!' : 'اولین هایلایت شما'),
+      el('p', {}, body),
+      ...(done ? [el('a', { href: '/plus/#dcp-recent-highlights' }, 'دیدن هایلایت‌های اخیر ›')] : []),
+    );
+    if (!this.ui.firstHint) {
+      this.ui.toolbar.prepend(card);
+      this.ui.firstHint = card;
+    }
+    this._syncDock();
   }
 
   // --- toolbar --------------------------------------------------------------
@@ -397,6 +447,7 @@ export class Workbench {
   // Remove a highlight from the page and from `items` (the DOM half of a
   // delete; the server half is the caller's).
   _dropLocal(id) {
+    if (this._firstHint === 'done' && this._firstCreatedId === id) this._clearFirstHint();
     const item = this.items.get(id);
     if (item) unwrapMarks(item.marks);
     this.items.delete(id);
@@ -453,6 +504,8 @@ export class Workbench {
     if (!quote.exact.trim() || quote.exact.length < 2) return;
     // Hold the selection; a mark is created only when a colour/tool is pressed.
     this._pendingQuote = quote;
+    if (this._firstHint === 'done') this._clearFirstHint();
+    if (this._firstHint === 'select') this._drawFirstHint();
   }
 
   async _createHighlight(quote, kind) {
@@ -467,8 +520,10 @@ export class Workbench {
       label: this.label,
       content_hash: hashText(fullText(this.root)),
     };
+    this._firstWritePending = (this._firstWritePending || 0) + 1;
     try {
       const { highlight } = await api.createHighlight(payload);
+      this._firstCreated = true;
       signalStreakActivity(); // highlight_created counts for today's streak
       this._renderOne(highlight);
       this._setCurrent(highlight.id, 'create'); // the یادداشت button writes on it
@@ -483,11 +538,16 @@ export class Workbench {
         redo: async () => { const r = await api.restoreHighlight(id); this._restoreLocal(r.highlight); },
       });
       this._refreshToolbar();
+      if (this._firstHint === 'select') {
+        this._firstHint = 'done';
+        this._firstCreatedId = id;
+        this._drawFirstHint();
+      }
       // Applying highlight / underline / cloze just marks the text — it does NOT pop
       // the note editor open. The editor is opened only by the یادداشت button.
     } catch (e) {
       this._failToast(e, 'ثبت هایلایت ناموفق بود. اتصال به سرور را بررسی کنید.');
-    }
+    } finally { this._firstWritePending--; }
   }
 
   // --- load + render existing ----------------------------------------------
@@ -916,7 +976,7 @@ export class Workbench {
     if (e && e.status === 401) {
       this._toast('نشستِ ورودت تمام شده؛ دوباره وارد شو.', {
         action: { label: 'ورود', run: async () => {
-          const { openLoginModal } = await import('./login-modal.js?v=284');
+          const { openLoginModal } = await import('./login-modal.js?v=285');
           openLoginModal();
         } },
       });

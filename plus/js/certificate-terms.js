@@ -14,8 +14,8 @@
 // something else. The only place a number is stated is the exam page itself,
 // where it comes from the form the reader is about to sit and is true by
 // construction. Everything here is what does not change.
-import { el } from './util.js?v=284';
-import { closeSheet } from './sheet.js?v=284';
+import { el } from './util.js?v=285';
+import { closeSheet } from './sheet.js?v=285';
 // The terms explain what the reader receives before their decision. This
 // is intentionally separate from the founder-approved document footer.
 const CERT_TERMS_NOTICE = 'دنت‌کست تکمیل این مسیر و قبولی در آزمون پایانی آن را تأیید می‌کند. این گواهی امتیاز بازآموزی یا مدرک رسمی محسوب نمی‌شود.';

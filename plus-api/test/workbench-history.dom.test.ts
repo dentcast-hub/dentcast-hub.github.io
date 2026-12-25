@@ -36,6 +36,8 @@ function shouldFail(name: string): boolean {
 vi.mock('/plus/js/api.js', () => ({
   api: {
     listHighlights: () => Promise.resolve({ highlights: rows.filter((r) => !r.deleted) }),
+    recentHighlights: () => shouldFail('recent') ? Promise.reject(new Error('offline'))
+      : Promise.resolve({ total: rows.filter((r) => !r.deleted).length }),
     getArticleNote: () => Promise.resolve({ note: null }),
     saveArticleNote: (_cid: string, note: string | null) => Promise.resolve({ note }),
     createHighlight: (h: Row) => {
@@ -390,5 +392,45 @@ describe('a stale tab, a signed-out session, late content', () => {
     await new Promise((r) => setTimeout(r, 400));
     expect(marks()).toHaveLength(1);
     expect(wb.failed).toHaveLength(0);
+  });
+});
+
+describe('first highlight inline guide', () => {
+  const guide = () => document.querySelector('.dcp-first-hint');
+  it('guides actual text selection, confirms only the saved mark, and links to recent dashboard highlights', async () => {
+    expect(guide()?.textContent).toContain('اولین هایلایت شما');
+    const range = document.createRange();
+    range.selectNodeContents(wb.root.querySelector('p'));
+    const selection = window.getSelection()!;
+    selection.removeAllRanges();
+    selection.addRange(range);
+    wb._captureSelection();
+    expect(guide()?.textContent).toContain('جمله انتخاب شده');
+    expect(created).toHaveLength(0);
+    wb._apply('highlight');
+    await tick();
+    expect(created).toHaveLength(1);
+    expect(guide()?.textContent).toContain('اولین هایلایت ثبت شد!');
+    expect(guide()?.querySelector('a')?.getAttribute('href')).toBe('/plus/#dcp-recent-highlights');
+    expect(marks()).toHaveLength(1);
+    wb.exit();
+    await wb.enter();
+    expect(guide()).toBeNull();
+  });
+  it('never claims success after a failed save', async () => {
+    failNext = 'create';
+    await wb._createHighlight(quote(PROSE.slice(0, 20)), 'highlight');
+    expect(guide()?.classList.contains('is-saved')).toBe(false);
+  });
+  it('does not guide an existing reader or guess when the library is unavailable', async () => {
+    wb.exit();
+    rows.push({ id: 'existing', exact: PROSE.slice(0, 20) });
+    await wb.enter();
+    expect(guide()).toBeNull();
+    wb.exit();
+    rows = [];
+    failNext = 'recent';
+    await wb.enter();
+    expect(guide()).toBeNull();
   });
 });
