@@ -97,7 +97,7 @@ export async function supportDeskRoutes(app: FastifyInstance) {
     });
   app.addHook('onRequest', async (_request, reply) => {
     reply.header('Cache-Control', 'no-store').header('X-Robots-Tag', 'noindex, nofollow')
-      .header('Referrer-Policy', 'no-referrer').header('X-Content-Type-Options', 'nosniff')
+      // Keep Origin on native same-origin POST forms; no-referrer makes it null.\n      .header('Referrer-Policy', 'same-origin').header('X-Content-Type-Options', 'nosniff')
       .header('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'");
     if (!password()) return reply.code(404).send({ error: 'not_found' });
   });
