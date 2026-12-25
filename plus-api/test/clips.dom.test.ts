@@ -23,6 +23,9 @@ const listCalls: string[] = [];
 let getClipResponse: any = null;
 let loginOpened = 0;
 let loginResult: any = null;
+let accountError = false;
+let recoveredUser: any = null;
+let retryCount = 0;
 const ctaCalls: string[] = [];
 
 vi.mock('/plus/js/api.js', () => ({
@@ -33,6 +36,13 @@ vi.mock('/plus/js/api.js', () => ({
     getClip: (id: string) => (getClipResponse ? Promise.resolve({ clip: getClipResponse }) : Promise.reject(new Error('404'))),
   },
   currentUser: () => Promise.resolve(user),
+  meStatus: () => accountError ? 'error' : user ? 'user' : 'anon',
+  retryUnknownUser: async () => {
+    retryCount++;
+    if (recoveredUser) { user = recoveredUser; accountError = false; }
+    return user;
+  },
+
 }));
 vi.mock('/plus/js/login-modal.js', () => ({
   openLoginModal: () => { loginOpened += 1; if (loginResult && loginResult.user) user = loginResult.user; return Promise.resolve(loginResult); },
@@ -77,6 +87,9 @@ beforeEach(() => {
   getClipResponse = null;
   loginOpened = 0;
   loginResult = null;
+  accountError = false;
+  recoveredUser = null;
+  retryCount = 0;
   ctaCalls.length = 0;
   history.replaceState(null, '', '/episodes/episode-101.html');
   document.querySelectorAll('.dcp-sheet-overlay, .dcp-cl-toast').forEach((n) => n.remove());
@@ -124,6 +137,34 @@ describe('the button and its gate', () => {
     await settle(); await settle();
     expect(loginOpened).toBe(1);
     expect(btn().classList.contains('is-rec')).toBe(true);
+  });
+});
+
+describe('temporary session lookup failure', () => {
+  it('rechecks on tap and records after confirmed premium recovery, without opening login', async () => {
+    accountError = true;
+    const { audio, host, seek } = player();
+    const control = mountClipControl({ audioEl: audio, contentId: 'episodes/episode-10', host, seekEl: seek });
+    await settle();
+    recoveredUser = { id: 'u1', tier: 'premium' };
+    btn().click(); btn().click();
+    await settle();
+    expect(retryCount).toBe(1);
+    expect(loginOpened).toBe(0);
+    expect(btn().classList.contains('is-rec')).toBe(true);
+    control.retarget(EP);
+  });
+  it('reports an unavailable account instead of opening login or showing premium', async () => {
+    accountError = true;
+    const { audio, host, seek } = player();
+    mountClipControl({ audioEl: audio, contentId: EP, host, seekEl: seek });
+    await settle();
+    btn().click(); await settle();
+    expect(retryCount).toBe(1);
+    expect(loginOpened).toBe(0);
+    expect(btn().classList.contains('is-rec')).toBe(false);
+    expect(sheet()).toBeNull();
+    expect(document.querySelector('.dcp-cl-toast')!.textContent).toContain('ارتباط با حساب برقرار نشد');
   });
 });
 
