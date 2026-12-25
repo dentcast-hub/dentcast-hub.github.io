@@ -563,6 +563,14 @@ body.dcp-study .dcp-endcard { display: none; }
 .dcp-person-btn svg { fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .dcp-person-btn.is-guest svg { stroke: var(--dcp-muted, #8a93a6); }   /* gray before login */
 .dcp-person-btn.is-user svg { stroke: var(--dcp-accent, #0b5fff); }   /* blue after login */
+/* A failed session lookup is not a signed-out user. Keep the neutral colour,
+   with a question mark rather than the guest or premium identity signal. */
+.dcp-person-btn.is-unknown svg { stroke: var(--dcp-muted, #8a93a6); }
+.dcp-person-btn.is-unknown::after {
+  content: '?'; position: absolute; top: 0; inset-inline-end: 0;
+  color: var(--dcp-muted, #8a93a6); font-size: .75rem; font-weight: 800;
+  line-height: 1;
+}
 
 /* The unread mark. A DOT, never a recolouring of the icon: the person icon is
    the identity indicator (gray = guest, blue = signed in) and repainting it red

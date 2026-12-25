@@ -1628,6 +1628,13 @@
     if (!foot) return;
     var sub = dcSdSubBtn || document.getElementById('tool-subscribe');
     if (sub && sub.parentNode) sub.parentNode.removeChild(sub);
+    // A failed /me is not a reason to announce a guest or sell a plan. The
+    // account control delegates a recheck to the header, never to an OTP gate.
+    if (window.dcpHeaderStatus === 'error') {
+      foot.innerHTML = '<button type="button" class="dc-sd-acct" data-dc-sd-account="1"><span class="dc-sd-av">' + dcSvgIcon('user') + '</span>' +
+        '<span><b>وضعیت حساب در دسترس نیست</b><small>برای بررسی دوباره بزنید</small></span></button>';
+      return;
+    }
     var me = window.dcpHeaderUser || null;
     var signed = dcSdSigned() || !!me;
     var vc = null;
@@ -2860,7 +2867,7 @@
 (function () {
   if (window.__dcPlusLoaded) return;
   window.__dcPlusLoaded = true;
-  var V = '343';
+  var V = '344';
 
   /* The anti-FOUC block that used to live here is gone, along with the header
      transformation it was covering for. The music + library buttons are now
@@ -2914,7 +2921,7 @@
 (function () {
   if (window.__dcSpotLoaded) return;
   window.__dcSpotLoaded = true;
-  var SPOT_V = '107';
+  var SPOT_V = '108';
   var js = document.createElement('script');
   js.type = 'module';
   js.src = '/spot/spot.js?v=' + SPOT_V;

@@ -19,16 +19,16 @@
 // the premium card; premium → recording starts. Founder decision 2026-09-13,
 // argued in routes/clips.ts: audio is the one place where the value of a single
 // mark is felt in full the moment it is made, so this is gated at creation.
-import { el, faNum } from './util.js?v=285';
-import { api, currentUser } from './api.js?v=285';
-import { openLoginModal } from './login-modal.js?v=285';
-import { openSheet, closeSheet, gateCard } from './sheet.js?v=285';
-import { premiumCta } from './premium-cta.js?v=285';
-import { LABELS, pageSearch } from './config.js?v=285';
-import { toast } from './hl-view.js?v=285';
+import { el, faNum } from './util.js?v=286';
+import { api, currentUser, meStatus, retryUnknownUser } from './api.js?v=286';
+import { openLoginModal } from './login-modal.js?v=286';
+import { openSheet, closeSheet, gateCard } from './sheet.js?v=286';
+import { premiumCta } from './premium-cta.js?v=286';
+import { LABELS, pageSearch } from './config.js?v=286';
+import { toast } from './hl-view.js?v=286';
 import {
   fmtClock, fmtLength, episodeNumber, episodeCatalog, playSegment, stopSegment, seekWhenReady,
-} from './clip-audio.js?v=285';
+} from './clip-audio.js?v=286';
 
 /** A clip shorter than this is a mis-tap; the end press waits for it. */
 export const MIN_CLIP_S = 1;
@@ -178,26 +178,48 @@ function buildControl({ audioEl, contentId, host, seekEl, episodeLabel }) {
   }
 
   // --- the tap ---------------------------------------------------------------
+  let checkingAccount = false;
   async function onTap() {
     if (state.rec) { finish(); return; }
-    const user = await currentUser();
-    if (!user) {
-      const res = await openLoginModal({ returnTo: location.pathname + location.search });
-      if (!res || !res.user) return;
-      await loadClips();
-      return onTap();
-    }
-    if (user.tier !== 'premium') {
-      openSheet(gateCard({
-        title: 'هایلایت صوتی ویژه‌ی پریمیوم است',
-        sub: 'با پریمیوم هر تکه از پادکست را که به کارت آمد نگه می‌داری — شروع را بزن، پایان را بزن — و همان تکه بعداً از دفترچه‌ی هایلایت‌هایت پخش می‌شود.',
-        cta: premiumCta('gate-clip'),
-      }));
-      return;
-    }
-    state.rec = { start: snap(audioEl.currentTime || 0) };
-    paintRecording();
-    state.ticker = setInterval(tick, 250);
+    if (checkingAccount) return; // a quick second tap must not start another ticker
+    checkingAccount = true;
+    const target = state.contentId;
+    try {
+      let user = await currentUser();
+      let recovered = false;
+      if (!user && meStatus() === 'error') {
+        user = await retryUnknownUser();
+        recovered = !!user;
+        if (!user && meStatus() === 'error') {
+          toast('ارتباط با حساب برقرار نشد؛ کمی بعد دوباره تلاش کنید.', { icon: '⚠️' });
+          return;
+        }
+      }
+      if (!user) {
+        const res = await openLoginModal({ returnTo: location.pathname + location.search });
+        if (!res || !res.user) return;
+        user = await currentUser({ refresh: true });
+        if (!user) {
+          toast('وضعیت ورود تأیید نشد؛ دوباره تلاش کنید.', { icon: '⚠️' });
+          return;
+        }
+        recovered = true;
+      }
+      // The shared player may have moved to another episode while waiting.
+      if (target !== state.contentId) return;
+      if (user.tier !== 'premium') {
+        openSheet(gateCard({
+          title: 'هایلایت صوتی ویژه‌ی پریمیوم است',
+          sub: 'با پریمیوم هر تکه از پادکست را که به کارت آمد نگه می‌داری — شروع را بزن، پایان را بزن — و همان تکه بعداً از دفترچه‌ی هایلایت‌هایت پخش می‌شود.',
+          cta: premiumCta('gate-clip'),
+        }));
+        return;
+      }
+      state.rec = { start: snap(audioEl.currentTime || 0) };
+      paintRecording();
+      state.ticker = setInterval(tick, 250);
+      if (recovered) loadClips().catch(() => {});
+    } finally { checkingAccount = false; }
   }
 
   function stopTicker() { if (state.ticker) { clearInterval(state.ticker); state.ticker = 0; } }

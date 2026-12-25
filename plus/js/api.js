@@ -1,5 +1,5 @@
 // DentCast Plus API client. Health-checked base with failover, cookie sessions.
-import * as CFG from './config.js?v=285';
+import * as CFG from './config.js?v=286';
 
 const API_BASES = CFG.API_BASES;
 
@@ -648,14 +648,15 @@ export const api = {
 
 // A cached /me lookup so multiple widgets on one page share one request.
 let mePromise;
+let meGeneration = 0;
+let meRecoveryPromise;
 
 // WHY the last /me resolved the way it did: 'user' (a real profile came back),
 // 'anon' (the API answered 401 — genuinely signed out), 'error' (we never got an
 // answer: offline, DNS, CORS, 5xx), or 'unknown' (not asked yet).
 // currentUser() deliberately flattens all of these to profile-or-null, which is
-// right for progressive enhancement but wrong for Spot: "we could not ask" must
-// NOT be read as "not premium", or a premium visitor gets an ad they paid to
-// never see. Only the ad system needs this distinction.
+// right for progressive enhancement, but "we could not ask" must never be
+// read as "signed out" by a login or subscription gate.
 let lastMeStatus = 'unknown';
 export function meStatus() { return lastMeStatus; }
 
@@ -681,17 +682,34 @@ export function currentUser({ refresh = false } = {}) {
   if (refresh) mePromise = undefined;
   if (!mePromise) {
     const announce = refresh;
-    // Any failure (401, or the API being unreachable) means "treat as anonymous"
-    // so the static site stays pristine as pure progressive enhancement.
+    const generation = ++meGeneration;
+    // Keep an actual 401 distinct from a failed lookup (including an empty
+    // response). A slower, superseded lookup must never overwrite a newer
+    // identity, particularly when the reader signs in while it is in flight.
     mePromise = api.me({ force: refresh })
-      .then((u) => { lastMeStatus = u ? 'user' : 'anon'; rememberSignedIn(lastMeStatus); return u; })
-      .catch((e) => { lastMeStatus = (e && e.status === 401) ? 'anon' : 'error'; rememberSignedIn(lastMeStatus); return null; })
-      .then((u) => {
+      .then((u) => ({ user: u || null, status: u ? 'user' : 'error' }))
+      .catch((e) => ({ user: null, status: (e && e.status === 401) ? 'anon' : 'error' }))
+      .then(({ user, status }) => {
+        if (generation !== meGeneration) return mePromise;
+        lastMeStatus = status;
+        rememberSignedIn(status);
         if (announce) {
-          try { document.dispatchEvent(new CustomEvent('dcp:me', { detail: u })); } catch (_) { /* no document */ }
+          try { document.dispatchEvent(new CustomEvent('dcp:me', { detail: user })); } catch (_) { /* no document */ }
         }
-        return u;
+        return user;
       });
   }
   return mePromise;
+}
+
+// A failed /me is not an authoritative guest result. A foreground action or a
+// bounded background retry can recheck it; share that recovery request across
+// both surfaces. A normal explicit refresh (e.g. after login) is still a new
+// request so it cannot be tied to a request sent before the new cookie.
+export function retryUnknownUser() {
+  if (lastMeStatus !== 'error') return currentUser();
+  if (!meRecoveryPromise) {
+    meRecoveryPromise = currentUser({ refresh: true }).finally(() => { meRecoveryPromise = undefined; });
+  }
+  return meRecoveryPromise;
 }

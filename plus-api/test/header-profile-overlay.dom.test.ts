@@ -18,13 +18,23 @@ import { describe, it, expect, beforeEach, vi } from 'vitest';
 
 let meCalls: Array<{ refresh: boolean }> = [];
 let meNow: Record<string, unknown> | null = null;
+let meError = false;
+let recoveredNow: Record<string, unknown> | null = null;
+let rechecks = 0;
 vi.mock('/plus/js/api.js', () => ({
   api: { logout: async () => ({ ok: true }) },
   currentUser: ({ refresh = false } = {}) => {
     meCalls.push({ refresh });
     return Promise.resolve(meNow);
   },
-  meStatus: () => (meNow ? 'user' : 'anon'),
+  meStatus: () => meError ? 'error' : meNow ? 'user' : 'anon',
+  retryUnknownUser: async () => {
+    rechecks++;
+    if (recoveredNow) { meNow = recoveredNow; meError = false; }
+    document.dispatchEvent(new CustomEvent('dcp:me', { detail: meNow }));
+    return meNow;
+  },
+
 }));
 
 const rendered: Array<Record<string, unknown> | undefined> = [];
@@ -73,6 +83,11 @@ beforeEach(() => {
   closeOverlay();
   document.body.innerHTML = '<div class="dc-topbar"><div class="dc-topbar-actions"></div></div>';
   meCalls = [];
+  meError = false;
+  recoveredNow = null;
+  rechecks = 0;
+  delete (window as any).dcpHeaderStatus;
+  delete (window as any).dcpHeaderUser;
   rendered.length = 0;
 });
 
@@ -124,5 +139,42 @@ describe('the account menu', () => {
     expect(document.querySelector('.dcp-person-menu')).toBeNull();
     expect(person.getAttribute('aria-expanded')).toBe('false');
     expect(document.activeElement).toBe(person);
+  });
+});
+
+
+describe('account recovery', () => {
+  it('shows an unknown account instead of guest, and rechecks on restored network', async () => {
+    meNow = null;
+    meError = true;
+    Object.defineProperty(document, 'hidden', { value: false, configurable: true });
+    await initHeader();
+    const person = document.querySelector('.dcp-person-btn') as HTMLButtonElement;
+    expect(person.classList.contains('is-guest')).toBe(false);
+    expect(person.classList.contains('is-unknown')).toBe(true);
+    expect(person.getAttribute('aria-label')).toContain('در دسترس نیست');
+    expect((window as any).dcpHeaderStatus).toBe('error');
+    expect((window as any).dcpHeaderUser).toBeNull();
+    recoveredNow = user();
+    window.dispatchEvent(new Event('online'));
+    await tick(); await tick();
+    expect(rechecks).toBe(1);
+    expect(document.querySelector('.dcp-person-btn.is-user')).toBeTruthy();
+    expect(document.querySelectorAll('.dcp-person-btn')).toHaveLength(1);
+    expect(document.querySelectorAll('.dcp-flame-btn')).toHaveLength(1);
+    expect((window as any).dcpHeaderUser).toEqual({ name: 'مهسا', premium: true });
+    window.dispatchEvent(new Event('online'));
+    await tick();
+    expect(rechecks).toBe(1);
+    delete (document as any).hidden;
+  });
+
+  it('keeps a confirmed guest as a guest and never schedules a recovery', async () => {
+    meNow = null;
+    await initHeader();
+    expect(document.querySelector('.dcp-person-btn.is-guest')).toBeTruthy();
+    window.dispatchEvent(new Event('online'));
+    await tick();
+    expect(rechecks).toBe(0);
   });
 });

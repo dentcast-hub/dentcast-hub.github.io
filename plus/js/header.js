@@ -4,21 +4,21 @@
 //  - person icon (SVG): gray for guests -> login modal; blue for logged-in ->
 //    a toggle that opens a small menu (پیشخوان / پروفایل), each of which opens as
 //    an OVERLAY. Clicking the person again closes whatever is open.
-import { el, faNum, streakIsActiveToday, STREAK_ACTIVITY_EVENT } from './util.js?v=285';
-import { currentUser, api, meStatus } from './api.js?v=285';
-import { isOrgHost, detectContentId } from './config.js?v=285';
-import { openLoginModal, openOrgNotice, openNameGate, nameIsChosen } from './login-modal.js?v=285';
-import { openOverlay, closeOverlay, overlayOpen } from './overlay.js?v=285';
-import { startTour, maybeOfferTour, tourMenuAvailable, initTourAutostart } from './tour.js?v=285';
-import { maybeShowNotifPrompt } from './notif-prompt.js?v=285';
-import { healPushSubscription } from './push.js?v=285';
-import { maybeShowPremiumPopup } from './premium-popup.js?v=285';
-import { renderNotices, NOTICES_SEEN_EVENT } from './notices.js?v=285';
-import { maybeCelebrate, ACHIEVEMENTS_SEEN_EVENT } from './achievements.js?v=285';
-import { subscriptionMenuLabel, pricingHref } from './premium-cta.js?v=285';
-import { installLibraryGate } from './library-gate.js?v=285';
-import { toast } from './hl-view.js?v=285';
-import { wirePageBack } from './page-back.js?v=285';
+import { el, faNum, streakIsActiveToday, STREAK_ACTIVITY_EVENT } from './util.js?v=286';
+import { currentUser, api, meStatus, retryUnknownUser } from './api.js?v=286';
+import { isOrgHost, detectContentId, staticMode } from './config.js?v=286';
+import { openLoginModal, openOrgNotice, openNameGate, nameIsChosen } from './login-modal.js?v=286';
+import { openOverlay, closeOverlay, overlayOpen } from './overlay.js?v=286';
+import { startTour, maybeOfferTour, tourMenuAvailable, initTourAutostart } from './tour.js?v=286';
+import { maybeShowNotifPrompt } from './notif-prompt.js?v=286';
+import { healPushSubscription } from './push.js?v=286';
+import { maybeShowPremiumPopup } from './premium-popup.js?v=286';
+import { renderNotices, NOTICES_SEEN_EVENT } from './notices.js?v=286';
+import { maybeCelebrate, ACHIEVEMENTS_SEEN_EVENT } from './achievements.js?v=286';
+import { subscriptionMenuLabel, pricingHref } from './premium-cta.js?v=286';
+import { installLibraryGate } from './library-gate.js?v=286';
+import { toast } from './hl-view.js?v=286';
+import { wirePageBack } from './page-back.js?v=286';
 
 // Inlined so it can never 404. Built via innerHTML on an HTML button (not
 // createElement('svg')) so the parser creates properly namespaced SVG nodes;
@@ -81,28 +81,29 @@ function paintPersonDot(btn, count) {
   );
 }
 
-function buildGuestPerson() {
+function buildGuestPerson(onRecovered) {
   const btn = personSvg('is-guest');
   btn.setAttribute('aria-label', 'ورود');
   btn.addEventListener('click', async () => {
-    // .org gate (temporary): show the dentcast.ir notice instead of OTP; the
-    // anon demand signal is logged inside openOrgNotice (marked org:header).
-    if (isOrgHost()) { openOrgNotice({ source: 'header', contentId: detectContentId() }); return; }
-    // A grey icon because the API could not be ASKED is not a signed-out
-    // reader. Ask again on the tap: a session that was there all along means
-    // the page simply redraws signed in, and a host that still cannot answer
-    // is said out loud — an OTP round trip against an unreachable API would
-    // end in the same grey icon and a reader convinced that login is broken.
-    if (meStatus() === 'error') {
-      const again = await currentUser({ refresh: true });
-      if (again) { location.reload(); return; }
-      if (meStatus() === 'error') {
-        toast('ارتباط با سرور برقرار نشد؛ کمی بعد دوباره تلاش کنید.', { icon: '⚠️' });
-        return;
+    if (btn.disabled) return;
+    btn.disabled = true;
+    try {
+      // .org gate (temporary): preserve the existing sign-in policy.
+      if (isOrgHost()) { openOrgNotice({ source: 'header', contentId: detectContentId() }); return; }
+      // Wait for the initial lookup, or recheck a transient failure. Only
+      // confirmed guests are sent through the login flow.
+      if (meStatus() !== 'anon') {
+        let user = await currentUser();
+        if (!user && meStatus() === 'error') user = await retryUnknownUser();
+        if (user) { await onRecovered(user); return; }
+        if (meStatus() !== 'anon') {
+          toast('ارتباط با سرور برقرار نشد؛ کمی بعد دوباره تلاش کنید.', { icon: '⚠️' });
+          return;
+        }
       }
-    }
-    const res = await openLoginModal({ returnTo: location.pathname + location.search });
-    if (res && res.user) location.reload();
+      const res = await openLoginModal({ returnTo: location.pathname + location.search });
+      if (res && res.user) location.reload();
+    } finally { btn.disabled = false; }
   });
   return btn;
 }
@@ -110,8 +111,8 @@ function buildGuestPerson() {
 // The dashboard and profile overlays open only on a tap, so their modules
 // (and everything they import) are fetched then, not in front of every page's
 // first paint: they were ~75KB of the homepage's eager module graph.
-const loadDashboard = () => import('./dashboard.js?v=285');
-const loadProfile = () => import('./profile.js?v=285');
+const loadDashboard = () => import('./dashboard.js?v=286');
+const loadProfile = () => import('./profile.js?v=286');
 const overlayFailed = (root) => root.replaceChildren(
   el('div', { class: 'dcp-loading' }, 'بارگذاری انجام نشد؛ دوباره تلاش کنید.'));
 
@@ -300,28 +301,89 @@ export async function initHeader() {
   // function still adds to the bar; the topbar's own height does not depend on
   // it, so its arrival costs no layout shift.
   let guestPerson = null;
-  try { guestPerson = buildGuestPerson(); actions.appendChild(guestPerson); }
-  catch (e) { if (window.console) console.warn('[plus header] guest render failed', e); }
+  let settled = false;
+  let timer = null;
+  let lastAsk = 0;
+  let watching = false;
 
-  // A failed /me (API down, or cross-site on .org) leaves the guest header as
-  // the final state. currentUser already swallows errors; guard anyway.
-  let user = null;
-  try { user = await currentUser(); } catch (_) { user = null; }
-  if (!user) {
-    // «We could not ask» is not «guest»: a reader whose API call timed out is
-    // shown the plain header and nothing more. Inviting them to sign up, or
-    // selling them premium, while they may well be a subscriber with a
-    // perfectly good session, is how «login is broken» reports are made.
-    if (meStatus() === 'error') return;
-    // Confirmed guest. The first-visit sign-up box (welcome.js) that used to
-    // open here on the homepage was removed (founder, 2026-11-11: it dimmed the
-    // whole page on arrival, covered the sponsor card, and said what the static
-    // Plus card on the page already says). The premium offer still runs, but
-    // never on the homepage — premium-popup.js checks that itself.
-    try { maybeShowPremiumPopup(null); } catch (_) { /* non-fatal */ }
-    return; // guest header is correct; nothing to upgrade
+  function stopRecovery() {
+    if (timer !== null) clearTimeout(timer);
+    timer = null;
+    if (!watching) return;
+    watching = false;
+    document.removeEventListener('dcp:me', onMe);
+    document.removeEventListener('visibilitychange', onVisible);
+    window.removeEventListener('online', recheck);
+  }
+  function onMe(e) {
+    if (meStatus() === 'user' || meStatus() === 'anon') finishAccount(e.detail);
+  }
+  function onVisible() { if (!document.hidden) recheck(); }
+  function recheck() {
+    if (settled || !guestPerson || !guestPerson.isConnected) { stopRecovery(); return; }
+    if (document.hidden || Date.now() - lastAsk < 3000) return;
+    lastAsk = Date.now();
+    retryUnknownUser().then((user) => {
+      if (meStatus() === 'user' || meStatus() === 'anon') finishAccount(user);
+    });
   }
 
+  async function finishAccount(user) {
+    if (settled) return;
+    settled = true;
+    stopRecovery();
+    if (!user) {
+      // Only a confirmed 401 is a guest. Repaint in place after recovery.
+      if (guestPerson) {
+        guestPerson.classList.remove('is-unknown');
+        guestPerson.classList.add('is-guest');
+        guestPerson.setAttribute('aria-label', 'ورود');
+        guestPerson.removeAttribute('title');
+      }
+      if (window.dcpHeaderStatus === 'error') {
+        window.dcpHeaderStatus = 'anon';
+        document.dispatchEvent(new CustomEvent('dcp:header-user'));
+      }
+      try { maybeShowPremiumPopup(null); } catch (_) { /* non-fatal */ }
+      return;
+    }
+
+    await renderKnownAccount(user, guestPerson, actions);
+  }
+
+  try { guestPerson = buildGuestPerson(finishAccount); actions.appendChild(guestPerson); }
+  catch (e) { if (window.console) console.warn('[plus header] guest render failed', e); }
+
+  let user = null;
+  try { user = await currentUser(); } catch (_) { user = null; }
+  if (settled) return;
+  if (user || meStatus() === 'anon') { await finishAccount(user); return; }
+
+  // Unknown is neither a guest nor a confirmed subscriber. The question mark
+  // and accessible text explain why the account is unavailable. The drawer
+  // gets the same state and no subscription pitch until the next real answer.
+  if (!guestPerson) return;
+  guestPerson.classList.remove('is-guest');
+  guestPerson.classList.add('is-unknown');
+  const label = 'وضعیت حساب در دسترس نیست؛ برای بررسی دوباره بزنید';
+  guestPerson.setAttribute('aria-label', label);
+  guestPerson.setAttribute('title', label);
+  window.dcpHeaderStatus = 'error';
+  window.dcpHeaderUser = null;
+  document.dispatchEvent(new CustomEvent('dcp:header-user'));
+
+  // One delayed retry also covers a server recovery without a browser online
+  // event. There is no polling loop. A return to the tab, restored network or
+  // account tap can recover after that, sharing the request with other callers.
+  if (staticMode()) return;
+  watching = true;
+  document.addEventListener('dcp:me', onMe);
+  document.addEventListener('visibilitychange', onVisible);
+  window.addEventListener('online', recheck);
+  timer = setTimeout(() => { timer = null; recheck(); }, 5000);
+}
+
+async function renderKnownAccount(user, guestPerson, actions) {
   // Plus requires a chosen pseudonym (leaderboard identity). If a logged-in user
   // somehow has none yet, gate behind a mandatory, non-dismissable name prompt.
   if (!nameIsChosen(user)) {
@@ -349,6 +411,7 @@ export async function initHeader() {
     // The side drawer's account row (dc-nav.js, a classic script that cannot
     // import this module) draws the name and the plan from this.
     try {
+      window.dcpHeaderStatus = 'user';
       window.dcpHeaderUser = { name: user.display_name || '', premium: user.tier === 'premium' };
       document.dispatchEvent(new CustomEvent('dcp:header-user'));
     } catch (_) { /* non-fatal */ }
