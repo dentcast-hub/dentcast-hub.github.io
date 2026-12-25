@@ -404,7 +404,7 @@ function renderHtml(
   <div class="muted">تولید: ${k.generated_at} · منطقه زمانی: ${k.tz}</div>
   <div class="grid">
     ${card('KPI 1', 'تقاضای ناشناس', String(k.anonymous_demand.workbench_clicks),
-      `کلیک میز کار مهمان · تبدیل تقریبی: ${fmtPct(k.anonymous_demand.conversion_pct_approx)} · ثبت‌نام: ${k.anonymous_demand.total_signups}`)}
+      `تعداد کلیک میز کار مهمان (نه تعداد افراد) · کل ثبت‌نام‌ها: ${k.anonymous_demand.total_signups} · نرخ تبدیل قابل محاسبه نیست`)}
     ${card('KPI 2', 'فعال‌سازی (۴۸ ساعت)', fmtPct(k.activation_48h_pct.pct),
       `اولین هایلایت در ۴۸ ساعت · گروه: ${k.activation_48h_pct.cohort}`)}
     ${card('KPI 3', 'بازگشت روز اول', fmtPct(k.d1_return_pct.pct), `گروه: ${k.d1_return_pct.cohort}`)}
@@ -425,7 +425,7 @@ function renderHtml(
   </div>
   <h3 style="margin-top:22px">KPI 4 — ماندگاری روز هفتم بر اساس پلن</h3>
   <table><thead><tr><th>پلن</th><th>گروه</th><th>مانده</th><th>درصد</th></tr></thead><tbody>${d7Rows}</tbody></table>
-  <p class="muted" style="margin-top:14px">KPI ها از user_activity و anon_events محاسبه می‌شوند. تبدیل KPI 1 تقریبی است چون رویدادهای ناشناس هویت‌محور نیستند.</p>
+  <p class="muted" style="margin-top:14px">KPI ها از user_activity و anon_events محاسبه می‌شوند. در KPI 1 کلیک‌های ناشناس و کل ثبت‌نام‌ها دو شمارش مستقل‌اند؛ بدون ارتباط بین آن‌ها نرخ تبدیل قابل محاسبه نیست.</p>
 
 ${renderMemberSpotControls()}
 ${renderSpotSheets()}
