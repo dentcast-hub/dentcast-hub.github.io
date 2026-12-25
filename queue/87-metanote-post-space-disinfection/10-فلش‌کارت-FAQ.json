@@ -1,0 +1,65 @@
+{
+  "definedTermSets": [
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTermSet",
+      "@id": "{{PAGE_URL}}#flashcards",
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "@id": "{{PAGE_URL}}#flashcards-c1",
+          "name": "ایزولاسیون در مراحل ساخت پست",
+          "description": "جلوگیری از آلوده شدن فضای کانال به میکروب‌های بزاق.",
+          "source": "authored"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "{{PAGE_URL}}#flashcards-c2",
+          "name": "ضدعفونی فضای پست پیش از سمان",
+          "description": "کاهش میکروب‌هایی که احتمالاً در مراحل پروتزی وارد فضای پست شده‌اند.",
+          "source": "authored"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "{{PAGE_URL}}#flashcards-c3",
+          "name": "محدودیت شواهد ضدعفونی فضای پست",
+          "description": "کاهش کشت میکروبی و نبود تأثیر منفی بر استحکام باند در سیستم‌های بررسی‌شده، به معنی اثبات موفقیت طولانی‌مدت اندو نیست.",
+          "source": "authored"
+        }
+      ]
+    }
+  ],
+  "faqPages": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "{{PAGE_URL}}#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "آیا هدف بستن رابردم در مراحل ساخت پست جلوگیری از ورود میکروب‌های بزاق به کانال است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "بله؛ رابردم برای ایزوله کردن فضای کانال از بزاق به کار می‌رود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا ضدعفونی فضای پست جایگزین رابردم است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر؛ ضدعفونی می‌تواند اقدامی تکمیلی برای کاهش آلودگی احتمالی موجود باشد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا اثر ضدعفونی فضای پست با کلرهگزیدین بر موفقیت طولانی‌مدت درمان ریشه مستقیماً اثبات شده است؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر؛ این پیامد در شواهد مطرح‌شده مستقیماً بررسی نشده است."
+          }
+        }
+      ]
+    }
+  ]
+}
