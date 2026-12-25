@@ -37,3 +37,6 @@ jobs:
       - name: Admin, rendering, payment-state and subscription regressions
         run: npm test -- test/admin-member-spot.test.ts test/admin-member-spot.dom.test.ts test/admin.test.ts test/admin-resolve-user.test.ts test/admin-page-scripts.test.ts test/spot.dom.test.ts test/spot-stats.test.ts test/view-stats.test.ts test/subscription.test.ts test/subscription-backfill.test.ts
         working-directory: plus-api
+      - name: Support desk authentication, privacy and article reply checks
+        run: npm test -- test/support-desk.test.ts test/support-desk-integration.test.ts test/article-threads.test.ts test/support.test.ts
+        working-directory: plus-api

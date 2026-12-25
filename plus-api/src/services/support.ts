@@ -474,6 +474,29 @@ export async function addMessage(input: {
   return { ok: true, message: '', ticket, row };
 }
 
+/** Support-desk reply, checked against the exact reader message displayed in
+ * the desk. Lock the ticket so two delegated replies based on the same
+ * message cannot both be sent. This path never closes or publishes a ticket. */
+export async function replyToWaitingTicket(ticketId: string, expectedLastId: string, text: string): Promise<TicketMessage | null> {
+  const body = text.trim();
+  if (!body || body.length > BODY_MAX) return null;
+  const result = await withTransaction(async (client) => {
+    const ticket = await one<Ticket>(`select ${TICKET_COLUMNS} from support_tickets where id = $1 for update`, [ticketId], client);
+    if (!ticket || ticket.status !== 'open') return null;
+    const last = await one<TicketMessage>(
+      `select ${MESSAGE_COLUMNS} from ticket_messages where ticket_id = $1 order by created_at desc, id desc limit 1`,
+      [ticketId], client);
+    if (!last || last.author !== 'user' || last.id !== expectedLastId) return null;
+    const row = await one<TicketMessage>(
+      `insert into ticket_messages (ticket_id, author, body) values ($1, 'founder', $2) returning ${MESSAGE_COLUMNS}`,
+      [ticketId, body], client);
+    return row ? { ticket, row } : null;
+  });
+  if (!result) return null;
+  await notifyReader(result.ticket, body);
+  return result.row;
+}
+
 /** One ticket. Pass `userId` to scope it to its owner; omit for the founder. */
 export async function getTicket(
   ticketId: string,
