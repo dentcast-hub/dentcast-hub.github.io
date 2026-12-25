@@ -1,0 +1,224 @@
+{
+  "scored_at": "2026-12-25",
+  "sources": [
+    {
+      "des_version": "3.7",
+      "content_type": "NOT_APPRAISABLE",
+      "source_kind": "consensus",
+      "question_type": null,
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Guidelines for non-surgical root canal treatment",
+        "authors": "Peters OA, Rossi-Fedele G, George R, Kumar K, Timmerman A, Wright PP",
+        "year": 2024,
+        "journal": "Australian Endodontic Journal",
+        "doi": "10.1111/aej.12848"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": null,
+      "q_method": null,
+      "penalties": null,
+      "commentary_checklist": null,
+      "des_score": null,
+      "band": null,
+      "provisional": false,
+      "fact_fa": "این گایدلاین بالینی، محصول اجماع نظر متخصصان انجمن اندودنتیکس استرالیا (Australian Society of Endodontology Inc.) است و به‌عنوان سند توصیه‌های بالینی استناد می‌شود، اما نمره و باند DES ندارد.",
+      "interpretation_fa": null,
+      "issuing_bodies": "Australian Society of Endodontology Inc.",
+      "issuing_quote": "Guidelines were developed by the Australian Society of Endodontology Inc.",
+      "evidence_basis": "EXPERT_CONSENSUS",
+      "basis_quote": ""
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "THERAPY",
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Rubber Dam Use during Post Placement Influences the Success of Root Canal-treated Teeth",
+        "authors": "Goldfein J, Speirs C, Finkelman M, Amato R",
+        "year": 2013,
+        "journal": "Journal of Endodontics",
+        "doi": "10.1016/j.joen.2013.07.036"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 50,
+        "anchor": "Retrospective comparative cohort (THERAPY)",
+        "evidence_quote": "Retrospective chart reviews of 185\npatients with an average recall of 2.7 years were as-\nsessed for the incidence of a new periapical lesion (peri-\napical index score >2) after root canal therapy and post\nplacement."
+      },
+      "q_method": {
+        "tool": "ROBINS-I",
+        "domains": [
+          {
+            "domain": "confounding",
+            "rating": "some_concerns",
+            "evidence_quote": "A multivariate GEE model was also run to adjust for the number\nof years to follow-up.",
+            "note": "Follow-up duration was adjusted and eligibility restricts baseline lesion and root-filling quality; instrumentation/obturation technique was not differentiated by patient, and other confounding factors were not jointly adjusted."
+          },
+          {
+            "domain": "selection of participants",
+            "rating": "some_concerns",
+            "evidence_quote": "Charts were reviewed until a sufficient number of patients were ob-\ntained to satisfy the power analysis.",
+            "note": "The chart selection approach and detailed eligibility criteria are stated, but selection was stopped when the sample target was met and consecutive or random selection is not described."
+          },
+          {
+            "domain": "classification of interventions/exposures",
+            "rating": "some_concerns",
+            "evidence_quote": "The patients were divided into 2 groups\nbased on the presence or absence of an RD clamp in\nthe verification radiograph during post placement.",
+            "note": "Exposure classification was explicitly defined using a radiographic indicator, but the absence of the clamp was not independently verified as absence of rubber dam use throughout post placement."
+          },
+          {
+            "domain": "missing data",
+            "rating": "some_concerns",
+            "evidence_quote": "Patients without a follow-up radiograph of at least 6 months",
+            "note": "Missing follow-up records were explicitly excluded, but the number of such exclusions by group and their handling beyond exclusion are not reported."
+          },
+          {
+            "domain": "measurement of the outcome",
+            "rating": "low",
+            "evidence_quote": "At the time of the evaluation, none of the observers were aware of the RD\nisolation status of the follow-up radiograph being evaluated.",
+            "note": "Defined radiographic outcome criteria, blinded follow-up assessment and a consensus procedure are described."
+          }
+        ],
+        "multiplier": 0.55
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "The authors deny any conflicts of interest related to this study.",
+          "note": "Declaration present; no funding by a manufacturer whose product was tested is reported."
+        },
+        {
+          "item": "prospective trial registration",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "Not applicable to a retrospective observational study."
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "A power calculation was conducted using nQuery Advisor (Version\n7.0; Statistical Solutions, Saugus, MA).",
+          "note": "Power assumptions and required group sizes are explicitly described."
+        },
+        {
+          "item": "follow-up duration",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "A minimum recall time of 6 months was chosen to permit sufficient\ntime for radiographic and clinical signs and symptoms of failure to\nbecome apparent (12, 13).",
+          "note": "The stated endpoint is the development of a new radiographic periapical lesion, not a fixed-time long-term survival estimate; minimum recall was justified, with average recall 2.7 years."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 28,
+      "band": "D",
+      "provisional": false,
+      "fact_fa": "این مطالعه دربارهٔ درمان (THERAPY) امتیاز ۲۸ از ۱۰۰ و رتبهٔ D را کسب می‌کند.",
+      "interpretation_fa": "این مطالعهٔ گذشته‌نگر بین استفاده از رابردم حین گذاشتن پست و موفقیت بیشتر درمان ریشه ارتباط نشان می‌دهد. تفاوت در شرایط درمان و انتخاب پرونده‌ها امکان استنباط قطعی رابطهٔ علت و معلولی را محدود می‌کند. نتیجه برای اهمیت ایزولاسیون در مراحل ترمیمی دندان درمان ریشه‌شده پشتوانهٔ بالینی محدودی فراهم می‌کند."
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "ETIOLOGY",
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Do dentists practice what they know? A cross-sectional study on the agreement between dentists’ knowledge and practice in restoring endodontically treated teeth",
+        "authors": "Babaier RS, Basudan SO",
+        "year": 2021,
+        "journal": "BMC Oral Health",
+        "doi": "10.1186/s12903-021-01479-2"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 45,
+        "anchor": "Cross-sectional questionnaire survey (ETIOLOGY cross-sectional row)",
+        "evidence_quote": "A cross-sectional study on the agreement\nbetween dentists’ knowledge and practice\nin restoring endodontically treated teeth"
+      },
+      "q_method": {
+        "tool": "ROBINS-I",
+        "domains": [
+          {
+            "domain": "confounding",
+            "rating": "some_concerns",
+            "evidence_quote": "The clinical case presented a\nselected restorative treatment with a specific approach to\nstandardize different possible variables aiming to exam-\nine the participants’ philosophies more closely on a case\nwith limited options regardless of other best treatment\noptions.",
+            "note": "Restriction to one standardized clinical scenario and within-participant paired knowledge/practice assessment control variation in the primary comparison. The comparisons across specialties use separate chi-square analyses, without simultaneous adjustment for potential participant-level confounders."
+          },
+          {
+            "domain": "selection of participants",
+            "rating": "some_concerns",
+            "evidence_quote": "To reach\nout for our target participants, a covering letter invited\ndental practitioners involved in ETT management,\nincluding GDPs, endodontists, and restorative special-\nists such as prosthodontists and operative specialists.",
+            "note": "Eligibility and recruitment were described but participation was voluntary and the eligible denominator and response rate could not be established."
+          },
+          {
+            "domain": "classification of interventions/exposures",
+            "rating": "some_concerns",
+            "evidence_quote": "The question-\nnaire was composed of the following three parts: part one\nwas related to the demographic information of the par-\nticipants;",
+            "note": "Participant information was collected in a dedicated questionnaire section; specialty categories are named, but independent verification or detailed criteria for classification of respondents by specialty are not described."
+          },
+          {
+            "domain": "missing data",
+            "rating": "some_concerns",
+            "evidence_quote": "Of the returned questionnaires, 44 were excluded either\nbecause they were incomplete or because the partici-\npants were not involved in the restoration of ETT (e.g.,\ndental hygienists and orthodontists), which resulted in\n203 completed questionnaires.",
+            "note": "The reasons and number of excluded questionnaires are reported in aggregate, but the incomplete and ineligible counts are not separated and per-question missingness is not explained."
+          },
+          {
+            "domain": "measurement of the outcome",
+            "rating": "some_concerns",
+            "evidence_quote": "The\nexperts and skilled biostatistician evaluated face and\ncontent validity. The questionnaire was then piloted and\nadjusted for clarity. Reliability was calculated to be 0.75",
+            "note": "Validity, pilot testing and reliability were addressed, but actual clinical practice was not independently observed; response bias is acknowledged."
+          }
+        ],
+        "multiplier": 0.55
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / commercial manufacturer funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "The authors declare that there is no conflict of interest regarding the publica-\ntion of the article.",
+          "note": "Conflict of interest declared; university research-center support was acknowledged and no specific grant reported. No manufacturer-product funding is reported."
+        },
+        {
+          "item": "clinical trial not prospectively registered",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "Not an RCT."
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "Therefore, the sample size was estimated\nbased on the number of all active SDS members to be 250\nwith a confidence level of 95% and 5% error margin.",
+          "note": "Sample size justification reported."
+        },
+        {
+          "item": "follow-up shorter than the outcome plausibly requires",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "Cross-sectional survey of reported knowledge and practice, no survival or longitudinal outcome claim."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 25,
+      "band": "D",
+      "provisional": false,
+      "fact_fa": "این مطالعه در دستهٔ ETIOLOGY امتیاز DES برابر با ۲۵ و باند D (شواهد ضعیف) را دارد.",
+      "interpretation_fa": "این مطالعه اختلاف میان دانش و عملکرد گزارش‌شدهٔ دندانپزشکان در آماده‌سازی فضای پست را نشان می‌دهد، اما یک سناریوی فرضی را بررسی کرده است. ارزش آن در شناسایی شکاف‌های آموزشی است و نمی‌توان از آن عملکرد واقعی دندانپزشکان یا برتری یک روش درمانی را نتیجه گرفت."
+    }
+  ]
+}

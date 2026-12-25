@@ -1,0 +1,258 @@
+[
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u2",
+        "claim_quote": "در درمان ریشه، استفاده از رابردم یک اصل پذیرفته‌شده است [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Utilisation of dental dam (mandatory in root canal\ntreatment).",
+        "source_ref": null
+      },
+      {
+        "id": "u7",
+        "claim_quote": "انجمن اندودنتیکس استرالیا در گایدلاین سال ۲۰۲۴ توصیه کرده است که گذاشتن پست داخل کانال و بازسازی کور با ایزولاسیون توسط رابردم انجام شود [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The provision of intracanal posts and/or the placement\nof core materials should be carried out with dental dam\nisolation.",
+        "source_ref": null,
+        "note": "The issuer is named in the abstract and the publication year is 2024; the quoted passage states the recommendation."
+      },
+      {
+        "id": "u8",
+        "claim_quote": "در ساخت پست غیرمستقیم، گایدلاین همچنین بر محافظت از پرکردگی باقی‌مانده کانال تأکید دارد تا در فاصله بین جلسات در معرض آلودگی قرار نگیرد [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "If an indirect post technique is opted for, an ad-\nequate barrier using an appropriate material of choice to\nprotect the root canal filling material is mandatory.",
+        "source_ref": null,
+        "note": "The recommendation to protect the root canal filling is stated; the specific temporal detail of contamination between appointments is not explicitly stated in the indirect-post recommendation."
+      },
+      {
+        "id": "u27",
+        "claim_quote": "گایدلاین به استفاده از رابردم هنگام گذاشتن پست توصیه می‌کند [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The provision of intracanal posts and/or the placement\nof core materials should be carried out with dental dam\nisolation.",
+        "source_ref": null
+      }
+    ],
+    "counts": {
+      "matches": 4,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 0
+    },
+    "assessable": 4,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "It is hoped, however, that similar to existing guidelines in the United States and Europe, the codification of standards will inform practis- ing clinicians and, in the end, improve the outcomes of clinical treatment.",
+    "fact_fa": "از ۴ ادعایی که منبع به آن پرداخته‌اند، ۴ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u3",
+        "claim_quote": "اما وقتی برای ساخت پست بخشی از گوتاپرکا را خارج می‌کنیم، دوباره فضای کانال در معرض آلودگی قرار می‌گیرد [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The uncertain quality of the compromised apical\nseal as a result of gutta-percha removal during post space preparation\nleads to an even greater concern for the occurrence of salivary contam-\nination.",
+        "source_ref": null,
+        "note": "The claim describes exposure to contamination, not inevitable contamination."
+      },
+      {
+        "id": "u4",
+        "claim_quote": "آیا در این مرحله هم باید رابردم ببندیم؟",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Question without an asserted answer."
+      },
+      {
+        "id": "u11",
+        "claim_quote": "در مطالعه Goldfein در سال ۲۰۱۳، پرونده ۲۰۴ دندان با درمان ریشه قابل قبول و بدون ضایعه پری‌اپیکال اولیه بررسی شد [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "One hundred eighty-five patients\n(204 teeth) met the inclusion criteria for the study.",
+        "source_ref": null,
+        "note": "The inclusion criteria independently specify absence of preoperative periapical lesion and selection of good-quality endodontic cases."
+      },
+      {
+        "id": "u12",
+        "claim_quote": "تمام دندان‌ها با پست پیش‌ساخته بازسازی شده بودند [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "During this period, root canal therapy was completed, and, subsequently,\na prefabricated post and core was used to restore the tooth by an undergraduate dental\nJOE — Volume 39, Number 12, December 2013 Rubber Dam Use during Post Placement 1481\nstudent before crown placement.",
+        "source_ref": null,
+        "note": "The study protocol describes prefabricated posts for the study cases."
+      },
+      {
+        "id": "u13",
+        "claim_quote": "پس از میانگین ۲٫۷ سال، میزان موفقیت درمان ریشه در دو گروه به این صورت بود [2]:",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Methods: Retrospective chart reviews of 185\npatients with an average recall of 2.7 years were as-\nsessed for the incidence of a new periapical lesion (peri-\napical index score >2) after root canal therapy and post\nplacement.",
+        "source_ref": null,
+        "note": "The mean follow-up is independently asserted; the colon introduces the group-specific results that follow."
+      },
+      {
+        "id": "u14",
+        "claim_quote": "با رابردم: ۲۸ از ۳۰ دندان (۹۳٫۳٪) [2]",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Of the 30 teeth treated with the use of an RD, 28 (93.3%)\nwere considered a success at the time of their final radiographic\nfollow-up.",
+        "source_ref": null
+      },
+      {
+        "id": "u15",
+        "claim_quote": "بدون رابردم: ۱۲۸ از ۱۷۴ دندان (۷۳٫۶٪) [2]",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Of the 174 teeth treated without the use of an RD, 128 (73.6%)\nwere considered a success at the time of their final radiographic\nfollow-up.",
+        "source_ref": null
+      },
+      {
+        "id": "u16",
+        "claim_quote": "این تفاوت از نظر آماری معنی‌دار بود [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Based on the bivar-\niate GEE model, the difference in success between these\n2 groups was statistically significant (P = .035).",
+        "source_ref": null
+      },
+      {
+        "id": "u17",
+        "claim_quote": "البته مطالعه گذشته‌نگر بود و عواملی مانند تفاوت عملکرد دندانپزشکان کنترل نشده بودند [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Because of the retrospective nature of\nthis study, no attempts were made to standardize the techniques by\nwhich root canal therapy or obturation were completed.",
+        "source_ref": null,
+        "note": "The retrospective design and lack of standardization are explicit; variation in individual dentists’ performance as a separate variable is not specified."
+      },
+      {
+        "id": "u28",
+        "claim_quote": "مطالعه بالینی گذشته‌نگر Goldfein نشان‌دهنده ارتباط رابردم با موفقیت درمان ریشه است، اما به‌تنهایی نمی‌تواند میزان تأثیر آن را به‌طور قطعی تعیین کند [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Based on the bivar-\niate GEE model, the difference in success between these\n2 groups was statistically significant (P = .035).",
+        "source_ref": null,
+        "note": "The association is explicit. The authors warn against unwarranted conclusions and seek further controlled research; the specific proposition that the exact causal effect cannot be determined is not independently stated."
+      }
+    ],
+    "counts": {
+      "matches": 9,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 1
+    },
+    "assessable": 9,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "Further studies need to be done to advance the knowledge about this important finding.",
+    "fact_fa": "از ۹ ادعایی که منبع به آن پرداخته‌اند، ۹ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u20",
+        "claim_quote": "در سال ۲۰۲۱، پژوهشگران از ۲۰۳ دندانپزشک در عربستان پرسیدند که آیا استفاده از رابردم هنگام آماده‌سازی فضای پست را لازم می‌دانند و آیا خودشان به‌طور معمول این کار را انجام می‌دهند [3]؟",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Do you routinely apply a rubber dam during post\nspace preparation?",
+        "source_ref": null,
+        "note": "Methods also gives the companion knowledge question asking whether routine rubber dam placement is recommended; the Results reports 203 completed questionnaires, and the 2021 article concerns a sample of Saudi dentists."
+      },
+      {
+        "id": "u21",
+        "claim_quote": "۶۶٫۵٪ استفاده از رابردم را توصیه می‌کردند، اما فقط ۲۴٫۱٪ گفتند که در عمل به‌طور معمول از آن استفاده می‌کنند [3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Yes 135 (66.5) 49 (24.1)",
+        "source_ref": null,
+        "note": "Table 4, item 2: the knowledge and practice Yes percentages are 66.5 and 24.1; the complementary No row reports 33.5 and 75.9."
+      },
+      {
+        "id": "u22",
+        "claim_quote": "میزان استفاده معمول به تفکیک گروه‌ها [3]:",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Colon-introduction announcing the group breakdown without an independent finding."
+      },
+      {
+        "id": "u23",
+        "claim_quote": "دندانپزشکان عمومی: ۲۰٪ [3]",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Yes                                                                                                   81(67.5)    42(61.8)   12(80.0)                          24(20.0)   13(19.1)   12(80.0)",
+        "source_ref": null,
+        "note": "Table 2, routine rubber dam placement, Practice GDP column."
+      },
+      {
+        "id": "u24",
+        "claim_quote": "متخصصان ترمیمی و پروتزی (گروه restorative specialists مطالعه): ۱۹٫۱٪ [3]",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Yes                                                                                                   81(67.5)    42(61.8)   12(80.0)                          24(20.0)   13(19.1)   12(80.0)",
+        "source_ref": null,
+        "note": "Table 2, routine rubber dam placement, Practice Resto column; Methods identifies restorative specialists as prosthodontists and operative specialists."
+      },
+      {
+        "id": "u25",
+        "claim_quote": "اندودنتیست‌ها: ۸۰٪ [3]",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Yes                                                                                                   81(67.5)    42(61.8)   12(80.0)                          24(20.0)   13(19.1)   12(80.0)",
+        "source_ref": null,
+        "note": "Table 2, routine rubber dam placement, Practice Endo column."
+      },
+      {
+        "id": "u29",
+        "claim_quote": "از طرف دیگر، بین توصیه‌های علمی و عملکرد روزمره دندانپزشکان فاصله قابل توجهی وجود دارد [3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Most of the participants answered that rubber dam\nisolation should be applied during PSP as recommended\nin the literature [25]; however, participants rarely applied\nthis principle.",
+        "source_ref": null,
+        "note": "The source explicitly describes the gap for the recommendation and its use; the surrounding discussion also states gaps between best practice and daily practice."
+      }
+    ],
+    "counts": {
+      "matches": 6,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 1
+    },
+    "assessable": 6,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "The participants’ specialty influenced their responses to both knowledge and clinical practice.",
+    "fact_fa": "از ۶ ادعایی که منبع به آن پرداخته‌اند، ۶ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  }
+]

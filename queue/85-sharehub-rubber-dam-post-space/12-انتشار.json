@@ -1,0 +1,289 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "sharehub",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "رابردم هنگام آماده‌سازی فضای پست؛ توصیه علمی یا واقعیت بالینی؟",
+  "from": "02-عنوان-کپشن.md:2"
+ },
+ "caption_fa": {
+  "value": "بررسی گایدلاین ۲۰۲۴، نتایج یک مطالعه بالینی و میزان استفاده از رابردم هنگام آماده‌سازی فضای پست در عمل.",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [],
+  "from": "03-تصاویر: no image files"
+ },
+ "credit": {
+  "value": {
+   "mode": "references",
+   "items": [
+    {
+     "label_fa": "Ove A. Peters و همکاران 2024",
+     "label_en": null,
+     "href": "https://doi.org/10.1111/aej.12848",
+     "from": "04-منبع/منابع.md:11"
+    },
+    {
+     "label_fa": "Joshua Goldfein و همکاران 2013",
+     "label_en": null,
+     "href": "https://doi.org/10.1016/j.joen.2013.07.036",
+     "from": "04-منبع/منابع.md:12"
+    },
+    {
+     "label_fa": "Rua S. Babaier و همکاران 2021",
+     "label_en": null,
+     "href": "https://doi.org/10.1186/s12903-021-01479-2",
+     "from": "04-منبع/منابع.md:13"
+    }
+   ]
+  },
+  "from": "04-منبع/منابع.md:7"
+ },
+ "catalog": {
+  "value": [
+   {
+    "title": "Guidelines for non-surgical root canal treatment",
+    "file_name": "Guidelines for non-surgical root canal treatment.pdf",
+    "topic": "Post & core",
+    "topic_path": "Post & core",
+    "type": "consensus / guideline",
+    "local_path": "",
+    "file_size": 2037254,
+    "key_finding": "Australian Society of Endodontology guidance recommends dental dam isolation when placing intracanal posts or core materials and an adequate protective barrier over root canal filling when an indirect post technique is used (page 211).",
+    "clinical_bottom_line": "Preserve asepsis during post-endodontic restoration, use dental dam for post/core procedures, and protect residual root filling when fabricating an indirect post; tailor clinical decisions to the patient.",
+    "drive_link": "https://drive.google.com/file/d/1UgKb6Z2KAGfRwzffFPcdS9i1R6X607FG/view",
+    "status": "linked",
+    "drive_download": "https://drive.google.com/uc?export=download&id=1UgKb6Z2KAGfRwzffFPcdS9i1R6X607FG",
+    "drive_view": "https://drive.google.com/file/d/1UgKb6Z2KAGfRwzffFPcdS9i1R6X607FG/view",
+    "drive_id": "1UgKb6Z2KAGfRwzffFPcdS9i1R6X607FG",
+    "tags": [
+     "topic:post-core",
+     "clinical-guideline",
+     "root-canal-treatment",
+     "rubber-dam",
+     "post-space",
+     "post-and-core",
+     "isolation",
+     "guidelines-for-non-surgical-root-canal-treatment"
+    ],
+    "name_bucket": "meaningful",
+    "semantic_tagged": true,
+    "real_title": "Guidelines for non-surgical root canal treatment",
+    "doi": "10.1111/aej.12848",
+    "journal": "Australian Endodontic Journal",
+    "crossref_year": 2024,
+    "subjects": [],
+    "abstract": "Guidelines were developed by the Australian Society of Endodontology Inc. with the intent to describe relevant aspects of contemporary evidence-based root canal treatment. The document aims to support clinicians by describing a Standard of Practice in the Australian context. The presented guidelines refer to Competence criteria and Quality standards for the main steps in root canal treatment. While the intent is not to replace individual clinical decision-making, it is envisaged that these periodically reviewable guidelines may help to improve clinical outcomes.",
+    "display_title": "Guidelines for non-surgical root canal treatment",
+    "authors": [
+     "Ove A. Peters",
+     "Giampiero Rossi-Fedele",
+     "Roy George",
+     "Kiran Kumar",
+     "Aovana Timmerman",
+     "Patricia P. Wright"
+    ]
+   },
+   {
+    "title": "Rubber Dam Use during Post Placement Influences the Success of Root Canal–treated Teeth",
+    "file_name": "Rubber Dam Use during Post Placement Influences the Success of Root Canal–treated Teeth.pdf",
+    "topic": "Post & core",
+    "topic_path": "Post & core",
+    "type": "retrospective clinical study",
+    "local_path": "",
+    "file_size": 195757,
+    "key_finding": "Retrospective charts of 185 patients (204 teeth): after a mean 2.7 years, success was 28/30 (93.3%) with rubber dam versus 128/174 (73.6%) without it (unadjusted bivariate GEE p=.035). Rubber dam use was inferred from presence of a clamp on the verification radiograph.",
+    "clinical_bottom_line": "Use rubber dam during prefabricated post placement to limit exposure to oral contamination; the retrospective association does not establish a causal magnitude of benefit.",
+    "drive_link": "https://drive.google.com/file/d/1kGwnZEHwPlI7GxI_HGLOSk6m6PcBhgja/view",
+    "status": "linked",
+    "drive_download": "https://drive.google.com/uc?export=download&id=1kGwnZEHwPlI7GxI_HGLOSk6m6PcBhgja",
+    "drive_view": "https://drive.google.com/file/d/1kGwnZEHwPlI7GxI_HGLOSk6m6PcBhgja/view",
+    "drive_id": "1kGwnZEHwPlI7GxI_HGLOSk6m6PcBhgja",
+    "tags": [
+     "topic:post-core",
+     "rubber-dam",
+     "post-and-core",
+     "prefabricated-post",
+     "root-canal-treatment",
+     "periapical-lesion",
+     "retrospective-study",
+     "isolation",
+     "rubber-dam-use-during-post-placement-influences-the-success-of-root-canal-treated-teeth"
+    ],
+    "name_bucket": "meaningful",
+    "semantic_tagged": true,
+    "real_title": "Rubber Dam Use during Post Placement Influences the Success of Root Canal–treated Teeth",
+    "doi": "10.1016/j.joen.2013.07.036",
+    "journal": "Journal of Endodontics",
+    "crossref_year": 2013,
+    "subjects": [],
+    "abstract": "Introduction: Salivary leakage after root canal therapy is of great concern and can lead to failure of the endodontic therapy. The aim of this study was to investigate whether the use of a rubber dam (RD) during post placement impacts the success of root canal–treated teeth. Methods: Retrospective chart reviews of 185 patients with an average recall of 2.7 years were assessed for the incidence of a new periapical lesion (periapical index score >2) after root canal therapy and post placement. The patients were divided into 2 groups based on the presence or absence of an RD clamp in the verification radiograph during post placement. Results: Twenty-six patients (30 teeth) had a post placed with the use of an RD, and 159 patients (174 teeth) had a post placed without an RD. In the non-RD group, 128 (73.6%) teeth were considered successful at follow-up. In the RD group, 28 (93.3%) teeth were considered successful at follow-up. Based on the bivariate GEE model, the difference in success between these 2 groups was statistically significant (P = .035). Conclusions: The use of an RD during prefabricated post placement provides a significantly higher success rate of root canal–treated teeth. Using an RD is already considered a standard of care for nonsurgical root canal therapy; in addition, using an RD during restorative procedures that involve open teeth should also become a standard of care.",
+    "display_title": "Rubber Dam Use during Post Placement Influences the Success of Root Canal–treated Teeth",
+    "authors": [
+     "Joshua Goldfein",
+     "Chad Speirs",
+     "Matthew Finkelman",
+     "Robert Amato"
+    ]
+   },
+   {
+    "title": "Do dentists practice what they know? A cross-sectional study on the agreement between dentists’ knowledge and practice in restoring endodontically treated teeth",
+    "file_name": "Do dentists practice what they know? A cross-sectional study on the agreement between dentists’ knowledge and practice in restoring endodontically treated teeth.pdf",
+    "topic": "Post & core",
+    "topic_path": "Post & core",
+    "type": "cross-sectional survey",
+    "local_path": "",
+    "file_size": 1068376,
+    "key_finding": "In a Saudi survey of 203 respondents, 135 (66.5%) reported rubber dam should be used in post-space preparation, but 49 (24.1%) reported routinely using it. Routine use was reported by 20.0% of general dentists, 19.1% of restorative specialists, and 80.0% of endodontists; self-report and sampling limit generalizability.",
+    "clinical_bottom_line": "Recognize and address the gap between knowing and implementing isolation practices; the survey did not measure patient outcomes or actual observed use.",
+    "drive_link": "https://drive.google.com/file/d/1ft0ibNWoqc6bqw2aquQsEzc0vSe4OODG/view",
+    "status": "linked",
+    "drive_download": "https://drive.google.com/uc?export=download&id=1ft0ibNWoqc6bqw2aquQsEzc0vSe4OODG",
+    "drive_view": "https://drive.google.com/file/d/1ft0ibNWoqc6bqw2aquQsEzc0vSe4OODG/view",
+    "drive_id": "1ft0ibNWoqc6bqw2aquQsEzc0vSe4OODG",
+    "tags": [
+     "topic:post-core",
+     "cross-sectional-study",
+     "rubber-dam",
+     "post-space",
+     "post-and-core",
+     "knowledge-practice-gap",
+     "isolation",
+     "endodontically-treated-teeth",
+     "do-dentists-practice-what-they-know-a-cross-sectional-study-on-the-agreement-between-dentists-knowledge-and-practice-in-restoring-endodontically-treated-teeth"
+    ],
+    "name_bucket": "meaningful",
+    "semantic_tagged": true,
+    "real_title": "Do dentists practice what they know? A cross-sectional study on the agreement between dentists’ knowledge and practice in restoring endodontically treated teeth",
+    "doi": "10.1186/s12903-021-01479-2",
+    "journal": "BMC Oral Health",
+    "crossref_year": 2021,
+    "subjects": [],
+    "abstract": "Background: There are very few studies comparing dentists’ knowledge in relation to their clinical approach despite the existence of a possible gap between what they know and what they do. Aim: To measure the agreement between knowledge and practice methods related to a selected clinical scenario involving the placement of an indirect post in endodontically treated teeth (ETT) among different types of practitioners. Methods: An electronic questionnaire was emailed to members of the Saudi Dental Society. The questionnaire presented a clinical scenario of restoring a posterior ETT with an indirect post, core unit, and crown, followed by specific questions regarding knowledge and practice related to ten different treatment aspects such as who prepares the post space, technique, isolation, time, gap between gutta-percha, and time to cementation of the crown. Each question was presented twice for each aspect, once asking about their practice method and then what they thought was the correct practice (knowledge). The relationship between the participants’ responses and their specialty and the agreement between the responses of knowledge and practice for each participant were analyzed by Pearson’s chi-square test and Kappa. Results: 203 completed questionnaires were analyzed. Most participants were 30 years old or younger (62.6%), and general dental practitioners (59%). When comparing the knowledge to the practice methods of each participant, nine out of ten aspects were of a \"weak\" level agreement or below (kappa < 0.59, p < 0.001). Only one aspect demonstrated a \"strong\" level of agreement (Kappa = 0.804), which was related to the duration of time between obturation and post space preparation in the presence of a periapical lesion. However, this strong agreement in the responses was not aligned with current evidence. There was also a significant difference among the responses of endodontists, restorative dentists and general practitioners in most of the aspects. Conclusion: Overall, there was a weak agreement between what practitioners know and do in most aspects of a selected clinical scenario involving the placement of an indirect post in posterior ETT. Moreover, the participant’s specialty influenced their responses regarding both knowledge and clinical practice.",
+    "display_title": "Do dentists practice what they know? A cross-sectional study on the agreement between dentists’ knowledge and practice in restoring endodontically treated teeth",
+    "authors": [
+     "Rua S. Babaier",
+     "Sumaya O. Basudan"
+    ]
+   }
+  ],
+  "from": "04-منبع/کاتالوگ.json"
+ },
+ "landing_credit": {
+  "value": null,
+  "from": "default: the founder"
+ },
+ "landing_paper": {
+  "value": null,
+  "from": "07-ورودی‌ها.md: no paper-abstract line, an ordinary review row"
+ },
+ "hashtags": {
+  "value": [
+   "#مرور_منابع",
+   "#پست_و_کور",
+   "#رابردم",
+   "#ایزولاسیون",
+   "#سیل_کرونال"
+  ],
+  "from": "07-ورودی‌ها.md:11"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "fixed-pros",
+   "subtopic": "post-and-core",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:8"
+ },
+ "pulse": {
+  "value": {
+   "text": "مطالب شیرهاب: «رابردم هنگام آماده‌سازی فضای پست؛ توصیه علمی یا واقعیت بالینی؟» منتشر شد",
+   "link_phrase": "رابردم هنگام آماده‌سازی فضای پست؛ توصیه علمی یا واقعیت بالینی؟"
+  },
+  "from": "07-ورودی‌ها.md:18"
+ },
+ "keywords": {
+  "value": [
+   "رابردم",
+   "آماده‌سازی فضای پست",
+   "ایزولاسیون",
+   "پست و کور",
+   "پست غیرمستقیم",
+   "آلودگی کانال",
+   "موفقیت درمان ریشه",
+   "گوتاپرکا",
+   "گایدلاین اندودنتیکس"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "رابردم",
+    "href": "/glossary/rubber-dam.html",
+    "from": "11-لینک‌های-گلاسری.md:13"
+   },
+   {
+    "phrase": "پست",
+    "href": "/glossary/post-and-core.html",
+    "from": "11-لینک‌های-گلاسری.md:14"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:10"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/metanotes/meta-21.html",
+    "label": "رابردم حین تراش فضای پست",
+    "from": "11-لینک‌های-گلاسری.md:18"
+   },
+   {
+    "href": "/sharehub/share-83.html",
+    "label": "فاصله بین پست و گوتاپرکا",
+    "from": "11-لینک‌های-گلاسری.md:19"
+   },
+   {
+    "href": "/insight/insight-130.html",
+    "label": "فضای خالی پست بعد از درمان ریشه",
+    "from": "11-لینک‌های-گلاسری.md:20"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:16"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}

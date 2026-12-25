@@ -1,0 +1,105 @@
+[
+  {
+    "doi": "10.1111/aej.12848",
+    "ft_tags": [
+      "treatment-planning",
+      "disinfection",
+      "infection-control",
+      "cuspal-coverage"
+    ],
+    "new_tags": [],
+    "doc_class": "guideline_consensus",
+    "off_topic": false,
+    "off_topic_reason": null,
+    "catalog_type_ok": true,
+    "suggested_type": null,
+    "text_quality": "partial",
+    "facts": {
+      "doi": "10.1111/aej.12848",
+      "year": 2024,
+      "journal": "Australian Endodontic Journal",
+      "main_result": "Consensus guidance recommends dental dam isolation during placement of intracanal posts and/or core materials.",
+      "funding_coi": "Open-access publishing facilitated by The University of Queensland through the Wiley–University of Queensland agreement.",
+      "limitations": "Expert consensus is not intended to replace individualized clinical judgment."
+    },
+    "cites_dois": []
+  },
+  {
+    "doi": "10.1016/j.joen.2013.07.036",
+    "ft_tags": [
+      "endodontically-treated-teeth",
+      "success"
+    ],
+    "new_tags": [],
+    "doc_class": "primary_research",
+    "off_topic": false,
+    "off_topic_reason": null,
+    "catalog_type_ok": true,
+    "suggested_type": null,
+    "text_quality": "good",
+    "facts": {
+      "doi": "10.1016/j.joen.2013.07.036",
+      "authors": [
+        "Joshua Goldfein",
+        "Chad Speirs",
+        "Matthew Finkelman",
+        "Robert Amato"
+      ],
+      "year": 2013,
+      "journal": "Journal of Endodontics",
+      "population": "Patients with root canal-treated teeth restored with prefabricated post and core, at Tufts University.",
+      "intervention": "Use of rubber dam during post placement.",
+      "comparison": "Post placement without rubber dam.",
+      "outcomes": [
+        "Incidence of a new periapical lesion (PAI >2)",
+        "Radiographic signs of failure or extraction at follow-up"
+      ],
+      "main_result": "At follow-up, 93.3% of teeth treated with rubber dam versus 73.6% without it were successful.",
+      "sample_size": "185 patients, 204 teeth.",
+      "follow_up": "6 months–5.75 years; mean 2.7 years.",
+      "materials_brands": [
+        "Prefabricated post and core"
+      ],
+      "funding_coi": "No conflicts of interest declared.",
+      "limitations": "Retrospective design did not standardize root canal therapy or obturation techniques."
+    },
+    "cites_dois": []
+  },
+  {
+    "doi": "10.1186/s12903-021-01479-2",
+    "ft_tags": [
+      "dentist-attitudes",
+      "gutta-percha",
+      "periapical-lesion",
+      "cuspal-coverage"
+    ],
+    "new_tags": [],
+    "doc_class": "primary_research",
+    "off_topic": false,
+    "off_topic_reason": null,
+    "catalog_type_ok": true,
+    "suggested_type": null,
+    "text_quality": "good",
+    "facts": {
+      "doi": "10.1186/s12903-021-01479-2",
+      "authors": [
+        "Rua S. Babaier",
+        "Sumaya O. Basudan"
+      ],
+      "year": 2021,
+      "journal": "BMC Oral Health",
+      "population": "Dental practitioners involved in ETT management, including GDPs, endodontists and restorative specialists.",
+      "intervention": "Electronic questionnaire about knowledge and practice related to indirect post placement.",
+      "comparison": "Reported clinical practice versus recommended practice/knowledge; responses compared across dental specialties.",
+      "outcomes": [
+        "Agreement between knowledge and practice across ten treatment aspects (Kappa)",
+        "Association with practitioner specialty (Pearson chi-square)"
+      ],
+      "main_result": "Nine of ten aspects showed weak or lower within-participant knowledge-practice agreement (Kappa <0.59, P<0.001).",
+      "sample_size": "203 completed questionnaires.",
+      "funding_coi": "No specific grant from public, commercial or nonprofit funding agencies.",
+      "limitations": "Response rate could not be calculated because the number of eligible members was unknown."
+    },
+    "cites_dois": []
+  }
+]
