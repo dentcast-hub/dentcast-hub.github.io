@@ -165,6 +165,7 @@ variables** on the container:
 | `OUTBOUND_TIMEOUT_MS` | `10000` (optional; hard timeout per notification send) |
 | `ADMIN_USER` | `founder` |
 | `ADMIN_PASSWORD` | (a strong secret) |
+| `SUPPORT_DESK_PASSWORD` | Optional separate random password (24–256 characters); enables only `/support-desk`, never the founder admin. Leave unset to disable. |
 | `STREAK_TIMEZONE` | `Asia/Tehran` |
 | `CONTENT_INDEX_PATH` | leave unset — baked into the image at `/app/content-index.json` |
 | `PATHWAYS_PATH` | leave unset — baked into the image at `/app/pathways.json` |
@@ -501,3 +502,17 @@ From here the login button on the live site is backed by the running API.
 - **API:** redeploy the previous container image tag. Migrations are additive
   (`0001`–`0003`); avoid `migrate:down` in production unless you know a specific
   migration must be reversed.
+
+### Delegated support desk (optional)
+
+After switching the API image tag, set `SUPPORT_DESK_PASSWORD` in the Arvan
+API container environment, using a long, unique random password **different
+from ADMIN_PASSWORD**. Do not put it in GitHub or chat. Visit
+`https://api.dentcast.org/support-desk` and sign in with username `support`
+and that password through a private browser credential form. The desk lists
+unanswered tickets first (article discussions before general tickets), links
+to the existing article, displays the thread without phone/account fields,
+and sends only a private reply after explicit submission. It cannot publish,
+close/reopen, change subscriptions, or access other admin routes. Rotating or
+removing the separate password revokes sessions, which expire after seven
+days. The feature makes no database schema changes.

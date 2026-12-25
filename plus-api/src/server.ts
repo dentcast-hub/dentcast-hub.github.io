@@ -27,6 +27,7 @@ import { highlightConceptRoutes } from './routes/highlight-concepts.js';
 import { premiumGrantRoutes } from './routes/premium-grant.js';
 import { dashboardRoutes } from './routes/dashboard.js';
 import { supportRoutes } from './routes/support.js';
+import { supportDeskRoutes } from './routes/support-desk.js';
 import { adminRoutes } from './routes/admin.js';
 import { pushRoutes } from './routes/push.js';
 import { payRoutes } from './routes/pay.js';
@@ -162,6 +163,7 @@ export async function buildServer(): Promise<FastifyInstance> {
   await app.register(premiumGrantRoutes);
   await app.register(dashboardRoutes);
   await app.register(supportRoutes);
+  await app.register(supportDeskRoutes);
   await app.register(adminRoutes);
   await app.register(spotRoutes);
   await app.register(pushRoutes);
