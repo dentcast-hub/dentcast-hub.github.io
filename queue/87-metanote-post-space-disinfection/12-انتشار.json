@@ -1,0 +1,174 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "metanote",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "اگر هنگام ساخت پست رابردم نبندیم، آیا می‌توانیم خطر آلودگی کانال را کاهش دهیم؟",
+  "from": "02-عنوان-کپشن.md:2"
+ },
+ "caption_fa": {
+  "value": "نگاهی به نقش ضدعفونی فضای پست پیش از سمان کردن، در ادامه بحث رابردم و کنترل آلودگی کانال.",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [],
+  "from": "03-تصاویر: no image files"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ایده",
+   "#رابردم",
+   "#ایزولاسیون",
+   "#پست_و_کور",
+   "#سیل_کرونال",
+   "#آلودگی"
+  ],
+  "from": "07-ورودی‌ها.md:11"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "fixed-pros",
+   "subtopic": "post-and-core",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:7"
+ },
+ "pulse": {
+  "value": {
+   "text": "متانوت «اگر هنگام ساخت پست رابردم نبندیم، آیا می‌توانیم خطر آلودگی کانال را کاهش دهیم؟» منتشر شد",
+   "link_phrase": "اگر هنگام ساخت پست رابردم نبندیم، آیا می‌توانیم خطر آلودگی کانال را کاهش دهیم؟"
+  },
+  "from": "07-ورودی‌ها.md:17"
+ },
+ "keywords": {
+  "value": [
+   "رابردم",
+   "ایزولاسیون",
+   "ضدعفونی فضای پست",
+   "کلرهگزیدین",
+   "سمان پست",
+   "آلودگی کانال",
+   "سیل اپیکال",
+   "سیل کرونال"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "متانوت ۲۱",
+    "href": "/metanotes/meta-21.html",
+    "from": "11-لینک‌های-گلاسری.md:15"
+   },
+   {
+    "phrase": "رابردم",
+    "href": "/glossary/rubber-dam.html",
+    "from": "11-لینک‌های-گلاسری.md:16"
+   },
+   {
+    "phrase": "پست",
+    "href": "/glossary/post-and-core.html",
+    "from": "11-لینک‌های-گلاسری.md:17"
+   },
+   {
+    "phrase": "مرور شواهد مربوط به رابردم",
+    "href": "queue:85",
+    "from": "11-لینک‌های-گلاسری.md:18"
+   },
+   {
+    "phrase": "مرور منابع مربوط به کلرهگزیدین",
+    "href": "queue:86",
+    "from": "11-لینک‌های-گلاسری.md:19"
+   },
+   {
+    "phrase": "استحکام باند",
+    "href": "/glossary/bond-strength.html",
+    "from": "11-لینک‌های-گلاسری.md:20"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:12"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/metanotes/meta-21.html",
+    "label": "رابردم حین تراش فضای پست",
+    "from": "11-لینک‌های-گلاسری.md:24"
+   },
+   {
+    "href": "queue:85",
+    "label": "رابردم هنگام آماده‌سازی فضای پست",
+    "from": "11-لینک‌های-گلاسری.md:25"
+   },
+   {
+    "href": "queue:86",
+    "label": "کلرهگزیدین پیش از سمان پست",
+    "from": "11-لینک‌های-گلاسری.md:26"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:22"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ },
+ "alt_headline_fa": {
+  "value": "ضدعفونی فضای پست با کلرهگزیدین پیش از سمان در شرایط دشوار ایزولاسیون",
+  "from": "پذیرش ایستا #3"
+ },
+ "article_section": {
+  "value": "Fixed Prosthodontics / Post and Core",
+  "from": "پذیرش ایستا #3"
+ },
+ "keywords_fa": {
+  "value": [
+   "رابردم",
+   "ضدعفونی فضای پست",
+   "کلرهگزیدین",
+   "آلودگی کانال",
+   "سمان پست",
+   "سیل کرونال"
+  ],
+  "from": "پذیرش ایستا #3"
+ }
+}
