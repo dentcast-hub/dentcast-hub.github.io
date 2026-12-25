@@ -1,0 +1,929 @@
+[
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u2",
+        "claim_quote": "وقتی یک دندان درمان ریشه می‌شود، قرار نیست الزاماً آن را روکش کنیم یا برایش پست بسازیم [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "There\nmay be scenarios where cuspal coverage of a posterior\ntooth is not considered necessary, for example, in cases\nwith only a Class 1 cavity and where the residual walls\nare of adequate thickness, and no cracks are present, or\nin scenarios where there is no opposing tooth.",
+        "source_ref": null,
+        "note": "The same recommendation allows foregoing cuspal coverage; the separate post clause also matches the recommendation that post placement is beneficial specifically for teeth with no remaining coronal dentine walls, not other situations."
+      },
+      {
+        "id": "u3",
+        "claim_quote": "آنچه طرح درمان را تعیین می‌کند، مقدار و کیفیت نسج سالم باقی‌مانده است [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Clinicians\nshould consider each case individually, having given care-\nful consideration to the overall tooth structure loss, thick-\nness of the residual dentine walls, tooth location, number\nof neighbouring contacts, absence/presence of cracks and\nocclusal factors.",
+        "source_ref": null,
+        "note": "The recommendation includes other factors as well; the unit does not claim that residual structure is the only factor."
+      },
+      {
+        "id": "u13",
+        "claim_quote": "اگر تخریب دندان محدود به حفرهٔ دسترسی اندو باشد و بقیهٔ ساختار تاج سالم باشد، کامپوزیت مستقیم معمولاً کافی است [1].",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "The recommendations address when cuspal coverage may not be necessary, but do not state that direct composite alone is usually sufficient specifically for an access-only cavity with intact remaining crown; the cited direct-composite comparison involved fibre posts."
+      },
+      {
+        "id": "u14",
+        "claim_quote": "در تخریب‌های وسیع‌تر، تا جایی که امکان بازسازی قابل‌اعتماد و محافظه‌کارانه با کامپوزیت یا رستوریشن ادهزیو وجود دارد، لزوماً نیازی به روکش کامل نیست [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "However, restorations\nshould always be designed conservatively and onlay res-\ntorations utilized where appropriate, with the aim of\nretaining as much sound residual tooth structure as pos-\nsible.",
+        "source_ref": null,
+        "note": "Conservative restoration with onlays when appropriate supports the absence of an obligatory full crown; the extent-specific direct composite alternative is not separately stated."
+      },
+      {
+        "id": "u18",
+        "claim_quote": "به‌خصوص در قدام فک بالا، نیروهای مایل اهمیت زیادی دارند و باید به فرول و اکلوژن توجه ویژه‌ای داشت [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Root filled teeth with no remaining coronal dentine\nwalls have been shown to benefit from post- placement\n(Bitter et al., 2009; Naumann et al., 2018a) whilst teeth\nin the maxillary anterior region have been reported to\nhave an increased risk of structural failure due to the\nshear forces they are subjected to (Naumann et al., 2005,\n2008; Schmitter et al., 2011; Torbjörner & Fransson, 2004).",
+        "source_ref": null,
+        "note": "The maxillary anterior shear-force claim matches; separate general recommendations concern ferrule and occlusal assessment, without specifically coupling both to maxillary anterior teeth."
+      },
+      {
+        "id": "u22",
+        "claim_quote": "هر دو مارژینال ریج سالم‌اند: اگر دیواره‌ها ضخامت کافی دارند، ترک وجود ندارد و تخریب محدود به حفرهٔ دسترسی اندو است، ترمیم مستقیم می‌تواند کافی باشد [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "There\nmay be scenarios where cuspal coverage of a posterior\ntooth is not considered necessary, for example, in cases\nwith only a Class 1 cavity and where the residual walls\nare of adequate thickness, and no cracks are present, or\nin scenarios where there is no opposing tooth.",
+        "source_ref": null,
+        "note": "The conditional finding is that cuspal coverage may not be necessary with a Class 1 cavity, adequately thick residual walls and no cracks. The source does not identify a particular direct restorative material for that scenario."
+      },
+      {
+        "id": "u23",
+        "claim_quote": "یک مارژینال ریج از دست رفته است (MO یا DO): در اغلب موارد پوشش کاسپ توصیه می‌شود [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "In most cases, when at least one proximal wall is miss-\ning, root filled premolars and molars should be restored\nwith cuspal coverage restorations.",
+        "source_ref": null
+      },
+      {
+        "id": "u24",
+        "claim_quote": "اینکه کدام کاسپ‌ها پوشانده شوند، به میزان تضعیف دیواره‌های باقی‌مانده بستگی دارد [1، 2].",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "The recommendations discuss remaining wall thickness and deciding whether cuspal coverage is needed, but no sentence specifies which individual cusps should be covered according to weakening of individual walls."
+      },
+      {
+        "id": "u25",
+        "claim_quote": "هر دو مارژینال ریج از دست رفته‌اند (MOD): به‌ویژه در حفره‌های عمیق، معمولاً به پوشش کاسپ‌ها نیاز داریم؛ چون کاسپ‌ها در اثر نیروهای جویدن بیشتر مستعد خم‌شدن و شکست هستند [1، 2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "In most cases, when at least one proximal wall is miss-\ning, root filled premolars and molars should be restored\nwith cuspal coverage restorations.",
+        "source_ref": null,
+        "note": "The finding narrows the proximal-wall recommendation to MOD cavities; the emphasis on especially deep MOD cavities is a narrowing of the wall-loss group (the source gives no depth-specific estimate); the mechanism of increased cuspal deflection is described for premolar access cavities, but is not specifically compared for MOD versus intact marginal ridges."
+      },
+      {
+        "id": "u50",
+        "claim_quote": "البته در مولرهایی که اتاقک پالپ مناسب و امکان ایزولاسیون خوبی دارند، اندوکراون همچنان می‌تواند گزینه‌ای محافظه‌کارانه باشد [1، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Endocrowns can be considered as an appropriate alter-\nnative to conventional post-r etained full coverage res-\ntorations for root filled molar teeth, permitting greater\npreservation of residual tooth structure.",
+        "source_ref": null,
+        "note": "The same source separately requires adequate isolation during adhesive cementation and describes bond to pulp chamber dentine."
+      },
+      {
+        "id": "u67",
+        "claim_quote": "وظیفهٔ اصلی پست تأمین گیر برای کور است، نه تقویت ریشه [1، 4].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "It is impera-\ntive to acknowledge that the purpose of a post is to facili-\ntate core retention; it does not increase the strength of the\nroot or compensate for the absence of a ferrule effect.",
+        "source_ref": null
+      },
+      {
+        "id": "u68",
+        "claim_quote": "در پرمولرها به علت حجم کمتر نسج تاجی و اتاقک پالپ کوچک‌تر، ممکن است بیشتر به پست نیاز داشته باشیم [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "In summary, anterior teeth and premolars may require\nfibre posts more often than molars (Acquaviva et al., 2011;\nFerrari et al., 2007).",
+        "source_ref": null,
+        "note": "The reason clause also matches the preceding sentence on lower coronal volume and smaller pulp chambers in premolars."
+      },
+      {
+        "id": "u69",
+        "claim_quote": "در مولرها معمولاً اتاقک پالپ و دیواره‌های باقی‌مانده می‌توانند گیر کافی برای کور ایجاد کنند [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "In contrast to molars, premolars have less coronal tooth\nstructure volume and smaller pulp chambers to facilitate\nthe retention of the core placed after the completion of\nroot canal treatment.",
+        "source_ref": null,
+        "note": "The comparison explicitly identifies larger pulp chambers and more coronal volume in molars for core retention."
+      },
+      {
+        "id": "u70",
+        "claim_quote": "اگر کور بدون پست گیر کافی دارد، صرف اینکه قرار است دندان روکش شود، دلیل کافی برای گذاشتن پست نیست [1، 4].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "However, in all other\nsituations (including molar teeth), post-p lacement does\nnot improve restoration or tooth survival.",
+        "source_ref": null
+      },
+      {
+        "id": "u71",
+        "claim_quote": "اگر گیر کور ناکافی باشد، استفاده از پست را بررسی می‌کنیم [1، 4].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The benefit of\nenhanced core retention that may be achieved with post-\nplacement should be considered against the potential\ndentine removal required.",
+        "source_ref": null
+      },
+      {
+        "id": "u73",
+        "claim_quote": "فایبرپست به باندینگ داخل کانال و اجرای دقیق پروتکل ادهزیو وابسته است [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "If posts are adhesively\nluted, all steps of the designated bonding protocol should\nbe followed.",
+        "source_ref": null,
+        "note": "This is the source’s own guidance for adhesively luted posts, including fibre posts when adhesively luted."
+      },
+      {
+        "id": "u74",
+        "claim_quote": "کنترل رطوبت و کیفیت باند در فضای کانال همیشه ساده نیست.",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "No statement describes the difficulty of moisture control or achieving satisfactory bond quality within the root canal; the recommendations discuss cleanliness, preparation and following a bonding protocol, not the difficulty of moisture control."
+      },
+      {
+        "id": "u78",
+        "claim_quote": "برای جا دادن پست نباید عاج سالم ریشه را بی‌دلیل حذف کنیم [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Additional (mechanical) den-\ntine removal for post-p lacement should be avoided and\n‘passive’ post-p lacement employed wherever possible.",
+        "source_ref": null
+      },
+      {
+        "id": "u83",
+        "claim_quote": "اگر فرول مناسبی نداریم، پست بلندتر یا ضخیم‌تر جای آن را نمی‌گیرد [1، 7].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "It is impera-\ntive to acknowledge that the purpose of a post is to facili-\ntate core retention; it does not increase the strength of the\nroot or compensate for the absence of a ferrule effect.",
+        "source_ref": null,
+        "note": "The statement about posts generally not compensating for absent ferrule is narrowed to longer or thicker posts."
+      }
+    ],
+    "counts": {
+      "matches": 16,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 3,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 0
+    },
+    "assessable": 16,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "It is hoped that future clinical research will provide tangible outcome studies to compare the application of these concepts with more traditional philosophies.",
+    "fact_fa": "از ۱۶ ادعایی که منبع به آن پرداخته‌اند، ۱۶ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۳ جمله‌ی دیگر در منبع نیامده است.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u21",
+        "claim_quote": "ابتدا پوسیدگی‌ها، ترمیم‌های نامناسب و نسج بی‌ساپورت را حذف می‌کنیم و سپس دندان را ارزیابی می‌کنیم [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "It is important to note that\nthis evaluation is performed after caries re-\nmoval and the clearance of unsupported\nenamel as well as after the vertical re-\nduction of thin walls until a minimum of\n1-mm thickness is reached, as stated earlier.",
+        "source_ref": null,
+        "note": "Removal of unsuitable restorations is not separately stated as a general rule."
+      },
+      {
+        "id": "u24",
+        "claim_quote": "اینکه کدام کاسپ‌ها پوشانده شوند، به میزان تضعیف دیواره‌های باقی‌مانده بستگی دارد [1، 2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "There can be structural factors indicating a\nneed for coverage in the mesial cusps\n(deeper cavity, thinner walls or ridge loss in\nthe mesial area) but not in the distal area.",
+        "source_ref": null
+      },
+      {
+        "id": "u25",
+        "claim_quote": "هر دو مارژینال ریج از دست رفته‌اند (MOD): به‌ویژه در حفره‌های عمیق، معمولاً به پوشش کاسپ‌ها نیاز داریم؛ چون کاسپ‌ها در اثر نیروهای جویدن بیشتر مستعد خم‌شدن و شکست هستند [1، 2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "In these deeper cavities,\nthe volume of interaxial dentin loss is signifi-\ncantly higher, and more stress is present in\nthe preserved walls (Fig 2).17",
+        "source_ref": null,
+        "note": "The source also explicitly considers cusp coverage at 5 mm or more with marginal ridge loss. The claim now qualifies the coverage indication to emphasize deeper cavities."
+      },
+      {
+        "id": "u26",
+        "claim_quote": "در مولر با حفرهٔ کم‌عمق تا ۳ میلی‌متر، شواهد آزمایشگاهی افزایش معنی‌دار خطر شکست را نشان نداده‌اند [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "For example, in vit-\nro studies show that molars with MOD cav-\nities with up to 3-mm depth do not seem\nto have significantly increased fracture risk,\neven with walls as thin as 0.5 mm.",
+        "source_ref": null
+      },
+      {
+        "id": "u28",
+        "claim_quote": "در تصمیم برای پوشش کاسپ باید عمق حفره و ضخامت دیواره را با هم در نظر بگیریم [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The most decisive factor seems to be the combination of cavity\ndepth versus wall thickness",
+        "source_ref": null
+      },
+      {
+        "id": "u29",
+        "claim_quote": "در چارچوب CARES، در حفره‌های کم‌عمق، دیواره‌های کمتر از ۱ تا ۲ میلی‌متر می‌توانند اندیکاسیون پوشش باشند [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "In shallow cavities (up to 3 mm), the walls need to be less than\n1–2 mm for coverage indication",
+        "source_ref": null
+      },
+      {
+        "id": "u30",
+        "claim_quote": "در حفره‌های عمیق‌تر از ۴ میلی‌متر، مانند بسیاری از دندان‌های اندوشده، ضخامت ۳ میلی‌متر یا کمتر به نفع پوشش کاسپ است [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Cavities deeper than 4 mm (as in ETT) will significantly benefit\nInteraxial from cusp coverage if remaining walls have 3 mm or less",
+        "source_ref": null
+      },
+      {
+        "id": "u31",
+        "claim_quote": "هیچ‌کدام از این اعداد یک قانون مطلق نیستند؛ نوع کاسپ فانکشنال یا نان‌فانکشنال، ریسک اکلوزال، ترک‌ها و میزان تخریب دندان در تصمیم ما تأثیر دارند [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "These are thought processes rather than strict guidelines and\nclinical context may have an influence",
+        "source_ref": null,
+        "note": "Functional versus nonfunctional cusp designation is not separately specified; other risk factors are discussed."
+      },
+      {
+        "id": "u36",
+        "claim_quote": "در رستوریشن ادهزیو، بخش عمدهٔ گیر و مقاومت از طریق باند به نسج دندان تأمین می‌شود [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Adhe-\nsion will provide the restoration with the\nmicro mechanical stability to prevent it\nfrom dislodging along the insertion path\n(retention) or another oblique path\n( resistance; Fig 5).",
+        "source_ref": null
+      },
+      {
+        "id": "u39",
+        "claim_quote": "ابتدا دیواره‌های نازک را تا جایی کوتاه می‌کنیم که حداقل ۱ میلی‌متر ضخامت نسج سالم داشته باشند [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Therefore, it is recommended that\nunsupported tissue be removed and thin\nwalls be vertically reduced until a minimum\nwall thickness of 1 mm is achieved.15",
+        "source_ref": null
+      },
+      {
+        "id": "u40",
+        "claim_quote": "قرار نیست هر دیواره‌ای که ضخامتش کمتر از ۳ میلی‌متر است کلاً حذف شود.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Therefore, it is recommended that\nunsupported tissue be removed and thin\nwalls be vertically reduced until a minimum\nwall thickness of 1 mm is achieved.15",
+        "source_ref": null
+      },
+      {
+        "id": "u41",
+        "claim_quote": "عدد ۳ میلی‌متر در بخش قبلی برای تصمیم به پوشش کاسپ بود، نه برای حذف کامل دیواره [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Cavities deeper than 4 mm (as in ETT) will significantly benefit\nInteraxial from cusp coverage if remaining walls have 3 mm or less",
+        "source_ref": null,
+        "note": "The chart distinguishes cusp coverage from vertical reduction."
+      },
+      {
+        "id": "u42",
+        "claim_quote": "سپس بررسی می‌کنیم در چه مقدار از محیط دندان، دیوارهٔ سالم مینایی با ارتفاع بیش از حدود ۳ میلی‌متر نسبت به CEJ باقی مانده است [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "• Mild tissue loss: Remaining walls with\nenamel above half the height of the clin-\nical crown (> 3 mm) in more than two\nthirds of the tooth’s periphery.",
+        "source_ref": null,
+        "note": "The preceding discussion locates the equator around 2–3 mm coronal to CEJ, and the grading uses the >3 mm threshold."
+      },
+      {
+        "id": "u43",
+        "claim_quote": "تخریب کم؛ بیش از دو سوم محیط دندان [2، 3]:",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Colon introduction / category label."
+      },
+      {
+        "id": "u44",
+        "claim_quote": "پوشش اکلوزال با رستوریشن ادهزیو معمولاً کافی است [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "In cases with mild tissue loss, the restora-\ntive technique can be a simple cusp cover-\nage according to the criteria stated above,\nwithout any additional design – a ‘table\ntop’ or ‘occlusal veneer.’",
+        "source_ref": null
+      },
+      {
+        "id": "u45",
+        "claim_quote": "نیازی نیست سطوح اگزیال سالم را برای ساخت روکش بتراشیم [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "In cases with mild tissue loss, the restora-\ntive technique can be a simple cusp cover-\nage according to the criteria stated above,\nwithout any additional design – a ‘table\ntop’ or ‘occlusal veneer.’",
+        "source_ref": null
+      },
+      {
+        "id": "u46",
+        "claim_quote": "تخریب متوسط؛ یک سوم تا دو سوم محیط دندان [2، 3]:",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Colon introduction / category label."
+      },
+      {
+        "id": "u47",
+        "claim_quote": "برای افزایش سطح باند و مقاومت رستوریشن، می‌توان پوشش کاسپ را به بعضی سطوح اگزیال امتداد داد یا در دندان اندوشده از فضای اتاقک پالپ برای اندوکراون استفاده کرد [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "While in the case of an onlay or overlay the\npulp chamber is previously restored with a\ndirect restoration, the ‘endocrown’ uses the\npulp chamber for additional adhesive area\nand resistance of the indirect restoration it-\nself (Figs 2, 7, and 8).",
+        "source_ref": null,
+        "note": "The moderate-loss recommendations also explicitly list axial preparation or use of the pulp chamber."
+      },
+      {
+        "id": "u48",
+        "claim_quote": "تخریب شدید؛ کمتر از یک سوم محیط دندان [2، 3]:",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Colon introduction / category label."
+      },
+      {
+        "id": "u49",
+        "claim_quote": "وقتی سطح مینای باقی‌مانده برای باندینگ قابل‌اعتماد محدود است، روکش کامل با فرم گیر و مقاومت بیشتر مطرح می‌شود [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "However, when\nadhesion is not predictable, resistance-form\npreparations for full-contour crowns (dis-\ncussed in Part II of this article series) may\nhave a better prognosis.",
+        "source_ref": null
+      },
+      {
+        "id": "u52",
+        "claim_quote": "منبع: Cardoso و همکاران ۲۰۲۳، بخش دوم، شکل ۱ (برش بخش دوم).",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Source label."
+      },
+      {
+        "id": "u53",
+        "claim_quote": "این تقسیم‌بندی یک راهنمای بالینی پیشنهادی است، نه یک قانون عددی قطعی [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Although these numerical recom-\nmendations can be helpful, they should be\nseen more as an evidence-based thought\nprocess; a flexible clinical guideline rather\nthan a strict decision tree.",
+        "source_ref": null
+      },
+      {
+        "id": "u54",
+        "claim_quote": "وضعیت مارجین‌ها، کیفیت باندینگ، امکان رابردم و نیروهای اکلوزالی می‌توانند تصمیم را تغییر دهند [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "These are thought processes rather than strict guidelines and\nclinical context may have an influence",
+        "source_ref": null,
+        "note": "Occlusal load is a stated modifier; rubber dam feasibility is not independently stated as an adjustment to the grading."
+      }
+    ],
+    "counts": {
+      "matches": 19,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 4
+    },
+    "assessable": 19,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "Once the decision is made to provide a partial adhesive restoration, tissue re- moval, the elevation of subgingival areas or extrusion are possible strategies to fa- cilitate impressions and bonding proced- ures in accessible margins, as will be dis- cussed in Part III of this article series.",
+    "fact_fa": "از ۱۹ ادعایی که منبع به آن پرداخته‌اند، ۱۹ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u36",
+        "claim_quote": "در رستوریشن ادهزیو، بخش عمدهٔ گیر و مقاومت از طریق باند به نسج دندان تأمین می‌شود [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "however, restorations that\nrely mainly on adhesion can have a poor\nclinical performance when the amount of\nremaining structure is limited and the en-\namel is compromised beyond a certain\nthreshold.",
+        "source_ref": null
+      },
+      {
+        "id": "u37",
+        "claim_quote": "در روکش کانونشنال، علاوه بر سمان، فرم تراش نقش مهمی در جلوگیری از جدا شدن و جابه‌جایی روکش دارد [3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Fig 3 (a) abutment of an existing crown that dislodged, with excessive taper\ndesign.",
+        "source_ref": null,
+        "note": "نقش فرم تراش در گیر روکش با مثال جدا شدن روکش با تیپر زیاد آمده است؛ نقش سمان نیز در بخش سمان‌کردن و گیر روکش بیان شده است."
+      },
+      {
+        "id": "u39",
+        "claim_quote": "ابتدا دیواره‌های نازک را تا جایی کوتاه می‌کنیم که حداقل ۱ میلی‌متر ضخامت نسج سالم داشته باشند [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "REDUCE THIN WALLS VERTICALLY UNTIL 1-MM THICKNESS IS REACHED …",
+        "source_ref": null
+      },
+      {
+        "id": "u40",
+        "claim_quote": "قرار نیست هر دیواره‌ای که ضخامتش کمتر از ۳ میلی‌متر است کلاً حذف شود.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "REDUCE THIN WALLS VERTICALLY UNTIL 1-MM THICKNESS IS REACHED …",
+        "source_ref": null
+      },
+      {
+        "id": "u41",
+        "claim_quote": "عدد ۳ میلی‌متر در بخش قبلی برای تصمیم به پوشش کاسپ بود، نه برای حذف کامل دیواره [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Some remaining walls ≤ 3 mm\nAll remaining walls\nOR high funcional risk\n> 3 mm\nOR cracks",
+        "source_ref": null,
+        "note": "این خانه‌های شکل ۱ در مرحله تصمیم پوشش کاسپ قرار دارند؛ حذف کامل دیواره برای ضخامت کمتر از ۳ میلی‌متر بیان نشده است."
+      },
+      {
+        "id": "u42",
+        "claim_quote": "سپس بررسی می‌کنیم در چه مقدار از محیط دندان، دیوارهٔ سالم مینایی با ارتفاع بیش از حدود ۳ میلی‌متر نسبت به CEJ باقی مانده است [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "height of the peripheral walls above the\ntooth equator, which is located around\n3 mm from the cementoenamel junction\n(CEJ), to classify three degrees of tissue\nloss.",
+        "source_ref": null,
+        "note": "آغاز همین جمله در استخراج متن با واترمارک درهم آمیخته است."
+      },
+      {
+        "id": "u43",
+        "claim_quote": "تخریب کم؛ بیش از دو سوم محیط دندان [2، 3]:",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "MILD\nTISSUE LOSS\nWall height > 3 mm\nin more than 2/3\nof the periphery",
+        "source_ref": null
+      },
+      {
+        "id": "u44",
+        "claim_quote": "پوشش اکلوزال با رستوریشن ادهزیو معمولاً کافی است [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "• Mild tissue loss: partial adhesive restor-\nation limited to the occlusal area – ‘table\ntop’ or ‘occlusal veneer’ overlay.",
+        "source_ref": null
+      },
+      {
+        "id": "u45",
+        "claim_quote": "نیازی نیست سطوح اگزیال سالم را برای ساخت روکش بتراشیم [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "• Mild tissue loss: partial adhesive restor-\nation limited to the occlusal area – ‘table\ntop’ or ‘occlusal veneer’ overlay.",
+        "source_ref": null
+      },
+      {
+        "id": "u46",
+        "claim_quote": "تخریب متوسط؛ یک سوم تا دو سوم محیط دندان [2، 3]:",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "MODERATE SEVERE\nTISSUE LOSS TISSUE LOSS\nWall height > 3 mm Wall height > 3 mm\nbetween 1/3 – 2/3 in less than 1/3\nof the periphery of the periphery",
+        "source_ref": null,
+        "note": "دو ستون شکل در استخراج متن درهم آمیخته‌اند؛ ستون Moderate دامنه یک سوم تا دو سوم را دارد."
+      },
+      {
+        "id": "u47",
+        "claim_quote": "برای افزایش سطح باند و مقاومت رستوریشن، می‌توان پوشش کاسپ را به بعضی سطوح اگزیال امتداد داد یا در دندان اندوشده از فضای اتاقک پالپ برای اندوکراون استفاده کرد [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "• Moderate tissue loss: partial adhesive re-\nstoration with occlusal reduction and ad-\nditional resistive design such as axial re-\nduction (overlay and adhesive crown) or\npulp chamber occupation (endocrown).",
+        "source_ref": null,
+        "note": "افزایش سطح باند به‌طور جداگانه توضیح داده نشده است؛ طرح مقاومتی اضافی با امتداد اگزیال یا اندوکراون آمده است."
+      },
+      {
+        "id": "u48",
+        "claim_quote": "تخریب شدید؛ کمتر از یک سوم محیط دندان [2، 3]:",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "MODERATE SEVERE\nTISSUE LOSS TISSUE LOSS\nWall height > 3 mm Wall height > 3 mm\nbetween 1/3 – 2/3 in less than 1/3\nof the periphery of the periphery",
+        "source_ref": null,
+        "note": "دو ستون شکل در استخراج متن درهم آمیخته‌اند؛ ستون Severe کمتر از یک سوم را مشخص می‌کند."
+      },
+      {
+        "id": "u49",
+        "claim_quote": "وقتی سطح مینای باقی‌مانده برای باندینگ قابل‌اعتماد محدود است، روکش کامل با فرم گیر و مقاومت بیشتر مطرح می‌شود [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The amount of enamel for a reli-\nable adhesion would be limited in these sit-\nuations, and a restoration that relies mainly\non resistance rather than adhesion is likely\nto be more appropriate, even though adhe-\nsive endocrowns must also be considered\nin some of these situations (Fig 1).",
+        "source_ref": null
+      },
+      {
+        "id": "u50",
+        "claim_quote": "البته در مولرهایی که اتاقک پالپ مناسب و امکان ایزولاسیون خوبی دارند، اندوکراون همچنان می‌تواند گزینه‌ای محافظه‌کارانه باشد [1، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The amount of enamel for a reli-\nable adhesion would be limited in these sit-\nuations, and a restoration that relies mainly\non resistance rather than adhesion is likely\nto be more appropriate, even though adhe-\nsive endocrowns must also be considered\nin some of these situations (Fig 1).",
+        "source_ref": null,
+        "note": "شرایط اختصاصی اندازه اتاقک پالپ و ایزولاسیون در این گزاره منبع مشخص نشده است؛ محدود کردن گزاره به بعضی دندان‌های خلفی و طرح اندوکراون به‌عنوان گزینه، جهت توصیه را تغییر نمی‌دهد."
+      },
+      {
+        "id": "u51",
+        "claim_quote": "تصویر 1. انتخاب امتداد اگزیال پوشش کاسپ بر اساس ارتفاع و امتداد دیواره‌های باقی‌مانده [3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "2ND – DECISION ON AXIAL EXTENSION OF THE CUSP COVERAGE",
+        "source_ref": null
+      },
+      {
+        "id": "u52",
+        "claim_quote": "منبع: Cardoso و همکاران ۲۰۲۳، بخش دوم، شکل ۱ (برش بخش دوم).",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "فقط شناسنامه و اعتباردهی تصویر."
+      },
+      {
+        "id": "u53",
+        "claim_quote": "این تقسیم‌بندی یک راهنمای بالینی پیشنهادی است، نه یک قانون عددی قطعی [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Deciding on the degree of tissue loss can\nbe challenging, but it should be borne in\nmind that this categorization represents an\nindicative or logical thought process for\nclinical decisions rather than a strict recom-\nmendation.",
+        "source_ref": null
+      },
+      {
+        "id": "u54",
+        "claim_quote": "وضعیت مارجین‌ها، کیفیت باندینگ، امکان رابردم و نیروهای اکلوزالی می‌توانند تصمیم را تغییر دهند [2، 3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The presence of erosion, non-\ncarious cervical lesions (NCCls), cracks,\nand other signs of heavy mechanical stress-\nes such as parafunctional activity are other\nparameters that factor into the decision-\nmaking process.",
+        "source_ref": null,
+        "note": "نقش نیروهای اکلوزالی در تصمیم بیان شده است؛ این چهار عامل به‌صورت فهرست واحد در منبع مطرح نشده‌اند."
+      }
+    ],
+    "counts": {
+      "matches": 17,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 1
+    },
+    "assessable": 17,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "Vertical preparations, especially where margins are planned to be closer to the supracrestal attachment, are technique sensitive, and a correct diagnosis, treat- ment approach, and case selection are essential.",
+    "fact_fa": "از ۱۷ ادعایی که منبع به آن پرداخته‌اند، ۱۷ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u67",
+        "claim_quote": "وظیفهٔ اصلی پست تأمین گیر برای کور است، نه تقویت ریشه [1، 4].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Although these retainers offer significant support for coronal\nreconstruction, it is recognized that posts do not reinforce endodonti­\ncally treated teeth, and their use can often result in increased loss of\ntooth structure, increased clinical time, diminished patient comfort [8],\nand in some cases, may contribute to failures, such as post decementa­\ntion and/or root fracture [9].",
+        "source_ref": null,
+        "note": "The sentence states the supportive role in coronal reconstruction and absence of reinforcement; it does not explicitly rank core retention as the primary function."
+      },
+      {
+        "id": "u70",
+        "claim_quote": "اگر کور بدون پست گیر کافی دارد، صرف اینکه قرار است دندان روکش شود، دلیل کافی برای گذاشتن پست نیست [1، 4].",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "The review discusses indirect restorations and teeth with preserved coronal structure, but does not state sufficient core retention as the condition for omitting a post."
+      },
+      {
+        "id": "u71",
+        "claim_quote": "اگر گیر کور ناکافی باشد، استفاده از پست را بررسی می‌کنیم [1، 4].",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "The review discusses considering posts when coronal destruction is extensive, not a threshold of insufficient core retention itself."
+      },
+      {
+        "id": "u76",
+        "claim_quote": "برخی مطالعات به نفع فایبرپست گزارش شده‌اند، اما برتری قطعی آن نسبت به پست فلزی در بقای بلندمدت دندان ثابت نشده است [4، 5، 6].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Further analysis revealed significant\n=\nbenefits only for prefabricated fiber posts (P .001; RR: 0.54) and customizable fiberglass posts (P .001; RR:\n< =\n0.66).",
+        "source_ref": null,
+        "note": "The source reports favorable results for fiber posts, compared with restorations without posts; it does not directly establish fiber-versus-metal long-term tooth survival. The latter half is silent."
+      },
+      {
+        "id": "u77",
+        "claim_quote": "بنابراین نوع پست را بر اساس شکل کانال، نسج باقی‌مانده، شرایط ایزولاسیون و نیاز زیبایی انتخاب می‌کنیم.",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Inference conclusion: the review does not give canal shape, remaining tissue, isolation and esthetic needs together as criteria for selecting post type."
+      }
+    ],
+    "counts": {
+      "matches": 2,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 3,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 0
+    },
+    "assessable": 2,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "When intraradicular posts are indicated for indirect restorations, prefabricated or custom fiber posts should be the preferred choice.",
+    "fact_fa": "از ۲ ادعایی که منبع به آن پرداخته‌اند، ۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۳ جمله‌ی دیگر در منبع نیامده است.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u75",
+        "claim_quote": "از طرف دیگر، پست و کور ریختگی در موارد مناسب همچنان یک انتخاب معتبر است [5، 6].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Our results indicate that both retainer posts can be considered an adequate alternative in\nrestoring ETT.",
+        "source_ref": null,
+        "note": "The source explicitly recognizes both types as adequate alternatives; cast posts (CPC) are one metal post type."
+      },
+      {
+        "id": "u76",
+        "claim_quote": "برخی مطالعات به نفع فایبرپست گزارش شده‌اند، اما برتری قطعی آن نسبت به پست فلزی در بقای بلندمدت دندان ثابت نشده است [4، 5، 6].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "In contrast, Wang et al. [25] considered that FP displayed better\noverall survival rates than that of MP for ETT with no more than two\ncoronal walls.",
+        "source_ref": null,
+        "note": "First half matches the cited review. The second matches the discussion of no significant survival difference and need for a longer evaluation period to detect possible differences; the article does not establish definitive superiority."
+      },
+      {
+        "id": "u77",
+        "claim_quote": "بنابراین نوع پست را بر اساس شکل کانال، نسج باقی‌مانده، شرایط ایزولاسیون و نیاز زیبایی انتخاب می‌کنیم.",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "F1 inference: compare the specific decision criteria in the conclusion, not the preceding argument. The source mentions individual patient characteristics, remaining coronal walls and esthetics, but does not state this set of four selection criteria, notably isolation and canal shape. The single predicate with its list is one claim."
+      }
+    ],
+    "counts": {
+      "matches": 2,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 1,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 0
+    },
+    "assessable": 2,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "Both MPs (CMP and PMP) demonstrated similar failures when compared with FPs.",
+    "fact_fa": "از ۲ ادعایی که منبع به آن پرداخته‌اند، ۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u75",
+        "claim_quote": "از طرف دیگر، پست و کور ریختگی در موارد مناسب همچنان یک انتخاب معتبر است [5، 6].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The researchers concluded that both types of post-and-core\nrestorations were clinically equally successful after 3 and 5 years.",
+        "source_ref": null,
+        "note": "The preceding sentence identifies the metal and glass-fiber types; the later 15-year analysis also accepted equal success/survival probability for gold alloy-based posts with cast cores."
+      },
+      {
+        "id": "u76",
+        "claim_quote": "برخی مطالعات به نفع فایبرپست گزارش شده‌اند، اما برتری قطعی آن نسبت به پست فلزی در بقای بلندمدت دندان ثابت نشده است [4، 5، 6].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Conclusions: There was a trend towards better clinical success and survival rate for teeth restored\nwith glass-fiber posts, even though post material had no statistically significant effect on the clinical\noutcome.",
+        "source_ref": null,
+        "note": "The first half concerns a wider set of studies; this study itself supports the second half (no confirmed long-term survival superiority), and its Discussion also reports other studies with findings favoring glass-fiber posts."
+      },
+      {
+        "id": "u77",
+        "claim_quote": "بنابراین نوع پست را بر اساس شکل کانال، نسج باقی‌مانده، شرایط ایزولاسیون و نیاز زیبایی انتخاب می‌کنیم.",
+        "verdict": "AUTHOR_VIEW",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "First-person author marker: انتخاب می‌کنیم; the unit expresses the author’s clinical selection framework."
+      }
+    ],
+    "counts": {
+      "matches": 2,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 0,
+      "author_view": 1,
+      "not_a_claim": 0
+    },
+    "assessable": 2,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "When a post is necessary to restore a tooth with a crown, glass- fiber posts are a good choice as they combine ease of use (one consultation), aesthetics, mechanical strength, biocompatibility and low restoration cost.",
+    "fact_fa": "از ۲ ادعایی که منبع به آن پرداخته‌اند، ۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u81",
+        "claim_quote": "وقتی روکش کامل در طرح درمان است، بهتر است حدود ۱.۵ تا ۲ میلی‌متر عاج سالم بالای فینیش‌لاین با ضخامت مناسب، ترجیحاً حداقل ۱ میلی‌متر، توسط روکش دربر گرفته شود [7].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Margin designs that maintain ≥\n1 mm circumferential dentin and aim for ≥ 1.5–2.0 mm fer-\nrule height remain biomechanically justified.",
+        "source_ref": null
+      },
+      {
+        "id": "u82",
+        "claim_quote": "فرول کامل مطلوب‌تر است، ولی فرول ناقص هم می‌تواند ارزشمند باشد [7].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Dentin thickness 1 mm and complete 360 ferrules provided the\nmost favorable reinforcement, while partial ferrules with ≥ 2 opposing walls remained\nbeneficial.",
+        "source_ref": null
+      },
+      {
+        "id": "u83",
+        "claim_quote": "اگر فرول مناسبی نداریم، پست بلندتر یا ضخیم‌تر جای آن را نمی‌گیرد [1، 7].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Across multiple study designs, no restorative approach\nfully replicated the reinforcement achieved by a natural\ndentin ferrule.",
+        "source_ref": null
+      },
+      {
+        "id": "u84",
+        "claim_quote": "می‌توان امکان ایجاد فرول با کراون‌لنتنینگ یا اکستروژن ارتودنتیک را بررسی کرد [7].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "When a ferrule\nis insufficient, clinicians may consider crown lengthening,\northodontic extrusion, or altered restorative strategies, rec-\nognizing the limitations of ferrule substitutes.",
+        "source_ref": null
+      },
+      {
+        "id": "u85",
+        "claim_quote": "در این تصمیم باید تأثیر درمان بر استخوان و پیش‌آگهی نهایی دندان را هم در نظر گرفت.",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "The source discusses lengthening or extrusion for ferrule creation, but does not state that their effect on bone and the tooth’s final prognosis should be evaluated in that decision."
+      }
+    ],
+    "counts": {
+      "matches": 4,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 1,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 0
+    },
+    "assessable": 4,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "Recognition of its dimensional thresholds and clinical limitations is essential for optimizing treatment outcomes.",
+    "fact_fa": "از ۴ ادعایی که منبع به آن پرداخته‌اند، ۴ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u56",
+        "claim_quote": "در بعضی مولرهای دارای تخریب وسیع نیز می‌توان بازسازی را با کامپوزیت مستقیم همراه با پوشش کاسپ انجام داد [8].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Therefore, direct\nresin composite restorations in molars with one or no remaining\nwalls should be considered only in carefully selected patients,\nfor example when financial constraints, patient preference,\nor the need for an immediate restoration influence treatment\nplanning.",
+        "source_ref": null,
+        "note": "این توصیه دربارهٔ بیماران انتخاب‌شده است؛ پوشش کاسپ نیز در جملهٔ قبل از آن صریحاً از شروط درمان گزارش شده است."
+      },
+      {
+        "id": "u57",
+        "claim_quote": "در یک کارآزمایی بالینی سال ۲۰۲۶ روی ۱۰۲ مولر، بقای دوسالهٔ رستوریشن‌ها با کامپوزیت مستقیم ۹۸ درصد و با اندوکراون لیتیوم دی‌سیلیکات ۱۰۰ درصد بود [8].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Cumulative restoration survival rates were 98.0% (95% CI: 87.0%–100.0%) and 100.0% for direct resin composite and\nlithium disilicate endocrowns respectively (p = 0.32).",
+        "source_ref": null,
+        "note": "تعداد ۱۰۲ مولر نیز در بخش Methodology چکیده آمده است."
+      },
+      {
+        "id": "u58",
+        "claim_quote": "تفاوت از نظر آماری معنی‌دار نبود، هرچند اندوکراون از نظر مقاومت به سایش، جلا و سلامت لثه عملکرد بهتری داشت [8].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Indirect endocrowns showed\nsuperior surface lustre, wear resistance, and mucosal health after 24 months.",
+        "source_ref": null,
+        "note": "نیمهٔ دیگر نیز در بخش نتایج صریحاً بیان شده: تفاوت بقای رستوریشن از نظر آماری معنادار نبود (p = 0.32)."
+      },
+      {
+        "id": "u59",
+        "claim_quote": "نکتهٔ مهم اینکه در گروه کامپوزیت هم پوشش کاسپ انجام شده بود [8].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The restorations were placed under\nstrict conditions, including adequate isolation, cuspal coverage,\nand treatment by an experienced operator.",
+        "source_ref": null,
+        "note": "شرط پوشش کاسپ به رستوریشن‌های مستقیم در مطالعه مربوط است."
+      },
+      {
+        "id": "u60",
+        "claim_quote": "این یافته، مجوز استفاده از یک ترمیم مستقیم معمولی و بدون پوشش کاسپ در دندان‌های شدیداً تخریب‌شده نیست [8].",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "مقاله ضرورت پوشش کاسپ در گروه‌های مطالعه و انتخاب دقیق بیماران را بیان می‌کند، اما این نتیجه‌گیری دربارهٔ مجوز استفاده از ترمیم معمولی بدون پوشش کاسپ به‌صراحت در متن آن نیامده است."
+      },
+      {
+        "id": "u61",
+        "claim_quote": "تصویر 2. بازسازی مولر با کامپوزیت مستقیم و پوشش کاسپ؛ مراحل درمان و پیگیری دوساله [8].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "FIGURE 2 | Typical clinical example of a molar tooth (37) restored with a direct microhybrid resin composite endocrown.",
+        "source_ref": null,
+        "note": "مراحل کار و تصاویر پیگیری ۲۴ ماهه در ادامهٔ همین شرح شکل آمده‌اند؛ پوشش کاسپ نیز در شرایط انجام درمان ذکر شده است."
+      },
+      {
+        "id": "u62",
+        "claim_quote": "منبع: de Kuijper و همکاران ۲۰۲۶، شکل ۲.",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "برچسب منبع تصویر، بدون یافتهٔ مستقل."
+      },
+      {
+        "id": "u63",
+        "claim_quote": "تصویر 3. بازسازی مولر با اندوکراون لیتیوم دی‌سیلیکات؛ مراحل درمان و پیگیری دوساله [8].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "FIGURE 3 | Typical clinical example of a molar tooth (36) restored with a lithium disilicate endocrown.",
+        "source_ref": null,
+        "note": "مراحل کار و تصاویر پیگیری ۲۴ ماهه در ادامهٔ همین شرح شکل آمده‌اند."
+      },
+      {
+        "id": "u64",
+        "claim_quote": "منبع: de Kuijper و همکاران ۲۰۲۶، شکل ۳.",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "برچسب منبع تصویر، بدون یافتهٔ مستقل."
+      }
+    ],
+    "counts": {
+      "matches": 6,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 1,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 2
+    },
+    "assessable": 6,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "However, these qualitative differences did not translate into differences in patient satisfaction, indicating that both restorative options were perceived as equally acceptable by patients in the short- term.",
+    "fact_fa": "از ۶ ادعایی که منبع به آن پرداخته‌اند، ۶ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  }
+]

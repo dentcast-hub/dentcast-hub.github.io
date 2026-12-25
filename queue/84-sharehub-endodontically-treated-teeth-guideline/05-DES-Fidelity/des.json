@@ -1,0 +1,580 @@
+{
+  "scored_at": "2026-12-25",
+  "sources": [
+    {
+      "des_version": "3.7",
+      "content_type": "NOT_APPRAISABLE",
+      "source_kind": "consensus",
+      "question_type": null,
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "European Society of Endodontology position statement: The restoration of root filled teeth",
+        "authors": "European Society of Endodontology, Francesco Mannocci, Bhavin Bhuva, Miguel Roig, Maciej Zarow, Kerstin Bitter",
+        "year": 2021,
+        "journal": "International Endodontic Journal",
+        "doi": "10.1111/iej.13607"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": null,
+      "q_method": null,
+      "penalties": null,
+      "commentary_checklist": null,
+      "des_score": null,
+      "band": null,
+      "provisional": false,
+      "fact_fa": "این سند بیانیهٔ موضع‌گیری و کانسنسوس انجمن اندودنتولوژی اروپا (ESE) دربارهٔ بازسازی دندان‌های درمان ریشه‌شده است و به آن امتیاز DES یا باند اختصاص نمی‌یابد.",
+      "interpretation_fa": null,
+      "issuing_bodies": "European Society of Endodontology",
+      "issuing_quote": "convened by the European Society of Endodontology\n(ESE).",
+      "evidence_basis": "EXPERT_CONSENSUS",
+      "basis_quote": ""
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "NOT_APPRAISABLE",
+      "source_kind": "consensus",
+      "question_type": null,
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Clinical guidelines for posterior restorations based on Coverage, Adhesion, Resistance, Esthetics, and Subgingival management. The CARES concept: Part I – partial adhesive restorations",
+        "authors": "Jorge André Cardoso, Paulo Julio Almeida, Rui Negrão, João Vinha Oliveira, Pasquale Venuti, Teresa Taveira, Ana Sezinando",
+        "year": 2023,
+        "journal": "The International Journal of Esthetic Dentistry",
+        "doi": ""
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": null,
+      "q_method": null,
+      "penalties": null,
+      "commentary_checklist": null,
+      "des_score": null,
+      "band": null,
+      "provisional": false,
+      "fact_fa": "این گایدلاین بالینی با نام CARES توسط Cardoso و همکاران تدوین شده و به‌عنوان راهنمای بالینی به آن استناد می‌شود، اما امتیاز شواهد ندارد.",
+      "interpretation_fa": null,
+      "issuing_bodies": "",
+      "issuing_quote": "Jorge André Cardoso, DMD\nPorto University, Portugal\nMClinDent and Postgraduate Tutor in Prosthodontics, Kings College London, London, UK\nPrivate Practice, Espinho, Portugal\nPaulo Julio Almeida, DMD, PhD\nPorto University, Portugal\nVisiting Professor, Porto University, Portugal\nPrivate Practice, Gaia, Portugal\nRui Negrão, DMD\nPorto University, Portugal\nPrivate Practice, Porto, Portugal\nJoão Vinha Oliveira, DMD\nISCS-N University, Portugal\nMAS and Assistant, Microinvasive Aesthetic Dentistry, University of Geneva, Switzerland\nPrivate Practice, Neuchatel, Switzerland\nPasquale Venuti, DMD\nNaple Frederico II University (cum laude), Italy\nPrivate Practice, Mirabela Eclano, Italy\nTeresa Taveira, DMD\nPorto University, Portugal\nPrivate Practice, Espinho, Portugal\nAna Sezinando, DMD, PhD\nLisbon University, Portugal\nPrivate Practice, Porto, Portugal",
+      "evidence_basis": "EXPERT_CONSENSUS",
+      "basis_quote": ""
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "NOT_APPRAISABLE",
+      "source_kind": "consensus",
+      "question_type": null,
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Clinical guidelines for posterior restorations based on Coverage, Adhesion, Resistance, Esthetics, and Subgingival management. The CARES concept: Part II – full-contour resistive crowns with vertical preparation",
+        "authors": "Jorge André Cardoso, Pasquale Venuti, Paulo Julio Almeida, Raul Costa, Hugo Costa Lapa, Luis Afonso",
+        "year": 2023,
+        "journal": "The International Journal of Esthetic Dentistry",
+        "doi": ""
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": null,
+      "q_method": null,
+      "penalties": null,
+      "commentary_checklist": null,
+      "des_score": null,
+      "band": null,
+      "provisional": false,
+      "fact_fa": "این گایدلاین بالینی (بخش دوم مفهوم CaREs) به قلم Cardoso و همکاران است و سازمان صادرکننده‌ای برای آن معرفی نشده؛ به‌عنوان راهنمای بالینی استناد می‌شود و نمره نمی‌گیرد.",
+      "interpretation_fa": null,
+      "issuing_bodies": "",
+      "issuing_quote": "",
+      "evidence_basis": "EXPERT_CONSENSUS",
+      "basis_quote": ""
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "THERAPY",
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Is the use of an intraradicular post essential for reducing failures in restoring endodontically treated teeth? A systematic review and meta-analysis",
+        "authors": "Jacqueline Salomão Jardim, Vinicius de Menezes Félix Ferreira, Hiskell Francine Fernandes e Oliveira, Daniele Sorgatto Faé, Cleidiel Aparecido Araujo Lemos",
+        "year": 2025,
+        "journal": "Journal of Dentistry",
+        "doi": "10.1016/j.jdent.2025.105739"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 100,
+        "anchor": "SR/meta-analysis of randomized controlled trials",
+        "evidence_quote": "Results: The search identified 2352 articles, of which 23 articles were selected for full-text analysis, and 13\nrandomized clinical trials were included in the synthesis."
+      },
+      "q_method": {
+        "tool": "AMSTAR-2",
+        "domains": [
+          {
+            "domain": "protocol registered before commencement",
+            "rating": "low",
+            "evidence_quote": "The study\nprotocol has been registered with the International Prospective Register\nof Systematic Reviews (PROSPERO) under the registration number\nCRD42021258906.",
+            "note": "The review reports its PROSPERO protocol registration."
+          },
+          {
+            "domain": "adequacy of the literature search",
+            "rating": "low",
+            "evidence_quote": "Electronic database searches were conducted in MEDLINE/PubMed, Embase, Scopus, and Web of\nScience up to October 2024",
+            "note": "Four distinct bibliographic databases, supplemented by grey-literature searching."
+          },
+          {
+            "domain": "justification for excluding individual studies",
+            "rating": "low",
+            "evidence_quote": "being excluded because did not include both groups within the same\nstudy [25–27], non-randomized prospective studies [7,28–30], retro­\nspective studies [12,31–34], and evaluated endocrown restorations with",
+            "note": "Results name individual excluded studies by citation and give specific shared reasons; the remainder of the sentence after Table 1 specifies pulp chamber [35,36]. The printed count is inconsistent with the citations, but the citations and exclusion categories remain identifiable."
+          },
+          {
+            "domain": "risk of bias assessment of included studies",
+            "rating": "low",
+            "evidence_quote": "For assessing individual risk of bias, the Cochrane tool for assessing\nbias risk in randomized trials (RoB 2.0) was used [22].",
+            "note": "RoB 2.0 appraisal was performed and results reported."
+          },
+          {
+            "domain": "appropriateness of meta-analytical methods",
+            "rating": "low",
+            "evidence_quote": "The meta-analysis aimed to measure the failure rates using the\nMantel-Haenszel method to assess the risk ratio (RR) between the\ngroups. Analyses were conducted with 95 % confidence intervals (CIs),\nand significance was determined when the P-value was In cases\n<0.05.\nof high heterogeneity was observed (P .10), a random-effects analysis\n<\nwas employed. Conversely, if low heterogeneity was observed (P .10),\n>\na fixed-effects analysis was considered [24].",
+            "note": "Risk ratios, confidence intervals, and fixed/random-effects rules are described. Critical flaw separately: Results state 2287 patients but 2555 evaluated teeth; the analysis uses tooth failure counts in post/non-post groups. No adjustment for patient clustering, mixed model, GEE, robust variance or per-patient analysis is reported in Methods (data extraction and meta-analysis), Results, tables or Discussion. This triggers Step 3c's unit-of-analysis rule."
+          },
+          {
+            "domain": "assessment of publication bias",
+            "rating": "some_concerns",
+            "evidence_quote": "This tool allows the determination of the certainty of evidence\nfor each outcome individually, considering characteristics such as study\ndesign, inconsistency, indirectness, imprecision, and publication bias.",
+            "note": "Publication bias is explicitly included in the stated GRADE assessment framework, but no distinct results of publication-bias testing or appraisal are reported."
+          }
+        ],
+        "multiplier": 0.3
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / commercial manufacturer funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "The authors declare that they have no known competing financial\ninterests or personal relationships that could have appeared to influence\nthe work reported in this paper.",
+          "note": "Competing interests declared; no manufacturer funding reported."
+        },
+        {
+          "item": "clinical trial not prospectively registered",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "Not an RCT; not applicable."
+        },
+        {
+          "item": "no sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not applicable to a secondary study"
+        },
+        {
+          "item": "follow-up shorter than outcome requires",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "with follow-up periods ranging from 1 to 17\nyears.",
+          "note": "The pooled outcome is failure rates across the stated follow-up durations, not an asserted long-term survival estimate; the range includes substantial long-term observation and the authors do not identify follow-up duration as a limitation."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 30,
+      "band": "D",
+      "provisional": false,
+      "fact_fa": "این مرور سیستماتیک و متاآنالیز در گروه درمان (THERAPY) امتیاز DES برابر ۳۰ و باند D را دریافت می‌کند.",
+      "interpretation_fa": "مرور کارآزمایی‌های تصادفی‌شده به نفع فایبرپست در رستوریشن‌های غیرمستقیم است، اما در رستوریشن مستقیم تفاوت معناداری دیده نشد. شمارش چند دندان از یک بیمار بدون گزارش نحوه کنترل وابستگی مشاهدات، اعتبار برآورد را محدود می‌کند. قطعیت شواهد نیز در ارزیابی نویسندگان پایین گزارش شده است."
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "THERAPY",
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Is a fiber post better than a metal post for the restoration of endodontically treated teeth? A systematic review and meta-analysis",
+        "authors": "Marielle Dias Martins, Rafael Binato Junqueira, Rodrigo Furtado de Carvalho, Mariane Floriano Lopes Santos Lacerda, Daniele Sorgatto Faé, Cleidiel Aparecido Araujo Lemos",
+        "year": 2021,
+        "journal": "Journal of Dentistry",
+        "doi": "10.1016/j.jdent.2021.103750"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 100,
+        "anchor": "SR/meta-analysis of randomized and prospective clinical trials (THERAPY SR/MA row, 100, via Step 2 routing)",
+        "evidence_quote": "Eligibility criteria included ran-\ndomized clinical trials (RCT) and prospective clinical trials (PCT) that compared the failures between FP and MP\nrestorations for ETT. Meta-analyses were conducted for failure rates using fixed- and random-effects models."
+      },
+      "q_method": {
+        "tool": "AMSTAR-2",
+        "domains": [
+          {
+            "domain": "protocol registered before commencement",
+            "rating": "low",
+            "evidence_quote": "The review protocol was registered on PROSPERO (CRD42020189792).",
+            "note": "Protocol registration is explicitly reported."
+          },
+          {
+            "domain": "adequacy of the literature search",
+            "rating": "low",
+            "evidence_quote": "A literature search was performed in the MEDLINE/PubMed, Web of\nScience, Scopus, and Cochrane Library databases."
+          },
+          {
+            "domain": "justification for excluding individual studies",
+            "rating": "some_concerns",
+            "evidence_quote": "Thereafter, 21 articles were considered for full-text\nreading, those 11 of which did not meet the eligibility criteria (Sup-\nplemental Table 2).",
+            "note": "Section 2.2 reports explicit eligibility criteria and section 3.1 gives screening counts and a flow diagram; individual citations and checkable reasons are not supplied in the source text itself."
+          },
+          {
+            "domain": "risk of bias assessment of included studies",
+            "rating": "low",
+            "evidence_quote": "Two independent reviewers (M.D.M. and D.S.F.) evaluated the risk of\nbias. The Cochrane collaboration tool was used to assess the risk of bias\nfor the RCT studies.",
+            "note": "Section 2.5 additionally specifies ROBINS-I for PCT studies."
+          },
+          {
+            "domain": "appropriateness of meta-analytical methods",
+            "rating": "low",
+            "evidence_quote": "Meta-analyses were conducted for failure rates using fixed- and random-effects models.",
+            "note": "Section 2.6 additionally describes Mantel–Haenszel, risk ratios, confidence intervals, and switching models by heterogeneity. Critical flaw is separate under Step 3c: the review pools tooth-based failure counts with 844 teeth in 704 participants and reports raw tooth denominators in Table 4; no clustering adjustment or patient-level analysis is stated in sections 2.6–2.7, 3.2–3.4, or Discussion."
+          },
+          {
+            "domain": "assessment of publication bias",
+            "rating": "low",
+            "evidence_quote": "The funnel plot of each performed analysis did not show asymmetry\nwhen evaluated according to the general analysis or subanalysis\nconsidered in terms of failures reported, and this could indicate a\npossible absence of publication bias (Supplemental Fig. 2)."
+          }
+        ],
+        "multiplier": 0.3
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / commercial manufacturer funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "Declaration of Competing Interest\nNone",
+          "note": "Conflict of interest declared; scholarship scientific initiation volunteer of Federal University of Juiz de Fora (UFJF) – PROPESQ."
+        },
+        {
+          "item": "prospective trial registration",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not applicable to an SR/meta-analysis"
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not applicable to a secondary study"
+        },
+        {
+          "item": "short follow-up",
+          "base_points": 3,
+          "points": 3,
+          "evidence_quote": "only six studies\nconsidered the mean evaluation of over 5 years, and this should be\nconsidered as a limitation.",
+          "note": "The discussion identifies limited follow-up for comparative long-term failure and survival; follow-up range includes 12 months."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 27,
+      "band": "D",
+      "provisional": false,
+      "fact_fa": "این مرور سیستماتیک و متاآنالیز در پرسش درمانی (THERAPY)، امتیاز ۲۷ از ۱۰۰ و باند D را دارد.",
+      "interpretation_fa": "مقایسه‌ی پست فایبر و فلزی تفاوت معناداری در میزان شکست نشان نداد، اما تحلیل بر تعداد دندان‌ها و نه بیماران انجام شد و وابستگی اندازه‌گیری‌ها لحاظ نشده است. دوره‌ی پیگیری در برخی مطالعات کوتاه بود و قطعیت شواهد نیز پایین گزارش شد؛ بنابراین نتیجه، برابری قطعی عملکرد دو پست را ثابت نمی‌کند."
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "THERAPY",
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Randomized controlled trial comparing glass-fiber versus metal posts in single-crowned teeth: 15 Year follow-up",
+        "authors": "K. L. Van Landuyt, E. Wouters, F. Zicari, E. Debels, I. Naert, B. Van Meerbeek, M. Peumans",
+        "year": 2025,
+        "journal": "Journal of Dentistry",
+        "doi": "10.1016/j.jdent.2025.105694"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 85,
+        "anchor": "Randomized controlled trial",
+        "evidence_quote": "This randomized controlled trial compared the 15-year clinical success and survival rate of\nendodontically treated teeth restored with glass-fiber or metal posts."
+      },
+      "q_method": {
+        "tool": "RoB2",
+        "domains": [
+          {
+            "domain": "randomization process",
+            "rating": "some_concerns",
+            "evidence_quote": "Teeth (n=182) in need of post and crown restoration were randomized into a control group and a\ntest group (Fig. 1).",
+            "note": "Study design reports randomization and stratification, but not the sequence-generation method or allocation concealment."
+          },
+          {
+            "domain": "deviations from intended interventions",
+            "rating": "some_concerns",
+            "evidence_quote": "All clinical procedures for post placement,\ncomposite build-up, and luting were performed strictly following the manufacturers’ instructions",
+            "note": "Standardized procedures and biannual operator calibration are described, but blinding of treating personnel and assessment of deviations from assignment are not described."
+          },
+          {
+            "domain": "missing outcome data",
+            "rating": "low",
+            "evidence_quote": "At 15 years, information could be gathered from 120 patients, which corresponds to a patient recall\nrate of 91.6%, with 11 patient dropouts (4 deceased, 5 unable to attend due to illness or senescence,\n1 unable to reach and 1 unwilling to take part in the study).",
+            "note": "The statistical analysis also specifies censoring when patients were lost to follow-up, died, or lost a tooth without preceding failure."
+          },
+          {
+            "domain": "measurement of the outcome",
+            "rating": "some_concerns",
+            "evidence_quote": "Baseline and follow-up examinations\nwere carried out by one blinded operator (ManaMa student specializing in restorative dentistry).",
+            "note": "Defined failure criteria and blinded assessment in the clinic are reported; external dentists were instructed to use the clinical and radiographic protocol, but their blinding is not stated."
+          },
+          {
+            "domain": "selection of the reported result",
+            "rating": "high",
+            "evidence_quote": "",
+            "note": "Read Introduction, Materials & Methods (Patient Recruitment, Study design, Restorative procedures, Baseline and recall, Statistical analysis), Results, Discussion, declarations, figure legends and tables. No trial registration, published protocol, or pre-specified analysis plan is stated; ethics approval and citations to earlier follow-up publications do not establish this safeguard."
+          }
+        ],
+        "multiplier": 0.55
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "The authors deny any conflicts of interest related to this study.",
+          "note": "CoI declaration reported; no manufacturer funding of its own tested product is stated."
+        },
+        {
+          "item": "prospective clinical trial registration",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "covered in Q_method"
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "Based on the existing\nliterature at the start of the study, a sample size of 800 restored teeth would have needed to be\nincluded to reach a 80% power (two-sided α=0.05), which is a sample size number that is very\ndifficult to achieve within a reasonable amount of time in a monocenter study [14].",
+          "note": "Sample size calculation is reported; actual recruitment was lower than the calculated target."
+        },
+        {
+          "item": "follow-up duration",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "The mean follow-up time was 179.6±7 months.",
+          "note": "15-year follow-up is adequate for the stated long-term success and survival outcomes."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 47,
+      "band": "C",
+      "provisional": false,
+      "fact_fa": "این کارآزمایی بالینی تصادفی‌شده در گروه درمان (THERAPY)، امتیاز ۴۷ از ۱۰۰ و رتبه C را دارد.",
+      "interpretation_fa": "پیگیری ۱۵ ساله برای مقایسه بقای پست‌های فلزی و گلس‌فایبر ارزش بالینی دارد. تفاوت از نظر آماری معنادار نبود، اما نمونه از تعداد محاسبه‌شده برای توان کافی کمتر بود؛ بنابراین عدم معناداری به معنای اثبات برابری دو درمان نیست. نتایج به دندان‌های دارای فرول کافی و روکش تکی مربوط است."
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "MATERIAL",
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Ferrule dimensions and restoration outcomes in endodontically treated teeth: A systematic review and meta-analysis",
+        "authors": "Osama Hajeer, Amal Hasan, Chaza Kanout, Mohammad Luai Morad",
+        "year": 2026,
+        "journal": "Journal of Prosthodontics",
+        "doi": "10.1111/jopr.70099"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 100,
+        "anchor": "Systematic review and meta-analysis of clinical, in vitro and finite-element studies (MATERIAL SR/MA row; primary biomechanical focus, with separate clinical survival synthesis)",
+        "evidence_quote": "Purpose: To systematically review and meta-analyze clinical, in vitro, and finite-\nelement studies assessing how ferrule height, width, and circumferential extent\ninfluence fracture resistance and survival of endodontically treated teeth."
+      },
+      "q_method": {
+        "tool": "AMSTAR-2",
+        "domains": [
+          {
+            "domain": "protocol registered before commencement",
+            "rating": "high",
+            "evidence_quote": "",
+            "note": "Read abstract Methods, full METHODS (eligibility criteria, information sources and search strategy, study selection, data extraction, risk of bias assessment, statistical analysis), Discussion methodological considerations, acknowledgments, declaration and supporting information notice; no protocol, prospective registration, registry identifier or prior registration statement was reported."
+          },
+          {
+            "domain": "adequacy of the literature search",
+            "rating": "low",
+            "evidence_quote": "A comprehensive search of PubMed, Embase, Scopus, Web\nof Science, and the Cochrane Library was performed without\nrestrictions on publication year."
+          },
+          {
+            "domain": "justification for excluding individual studies",
+            "rating": "some_concerns",
+            "evidence_quote": "A total of 1248 ,\nrecords were identified, 146 were assessed at full text, and 33 primary\nstudies (6 clinical, 18 in vitro, and 9 finite-element analyses) were included.",
+            "note": "Figure 1 caption gives identification, full-text assessment and inclusion counts; Methods states inclusion and exclusion criteria; no identifiable study-by-study list of exclusions with reasons."
+          },
+          {
+            "domain": "risk of bias assessment of included studies",
+            "rating": "low",
+            "evidence_quote": "Risk of bias was assessed using RoB 2, the Newcastle–Ottawa Scale, and\nCRIS/CONSORT-adapted criteria."
+          },
+          {
+            "domain": "appropriateness of meta-analytical methods",
+            "rating": "low",
+            "evidence_quote": "Random-effects meta-analyses were conducted for outcomes\non\nwith comparable methodologies."
+          },
+          {
+            "domain": "assessment of publication bias",
+            "rating": "low",
+            "evidence_quote": "Funnel plots and Egger’s OA\ntest were used to evaluate publication bias when applicable."
+          }
+        ],
+        "multiplier": 0.55
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "The authors declare no conflicts of interest.",
+          "note": "The source also states no external funding; the study was self-funded by the authors."
+        },
+        {
+          "item": "trial not prospectively registered",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "Not applicable to a systematic review; RCTs only."
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not applicable to a secondary study"
+        },
+        {
+          "item": "follow-up shorter than outcome plausibly requires",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "Five-year\nsurvival ranged from 66% without a ferrule to 89% with one.",
+          "note": "Clinical survival includes five-year outcomes; the review reports varied follow-up duration but no documented duration shorter than the outcome plausibly requires."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 55,
+      "band": "C",
+      "provisional": false,
+      "fact_fa": "این مرور سیستماتیک و متاآنالیز در پرسش رفتار مواد و ساختار (MATERIAL)، امتیاز ۵۵ و سطح C را دارد.",
+      "interpretation_fa": "این مرور عمدتاً بر مطالعات آزمایشگاهی و تحلیل اجزای محدود استوار است و شواهد بالینی را نیز جداگانه بررسی کرده است. گزارش از اثر محافظتی فرول و اهمیت ارتفاع، ضخامت و میزان احاطه آن حمایت می‌کند، اما تفاوت روش مطالعات و محدود بودن داده‌های بالینی، قطعیت انتقال نتایج به درمان را کاهش می‌دهد."
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "THERAPY",
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Direct Resin Composite and Lithium Disilicate Endocrowns in Severely Compromised Endodontically Treated Molars: A Two-Year Randomized Controlled Trial",
+        "authors": "Maurits C. F. M. de Kuijper, Carline R. G. van den Breemer, Yvonne C. M. de Waal, Lieke Lanjouw, Mutlu Özcan, Marco S. Cune, Marco M. M. Gresnigt",
+        "year": 2026,
+        "journal": "International Endodontic Journal",
+        "doi": "10.1111/iej.70232"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 85,
+        "anchor": "RCT",
+        "evidence_quote": "This was a prospective, randomized superiority controlled trial (Clinic alTri als.g ov: NCT06934460)."
+      },
+      "q_method": {
+        "tool": "RoB2",
+        "domains": [
+          {
+            "domain": "randomization process",
+            "rating": "some_concerns",
+            "evidence_quote": "The base probability was set at 0.7, and the\nmarginal balance method was applied to compute the imbalance\nscore. Allocation was performed by a researcher (Marco S. Cune)\nindependent of the treating clinician",
+            "note": "Probabilistic minimization and independent allocator stated; explicit concealment mechanism is not stated."
+          },
+          {
+            "domain": "deviations from intended interventions",
+            "rating": "some_concerns",
+            "evidence_quote": "However, the risk of variability due to tem-\nporal factors was minimized by the strict adherence to a stan-\ndardized clinical protocol throughout the study.",
+            "note": "Standard protocol and single operator throughout, and the flow diagram documents no failure to receive assigned intervention; blinding was infeasible."
+          },
+          {
+            "domain": "missing outcome data",
+            "rating": "low",
+            "evidence_quote": "In the present study, the\nloss to follow- up in both treatment arms was limited to 3.92%.",
+            "note": "Flow diagram provides allocated and analysed totals, reasons and losses."
+          },
+          {
+            "domain": "measurement of the outcome",
+            "rating": "some_concerns",
+            "evidence_quote": "Two experienced independent clinicians (Carline R.G. van den\nBreemer and Yvonne C.M. de Waal), who were not involved in\npatient selection or treatment, conducted the clinical evalua-\ntions. Prior to assessment, they underwent calibration through\na web- based training program in 2015 (www.e -c alib.i nfo). Due\nto the distinct nature of the treatment modalities, blinding was\nnot feasible.",
+            "note": "Independent calibrated assessors and standardized FDI criteria; outcome assessors not blinded."
+          },
+          {
+            "domain": "selection of the reported result",
+            "rating": "some_concerns",
+            "evidence_quote": "This randomized, controlled superiority clinical trial received\napproval from the Medical Ethical Committee of University\nMedical Center Groningen (NL53678.042.15) and was regis-\ntered at clini calTr ials. gov (NCT06934460).",
+            "note": "Trial registration is documented but timing and prespecified analysis plan are not reported. Critical flaw in Step 3c: unit-of-analysis error. Results state that 17 patients received two restorations; the Methods Statistical Analysis describes restoration-level and tooth-level analyses (Kaplan–Meier, log-rank, Mann–Whitney, Friedman), no patient-level outcome analysis or adjustment for within-patient clustering in Methods/Results/Discussion. Table 3 explicitly presents patient characteristics at restoration level, not patient-level outcomes."
+          }
+        ],
+        "multiplier": 0.3
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / commercial funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "The authors declare no conflicts of interest.",
+          "note": "Declared no conflicts; Dutch society for dental science Stichting Bevordering Tandheelkundige Kennis grant; Ivoclar supplied blocks, and statistician was blinded to allocation."
+        },
+        {
+          "item": "clinical trial not prospectively registered",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "covered in Q_method"
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "The required sample size was determined using GPower (version\n3.1.9.2)",
+          "note": "Sample size calculation reported."
+        },
+        {
+          "item": "follow-up shorter than outcome plausibly requires",
+          "base_points": 3,
+          "points": 3,
+          "evidence_quote": "Longer- term\nfollow-u p is needed to determine whether the favourable short-\nterm outcomes of direct resin composite restorations in severely\ncompromised molar teeth are maintained over time.",
+          "note": "The restoration/tooth survival follow-up was 24 months; authors explicitly state that longer follow-up is needed."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 23,
+      "band": "D",
+      "provisional": false,
+      "fact_fa": "این کارآزمایی تصادفی‌شده با پرسش درمانی (THERAPY)، امتیاز ۲۳ از ۱۰۰ و رده D دارد.",
+      "interpretation_fa": "این مطالعه مقایسه بالینی مستقیمی بین کامپوزیت و اندوکراون لیتیوم دی‌سیلیکات در مولرهای اندوشده با تخریب وسیع انجام داده است، اما چند ترمیم در یک بیمار به‌صورت مستقل تحلیل شده‌اند. بقای کوتاه‌مدت در هر دو گروه بالا بود، ولی پیگیری دوساله برای قضاوت درباره دوام بلندمدت کافی نیست."
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+[
+  {
+    "doi": "10.1111/iej.13607",
+    "ft_tags": [
+      "cracked-tooth",
+      "proximal-contact",
+      "onlay",
+      "fiber-post",
+      "restoration-survival",
+      "occlusion"
+    ],
+    "new_tags": [],
+    "doc_class": "guideline_consensus",
+    "off_topic": false,
+    "off_topic_reason": null,
+    "catalog_type_ok": true,
+    "suggested_type": null,
+    "text_quality": "good",
+    "facts": {
+      "doi": "10.1111/iej.13607",
+      "authors": [
+        "European Society of Endodontology",
+        "Francesco Mannocci",
+        "Bhavin Bhuva",
+        "Miguel Roig",
+        "Maciej Zarow",
+        "Kerstin Bitter"
+      ],
+      "year": 2021,
+      "journal": "International Endodontic Journal",
+      "population": "Root-filled teeth",
+      "intervention": "Selection of restorations after root canal treatment",
+      "main_result": "In most cases with at least one missing proximal wall, root-filled premolars and molars should receive cuspal coverage restorations.",
+      "funding_coi": "No conflict of interest",
+      "limitations": "Heterogeneity and few high-evidence prospective clinical trials complicate guideline development.",
+      "outcomes": [
+        "Tooth survival",
+        "Restoration survival",
+        "Structural failure"
+      ]
+    },
+    "cites_dois": []
+  },
+  {
+    "doi": "",
+    "ft_tags": [
+      "partial-coverage-restoration",
+      "cavity-depth",
+      "immediate-dentin-sealing",
+      "minimally-invasive",
+      "lithium-disilicate",
+      "composite-resin",
+      "endocrown"
+    ],
+    "new_tags": [],
+    "doc_class": "narrative_review",
+    "off_topic": false,
+    "off_topic_reason": null,
+    "catalog_type_ok": true,
+    "suggested_type": null,
+    "text_quality": "good",
+    "facts": {
+      "authors": [
+        "Jorge André Cardoso",
+        "Paulo Julio Almeida",
+        "Rui Negrão",
+        "João Vinha Oliveira",
+        "Pasquale Venuti",
+        "Teresa Taveira",
+        "Ana Sezinando"
+      ],
+      "year": 2023,
+      "journal": "The International Journal of Esthetic Dentistry",
+      "population": "Posterior teeth requiring restoration",
+      "intervention": "Clinical decision criteria for partial adhesive restorations",
+      "comparison": "Direct versus indirect restorations, cusp coverage and/or resistance designs",
+      "main_result": "Central cavity depth and remaining wall thickness are the authors’ preferred criteria when deciding between simple adhesive replacement and preventive cusp coverage.",
+      "limitations": "Exact criteria for further resistance measures remain unclear.",
+      "outcomes": [
+        "Fracture prevention",
+        "Restoration survival",
+        "Restoration esthetics",
+        "Preservation of tooth structure"
+      ]
+    },
+    "cites_dois": [],
+    "drive_id": "1YhmUIyaPv6ayyDd_0yEUfxQk8MiaAjTP"
+  },
+  {
+    "doi": "",
+    "ft_tags": [
+      "monolithic-zirconia",
+      "knife-edge-margin",
+      "marginal-fit",
+      "die-spacer",
+      "self-adhesive-resin-cement",
+      "cementation",
+      "supracrestal-tissue"
+    ],
+    "new_tags": [],
+    "doc_class": "narrative_review",
+    "off_topic": false,
+    "off_topic_reason": null,
+    "catalog_type_ok": true,
+    "suggested_type": null,
+    "text_quality": "good",
+    "facts": {
+      "authors": [
+        "Jorge André Cardoso",
+        "Pasquale Venuti",
+        "Paulo Julio Almeida",
+        "Raul Costa",
+        "Hugo Costa Lapa",
+        "Luis Afonso"
+      ],
+      "year": 2023,
+      "journal": "The International Journal of Esthetic Dentistry",
+      "population": "Posterior teeth with varying tissue loss",
+      "intervention": "Full-contour resistive crowns with vertical preparation",
+      "comparison": "Vertical vs horizontal crown preparations",
+      "main_result": "Vertical crown margins have increasing evidence of adequate performance, allow more tissue preservation than horizontal margins and can optimize ferrule design.",
+      "limitations": "Lack of standardization in tissue loss and preparation design limits comparisons of adhesive onlays and resistive crowns.",
+      "outcomes": [
+        "Tooth structure preservation",
+        "Marginal fit",
+        "Soft tissue stability",
+        "Restoration survival"
+      ]
+    },
+    "cites_dois": [],
+    "drive_id": "1-Yu1WVIS8xfjN2RNTfI04Y3NbCjGgB72"
+  },
+  {
+    "doi": "10.1016/j.jdent.2025.105739",
+    "ft_tags": [
+      "post-free-restoration",
+      "restoration-failure",
+      "cast-post-and-core",
+      "glass-fiber-post"
+    ],
+    "new_tags": [],
+    "doc_class": "systematic_review",
+    "off_topic": false,
+    "off_topic_reason": null,
+    "catalog_type_ok": true,
+    "suggested_type": null,
+    "text_quality": "good",
+    "facts": {
+      "doi": "10.1016/j.jdent.2025.105739",
+      "year": 2025,
+      "journal": "Journal of Dentistry",
+      "population": "Adult patients with endodontically treated teeth",
+      "intervention": "Intraradicular posts for coronal/core reconstruction",
+      "comparison": "Restoration without intraradicular posts",
+      "main_result": "Overall post groups had fewer failures (RR 0.61; 95% CI 0.46–0.81; P=.001).",
+      "sample_size": "2,287 patients, 2,555 teeth (1,807 with posts and 748 without)",
+      "follow_up": "1–17 years",
+      "funding_coi": "No competing financial interests or personal relationships declared",
+      "limitations": "Low certainty due to risk of bias, indirectness and imprecision",
+      "outcomes": [
+        "Restoration failure rates",
+        "Irreparable root fractures",
+        "Other reported failures"
+      ],
+      "materials_brands": [
+        "GC Fiber Post",
+        "DT Light Post",
+        "EverStick fiberglass posts"
+      ]
+    },
+    "cites_dois": [
+      "10.1016/j.joen.2017.09.020"
+    ]
+  },
+  {
+    "doi": "10.1016/j.jdent.2021.103750",
+    "ft_tags": [
+      "glass-fiber-post",
+      "cast-post-and-core",
+      "prefabricated-post",
+      "single-crown",
+      "fixed-dental-prosthesis",
+      "anterior-region",
+      "restoration-failure"
+    ],
+    "new_tags": [],
+    "doc_class": "systematic_review",
+    "off_topic": false,
+    "off_topic_reason": null,
+    "catalog_type_ok": true,
+    "suggested_type": null,
+    "text_quality": "good",
+    "facts": {
+      "doi": "10.1016/j.jdent.2021.103750",
+      "year": 2021,
+      "journal": "Journal of Dentistry",
+      "population": "Patients with endodontically treated teeth restored with intraradicular posts",
+      "intervention": "Fiber posts (glass, carbon or quartz eligible)",
+      "comparison": "Cast or prefabricated metal posts",
+      "main_result": "Fiber and metal posts showed no significant difference in failure rates (RR 0.82; 95% CI 0.52–1.29; p=0.39).",
+      "sample_size": "10 studies, 704 participants, 844 teeth (453 fiber, 391 metal posts)",
+      "follow_up": "Mean 50.95 months (12–154)",
+      "funding_coi": "Federal University of Juiz de Fora (UFJF) – PROPESQ scientific-initiation volunteer scholarship; no competing interest",
+      "limitations": "Certainty of evidence was low.",
+      "outcomes": [
+        "Failure rates",
+        "Root fracture",
+        "Debonding",
+        "Failure by region and metal-post type"
+      ]
+    },
+    "cites_dois": []
+  },
+  {
+    "doi": "10.1016/j.jdent.2025.105694",
+    "ft_tags": [
+      "endodontically-treated-teeth",
+      "prefabricated-post",
+      "gold-alloy",
+      "success",
+      "post-retention",
+      "adjacent-teeth"
+    ],
+    "new_tags": [],
+    "doc_class": "primary_research",
+    "off_topic": false,
+    "off_topic_reason": null,
+    "catalog_type_ok": true,
+    "suggested_type": null,
+    "text_quality": "good",
+    "facts": {
+      "doi": "10.1016/j.jdent.2025.105694",
+      "authors": [
+        "K. L. Van Landuyt",
+        "E. Wouters",
+        "F. Zicari",
+        "E. Debels",
+        "I. Naert",
+        "B. Van Meerbeek",
+        "M. Peumans"
+      ],
+      "year": 2025,
+      "journal": "Journal of Dentistry",
+      "population": "Patients requiring posts and single crowns on endodontically treated teeth",
+      "intervention": "Prefabricated glass-fiber posts in small root canals and custom glass-fiber posts in wide oval canals",
+      "comparison": "Prefabricated gold-alloy metal posts with cast cores",
+      "main_result": "At 15 years, survival was 53.6%, 68.5% and 55.3% for metal, prefabricated fiber and custom fiber posts respectively, without significant differences by restoration type in success or survival (p=0.4351 for both).",
+      "sample_size": "182 teeth in 131 patients",
+      "follow_up": "15 years; mean 179.6±7 months",
+      "funding_coi": "No conflicts declared",
+      "outcomes": [
+        "Post-and-core success",
+        "Survival",
+        "Absolute and relative failures",
+        "Technical crown complications"
+      ],
+      "materials_brands": [
+        "Parapost XT (Coltène)",
+        "Parapost Fiberlux (Coltène)",
+        "Everstick (StickTech)",
+        "Procera (Nobel Biocare)",
+        "Panavia F 2.0/ED Primer II"
+      ]
+    },
+    "cites_dois": [
+      "10.1016/j.dental.2019.06.001",
+      "10.1177/0022034516652848",
+      "10.3290/j.jad.a39961",
+      "10.3290/j.jad.a41630",
+      "10.3290/j.qi.a43235"
+    ]
+  },
+  {
+    "doi": "10.1111/jopr.70099",
+    "ft_tags": [
+      "dentin",
+      "fiber-post",
+      "cast-post-and-core",
+      "endocrown",
+      "stress-distribution",
+      "fatigue-behavior"
+    ],
+    "new_tags": [],
+    "doc_class": "systematic_review",
+    "off_topic": false,
+    "off_topic_reason": null,
+    "catalog_type_ok": true,
+    "suggested_type": null,
+    "text_quality": "good",
+    "facts": {
+      "doi": "10.1111/jopr.70099",
+      "authors": [
+        "Osama Hajeer",
+        "Amal Hasan",
+        "Chaza Kanout",
+        "Mohammad Luai Morad"
+      ],
+      "population": "Endodontically treated permanent teeth restored with posts, cores, crowns or endocrowns",
+      "intervention": "Ferrule height, dentin thickness, circumferential extent",
+      "comparison": "Ferrule height ≥2 mm versus <2 mm",
+      "main_result": "Ferrule height ≥2 mm increased fracture resistance by 165 N (95% CI 110–215), and ferrule presence improved clinical survival (RR 1.34, 95% CI 1.12–1.59).",
+      "sample_size": "33 studies: 6 clinical, 18 in vitro and 9 finite-element",
+      "funding_coi": "Self-funded, no external funding; no conflicts declared",
+      "limitations": "Study designs and reporting quality vary.",
+      "outcomes": [
+        "Fracture resistance",
+        "Clinical survival",
+        "Failure mode",
+        "Fatigue resistance"
+      ]
+    },
+    "cites_dois": []
+  },
+  {
+    "doi": "10.1111/iej.70232",
+    "ft_tags": [
+      "immediate-dentin-sealing",
+      "restoration-survival",
+      "cuspal-coverage",
+      "rubber-dam",
+      "prom",
+      "preheated-composite",
+      "cad-cam",
+      "wear"
+    ],
+    "new_tags": [],
+    "doc_class": "primary_research",
+    "off_topic": false,
+    "off_topic_reason": null,
+    "catalog_type_ok": true,
+    "suggested_type": null,
+    "text_quality": "good",
+    "facts": {
+      "doi": "10.1111/iej.70232",
+      "authors": [
+        "Maurits C. F. M. de Kuijper",
+        "Carline R. G. van den Breemer",
+        "Yvonne C. M. de Waal",
+        "Lieke Lanjouw",
+        "Mutlu Özcan",
+        "Marco S. Cune",
+        "Marco M. M. Gresnigt"
+      ],
+      "year": 2026,
+      "journal": "International Endodontic Journal",
+      "population": "Asymptomatic severely structurally compromised endodontically treated permanent molars in referred adults",
+      "intervention": "Direct microhybrid resin composite restoration",
+      "comparison": "Lithium disilicate endocrown with immediate dentine sealing",
+      "main_result": "At 24 months, cumulative restoration survival was 98.0% with direct composite and 100.0% with lithium disilicate endocrowns (p=0.32); tooth survival was 100.0% in both groups.",
+      "sample_size": "102 molars; 51 per group",
+      "follow_up": "24 months",
+      "funding_coi": "Dutch society for dental science, Stichting Bevordering Tandheelkundige Kennis grant 2015; no conflict stated",
+      "limitations": "The sample was not restricted to patients at low caries risk; recruitment extended over eight years.",
+      "outcomes": [
+        "Restoration survival",
+        "FDI restoration quality",
+        "Tooth survival and success",
+        "Patient satisfaction"
+      ],
+      "materials_brands": [
+        "IPS e.max CAD HT (Ivoclar)",
+        "Clearfil AP-X Posterior (Kuraray Noritake)",
+        "Optibond FL (Kerr)",
+        "Enamel Plus HFO UD2 (Micerium)",
+        "Monobond Plus (Ivoclar)",
+        "IPS Ceramic Etch (Ivoclar)",
+        "Vitre-bond (3M ESPE)"
+      ]
+    },
+    "cites_dois": []
+  }
+]
