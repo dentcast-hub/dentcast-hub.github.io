@@ -21,7 +21,8 @@ import { getContentInfo } from '../content-index.js';
  *     a note is private, and a file is made to be passed on;
  *   · downloading is premium, like making a clip (the route owns that gate).
  *
- * HOW IT CUTS, with no ffmpeg and no disk: MP3 is a chain of self-contained
+ * For M4A inputs the route uses the bounded decoder in clip-m4a.ts.
+ * HOW THE MP3 PATH CUTS, with no re-encoding and no disk: MP3 is a chain of self-contained
  * frames, so a byte range that starts and ends on frame boundaries is itself a
  * playable MP3. The file is never downloaded whole — two small HTTP Range reads
  * find the first audio frame and its bitrate, one more reads the span.
@@ -50,7 +51,7 @@ import { getContentInfo } from '../content-index.js';
 export const SOURCE_SITE = 'https://dentcast.ir';
 
 /** Hosts an episode file may live on. Anything else is refused before a fetch. */
-function allowedAudioHost(url: string): boolean {
+export function allowedAudioHost(url: string): boolean {
   let u: URL;
   try { u = new URL(url); } catch { return false; }
   if (u.protocol !== 'https:') return false;
@@ -299,7 +300,7 @@ export interface RangeResult { bytes: Uint8Array; total: number | null }
 export type RangeReader = (from: number, to: number) => Promise<RangeResult>;
 
 export class ClipAudioError extends Error {
-  constructor(readonly code: 'not_mp3' | 'source_unavailable' | 'range_unsupported' | 'out_of_range') {
+  constructor(readonly code: 'not_mp3' | 'unsupported_audio' | 'source_unavailable' | 'range_unsupported' | 'out_of_range' | 'conversion_busy') {
     super(code);
   }
 }
