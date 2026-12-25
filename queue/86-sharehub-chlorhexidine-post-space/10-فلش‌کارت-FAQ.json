@@ -1,0 +1,81 @@
+{
+  "definedTermSets": [
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTermSet",
+      "@id": "{{PAGE_URL}}#flashcards",
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "@id": "{{PAGE_URL}}#flashcards-c1",
+          "name": "هدف ضدعفونی فضای پست",
+          "description": "کاهش آلودگی قابل‌کشت فضای پست پیش از سمان کردن.",
+          "source": "authored"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "{{PAGE_URL}}#flashcards-c2",
+          "name": "اثر کلرهگزیدین ۲٪ بر باند فایبرپست",
+          "description": "در سیستم‌های رزینی بررسی‌شده، شست‌وشو با کلرهگزیدین به استحکام باند آسیب نزده است؛ نتیجه برای همهٔ سیستم‌های رزینی اثبات نشده است.",
+          "source": "authored"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "{{PAGE_URL}}#flashcards-c3",
+          "name": "حد شواهد ضدعفونی فضای پست",
+          "description": "کاهش آلودگی قابل‌کشت و استحکام باند، به‌تنهایی اثبات‌کنندهٔ جلوگیری از شکست درمان ریشه نیست.",
+          "source": "authored"
+        }
+      ]
+    }
+  ],
+  "faqPages": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "{{PAGE_URL}}#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "آیا پس از ضدعفونی سه‌دقیقه‌ای کلرهگزیدین ۲٪ در مطالعهٔ بالینی Aguirre، کشت تمام نمونه‌ها منفی شد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر؛ کشت ۹ مورد از ۱۰ نمونه منفی شد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا مطالعهٔ Haragushiku نشان داد کلرهگزیدین ۲٪ به باند فایبرپست آسیب می‌زند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر؛ استحکام باند در این گروه بالاتر از گروه‌های هیپوکلریت سدیم و آب مقطر بود."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا مطالعهٔ سال ۲۰۲۵ روی بیماران انجام شد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر؛ در این مطالعه از ۹۱ پرمولر کشیده‌شده استفاده شد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا افزایش استحکام باند به‌تنهایی نشان می‌دهد ضدعفونی فضای پست از شکست اندو جلوگیری می‌کند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر؛ چنین پیامد بالینی در مطالعات توضیح‌داده‌شده اثبات نشده است."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "استحکام باند در گروه کلرهگزیدین ۲٪ و سالین در مطالعهٔ سال ۲۰۲۵ چقدر بود؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "به‌ترتیب حدود ۲۱٫۳ و ۱۲٫۷ مگاپاسکال بود."
+          }
+        }
+      ]
+    }
+  ]
+}

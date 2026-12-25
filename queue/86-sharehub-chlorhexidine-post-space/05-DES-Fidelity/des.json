@@ -1,0 +1,295 @@
+{
+  "scored_at": "2026-12-25",
+  "sources": [
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "THERAPY",
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Microbiological analysis of root canal space prepared for prosthetic intracanal posts",
+        "authors": "Mauricio Aguirre, Eduardo Antunes Bortoluzzi, José Carlos Rivas Gutiérrez, Ronaldo Souza Ferreira Silva, Karina Maria Salvatore Freitas, Antonio Carlos Pizzolito, Fábio Luiz Camargo Villela Berbert",
+        "year": 2020,
+        "journal": "Journal of Multidisciplinary Dentistry",
+        "doi": "10.46875/jmd.v10i2.228"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "evidence_quote": "Two collections were performed for microbiological analysis: one before the use\nof the studied solution, showing positive microbiological culture in all cases; and another, after application for 3 minutes of 2%\nchlorhexidine solution.",
+        "value": 65,
+        "anchor": "Prospective single-arm, non-randomized before-after intervention trial"
+      },
+      "q_method": {
+        "tool": "ROBINS-I",
+        "domains": [
+          {
+            "domain": "confounding",
+            "evidence_quote": "Only\nteeth whose endodontic treatments had been performed at\nmost one month before the collecting were selected.",
+            "rating": "some_concerns",
+            "note": "The protocol restricts baseline endodontic timing, vitality history and clinically apparent leakage, and samples each treated tooth before and after application, but does not address other changes during the procedure."
+          },
+          {
+            "domain": "selection of participants",
+            "evidence_quote": "The patients' clinical records were analyzed and 10\nteeth were selected, with a clinical history of endodontic\ntreatment in vital teeth, that is, for prosthetic purposes. In\naddition, only cases intended to prepare for prefabricated\npin placement in a single session were selected.",
+            "rating": "some_concerns",
+            "note": "Selection criteria are reported, but the sampling method and recruitment of eligible patients are not described."
+          },
+          {
+            "domain": "classification of interventions/exposures",
+            "evidence_quote": "After the first collection, the root canal was filled\nwith 2% chlorhexidine solution by means of a syringe with\na sterile needle (10 mL Luer syringe and 30 X 5 hypodermic\nneedle). The chlorhexidine was left inside the root canal for\n3 minutes.",
+            "rating": "low",
+            "note": "The exposure, concentration, timing and application procedure are explicitly defined."
+          },
+          {
+            "domain": "missing data",
+            "evidence_quote": "",
+            "rating": "high",
+            "note": "Read Material and Methods (patient selection, specimen collection and culture), Results (including Table 1), Discussion and Conclusion. No separate enrolled-versus-analysed account, losses, withdrawals, exclusions from analysis, missing-data handling or flow diagram is stated. The complete results table is not itself a missing-data safeguard."
+          },
+          {
+            "domain": "measurement of the outcome",
+            "evidence_quote": "The material from both collections, stored in\nthioglycolate, was left in a heated chamber at 37ºC for 24\nhours. After the incubation period, the thioglycolate\nsolution was closely observed to identify signs of turbidity.\nTurbidity meant bacterial growth. All culture media, even\nthose that have not turbid, have undergone biochemical tests\nto identify the predominant bacterial genus and species.",
+            "rating": "some_concerns",
+            "note": "The same culture and biochemical measurement procedure is described, but assessor blinding is not reported. Critical flaw (Step 3c): the paper attributes decontamination to chlorhexidine from a single treated arm, without a separate untreated or sham control for the intervening procedural steps. The conclusion says 'clinical procedure due to the decontamination provided by it.' The baseline sampling does not supply the counterfactual for this causal claim."
+          }
+        ],
+        "multiplier": 0.3
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / funding",
+          "base_points": 8,
+          "points": 5,
+          "evidence_quote": "",
+          "note": "No conflict-of-interest statement anywhere in the supplied complete article: read the bibliographic front matter, methods, results, discussion, conclusion and references; there is no disclosure or funding/declaration block."
+        },
+        {
+          "item": "prospective trial registration",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "Not applicable: non-randomized trial, not an RCT."
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 3,
+          "evidence_quote": "",
+          "note": "Clinical study. The Materials and Methods reports selecting ten teeth but gives no rationale for the number or power/sample-size calculation; not covered by ROBINS-I."
+        },
+        {
+          "item": "follow-up duration",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "The chlorhexidine was left inside the root canal for\n3 minutes.",
+          "note": "The measured effect is immediate microbial culture after application, not restoration survival or long-term clinical success; follow-up limitation does not apply to the stated microbiologic endpoint."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 12,
+      "band": "E",
+      "provisional": false,
+      "fact_fa": "امتیاز شواهد این مطالعه ۱۲ از ۱۰۰ و در رده E برای پرسش درمانی است.",
+      "interpretation_fa": "این مطالعه بالینی کوچک، تغییر کشت میکروبی فضای پست را بلافاصله بعد از مصرف کلرهگزیدین ۲ درصد بررسی کرده است. در ۹ مورد از ۱۰ دندان کشت منفی شد، اما نبود گروه کنترل مجزا و تعداد کم نمونه‌ها، قدرت نسبت دادن این اثر به کلرهگزیدین را محدود می‌کند. پیامد بلندمدت بررسی نشده است."
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "MATERIAL",
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Influence of antimicrobial solutions in the decontamination and adhesion of glass-fiber posts to root canals",
+        "authors": "Gisele Aihara Haragushiku, Eduardo Donato Eing Engelke Back, Paulo Henrique Tomazinho, Flares Baratto Filho, Adilson Yoshio Furuse",
+        "year": 2015,
+        "journal": "Journal of Applied Oral Science",
+        "doi": "10.1590/1678-775720150005"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 65,
+        "anchor": "In-vitro with non-standard but fully described protocol",
+        "evidence_quote": "One slice corresponding to the middle third of the root canal per tooth was subjected to the push-out evaluation on a testing machine (Emic DL 2000, São José dos Pinhais, PR, Brazil) by applying a compression load through a cylindrical tip of 0.6 mm diameter at 0.5 mm/min."
+      },
+      "q_method": {
+        "tool": "QUIN",
+        "domains": [
+          {
+            "domain": "clearly stated aims",
+            "rating": "low",
+            "evidence_quote": "The aim of this study was to evaluate the influence of these solutions on bond strength of cemented glass-fiber posts, including bonding failures."
+          },
+          {
+            "domain": "sample size justification",
+            "rating": "high",
+            "evidence_quote": "",
+            "note": "Methods (root canal preparation and post space preparation, bond strength and microbiological evaluations), Results and Discussion disclose counts, including the eight teeth for CFU testing, but no calculation, standard or reason for the specimen count; the purpose of the additional microbial evaluation is not justification of its specimen count."
+          },
+          {
+            "domain": "randomization / allocation of specimens",
+            "rating": "some_concerns",
+            "evidence_quote": "Three specimens of each group were randomly chosen for scanning electron microscopy (SEM) analysis at 500× and 3000× magnification.",
+            "note": "Random selection is reported for the SEM subset, but the method of allocation of teeth to irrigation groups is not reported."
+          },
+          {
+            "domain": "operator and assessor blinding",
+            "rating": "high",
+            "evidence_quote": "",
+            "note": "Methods (contamination, irrigation, cementation, push-out testing, fracture-mode assessment, SEM and CFU counts), Results and Discussion were read; no operator or assessor masking/blinding or coded assessment procedure is described."
+          },
+          {
+            "domain": "appropriate statistical analysis",
+            "rating": "low",
+            "evidence_quote": "Data were obtained in MPa and statistically analyzed by one-way ANOVA and Dunnett’s T3 test (α=0.05)."
+          },
+          {
+            "domain": "conflict of interest / funding",
+            "rating": "some_concerns",
+            "evidence_quote": "The authors acknowledge FGM Produtos Odontológicos, Joinville, SC, Brazil for providing the resin-based materials and glass-fiber posts employed in the present study.",
+            "note": "In-kind commercial material support is disclosed; no explicit conflict-of-interest or independent-analysis statement is reported."
+          }
+        ],
+        "multiplier": 0.3
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / manufacturer funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "The authors acknowledge FGM Produtos Odontológicos, Joinville, SC, Brazil for providing the resin-based materials and glass-fiber posts employed in the present study.",
+          "note": "covered in Q_method"
+        },
+        {
+          "item": "clinical trial not prospectively registered",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not applicable to an in-vitro study"
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "covered in Q_method"
+        },
+        {
+          "item": "follow-up shorter than outcome plausibly requires",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "Samples were stored in distilled water at 37°C for 24 h.",
+          "note": "The stated bond-strength outcome is immediate laboratory adhesion, not clinical survival or long-term durability."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 20,
+      "band": "D",
+      "provisional": false,
+      "fact_fa": "این مطالعه آزمایشگاهی در دسته مواد (MATERIAL) امتیاز DES برابر ۲۰ و باند D (شواهد ضعیف) دارد.",
+      "interpretation_fa": "مطالعه روی دندان‌های کشیده‌شده نشان می‌دهد که CHX دو درصد در شرایط آزمایش هم آلودگی میکروبی را کاهش داده و هم استحکام باند پست فایبر را افزایش داده است. تعداد محدود نمونه‌های میکروبی و نبود ارزیابی طولانی‌مدت، تعمیم یافته‌ها به دوام بالینی پست و موفقیت درمان را محدود می‌کند."
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "MATERIAL",
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Does cleaning of post space before cementation of fiber reinforced post affect the push-out bond strength to resin cement?",
+        "authors": "Hajjaj MS, Alghamdi KA, Alshehri AA, Almusallam HA, Munshi NM, Alsulimani OA, Khouja NH, Alnowailaty YA, Alzahrani SJ",
+        "year": 2025,
+        "journal": "BMC Oral Health",
+        "doi": "10.1186/s12903-025-07483-0"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 85,
+        "anchor": "In-vitro with established push-out bond strength method, adequate specimen count and defined thermocycling",
+        "evidence_quote": "Despite these limitations, the push-out bond strength test remains a widely accepted and reliable method for evaluating post retention and ranking bonding performance of different treatments."
+      },
+      "q_method": {
+        "tool": "QUIN",
+        "domains": [
+          {
+            "domain": "clearly stated aims",
+            "rating": "low",
+            "evidence_quote": "Therefore, this study aimed to evaluate the effect of different cleaning agents on the push-out bond strength of fiber-reinforced posts cemented with self-adhesive resin cement."
+          },
+          {
+            "domain": "sample size justification",
+            "rating": "low",
+            "evidence_quote": "The effect size f was set at 0.3, with a significance level of α = 0.05 and a power of 80%, across seven test groups. This calculation yielded a total required sample size of 140 specimens."
+          },
+          {
+            "domain": "randomization / allocation of specimens",
+            "rating": "some_concerns",
+            "evidence_quote": "The teeth were randomly divided into seven groups (13 teeth per group) according to the cleaning methods:",
+            "note": "Random allocation reported but the method of sequence generation was not specified."
+          },
+          {
+            "domain": "operator and assessor blinding",
+            "rating": "high",
+            "evidence_quote": "",
+            "note": "Read Methods (ethical approval and teeth selection, root canal preparation, experimental groups, specimen preparation and mechanical testing, failure mode analysis, statistical analysis), Results and Discussion/limitations. Operators and single-operator standardization are described, but no masking, blinding, coded group identity or assessor concealment safeguard is stated."
+          },
+          {
+            "domain": "appropriate statistical analysis",
+            "rating": "some_concerns",
+            "evidence_quote": "Kruskal-Wallis test (non-parametric testing) was used to evaluate the push-out bond strength of fiber-reinforced post cemented with self-adhesive resin cement after using different post space cleaning methods, followed by nonparametric comparisons with control using Dunn Method.",
+            "note": "Methods explicitly treat two slices per tooth as independent: 'Each slice was treated as an independent specimen (n = 26 per group).' No tooth-level analysis or correction for within-tooth clustering appears in statistical analysis or results. This is the defined unit-of-analysis critical flaw under Step 3c; multiplier is 0.30."
+          },
+          {
+            "domain": "conflict of interest / funding",
+            "rating": "low",
+            "evidence_quote": "The authors declare no competing interests.",
+            "note": "The source also declares funding by KAU Endowment (WAQF) at King Abdulaziz University."
+          }
+        ],
+        "multiplier": 0.3
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / commercial manufacturer funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "This project was funded by KAU Endowment (WAQF) at King Abdulaziz University, Jeddah, Saudi Arabia.",
+          "note": "Academic funding; competing interests explicitly declared."
+        },
+        {
+          "item": "trial not prospectively registered",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "Not an RCT."
+        },
+        {
+          "item": "no sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "The sample size calculation was performed using G*Power 3.1.9.7 statistical software.",
+          "note": "26 slices per group from 13 teeth and a reported calculation; no separate penalty."
+        },
+        {
+          "item": "follow-up shorter than outcome plausibly requires",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "Laboratory push-out bond strength endpoint after specified thermocycling; no clinical survival-rate outcome assessed."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 26,
+      "band": "D",
+      "provisional": false,
+      "fact_fa": "این مطالعه در گروه شواهد مربوط به مواد (MATERIAL) امتیاز ۲۶ و رتبه D (شواهد ضعیف) را دارد.",
+      "interpretation_fa": "مقایسه آزمایشگاهی نشان می‌دهد که روش پاک‌سازی فضای پست بر استحکام باند اثر دارد. تحلیل دو برش از هر دندان به‌عنوان نمونه‌های مستقل، اعتبار مقایسه آماری را محدود می‌کند. این مطالعه برای مقایسه اولیه روش‌ها مفید است، اما دوام بالینی باند یا بقای رستوریشن را نشان نمی‌دهد."
+    }
+  ]
+}

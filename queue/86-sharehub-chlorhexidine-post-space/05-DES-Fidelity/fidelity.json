@@ -1,0 +1,240 @@
+[
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u7",
+        "claim_quote": "در مطالعه Aguirre و همکاران، پس از آماده‌سازی فضای پست در ۱۰ دندان، از داخل کانال نمونه میکروبی گرفته شد [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Two collections were performed for microbiological analysis: one before the use\nof the studied solution, showing positive microbiological culture in all cases; and another, after application for 3 minutes of 2%\nchlorhexidine solution.",
+        "source_ref": null,
+        "note": "The preceding abstract sentence gives ten teeth after intraradicular preparation."
+      },
+      {
+        "id": "u8",
+        "claim_quote": "کشت هر ۱۰ نمونه مثبت بود [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Two collections were performed for microbiological analysis: one before the use\nof the studied solution, showing positive microbiological culture in all cases; and another, after application for 3 minutes of 2%\nchlorhexidine solution.",
+        "source_ref": null
+      },
+      {
+        "id": "u9",
+        "claim_quote": "سپس فضای پست به مدت سه دقیقه با کلرهگزیدین ۲٪ ضدعفونی و با سالین شسته شد [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Two collections were performed for microbiological analysis: one before the use\nof the studied solution, showing positive microbiological culture in all cases; and another, after application for 3 minutes of 2%\nchlorhexidine solution.",
+        "source_ref": null,
+        "note": "Both actions are stated; Methods step 7 describes washing with sterile saline after the allotted time."
+      },
+      {
+        "id": "u10",
+        "claim_quote": "این بار کشت ۹ مورد از ۱۰ نمونه منفی بود [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The results showed the effectiveness of the solution in nine of ten cases, presenting negative results in\nmicrobial culture.",
+        "source_ref": null
+      },
+      {
+        "id": "u11",
+        "claim_quote": "این مطالعه بالینی کوچک نشان داد که ضدعفونی فضای پست قبل از سمان می‌تواند آلودگی قابل‌کشت را کاهش دهد [1].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "After the use of 2% chlorhexidine solution for three\nminutes before the intraradicular pin cementation, that is,\nbefore the second collection, the presence of\nmicroorganisms inside the intracanal root preparation was\nnegative in nine samples, according to Table 1.",
+        "source_ref": null
+      },
+      {
+        "id": "u22",
+        "claim_quote": "کلرهگزیدین ۲٪ پیش از سمان پست، در مطالعات موجود توانسته آلودگی میکروبی را کاهش دهد [1] [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "After the use of 2% chlorhexidine solution for three\nminutes before the intraradicular pin cementation, that is,\nbefore the second collection, the presence of\nmicroorganisms inside the intracanal root preparation was\nnegative in nine samples, according to Table 1.",
+        "source_ref": null
+      }
+    ],
+    "counts": {
+      "matches": 6,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 0
+    },
+    "assessable": 6,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "Further studies should be conducted to examine whether this solution would have the same bactericidal power in endodontically treated teeth with a history of previously treated pulp necrosis as well as teeth that have remained with temporary cement and/or crowns for more than one month before the prosthetic preparation.",
+    "fact_fa": "از ۶ ادعایی که منبع به آن پرداخته‌اند، ۶ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u2",
+        "claim_quote": "وقتی فضای پست را آماده می‌کنیم، احتمال آلوده شدن کانال به میکروب‌های بزاق وجود دارد [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The contamination of the root canal system with saliva has been identified as a potential cause of endodontic failure, especially when the gutta-percha is removed from the coronal and middle thirds, leaving only a remnant of 3-5 mm\n10\n\n,\n\n17\n.",
+        "source_ref": null,
+        "note": "The source explicitly identifies salivary contamination in the context of removing coronal and middle root filling; the claim states that risk."
+      },
+      {
+        "id": "u3",
+        "claim_quote": "آیا می‌توانیم قبل از سمان کردن پست، فضای کانال را با کلرهگزیدین ضدعفونی کنیم؟",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Unanswered question."
+      },
+      {
+        "id": "u4",
+        "claim_quote": "و آیا این کار روی باند سمان رزینی اثر منفی ندارد؟",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Unanswered question."
+      },
+      {
+        "id": "u14",
+        "claim_quote": "در مطالعه آزمایشگاهی Haragushiku (۲۰۱۵)، فضای پست دندان‌های اندوشده را به باکتری انتروکوکوس فکالیس آلوده کردند و اثر کلرهگزیدین، هیپوکلریت سدیم و آب مقطر را بررسی کردند [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Material and Methods Fifty-three endodontically treated root canals had post spaces of 11 mm in length prepared and contaminated with E. faecalis.",
+        "source_ref": null,
+        "note": "Both reported procedures match; the abstract and Methods also list CHX, NaOCl and distilled water as the evaluated irrigants."
+      },
+      {
+        "id": "u15",
+        "claim_quote": "کلرهگزیدین ۲٪ هم آلودگی میکروبی را کاهش داد و هم در مقایسه با دو گروه دیگر، استحکام باند فایبرپست بالاتری ایجاد کرد [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Conclusion CHX showed better results for the irrigation of contaminated root canals both in reducing the bacterial contamination and in improving the glass-fiber post bonding.",
+        "source_ref": null,
+        "note": "Both findings match; 2% CHX and the two comparators are specified in Methods, and Results explicitly reports the highest bond strength with CHX."
+      },
+      {
+        "id": "u16",
+        "claim_quote": "البته بخش میکروبی مطالعه فقط روی هشت دندان انجام شده بود [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "It should also be pointed out that only eight teeth were used for CFU evaluation.",
+        "source_ref": null
+      },
+      {
+        "id": "u22",
+        "claim_quote": "کلرهگزیدین ۲٪ پیش از سمان پست، در مطالعات موجود توانسته آلودگی میکروبی را کاهش دهد [1] [2].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Conclusion CHX showed better results for the irrigation of contaminated root canals both in reducing the bacterial contamination and in improving the glass-fiber post bonding.",
+        "source_ref": null,
+        "note": "Judged for this study only; the effectiveness of the CHX concentration used here is also reported in Methods and Results."
+      },
+      {
+        "id": "u23",
+        "claim_quote": "در سیستم‌های رزینی بررسی‌شده نیز، به استحکام باند آسیب نزده است [2] [3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "In the present study, 2% CHX has increased the bond strength.",
+        "source_ref": null,
+        "note": "The claim concerns absence of adverse effect in the tested system; the source reports an increase rather than a reduction. Other sources are outside this call."
+      },
+      {
+        "id": "u24",
+        "claim_quote": "البته این شواهد هنوز اثبات نمی‌کنند که ضدعفونی فضای پست به‌تنهایی از شکست درمان ریشه جلوگیری می‌کند.",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "The paper does not state whether post-space disinfection alone has been shown to prevent endodontic treatment failure; its discussion of contamination and general cleanliness does not establish or refute that specific evidentiary claim."
+      }
+    ],
+    "counts": {
+      "matches": 6,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 1,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 2
+    },
+    "assessable": 6,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "The bond-strength of the glass-fiber posts and resin cement to dentin was not negatively affected by the irrigation with NaOCl.",
+    "fact_fa": "از ۶ ادعایی که منبع به آن پرداخته‌اند، ۶ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u19",
+        "claim_quote": "در سال ۲۰۲۵، Hajjaj و همکاران روی ۹۱ پرمولر کشیده‌شده، هفت روش تمیز کردن فضای پست قبل از سمان فایبرپست با RelyX U200 را مقایسه کردند [3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Ninety-one human premolars underwent root canal treatment, post space preparation and were assigned to seven groups, each using a different cleaning method.",
+        "source_ref": null,
+        "note": "Methods specifies extracted lower premolars, seven cleaning groups and cementation with RelyX™ U200 Automix; the product is also named in Table 1."
+      },
+      {
+        "id": "u20",
+        "claim_quote": "استحکام باند پس از شست‌وشو با کلرهگزیدین ۲٪، حدود ۲۱٫۳ مگاپاسکال بود؛ درحالی‌که در گروه سالین حدود ۱۲٫۷ مگاپاسکال بود [3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The mean PBS ± Standard deviation of all groups, ranked from highest to lowest were; Phosphoric Acid 26.61 ± 7.22 MPa, Chlorohexidine 21.33 ± 5.54 MPa, Sodium Hypochlorite 17.77 ± 4.37 MPa, EDTA 16.76 ± 4.54 MPa, air-born particle abrasion 15.72 ± 4.61 MPa, Katana™ Cleaner 15.48 ± 4.06 MPa, and Control 12.73 ± 3.53 MPa.",
+        "source_ref": null,
+        "note": "Methods identifies CHX concentration as 2% and normal saline as the control."
+      },
+      {
+        "id": "u23",
+        "claim_quote": "در سیستم‌های رزینی بررسی‌شده نیز، به استحکام باند آسیب نزده است [2] [3].",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The control group exhibited the lowest PBS, and only phosphoric acid, Chlorohexidine and Sodium Hypochlorite demonstrated significantly higher PBS than control group.",
+        "source_ref": null,
+        "note": "The preceding unit identifies chlorhexidine; the result with the resin cement evaluated in this source shows no decrease."
+      },
+      {
+        "id": "u24",
+        "claim_quote": "البته این شواهد هنوز اثبات نمی‌کنند که ضدعفونی فضای پست به‌تنهایی از شکست درمان ریشه جلوگیری می‌کند.",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "The paper reports bond strength and failure modes, not prevention of endodontic treatment failure by post-space disinfection alone; it does not explicitly state the claimed limit of proof."
+      }
+    ],
+    "counts": {
+      "matches": 3,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 1,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 0
+    },
+    "assessable": 3,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "The simplest and most effective method for clinicians is acid etching the canal with 37% phosphoric acid.",
+    "fact_fa": "از ۳ ادعایی که منبع به آن پرداخته‌اند، ۳ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۱ جمله‌ی دیگر در منبع نیامده است.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  }
+]

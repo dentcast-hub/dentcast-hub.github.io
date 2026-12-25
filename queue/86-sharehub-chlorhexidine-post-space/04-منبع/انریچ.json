@@ -1,0 +1,88 @@
+[
+  {
+    "doi": "10.46875/jmd.v10i2.228",
+    "ft_tags": [
+      "decontamination"
+    ],
+    "new_tags": [],
+    "doc_class": "primary_research",
+    "off_topic": false,
+    "off_topic_reason": null,
+    "catalog_type_ok": true,
+    "suggested_type": null,
+    "text_quality": "good",
+    "facts": {
+      "population": "Patients with previously endodontically treated vital teeth selected for prefabricated post placement",
+      "intervention": "2% chlorhexidine for 3 minutes, followed by sterile saline wash",
+      "comparison": "Paired baseline culture before chlorhexidine",
+      "main_result": "All ten baseline cultures positive; nine of ten negative following CHX",
+      "sample_size": "10 teeth",
+      "limitations": "Needs testing in necrotic teeth and teeth with temporary restorations longer than a month",
+      "outcomes": [
+        "microbial culture positivity"
+      ]
+    },
+    "cites_dois": []
+  },
+  {
+    "doi": "10.1590/1678-775720150005",
+    "ft_tags": [
+      "decontamination",
+      "sodium-hypochlorite",
+      "push-out-bond-strength"
+    ],
+    "new_tags": [],
+    "doc_class": "primary_research",
+    "off_topic": false,
+    "off_topic_reason": null,
+    "catalog_type_ok": true,
+    "suggested_type": null,
+    "text_quality": "good",
+    "facts": {
+      "doi": "10.1590/1678-775720150005",
+      "population": "Extracted endodontically treated roots with post space and experimental bacterial contamination",
+      "intervention": "2% CHX irrigation",
+      "comparison": "NaOCl or distilled water; untreated microbiological control",
+      "main_result": "CHX effective in bacterial reduction at both contamination times and enhanced immediate post bonding",
+      "sample_size": "53 roots; 8 microbiological and 45 push-out (n=15 per group)",
+      "outcomes": [
+        "CFU/mL",
+        "push-out bond strength",
+        "SEM resin tags"
+      ]
+    },
+    "cites_dois": []
+  },
+  {
+    "doi": "10.1186/s12903-025-07483-0",
+    "ft_tags": [
+      "push-out-bond-strength",
+      "self-adhesive-resin-cement",
+      "thermocycling",
+      "sodium-hypochlorite"
+    ],
+    "new_tags": [],
+    "doc_class": "primary_research",
+    "off_topic": false,
+    "off_topic_reason": null,
+    "catalog_type_ok": true,
+    "suggested_type": null,
+    "text_quality": "good",
+    "facts": {
+      "doi": "10.1186/s12903-025-07483-0",
+      "year": 2025,
+      "journal": "BMC Oral Health",
+      "population": "Extracted human premolars treated endodontically and prepared for fiber post",
+      "intervention": "Seven post-space cleaning approaches before self-adhesive resin cementation",
+      "comparison": "Normal saline control",
+      "main_result": "CHX, phosphoric acid and NaOCl significantly higher PBS than saline control; CHX 21.33 MPa vs saline 12.73 MPa",
+      "sample_size": "91 human premolars in seven groups",
+      "funding_coi": "KAU Endowment funded; no competing interests declared",
+      "outcomes": [
+        "push-out bond strength",
+        "failure mode"
+      ]
+    },
+    "cites_dois": []
+  }
+]
