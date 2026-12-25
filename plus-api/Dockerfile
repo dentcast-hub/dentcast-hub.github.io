@@ -22,6 +22,8 @@ RUN npm run build
 
 # ---- runtime stage ---------------------------------------------------------
 FROM node:20-alpine AS runtime
+# Old M4A episodes need a bounded on-demand transcode for MP3 highlight downloads.
+RUN apk add --no-cache ffmpeg
 ENV NODE_ENV=production
 # The content index, pathway definitions, badge catalog and AI flashcards
 # index are baked in (see COPY below).

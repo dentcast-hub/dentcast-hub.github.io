@@ -9,6 +9,7 @@ import { isPlausibleContentId } from './highlights.js';
 import {
   resolveEpisodeAudio, httpRangeReader, cutMp3, buildClipTag, clipFileName, clock, ClipAudioError,
 } from '../services/clip-audio.js';
+import { cutM4aToMp3, httpM4aRangeReader, isM4aSource } from '../services/clip-m4a.js';
 
 /**
  * قطعه‌های صوتی — audio clips (migration 0064).
@@ -168,15 +169,18 @@ export async function clipRoutes(app: FastifyInstance): Promise<void> {
     const episode = await resolveEpisodeAudio(clip.content_id);
     if (!episode) return reply.code(404).send({ error: 'episode_audio_not_found' });
 
-    let cut;
+    let audio: Uint8Array;
     try {
-      cut = await cutMp3(httpRangeReader(episode.audio_url), Number(clip.start_s), Number(clip.end_s));
+      const start = Number(clip.start_s), end = Number(clip.end_s);
+      audio = isM4aSource(episode.audio_url)
+        ? await cutM4aToMp3(httpM4aRangeReader(episode.audio_url), start, end)
+        : (await cutMp3(httpRangeReader(episode.audio_url), start, end)).audio;
     } catch (err) {
       const code = err instanceof ClipAudioError ? err.code : 'source_unavailable';
       request.log.warn({ clip: clip.id, audio: episode.audio_url, code, err: (err as Error).message }, 'clip audio cut failed');
-      // Past the end of the file is the one case that is about the clip; the
-      // rest are about the source, which is ours to fix, not the reader's.
-      return reply.code(code === 'out_of_range' ? 422 : 502).send({ error: code });
+      // Past EOF is about the span; a busy encoder is retryable. Other
+      // errors are about the source, which is ours to fix, not the reader's.
+      return reply.code(code === 'out_of_range' ? 422 : code === 'conversion_busy' ? 429 : 502).send({ error: code });
     }
 
     const tag = buildClipTag({
@@ -184,7 +188,7 @@ export async function clipRoutes(app: FastifyInstance): Promise<void> {
       episodeTitle: episode.title,
       pageUrl: episode.page_url,
     });
-    const body = Buffer.concat([tag, cut.audio]);
+    const body = Buffer.concat([tag, audio]);
     const name = clipFileName(clip.content_id, Number(clip.start_s), Number(clip.end_s));
     reply.header('content-type', 'audio/mpeg');
     reply.header('content-length', String(body.length));
