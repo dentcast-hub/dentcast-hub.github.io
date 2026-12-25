@@ -398,6 +398,20 @@ describe('POST /admin/subscriptions/gift-never-tried', () => {
 });
 
 describe('admin KPIs', () => {
+  it('keeps unrelated guest clicks and signups separate, even when signups exceed clicks', async () => {
+    await app.inject({ method: 'POST', url: '/anon/event', payload: { event: 'workbench_button_anon_click', content_id: 'x' } });
+    await loginAs(app, '09121800001');
+    await loginAs(app, '09121800002');
+    const res = await app.inject({ method: 'GET', url: '/admin/kpis', headers: { authorization: basic } });
+    expect(res.statusCode).toBe(200);
+    expect(res.json().anonymous_demand).toEqual({ workbench_clicks: 1, total_signups: 2, conversion_pct_approx: null });
+    const page = await app.inject({ method: 'GET', url: '/admin', headers: { authorization: basic } });
+    expect(page.statusCode).toBe(200);
+    expect(page.body).toContain('کل ثبت‌نام‌ها: 2');
+    expect(page.body).toContain('نرخ تبدیل قابل محاسبه نیست');
+    expect(page.body).not.toContain('تبدیل تقریبی:');
+  });
+
   it('computes the six KPIs from activity + anon events', async () => {
     // an anonymous demand signal
     await app.inject({ method: 'POST', url: '/anon/event', payload: { event: 'workbench_button_anon_click', content_id: 'x' } });
@@ -412,6 +426,7 @@ describe('admin KPIs', () => {
 
     expect(k.anonymous_demand.workbench_clicks).toBe(1);
     expect(k.anonymous_demand.total_signups).toBe(1);
+    expect(k.anonymous_demand.conversion_pct_approx).toBeNull();
     // one signup activated within 48h -> 100%
     expect(k.activation_48h_pct.cohort).toBe(1);
     expect(k.activation_48h_pct.pct).toBe(100);

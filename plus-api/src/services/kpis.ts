@@ -6,9 +6,9 @@ import { SCORING_ACTIONS, CONSUMPTION_ACTIONS, scoreSelectSql } from './score.js
 /**
  * Founder KPIs 1-6 (spec section 7), computed from user_activity + anon_events.
  * Day boundaries are Asia/Tehran. Some measures are cohort-based (activation,
- * D1, D7) and some are last-7-day rates (depth, archive usage). Where a precise
- * link between an anonymous click and a signup is not possible (identity-free
- * anon_events), the conversion figure is an explicit approximation.
+ * D1, D7) and some are last-7-day rates (depth, archive usage). Anonymous
+ * workbench clicks and all signups are independent counts: identity-free
+ * anon_events cannot attribute signups to clicks or supply a conversion rate.
  */
 export interface Kpis {
   generated_at: string;
@@ -39,7 +39,7 @@ export async function computeKpis(): Promise<Kpis> {
   const tz = config.streakTimezone;
   const qual = Array.from(QUALIFYING_ACTIONS);
 
-  // KPI 1 - anonymous demand + (approx) conversion.
+  // KPI 1 - independent anonymous demand and registration counts.
   const anon = await pool.query<{ clicks: number }>(
     `select count(*)::int as clicks from anon_events where event = 'workbench_button_anon_click'`,
   );
@@ -153,7 +153,9 @@ export async function computeKpis(): Promise<Kpis> {
     anonymous_demand: {
       workbench_clicks: clicks,
       total_signups: totalSignups,
-      conversion_pct_approx: pct(totalSignups, clicks),
+      // Legacy API field: unavailable, not zero. Dividing all profiles by
+      // one unrelated anonymous click event count can exceed 100%.
+      conversion_pct_approx: null,
     },
     activation_48h_pct: { pct: pct(activated, actCohort), cohort: actCohort },
     d1_return_pct: { pct: pct(num(d1.rows[0]?.returned), num(d1.rows[0]?.cohort)), cohort: num(d1.rows[0]?.cohort) },
