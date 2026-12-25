@@ -1,0 +1,37 @@
+name: Temporary onboarding browser verification
+on:
+  push:
+    branches:
+      - 'test/onboarding-browser-*'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: plus-api/package-lock.json
+      - name: Install existing tooling
+        working-directory: plus-api
+        run: npm ci
+      - name: Run real Chrome against local fixture
+        working-directory: plus-api
+        run: |
+          export CHROME_BIN="$(command -v google-chrome || command -v google-chrome-stable)"
+          test -x "$CHROME_BIN"
+          "$CHROME_BIN" --version
+          node onboarding-browser.mjs
+      - name: Preserve verification report and screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: onboarding-browser-verification
+          path: onboarding-browser-artifacts/
+          if-no-files-found: warn
+          retention-days: 7
