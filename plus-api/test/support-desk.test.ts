@@ -1,5 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { buildServer } from '../src/server.js';
+import { chromium } from 'playwright';
 import { config } from '../src/config.js';
 import { resetRateLimits } from '../src/services/rate-limit.js';
 import { getTicket, messagesOf, replyToWaitingTicket, ticketQueue } from '../src/services/support.js';
@@ -75,11 +76,13 @@ describe('separate support desk', () => {
     expect(r.body).toContain('autocomplete="current-password"');
     expect(r.headers['cache-control']).toBe('no-store');
     expect(r.headers['x-robots-tag']).toContain('noindex');
+    expect(r.headers['referrer-policy']).toBe('same-origin');
     expect(r.headers['content-security-policy']).toContain("frame-ancestors 'none'");
     expect((await get(ROOT + '/tickets/' + ID, 'dcp_session=arbitrary')).statusCode).toBe(303);
     expect(ticketQueue).not.toHaveBeenCalled();
     expect((await post(ROOT + '/login', { username: 'support', password: 'bad' })).statusCode).toBe(401);
     expect((await post(ROOT + '/login', { username: 'support', password: PASS }, '', 'https://evil.example')).statusCode).toBe(403);
+    expect((await post(ROOT + '/login', { username: 'support', password: PASS }, '', 'null')).statusCode).toBe(403);
   });
   it('returns waiting tickets and the actual article link, but not account PII or unsafe HTML', async () => {
     const c = await signIn();
@@ -124,3 +127,22 @@ describe('separate support desk', () => {
     expect((await post(ROOT + '/login', { username: 'support', password: 'bad' })).statusCode).toBe(429);
   });
 });
+
+
+// Exercise a real HTML form, not a crafted app.inject request that supplies
+// Origin manually. The browser calculates Origin from Referrer-Policy.
+it.skipIf(process.env.SUPPORT_DESK_BROWSER_TEST !== '1')('signs in through a native browser form with the correct Origin', async () => {
+  const base = await app.listen({ host: '127.0.0.1', port: 0 });
+  const browser = await chromium.launch({ channel: 'chrome', headless: true });
+  try {
+    const page = await browser.newPage();
+    await page.goto(base + ROOT);
+    await page.locator('#password').fill(PASS);
+    const originCheck = page.waitForRequest(r => r.url() === base + ROOT + '/login' && r.method() === 'POST');
+    await page.getByRole('button', { name: 'ورود', exact: true }).click();
+    const req = await originCheck;
+    expect((await req.allHeaders()).origin).toBe(base);
+    await page.getByRole('heading', { name: 'در انتظار پاسخ (1)' }).waitFor();
+    expect(await page.locator('body').innerText()).toContain('زیر مطلب');
+  } finally { await browser.close(); }
+}, 30_000);
