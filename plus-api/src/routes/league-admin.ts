@@ -1,6 +1,7 @@
 import type { FastifyInstance } from 'fastify';
 import { pool } from '../db.js';
 import { requireAdmin } from '../middleware/basic-auth.js';
+import { requireSupportAdmin } from './admin-support-access.js';
 import { dayInTz } from '../services/time.js';
 import { leagueWeek, getTiers, groupIsValid } from '../services/league.js';
 import {
@@ -14,13 +15,13 @@ import {
  * self-tuning logic runs automatically; the admin watches and only intervenes
  * for abnormal situations.
  */
-export async function leagueAdminRoutes(app: FastifyInstance): Promise<void> {
+export async function leagueAdminRoutes(app: FastifyInstance, opts: { supportDesk?: boolean } = {}): Promise<void> {
   // onRequest, not preHandler: Fastify validates the body schema BEFORE
   // preHandler, so admin auth as a preHandler let an UNAUTHENTICATED POST with a
   // bad body get a 400 (revealing the route and its field names) instead of 401.
   // onRequest runs before validation — unauthorized is answered first. (admin.ts
   // already uses onRequest; this route was the outlier.)
-  app.addHook('onRequest', requireAdmin);
+  app.addHook('onRequest', opts.supportDesk ? requireSupportAdmin : requireAdmin);
 
   // GET /admin/league — the observability dashboard as JSON.
   app.get('/admin/league', async (_request, reply) => {

@@ -69,4 +69,18 @@ describe('support desk with real ticket records', () => {
     expect((await post(ROOT + '/tickets/' + id + '/reply', values, cookie)).statusCode).toBe(409);
     expect((await pool.query("select count(*)::int as n from ticket_messages where ticket_id=$1 and author='founder'", [id])).rows[0].n).toBe(0);
   });
+  it('delegation can publish only explicitly selected article messages, close and reopen', async () => {
+    const { id, cookie, values } = await prepare();
+    const headers = { cookie, origin: ORIGIN, 'x-support-csrf': values.csrf };
+    const reply = await app.inject({ method: 'POST', url: ROOT + '/admin/support/' + id + '/reply', headers, payload: {body: 'پاسخ از پیشخوان کامل'} });
+    expect(reply.statusCode).toBe(200);
+    const mid = reply.json().message.id;
+    const publish = await app.inject({ method: 'POST', url: ROOT + '/admin/support/messages/' + mid + '/publish', headers, payload: {public:true} });
+    expect(publish.statusCode).toBe(200);
+    const rows = await pool.query('select author,is_public from ticket_messages where ticket_id=$1 order by created_at,id', [id]);
+    expect(rows.rows).toEqual([{author:'user',is_public:false},{author:'founder',is_public:true}]);
+    expect((await app.inject({method:'POST',url:ROOT+'/admin/support/'+id+'/close',headers})).statusCode).toBe(200);
+    expect((await app.inject({method:'POST',url:ROOT+'/admin/support/'+id+'/reopen',headers})).statusCode).toBe(200);
+  });
+
 });

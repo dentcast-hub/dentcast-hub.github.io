@@ -165,7 +165,7 @@ variables** on the container:
 | `OUTBOUND_TIMEOUT_MS` | `10000` (optional; hard timeout per notification send) |
 | `ADMIN_USER` | `founder` |
 | `ADMIN_PASSWORD` | (a strong secret) |
-| `SUPPORT_DESK_PASSWORD` | Optional separate random password (24–256 characters); enables only `/support-desk`, never the founder admin. Leave unset to disable. |
+| `SUPPORT_DESK_PASSWORD` | Optional separate random password (24–256 characters); enables scoped `/support-desk` and its delegated admin view, never the founder admin. Leave unset to disable. |
 | `STREAK_TIMEZONE` | `Asia/Tehran` |
 | `CONTENT_INDEX_PATH` | leave unset — baked into the image at `/app/content-index.json` |
 | `PATHWAYS_PATH` | leave unset — baked into the image at `/app/pathways.json` |
@@ -512,7 +512,24 @@ from ADMIN_PASSWORD**. Do not put it in GitHub or chat. Visit
 and that password through a private browser credential form. The desk lists
 unanswered tickets first (article discussions before general tickets), links
 to the existing article, displays the thread without phone/account fields,
-and sends only a private reply after explicit submission. It cannot publish,
-close/reopen, change subscriptions, or access other admin routes. Rotating or
-removing the separate password revokes sessions, which expire after seven
-days. The feature makes no database schema changes.
+and sends a private reply after explicit submission. The link «پیشخوان کامل
+پشتیبانی» opens the same seven-group admin interface at
+`/support-desk/admin`. The founder's original Basic-auth `/admin` is unchanged.
+
+- Green: read reports, members, tickets, payment status, certificates, content.
+- Yellow: individual support replies, explicit per-message public/private,
+  close/reopen, DES/challenge/exam workflows, badges without money, streak
+  repair, content refresh, individual notices, clinic/footer and reversible
+  Spot settings. Confirm individual actions with the founder as appropriate.
+- Red: money/subscriptions/discounts, certificate issue/revoke and draw,
+  broadcasts and batch alerts, emergency publication and media upload, league
+  overrides and infrastructure jobs. Read existing reports only; mutation
+  requires the founder's original admin. A new endpoint starts denied until
+  explicitly reviewed. The badge route separately rejects discount fields.
+
+All delegated mutations require a signed session, first-party Origin and
+session-bound CSRF header. Permissions are checked before route validation,
+not merely hidden in HTML. The original small desk remains available.
+Rotate the support password before expanding access. Removing/rotating it
+revokes sessions, which expire after seven days. No database migration
+is required.
