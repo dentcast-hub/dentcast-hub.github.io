@@ -650,7 +650,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 75,
+   "count": 76,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -726,7 +726,8 @@
     "sharehub/share-81",
     "sharehub/share-82",
     "sharehub/share-83",
-    "sharehub/share-84"
+    "sharehub/share-84",
+    "sharehub/share-85"
    ]
   },
   {
@@ -1408,7 +1409,7 @@
    "co_tags": [
     "#Laminate_Veneer"
    ],
-   "count": 38,
+   "count": 39,
    "content_ids": [
     "episodes/episode-9",
     "episodes/episode-19",
@@ -1447,7 +1448,8 @@
     "sharehub/share-60",
     "insight/insight-124",
     "sharehub/share-77",
-    "sharehub/share-81"
+    "sharehub/share-81",
+    "sharehub/share-85"
    ]
   },
   {
@@ -2768,6 +2770,47 @@
    ]
   },
   {
+   "key": "دندان_اندوشده",
+   "tag": "#دندان_اندوشده",
+   "domain": null,
+   "words": 2,
+   "definition": "دندانی که درمان ریشه شده و بازسازی می‌خواهد.",
+   "use_when": "مقاله بازسازیِ دندان اندوشده را تعیین کند.",
+   "aliases": [
+    "endodontically treated teeth",
+    "دندان اندو شده",
+    "دندان عصب کشی شده",
+    "endodontically treated tooth",
+    "ett",
+    "دندان درمان ریشه شده"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 20,
+   "content_ids": [
+    "episodes/episode-40",
+    "episodes/episode-41",
+    "episodes/episode-47",
+    "episodes/episode-122-3",
+    "insight/insight-4",
+    "insight/insight-39",
+    "dentai/dentai-27",
+    "chairside/chairside-28",
+    "insight/insight-64",
+    "sharehub/share-18",
+    "dentai/dentai-33",
+    "notecast/episode-41",
+    "insight/insight-76",
+    "insight/insight-84",
+    "sharehub/share-30",
+    "chairside/chairside-68",
+    "chairside/chairside-70",
+    "sharehub/share-69",
+    "notecast/episode-47",
+    "sharehub/share-85"
+   ]
+  },
+  {
    "key": "پروتز_متحرک",
    "tag": "#پروتز_متحرک",
    "domain": null,
@@ -2855,46 +2898,6 @@
     "dentai/dentai-29",
     "insight/insight-84",
     "sharehub/share-32"
-   ]
-  },
-  {
-   "key": "دندان_اندوشده",
-   "tag": "#دندان_اندوشده",
-   "domain": null,
-   "words": 2,
-   "definition": "دندانی که درمان ریشه شده و بازسازی می‌خواهد.",
-   "use_when": "مقاله بازسازیِ دندان اندوشده را تعیین کند.",
-   "aliases": [
-    "endodontically treated teeth",
-    "دندان اندو شده",
-    "دندان عصب کشی شده",
-    "endodontically treated tooth",
-    "ett",
-    "دندان درمان ریشه شده"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 19,
-   "content_ids": [
-    "episodes/episode-40",
-    "episodes/episode-41",
-    "episodes/episode-47",
-    "episodes/episode-122-3",
-    "insight/insight-4",
-    "insight/insight-39",
-    "dentai/dentai-27",
-    "chairside/chairside-28",
-    "insight/insight-64",
-    "sharehub/share-18",
-    "dentai/dentai-33",
-    "notecast/episode-41",
-    "insight/insight-76",
-    "insight/insight-84",
-    "sharehub/share-30",
-    "chairside/chairside-68",
-    "chairside/chairside-70",
-    "sharehub/share-69",
-    "notecast/episode-47"
    ]
   },
   {
@@ -4716,6 +4719,41 @@
    ]
   },
   {
+   "key": "تراش_لمینیت",
+   "tag": "#تراش_لمینیت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "آماده‌سازی دندان برای لمینت — حفظ مینا، فضا، مسیر نشست.",
+   "use_when": "مقاله اصولِ تراش لمینت را بدهد.",
+   "aliases": [
+    "تراش ونیر",
+    "veneer preparation",
+    "پرپ لمینت",
+    "تراش برای لمینت",
+    "تراش لمینت",
+    "laminate preparation",
+    "veneer prep",
+    "پرپ ونیر",
+    "تراش لامینیت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 11,
+   "content_ids": [
+    "episodes/episode-37",
+    "episodes/episode-38",
+    "dentai/dentai-10",
+    "sharehub/share-8",
+    "notecast/episode-37",
+    "notecast/episode-38",
+    "chairside/chairside-35",
+    "sharehub/share-27",
+    "insight/insight-124",
+    "sharehub/share-77",
+    "sharehub/share-85"
+   ]
+  },
+  {
    "key": "حضور_آنلاین_دندانپزشک",
    "tag": "#حضور_آنلاین_دندانپزشک",
    "domain": "web",
@@ -5172,40 +5210,6 @@
    ]
   },
   {
-   "key": "تراش_لمینیت",
-   "tag": "#تراش_لمینیت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "آماده‌سازی دندان برای لمینت — حفظ مینا، فضا، مسیر نشست.",
-   "use_when": "مقاله اصولِ تراش لمینت را بدهد.",
-   "aliases": [
-    "تراش ونیر",
-    "veneer preparation",
-    "پرپ لمینت",
-    "تراش برای لمینت",
-    "تراش لمینت",
-    "laminate preparation",
-    "veneer prep",
-    "پرپ ونیر",
-    "تراش لامینیت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 10,
-   "content_ids": [
-    "episodes/episode-37",
-    "episodes/episode-38",
-    "dentai/dentai-10",
-    "sharehub/share-8",
-    "notecast/episode-37",
-    "notecast/episode-38",
-    "chairside/chairside-35",
-    "sharehub/share-27",
-    "insight/insight-124",
-    "sharehub/share-77"
-   ]
-  },
-  {
    "key": "زمان_لود_ایمپلنت",
    "tag": "#زمان_لود_ایمپلنت",
    "domain": "clinical",
@@ -5393,6 +5397,37 @@
     "chairside/chairside-52",
     "insight/insight-114",
     "sharehub/share-80"
+   ]
+  },
+  {
+   "key": "ids",
+   "tag": "#IDS",
+   "domain": null,
+   "words": 1,
+   "definition": "Immediate Dentin Sealing — باند زدنِ عاج بلافاصله پس از تراش.",
+   "use_when": "مقاله IDS را تجویز یا ارزیابی کند.",
+   "aliases": [
+    "immediate dentin sealing",
+    "سیل فوری عاج",
+    "آی دی اس",
+    "ایمیدیت دنتین سیلینگ",
+    "سیل کردن فوری عاج"
+   ],
+   "variants": [
+    "#Immediate_Dentin_Sealing"
+   ],
+   "co_tags": [],
+   "count": 9,
+   "content_ids": [
+    "episodes/episode-6",
+    "notecast/episode-6",
+    "notecast/episode-7",
+    "dentai/dentai-17",
+    "dentai/dentai-19",
+    "dentai/dentai-20",
+    "dentai/dentai-30",
+    "sharehub/share-22",
+    "sharehub/share-85"
    ]
   },
   {
@@ -5609,6 +5644,35 @@
    ]
   },
   {
+   "key": "حفظ_مینا",
+   "tag": "#حفظ_مینا",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "باقی گذاشتنِ حداکثریِ مینا برای باندِ پایدار.",
+   "use_when": "مقاله حفظ مینا را اصلِ حاکم بداند.",
+   "aliases": [
+    "enamel preservation",
+    "حفظ انامل",
+    "نگه داشتن مینا",
+    "enamel conservation",
+    "preserving enamel"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 9,
+   "content_ids": [
+    "sharehub/share-8",
+    "notecast/episode-38",
+    "chairside/chairside-35",
+    "insight/insight-79",
+    "dentcast-plus/video-15",
+    "insight/insight-121",
+    "sharehub/share-60",
+    "sharehub/share-77",
+    "sharehub/share-85"
+   ]
+  },
+  {
    "key": "زیرکونیا_مونولیتیک",
    "tag": "#زیرکونیا_مونولیتیک",
    "domain": null,
@@ -5773,36 +5837,6 @@
     "metanotes/meta-8",
     "insight/insight-48",
     "chairside/chairside-38"
-   ]
-  },
-  {
-   "key": "ids",
-   "tag": "#IDS",
-   "domain": null,
-   "words": 1,
-   "definition": "Immediate Dentin Sealing — باند زدنِ عاج بلافاصله پس از تراش.",
-   "use_when": "مقاله IDS را تجویز یا ارزیابی کند.",
-   "aliases": [
-    "immediate dentin sealing",
-    "سیل فوری عاج",
-    "آی دی اس",
-    "ایمیدیت دنتین سیلینگ",
-    "سیل کردن فوری عاج"
-   ],
-   "variants": [
-    "#Immediate_Dentin_Sealing"
-   ],
-   "co_tags": [],
-   "count": 8,
-   "content_ids": [
-    "episodes/episode-6",
-    "notecast/episode-6",
-    "notecast/episode-7",
-    "dentai/dentai-17",
-    "dentai/dentai-19",
-    "dentai/dentai-20",
-    "dentai/dentai-30",
-    "sharehub/share-22"
    ]
   },
   {
@@ -6074,34 +6108,6 @@
     "plak-sefr/plak1-6",
     "plak-sefr/plak1-15",
     "plak-sefr/plak1-16"
-   ]
-  },
-  {
-   "key": "حفظ_مینا",
-   "tag": "#حفظ_مینا",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "باقی گذاشتنِ حداکثریِ مینا برای باندِ پایدار.",
-   "use_when": "مقاله حفظ مینا را اصلِ حاکم بداند.",
-   "aliases": [
-    "enamel preservation",
-    "حفظ انامل",
-    "نگه داشتن مینا",
-    "enamel conservation",
-    "preserving enamel"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 8,
-   "content_ids": [
-    "sharehub/share-8",
-    "notecast/episode-38",
-    "chairside/chairside-35",
-    "insight/insight-79",
-    "dentcast-plus/video-15",
-    "insight/insight-121",
-    "sharehub/share-60",
-    "sharehub/share-77"
    ]
   },
   {
@@ -9092,6 +9098,32 @@
    ]
   },
   {
+   "key": "موک_آپ",
+   "tag": "#موک_آپ",
+   "domain": null,
+   "words": 2,
+   "definition": "ماک‌آپ به‌عنوان راهنمای تراش.",
+   "use_when": "مقاله تراشِ ماک‌آپ‌محور را شرح دهد.",
+   "aliases": [
+    "mock up",
+    "mockup",
+    "mock-up driven",
+    "ماکاپ",
+    "ماک آپ",
+    "موکاپ"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "episodes/episode-38",
+    "notecast/episode-38",
+    "insight/insight-71",
+    "sharehub/share-27",
+    "sharehub/share-85"
+   ]
+  },
+  {
    "key": "نخ_زیرلثه",
    "tag": "#نخ_زیرلثه",
    "domain": "clinical",
@@ -10954,31 +10986,6 @@
     "insight/insight-41",
     "insight/insight-45",
     "chairside/chairside-77"
-   ]
-  },
-  {
-   "key": "موک_آپ",
-   "tag": "#موک_آپ",
-   "domain": null,
-   "words": 2,
-   "definition": "ماک‌آپ به‌عنوان راهنمای تراش.",
-   "use_when": "مقاله تراشِ ماک‌آپ‌محور را شرح دهد.",
-   "aliases": [
-    "mock up",
-    "mockup",
-    "mock-up driven",
-    "ماکاپ",
-    "ماک آپ",
-    "موکاپ"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "episodes/episode-38",
-    "notecast/episode-38",
-    "insight/insight-71",
-    "sharehub/share-27"
    ]
   },
   {
@@ -13255,6 +13262,28 @@
     "insight/insight-66",
     "chairside/chairside-41",
     "chairside/chairside-82"
+   ]
+  },
+  {
+   "key": "کنترل_عمق",
+   "tag": "#کنترل_عمق",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "دانستنِ عددی که تا آن می‌شود جلو رفت.",
+   "use_when": "مقاله عددی برای عمقِ ایمن بدهد.",
+   "aliases": [
+    "depth control",
+    "عمق تراش",
+    "safe zone",
+    "ناحیه ایمن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "insight/insight-17",
+    "insight/insight-41",
+    "sharehub/share-85"
    ]
   },
   {
@@ -16623,27 +16652,6 @@
    "content_ids": [
     "insight/insight-34",
     "insight/insight-75"
-   ]
-  },
-  {
-   "key": "کنترل_عمق",
-   "tag": "#کنترل_عمق",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "دانستنِ عددی که تا آن می‌شود جلو رفت.",
-   "use_when": "مقاله عددی برای عمقِ ایمن بدهد.",
-   "aliases": [
-    "depth control",
-    "عمق تراش",
-    "safe zone",
-    "ناحیه ایمن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "insight/insight-17",
-    "insight/insight-41"
    ]
   },
   {
