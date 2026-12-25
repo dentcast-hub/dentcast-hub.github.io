@@ -13,11 +13,11 @@ const ORIGINS = new Set(['https://api.dentcast.org', 'https://api.dentcast.ir'])
 const escape = (x: unknown) => String(x ?? '').replace(/[&<>"']/g, ch =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]!);
 const hash = (x: string) => createHash('sha256').update(x).digest();
-const equals = (a: string, b: string) => timingSafeEqual(hash(a), hash(b));
+export const equals = (a: string, b: string) => timingSafeEqual(hash(a), hash(b));
 
 // Separate secret, no fallback to the founder's password. Unconfigured means
 // the entire desk is disabled. Rotation also invalidates every existing cookie.
-function password(): string | null {
+export function password(): string | null {
   const pw = process.env.SUPPORT_DESK_PASSWORD ?? '';
   return pw.length >= 24 && pw.length <= 256 && !equals(pw, config.admin.password) ? pw : null;
 }
@@ -28,7 +28,7 @@ function newSession(pw: string) {
   const value = `${Math.floor(Date.now() / 1000) + TTL}.${randomBytes(24).toString('base64url')}`;
   return `${value}.${mac(value, pw)}`;
 }
-function session(request: FastifyRequest, pw: string): string | null {
+export function session(request: FastifyRequest, pw: string): string | null {
   const token = request.cookies[COOKIE] ?? '';
   const [expires, nonce, sig, extra] = token.split('.');
   if (extra !== undefined || !/^\d{10}$/.test(expires ?? '') ||
@@ -37,8 +37,8 @@ function session(request: FastifyRequest, pw: string): string | null {
   if (+expires <= now || +expires > now + TTL) return null;
   return equals(sig, mac(`${expires}.${nonce}`, pw)) ? token : null;
 }
-const csrf = (token: string, pw: string) => mac('csrf:' + token, pw);
-function sameOrigin(request: FastifyRequest) {
+export const csrf = (token: string, pw: string) => mac('csrf:' + token, pw);
+export function sameOrigin(request: FastifyRequest) {
   const origin = request.headers.origin ?? '';
   return ORIGINS.has(origin) || (!config.isProd && /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin));
 }
@@ -54,7 +54,7 @@ function html(reply: FastifyReply, title: string, body: string, status = 200) {
 </style><main><h1>${escape(title)}</h1>${body}</main></html>`);
 }
 function login(reply: FastifyReply, error = '', status = 200) {
-  return html(reply, 'صندوق پشتیبانی دنت‌کست', `<section><p>ورود اختصاصی پشتیبانی (بدون دسترسی به بخش‌های مدیریتی دیگر)</p>
+  return html(reply, 'صندوق پشتیبانی دنت‌کست', `<section><p>ورود اختصاصی پشتیبانی با سطح دسترسی محدود</p>
   ${error ? '<p class="error">' + escape(error) + '</p>' : ''}
   <form method="post" action="${ROOT}/login">
   <label for="username">نام کاربری</label><input id="username" name="username" autocomplete="username" value="support" required>
@@ -75,7 +75,7 @@ function article(id: string | null) {
   } catch { return { title: info?.title ?? id, url: null }; }
 }
 function nav(token: string, pw: string) {
-  return `<nav><a href="${ROOT}">صندوق تیکت‌ها</a><form method="post" action="${ROOT}/logout">
+  return `<nav><a href="${ROOT}">صندوق تیکت‌ها</a> · <a href="/support-desk/admin">پیشخوان کامل پشتیبانی</a><form method="post" action="${ROOT}/logout">
     <input type="hidden" name="csrf" value="${csrf(token, pw)}"><button type="submit">خروج</button></form></nav>`;
 }
 function form(request: FastifyRequest) {

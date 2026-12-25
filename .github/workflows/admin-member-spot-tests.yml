@@ -40,5 +40,5 @@ jobs:
       - name: Support desk authentication, privacy and article reply checks
         env:
           SUPPORT_DESK_BROWSER_TEST: '1'
-        run: npm test -- test/support-desk.test.ts test/support-desk-integration.test.ts test/article-threads.test.ts test/support.test.ts
+        run: npm test -- test/support-admin.test.ts test/support-desk.test.ts test/support-desk-integration.test.ts test/article-threads.test.ts test/support.test.ts
         working-directory: plus-api

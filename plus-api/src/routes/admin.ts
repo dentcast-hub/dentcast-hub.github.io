@@ -5,6 +5,7 @@ import { adminQuickPublishRoutes, renderQuickPublish } from './admin-quick-publi
 import { adminCabinetFulltextRoutes } from './cabinet.js';
 import type { FastifyInstance, FastifyReply } from 'fastify';
 import { requireAdmin } from '../middleware/basic-auth.js';
+import { requireSupportAdmin, supportAdminPage } from './admin-support-access.js';
 import { refreshOnce, contentStatus } from '../content-refresh.js';
 import { computeKpis, type Kpis } from '../services/kpis.js';
 import { holderNameFrom, holderNameMessageFa } from '../services/holder-name.js';
@@ -4550,13 +4551,13 @@ ${renderQuickPublish()}
 </body></html>`;
 }
 
-export async function adminRoutes(app: FastifyInstance): Promise<void> {
+export async function adminRoutes(app: FastifyInstance, opts: { supportDesk?: boolean } = {}): Promise<void> {
   // onRequest, not preHandler: Fastify validates a body BEFORE preHandler
   // runs, so with the hook one step later an anonymous caller sending a
   // malformed body got a 400 that names the fields the route wants — and had
   // the body parsed and validated on the way. At onRequest nothing about an
   // unauthenticated request is read but its Authorization header.
-  app.addHook('onRequest', requireAdmin);
+  app.addHook('onRequest', opts.supportDesk ? requireSupportAdmin : requireAdmin);
   await app.register(adminMemberSpotRoutes);
   await app.register(adminQuickPublishRoutes);
   await app.register(adminCabinetFulltextRoutes);
@@ -4566,14 +4567,15 @@ export async function adminRoutes(app: FastifyInstance): Promise<void> {
     return reply.send(kpis);
   });
 
-  app.get('/admin', async (_request, reply) => {
+  app.get('/admin', async (request, reply) => {
     const kpis = await computeKpis();
     const grantable = grantableBadges().map((b) => ({ key: b.key, title_fa: b.title_fa }));
-    return reply.type('text/html; charset=utf-8').send(renderHtml(kpis, grantable, {
+    const page = renderHtml(kpis, grantable, {
       percent: config.bankTransfer.studentDiscountPercent,
       months: config.bankTransfer.studentMonths,
       prices: config.payments.planPricesRial,
-    }));
+    });
+    return reply.type('text/html; charset=utf-8').send(opts.supportDesk ? supportAdminPage(page, request, reply) : page);
   });
 
   // GET /admin/spot/stats?from=&to=&group_by=day|week|month - the read path for
@@ -5843,6 +5845,9 @@ export async function adminRoutes(app: FastifyInstance): Promise<void> {
       user?: string; phone?: string; badge: string; note?: string;
       discount_percent?: number; discount_days?: number;
     };
+    if (opts.supportDesk && (body.discount_percent !== undefined || body.discount_days !== undefined)) {
+      return reply.code(403).send({ error: 'founder_only', message: 'تخفیف فقط در پنل اصلی قابل ثبت است.' });
+    }
     const who = await resolveUser(pick(body), reply);
     if (!who) return reply;
     try {

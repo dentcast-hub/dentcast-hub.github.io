@@ -165,6 +165,8 @@ export async function buildServer(): Promise<FastifyInstance> {
   await app.register(supportRoutes);
   await app.register(supportDeskRoutes);
   await app.register(adminRoutes);
+  await app.register(adminRoutes, { prefix: '/support-desk', supportDesk: true });
+  await app.register(leagueAdminRoutes, { prefix: '/support-desk', supportDesk: true });
   await app.register(spotRoutes);
   await app.register(pushRoutes);
   await app.register(payRoutes);
