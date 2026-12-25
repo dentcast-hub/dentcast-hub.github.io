@@ -12,8 +12,8 @@
     "hash": "6cddfb4bade90d11"
   },
   "/dc-nav.js": {
-    "v": 389,
-    "hash": "0d4130a9404ec5d2"
+    "v": 390,
+    "hash": "261c4729b8613c6f"
   },
   "/dc-theme.css": {
     "v": 30,
@@ -64,8 +64,8 @@
     "hash": "e6799994fc43305a"
   },
   "/plus/js/dashboard-page.js": {
-    "v": 134,
-    "hash": "7fc8b8c1ba9d96a6"
+    "v": 135,
+    "hash": "d2ee6f996d709875"
   },
   "/plus/js/desboard-page.js": {
     "v": 52,
@@ -128,16 +128,16 @@
     "hash": "72d9c95fe8be7fde"
   },
   "/plus/plus.css": {
-    "v": 70,
-    "hash": "b10a5a624e723b24"
+    "v": 71,
+    "hash": "bcdb2c56a45890e6"
   },
   "dc-nav.js:V": {
-    "v": 342,
-    "hash": "2374f36655505754"
+    "v": 343,
+    "hash": "f5e340c1e213fd28"
   },
   "modules:M": {
-    "v": 284,
-    "hash": "6c5c5337f1f3eb4e"
+    "v": 285,
+    "hash": "3f00f6762c0f559f"
   },
   "spot.js:SPOT_V": {
     "v": 107,

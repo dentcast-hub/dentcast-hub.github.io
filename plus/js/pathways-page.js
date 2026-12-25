@@ -2,14 +2,14 @@
 // visitors are asked to sign in; every signed-in reader gets the real catalog
 // (pathways.js), where a free reader finds the pathway that is open to
 // everybody live and the rest locked.
-import { el } from './util.js?v=284';
-import { premiumCta, lapsedNote, guestPremiumExtras, unreachableGate } from './premium-cta.js?v=284';
-import { currentUser, meStatus } from './api.js?v=284';
-import { openLoginModal } from './login-modal.js?v=284';
-import { renderPathwaysList } from './pathways.js?v=284';
-import { openPathways } from './pathway-showcase.js?v=284';
-import { registerSW } from './pwa.js?v=284';
-import { wirePageBack } from './page-back.js?v=284';
+import { el } from './util.js?v=285';
+import { premiumCta, lapsedNote, guestPremiumExtras, unreachableGate } from './premium-cta.js?v=285';
+import { currentUser, meStatus } from './api.js?v=285';
+import { openLoginModal } from './login-modal.js?v=285';
+import { renderPathwaysList } from './pathways.js?v=285';
+import { openPathways } from './pathway-showcase.js?v=285';
+import { registerSW } from './pwa.js?v=285';
+import { wirePageBack } from './page-back.js?v=285';
 
 function comingSoonGate(root, me) {
   root.replaceChildren(el('div', { class: 'dcp-gate' }, [
