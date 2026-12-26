@@ -5774,6 +5774,91 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
 }
   </style>
   <script>/* PWA: park beforeinstallprompt for the deferred /dc-nav.js (window.__dcBip) */addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__dcBip=e;});</script>
+
+  <style id="dcMobileEditorial">
+/* Mobile editorial skin — studio, archive and premium only. Keep the
+   sponsor reservation, desktop shell, patient scrollytelling and JS intact. */
+@media (max-width:1023px){
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:20px;padding:17px 16px 13px;background:linear-gradient(145deg,#102b43,#183c53);color:#fff;margin:0 0 12px;box-shadow:0 8px 24px #102f491c}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero::before{content:"";position:absolute;inset:auto -80px -100px auto;width:250px;height:250px;border:1px solid #efd19429;border-radius:50%;box-shadow:0 0 0 24px #efd1940a,0 0 0 48px #efd19408;z-index:-1;pointer-events:none}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-kicker{display:flex;align-items:center;gap:7px;color:#c7d6df;font-size:.75rem;font-weight:650;margin-bottom:3px}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-kicker::before{content:"D";display:grid;place-items:center;line-height:1;width:17px;height:17px;background:#dbbc7c;border-radius:5px;font-weight:900;color:#18344c;font-size:11px}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-identity-card{padding:0!important;margin:0 0 11px!important;text-align:right!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-identity-main{font-size:clamp(1.25rem,5.25vw,1.55rem)!important;line-height:1.55!important;color:white!important;font-weight:850!important;text-align:right!important;white-space:normal!important;margin:0!important;letter-spacing:0!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-shimmer-word{color:#f0d39a!important;-webkit-text-fill-color:#f0d39a!important;background:none!important;animation:none!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-exa-search{min-height:44px!important;height:auto!important;padding:7px 10px!important;margin:0 0 6px!important;background:#fff!important;border:1px solid #fff!important;border-radius:11px!important;gap:7px!important;box-shadow:none!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-exa-search-ph{font-size:.75rem!important;color:#52687a!important;min-width:0}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-exa-search .dc-svg-icon{color:#31536a!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-exa-search-go{background:#17394e!important;color:#fff!important;border-radius:8px!important;font-size:.75rem!important;padding:4px 10px!important;white-space:nowrap}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-exa-pop{color:#c7d6df!important;margin:5px 0 4px!important;font-size:0!important;justify-content:flex-start!important;gap:4px!important;flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;white-space:nowrap!important;height:auto!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-exa-pop::before{font-size:.72rem!important;color:#c7d6df!important;flex:none;margin-inline-end:2px!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-exa-pop a{display:inline-block;flex:none;font-size:.72rem!important;color:white!important;background:#ffffff13;border:1px solid #ffffff25;border-radius:7px;padding:3px 6px!important;text-decoration:none;white-space:nowrap}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .hero-stats{margin:8px 0 0!important;padding:10px 0 0!important;gap:3px!important;border:0!important;border-top:1px solid #ffffff29!important;height:auto!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .hero-stat{justify-content:flex-start!important;padding:0 3px!important;min-width:0!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .hero-stat::before,
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .hero-stat::after{display:none}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .hero-stat+.hero-stat{border-inline-start:1px solid #ffffff29}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .hero-stat .v{font-size:clamp(1.45rem,6vw,1.75rem)!important;font-weight:800!important;line-height:1.2!important;color:#fff!important;margin:0!important;min-height:1.2em}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .hero-stat .k{font-size:.75rem!important;font-weight:500;line-height:1.4!important;margin:4px 0 0!important;color:#d0dce5!important;text-align:center!important;white-space:normal!important;min-height:2.8em;letter-spacing:0}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-home-hero{background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:17px!important;padding:12px 13px 10px!important;box-shadow:none!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-home-hero-top{gap:12px}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-home-hero-cover{width:69px;height:69px;border-radius:13px;object-fit:cover}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-home-hero-badge{background:var(--cs-blue-wash)!important;color:var(--txt)!important;border:0!important;border-radius:7px!important;font-size:.75rem!important;padding:2px 7px!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-home-hero-title{font-size:1rem!important;line-height:1.5!important;font-weight:800!important;color:var(--txt)!important;white-space:normal!important;overflow-wrap:anywhere;direction:ltr;text-align:left!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-home-hero-row{margin-top:9px!important;padding-top:8px!important;border-top:1px solid var(--border2)}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-home-hero-play{min-width:44px;min-height:44px;border-radius:12px!important;background:#163b54!important;color:#fff!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-home-hero-cta{font-size:.78rem;color:var(--txt2)}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body :is(#panel-studio,#panel-sharehub,#panel-premium) .dc-home-sec-label{font-size:1.2rem!important;line-height:1.55;font-weight:800!important;letter-spacing:0}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{border:1px solid var(--border)!important;background:var(--surface)!important;border-radius:14px!important;min-height:70px!important;padding-block:9px!important;padding-inline-start:9px!important;padding-inline-end:39px!important;gap:7px!important;box-shadow:none!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat>span{flex:1;min-width:0}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat b{font-size:.81rem!important;color:var(--txt)!important;font-weight:750;line-height:1.5;overflow-wrap:anywhere}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat span>i{font-size:.75rem!important;color:var(--txt3)!important;line-height:1.5}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat>.dc-cat-symbol{display:grid;place-items:center;flex:0 0 28px;width:28px;height:28px;border-radius:9px;color:var(--txt2);background:var(--cs-blue-wash);font-size:0}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-cat-symbol svg{width:18px;height:18px}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat>.dc-svg-icon{inset-inline-end:5px;width:12px;height:12px}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat .dcp-seen-tick,
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat::before{inset-inline-end:19px}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio #dcLatestRail .dc-rail-card{background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:15px!important;padding:14px!important;box-shadow:none!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio #dcLatestRail .dc-rail-card:first-child{background:#14374c!important;border-color:#14374c!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio #dcLatestRail .dc-rail-card:first-child .dc-rail-title{color:#fff!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio #dcLatestRail .dc-rail-card:first-child .dc-rail-meta{color:#d2e0e7!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio #dcLatestRail .dc-rail-card:first-child .dc-type-chip{color:#e4f0f3!important;background:#ffffff20!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio #dcLatestRail .dc-rail-title{font-size:.96rem!important;font-weight:760!important;line-height:1.65!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-pillar-card,
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-duo-card{border:1px solid var(--border);border-radius:15px;box-shadow:none}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-exa-pagehead{background:linear-gradient(145deg,#102b43,#183c53);padding:16px 18px;border-radius:18px;color:#fff}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-exa-pagetitle{color:#fff!important;font-size:1.6rem!important;line-height:1.5!important;margin:0!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-exa-search{border:1px solid var(--border)!important;min-height:44px;box-shadow:none!important;border-radius:12px!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-list-card:not(#card-library){border:1px solid var(--border)!important;border-radius:15px!important;box-shadow:none!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-list-card-title{font-size:1rem!important;line-height:1.65}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-list-card-title>.dc-svg-icon{background:var(--cs-blue-wash);color:var(--txt2);padding:6px;box-sizing:content-box;border-radius:8px}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-monitor{border:1px solid var(--border);border-radius:16px;padding:12px;box-shadow:none}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-monitor-list a{line-height:1.7}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-ub-door,
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub #card-library{border-radius:15px!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-premium .dc-exa-pagehead{background:var(--x-amber-wash);border:1px solid var(--x-amber-bd);border-radius:18px;padding:15px 16px}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-premium .dc-exa-pagetitle{font-size:1.6rem!important;line-height:1.5!important;margin:0!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-premium .dc-premium-panel .dcp-pp-hero{border-radius:18px;box-shadow:none}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-premium .dc-premium-panel .dcp-pp-today-tile,
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-premium .dc-premium-panel .dcp-pp-quick-a,
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-premium .dc-premium-panel .dcp-pp-row{border-radius:13px}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-premium .dc-premium-panel .dcp-pp-row-t{line-height:1.6;font-weight:750}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-premium .dc-premium-panel .dcp-pp-row-s{line-height:1.65}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-premium .dcp-hf-card,
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-premium .dcp-pws-feat{border-radius:15px!important}
+body:not(.dc-desktop-ui) #mobile-shell:has(> #mobile-body > :is(#panel-studio,#panel-sharehub,#panel-premium).active) .dc-topbar{background:var(--surface);border-bottom-color:var(--border);box-shadow:none}
+body:not(.dc-desktop-ui) #mobile-shell:has(> #mobile-body > :is(#panel-studio,#panel-sharehub,#panel-premium).active) .dc-topbar-btn{background:var(--surface2);border-radius:12px}
+body:not(.dc-desktop-ui) #mobile-shell:has(> #mobile-body > :is(#panel-studio,#panel-sharehub,#panel-premium).active) .dc-topbar-brand-name{font-weight:850;letter-spacing:-.3px}
+body:not(.dc-desktop-ui) #mobile-shell:has(> #mobile-body > :is(#panel-studio,#panel-sharehub,#panel-premium).active) .dc-bottom-nav{background:var(--surface);border-top-color:var(--border);box-shadow:0 -4px 18px #13334a09}
+body:not(.dc-desktop-ui) #mobile-shell:has(> #mobile-body > :is(#panel-studio,#panel-sharehub,#panel-premium).active) .dc-bn-item:not([data-panel="panel-patient"]){border-radius:12px}
+body:not(.dc-desktop-ui) #mobile-shell:has(> #mobile-body > :is(#panel-studio,#panel-sharehub,#panel-premium).active) .dc-bn-item.active:not([data-panel="panel-premium"]):not([data-panel="panel-patient"]){background:var(--cs-blue-wash);color:var(--txt)}
+body:not(.dc-desktop-ui) #mobile-shell:has(> #mobile-body > :is(#panel-studio,#panel-sharehub,#panel-premium).active) .dc-bn-item.active:not([data-panel="panel-premium"]):not([data-panel="panel-patient"]) .dc-bn-ico{background:transparent!important;box-shadow:none!important}
+}
+@media (max-width:380px){
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{padding-inline-start:7px!important;gap:5px!important}body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat>.dc-cat-symbol{flex-basis:23px;width:23px;height:23px}body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-cat-symbol svg{width:15px;height:15px}
+}
+  </style>
 </head>
 <body>
 
@@ -5827,6 +5912,8 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
     <!-- ── PANEL: استودیو ── -->
     <section class="dc-panel active" id="panel-studio">
 
+      <div class="dc-editorial-hero">
+        <div class="dc-editorial-kicker">مرجع تخصصی دندانپزشکان</div>
       <!-- Brand Subtitle — typographic, no box -->
       <div class="dc-identity-card" aria-label="معرفی دنت‌کست">
         <h1 class="dc-identity-main">دنت‌کست <span class="dc-shimmer-word">جامع‌ترین</span> منبع فارسی پروتز</h1>
@@ -5902,6 +5989,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
           <span class="v"><!-- COUNTER:CONTENT:START -->۸۷۹<!-- COUNTER:CONTENT:END --></span>
           <span class="k">مطلب و مدخل آموزشی</span>
         </div>
+      </div>
       </div>
       <script>
 (function(){
@@ -6357,17 +6445,17 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
            hand-edit a number here, it is overwritten on every publish. -->
       <div class="dc-home-sec"><h2 class="dc-home-sec-label">دسته‌های محتوا</h2></div>
       <div class="dc-exa-cats">
-        <a class="dc-exa-cat" href="episodes.html"><span><b>اپیزودها</b><i><!-- COUNTER:CAT_EPISODES:START -->۲۱۴<!-- COUNTER:CAT_EPISODES:END --> قسمت</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-        <a class="dc-exa-cat" href="/insight/"><span><b>نکات کلینیکی</b><i><!-- COUNTER:CAT_INSIGHT:START -->۱۳۰<!-- COUNTER:CAT_INSIGHT:END --> نکته</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-        <a class="dc-exa-cat" href="/notecast/"><span><b>خلاصهٔ اپیزودها</b><i><!-- COUNTER:CAT_NOTECAST:START -->۴۶<!-- COUNTER:CAT_NOTECAST:END --> خلاصه</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-        <a class="dc-exa-cat" href="/chairside/"><span><b>ویزیت</b><i><!-- COUNTER:CAT_CHAIRSIDE:START -->۸۲<!-- COUNTER:CAT_CHAIRSIDE:END --> کیس</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-        <a class="dc-exa-cat" href="/metanotes/"><span><b>ایده‌ها</b><i><!-- COUNTER:CAT_METANOTES:START -->۲۶<!-- COUNTER:CAT_METANOTES:END --> یادداشت</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-        <a class="dc-exa-cat" href="/litecast/"><span><b>پرسش‌های بیماران</b><i><!-- COUNTER:CAT_LITECAST:START -->۵۵<!-- COUNTER:CAT_LITECAST:END --> پرسش</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-        <a class="dc-exa-cat" href="/sharehub/"><span><b>مرور منابع</b><i><!-- COUNTER:CAT_SHAREHUB:START -->۱۲۳<!-- COUNTER:CAT_SHAREHUB:END --> مطلب</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-        <a class="dc-exa-cat" href="/dentai/promptologist/"><span><b>آموزش هوش مصنوعی</b><i><!-- COUNTER:CAT_PROMPTOLOGIST:START -->۲۸<!-- COUNTER:CAT_PROMPTOLOGIST:END --> مطلب</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-        <a class="dc-exa-cat" href="/dentcast-plus/"><span><b>ویدیوها</b><i><!-- COUNTER:CAT_PLUS:START -->۱۸<!-- COUNTER:CAT_PLUS:END --> ویدیو</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-        <a class="dc-exa-cat" href="/plak-sefr/"><span><b>آموزش ساخت سایت</b><i><!-- COUNTER:CAT_PLAK_SEFR:START -->۱۶<!-- COUNTER:CAT_PLAK_SEFR:END --> قسمت</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
-        <a class="dc-exa-cat" href="/taraz/"><span><b>آموزش نقد مقاله</b><i><!-- COUNTER:CAT_TARAZ:START -->۱۰<!-- COUNTER:CAT_TARAZ:END --> قسمت</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        <a class="dc-exa-cat" href="episodes.html"><i class="dc-cat-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="12" width="4" height="8" rx="2"/><rect x="17" y="12" width="4" height="8" rx="2"/></svg></i><span><b>اپیزودها</b><i><!-- COUNTER:CAT_EPISODES:START -->۲۱۴<!-- COUNTER:CAT_EPISODES:END --> قسمت</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        <a class="dc-exa-cat" href="/insight/"><i class="dc-cat-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8v4h4v14H4V7h4z"/><path d="M8 12h8M8 16h5"/></svg></i><span><b>نکات کلینیکی</b><i><!-- COUNTER:CAT_INSIGHT:START -->۱۳۰<!-- COUNTER:CAT_INSIGHT:END --> نکته</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        <a class="dc-exa-cat" href="/notecast/"><i class="dc-cat-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></i><span><b>خلاصهٔ اپیزودها</b><i><!-- COUNTER:CAT_NOTECAST:START -->۴۶<!-- COUNTER:CAT_NOTECAST:END --> خلاصه</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        <a class="dc-exa-cat" href="/chairside/"><i class="dc-cat-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c-4-4-9 0-7 6l3 9c1 3 3 2 4-2 1 4 3 5 4 2l3-9c2-6-3-10-7-6z"/></svg></i><span><b>ویزیت</b><i><!-- COUNTER:CAT_CHAIRSIDE:START -->۸۲<!-- COUNTER:CAT_CHAIRSIDE:END --> کیس</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        <a class="dc-exa-cat" href="/metanotes/"><i class="dc-cat-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M8 15a7 7 0 1 1 8 0l-1 2H9z"/></svg></i><span><b>ایده‌ها</b><i><!-- COUNTER:CAT_METANOTES:START -->۲۶<!-- COUNTER:CAT_METANOTES:END --> یادداشت</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        <a class="dc-exa-cat" href="/litecast/"><i class="dc-cat-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 1-4-6.9"/><path d="M10 8c0-3 6-3 6 0 0 2-3 2-3 4v1M13 16h.01"/></svg></i><span><b>پرسش‌های بیماران</b><i><!-- COUNTER:CAT_LITECAST:START -->۵۵<!-- COUNTER:CAT_LITECAST:END --> پرسش</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        <a class="dc-exa-cat" href="/sharehub/"><i class="dc-cat-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l2-2"/></svg></i><span><b>مرور منابع</b><i><!-- COUNTER:CAT_SHAREHUB:START -->۱۲۳<!-- COUNTER:CAT_SHAREHUB:END --> مطلب</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        <a class="dc-exa-cat" href="/dentai/promptologist/"><i class="dc-cat-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="4"/><path d="M9 9h6v6H9zM3 9h2M3 15h2M19 9h2M19 15h2"/></svg></i><span><b>آموزش هوش مصنوعی</b><i><!-- COUNTER:CAT_PROMPTOLOGIST:START -->۲۸<!-- COUNTER:CAT_PROMPTOLOGIST:END --> مطلب</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        <a class="dc-exa-cat" href="/dentcast-plus/"><i class="dc-cat-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg></i><span><b>ویدیوها</b><i><!-- COUNTER:CAT_PLUS:START -->۱۸<!-- COUNTER:CAT_PLUS:END --> ویدیو</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        <a class="dc-exa-cat" href="/plak-sefr/"><i class="dc-cat-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 8h18M10 12l-3 3 3 3M14 12l3 3-3 3"/></svg></i><span><b>آموزش ساخت سایت</b><i><!-- COUNTER:CAT_PLAK_SEFR:START -->۱۶<!-- COUNTER:CAT_PLAK_SEFR:END --> قسمت</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+        <a class="dc-exa-cat" href="/taraz/"><i class="dc-cat-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4-7 4h14zM6 9v8M12 9v8M18 9v8M3 20h18"/></svg></i><span><b>آموزش نقد مقاله</b><i><!-- COUNTER:CAT_TARAZ:START -->۱۰<!-- COUNTER:CAT_TARAZ:END --> قسمت</i></span><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
       </div>
 
       <div class="dc-home-sec"><h2 class="dc-home-sec-label">تازه‌های دنت‌کست</h2></div>
