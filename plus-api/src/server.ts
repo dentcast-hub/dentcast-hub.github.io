@@ -1,4 +1,5 @@
 import { spotRoutes } from './routes/spot.js';
+import { mcpRoutes } from './routes/mcp.js';
 import Fastify, { type FastifyInstance } from 'fastify';
 import cookie from '@fastify/cookie';
 import cors from '@fastify/cors';
@@ -179,6 +180,7 @@ export async function buildServer(): Promise<FastifyInstance> {
   await app.register(certificateRoutes);
   await app.register(examRoutes);
   await app.register(cabinetRoutes);
+  await app.register(mcpRoutes);
 
   return app;
 }
