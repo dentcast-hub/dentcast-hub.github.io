@@ -5779,13 +5779,13 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
 /* Mobile editorial skin — studio, archive and premium only. Keep the
    sponsor reservation, desktop shell, patient scrollytelling and JS intact. */
 @media (max-width:1023px){
-body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:20px;padding:17px 16px 13px;background:linear-gradient(145deg,#102b43,#183c53);color:#fff;margin:0 0 12px;box-shadow:0 8px 24px #102f491c}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero{--dc-editorial-amber:#f0d39a;position:relative;isolation:isolate;overflow:hidden;border-radius:20px;padding:17px 16px 13px;background:linear-gradient(145deg,#102b43,#183c53);color:#fff;margin:0 0 12px;box-shadow:0 8px 24px #102f491c}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero::before{content:"";position:absolute;inset:auto -80px -100px auto;width:250px;height:250px;border:1px solid #efd19429;border-radius:50%;box-shadow:0 0 0 24px #efd1940a,0 0 0 48px #efd19408;z-index:-1;pointer-events:none}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-kicker{display:flex;align-items:center;gap:7px;color:#c7d6df;font-size:.75rem;font-weight:650;margin-bottom:3px}
-body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-kicker .dc-editorial-logo{display:block;width:20px;height:22px;flex:0 0 20px;color:var(--x-amber)}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-kicker .dc-editorial-logo{display:block;width:20px;height:22px;flex:0 0 20px;color:var(--dc-editorial-amber)}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-identity-card{padding:0!important;margin:0 0 11px!important;text-align:right!important}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-identity-main{font-size:clamp(1.25rem,5.25vw,1.55rem)!important;line-height:1.55!important;color:white!important;font-weight:850!important;text-align:right!important;white-space:normal!important;margin:0!important;letter-spacing:0!important}
-body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-shimmer-word{color:#f0d39a!important;-webkit-text-fill-color:#f0d39a!important;background:none!important;animation:none!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-shimmer-word{color:var(--dc-editorial-amber)!important;-webkit-text-fill-color:var(--dc-editorial-amber)!important;background:none!important;animation:none!important}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-exa-search{min-height:44px!important;height:auto!important;padding:7px 10px!important;margin:0 0 6px!important;background:#fff!important;border:1px solid #fff!important;border-radius:11px!important;gap:7px!important;box-shadow:none!important}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-exa-search-ph{font-size:.75rem!important;color:#52687a!important;min-width:0}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-exa-search .dc-svg-icon{color:#31536a!important}
@@ -5824,7 +5824,7 @@ body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio #dcLatestRail 
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-pillar-card,
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-duo-card{border:1px solid var(--border);border-radius:15px;box-shadow:none}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-exa-pagehead{background:linear-gradient(145deg,#102b43,#183c53);padding:16px 18px;border-radius:18px;color:#fff}
-body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-exa-pagetitle{color:#fff!important;font-size:1.6rem!important;line-height:1.5!important;margin:0!important}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-exa-pagetitle{color:#fff!important;font-size:1.6rem!important;line-height:1.5!important;margin:0!important;text-align:center!important;width:100%}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-exa-search{border:1px solid var(--border)!important;min-height:44px;box-shadow:none!important;border-radius:12px!important}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-home-sec{margin-top:28px;margin-bottom:12px}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-sharehub .dc-list-card:not(#card-library){border:1px solid var(--border)!important;border-radius:15px!important;box-shadow:none!important}
