@@ -5859,6 +5859,41 @@ body:not(.dc-desktop-ui) #mobile-shell:has(> #mobile-body > :is(#panel-studio,#p
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{padding-inline-start:7px!important;gap:5px!important}body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat>.dc-cat-symbol{flex-basis:23px;width:23px;height:23px}body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-cat-symbol svg{width:15px;height:15px}
 }
   </style>
+
+  <style id="dcArchiveEditorial">
+@media (max-width:1023px){
+/* Archive editorial layout. The podcast stays a direct child above up-board so the archive sponsor keeps its existing anchor and gutters. */
+#mobile-shell #mobile-body #panel-sharehub .arc-hero {background:linear-gradient(145deg,#102b43,#183c53);padding:20px 10px 21px;border-radius:18px;margin-bottom:0}
+#mobile-shell #mobile-body #panel-sharehub .arc-hero .dc-exa-pagehead{background:none!important;padding:0 0 5px!important;border-radius:0}
+#mobile-shell #mobile-body #panel-sharehub .arc-hero .dc-exa-search{margin:0!important;background:#fff!important;padding:7px 10px!important;min-height:44px!important;color:#16394e}
+#mobile-shell #mobile-body #panel-sharehub .arc-hero .dc-exa-search-ph{color:#52687a!important;font-size:.79rem}
+#mobile-shell #mobile-body #panel-sharehub .arc-hero .dc-exa-search-go{background:#17394e!important;color:#fff!important;border-radius:8px;font-size:.76rem}
+#mobile-shell #mobile-body #panel-sharehub .arc-upboard{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:12px}
+#mobile-shell #mobile-body #panel-sharehub .arc-upboard .dc-home-sec-upboard{margin:0 0 6px!important;gap:2px!important}
+#mobile-shell #mobile-body #panel-sharehub .arc-upboard .dc-home-sec-label{font-size:1.04rem!important;font-weight:850!important}
+#mobile-shell #mobile-body #panel-sharehub .arc-upboard .dc-home-sec-sub{font-size:.74rem;line-height:1.55;margin:0;color:var(--txt2)}
+#mobile-shell #mobile-body #panel-sharehub .arc-upboard .dc-monitor{border:0!important;padding:0!important;margin:0!important;background:transparent!important;box-shadow:none!important;border-radius:0}
+#mobile-shell #mobile-body #panel-sharehub .dc-monitor-tabs{margin:0 0 5px}
+#mobile-shell #mobile-body #panel-sharehub .dc-monitor-tab{padding:5px 12px;font-size:.78rem}
+#mobile-shell #mobile-body #panel-sharehub .dc-monitor-list{height:132px!important;min-height:0!important;max-height:132px!important;overflow-y:auto;scrollbar-width:none;padding:0!important;margin:0!important}
+#mobile-shell #mobile-body #panel-sharehub .dc-monitor-list a{min-height:40px;padding:5px 0!important;display:flex;align-items:center;gap:8px;font-size:.80rem!important;line-height:1.5!important}
+#mobile-shell #mobile-body #panel-sharehub .dc-mlist-title{flex:1;min-width:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:normal!important;text-align:right}
+#mobile-shell #mobile-body #panel-sharehub .arc-upboard .dc-ub-door{margin:9px 0 0;padding:7px 8px!important;border-radius:10px!important;gap:5px}
+#mobile-shell #mobile-body #panel-sharehub .arc-upboard .dc-ub-door-t{font-size:.74rem}
+#mobile-shell #mobile-body #panel-sharehub .arc-main-heading{display:flex;align-items:baseline;justify-content:space-between;margin:20px 2px 6px}
+#mobile-shell #mobile-body #panel-sharehub .arc-main-heading h2{color:var(--txt);font-size:1.2rem;font-weight:850;margin:0}
+#mobile-shell #mobile-body #panel-sharehub .arc-main-heading span{color:var(--txt3);font-size:.72rem}
+#mobile-shell #mobile-body #panel-sharehub .arc-main-heading+.dc-home-sec, #mobile-shell #mobile-body #panel-sharehub .arc-grid+.dc-home-sec{margin:13px 0 7px!important}
+#mobile-shell #mobile-body #panel-sharehub .arc-main-heading+.dc-home-sec .dc-home-sec-label,#mobile-shell #mobile-body #panel-sharehub .arc-grid+.dc-home-sec .dc-home-sec-label{font-size:.91rem!important;font-weight:780!important}
+#mobile-shell #mobile-body #panel-sharehub .arc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#mobile-shell #mobile-body #panel-sharehub .arc-grid>.dc-list-card{min-height:73px!important;margin:0!important;padding:10px 8px!important;border-radius:12px!important;background:var(--surface)!important;box-shadow:none!important;align-items:center}
+#mobile-shell #mobile-body #panel-sharehub .arc-grid .dc-list-card-title{display:flex;align-items:center;gap:6px;flex-direction:row-reverse;justify-content:flex-end;font-size:.87rem!important;line-height:1.4!important;font-weight:800!important}
+#mobile-shell #mobile-body #panel-sharehub .arc-grid .dc-list-card-title>.dc-svg-icon{width:24px!important;height:24px!important;box-sizing:border-box!important;flex:0 0 24px;padding:4px!important;border-radius:7px!important;margin:0!important}
+#mobile-shell #mobile-body #panel-sharehub .arc-grid .dc-list-card-sub{font-size:.66rem!important;line-height:1.4;color:var(--txt3);margin-top:5px!important}
+#mobile-shell #mobile-body #panel-sharehub .arc-grid>.dc-list-card:last-child:nth-child(odd){grid-column:span 2}
+#mobile-shell #mobile-body #panel-sharehub .dc-card-pair{gap:7px}
+}
+  </style>
 </head>
 <body>
 
@@ -6689,13 +6724,15 @@ body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{pa
 
       <!-- Examine-style archive head + search (additive; the box opens the
            same global overlay via the delegated .dcOpenSearch handler) -->
-      <div class="dc-exa-pagehead">
+      <div class="arc-hero">
+<div class="dc-exa-pagehead">
         <h2 class="dc-exa-pagetitle">آرشیو مطالب دنت‌کست</h2>
       </div>
       <div class="dc-exa-search dcOpenSearch" role="button" tabindex="0" aria-label="جستجو در آرشیو دنت‌کست">
         <svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <span class="dc-exa-search-ph">جست‌وجو در همهٔ بخش‌های دنت‌کست…</span>
+        <span class="dc-exa-search-ph">جست‌وجو در همهٔ مطالب…</span>
         <span class="dc-exa-search-go">جستجو</span>
+      </div>
       </div>
 
       <div class="dc-home-sec"><h2 class="dc-home-sec-label">پادکست</h2></div>
@@ -6707,7 +6744,8 @@ body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{pa
         </div>
       </div>
 
-      <!-- باکس مطالب — منتقل‌شده از تب ابزارها، با فاصله بیشتر.
+      <div class="arc-upboard">
+<!-- باکس مطالب — منتقل‌شده از تب ابزارها، با فاصله بیشتر.
            Since up-board it is also the doorway to /up-board/: the list itself
            had no destination before, and its own hint told the reader to scroll
            for more. The «همه ›» link and the two tabs ship as STATIC markup so
@@ -6746,11 +6784,12 @@ body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{pa
         <span class="dc-ub-door-b">پریمیوم</span>
         <span class="dc-ub-door-c" aria-hidden="true">›</span>
       </a>
+      </div>
 
-
+      <div class="arc-main-heading"><h2>دسته‌بندی مطالب</h2><span>بر اساس نوع محتوا</span></div>
       <div class="dc-home-sec"><h2 class="dc-home-sec-label"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><circle cx="12" cy="4.5" r="2.2"/><circle cx="4.5" cy="18.5" r="2.2"/><circle cx="19.5" cy="18.5" r="2.2"/><line x1="10.2" y1="6.2" x2="5.9" y2="16.5"/><line x1="13.8" y1="6.2" x2="18.1" y2="16.5"/><line x1="6.6" y1="18.5" x2="17.4" y2="18.5"/></svg> تولید اختصاصی دنت‌کست</h2></div>
-
-      <div class="dc-list-card dc-list-card--insight" onclick="window.location.href='/insight/'">
+      <div class="arc-grid">
+<div class="dc-list-card dc-list-card--insight" onclick="window.location.href='/insight/'">
         <div class="dc-list-card-main">
           <div class="dc-list-card-title">نکات کلینیکی <svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M9 4a3 3 0 0 0-3 3v1a3 3 0 0 0-2 5.2A3.5 3.5 0 0 0 8 19h1"/><path d="M15 4a3 3 0 0 1 3 3v1a3 3 0 0 1 2 5.2A3.5 3.5 0 0 1 16 19h-1"/><path d="M12 4v17"/><path d="M8 9h2"/><path d="M14 9h2"/><path d="M8 14h2"/><path d="M14 14h2"/></svg></div>
           <div class="dc-list-card-sub">نکته‌هایی از تجربهٔ بالینی</div>
@@ -6777,10 +6816,11 @@ body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{pa
           <div class="dc-list-card-sub">آموزش‌های کوتاه ویدیویی</div>
         </div>
       </div>
+      </div>
 
       <div class="dc-home-sec"><h2 class="dc-home-sec-label"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M12 14a4 4 0 0 0 4-4V6a4 4 0 1 0-8 0v4a4 4 0 0 0 4 4z"/><path d="M19 10a7 7 0 0 1-14 0"/><path d="M12 17v4"/><path d="M8 21h8"/></svg> بر پایهٔ مقالات</h2></div>
-
-      <div class="dc-list-card" onclick="window.location.href='/notecast/'">
+      <div class="arc-grid">
+<div class="dc-list-card" onclick="window.location.href='/notecast/'">
         <div class="dc-list-card-main">
           <div class="dc-list-card-title">خلاصهٔ اپیزودها <svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg></div>
           <div class="dc-list-card-sub">نسخهٔ نوشتاری هر اپیزود، با منبع</div>
@@ -6797,10 +6837,11 @@ body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{pa
           <div class="dc-list-card-sub">مطالب با ذکر منبع</div>
         </div>
       </div>
+      </div>
 
       <div class="dc-home-sec"><h2 class="dc-home-sec-label"><svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5.5-5.5 2 2-5.5z"/></svg> سری‌های ویژه</h2></div>
-
-      <div class="dc-list-card dc-list-card--prompt" onclick="window.location.href='/dentai/promptologist/'">
+      <div class="arc-grid">
+<div class="dc-list-card dc-list-card--prompt" onclick="window.location.href='/dentai/promptologist/'">
         <div class="dc-list-card-main">
           <div class="dc-list-card-title">آموزش هوش مصنوعی <svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3"/><path d="M13 15h4"/></svg></div>
           <div class="dc-list-card-sub">کار با مدل‌های زبانی، از صفر</div>
@@ -6819,6 +6860,7 @@ body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{pa
           <div class="dc-list-card-title">آموزش نقد مقاله <svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></div>
           <div class="dc-list-card-sub">یک مقاله‌ی دندانپزشکی چقدر می‌ارزد؟</div>
         </div>
+      </div>
       </div>
 
       <div class="dc-home-sec"><h2 class="dc-home-sec-label">مرجع‌های دنت‌کست</h2></div>
