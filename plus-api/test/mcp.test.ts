@@ -19,9 +19,12 @@ async function account(isPremium=true){
 async function code(cookie:string){
  const start=await app.inject({method:'GET',url:authorize,headers:{host,cookie}});
  expect(start.statusCode).toBe(200);
+ expect(start.headers['referrer-policy']).toBe('strict-origin');
+ expect(start.headers['content-security-policy']).toContain("form-action 'self' https://claude.ai/api/mcp/auth_callback;");
  const nonce=start.body.match(/name="nonce" value="([^"]+)"/)![1];
  const end=await app.inject({method:'POST',url:'/mcp/authorize',headers:{host,cookie,origin:AUTH_ORIGIN,'content-type':'application/x-www-form-urlencoded'},payload:form({nonce,decision:'allow'})});
  expect(end.statusCode).toBe(303);
+ expect(end.headers['referrer-policy']).toBe('no-referrer');
  return new URL(end.headers.location!).searchParams.get('code')!;
 }
 async function token(c:string,v=verifier){
@@ -83,6 +86,7 @@ describe('DentCast MCP',()=>{
    const payload=form({nonce,decision:'allow'});
    const headers={host,cookie,'content-type':'application/x-www-form-urlencoded'};
    expect((await app.inject({method:'POST',url:'/mcp/authorize',headers:{...headers,origin:'https://attacker.example'},payload})).statusCode).toBe(403);
+   expect((await app.inject({method:'POST',url:'/mcp/authorize',headers:{...headers,origin:'null'},payload})).statusCode).toBe(403);
    expect((await app.inject({method:'POST',url:'/mcp/authorize',headers:{...headers,origin:AUTH_ORIGIN},payload})).statusCode).toBe(303);
    expect((await app.inject({method:'POST',url:'/mcp/authorize',headers:{...headers,origin:AUTH_ORIGIN},payload})).statusCode).toBe(400);
  });

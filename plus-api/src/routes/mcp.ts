@@ -15,8 +15,12 @@ const asStrings=(body:unknown):Record<string,string>=>body && typeof body==='obj
 const resourceOk=(r?:string)=>r===undefined||r===MCP_RESOURCE;
 const validScope=(s?:string)=>s===undefined||s===''||s===SCOPE;
 const error=(reply:FastifyReply,err:string)=>reply.code(400).send({error:err});
+// A no-referrer document makes native HTML POST forms send Origin: null.
+// Use strict-origin on consent pages: only the origin is disclosed; the PKCE
+// query string never is, and the same-origin CSRF check stays strict.
+// The sole fixed OAuth callback must also be permitted as a form redirect.
 function page(reply:FastifyReply,body:string,code=200) {
-  return reply.code(code).type('text/html; charset=utf-8').header('Content-Security-Policy',"default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'").header('Referrer-Policy','no-referrer').send('<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>اتصال به دنت‌کست</title><style>body{background:#10182a;color:#fff;font:18px/1.9 sans-serif;max-width:560px;margin:6vh auto;padding:24px}button,a{color:#e6b968}button{background:#20324a;padding:12px;border:1px solid #e6b968;border-radius:8px;font:inherit;cursor:pointer}</style><main><h1>اتصال به دنت‌کست</h1>'+body+'</main></html>');
+  return reply.code(code).type('text/html; charset=utf-8').header('Content-Security-Policy',"default-src 'none'; style-src 'unsafe-inline'; form-action 'self' https://claude.ai/api/mcp/auth_callback; frame-ancestors 'none'; base-uri 'none'").header('Referrer-Policy','strict-origin').send('<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>اتصال به دنت‌کست</title><style>body{background:#10182a;color:#fff;font:18px/1.9 sans-serif;max-width:560px;margin:6vh auto;padding:24px}button,a{color:#e6b968}button{background:#20324a;padding:12px;border:1px solid #e6b968;border-radius:8px;font:inherit;cursor:pointer}</style><main><h1>اتصال به دنت‌کست</h1>'+body+'</main></html>');
 }
 function limit(request:FastifyRequest,reply:FastifyReply,key:string,max:number) {
   const r=consume('mcp:'+key,max,60000);
