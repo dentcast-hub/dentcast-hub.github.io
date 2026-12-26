@@ -1,0 +1,205 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "chairside",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "شکستگی ریشه دندان ۶؛ حفظ بخشی از دندان یا کشیدن و ایمپلنت؟",
+  "from": "02-عنوان-کپشن.md:2"
+ },
+ "caption_fa": {
+  "value": "ویزیت بیمار با تورم مکرر بین دندان‌های ۶ و ۷ پایین، پاکت عمیق و شکستگی ریشه دیستال؛ بررسی طرح درمان از منظر پروتزی.",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-intraoral.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "نمای داخل دهانی دندان‌های ۶ و ۷ پایین",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۱. نمای داخل دهانی دندان‌های ۶ و ۷.",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "02",
+    "file": {
+     "value": "03-تصاویر/02-cbct-views.webp",
+     "from": "03-تصاویر/تصاویر.md:10"
+    },
+    "alt_fa": {
+     "value": "نماهای CBCT دندان ۶ پایین و ناحیه شکستگی ریشه",
+     "from": "03-تصاویر/تصاویر.md:11"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۲. نماهای CBCT و محل شکستگی ریشه دیستال.",
+     "from": "03-تصاویر/تصاویر.md:12"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "03",
+    "file": {
+     "value": "03-تصاویر/03-cbct-distal-root.webp",
+     "from": "03-تصاویر/تصاویر.md:16"
+    },
+    "alt_fa": {
+     "value": "نمای CBCT ریشه دیستال دندان ۶ با فلش گزارش",
+     "from": "03-تصاویر/تصاویر.md:17"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر ۳. نمای CBCT و محل شکستگی ریشه دیستال.",
+     "from": "03-تصاویر/تصاویر.md:18"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ویزیت",
+   "#کیس_بالینی",
+   "#حفظ_دندان",
+   "#کشیدن_دندان",
+   "#امبراژور",
+   "#طرح_درمان"
+  ],
+  "from": "07-ورودی‌ها.md:21"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "treatment-planning",
+   "subtopic": "extraction-vs-preservation",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:12"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک ویزیت با عنوانِ «شکستگی ریشه دندان ۶؛ حفظ بخشی از دندان یا کشیدن و ایمپلنت؟» منتشر شد",
+   "link_phrase": "شکستگی ریشه دندان ۶؛ حفظ بخشی از دندان یا کشیدن و ایمپلنت؟"
+  },
+  "from": "07-ورودی‌ها.md:17"
+ },
+ "keywords": {
+  "value": [
+   "شکستگی ریشه",
+   "ریشه دیستال",
+   "دندان ۶ پایین",
+   "مولر اول پایین",
+   "پاکت عمیق",
+   "تورم بین دندانی",
+   "CBCT",
+   "حفظ دندان",
+   "کشیدن دندان",
+   "جایگزینی با ایمپلنت",
+   "امبراژور لثه‌ای",
+   "کانتور سرویکال",
+   "حذف ریشه"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "جایگزینی آن با ایمپلنت",
+    "href": "/episodes/episode-150-2.html",
+    "from": "11-لینک‌های-گلاسری.md:12"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/episodes/episode-150-2.html",
+    "label": "حفظ دندان یا ایمپلنت؟",
+    "from": "11-لینک‌های-گلاسری.md:22"
+   },
+   {
+    "href": "/chairside/chairside-21.html",
+    "label": "چالش حفظ یا کشیدن پرمولر دوم",
+    "from": "11-لینک‌های-گلاسری.md:23"
+   },
+   {
+    "href": "/chairside/chairside-30.html",
+    "label": "سرنوشت دندان فراتر از معیارهای رستوریتیو",
+    "from": "11-لینک‌های-گلاسری.md:24"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:19"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
