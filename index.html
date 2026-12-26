@@ -5810,6 +5810,9 @@ body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-home-hero-
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-home-hero-cta{font-size:.78rem;color:var(--txt2)}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body :is(#panel-studio,#panel-sharehub,#panel-premium) .dc-home-sec-label{font-size:1.2rem!important;line-height:1.55;font-weight:800!important;letter-spacing:0}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px!important}
+/* Categories are available in the archive tab; keep the home counter markup for existing tooling. */
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-home-sec:has(+ .dc-exa-cats),
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cats{display:none!important}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{border:1px solid var(--border)!important;background:var(--surface)!important;border-radius:14px!important;min-height:70px!important;padding-block:9px!important;padding-inline-start:9px!important;padding-inline-end:39px!important;gap:7px!important;box-shadow:none!important}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat>span{flex:1;min-width:0}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat b{font-size:.81rem!important;color:var(--txt)!important;font-weight:750;line-height:1.5;overflow-wrap:anywhere}
