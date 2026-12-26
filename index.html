@@ -5782,7 +5782,7 @@ html:not([data-theme="dark"]) body.dc-desktop-ui.dc-search-mode #dcSearchOverlay
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:20px;padding:17px 16px 13px;background:linear-gradient(145deg,#102b43,#183c53);color:#fff;margin:0 0 12px;box-shadow:0 8px 24px #102f491c}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero::before{content:"";position:absolute;inset:auto -80px -100px auto;width:250px;height:250px;border:1px solid #efd19429;border-radius:50%;box-shadow:0 0 0 24px #efd1940a,0 0 0 48px #efd19408;z-index:-1;pointer-events:none}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-kicker{display:flex;align-items:center;gap:7px;color:#c7d6df;font-size:.75rem;font-weight:650;margin-bottom:3px}
-body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-kicker::before{content:"";display:block;width:20px;height:22px;flex:0 0 20px;background:url("/logo-v2-76.webp") center/contain no-repeat;filter:grayscale(1) invert(1) sepia(1) saturate(2.2) brightness(.92)}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-kicker .dc-editorial-logo{display:block;width:20px;height:22px;flex:0 0 20px;color:var(--x-amber)}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-identity-card{padding:0!important;margin:0 0 11px!important;text-align:right!important}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-identity-main{font-size:clamp(1.25rem,5.25vw,1.55rem)!important;line-height:1.55!important;color:white!important;font-weight:850!important;text-align:right!important;white-space:normal!important;margin:0!important;letter-spacing:0!important}
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-shimmer-word{color:#f0d39a!important;-webkit-text-fill-color:#f0d39a!important;background:none!important;animation:none!important}
@@ -5910,7 +5910,7 @@ body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{pa
     <section class="dc-panel active" id="panel-studio">
 
       <div class="dc-editorial-hero">
-        <div class="dc-editorial-kicker">مرجع تخصصی دندانپزشکان</div>
+        <div class="dc-editorial-kicker"><svg class="dc-editorial-logo" viewBox="0 0 70 76" aria-hidden="true" focusable="false"><defs><filter id="dcEditorialLogoAlpha" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -.26575 -.894 -.09025 1.25 0"/></filter><mask id="dcEditorialLogoMask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="70" height="76" style="mask-type:alpha"><image href="/logo-v2-76.webp" width="70" height="76" filter="url(#dcEditorialLogoAlpha)"/></mask></defs><rect width="70" height="76" fill="currentColor" mask="url(#dcEditorialLogoMask)"/></svg>مرجع تخصصی دندانپزشکان</div>
       <!-- Brand Subtitle — typographic, no box -->
       <div class="dc-identity-card" aria-label="معرفی دنت‌کست">
         <h1 class="dc-identity-main">دنت‌کست <span class="dc-shimmer-word">جامع‌ترین</span> منبع فارسی پروتز</h1>
@@ -6687,7 +6687,7 @@ body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{pa
       <!-- Examine-style archive head + search (additive; the box opens the
            same global overlay via the delegated .dcOpenSearch handler) -->
       <div class="dc-exa-pagehead">
-        <h2 class="dc-exa-pagetitle">آرشیو</h2>
+        <h2 class="dc-exa-pagetitle">آرشیو مطالب دنت‌کست</h2>
       </div>
       <div class="dc-exa-search dcOpenSearch" role="button" tabindex="0" aria-label="جستجو در آرشیو دنت‌کست">
         <svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
