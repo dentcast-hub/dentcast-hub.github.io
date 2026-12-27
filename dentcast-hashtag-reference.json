@@ -650,7 +650,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 76,
+   "count": 77,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -727,7 +727,8 @@
     "sharehub/share-82",
     "sharehub/share-83",
     "sharehub/share-84",
-    "sharehub/share-85"
+    "sharehub/share-85",
+    "sharehub/share-86"
    ]
   },
   {
@@ -1409,7 +1410,7 @@
    "co_tags": [
     "#Laminate_Veneer"
    ],
-   "count": 39,
+   "count": 40,
    "content_ids": [
     "episodes/episode-9",
     "episodes/episode-19",
@@ -1449,7 +1450,8 @@
     "insight/insight-124",
     "sharehub/share-77",
     "sharehub/share-81",
-    "sharehub/share-85"
+    "sharehub/share-85",
+    "sharehub/share-86"
    ]
   },
   {
@@ -4479,6 +4481,42 @@
    ]
   },
   {
+   "key": "تراش_لمینیت",
+   "tag": "#تراش_لمینیت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "آماده‌سازی دندان برای لمینت — حفظ مینا، فضا، مسیر نشست.",
+   "use_when": "مقاله اصولِ تراش لمینت را بدهد.",
+   "aliases": [
+    "تراش ونیر",
+    "veneer preparation",
+    "پرپ لمینت",
+    "تراش برای لمینت",
+    "تراش لمینت",
+    "laminate preparation",
+    "veneer prep",
+    "پرپ ونیر",
+    "تراش لامینیت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 12,
+   "content_ids": [
+    "episodes/episode-37",
+    "episodes/episode-38",
+    "dentai/dentai-10",
+    "sharehub/share-8",
+    "notecast/episode-37",
+    "notecast/episode-38",
+    "chairside/chairside-35",
+    "sharehub/share-27",
+    "insight/insight-124",
+    "sharehub/share-77",
+    "sharehub/share-85",
+    "sharehub/share-86"
+   ]
+  },
+  {
    "key": "سایلان",
    "tag": "#سایلان",
    "domain": null,
@@ -4716,41 +4754,6 @@
     "taraz/taraz1-9",
     "taraz/taraz1-10",
     "sharehub/share-35"
-   ]
-  },
-  {
-   "key": "تراش_لمینیت",
-   "tag": "#تراش_لمینیت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "آماده‌سازی دندان برای لمینت — حفظ مینا، فضا، مسیر نشست.",
-   "use_when": "مقاله اصولِ تراش لمینت را بدهد.",
-   "aliases": [
-    "تراش ونیر",
-    "veneer preparation",
-    "پرپ لمینت",
-    "تراش برای لمینت",
-    "تراش لمینت",
-    "laminate preparation",
-    "veneer prep",
-    "پرپ ونیر",
-    "تراش لامینیت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 11,
-   "content_ids": [
-    "episodes/episode-37",
-    "episodes/episode-38",
-    "dentai/dentai-10",
-    "sharehub/share-8",
-    "notecast/episode-37",
-    "notecast/episode-38",
-    "chairside/chairside-35",
-    "sharehub/share-27",
-    "insight/insight-124",
-    "sharehub/share-77",
-    "sharehub/share-85"
    ]
   },
   {
@@ -5549,6 +5552,46 @@
    ]
   },
   {
+   "key": "براکسیسم",
+   "tag": "#براکسیسم",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "سایشِ پارافانکشنالِ دندان‌ها.",
+   "use_when": "مقاله بروکسیسم را تشخیص بدهد یا اثرش را مدیریت کند.",
+   "aliases": [
+    "بروکسیسم",
+    "براکسیزم",
+    "بروکسیزم",
+    "bruxism",
+    "دندان قروچه",
+    "clenching",
+    "کلینچینگ",
+    "ساییدن دندان",
+    "teeth grinding",
+    "بروکسر",
+    "براکسر"
+   ],
+   "variants": [
+    "#bruxism",
+    "#دندان_قروچه"
+   ],
+   "co_tags": [
+    "#bruxism"
+   ],
+   "count": 9,
+   "content_ids": [
+    "episodes/episode-145",
+    "dentai/dentai-23",
+    "dentai/dentai-26",
+    "sharehub/share-11",
+    "sharehub/share-17",
+    "chairside/chairside-36",
+    "insight/insight-114",
+    "sharehub/share-60",
+    "sharehub/share-86"
+   ]
+  },
+  {
    "key": "بیمار_بی_دندان",
    "tag": "#بیمار_بی_دندان",
    "domain": "clinical",
@@ -5984,42 +6027,29 @@
    ]
   },
   {
-   "key": "براکسیسم",
-   "tag": "#براکسیسم",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "سایشِ پارافانکشنالِ دندان‌ها.",
-   "use_when": "مقاله بروکسیسم را تشخیص بدهد یا اثرش را مدیریت کند.",
+   "key": "بقای_رستوریشن",
+   "tag": "#بقای_رستوریشن",
+   "domain": null,
+   "words": 2,
+   "definition": "نرخِ ماندگاریِ ترمیم در طول زمان.",
+   "use_when": "مقاله بقا را کمّی گزارش کند.",
    "aliases": [
-    "بروکسیسم",
-    "براکسیزم",
-    "بروکسیزم",
-    "bruxism",
-    "دندان قروچه",
-    "clenching",
-    "کلینچینگ",
-    "ساییدن دندان",
-    "teeth grinding",
-    "بروکسر",
-    "براکسر"
+    "طول عمر ترمیم",
+    "restoration survival",
+    "ماندگاری رستوریشن"
    ],
-   "variants": [
-    "#bruxism",
-    "#دندان_قروچه"
-   ],
-   "co_tags": [
-    "#bruxism"
-   ],
+   "variants": [],
+   "co_tags": [],
    "count": 8,
    "content_ids": [
-    "episodes/episode-145",
-    "dentai/dentai-23",
-    "dentai/dentai-26",
-    "sharehub/share-11",
-    "sharehub/share-17",
-    "chairside/chairside-36",
-    "insight/insight-114",
-    "sharehub/share-60"
+    "notecast/episode-15",
+    "sharehub/share-22",
+    "dentcast-plus/video-15",
+    "sharehub/share-60",
+    "chairside/chairside-65",
+    "insight/insight-124",
+    "sharehub/share-77",
+    "sharehub/share-86"
    ]
   },
   {
@@ -6648,31 +6678,6 @@
     "chairside/chairside-58",
     "chairside/chairside-62",
     "chairside/chairside-64"
-   ]
-  },
-  {
-   "key": "بقای_رستوریشن",
-   "tag": "#بقای_رستوریشن",
-   "domain": null,
-   "words": 2,
-   "definition": "نرخِ ماندگاریِ ترمیم در طول زمان.",
-   "use_when": "مقاله بقا را کمّی گزارش کند.",
-   "aliases": [
-    "طول عمر ترمیم",
-    "restoration survival",
-    "ماندگاری رستوریشن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 7,
-   "content_ids": [
-    "notecast/episode-15",
-    "sharehub/share-22",
-    "dentcast-plus/video-15",
-    "sharehub/share-60",
-    "chairside/chairside-65",
-    "insight/insight-124",
-    "sharehub/share-77"
    ]
   },
   {
@@ -8073,6 +8078,39 @@
    ]
   },
   {
+   "key": "لبه_اینسایزال",
+   "tag": "#لبه_اینسایزال",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "مدیریتِ لبه‌ی برنده در تراش لمینت.",
+   "use_when": "مقاله طرحِ لبه را تعیین کند.",
+   "aliases": [
+    "incisal edge preparation",
+    "لبه برنده لمینت",
+    "تراش لبه انسیزال",
+    "incisal edge",
+    "لبه برنده",
+    "incisal edge position",
+    "موقعیت لبه انسیزال",
+    "اینسایزال اج",
+    "انسیزال اج",
+    "لبه اینسیزال"
+   ],
+   "variants": [
+    "#لبه_انسیزال"
+   ],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "episodes/episode-120-1",
+    "sharehub/share-8",
+    "chairside/chairside-19",
+    "insight/insight-61",
+    "sharehub/share-21",
+    "sharehub/share-86"
+   ]
+  },
+  {
    "key": "نسبت_تاج_به_ریشه",
    "tag": "#نسبت_تاج_به_ریشه",
    "domain": "clinical",
@@ -8960,6 +8998,35 @@
    ]
   },
   {
+   "key": "شکست_سرامیک",
+   "tag": "#شکست_سرامیک",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "چیپ یا پریدگیِ لبه‌ی سرامیک.",
+   "use_when": "مقاله علتِ شکستِ سرامیک را دنبال کند.",
+   "aliases": [
+    "ceramic fracture",
+    "چیپینگ",
+    "پریدگی سرامیک",
+    "chipping",
+    "لب پریدگی",
+    "شکستگی سرامیک",
+    "شکستن سرامیک",
+    "چیپ شدن سرامیک",
+    "لب پر شدن سرامیک"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "episodes/episode-123-4",
+    "insight/insight-37",
+    "chairside/chairside-38",
+    "sharehub/share-41",
+    "sharehub/share-86"
+   ]
+  },
+  {
    "key": "لایبرری_دیجیتال",
    "tag": "#لایبرری_دیجیتال",
    "domain": "clinical",
@@ -8984,38 +9051,6 @@
     "insight/insight-35",
     "insight/insight-117",
     "sharehub/share-74"
-   ]
-  },
-  {
-   "key": "لبه_اینسایزال",
-   "tag": "#لبه_اینسایزال",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "مدیریتِ لبه‌ی برنده در تراش لمینت.",
-   "use_when": "مقاله طرحِ لبه را تعیین کند.",
-   "aliases": [
-    "incisal edge preparation",
-    "لبه برنده لمینت",
-    "تراش لبه انسیزال",
-    "incisal edge",
-    "لبه برنده",
-    "incisal edge position",
-    "موقعیت لبه انسیزال",
-    "اینسایزال اج",
-    "انسیزال اج",
-    "لبه اینسیزال"
-   ],
-   "variants": [
-    "#لبه_انسیزال"
-   ],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "episodes/episode-120-1",
-    "sharehub/share-8",
-    "chairside/chairside-19",
-    "insight/insight-61",
-    "sharehub/share-21"
    ]
   },
   {
@@ -9889,6 +9924,37 @@
    ]
   },
   {
+   "key": "بات_جوینت",
+   "tag": "#بات_جوینت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "طرحِ لبه‌ی اینسایزال به‌صورت اتصال سربه‌سر.",
+   "use_when": "مقاله بین طرح‌های لبه انتخاب کند.",
+   "aliases": [
+    "اتصال سربه سر",
+    "لبه بات",
+    "Butt Joint",
+    "بات جاینت",
+    "butt margin",
+    "بات مارجین",
+    "اتصال لب به لب",
+    "لبه سربه سر"
+   ],
+   "variants": [
+    "#Butt_Joint"
+   ],
+   "co_tags": [
+    "#Butt_Joint"
+   ],
+   "count": 4,
+   "content_ids": [
+    "sharehub/share-8",
+    "sharehub/share-18",
+    "notecast/episode-40",
+    "sharehub/share-86"
+   ]
+  },
+  {
    "key": "باز_کردن_کانتکت",
    "tag": "#باز_کردن_کانتکت",
    "domain": "clinical",
@@ -10603,34 +10669,6 @@
     "notecast/episode-18",
     "sharehub/share-20",
     "notecast/episode-43"
-   ]
-  },
-  {
-   "key": "شکست_سرامیک",
-   "tag": "#شکست_سرامیک",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "چیپ یا پریدگیِ لبه‌ی سرامیک.",
-   "use_when": "مقاله علتِ شکستِ سرامیک را دنبال کند.",
-   "aliases": [
-    "ceramic fracture",
-    "چیپینگ",
-    "پریدگی سرامیک",
-    "chipping",
-    "لب پریدگی",
-    "شکستگی سرامیک",
-    "شکستن سرامیک",
-    "چیپ شدن سرامیک",
-    "لب پر شدن سرامیک"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "episodes/episode-123-4",
-    "insight/insight-37",
-    "chairside/chairside-38",
-    "sharehub/share-41"
    ]
   },
   {
@@ -11592,36 +11630,6 @@
     "sharehub/share-21",
     "sharehub/share-59",
     "chairside/chairside-80"
-   ]
-  },
-  {
-   "key": "بات_جوینت",
-   "tag": "#بات_جوینت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "طرحِ لبه‌ی اینسایزال به‌صورت اتصال سربه‌سر.",
-   "use_when": "مقاله بین طرح‌های لبه انتخاب کند.",
-   "aliases": [
-    "اتصال سربه سر",
-    "لبه بات",
-    "Butt Joint",
-    "بات جاینت",
-    "butt margin",
-    "بات مارجین",
-    "اتصال لب به لب",
-    "لبه سربه سر"
-   ],
-   "variants": [
-    "#Butt_Joint"
-   ],
-   "co_tags": [
-    "#Butt_Joint"
-   ],
-   "count": 3,
-   "content_ids": [
-    "sharehub/share-8",
-    "sharehub/share-18",
-    "notecast/episode-40"
    ]
   },
   {
