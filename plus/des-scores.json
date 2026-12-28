@@ -95155,5 +95155,421 @@
     "fidelity": [
       null
     ]
+  },
+  "notecast/episode-48": {
+    "scored_at": "2026-12-28",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Rethinking ferrule – a new approach to an old dilemma",
+          "authors": "A. Jotkowitz, N. Samet",
+          "year": 2010,
+          "journal": "British Dental Journal 209(1):25-33",
+          "doi": "10.1038/sj.bdj.2010.580"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 15,
+          "anchor": "narrative literature review with a single-database search and a derived risk classification (THERAPY narrative review row, 15)",
+          "evidence_quote": "A review of the literature based on a search in PubMed was performed"
+        },
+        "q_method": {
+          "tool": "AMSTAR-2",
+          "domains": [
+            {
+              "domain": "protocol registered before commencement",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "Read the abstract, Introduction (aims), Part 1 to Part 3 and the Conclusion. None of them mentions a protocol, a registration or a PROSPERO record, and no registration or protocol wording appears anywhere in the text."
+            },
+            {
+              "domain": "adequacy of the literature search",
+              "rating": "high",
+              "evidence_quote": "A review of the literature based on a search in PubMed was performed",
+              "note": "3b-i threshold: fewer than 2 bibliographic databases. PubMed is the only database named."
+            },
+            {
+              "domain": "justification for excluding individual studies",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "3b-iii: both (a) and (b) are missing. (a) No screening account with counts and no flow diagram. (b) No inclusion or exclusion criteria. Searched the abstract, Introduction and Part 1 for records, screening, eligibility, inclusion or exclusion wording and found none."
+            },
+            {
+              "domain": "risk of bias assessment of included studies",
+              "rating": "some_concerns",
+              "evidence_quote": "was performed using a static load from the",
+              "note": "There is no systematic appraisal step. The paper does give an ad hoc critique of individual studies' methods (load direction, in vitro tooth type), so the domain is addressed only partially."
+            },
+            {
+              "domain": "appropriateness of meta-analytical methods",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "Read the abstract, Part 1 and the Conclusion. No synthesis or statistical pooling method is described anywhere. The Conclusion's word 'pooled' describes a narrative collation, not a stated method."
+            },
+            {
+              "domain": "assessment of publication bias",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "No publication bias, small-study effect or funnel wording anywhere in the text. Methods, Part 1 and the Conclusion were read."
+            }
+          ],
+          "multiplier": 0.3
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 1,
+            "evidence_quote": "",
+            "note": "Read the affiliations and correspondence block, the 'Refereed Paper / Accepted' line, the Conclusion and the reference list. No conflict-of-interest, competing interest or funding declaration was found. The supplied text ends inside the reference list, but no declaration block appears anywhere in it. Scaled to 8×15/100=1.2→1."
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "applies to RCTs only; this is a narrative review"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable to a secondary study"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "The source text states no follow-up duration for any survival claim, so no short follow-up can be quoted against it."
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 4,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "امتیاز DES این مقاله ۴ از ۱۰۰ است، در باند E (سطح پیش‌زمینه و نظر) برای پرسش THERAPY.",
+        "interpretation_fa": "این مقاله یک narrative review است. جستجوی آن فقط در PubMed انجام شده و پروتکل، معیار ورود و ارزیابی نظام‌مند کیفیت مطالعات ندارد، به همین دلیل امتیازش پایین است. ارزش اصلی آن یک چارچوب مفهومی است: طبقه‌بندی ریسک ferrule بر اساس ارتفاع، ضخامت عاج، محل دیواره‌ها و نیروی جانبی. نویسندگان این چارچوب را برای کمک به طرح درمان پیشنهاد کرده‌اند."
+      }
+    ],
+    "fidelity": [
+      {
+        "des_version": "3.7",
+        "mode": "FIDELITY",
+        "scope": "SOURCE",
+        "text_basis": "FULL_TEXT",
+        "claims": [
+          {
+            "id": "u1",
+            "claim_quote": "طبقه‌بندی فرول و ریسک شکست دندان",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "heading only"
+          },
+          {
+            "id": "u2",
+            "claim_quote": "تاریخ انتشار: 2026-12-28",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "date only"
+          },
+          {
+            "id": "u3",
+            "claim_quote": "آخرین بازبینی: 2026-12-28",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "date only"
+          },
+          {
+            "id": "u4",
+            "claim_quote": "در قسمت ۴۸ دنت‌کست، به بخش دوم مقالهٔ Jotkowitz و Samet می‌پردازیم که در آن دندان‌ها بر اساس وضعیت فرول و ریسک شکست طبقه‌بندی شده‌اند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "The literature was collaborated and a classifi cation based on risk\nassessment was derived from the available evidence.",
+            "source_ref": null,
+            "note": "معرفی قسمت ۴۸، قاب‌بندی خود صفحه است؛ طبقه‌بندی مبتنی بر ریسک در متن منبع آمده است."
+          },
+          {
+            "id": "u5",
+            "claim_quote": "چه عواملی اهمیت دارند؟",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "heading only"
+          },
+          {
+            "id": "u6",
+            "claim_quote": "ارتفاع دیوارهٔ عاجی حداقل ۲ میلی‌متر در بیش از نیمی از همان سطح دندان",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "A wall is consid-\nered to contribute to the ferrule only\nif it is 2 mm of height and continues\nalong more than half of the tooth\nsurface",
+            "source_ref": null,
+            "note": "در بخش طبقه‌بندی و معیار ارتفاع دیواره، ۲ میلی‌متر و بیش از نصف سطح آمده است."
+          },
+          {
+            "id": "u7",
+            "claim_quote": "ضخامت دیواره حداقل ۱ میلی‌متر پس از تراش",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "A wall is\nconsidered to contribute to the ferrule\nonly if it is 1 mm thick",
+            "source_ref": null,
+            "note": "این جمله در بند ضخامت عاج باقی‌مانده پس از تراش آمده است."
+          },
+          {
+            "id": "u8",
+            "claim_quote": "تعداد و موقعیت دیواره‌های باقی‌مانده",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "c) The number of remaining dentine\nwalls, and their location (location is\nrepresented by corresponding side)",
+            "source_ref": null,
+            "note": "بند مستقل معیار سوم در طبقه‌بندی."
+          },
+          {
+            "id": "u9",
+            "claim_quote": "شدت نیروهای لترال وارد بر دندان",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "These are defi ned as light lateral\nloads or heavy lateral loads based on\nthe type of tooth and occlusal scheme.",
+            "source_ref": null,
+            "note": "در تعریف عامل چهارم، شدت نیروهای لترال به سبک و سنگین تقسیم شده است."
+          },
+          {
+            "id": "u10",
+            "claim_quote": "طبقه‌بندی ریسک شکست",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "heading only"
+          },
+          {
+            "id": "u11",
+            "claim_quote": "A: فرول کامل در تمام سطوح",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Sound dentine walls remaining all around\nthe tooth, with height greater than 2\nmm and with a minimum thickness of 1\nmm.",
+            "source_ref": null,
+            "note": "تعریف Category A."
+          },
+          {
+            "id": "u12",
+            "claim_quote": "B: ریسک کم؛ نقص یک دیوارهٔ پروگزیمال، یا هر دو دیوارهٔ پروگزیمال تحت نیروهای سبک.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Compromised or no ferrule present on\neither proximal surface.",
+            "source_ref": null,
+            "note": "هر دو حالت در تعریف Category B آمده‌اند؛ ادامه همان بند دو دیواره پروگزیمال تحت نیروهای سبک را نیز صریحاً ذکر می‌کند و سطح ریسک را کم می‌نامد."
+          },
+          {
+            "id": "u13",
+            "claim_quote": "C: ریسک متوسط؛ نقص هر دو دیوارهٔ پروگزیمال تحت نیروهای سنگین، یا نقص یک دیوارهٔ باکال یا لینگوال تحت نیروهای سبک.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "Two compromised proximal walls on a\ntooth that undergoes heavy lateral loads\nOR a compromised buccal or lingual wall\non a tooth that undergoes light lateral\nloads.",
+            "source_ref": null,
+            "note": "تعریف Category C، با تأیید سطح ریسک متوسط در جمله بعدی."
+          },
+          {
+            "id": "u14",
+            "claim_quote": "D: ریسک بالا؛ نقص فرول باکال یا لینگوال تحت نیروهای سنگین، نقص هم‌زمان هر دو یا باقی ماندن تنها یک دیواره یا دو دیوارهٔ مجاور",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "A compromised buccal or lingual wall\non a tooth that undergoes heavy lateral\nloads OR a compromised buccal, and lin-\ngual wall on any tooth OR a tooth that\nhas only two adjacent walls or only a\nsingle wall remaining.",
+            "source_ref": null,
+            "note": "تعریف Category D، با تأیید سطح ریسک بالا در جمله بعدی."
+          },
+          {
+            "id": "u15",
+            "claim_quote": "X: عدم امکان ایجاد فرول؛ دندان در این طبقه‌بندی غیرقابل بازسازی محسوب می‌شود.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "No ferrule can be established, such that the\ntooth is non-restorable.",
+            "source_ref": null,
+            "note": "تعریف Category X."
+          },
+          {
+            "id": "u16",
+            "claim_quote": "نکتهٔ مهم این طبقه‌بندی آن است که فقط تعداد دیواره‌ها اهمیت ندارد؛ موقعیت آن‌ها و جهت و شدت نیروها نیز در ارزیابی ریسک شکست مؤثرند.",
+            "verdict": "MATCHES",
+            "change_kind": null,
+            "source_quote": "In addition to the traditionally accepted\nconsideration of ensuring adequate ferrule\nheight, the additional aspects that the lit-\nerature supports to be incorporated when\nrestoring teeth are: a) the width of remain-\ning dentine, b) the number of walls remain-\ning and their location and c) the type of\ntooth and the lateral load on that tooth.",
+            "source_ref": null,
+            "note": "متن منبع هم بر موقعیت دیواره‌ها و هم بار لترال تاکید دارد و در بخش طبقه‌بندی بار لترال را به دو شدت تقسیم می‌کند؛ جهت بار نیز در بخش lateral load تشریح شده است."
+          },
+          {
+            "id": "u17",
+            "claim_quote": "در قسمت بعدی، گایدلاین‌های بالینی پیشنهادی برای هر گروه را بررسی می‌کنیم.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "signpost announcing the next episode"
+          },
+          {
+            "id": "u18",
+            "claim_quote": "محتوای این صفحه برای استفادهٔ آموزشی دندان‌پزشکان و دانشجویان دندان‌پزشکی تهیه شده است.",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "page scope only"
+          },
+          {
+            "id": "u19",
+            "claim_quote": "منبع علمی:",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "source label only"
+          },
+          {
+            "id": "u20",
+            "claim_quote": "Anna Jotkowitz",
+            "verdict": "NOT_A_CLAIM",
+            "change_kind": null,
+            "source_quote": "",
+            "source_ref": null,
+            "note": "author name / citation label only"
+          }
+        ],
+        "counts": {
+          "matches": 11,
+          "altered": 0,
+          "reversed": 0,
+          "not_in_source": 0,
+          "not_assessable": 0,
+          "author_view": 0,
+          "not_a_claim": 9
+        },
+        "assessable": 11,
+        "fidelity_score": 100,
+        "level": "HIGH",
+        "provisional": false,
+        "source_conclusion": "A standard classifi cation of clinical conditions should be adopted, so that a uniform approach and accepted clinical guidelines can be adapted for the restoration of broken down teeth.",
+        "fact_fa": "از ۱۱ ادعایی که منبع به آن پرداخته‌اند، ۱۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+        "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+      }
+    ]
+  },
+  "episodes/episode-48": {
+    "scored_at": "2026-12-28",
+    "sources": [
+      {
+        "des_version": "3.7",
+        "content_type": "RESEARCH",
+        "question_type": "THERAPY",
+        "text_basis": "FULL_TEXT",
+        "citation": {
+          "title": "Rethinking ferrule – a new approach to an old dilemma",
+          "authors": "A. Jotkowitz, N. Samet",
+          "year": 2010,
+          "journal": "British Dental Journal 209(1):25-33",
+          "doi": "10.1038/sj.bdj.2010.580"
+        },
+        "journal_quartile": {
+          "value": "NR",
+          "source": "NR"
+        },
+        "s_design": {
+          "value": 15,
+          "anchor": "narrative literature review with a single-database search and a derived risk classification (THERAPY narrative review row, 15)",
+          "evidence_quote": "A review of the literature based on a search in PubMed was performed"
+        },
+        "q_method": {
+          "tool": "AMSTAR-2",
+          "domains": [
+            {
+              "domain": "protocol registered before commencement",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "Read the abstract, Introduction (aims), Part 1 to Part 3 and the Conclusion. None of them mentions a protocol, a registration or a PROSPERO record, and no registration or protocol wording appears anywhere in the text."
+            },
+            {
+              "domain": "adequacy of the literature search",
+              "rating": "high",
+              "evidence_quote": "A review of the literature based on a search in PubMed was performed",
+              "note": "3b-i threshold: fewer than 2 bibliographic databases. PubMed is the only database named."
+            },
+            {
+              "domain": "justification for excluding individual studies",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "3b-iii: both (a) and (b) are missing. (a) No screening account with counts and no flow diagram. (b) No inclusion or exclusion criteria. Searched the abstract, Introduction and Part 1 for records, screening, eligibility, inclusion or exclusion wording and found none."
+            },
+            {
+              "domain": "risk of bias assessment of included studies",
+              "rating": "some_concerns",
+              "evidence_quote": "was performed using a static load from the",
+              "note": "There is no systematic appraisal step. The paper does give an ad hoc critique of individual studies' methods (load direction, in vitro tooth type), so the domain is addressed only partially."
+            },
+            {
+              "domain": "appropriateness of meta-analytical methods",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "Read the abstract, Part 1 and the Conclusion. No synthesis or statistical pooling method is described anywhere. The Conclusion's word 'pooled' describes a narrative collation, not a stated method."
+            },
+            {
+              "domain": "assessment of publication bias",
+              "rating": "high",
+              "evidence_quote": "",
+              "note": "No publication bias, small-study effect or funnel wording anywhere in the text. Methods, Part 1 and the Conclusion were read."
+            }
+          ],
+          "multiplier": 0.3
+        },
+        "penalties": [
+          {
+            "item": "no conflict-of-interest statement / manufacturer funding",
+            "base_points": 8,
+            "points": 1,
+            "evidence_quote": "",
+            "note": "Read the affiliations and correspondence block, the 'Refereed Paper / Accepted' line, the Conclusion and the reference list. No conflict-of-interest, competing interest or funding declaration was found. The supplied text ends inside the reference list, but no declaration block appears anywhere in it. Scaled to 8×15/100=1.2→1."
+          },
+          {
+            "item": "clinical trial not prospectively registered",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "applies to RCTs only; this is a narrative review"
+          },
+          {
+            "item": "no sample size justification / power analysis",
+            "base_points": 5,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "not applicable to a secondary study"
+          },
+          {
+            "item": "follow-up shorter than the outcome requires",
+            "base_points": 3,
+            "points": 0,
+            "evidence_quote": "",
+            "note": "The source text states no follow-up duration for any survival claim, so no short follow-up can be quoted against it."
+          }
+        ],
+        "commentary_checklist": null,
+        "des_score": 4,
+        "band": "E",
+        "provisional": false,
+        "fact_fa": "امتیاز DES این مقاله ۴ از ۱۰۰ است، در باند E (سطح پیش‌زمینه و نظر) برای پرسش THERAPY.",
+        "interpretation_fa": "این مقاله یک narrative review است. جستجوی آن فقط در PubMed انجام شده و پروتکل، معیار ورود و ارزیابی نظام‌مند کیفیت مطالعات ندارد، به همین دلیل امتیازش پایین است. ارزش اصلی آن یک چارچوب مفهومی است: طبقه‌بندی ریسک ferrule بر اساس ارتفاع، ضخامت عاج، محل دیواره‌ها و نیروی جانبی. نویسندگان این چارچوب را برای کمک به طرح درمان پیشنهاد کرده‌اند."
+      }
+    ]
   }
 }
