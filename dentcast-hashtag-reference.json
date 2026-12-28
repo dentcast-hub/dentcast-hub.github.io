@@ -551,7 +551,7 @@
     "#چیرساید"
    ],
    "co_tags": [],
-   "count": 78,
+   "count": 79,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -630,7 +630,8 @@
     "chairside/chairside-79",
     "chairside/chairside-80",
     "chairside/chairside-81",
-    "chairside/chairside-82"
+    "chairside/chairside-82",
+    "chairside/chairside-83"
    ]
   },
   {
@@ -750,7 +751,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 67,
+   "count": 68,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -818,7 +819,8 @@
     "chairside/chairside-79",
     "chairside/chairside-80",
     "chairside/chairside-81",
-    "chairside/chairside-82"
+    "chairside/chairside-82",
+    "chairside/chairside-83"
    ]
   },
   {
@@ -1739,6 +1741,59 @@
    ]
   },
   {
+   "key": "فرول",
+   "tag": "#فرول",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "حلقه‌ی دیواره‌ی سالمِ دندان که روکش رویش می‌نشیند.",
+   "use_when": "مقاله فرول را شرطِ تصمیم بداند.",
+   "aliases": [
+    "ferrule",
+    "فرول افکت",
+    "ferrule effect",
+    "فرال"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 34,
+   "content_ids": [
+    "episodes/episode-47",
+    "episodes/episode-48",
+    "episodes/episode-49",
+    "episodes/episode-147-7",
+    "insight/insight-4",
+    "insight/insight-7",
+    "insight/insight-13",
+    "chairside/chairside-5",
+    "chairside/chairside-6",
+    "chairside/chairside-9",
+    "dentai/dentai-27",
+    "metanotes/meta-15",
+    "metanotes/meta-19",
+    "insight/insight-58",
+    "chairside/chairside-27",
+    "chairside/chairside-28",
+    "insight/insight-64",
+    "chairside/chairside-30",
+    "sharehub/share-18",
+    "dentai/dentai-33",
+    "insight/insight-76",
+    "sharehub/share-20",
+    "insight/insight-84",
+    "insight/insight-93",
+    "insight/insight-97",
+    "chairside/chairside-44",
+    "sharehub/share-43",
+    "insight/insight-105",
+    "metanotes/meta-23",
+    "chairside/chairside-67",
+    "chairside/chairside-70",
+    "chairside/chairside-76",
+    "notecast/episode-47",
+    "chairside/chairside-83"
+   ]
+  },
+  {
    "key": "باندینگ",
    "tag": "#باندینگ",
    "domain": "clinical",
@@ -1788,58 +1843,6 @@
     "insight/insight-121",
     "sharehub/share-66",
     "sharehub/share-79"
-   ]
-  },
-  {
-   "key": "فرول",
-   "tag": "#فرول",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "حلقه‌ی دیواره‌ی سالمِ دندان که روکش رویش می‌نشیند.",
-   "use_when": "مقاله فرول را شرطِ تصمیم بداند.",
-   "aliases": [
-    "ferrule",
-    "فرول افکت",
-    "ferrule effect",
-    "فرال"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 33,
-   "content_ids": [
-    "episodes/episode-47",
-    "episodes/episode-48",
-    "episodes/episode-49",
-    "episodes/episode-147-7",
-    "insight/insight-4",
-    "insight/insight-7",
-    "insight/insight-13",
-    "chairside/chairside-5",
-    "chairside/chairside-6",
-    "chairside/chairside-9",
-    "dentai/dentai-27",
-    "metanotes/meta-15",
-    "metanotes/meta-19",
-    "insight/insight-58",
-    "chairside/chairside-27",
-    "chairside/chairside-28",
-    "insight/insight-64",
-    "chairside/chairside-30",
-    "sharehub/share-18",
-    "dentai/dentai-33",
-    "insight/insight-76",
-    "sharehub/share-20",
-    "insight/insight-84",
-    "insight/insight-93",
-    "insight/insight-97",
-    "chairside/chairside-44",
-    "sharehub/share-43",
-    "insight/insight-105",
-    "metanotes/meta-23",
-    "chairside/chairside-67",
-    "chairside/chairside-70",
-    "chairside/chairside-76",
-    "notecast/episode-47"
    ]
   },
   {
@@ -2131,6 +2134,55 @@
    ]
   },
   {
+   "key": "افزایش_طول_تاج",
+   "tag": "#افزایش_طول_تاج",
+   "domain": null,
+   "words": 3,
+   "definition": "crown lengthening — به‌دست آوردن ساختار با جابه‌جایی لثه و استخوان.",
+   "use_when": "مقاله این جراحی را تجویز، رد، یا هزینه‌اش را بسنجد.",
+   "aliases": [
+    "کراون لنتنینگ",
+    "crown lengthening",
+    "لنتنینگ",
+    "کراون لنتنینگ زیبایی",
+    "esthetic crown lengthening",
+    "کراون لنگتنینگ",
+    "clinical crown lengthening",
+    "جراحی افزایش طول تاج",
+    "کراون لنت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 25,
+   "content_ids": [
+    "episodes/episode-75",
+    "episodes/episode-76",
+    "episodes/episode-77",
+    "episodes/episode-78",
+    "insight/insight-7",
+    "chairside/chairside-6",
+    "chairside/chairside-16",
+    "chairside/chairside-21",
+    "insight/insight-55",
+    "insight/insight-64",
+    "chairside/chairside-30",
+    "sharehub/share-14",
+    "sharehub/share-19",
+    "sharehub/share-24",
+    "insight/insight-93",
+    "sharehub/share-43",
+    "insight/insight-106",
+    "metanotes/meta-23",
+    "chairside/chairside-52",
+    "sharehub/share-49",
+    "chairside/chairside-62",
+    "chairside/chairside-67",
+    "chairside/chairside-76",
+    "chairside/chairside-78",
+    "chairside/chairside-83"
+   ]
+  },
+  {
    "key": "تشخیص_افتراقی",
    "tag": "#تشخیص_افتراقی",
    "domain": "clinical",
@@ -2226,54 +2278,6 @@
     "dentai/promptologist/prompt7-1",
     "dentai/promptologist/prompt7-2",
     "dentai/promptologist/prompt-append2-1"
-   ]
-  },
-  {
-   "key": "افزایش_طول_تاج",
-   "tag": "#افزایش_طول_تاج",
-   "domain": null,
-   "words": 3,
-   "definition": "crown lengthening — به‌دست آوردن ساختار با جابه‌جایی لثه و استخوان.",
-   "use_when": "مقاله این جراحی را تجویز، رد، یا هزینه‌اش را بسنجد.",
-   "aliases": [
-    "کراون لنتنینگ",
-    "crown lengthening",
-    "لنتنینگ",
-    "کراون لنتنینگ زیبایی",
-    "esthetic crown lengthening",
-    "کراون لنگتنینگ",
-    "clinical crown lengthening",
-    "جراحی افزایش طول تاج",
-    "کراون لنت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 24,
-   "content_ids": [
-    "episodes/episode-75",
-    "episodes/episode-76",
-    "episodes/episode-77",
-    "episodes/episode-78",
-    "insight/insight-7",
-    "chairside/chairside-6",
-    "chairside/chairside-16",
-    "chairside/chairside-21",
-    "insight/insight-55",
-    "insight/insight-64",
-    "chairside/chairside-30",
-    "sharehub/share-14",
-    "sharehub/share-19",
-    "sharehub/share-24",
-    "insight/insight-93",
-    "sharehub/share-43",
-    "insight/insight-106",
-    "metanotes/meta-23",
-    "chairside/chairside-52",
-    "sharehub/share-49",
-    "chairside/chairside-62",
-    "chairside/chairside-67",
-    "chairside/chairside-76",
-    "chairside/chairside-78"
    ]
   },
   {
@@ -4085,6 +4089,47 @@
    ]
   },
   {
+   "key": "گیر_غذایی",
+   "tag": "#گیر_غذایی",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "گیر کردنِ غذا در فضای بین‌دندانی.",
+   "use_when": "مقاله گیر غذایی را نشانه یا پیامدِ یک تصمیم بداند.",
+   "aliases": [
+    "food impaction",
+    "گیر کردن غذا",
+    "ایمپکشن غذا",
+    "فود ایمپکشن",
+    "ایمپکشن غذایی",
+    "گیر مواد غذایی",
+    "food trapping",
+    "فودایمپکشن"
+   ],
+   "variants": [
+    "#Food_Impaction"
+   ],
+   "co_tags": [
+    "#Food_Impaction"
+   ],
+   "count": 14,
+   "content_ids": [
+    "episodes/episode-121-1",
+    "insight/insight-7",
+    "episodes/episode-159",
+    "chairside/chairside-28",
+    "chairside/chairside-37",
+    "insight/insight-73",
+    "chairside/chairside-50",
+    "episodes/episode-163",
+    "chairside/chairside-55",
+    "episodes/episode-164",
+    "insight/insight-122",
+    "chairside/chairside-62",
+    "chairside/chairside-77",
+    "chairside/chairside-83"
+   ]
+  },
+  {
    "key": "ارتباط_با_لابراتوار",
    "tag": "#ارتباط_با_لابراتوار",
    "domain": "clinical",
@@ -4330,46 +4375,6 @@
     "dentcast-plus/video-14",
     "insight/insight-97",
     "sharehub/share-52"
-   ]
-  },
-  {
-   "key": "گیر_غذایی",
-   "tag": "#گیر_غذایی",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "گیر کردنِ غذا در فضای بین‌دندانی.",
-   "use_when": "مقاله گیر غذایی را نشانه یا پیامدِ یک تصمیم بداند.",
-   "aliases": [
-    "food impaction",
-    "گیر کردن غذا",
-    "ایمپکشن غذا",
-    "فود ایمپکشن",
-    "ایمپکشن غذایی",
-    "گیر مواد غذایی",
-    "food trapping",
-    "فودایمپکشن"
-   ],
-   "variants": [
-    "#Food_Impaction"
-   ],
-   "co_tags": [
-    "#Food_Impaction"
-   ],
-   "count": 13,
-   "content_ids": [
-    "episodes/episode-121-1",
-    "insight/insight-7",
-    "episodes/episode-159",
-    "chairside/chairside-28",
-    "chairside/chairside-37",
-    "insight/insight-73",
-    "chairside/chairside-50",
-    "episodes/episode-163",
-    "chairside/chairside-55",
-    "episodes/episode-164",
-    "insight/insight-122",
-    "chairside/chairside-62",
-    "chairside/chairside-77"
    ]
   },
   {
@@ -6468,6 +6473,41 @@
    ]
   },
   {
+   "key": "dme",
+   "tag": "#DME",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "Deep Margin Elevation — بالا آوردنِ مارجینِ عمیق با کامپوزیت تا ایزولاسیون و باندِ ترمیمِ غیرمستقیم ممکن شود.",
+   "use_when": "مقاله DME را آموزش یا ارزیابی کند.",
+   "aliases": [
+    "deep margin elevation",
+    "دی ام ای",
+    "بالا آوردن مارجین",
+    "دیپ مارژین الویشن",
+    "دیپ مارجین",
+    "دیپ مارجین الویشن",
+    "margin elevation",
+    "مارجین الویشن",
+    "coronal margin relocation",
+    "margin relocation",
+    "proximal box elevation",
+    "مارژین الویشن",
+    "ارتقای مارجین"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "episodes/episode-7",
+    "episodes/episode-75",
+    "episodes/episode-76",
+    "episodes/episode-77",
+    "episodes/episode-78",
+    "notecast/episode-7",
+    "chairside/chairside-83"
+   ]
+  },
+  {
    "key": "اتچمنت_اوردنچر",
    "tag": "#اتچمنت_اوردنچر",
    "domain": null,
@@ -7474,40 +7514,6 @@
    ]
   },
   {
-   "key": "dme",
-   "tag": "#DME",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "Deep Margin Elevation — بالا آوردنِ مارجینِ عمیق با کامپوزیت تا ایزولاسیون و باندِ ترمیمِ غیرمستقیم ممکن شود.",
-   "use_when": "مقاله DME را آموزش یا ارزیابی کند.",
-   "aliases": [
-    "deep margin elevation",
-    "دی ام ای",
-    "بالا آوردن مارجین",
-    "دیپ مارژین الویشن",
-    "دیپ مارجین",
-    "دیپ مارجین الویشن",
-    "margin elevation",
-    "مارجین الویشن",
-    "coronal margin relocation",
-    "margin relocation",
-    "proximal box elevation",
-    "مارژین الویشن",
-    "ارتقای مارجین"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "episodes/episode-7",
-    "episodes/episode-75",
-    "episodes/episode-76",
-    "episodes/episode-77",
-    "episodes/episode-78",
-    "notecast/episode-7"
-   ]
-  },
-  {
    "key": "global_diagnosis",
    "tag": "#Global_Diagnosis",
    "domain": "clinical",
@@ -8467,6 +8473,32 @@
     "episodes/episode-11",
     "episodes/episode-16",
     "episodes/episode-136"
+   ]
+  },
+  {
+   "key": "آمالگام",
+   "tag": "#آمالگام",
+   "domain": null,
+   "words": 1,
+   "definition": "ترمیم آمالگام و جایگاهش امروز.",
+   "use_when": "مقاله آمالگام را با گزینه‌ی دیگری مقایسه کند.",
+   "aliases": [
+    "amalgam",
+    "dental amalgam",
+    "امالگام",
+    "آمالگم",
+    "silver filling",
+    "پرکردگی نقره ای"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "insight/insight-49",
+    "dentai/dentai-22",
+    "insight/insight-67",
+    "chairside/chairside-68",
+    "chairside/chairside-83"
    ]
   },
   {
@@ -9702,31 +9734,6 @@
     "notecast/episode-12",
     "insight/insight-36",
     "sharehub/share-23"
-   ]
-  },
-  {
-   "key": "آمالگام",
-   "tag": "#آمالگام",
-   "domain": null,
-   "words": 1,
-   "definition": "ترمیم آمالگام و جایگاهش امروز.",
-   "use_when": "مقاله آمالگام را با گزینه‌ی دیگری مقایسه کند.",
-   "aliases": [
-    "amalgam",
-    "dental amalgam",
-    "امالگام",
-    "آمالگم",
-    "silver filling",
-    "پرکردگی نقره ای"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "insight/insight-49",
-    "dentai/dentai-22",
-    "insight/insight-67",
-    "chairside/chairside-68"
    ]
   },
   {
@@ -12731,6 +12738,33 @@
    ]
   },
   {
+   "key": "فورکا",
+   "tag": "#فورکا",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "ناحیه‌ی دوشاخه شدنِ ریشه‌ها — مرزی که جراحیِ افزایش طول تاج نباید از آن رد شود.",
+   "use_when": "مقاله درگیریِ فورکا را محدودیت یا ریسک بداند.",
+   "aliases": [
+    "furcation",
+    "درگیری فورکا",
+    "فورکیشن",
+    "ناحیه فورکا",
+    "furca",
+    "bifurcation",
+    "بایفورکیشن",
+    "دوشاخگی ریشه",
+    "انشعاب ریشه"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "insight/insight-7",
+    "chairside/chairside-28",
+    "chairside/chairside-83"
+   ]
+  },
+  {
    "key": "قالبگیری_اوپن_تری",
    "tag": "#قالبگیری_اوپن_تری",
    "domain": "clinical",
@@ -15691,32 +15725,6 @@
    "content_ids": [
     "chairside/chairside-2",
     "chairside/chairside-50"
-   ]
-  },
-  {
-   "key": "فورکا",
-   "tag": "#فورکا",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "ناحیه‌ی دوشاخه شدنِ ریشه‌ها — مرزی که جراحیِ افزایش طول تاج نباید از آن رد شود.",
-   "use_when": "مقاله درگیریِ فورکا را محدودیت یا ریسک بداند.",
-   "aliases": [
-    "furcation",
-    "درگیری فورکا",
-    "فورکیشن",
-    "ناحیه فورکا",
-    "furca",
-    "bifurcation",
-    "بایفورکیشن",
-    "دوشاخگی ریشه",
-    "انشعاب ریشه"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "insight/insight-7",
-    "chairside/chairside-28"
    ]
   },
   {
