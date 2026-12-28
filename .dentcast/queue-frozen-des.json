@@ -1585,5 +1585,23 @@
       ],
       "dropped": []
     }
+  },
+  "chairside/chairside-83": {
+    "queue_ref": "queue/89-chairside-deep-caries-crown-lengthening",
+    "record_sha256": "e3480eb2799f0c80f936ce391f63ddde9cf2199ccc558f93349eb375af7a13ff",
+    "installed_at": "2026-12-28",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }
