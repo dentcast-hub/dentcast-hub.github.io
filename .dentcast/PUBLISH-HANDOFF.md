@@ -20,6 +20,15 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
     "context": {
       "approvals": [
         {
+          "decision": "agent-authored lead kept",
+          "evidence": [
+            "agent proposal under standing acceptance (Hard Rule 14)",
+            "unchanged from Push 2 f96ebe92; restored from dependency_invalidation_v1 audit"
+          ],
+          "scope": "authored-intro",
+          "status": "confirmed"
+        },
+        {
           "decision": "\u0637\u0628\u0642\u0647\u200c\u0628\u0646\u062f\u06cc \u0641\u0631\u0648\u0644 \u0648 \u0631\u06cc\u0633\u06a9 \u0634\u06a9\u0633\u062a \u062f\u0646\u062f\u0627\u0646",
           "evidence": [
             "agent proposal under standing acceptance (Hard Rule 14)"
@@ -33,14 +42,6 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
             "agent proposal under standing acceptance (Hard Rule 14)"
           ],
           "scope": "caption",
-          "status": "confirmed"
-        },
-        {
-          "decision": "agent-authored lead kept",
-          "evidence": [
-            "agent proposal under standing acceptance (Hard Rule 14)"
-          ],
-          "scope": "authored-intro",
           "status": "confirmed"
         }
       ],
@@ -65,6 +66,95 @@ Git facts are reconstructed from Git and are not duplicated in this handoff.
             "parent episode 48 credit CSS exact from episode 47"
           ],
           "kind": "citation_style"
+        },
+        {
+          "from_step": "C.6",
+          "kind": "dependency_invalidation_v1",
+          "reason": "Run 52254135499 artifact 18032548858: C8-builder-1 update-homepage-counters.py refused MIXED_LINE_ENDINGS index.html. Base index LF only; Push 2 inserted exactly one CRLF in the new Pulse entry. Reopen C.6 only; convert that CRLF to LF, preserve all content and scientific approvals.",
+          "superseded": {
+            "approvals": [
+              {
+                "decision": "\u0637\u0628\u0642\u0647\u200c\u0628\u0646\u062f\u06cc \u0641\u0631\u0648\u0644 \u0648 \u0631\u06cc\u0633\u06a9 \u0634\u06a9\u0633\u062a \u062f\u0646\u062f\u0627\u0646",
+                "evidence": [
+                  "agent proposal under standing acceptance (Hard Rule 14)"
+                ],
+                "scope": "title",
+                "status": "confirmed"
+              },
+              {
+                "decision": "\u062e\u0644\u0627\u0635\u0647\u0654 \u0627\u067e\u06cc\u0632\u0648\u062f \u06f4\u06f8 \u062f\u0646\u062a\u200c\u06a9\u0633\u062a \u0628\u0631 \u0627\u0633\u0627\u0633 \u0645\u0642\u0627\u0644\u0647\u0654 \u0645\u0631\u0648\u0631\u06cc Jotkowitz \u0648 Samet\u061b \u0637\u0628\u0642\u0647\u200c\u0628\u0646\u062f\u06cc \u0641\u0631\u0648\u0644 \u0628\u0627 \u062a\u0648\u062c\u0647 \u0628\u0647 \u0645\u0648\u0642\u0639\u06cc\u062a \u062f\u06cc\u0648\u0627\u0631\u0647\u200c\u0647\u0627\u06cc \u0628\u0627\u0642\u06cc\u200c\u0645\u0627\u0646\u062f\u0647 \u0648 \u0634\u062f\u062a \u0646\u06cc\u0631\u0648\u0647\u0627\u06cc \u0644\u062a\u0631\u0627\u0644.",
+                "evidence": [
+                  "agent proposal under standing acceptance (Hard Rule 14)"
+                ],
+                "scope": "caption",
+                "status": "confirmed"
+              },
+              {
+                "decision": "agent-authored lead kept",
+                "evidence": [
+                  "agent proposal under standing acceptance (Hard Rule 14)"
+                ],
+                "scope": "authored-intro",
+                "status": "confirmed"
+              }
+            ],
+            "delivery": [],
+            "inputs": [],
+            "steps": [
+              {
+                "evidence": [
+                  "C.6: Pulse line and the ten-scope lock (built by close)"
+                ],
+                "id": "C.6",
+                "module": "11-build-and-version.md",
+                "reason": null,
+                "status": "completed"
+              },
+              {
+                "evidence": [],
+                "id": "C.8",
+                "module": "11-build-and-version.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "C.7",
+                "module": "11-build-and-version.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "D",
+                "module": "12-english-notify-verify.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "E",
+                "module": "12-english-notify-verify.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "F",
+                "module": "12-english-notify-verify.md",
+                "reason": null,
+                "status": "pending"
+              },
+              {
+                "evidence": [],
+                "id": "G",
+                "module": "12-english-notify-verify.md",
+                "reason": null,
+                "status": "pending"
+              }
+            ],
+            "validation": []
+          }
         },
         {
           "evidence": [
