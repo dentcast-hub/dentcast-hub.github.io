@@ -1,0 +1,921 @@
+{
+  "schema": "publish-completion-v1",
+  "state": {
+    "publication": {
+      "blocker": null,
+      "category": "notecast",
+      "content_id": "notecast/episode-48",
+      "context": {
+        "approvals": [
+          {
+            "decision": "agent-authored lead kept",
+            "evidence": [
+              "agent proposal under standing acceptance (Hard Rule 14)",
+              "unchanged from Push 2 f96ebe92; restored from dependency_invalidation_v1 audit"
+            ],
+            "scope": "authored-intro",
+            "status": "confirmed"
+          },
+          {
+            "decision": "\u0637\u0628\u0642\u0647\u200c\u0628\u0646\u062f\u06cc \u0641\u0631\u0648\u0644 \u0648 \u0631\u06cc\u0633\u06a9 \u0634\u06a9\u0633\u062a \u062f\u0646\u062f\u0627\u0646",
+            "evidence": [
+              "agent proposal under standing acceptance (Hard Rule 14)"
+            ],
+            "scope": "title",
+            "status": "confirmed"
+          },
+          {
+            "decision": "\u062e\u0644\u0627\u0635\u0647\u0654 \u0627\u067e\u06cc\u0632\u0648\u062f \u06f4\u06f8 \u062f\u0646\u062a\u200c\u06a9\u0633\u062a \u0628\u0631 \u0627\u0633\u0627\u0633 \u0645\u0642\u0627\u0644\u0647\u0654 \u0645\u0631\u0648\u0631\u06cc Jotkowitz \u0648 Samet\u061b \u0637\u0628\u0642\u0647\u200c\u0628\u0646\u062f\u06cc \u0641\u0631\u0648\u0644 \u0628\u0627 \u062a\u0648\u062c\u0647 \u0628\u0647 \u0645\u0648\u0642\u0639\u06cc\u062a \u062f\u06cc\u0648\u0627\u0631\u0647\u200c\u0647\u0627\u06cc \u0628\u0627\u0642\u06cc\u200c\u0645\u0627\u0646\u062f\u0647 \u0648 \u0634\u062f\u062a \u0646\u06cc\u0631\u0648\u0647\u0627\u06cc \u0644\u062a\u0631\u0627\u0644.",
+            "evidence": [
+              "agent proposal under standing acceptance (Hard Rule 14)"
+            ],
+            "scope": "caption",
+            "status": "confirmed"
+          }
+        ],
+        "decisions": [
+          {
+            "attached_paper": "yes",
+            "challenge": "no",
+            "kind": "intake_facts_v1"
+          },
+          {
+            "kind": "ledger_order_v2"
+          },
+          {
+            "kind": "fixed_three_deliveries_v1"
+          },
+          {
+            "kind": "fixed_three_deliveries_v2"
+          },
+          {
+            "choice": "same style",
+            "evidence": [
+              "parent episode 48 credit CSS exact from episode 47"
+            ],
+            "kind": "citation_style"
+          },
+          {
+            "from_step": "C.6",
+            "kind": "dependency_invalidation_v1",
+            "reason": "Run 52254135499 artifact 18032548858: C8-builder-1 update-homepage-counters.py refused MIXED_LINE_ENDINGS index.html. Base index LF only; Push 2 inserted exactly one CRLF in the new Pulse entry. Reopen C.6 only; convert that CRLF to LF, preserve all content and scientific approvals.",
+            "superseded": {
+              "approvals": [
+                {
+                  "decision": "\u0637\u0628\u0642\u0647\u200c\u0628\u0646\u062f\u06cc \u0641\u0631\u0648\u0644 \u0648 \u0631\u06cc\u0633\u06a9 \u0634\u06a9\u0633\u062a \u062f\u0646\u062f\u0627\u0646",
+                  "evidence": [
+                    "agent proposal under standing acceptance (Hard Rule 14)"
+                  ],
+                  "scope": "title",
+                  "status": "confirmed"
+                },
+                {
+                  "decision": "\u062e\u0644\u0627\u0635\u0647\u0654 \u0627\u067e\u06cc\u0632\u0648\u062f \u06f4\u06f8 \u062f\u0646\u062a\u200c\u06a9\u0633\u062a \u0628\u0631 \u0627\u0633\u0627\u0633 \u0645\u0642\u0627\u0644\u0647\u0654 \u0645\u0631\u0648\u0631\u06cc Jotkowitz \u0648 Samet\u061b \u0637\u0628\u0642\u0647\u200c\u0628\u0646\u062f\u06cc \u0641\u0631\u0648\u0644 \u0628\u0627 \u062a\u0648\u062c\u0647 \u0628\u0647 \u0645\u0648\u0642\u0639\u06cc\u062a \u062f\u06cc\u0648\u0627\u0631\u0647\u200c\u0647\u0627\u06cc \u0628\u0627\u0642\u06cc\u200c\u0645\u0627\u0646\u062f\u0647 \u0648 \u0634\u062f\u062a \u0646\u06cc\u0631\u0648\u0647\u0627\u06cc \u0644\u062a\u0631\u0627\u0644.",
+                  "evidence": [
+                    "agent proposal under standing acceptance (Hard Rule 14)"
+                  ],
+                  "scope": "caption",
+                  "status": "confirmed"
+                },
+                {
+                  "decision": "agent-authored lead kept",
+                  "evidence": [
+                    "agent proposal under standing acceptance (Hard Rule 14)"
+                  ],
+                  "scope": "authored-intro",
+                  "status": "confirmed"
+                }
+              ],
+              "delivery": [],
+              "inputs": [],
+              "steps": [
+                {
+                  "evidence": [
+                    "C.6: Pulse line and the ten-scope lock (built by close)"
+                  ],
+                  "id": "C.6",
+                  "module": "11-build-and-version.md",
+                  "reason": null,
+                  "status": "completed"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.8",
+                  "module": "11-build-and-version.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.7",
+                  "module": "11-build-and-version.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "D",
+                  "module": "12-english-notify-verify.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "E",
+                  "module": "12-english-notify-verify.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "F",
+                  "module": "12-english-notify-verify.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "G",
+                  "module": "12-english-notify-verify.md",
+                  "reason": null,
+                  "status": "pending"
+                }
+              ],
+              "validation": []
+            }
+          },
+          {
+            "evidence": [
+              "first paragraph of notecast/episode-48.html"
+            ],
+            "kind": "first_cut_lead_provenance_v1",
+            "origin": "agent_authored",
+            "source_ref": "lead paragraph written by the agent (module 03)"
+          },
+          {
+            "english": {
+              "evidence": [
+                "no English page (Hard Rule 12)"
+              ],
+              "path": null,
+              "status": "exempt"
+            },
+            "evidence": [
+              "built by `close` from the ledger evidence of the steps through C.5.6-b"
+            ],
+            "kind": "second_cut_editorial_lock_v1",
+            "scopes": [
+              {
+                "evidence": [
+                  "C.4.13: Full-text PDF P2108, DES 4/E exact reused from NoteCast 47 and mirrored to audio 48; independent sweeper and judge 20/20 agree; 11 matches, 9 not claims, 100 HIGH; no altered/reversed or orphan sweep (single source); --accept & --install passed; model ID UNVERIFIED"
+                ],
+                "scope": "scientific",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.4.14 skipped: ordinary post, not a Challenge (Question 4.9)"
+                ],
+                "scope": "challenge",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "C.2.4: Live PILLARS: fixed-pros/post-and-core; classification restoration of endodontically treated teeth"
+                ],
+                "scope": "taxonomy",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.4.7: Strong ferrule-effect glossary at 6/5 existing cap; no backlink added; no other direct concept; unrelated dentin sealing/tubules skipped",
+                  "C.4.8: Inline first technical occurrence \u0641\u0631\u0648\u0644 \u2192 glossary/ferrule-effect.html; sibling source not mentioned by number; no further strong links",
+                  "C.4.9: 5/5 links: glossary, pillar, audio 48, NoteCast 47 and audio 49; siblings strongest; other clinical cases excluded for cap; Fidelity acceptance unchanged"
+                ],
+                "scope": "links",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.0: 6 canonical tags no mint; questions what ferrule wall size, lateral load, missing walls, failure risk; resolving lines u6/u7/u9/u12-u16; series tag; reachability #\u0646\u06cc\u0631\u0648\u06cc_\u0644\u062a\u0631\u0627\u0644 #2 and #\u0646\u0628\u0648\u062f_\u0641\u0631\u0648\u0644 #4; P2108 already reachable under \u0641\u0631\u0648\u0644 #4 and \u0646\u0628\u0648\u062f \u0641\u0631\u0648\u0644 #1, check passes"
+                ],
+                "scope": "hashtags",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5: Brain appended latest NoteCast exact previous keys; no chip row in same-category template; canonical tags synced and verified"
+                ],
+                "scope": "content_record",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.6: Post-and-core after episode-49, biomimetic after NoteCast 47; both existing 47\u201349 Ferrule family. Tool accepted actual sibling anchors; other generic episode-family candidates not placed, two pathway cap. Approved exam exact option/answer without image, validate_exam_questions 0 errors 12 existing warnings. Coverage 1.54.",
+                  "C.5.6-b: bundle-post-core: rejected gate 3/4, already contains same subject & audio 48; no duplicate, other full pathway bundle not added if existing ferrule coverage"
+                ],
+                "scope": "pathways",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "first Pulse line of index.html links /notecast/episode-48.html"
+                ],
+                "scope": "pulse",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "no English page (Hard Rule 12)"
+                ],
+                "scope": "english",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "pending_questions empty; founder answers recorded as decisions"
+                ],
+                "scope": "author_approvals",
+                "status": "resolved"
+              }
+            ]
+          }
+        ],
+        "delivery": [
+          {
+            "evidence": [
+              "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/52257030945"
+            ],
+            "scope": "GitHub Actions post-Push-2 mechanical continuation"
+          }
+        ],
+        "inputs": [],
+        "pending_questions": [],
+        "unrelated_changes": [],
+        "validation": [
+          {
+            "content_id": "notecast/episode-48",
+            "exit_code": 0,
+            "expected_caption": "\u062e\u0644\u0627\u0635\u0647\u0654 \u0627\u067e\u06cc\u0632\u0648\u062f \u06f4\u06f8 \u062f\u0646\u062a\u200c\u06a9\u0633\u062a \u0628\u0631 \u0627\u0633\u0627\u0633 \u0645\u0642\u0627\u0644\u0647\u0654 \u0645\u0631\u0648\u0631\u06cc Jotkowitz \u0648 Samet\u061b \u0637\u0628\u0642\u0647\u200c\u0628\u0646\u062f\u06cc \u0641\u0631\u0648\u0644 \u0628\u0627 \u062a\u0648\u062c\u0647 \u0628\u0647 \u0645\u0648\u0642\u0639\u06cc\u062a \u062f\u06cc\u0648\u0627\u0631\u0647\u200c\u0647\u0627\u06cc \u0628\u0627\u0642\u06cc\u200c\u0645\u0627\u0646\u062f\u0647 \u0648 \u0634\u062f\u062a \u0646\u06cc\u0631\u0648\u0647\u0627\u06cc \u0644\u062a\u0631\u0627\u0644.",
+            "expected_title": "\u0637\u0628\u0642\u0647\u200c\u0628\u0646\u062f\u06cc \u0641\u0631\u0648\u0644 \u0648 \u0631\u06cc\u0633\u06a9 \u0634\u06a9\u0633\u062a \u062f\u0646\u062f\u0627\u0646",
+            "kind": "phase_f",
+            "output_sha256": "bc6846ff8493993e5731b0228b4d02724be3c6c37b4d2d31b29039824506f187",
+            "recorded_at": "2026-12-28T08:31:20+00:00",
+            "summary": "122 passed, 0 warned, 0 failed  \u2014 publish is COMPLETE"
+          }
+        ]
+      },
+      "external_actions": [],
+      "status": "in_progress",
+      "steps": [
+        {
+          "evidence": [
+            "readpack: main 5d2fcc6f; notecast, attached paper yes, research, single source, no challenge; preflight remote branch exact SHA"
+          ],
+          "id": "rules",
+          "module": "01-hard-rules.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Founder approved exact short text and one attached paper; NoteCast 48; ordinary publication"
+          ],
+          "id": "0",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Parsed brain latest NoteCast 47; parent and exact audio available; same-key template; catalog P2108 DOI; live taxonomy next"
+          ],
+          "id": "A",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "NoteCast"
+          ],
+          "id": "B.1",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Parent episode 48; successive after 47"
+          ],
+          "id": "B.2",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Founder-approved concise draft and B/C correction"
+          ],
+          "id": "B.3",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Natural wording; no extra content, no changes"
+          ],
+          "id": "B.3.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Exact audio from parent episode 48; no images supplied"
+          ],
+          "id": "B.4",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Attached RethinkingFerrule PDF, SHA matches cabinet P2108"
+          ],
+          "id": "B.4.7",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Research basket DOI 10.1038/sj.bdj.2010.580"
+          ],
+          "id": "B.4.8",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Ordinary NoteCast, not Challenge"
+          ],
+          "id": "B.4.9",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Exam question shown and approved, no illustration; message Sentinel_4412dc73c6008191bfe9f66ad56a199b"
+          ],
+          "id": "B.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.0",
+          "module": "03-litecast-and-page.md",
+          "reason": "Not LiteCast; regular NoteCast",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.1",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.2",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.3",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.4",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "Template notecast/episode-47.html identified and fixed"
+          ],
+          "id": "C.1",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Clone exact NoteCast template, approved body unchanged; Persian-only toggle, date, exact audio, presentation lint pass"
+          ],
+          "id": "C.2",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.5",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.6",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "Live PILLARS: fixed-pros/post-and-core; classification restoration of endodontically treated teeth"
+          ],
+          "id": "C.2.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Two navigation capsules plus required exact parent audio capsule. Initial C.2 lint audio capsule finding resolved here; rerun clean."
+          ],
+          "id": "C.2.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Static NoteCast landing, exact sibling markup and top insertion"
+          ],
+          "id": "C.2.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "2026-12-28 across all seven date values, title and caption all surfaces, domain canonical org unchanged"
+          ],
+          "id": "C.3",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "git diff --quiet -- notecast/episode-47.html exit 0"
+          ],
+          "id": "C.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Parent episode 48, exact related-content link from 47 convention"
+          ],
+          "id": "C.4.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Same verified DOI on new NoteCast and parent 48; prior 47 author credit cloned; DES mirrored during C.4.13"
+          ],
+          "id": "C.4.5-b",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "Promptologist-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "Existing cabinet P2108 Drive 1EBjjalF6jvLimmqEI-3sivbLfHZ2kahg; exact SHA256 ddf863463ab34921aecc1acb2721bea748f86e96e0a9b4f2b5549166f2ac0f35 and 879206 bytes verified, Post & core; no duplicate upload"
+          ],
+          "id": "C.4.10.1",
+          "module": "06-paper-ingestion.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "P2108 reused, appended only linked_episodes notecast/episode-48; no new paper or counter"
+          ],
+          "id": "C.4.10.2",
+          "module": "06-paper-ingestion.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "PDF and catalog exact DOI, Anna Jotkowitz author anchor already matches; parent same credit"
+          ],
+          "id": "C.4.10.3",
+          "module": "06-paper-ingestion.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Full-text PDF P2108, DES 4/E exact reused from NoteCast 47 and mirrored to audio 48; independent sweeper and judge 20/20 agree; 11 matches, 9 not claims, 100 HIGH; no altered/reversed or orphan sweep (single source); --accept & --install passed; model ID UNVERIFIED"
+          ],
+          "id": "C.4.13",
+          "module": "08-des-fidelity.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Strong ferrule-effect glossary at 6/5 existing cap; no backlink added; no other direct concept; unrelated dentin sealing/tubules skipped"
+          ],
+          "id": "C.4.7",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.7-b",
+          "module": "05-semantic-linking.md",
+          "reason": "glossary-publish-only back-link step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "Inline first technical occurrence \u0641\u0631\u0648\u0644 \u2192 glossary/ferrule-effect.html; sibling source not mentioned by number; no further strong links"
+          ],
+          "id": "C.4.8",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "5/5 links: glossary, pillar, audio 48, NoteCast 47 and audio 49; siblings strongest; other clinical cases excluded for cap; Fidelity acceptance unchanged"
+          ],
+          "id": "C.4.9",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "6 original atomic DefinedTerms authored from locked text, ids #flashcards-c1..c6; not duplicated FAQ answers"
+          ],
+          "id": "C.4.11",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "4 standalone binary FAQ with explicit verdict and source-grounded answers; exam approved and written at C.5.6"
+          ],
+          "id": "C.4.12",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.14",
+          "module": "09-challenge.md",
+          "reason": "ordinary post, not a Challenge (Question 4.9)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "6 canonical tags no mint; questions what ferrule wall size, lateral load, missing walls, failure risk; resolving lines u6/u7/u9/u12-u16; series tag; reachability #\u0646\u06cc\u0631\u0648\u06cc_\u0644\u062a\u0631\u0627\u0644 #2 and #\u0646\u0628\u0648\u062f_\u0641\u0631\u0648\u0644 #4; P2108 already reachable under \u0641\u0631\u0648\u0644 #4 and \u0646\u0628\u0648\u062f \u0641\u0631\u0648\u0644 #1, check passes"
+          ],
+          "id": "C.5.0",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Brain appended latest NoteCast exact previous keys; no chip row in same-category template; canonical tags synced and verified"
+          ],
+          "id": "C.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Brain fixed-pros / post-and-core aligns live taxonomy and /pillar/fixed-pros/ capsule"
+          ],
+          "id": "C.5.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Post-and-core after episode-49, biomimetic after NoteCast 47; both existing 47\u201349 Ferrule family. Tool accepted actual sibling anchors; other generic episode-family candidates not placed, two pathway cap. Approved exam exact option/answer without image, validate_exam_questions 0 errors 12 existing warnings. Coverage 1.54."
+          ],
+          "id": "C.5.6",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "bundle-post-core: rejected gate 3/4, already contains same subject & audio 48; no duplicate, other full pathway bundle not added if existing ferrule coverage"
+          ],
+          "id": "C.5.6-b",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "C.6: Pulse line and the ten-scope lock (built by close)"
+          ],
+          "id": "C.6",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "All applicable canonical C.8 builders passed; logs are in the recovery artifact."
+          ],
+          "id": "C.8",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "tools/stamp-version.py passed after C.8"
+          ],
+          "id": "C.7",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Technical hreflang, en-noindex, sitemap, and final version checks passed; logs are in the recovery artifact."
+          ],
+          "id": "D",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Canonical dc-notify marker present exactly once"
+          ],
+          "id": "E",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "phase_f:bc6846ff8493993e5731b0228b4d02724be3c6c37b4d2d31b29039824506f187"
+          ],
+          "id": "F",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/52257030945"
+          ],
+          "id": "G",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        }
+      ],
+      "target_paths": [
+        "dentcast-brain.json",
+        "dentcast-hashtag-reference.json",
+        "dentcast_cabinet_full_catalog.json",
+        "episodes/episode-48.html",
+        "index.html",
+        "notecast/episode-48.html",
+        "notecast/index.html",
+        "pillar/fixed-pros/index.html",
+        "pillar/fixed-pros/structure.json",
+        "pillar/index.html",
+        "pillar/structure.json",
+        "player.html",
+        "plus/assistant-tags.json",
+        "plus/content-index.json",
+        "plus/des-scores.json",
+        "plus/des/episodes/episode-48.json",
+        "plus/des/notecast/episode-48.json",
+        "plus/exam-questions.json",
+        "plus/faq-corpus.json",
+        "plus/flashcards-index.json",
+        "plus/pathways.json",
+        "plus/quiz-index.json",
+        "service-worker.js",
+        "sitemap.xml",
+        "up-board/index.json"
+      ]
+    },
+    "snapshot": {
+      "files": {
+        "dentcast-brain.json": {
+          "kind": "file",
+          "sha256": "c2783cdf8bb4430b31b75de0138f1ff15244da30ff890b7c0507a526a478e9af",
+          "executable": false
+        },
+        "dentcast-hashtag-reference.json": {
+          "kind": "file",
+          "sha256": "6d6b313bc55035036be559f90ef48e2ee38a99e37708e723c818a378104f53a4",
+          "executable": false
+        },
+        "dentcast_cabinet_full_catalog.json": {
+          "kind": "file",
+          "sha256": "1148be93c4bc068e4bf1283e6cc1e23b337c9bae7d7d7cad5afcf640367dd414",
+          "executable": false
+        },
+        "episodes/episode-48.html": {
+          "kind": "file",
+          "sha256": "edcd65fde12cd4a70e05ca65fb263ded164c6e10bf661af47237c00b34af03d5",
+          "executable": false
+        },
+        "index.html": {
+          "kind": "file",
+          "sha256": "cb0bc9f6f3ebcb87534742c3ac411f9d1645212e682351d09709c86b286abbfc",
+          "executable": false
+        },
+        "notecast/episode-48.html": {
+          "kind": "file",
+          "sha256": "34205b799aa765a2509e96e2499b436230e616df93958e244654b2caca2f29a5",
+          "executable": false
+        },
+        "notecast/index.html": {
+          "kind": "file",
+          "sha256": "61e608f152dc162b5fc0e330912a4e9a7560b09c0238b8c0663f1b3ccfe9cdb8",
+          "executable": false
+        },
+        "pillar/fixed-pros/index.html": {
+          "kind": "file",
+          "sha256": "b99f9d8b4b7e8c458719bf692338959bff030c2709c65fc3e285f21f7d83cee5",
+          "executable": false
+        },
+        "pillar/fixed-pros/structure.json": {
+          "kind": "file",
+          "sha256": "41a5dbac58ef25061834874402fc405a981345fffc4a0845fc3fdb93c671d675",
+          "executable": false
+        },
+        "pillar/index.html": {
+          "kind": "file",
+          "sha256": "0e8d2a53cf3dfda5fc6dbbf2b46a27aa6584abedc6081193b6626c3a6e9b632d",
+          "executable": false
+        },
+        "pillar/structure.json": {
+          "kind": "file",
+          "sha256": "aa2d04722bed5e9db6d535cbbb2fbb39a690f112613975943d3c4d420784ca2d",
+          "executable": false
+        },
+        "player.html": {
+          "kind": "file",
+          "sha256": "47838245b4c1ae3378d4ebe61758d1edc967d87714f6550dc575f4ed1a2be46a",
+          "executable": false
+        },
+        "plus/assistant-tags.json": {
+          "kind": "file",
+          "sha256": "f8ffc5420328bd749035da268e0fad9a86e51729e672ab9e451ee7bcbde476f9",
+          "executable": false
+        },
+        "plus/content-index.json": {
+          "kind": "file",
+          "sha256": "00d3a26c5a31e7f61e4ad995c97366f9969af1252222fa95ad5024d1a8155ef1",
+          "executable": false
+        },
+        "plus/des-scores.json": {
+          "kind": "file",
+          "sha256": "66ad53e71486dee7ae0ede82124f70ed6ff9f2a64f0ee3bdf8d00a25102ee548",
+          "executable": false
+        },
+        "plus/des/episodes/episode-48.json": {
+          "kind": "file",
+          "sha256": "fee4d70c56f42ee434983c229dd67f2ee29fe494cb9a9d304536dbe9d1ae34e8",
+          "executable": false
+        },
+        "plus/des/notecast/episode-48.json": {
+          "kind": "file",
+          "sha256": "329e38347a8618128ff4e15eb614a85d8780b01a1c28461306f09c12a08521f7",
+          "executable": false
+        },
+        "plus/exam-questions.json": {
+          "kind": "file",
+          "sha256": "14bf6a45110bd67dd065fc37b49a46fb514fdeb21c13d11dabd23c4870171529",
+          "executable": false
+        },
+        "plus/faq-corpus.json": {
+          "kind": "file",
+          "sha256": "bd9cc68cd273d5d12449cc7a64eff8f5e5f4ec7eefbac43f7518420786c66f8d",
+          "executable": false
+        },
+        "plus/flashcards-index.json": {
+          "kind": "file",
+          "sha256": "36ba71bdc8c655d46bf7fe144f8ae6ed1862ceb54bd717f8153c046160102ea0",
+          "executable": false
+        },
+        "plus/pathways.json": {
+          "kind": "file",
+          "sha256": "0b8af3f2a78cd20923eddb51126068d603ca5148b5ba3ee031fc821419cec07a",
+          "executable": false
+        },
+        "plus/quiz-index.json": {
+          "kind": "file",
+          "sha256": "336082147be8852d64ac430ce5bffe04975561bfdd3982b0a8c210c2d961cc3b",
+          "executable": false
+        },
+        "service-worker.js": {
+          "kind": "file",
+          "sha256": "ef43dabaad019b9e66ac24593dac533d00c744928dd02b01722d65ea2178949e",
+          "executable": false
+        },
+        "sitemap.xml": {
+          "kind": "file",
+          "sha256": "bb89c3838c4056728021f4f6e6d6ebb4fa445b93a62760a77621df83f16bd9d3",
+          "executable": false
+        },
+        "up-board/index.json": {
+          "kind": "file",
+          "sha256": "6d885bb985a00467f55eba8aa1bfdf0333c65a066f8228162c0e7648914f895e",
+          "executable": false
+        }
+      },
+      "workflow": {
+        ".dentcast/workflows/README.md": "e4a9d863a084af936efc46e245393499ad8228a1569f19190287ccb220697d5f",
+        ".dentcast/workflows/agent-parity.md": "a32167db641af20ea7c80b5bded9a1de624ba21c1ef88631c1309fffc33be97c",
+        ".dentcast/workflows/publish-handoff.md": "3a273987d72105de9d1c7e8a3f8584294383f57c35a77c5f70c27df08ae4ac65",
+        ".dentcast/workflows/routing-details.md": "60fce30b6d3e198d4ef4e65e660b8154d90ddd8e9758e12e5da1a373842997c8",
+        ".dentcast/workflows/global/README.md": "aef11a104eb3694f9ca4152bbe5008fd34156ee8d64e6aa91bf6b0a5a8a0f85f",
+        ".dentcast/workflows/global/LOAD-MAP.json": "76296711b39ad734743e778b663f011d111ab1fb4f014368c7ea029f4911baa9",
+        "tools/dentcast_global_rules.py": "519ddf44d30c323474e2176b03df7bd3eb2c21da57a1ea5b8872426022b95265",
+        ".dentcast/workflows/global/repo-conventions.md": "d05a49275176ae185e06621c06c76247344df919dd981f0f0ece1243bdfc8522",
+        ".dentcast/workflows/global/plus-premium.md": "1e1ece501f7c8ce1aec9d34cc43988bc0a51976bc6fcc8b4a28f9c8d84802d84",
+        ".dentcast/workflows/global/site-invariants.md": "bfc64ecc66a33db069c8b338dbc9e9d899c79662351e323b550b407267a65fa6",
+        "tools/dentcast_publish_handoff.py": "32502736bbd288c4c585413d3c06e937294f6fb705e879f01b8472423365e900",
+        "tools/dentcast_publish_lifecycle.py": "b9962a9de361936a76760c620599384f4a41085308550505feaf4987eb67f6a5",
+        "tools/verify_publish.py": "10e7dc68a5672b377a2c2b4c38f29eed482c15b09e5e547e30c0bea12b7ae1b2",
+        "tools/dentcast_text_io.py": "225c0a696e8ebc5e175b5dd9739210d4624938358af96baeb777f8c4a07726d8",
+        "tools/text_io.mjs": "c6f9208e26983c8eade43d8cf3effe865e6479df903d2cee661cd0a928565536",
+        "tools/dentcast_post_cut2_runner.py": "5cbec2063e313a011804e088c385c50f5072bfbbdafbce2360644daaf2045767",
+        ".github/workflows/post-cut2-mechanical.yml": "cf2d5430e5930988c9c3a338f9b52fbdb6b1c3059969f3bd651ef2903be8429c",
+        ".dentcast/workflows/publish-checkpoints.md": "436189bd9012b2b8f564bd1562388630d8f4cc79442900856ca93468fbdce1c1",
+        ".dentcast/workflows/publish-after-push2.md": "a98ce097a8f7ab17a7084cfb739dedd40e74ab20218b2f06cd16079cb97e6d10",
+        ".dentcast/workflows/modules/01-hard-rules.md": "47c07f9d2acd4c2b2d40daebe47d65bf013a56b577c68dbe71e6b8f002c60797",
+        ".dentcast/workflows/modules/02-routing-intake.md": "637b08abcf991860c77aa199baf4c8b04f31c548a907db0ce8de6b9b2d44f67a",
+        ".dentcast/workflows/modules/03-litecast-and-page.md": "37900ac3423bdbf54594ec039a97fe69f2c52f9528a98dd6bc942e3151665758",
+        ".dentcast/workflows/modules/04-taxonomy-and-navigation.md": "77c4f9d7b63b55c589bc554fc8314747db3346cecf0f9a9b6c90b661af14bce2",
+        ".dentcast/workflows/modules/05-semantic-linking.md": "28f6382dbbcdd6d1b26038a5220fd0a0fb9f7592f811b449a2d5e89e24ae004a",
+        ".dentcast/workflows/modules/06-paper-ingestion.md": "b03c934d614f0277705a87e95fe24d949bbcefe203edcb2074b5fccead2ba712",
+        ".dentcast/workflows/modules/07-flashcards-and-quiz.md": "bf510df5f48d11ffb6b3f9dc13ad6a0fa0f66505bffc7e55481bfe5064815850",
+        ".dentcast/workflows/modules/08-des-fidelity.md": "3d09f8b869fbb677031a45d7abbddd4fe545ae589cf938981609fa8afc6a3d30",
+        ".dentcast/workflows/modules/09-challenge.md": "298729a41f656516113c3ae1ab371ea22a3b04fd3a22620fa6305bdea2b60276",
+        ".dentcast/workflows/modules/10-brain-and-pathways.md": "ab2bcb50f86e3c86e2034486a4df830ebee603a42ee5f3c9d8f92524cc4833a3",
+        ".dentcast/workflows/modules/11-build-and-version.md": "f2b9728a5c256d6fb81d90eb6637136c8592c36a4b27ee58a2d1af53f252327f",
+        ".dentcast/workflows/modules/12-english-notify-verify.md": "2de620120bec4982e7be770b82703136769cc27314d5ee48b64620782bbbd6a4"
+      }
+    }
+  },
+  "second_delivery_commit": "096df4d070017d2cea84dffecc3698d3a3d1450d",
+  "verification": {
+    "kind": "phase_f",
+    "content_id": "notecast/episode-48",
+    "expected_title": "\u0637\u0628\u0642\u0647\u200c\u0628\u0646\u062f\u06cc \u0641\u0631\u0648\u0644 \u0648 \u0631\u06cc\u0633\u06a9 \u0634\u06a9\u0633\u062a \u062f\u0646\u062f\u0627\u0646",
+    "expected_caption": "\u062e\u0644\u0627\u0635\u0647\u0654 \u0627\u067e\u06cc\u0632\u0648\u062f \u06f4\u06f8 \u062f\u0646\u062a\u200c\u06a9\u0633\u062a \u0628\u0631 \u0627\u0633\u0627\u0633 \u0645\u0642\u0627\u0644\u0647\u0654 \u0645\u0631\u0648\u0631\u06cc Jotkowitz \u0648 Samet\u061b \u0637\u0628\u0642\u0647\u200c\u0628\u0646\u062f\u06cc \u0641\u0631\u0648\u0644 \u0628\u0627 \u062a\u0648\u062c\u0647 \u0628\u0647 \u0645\u0648\u0642\u0639\u06cc\u062a \u062f\u06cc\u0648\u0627\u0631\u0647\u200c\u0647\u0627\u06cc \u0628\u0627\u0642\u06cc\u200c\u0645\u0627\u0646\u062f\u0647 \u0648 \u0634\u062f\u062a \u0646\u06cc\u0631\u0648\u0647\u0627\u06cc \u0644\u062a\u0631\u0627\u0644.",
+    "exit_code": 0,
+    "output_sha256": "bc6846ff8493993e5731b0228b4d02724be3c6c37b4d2d31b29039824506f187",
+    "summary": "122 passed, 0 warned, 0 failed  \u2014 publish is COMPLETE"
+  }
+}

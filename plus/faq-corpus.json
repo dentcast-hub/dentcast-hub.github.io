@@ -51908,6 +51908,99 @@
           ]
         }
       ]
+    },
+    "notecast/episode-48": {
+      "faqPages": [
+        {
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/notecast/episode-48.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "آیا ارتفاع دیوارهٔ عاجی به‌تنهایی برای ارزیابی ریسک شکست کافی است؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ ضخامت، تعداد و موقعیت دیواره‌های باقی‌مانده و شدت نیروهای لترال نیز اهمیت دارند."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا فقدان فرول در هر دو دیوارهٔ پروگزیمال تحت نیروهای سبک، در طبقه‌بندی فرول لزوماً ریسک بالایی دارد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ در طبقه‌بندی پیشنهادی Jotkowitz و Samet این وضعیت در گروه کم‌ریسک قرار می‌گیرد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا نقص فرول باکال یا لینگوال همراه با نیروی لترال سنگین، در گروه پرریسک قرار می‌گیرد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله؛ این وضعیت از الگوهای گروه D است."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا فقدان فرول در همهٔ سطوح، در صورت عدم امکان ایجاد فرول، گروه X محسوب می‌شود؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "بله؛ چنین دندانی در این طبقه‌بندی غیرقابل بازسازی محسوب می‌شود."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/notecast/episode-48.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/notecast/episode-48.html#flashcards-c1",
+              "name": "ارتفاع دیواره برای فرول در طبقه‌بندی ریسک",
+              "description": "حداقل ۲ میلی‌متر در بیش از نیمی از همان سطح دندان.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/notecast/episode-48.html#flashcards-c2",
+              "name": "ضخامت دیواره برای فرول در طبقه‌بندی ریسک",
+              "description": "حداقل ۱ میلی‌متر پس از تراش دندان.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/notecast/episode-48.html#flashcards-c3",
+              "name": "فرول گروه B (ریسک کم)",
+              "description": "نقص یک دیوارهٔ پروگزیمال، یا نقص هر دو دیوارهٔ پروگزیمال در شرایط نیروهای لترال سبک.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/notecast/episode-48.html#flashcards-c4",
+              "name": "فرول گروه C (ریسک متوسط)",
+              "description": "نقص هر دو دیوارهٔ پروگزیمال در شرایط نیروهای لترال سنگین، یا نقص یک دیوارهٔ باکال یا لینگوال در شرایط نیروهای سبک.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/notecast/episode-48.html#flashcards-c5",
+              "name": "فرول گروه D (ریسک بالا)",
+              "description": "نقص باکال یا لینگوال با نیروهای سنگین، نقص هم‌زمان هر دو، یا باقی ماندن یک دیواره یا فقط دو دیوارهٔ مجاور.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/notecast/episode-48.html#flashcards-c6",
+              "name": "فرول گروه X",
+              "description": "فرولی نمی‌توان ایجاد کرد؛ در این طبقه‌بندی دندان غیرقابل بازسازی است.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }

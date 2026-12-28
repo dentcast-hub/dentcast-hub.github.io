@@ -1240,7 +1240,7 @@
     "#نوت_کست"
    ],
    "co_tags": [],
-   "count": 46,
+   "count": 47,
    "content_ids": [
     "notecast/episode-2",
     "notecast/episode-3",
@@ -1287,7 +1287,8 @@
     "notecast/episode-44",
     "notecast/episode-45",
     "notecast/episode-46",
-    "notecast/episode-47"
+    "notecast/episode-47",
+    "notecast/episode-48"
    ]
   },
   {
@@ -1755,7 +1756,7 @@
    ],
    "variants": [],
    "co_tags": [],
-   "count": 34,
+   "count": 35,
    "content_ids": [
     "episodes/episode-47",
     "episodes/episode-48",
@@ -1790,7 +1791,8 @@
     "chairside/chairside-70",
     "chairside/chairside-76",
     "notecast/episode-47",
-    "chairside/chairside-83"
+    "chairside/chairside-83",
+    "notecast/episode-48"
    ]
   },
   {
@@ -7894,6 +7896,33 @@
    ]
   },
   {
+   "key": "دیواره_نازک",
+   "tag": "#دیواره_نازک",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "دیواره‌ی باقی‌مانده‌ای که از حدِ کلاسیکِ فرول نازک‌تر است.",
+   "use_when": "مقاله ضخامتِ دیواره را عاملِ تصمیم بداند.",
+   "aliases": [
+    "دیواره باریک",
+    "ضخامت دیواره",
+    "دیواره کمتر از یک میلیمتر",
+    "thin wall",
+    "wall thickness",
+    "residual wall thickness"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "insight/insight-4",
+    "chairside/chairside-22",
+    "insight/insight-84",
+    "metanotes/meta-23",
+    "notecast/episode-47",
+    "notecast/episode-48"
+   ]
+  },
+  {
    "key": "رادیوگرافی_تشخیصی",
    "tag": "#رادیوگرافی_تشخیصی",
    "domain": null,
@@ -7944,6 +7973,31 @@
     "dentai/promptologist/prompt5-3",
     "dentai/promptologist/prompt6-3",
     "dentai/promptologist/prompt7-2"
+   ]
+  },
+  {
+   "key": "ریسک_فاکتور",
+   "tag": "#ریسک_فاکتور",
+   "domain": null,
+   "words": 2,
+   "definition": "عاملی که احتمال پیامد را بالا می‌برد.",
+   "use_when": "مقاله عوامل خطر را فهرست یا بسنجد.",
+   "aliases": [
+    "risk factor",
+    "عامل خطر",
+    "عوامل خطر",
+    "فاکتور خطر"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "episodes/episode-130-1",
+    "episodes/episode-147-2",
+    "dentai/dentai-23",
+    "dentai/dentai-24",
+    "sharehub/share-13",
+    "notecast/episode-48"
    ]
   },
   {
@@ -8840,32 +8894,6 @@
    ]
   },
   {
-   "key": "دیواره_نازک",
-   "tag": "#دیواره_نازک",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "دیواره‌ی باقی‌مانده‌ای که از حدِ کلاسیکِ فرول نازک‌تر است.",
-   "use_when": "مقاله ضخامتِ دیواره را عاملِ تصمیم بداند.",
-   "aliases": [
-    "دیواره باریک",
-    "ضخامت دیواره",
-    "دیواره کمتر از یک میلیمتر",
-    "thin wall",
-    "wall thickness",
-    "residual wall thickness"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "insight/insight-4",
-    "chairside/chairside-22",
-    "insight/insight-84",
-    "metanotes/meta-23",
-    "notecast/episode-47"
-   ]
-  },
-  {
    "key": "دیپ_بایت",
    "tag": "#دیپ_بایت",
    "domain": "clinical",
@@ -8950,30 +8978,6 @@
     "chairside/chairside-39",
     "chairside/chairside-54",
     "chairside/chairside-55"
-   ]
-  },
-  {
-   "key": "ریسک_فاکتور",
-   "tag": "#ریسک_فاکتور",
-   "domain": null,
-   "words": 2,
-   "definition": "عاملی که احتمال پیامد را بالا می‌برد.",
-   "use_when": "مقاله عوامل خطر را فهرست یا بسنجد.",
-   "aliases": [
-    "risk factor",
-    "عامل خطر",
-    "عوامل خطر",
-    "فاکتور خطر"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "episodes/episode-130-1",
-    "episodes/episode-147-2",
-    "dentai/dentai-23",
-    "dentai/dentai-24",
-    "sharehub/share-13"
    ]
   },
   {
@@ -11056,6 +11060,32 @@
    ]
   },
   {
+   "key": "نبود_فرول",
+   "tag": "#نبود_فرول",
+   "domain": null,
+   "words": 2,
+   "definition": "نداشتنِ حلقه‌ی دیواره‌ی سالم، و محدودیت‌هایی که می‌سازد.",
+   "use_when": "مقاله نبودِ فرول را عاملِ محدودیت طرح درمان بداند.",
+   "aliases": [
+    "فرول ندارد",
+    "بدون فرول",
+    "عدم فرول",
+    "no ferrule",
+    "lack of ferrule",
+    "فقدان فرول",
+    "نداشتن فرول"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 4,
+   "content_ids": [
+    "chairside/chairside-5",
+    "chairside/chairside-6",
+    "notecast/episode-47",
+    "notecast/episode-48"
+   ]
+  },
+  {
    "key": "نوع_ریتنشن",
    "tag": "#نوع_ریتنشن",
    "domain": "clinical",
@@ -12934,31 +12964,6 @@
     "episodes/episode-125-2",
     "episodes/episode-150",
     "insight/insight-9"
-   ]
-  },
-  {
-   "key": "نبود_فرول",
-   "tag": "#نبود_فرول",
-   "domain": null,
-   "words": 2,
-   "definition": "نداشتنِ حلقه‌ی دیواره‌ی سالم، و محدودیت‌هایی که می‌سازد.",
-   "use_when": "مقاله نبودِ فرول را عاملِ محدودیت طرح درمان بداند.",
-   "aliases": [
-    "فرول ندارد",
-    "بدون فرول",
-    "عدم فرول",
-    "no ferrule",
-    "lack of ferrule",
-    "فقدان فرول",
-    "نداشتن فرول"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 3,
-   "content_ids": [
-    "chairside/chairside-5",
-    "chairside/chairside-6",
-    "notecast/episode-47"
    ]
   },
   {
@@ -16243,6 +16248,30 @@
    "content_ids": [
     "episodes/episode-4",
     "sharehub/share-66"
+   ]
+  },
+  {
+   "key": "نیروی_لترال",
+   "tag": "#نیروی_لترال",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "بارِ جانبی که کانین بالا همیشه زیرش است.",
+   "use_when": "مقاله بارِ لترال را عاملِ شکست بداند.",
+   "aliases": [
+    "lateral force",
+    "فشار لترال",
+    "نیروی جانبی",
+    "بار جانبی",
+    "lateral load",
+    "نیروی طرفی",
+    "نیروی افقی"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 2,
+   "content_ids": [
+    "insight/insight-13",
+    "notecast/episode-48"
    ]
   },
   {
@@ -23155,29 +23184,6 @@
    "count": 1,
    "content_ids": [
     "sharehub/share-12"
-   ]
-  },
-  {
-   "key": "نیروی_لترال",
-   "tag": "#نیروی_لترال",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "بارِ جانبی که کانین بالا همیشه زیرش است.",
-   "use_when": "مقاله بارِ لترال را عاملِ شکست بداند.",
-   "aliases": [
-    "lateral force",
-    "فشار لترال",
-    "نیروی جانبی",
-    "بار جانبی",
-    "lateral load",
-    "نیروی طرفی",
-    "نیروی افقی"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 1,
-   "content_ids": [
-    "insight/insight-13"
    ]
   },
   {
