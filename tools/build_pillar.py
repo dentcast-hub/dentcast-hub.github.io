@@ -1306,7 +1306,7 @@ def render_page(slug, cfg, intro_html, flat_ordered):
         '  </div>\n'
         '  <div class="dc-topbar-brand">\n'
         '    <div class="dc-topbar-brand-name">DentCast</div>\n'
-        '    <a href="/about.html" class="dc-topbar-brand-sub">دکتر فواد شهابیان</a>\n'
+        '    <a href="https://dentcast.ir/card/" class="dc-topbar-brand-sub">دکتر فواد شهابیان</a>\n'
         '  </div>\n'
         '</header>\n'
         '\n'
@@ -1919,7 +1919,7 @@ def _render_index_page(pillars_info, cards_html):
         '  </div>\n'
         '  <div class="dc-topbar-brand">\n'
         '    <div class="dc-topbar-brand-name">DentCast</div>\n'
-        '    <a href="/about.html" class="dc-topbar-brand-sub">دکتر فواد شهابیان</a>\n'
+        '    <a href="https://dentcast.ir/card/" class="dc-topbar-brand-sub">دکتر فواد شهابیان</a>\n'
         '  </div>\n'
         '</header>\n'
         '\n'
@@ -2501,7 +2501,7 @@ html body .alphaBtn{ border-color:transparent; }
   </div>
   <div class="dc-topbar-brand">
     <div class="dc-topbar-brand-name">DentCast</div>
-    <a href="/about.html" class="dc-topbar-brand-sub">دکتر فواد شهابیان</a>
+    <a href="https://dentcast.ir/card/" class="dc-topbar-brand-sub">دکتر فواد شهابیان</a>
   </div>
 </header>
 <div id="dcToolbarDrawer" class="dc-toolbar-drawer" aria-hidden="true">

@@ -334,7 +334,7 @@
 '  </div>' +
 '  <div class="dc-topbar-brand">' +
 '    <div class="dc-topbar-brand-name">DentCast</div>' +
-'    <a href="/about.html" class="dc-topbar-brand-sub">دکتر فواد شهابیان</a>' +
+'    <a href="https://dentcast.ir/card/" class="dc-topbar-brand-sub">دکتر فواد شهابیان</a>' +
 '  </div>' +
 '</header>';
 
