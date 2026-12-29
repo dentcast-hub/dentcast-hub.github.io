@@ -651,7 +651,7 @@
     "#Share_Hub"
    ],
    "co_tags": [],
-   "count": 77,
+   "count": 78,
    "content_ids": [
     "sharehub/share-1",
     "sharehub/share-2",
@@ -729,7 +729,8 @@
     "sharehub/share-83",
     "sharehub/share-84",
     "sharehub/share-85",
-    "sharehub/share-86"
+    "sharehub/share-86",
+    "sharehub/share-87"
    ]
   },
   {
@@ -5343,6 +5344,45 @@
    ]
   },
   {
+   "key": "پیچ_اباتمنت",
+   "tag": "#پیچ_اباتمنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "پیچی که اباتمنت (یا پروتزِ پیچ‌شونده) را به فیکسچر می‌بندد — در زبانِ بالینی «پیچ ایمپلنت» یا پیچِ پروتز — و رفتارِ مکانیکی‌اش. حالت‌های شکست برچسبِ خود را دارند: #شل_شدن_پیچ، #شکست_پیچ، #هرز_شدن_پیچ، #تورک_پیچ.",
+   "use_when": "مقاله درباره‌ی خودِ این پیچ — انتخاب، تورک، رفتار، آسیب یا خارج کردنش — تصمیم بگیرد.",
+   "aliases": [
+    "abutment screw",
+    "پیچ اباتمنت ایمپلنت",
+    "اسکرو اباتمنت",
+    "پیچ ایمپلنت",
+    "implant screw",
+    "اسکرو ایمپلنت",
+    "پیچ پروتز",
+    "پیچ پروتزی",
+    "prosthetic screw",
+    "پیچ روکش ایمپلنت",
+    "پیج اباتمنت",
+    "پیج ایمپلنت"
+   ],
+   "variants": [
+    "#پیچ_ایمپلنت"
+   ],
+   "co_tags": [],
+   "count": 10,
+   "content_ids": [
+    "episodes/episode-84",
+    "episodes/episode-123-6",
+    "litecast/lite-CAST10",
+    "sharehub/share-1",
+    "litecast/lite-CAST17",
+    "insight/insight-22",
+    "metanotes/meta-8",
+    "insight/insight-48",
+    "chairside/chairside-38",
+    "sharehub/share-87"
+   ]
+  },
+  {
    "key": "کانتکت_باز",
    "tag": "#کانتکت_باز",
    "domain": "clinical",
@@ -5781,6 +5821,42 @@
    ]
   },
   {
+   "key": "شل_شدن_پیچ",
+   "tag": "#شل_شدن_پیچ",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "شل شدنِ تدریجیِ پیچ که مقدمه‌ی شکستِ ثانویه است.",
+   "use_when": "مقاله شل شدن را مرحله‌ی پیش از شکست بداند.",
+   "aliases": [
+    "screw loosening",
+    "لقی پیچ",
+    "شل شدن اسکرو",
+    "لق شدن پیچ",
+    "لق شدن روکش ایمپلنت",
+    "لقی روکش ایمپلنت",
+    "لوز شدن پیچ",
+    "اسکرو لوزنینگ",
+    "لوز شدن اسکرو",
+    "شل شدن اباتمنت",
+    "abutment loosening",
+    "لوز شدن اباتمنت"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 9,
+   "content_ids": [
+    "episodes/episode-123-6",
+    "insight/insight-22",
+    "insight/insight-47",
+    "chairside/chairside-23",
+    "chairside/chairside-46",
+    "sharehub/share-44",
+    "sharehub/share-76",
+    "sharehub/share-80",
+    "sharehub/share-87"
+   ]
+  },
+  {
    "key": "مدیریت_بافت_نرم",
    "tag": "#مدیریت_بافت_نرم",
    "domain": "clinical",
@@ -5849,44 +5925,6 @@
     "chairside/chairside-69",
     "chairside/chairside-78",
     "chairside/chairside-79"
-   ]
-  },
-  {
-   "key": "پیچ_اباتمنت",
-   "tag": "#پیچ_اباتمنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "پیچی که اباتمنت (یا پروتزِ پیچ‌شونده) را به فیکسچر می‌بندد — در زبانِ بالینی «پیچ ایمپلنت» یا پیچِ پروتز — و رفتارِ مکانیکی‌اش. حالت‌های شکست برچسبِ خود را دارند: #شل_شدن_پیچ، #شکست_پیچ، #هرز_شدن_پیچ، #تورک_پیچ.",
-   "use_when": "مقاله درباره‌ی خودِ این پیچ — انتخاب، تورک، رفتار، آسیب یا خارج کردنش — تصمیم بگیرد.",
-   "aliases": [
-    "abutment screw",
-    "پیچ اباتمنت ایمپلنت",
-    "اسکرو اباتمنت",
-    "پیچ ایمپلنت",
-    "implant screw",
-    "اسکرو ایمپلنت",
-    "پیچ پروتز",
-    "پیچ پروتزی",
-    "prosthetic screw",
-    "پیچ روکش ایمپلنت",
-    "پیج اباتمنت",
-    "پیج ایمپلنت"
-   ],
-   "variants": [
-    "#پیچ_ایمپلنت"
-   ],
-   "co_tags": [],
-   "count": 9,
-   "content_ids": [
-    "episodes/episode-84",
-    "episodes/episode-123-6",
-    "litecast/lite-CAST10",
-    "sharehub/share-1",
-    "litecast/lite-CAST17",
-    "insight/insight-22",
-    "metanotes/meta-8",
-    "insight/insight-48",
-    "chairside/chairside-38"
    ]
   },
   {
@@ -6145,41 +6183,6 @@
     "plak-sefr/plak1-6",
     "plak-sefr/plak1-15",
     "plak-sefr/plak1-16"
-   ]
-  },
-  {
-   "key": "شل_شدن_پیچ",
-   "tag": "#شل_شدن_پیچ",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "شل شدنِ تدریجیِ پیچ که مقدمه‌ی شکستِ ثانویه است.",
-   "use_when": "مقاله شل شدن را مرحله‌ی پیش از شکست بداند.",
-   "aliases": [
-    "screw loosening",
-    "لقی پیچ",
-    "شل شدن اسکرو",
-    "لق شدن پیچ",
-    "لق شدن روکش ایمپلنت",
-    "لقی روکش ایمپلنت",
-    "لوز شدن پیچ",
-    "اسکرو لوزنینگ",
-    "لوز شدن اسکرو",
-    "شل شدن اباتمنت",
-    "abutment loosening",
-    "لوز شدن اباتمنت"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 8,
-   "content_ids": [
-    "episodes/episode-123-6",
-    "insight/insight-22",
-    "insight/insight-47",
-    "chairside/chairside-23",
-    "chairside/chairside-46",
-    "sharehub/share-44",
-    "sharehub/share-76",
-    "sharehub/share-80"
    ]
   },
   {
@@ -6914,6 +6917,36 @@
     "metanotes/meta-20",
     "metanotes/meta-21",
     "metanotes/meta-22"
+   ]
+  },
+  {
+   "key": "تورک_پیچ",
+   "tag": "#تورک_پیچ",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "میزان و روشِ تورک دادن پیچ.",
+   "use_when": "مقاله تورک را عاملِ نتیجه بداند.",
+   "aliases": [
+    "torque",
+    "تورک",
+    "over torque",
+    "تورک بیش از حد",
+    "screw torque",
+    "تورک اسکرو",
+    "گشتاور پیچ",
+    "tightening torque"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 7,
+   "content_ids": [
+    "episodes/episode-84",
+    "episodes/episode-123-6",
+    "sharehub/share-1",
+    "insight/insight-22",
+    "insight/insight-48",
+    "insight/insight-82",
+    "sharehub/share-87"
    ]
   },
   {
@@ -7754,35 +7787,6 @@
    ]
   },
   {
-   "key": "تورک_پیچ",
-   "tag": "#تورک_پیچ",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "میزان و روشِ تورک دادن پیچ.",
-   "use_when": "مقاله تورک را عاملِ نتیجه بداند.",
-   "aliases": [
-    "torque",
-    "تورک",
-    "over torque",
-    "تورک بیش از حد",
-    "screw torque",
-    "تورک اسکرو",
-    "گشتاور پیچ",
-    "tightening torque"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 6,
-   "content_ids": [
-    "episodes/episode-84",
-    "episodes/episode-123-6",
-    "sharehub/share-1",
-    "insight/insight-22",
-    "insight/insight-48",
-    "insight/insight-82"
-   ]
-  },
-  {
    "key": "ثبات_اولیه",
    "tag": "#ثبات_اولیه",
    "domain": null,
@@ -8258,6 +8262,44 @@
     "insight/insight-58",
     "insight/insight-86",
     "chairside/chairside-54"
+   ]
+  },
+  {
+   "key": "کانکشن_ایمپلنت",
+   "tag": "#کانکشن_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "فصلِ مشترکِ فیکسچر و اباتمنت — جایی که سمانِ باقیمانده پنهان می‌شود.",
+   "use_when": "مقاله کانکشن را منشأ یا عاملِ مشکل بداند.",
+   "aliases": [
+    "implant connection",
+    "اتصال ایمپلنت",
+    "کانکشن",
+    "اینترنال ایمپلنت",
+    "implant abutment connection",
+    "implant abutment interface",
+    "اتصال ایمپلنت اباتمنت",
+    "اتصال فیکسچر اباتمنت",
+    "کانکشن فیکسچر",
+    "internal connection",
+    "external connection",
+    "کانکشن داخلی",
+    "کانکشن خارجی",
+    "conical connection",
+    "کانکشن مخروطی",
+    "morse taper",
+    "مورس تیپر"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 6,
+   "content_ids": [
+    "episodes/episode-80",
+    "episodes/episode-81",
+    "insight/insight-9",
+    "sharehub/share-44",
+    "insight/insight-117",
+    "sharehub/share-87"
    ]
   },
   {
@@ -9440,43 +9482,6 @@
     "metanotes/meta-3",
     "insight/insight-120",
     "sharehub/share-83"
-   ]
-  },
-  {
-   "key": "کانکشن_ایمپلنت",
-   "tag": "#کانکشن_ایمپلنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "فصلِ مشترکِ فیکسچر و اباتمنت — جایی که سمانِ باقیمانده پنهان می‌شود.",
-   "use_when": "مقاله کانکشن را منشأ یا عاملِ مشکل بداند.",
-   "aliases": [
-    "implant connection",
-    "اتصال ایمپلنت",
-    "کانکشن",
-    "اینترنال ایمپلنت",
-    "implant abutment connection",
-    "implant abutment interface",
-    "اتصال ایمپلنت اباتمنت",
-    "اتصال فیکسچر اباتمنت",
-    "کانکشن فیکسچر",
-    "internal connection",
-    "external connection",
-    "کانکشن داخلی",
-    "کانکشن خارجی",
-    "conical connection",
-    "کانکشن مخروطی",
-    "morse taper",
-    "مورس تیپر"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 5,
-   "content_ids": [
-    "episodes/episode-80",
-    "episodes/episode-81",
-    "insight/insight-9",
-    "sharehub/share-44",
-    "insight/insight-117"
    ]
   },
   {
@@ -13018,6 +13023,32 @@
    ]
   },
   {
+   "key": "هگز_ایمپلنت",
+   "tag": "#هگز_ایمپلنت",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "هندسه‌ی ضدچرخشِ داخلِ فیکسچر که اباتمنت باید کاملاً رویش بنشیند.",
+   "use_when": "مقاله ننشستن روی هگز را منشأ خطا بداند.",
+   "aliases": [
+    "هگز",
+    "hex",
+    "internal hex",
+    "ایندکس اباتمنت",
+    "هگز داخلی",
+    "اینترنال هگز",
+    "external hex",
+    "هگز خارجی"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "insight/insight-52",
+    "insight/insight-109",
+    "sharehub/share-87"
+   ]
+  },
+  {
    "key": "هیبرید_لیر",
    "tag": "#هیبرید_لیر",
    "domain": null,
@@ -16378,31 +16409,6 @@
    "content_ids": [
     "insight/insight-14",
     "chairside/chairside-37"
-   ]
-  },
-  {
-   "key": "هگز_ایمپلنت",
-   "tag": "#هگز_ایمپلنت",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "هندسه‌ی ضدچرخشِ داخلِ فیکسچر که اباتمنت باید کاملاً رویش بنشیند.",
-   "use_when": "مقاله ننشستن روی هگز را منشأ خطا بداند.",
-   "aliases": [
-    "هگز",
-    "hex",
-    "internal hex",
-    "ایندکس اباتمنت",
-    "هگز داخلی",
-    "اینترنال هگز",
-    "external hex",
-    "هگز خارجی"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "insight/insight-52",
-    "insight/insight-109"
    ]
   },
   {

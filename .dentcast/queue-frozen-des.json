@@ -1603,5 +1603,23 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "sharehub/share-87": {
+    "queue_ref": "queue/83-sharehub-implant-connection-screw-stability",
+    "record_sha256": "4c9bb7bf0c35bbddc48f428cacdbf64c78ca08c71f161c68b92321e62aec18a9",
+    "installed_at": "2026-12-29",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }
