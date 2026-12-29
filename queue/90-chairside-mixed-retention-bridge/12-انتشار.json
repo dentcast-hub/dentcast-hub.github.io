@@ -1,0 +1,210 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "chairside",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "چرا همین درمان را تکرار نکردم؟",
+  "from": "02-عنوان-کپشن.md:2"
+ },
+ "caption_fa": {
+  "value": "ویزیت بیمار با بریج شش‌ساله و دو ریتینر متفاوت؛ بررسی پایداری درمان قبلی و انتخاب طرح درمان جدید.",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-intraoral-buccal.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "نمای باکال بریج دو واحدی در مجاورت کانین",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر 1. نمای باکال پروتز در ناحیه دندان‌های ۴ و ۵.",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "02",
+    "file": {
+     "value": "03-تصاویر/02-intraoral-palatal.webp",
+     "from": "03-تصاویر/تصاویر.md:10"
+    },
+    "alt_fa": {
+     "value": "نمای کامی پروتز و بالچه روی کانین",
+     "from": "03-تصاویر/تصاویر.md:11"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر 2. نمای کامی و بالچهٔ کانین.",
+     "from": "03-تصاویر/تصاویر.md:12"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "03",
+    "file": {
+     "value": "03-تصاویر/03-retainer-schematic.webp",
+     "from": "03-تصاویر/تصاویر.md:16"
+    },
+    "alt_fa": {
+     "value": "شماتیک ریتینر کامل و بالچه قبل و بعد از دی‌باند شدن",
+     "from": "03-تصاویر/تصاویر.md:17"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر 3. شماتیک آموزشی تفاوت ریتینرها و دی‌باند شدن بالچه؛ میزان جابه‌جایی برای نمایش اغراق شده است.",
+     "from": "03-تصاویر/تصاویر.md:18"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ویزیت",
+   "#کیس_بالینی",
+   "#بریج",
+   "#کانتی_لیور",
+   "#تکرار_کار",
+   "#انتخاب_پایه",
+   "#جایگزینی_دندان"
+  ],
+  "from": "07-ورودی‌ها.md:20"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "treatment-planning",
+   "subtopic": "replacing-missing-teeth",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:11"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک ویزیت با عنوانِ «چرا همین درمان را تکرار نکردم؟» منتشر شد",
+   "link_phrase": "چرا همین درمان را تکرار نکردم؟"
+  },
+  "from": "07-ورودی‌ها.md:16"
+ },
+ "keywords": {
+  "value": [
+   "بریج",
+   "ریتنشن متفاوت",
+   "ریتینر کامل",
+   "بالچه",
+   "دی‌باند",
+   "کانتی‌لیور",
+   "پونتیک",
+   "دندان ۴",
+   "دندان ۵ وایتال",
+   "تکرار درمان",
+   "تماس اکلوزالی",
+   "ایمپلنت در محل دندان ۴"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "ریتنشن",
+    "href": "/glossary/retention.html",
+    "from": "11-لینک‌های-گلاسری.md:11"
+   },
+   {
+    "phrase": "ایمپلنت در محل دندان ۴",
+    "href": "/episodes/episode-119-1.html",
+    "from": "11-لینک‌های-گلاسری.md:13"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/chairside/chairside-65.html",
+    "label": "مریلند بریج و ارزیابی نیرو",
+    "from": "11-لینک‌های-گلاسری.md:23"
+   },
+   {
+    "href": "/chairside/chairside-47.html",
+    "label": "افتادن مکرر بریج",
+    "from": "11-لینک‌های-گلاسری.md:24"
+   },
+   {
+    "href": "/episodes/episode-119-1.html",
+    "label": "بریج یا ایمپلنت؟",
+    "from": "11-لینک‌های-گلاسری.md:25"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:20"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}

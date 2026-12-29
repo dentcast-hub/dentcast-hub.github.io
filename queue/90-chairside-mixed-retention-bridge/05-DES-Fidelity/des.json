@@ -1,0 +1,54 @@
+{
+  "scored_at": "2026-12-29",
+  "sources": [
+    {
+      "des_version": "3.7",
+      "content_type": "COMMENTARY",
+      "question_type": null,
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "چرا همین درمان را تکرار نکردم؟",
+        "authors": "دکتر فواد شهابیان",
+        "year": 2026,
+        "journal": "",
+        "doi": ""
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": null,
+      "q_method": null,
+      "penalties": null,
+      "commentary_checklist": [
+        {
+          "item": "reasoning chain is explicit",
+          "evidence_quote": "وقتی ریتنشن دو ریتینر تفاوت قابل‌توجهی دارد، ممکن است یکی از آن‌ها دی‌باند شود، بدون آنکه بیمار متوجه شود. در این شرایط ریتینر دیگر بار پروتز را تحمل می‌کند.",
+          "points": 4
+        },
+        {
+          "item": "relationship to published evidence is stated",
+          "evidence_quote": "",
+          "points": 0,
+          "note": "در متن رابطه‌ای با شواهد منتشرشده یا اشاره‌ای به نبود شواهد بیان نشده است."
+        },
+        {
+          "item": "scope of the claim is bounded",
+          "evidence_quote": "این مدت به نفع تکرار همان طرح درمان بود، البته به شرطی که پروتز در این مدت بدون مشکل عمل کرده باشد.",
+          "points": 3
+        },
+        {
+          "item": "explicitly labeled as experience/opinion, not evidence",
+          "evidence_quote": "Chairside متن‌های آموزشی یا کیس‌ریپورت نیستند؛ ثبت لحظه‌های واقعی و مسیر فکر بالینی‌اند.",
+          "points": 3,
+          "note": "اعلانِ سطحِ بخش، از chairside/index.html"
+        }
+      ],
+      "des_score": 15,
+      "band": "E",
+      "provisional": false,
+      "fact_fa": "این متن امتیاز DES ۱۵ از ۱۰۰ و ردهٔ E (دیدگاه بالینی) را دارد.",
+      "interpretation_fa": "این مشاهدهٔ بالینی نشان می‌دهد که باقی ماندن یک پروتز در دهان لزوماً به معنای عملکرد مناسب آن نیست. ارزش متن در توضیح مسیر تصمیم‌گیری برای انتخاب طرح درمان جایگزین است و از یک مشاهده نمی‌توان برتری یک گزینهٔ درمانی را اثبات کرد."
+    }
+  ]
+}
