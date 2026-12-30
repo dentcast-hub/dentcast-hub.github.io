@@ -1,0 +1,211 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "chairside",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "بازسازی کامل دهان؛ اجرای ماکاپ پیش از شروع درمان",
+  "from": "02-عنوان-کپشن.md:2"
+ },
+ "caption_fa": {
+  "value": "اجرای ماکاپ بدون تراش دندان‌های سایش‌یافته، با فیسینگ‌های پرینت‌شده برای بررسی پلن اکلوزال، نمایش دندان، ساپورت لب و اورجت پیش از شروع مراحل بازسازی کامل دهان.",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-before.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "نمای داخل دهان پیش از جایگذاری ماکاپ",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر 1. نمای دندان‌های بیمار پیش از قرار دادن فیسینگ‌های ماکاپ.",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "02",
+    "file": {
+     "value": "03-تصاویر/02-facings.webp",
+     "from": "03-تصاویر/تصاویر.md:10"
+    },
+    "alt_fa": {
+     "value": "سطح داخلی فیسینگ‌های پرینت‌شده",
+     "from": "03-تصاویر/تصاویر.md:11"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر 2. نمای سطح داخلی فیسینگ‌های ماکاپ پرینت‌شده.",
+     "from": "03-تصاویر/تصاویر.md:12"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "03",
+    "file": {
+     "value": "03-تصاویر/03-in-mouth.webp",
+     "from": "03-تصاویر/تصاویر.md:16"
+    },
+    "alt_fa": {
+     "value": "نمای فیسینگ‌های ماکاپ روی دندان‌های فک بالا",
+     "from": "03-تصاویر/تصاویر.md:17"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر 3. فیسینگ‌های ماکاپ روی دندان‌های بیمار، بدون تراش دندان‌ها.",
+     "from": "03-تصاویر/تصاویر.md:18"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ویزیت",
+   "#کیس_بالینی",
+   "#طرح_درمان",
+   "#موک_آپ",
+   "#بعد_عمودی",
+   "#پلان_اکلوژن",
+   "#بازسازی_کامل_دهان",
+   "#ساپورت_لب"
+  ],
+  "from": "07-ورودی‌ها.md:20"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "treatment-planning",
+   "subtopic": "comprehensive-diagnosis",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:11"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک ویزیت با عنوانِ «بازسازی کامل دهان؛ اجرای ماکاپ پیش از شروع درمان» منتشر شد",
+   "link_phrase": "بازسازی کامل دهان؛ اجرای ماکاپ پیش از شروع درمان"
+  },
+  "from": "07-ورودی‌ها.md:16"
+ },
+ "keywords": {
+  "value": [
+   "بازسازی کامل دهان",
+   "ماکاپ بدون تراش",
+   "اسکن داخل‌دهانی",
+   "ارتفاع عمودی VD",
+   "موقعیت سانترال‌ها",
+   "فیسینگ پرینت",
+   "دندان‌های سایش‌یافته",
+   "پلن اکلوزال",
+   "نمایش دندان‌ها Tooth Show",
+   "ساپورت لب",
+   "اورجت",
+   "محدوده و موقعیت دندان‌های آینده"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "اینسایت ۹۵",
+    "href": "/insight/insight-95.html",
+    "from": "11-لینک‌های-گلاسری.md:11"
+   },
+   {
+    "phrase": "پلن اکلوزال",
+    "href": "/chairside/chairside-75.html",
+    "from": "11-لینک‌های-گلاسری.md:12"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/insight/insight-95.html",
+    "label": "بازسازی کامل دهان؛ درمان را از کجا شروع کنیم؟",
+    "from": "11-لینک‌های-گلاسری.md:22"
+   },
+   {
+    "href": "/insight/insight-108.html",
+    "label": "لبخند معکوس در طراحی ماکاپ لابراتوار",
+    "from": "11-لینک‌های-گلاسری.md:23"
+   },
+   {
+    "href": "/chairside/chairside-75.html",
+    "label": "پلن اکلوزال را از کدام دندان‌ها بگیریم؟",
+    "from": "11-لینک‌های-گلاسری.md:24"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:19"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}

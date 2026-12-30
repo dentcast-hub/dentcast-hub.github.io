@@ -1,0 +1,50 @@
+{
+  "definedTermSets": [
+    {
+      "@context": "https://schema.org",
+      "@type": "DefinedTermSet",
+      "@id": "{{PAGE_URL}}#flashcards",
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "@id": "{{PAGE_URL}}#flashcards-c1",
+          "name": "طراحی فیسینگ ماکاپ روی دندان تراش‌نخورده",
+          "description": "سطح داخلی فیسینگ با دندان موجود تطابق دارد و سطح خارجی بر اساس طراحی جدید ساخته می‌شود.",
+          "source": "authored"
+        },
+        {
+          "@type": "DefinedTerm",
+          "@id": "{{PAGE_URL}}#flashcards-c2",
+          "name": "اهداف ارزیابی ماکاپ پیش از شروع بازسازی کامل دهان",
+          "description": "بررسی پلن اکلوزال، میزان نمایش دندان‌ها، ساپورت لب و اورجت نسبت به قدام پایین.",
+          "source": "authored"
+        }
+      ]
+    }
+  ],
+  "faqPages": [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": "{{PAGE_URL}}#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "آیا ماکاپ پیش از شروع بازسازی کامل دهان لزوماً شکل نهایی رستوریشن‌ها را نشان می‌دهد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر؛ می‌توان از آن برای ارزیابی محدوده و موقعیت دندان‌های آینده پیش از شروع درمان استفاده کرد."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "آیا برای تهیهٔ فیسینگ ماکاپ لزوماً باید دندان‌ها تراش داده شوند؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "خیر؛ می‌توان فیسینگ‌هایی ساخت که سطح داخلی آن‌ها با سطح دندان‌های تراش‌نخورده تطابق داشته باشد و سطح خارجی بر اساس طراحی جدید ساخته شود."
+          }
+        }
+      ]
+    }
+  ]
+}
