@@ -1,0 +1,54 @@
+{
+  "scored_at": "2026-12-30",
+  "sources": [
+    {
+      "des_version": "3.7",
+      "content_type": "COMMENTARY",
+      "question_type": null,
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "جایگزینی دندان ۴ بالا در مجاورت دو ایمپلنت؛ چه گزینه‌هایی داریم؟",
+        "authors": "دکتر فواد شهابیان",
+        "year": 2026,
+        "journal": "",
+        "doi": ""
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": null,
+      "q_method": null,
+      "penalties": null,
+      "commentary_checklist": [
+        {
+          "item": "reasoning chain is explicit",
+          "evidence_quote": "کیفیت نامطلوب روکش‌های موجود هم دلیل دیگری به نفع انتخاب این طرح درمان بود.",
+          "points": 4
+        },
+        {
+          "item": "relationship to published evidence is stated",
+          "evidence_quote": "",
+          "points": 0,
+          "note": "متن به هیچ مطالعه یا شواهد منتشرشده‌ای اشاره نمی‌کند."
+        },
+        {
+          "item": "scope of the claim is bounded",
+          "evidence_quote": "در صورت مناسب بودن شرایط، همین طرح درمان را اجرا می‌کنم.",
+          "points": 3
+        },
+        {
+          "item": "explicitly labeled as experience/opinion, not evidence",
+          "evidence_quote": "Chairside متن‌های آموزشی یا کیس‌ریپورت نیستند؛ ثبت لحظه‌های واقعی و مسیر فکر بالینی‌اند.",
+          "points": 3,
+          "note": "اعلانِ سطحِ بخش، از chairside/index.html"
+        }
+      ],
+      "des_score": 15,
+      "band": "E",
+      "provisional": false,
+      "fact_fa": "این متن بالینی با امتیاز ۱۵ از ۱۰۰ در باند E قرار می‌گیرد.",
+      "interpretation_fa": "این ویزیت روند انتخاب طرح درمان را در مواجهه با محدودیت فضای کاشت ایمپلنت و امکان استفاده از دو ایمپلنت موجود نشان می‌دهد. طرح نهایی هنوز به ارزیابی CBCT وابسته است و نتیجه درمان یا برتری کانتی‌لیور نسبت به گزینه‌های دیگر را اثبات نمی‌کند."
+    }
+  ]
+}

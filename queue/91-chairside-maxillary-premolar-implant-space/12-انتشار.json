@@ -1,0 +1,159 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "chairside",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "جایگزینی دندان ۴ بالا در مجاورت دو ایمپلنت؛ چه گزینه‌هایی داریم؟",
+  "from": "02-عنوان-کپشن.md:2"
+ },
+ "caption_fa": {
+  "value": "ویزیت بیمار برای جایگزینی دندان ۴ بالا سمت راست؛ بررسی محدودیت فضای کاشت ایمپلنت در مجاورت کانین و ایمپلنت‌های موجود و انتخاب طرح درمان پروتزی.",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-radiograph.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "رادیوگرافی ناحیه دندان ۴ بالا و ایمپلنت‌های ۵ و ۶ در مجاورت کانین",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر 1. رادیوگرافی ناحیه بی‌دندانی ۴ بالا و دو ایمپلنت مجاور.",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ویزیت",
+   "#کیس_بالینی",
+   "#جایگزینی_دندان",
+   "#پوزیشن_ایمپلنت",
+   "#کانتی_لیور",
+   "#طراحی_پروتز",
+   "#پروتز_ایمپلنت"
+  ],
+  "from": "07-ورودی‌ها.md:20"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "treatment-planning",
+   "subtopic": "replacing-missing-teeth",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:11"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک ویزیت با عنوانِ «جایگزینی دندان ۴ بالا در مجاورت دو ایمپلنت؛ چه گزینه‌هایی داریم؟» منتشر شد",
+   "link_phrase": "جایگزینی دندان ۴ بالا در مجاورت دو ایمپلنت؛ چه گزینه‌هایی داریم؟"
+  },
+  "from": "07-ورودی‌ها.md:16"
+ },
+ "keywords": {
+  "value": [
+   "دندان ۴ بالا",
+   "جایگزینی پرمولر اول",
+   "زاویه ریشه کانین",
+   "زاویه ایمپلنت ۵",
+   "فضای کاشت ایمپلنت",
+   "ایمپلنت کوتاه",
+   "خارج کردن ایمپلنت",
+   "پروتز سه‌واحدی",
+   "کانتی‌لیور مزیالی",
+   "مشخصات ایمپلنت",
+   "CBCT",
+   "استخوان اطراف ایمپلنت"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "کانتی‌لیور مزیالی",
+    "href": "/episodes/episode-161.html",
+    "from": "11-لینک‌های-گلاسری.md:11"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/chairside/chairside-36.html",
+    "label": "فضای محدود و طراحی کانتی‌لیور",
+    "from": "11-لینک‌های-گلاسری.md:22"
+   },
+   {
+    "href": "/episodes/episode-161.html",
+    "label": "کانتی‌لیور روی ایمپلنت؛ بخش اول",
+    "from": "11-لینک‌های-گلاسری.md:23"
+   },
+   {
+    "href": "/episodes/episode-162.html",
+    "label": "کانتی‌لیور روی ایمپلنت؛ بخش دوم",
+    "from": "11-لینک‌های-گلاسری.md:24"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:19"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
