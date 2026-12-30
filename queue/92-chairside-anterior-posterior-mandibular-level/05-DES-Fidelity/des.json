@@ -1,0 +1,54 @@
+{
+  "scored_at": "2026-12-30",
+  "sources": [
+    {
+      "des_version": "3.7",
+      "content_type": "COMMENTARY",
+      "question_type": null,
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "اختلاف ارتفاع قدام و خلف فک پایین؛ آیا دندان‌های قدامی باید کشیده شوند؟",
+        "authors": "دکتر فواد شهابیان",
+        "year": 2026,
+        "journal": "",
+        "doi": ""
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": null,
+      "q_method": null,
+      "penalties": null,
+      "commentary_checklist": [
+        {
+          "item": "reasoning chain is explicit",
+          "evidence_quote": "اگر این دندان‌ها به‌تازگی کشیده شده بودند، می‌توانستم احتمال بدهم که سطح استخوان خلفی به موقعیت اولیه نزدیک‌تر است و دندان‌های قدامی دچار سوپرااراپشن شده‌اند. اما بیمار گفت سال‌هاست که دندان‌های خلفی خود را از دست داده است. این موضوع احتمال دوم را تقویت می‌کرد.",
+          "points": 4
+        },
+        {
+          "item": "relationship to published evidence is stated",
+          "evidence_quote": "",
+          "points": 0,
+          "note": "ارتباط با ادبیات منتشرشده یا نبود شواهد پژوهشی بیان نشده است؛ شواهد معاینه تنها به همین بیمار مربوط‌اند."
+        },
+        {
+          "item": "scope of the claim is bounded",
+          "evidence_quote": "اگر ظاهر حاصل برای بیمار قابل قبول باشد، می‌توانیم دندان‌های قدامی پایین را حفظ کنیم. اگر نباشد، طرح درمان دوم، یعنی کشیدن این دندان‌ها، اصلاح ارتفاع استخوان و بازسازی با ایمپلنت را بررسی خواهیم کرد.",
+          "points": 3
+        },
+        {
+          "item": "explicitly labeled as experience/opinion, not evidence",
+          "evidence_quote": "Chairside متن‌های آموزشی یا کیس‌ریپورت نیستند؛ ثبت لحظه‌های واقعی و مسیر فکر بالینی‌اند.",
+          "points": 3,
+          "note": "اعلانِ سطحِ بخش، از chairside/index.html"
+        }
+      ],
+      "des_score": 15,
+      "band": "E",
+      "provisional": false,
+      "fact_fa": "این گزارش بالینی با امتیاز DES برابر ۱۵ در سطح E قرار می‌گیرد.",
+      "interpretation_fa": "این متن مسیر تصمیم‌گیری در یک بیمار را نشان می‌دهد، نه نتیجهٔ یک مطالعهٔ مقایسه‌ای. ارزش بالینی آن در ارزیابی ظاهر احتمالی درمان با حفظ دندان‌های قدامی پیش از تصمیم غیرقابل بازگشت به کشیدن آن‌هاست؛ برتری یکی از دو طرح درمان را ثابت نمی‌کند."
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "chairside",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "اختلاف ارتفاع قدام و خلف فک پایین؛ آیا دندان‌های قدامی باید کشیده شوند؟",
+  "from": "02-عنوان-کپشن.md:2"
+ },
+ "caption_fa": {
+  "value": "بررسی اختلاف ارتفاع ناحیهٔ قدامی و ریج خلفی فک پایین، افتراق سوپرااراپشن از تحلیل استخوان پس از کشیدن دندان‌های خلفی، و ارزیابی آزمایشی زیبایی پیش از تصمیم به حفظ یا کشیدن دندان‌های قدامی.",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [
+   {
+    "n": "01",
+    "file": {
+     "value": "03-تصاویر/01-rest.webp",
+     "from": "03-تصاویر/تصاویر.md:4"
+    },
+    "alt_fa": {
+     "value": "نمای دهان در حالت استراحت لب‌ها",
+     "from": "03-تصاویر/تصاویر.md:5"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر 1. نمای دندان‌ها و لثهٔ قدامی پایین در حالت استراحت لب‌ها.",
+     "from": "03-تصاویر/تصاویر.md:6"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "02",
+    "file": {
+     "value": "03-تصاویر/02-frontal.webp",
+     "from": "03-تصاویر/تصاویر.md:10"
+    },
+    "alt_fa": {
+     "value": "نمای مستقیم داخل دهان با کنارزنندهٔ لب",
+     "from": "03-تصاویر/تصاویر.md:11"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر 2. نمای قدامی دندان‌ها و ناحیهٔ بی‌دندانی خلف پایین.",
+     "from": "03-تصاویر/تصاویر.md:12"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "03",
+    "file": {
+     "value": "03-تصاویر/03-frontal.webp",
+     "from": "03-تصاویر/تصاویر.md:16"
+    },
+    "alt_fa": {
+     "value": "نمای دیگر قدامی داخل دهان",
+     "from": "03-تصاویر/تصاویر.md:17"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر 3. نمای قدامی جایگاه دندان‌ها و لثهٔ فک پایین.",
+     "from": "03-تصاویر/تصاویر.md:18"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   },
+   {
+    "n": "04",
+    "file": {
+     "value": "03-تصاویر/04-lateral.webp",
+     "from": "03-تصاویر/تصاویر.md:22"
+    },
+    "alt_fa": {
+     "value": "نمای مایل داخل دهان",
+     "from": "03-تصاویر/تصاویر.md:23"
+    },
+    "alt_en": {
+     "value": null,
+     "from": "03-تصاویر/تصاویر.md"
+    },
+    "caption_fa": {
+     "value": "تصویر 4. نمای مایل ناحیهٔ قدامی و خلفی فک پایین.",
+     "from": "03-تصاویر/تصاویر.md:24"
+    },
+    "caption_en": {
+     "value": null,
+     "from": "06-انگلیسی.md"
+    }
+   }
+  ],
+  "from": "03-تصاویر/تصاویر.md"
+ },
+ "credit": {
+  "value": {
+   "mode": "none"
+  },
+  "from": "04-منبع/منابع.md:1"
+ },
+ "catalog": {
+  "value": [],
+  "from": "04-منبع/منابع.md: no paper"
+ },
+ "hashtags": {
+  "value": [
+   "#ویزیت",
+   "#کیس_بالینی",
+   "#طرح_درمان",
+   "#سوپرااراپشن",
+   "#تحلیل_استخوان",
+   "#حفظ_دندان",
+   "#نمای_ریج",
+   "#کشیدن_دندان"
+  ],
+  "from": "07-ورودی‌ها.md:20"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "treatment-planning",
+   "subtopic": "extraction-vs-preservation",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:11"
+ },
+ "pulse": {
+  "value": {
+   "text": "یک ویزیت با عنوانِ «اختلاف ارتفاع قدام و خلف فک پایین؛ آیا دندان‌های قدامی باید کشیده شوند؟» منتشر شد",
+   "link_phrase": "اختلاف ارتفاع قدام و خلف فک پایین؛ آیا دندان‌های قدامی باید کشیده شوند؟"
+  },
+  "from": "07-ورودی‌ها.md:16"
+ },
+ "keywords": {
+  "value": [
+   "اختلاف ارتفاع قدام و خلف فک پایین",
+   "دندان‌های قدامی پایین",
+   "لثه در حالت استراحت لب‌ها",
+   "سوپرااراپشن",
+   "تحلیل ریج خلفی",
+   "مدت بی‌دندانی",
+   "حفظ یا کشیدن دندان",
+   "بیس و وکس‌ریم",
+   "چیدمان آزمایشی دندان‌ها",
+   "بازسازی فک پایین",
+   "اصلاح ارتفاع استخوان آلوئولار"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [
+   {
+    "phrase": "سوپرااراپشن",
+    "href": "/chairside/chairside-78.html",
+    "from": "11-لینک‌های-گلاسری.md:11"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:7"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/chairside/chairside-8.html",
+    "label": "نمای بیش از حد ریج در بیمار بی‌دندان",
+    "from": "11-لینک‌های-گلاسری.md:22"
+   },
+   {
+    "href": "/chairside/chairside-78.html",
+    "label": "سوپرااراپشن دندان‌های پایین",
+    "from": "11-لینک‌های-گلاسری.md:23"
+   },
+   {
+    "href": "/chairside/chairside-80.html",
+    "label": "کانینی که در حالت استراحت دیده می‌شود",
+    "from": "11-لینک‌های-گلاسری.md:24"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:19"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
