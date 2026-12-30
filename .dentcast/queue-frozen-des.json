@@ -1621,5 +1621,54 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "sharehub/share-88": {
+    "queue_ref": "queue/84-sharehub-endodontically-treated-teeth-guideline",
+    "record_sha256": "beba1e736b3a0f55d74d83c4affda05e830351b24ac6528414be2278e5472132",
+    "installed_at": "2026-12-30",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [
+        "u1",
+        "u4",
+        "u5",
+        "u6",
+        "u7",
+        "u8",
+        "u9",
+        "u10",
+        "u11",
+        "u12",
+        "u15",
+        "u16",
+        "u17",
+        "u19",
+        "u20",
+        "u27",
+        "u32",
+        "u33",
+        "u34",
+        "u35",
+        "u38",
+        "u55",
+        "u65",
+        "u66",
+        "u72",
+        "u79",
+        "u80",
+        "u86",
+        "u87",
+        "u88"
+      ],
+      "dropped": []
+    }
   }
 }
