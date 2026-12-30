@@ -5855,6 +5855,13 @@ body:not(.dc-desktop-ui) #mobile-shell:has(> #mobile-body > :is(#panel-studio,#p
 body:not(.dc-desktop-ui) #mobile-shell:has(> #mobile-body > :is(#panel-studio,#panel-sharehub,#panel-premium).active) .dc-bn-item.active:not([data-panel="panel-premium"]):not([data-panel="panel-patient"]){background:var(--cs-blue-wash);color:var(--txt)}
 body:not(.dc-desktop-ui) #mobile-shell:has(> #mobile-body > :is(#panel-studio,#panel-sharehub,#panel-premium).active) .dc-bn-item.active:not([data-panel="panel-premium"]):not([data-panel="panel-patient"]) .dc-bn-ico{background:transparent!important;box-shadow:none!important}
 }
+/* Keep the phone headline on the final two baselines from first paint:
+   different Persian fallback metrics must not push the search or cards down.
+   Above phone widths the second phrase remains an ordinary inline span. */
+@media (max-width:540px){
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-identity-main{min-block-size:3.1em;text-wrap:wrap}
+body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-editorial-hero .dc-identity-line-2{display:block}
+}
 @media (max-width:380px){
 body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{padding-inline-start:7px!important;gap:5px!important}body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat>.dc-cat-symbol{flex-basis:23px;width:23px;height:23px}body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-cat-symbol svg{width:15px;height:15px}
 }
@@ -5953,7 +5960,7 @@ body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{pa
         <div class="dc-editorial-kicker"><svg class="dc-editorial-logo" viewBox="0 0 70 76" aria-hidden="true" focusable="false"><defs><filter id="dcEditorialLogoAlpha" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -.26575 -.894 -.09025 1.25 0"/></filter><mask id="dcEditorialLogoMask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="70" height="76" style="mask-type:alpha"><image href="/logo-v2-76.webp" width="70" height="76" filter="url(#dcEditorialLogoAlpha)"/></mask></defs><rect width="70" height="76" fill="currentColor" mask="url(#dcEditorialLogoMask)"/></svg>مرجع تخصصی دندانپزشکان</div>
       <!-- Brand Subtitle — typographic, no box -->
       <div class="dc-identity-card" aria-label="معرفی دنت‌کست">
-        <h1 class="dc-identity-main">دنت‌کست <span class="dc-shimmer-word">جامع‌ترین</span> منبع فارسی پروتز</h1>
+        <h1 class="dc-identity-main">دنت‌کست <span class="dc-shimmer-word">جامع‌ترین</span> <span class="dc-identity-line-2">منبع فارسی پروتز</span></h1>
       </div>
 
       <!-- Examine-style hero search — opens the SAME global search overlay via
