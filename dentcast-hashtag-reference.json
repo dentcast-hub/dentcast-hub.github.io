@@ -540,6 +540,102 @@
    ]
   },
   {
+   "key": "ویزیت",
+   "tag": "#ویزیت",
+   "domain": "brand",
+   "words": 1,
+   "definition": "نام بخش ویزیت (پیش‌تر Chairside / چیرساید) — روایت کوتاه یک کیس واقعی و تصمیمی که کنار یونیت گرفته شد.",
+   "use_when": "روی هر مدخل ویزیت (پوشهٔ chairside/)، و هیچ‌جای دیگر — نه برای تکنیک مستقیمِ «چیرساید».",
+   "aliases": [],
+   "variants": [
+    "#چیرساید"
+   ],
+   "co_tags": [],
+   "count": 80,
+   "content_ids": [
+    "chairside/chairside-1",
+    "chairside/chairside-2",
+    "chairside/chairside-3",
+    "chairside/chairside-4",
+    "chairside/chairside-5",
+    "chairside/chairside-6",
+    "chairside/chairside-7",
+    "chairside/chairside-8",
+    "chairside/chairside-9",
+    "chairside/chairside-10",
+    "chairside/chairside-11",
+    "chairside/chairside-12",
+    "chairside/chairside-13",
+    "chairside/chairside-14",
+    "chairside/chairside-15",
+    "chairside/chairside-16",
+    "chairside/chairside-17",
+    "chairside/chairside-18",
+    "chairside/chairside-19",
+    "chairside/chairside-20",
+    "chairside/chairside-21",
+    "chairside/chairside-22",
+    "chairside/chairside-23",
+    "chairside/chairside-24",
+    "chairside/chairside-25",
+    "chairside/chairside-26",
+    "chairside/chairside-27",
+    "chairside/chairside-28",
+    "chairside/chairside-29",
+    "chairside/chairside-30",
+    "chairside/chairside-31",
+    "chairside/chairside-32",
+    "chairside/chairside-33",
+    "chairside/chairside-34",
+    "chairside/chairside-35",
+    "chairside/chairside-36",
+    "chairside/chairside-37",
+    "chairside/chairside-38",
+    "chairside/chairside-39",
+    "chairside/chairside-40",
+    "chairside/chairside-41",
+    "chairside/chairside-42",
+    "chairside/chairside-44",
+    "chairside/chairside-45",
+    "chairside/chairside-46",
+    "chairside/chairside-47",
+    "chairside/chairside-48",
+    "chairside/chairside-50",
+    "chairside/chairside-51",
+    "chairside/chairside-53",
+    "chairside/chairside-54",
+    "chairside/chairside-55",
+    "chairside/chairside-56",
+    "chairside/chairside-57",
+    "chairside/chairside-59",
+    "chairside/chairside-60",
+    "chairside/chairside-61",
+    "chairside/chairside-62",
+    "chairside/chairside-63",
+    "chairside/chairside-64",
+    "chairside/chairside-65",
+    "chairside/chairside-66",
+    "chairside/chairside-67",
+    "chairside/chairside-68",
+    "chairside/chairside-69",
+    "chairside/chairside-70",
+    "chairside/chairside-71",
+    "chairside/chairside-72",
+    "chairside/chairside-73",
+    "chairside/chairside-74",
+    "chairside/chairside-75",
+    "chairside/chairside-76",
+    "chairside/chairside-77",
+    "chairside/chairside-78",
+    "chairside/chairside-79",
+    "chairside/chairside-80",
+    "chairside/chairside-81",
+    "chairside/chairside-82",
+    "chairside/chairside-83",
+    "chairside/chairside-84"
+   ]
+  },
+  {
    "key": "مرور_منابع",
    "tag": "#مرور_منابع",
    "domain": "brand",
@@ -640,101 +736,6 @@
    ]
   },
   {
-   "key": "ویزیت",
-   "tag": "#ویزیت",
-   "domain": "brand",
-   "words": 1,
-   "definition": "نام بخش ویزیت (پیش‌تر Chairside / چیرساید) — روایت کوتاه یک کیس واقعی و تصمیمی که کنار یونیت گرفته شد.",
-   "use_when": "روی هر مدخل ویزیت (پوشهٔ chairside/)، و هیچ‌جای دیگر — نه برای تکنیک مستقیمِ «چیرساید».",
-   "aliases": [],
-   "variants": [
-    "#چیرساید"
-   ],
-   "co_tags": [],
-   "count": 79,
-   "content_ids": [
-    "chairside/chairside-1",
-    "chairside/chairside-2",
-    "chairside/chairside-3",
-    "chairside/chairside-4",
-    "chairside/chairside-5",
-    "chairside/chairside-6",
-    "chairside/chairside-7",
-    "chairside/chairside-8",
-    "chairside/chairside-9",
-    "chairside/chairside-10",
-    "chairside/chairside-11",
-    "chairside/chairside-12",
-    "chairside/chairside-13",
-    "chairside/chairside-14",
-    "chairside/chairside-15",
-    "chairside/chairside-16",
-    "chairside/chairside-17",
-    "chairside/chairside-18",
-    "chairside/chairside-19",
-    "chairside/chairside-20",
-    "chairside/chairside-21",
-    "chairside/chairside-22",
-    "chairside/chairside-23",
-    "chairside/chairside-24",
-    "chairside/chairside-25",
-    "chairside/chairside-26",
-    "chairside/chairside-27",
-    "chairside/chairside-28",
-    "chairside/chairside-29",
-    "chairside/chairside-30",
-    "chairside/chairside-31",
-    "chairside/chairside-32",
-    "chairside/chairside-33",
-    "chairside/chairside-34",
-    "chairside/chairside-35",
-    "chairside/chairside-36",
-    "chairside/chairside-37",
-    "chairside/chairside-38",
-    "chairside/chairside-39",
-    "chairside/chairside-40",
-    "chairside/chairside-41",
-    "chairside/chairside-42",
-    "chairside/chairside-44",
-    "chairside/chairside-45",
-    "chairside/chairside-46",
-    "chairside/chairside-47",
-    "chairside/chairside-48",
-    "chairside/chairside-50",
-    "chairside/chairside-51",
-    "chairside/chairside-53",
-    "chairside/chairside-54",
-    "chairside/chairside-55",
-    "chairside/chairside-56",
-    "chairside/chairside-57",
-    "chairside/chairside-59",
-    "chairside/chairside-60",
-    "chairside/chairside-61",
-    "chairside/chairside-62",
-    "chairside/chairside-63",
-    "chairside/chairside-64",
-    "chairside/chairside-65",
-    "chairside/chairside-66",
-    "chairside/chairside-67",
-    "chairside/chairside-68",
-    "chairside/chairside-69",
-    "chairside/chairside-70",
-    "chairside/chairside-71",
-    "chairside/chairside-72",
-    "chairside/chairside-73",
-    "chairside/chairside-74",
-    "chairside/chairside-75",
-    "chairside/chairside-76",
-    "chairside/chairside-77",
-    "chairside/chairside-78",
-    "chairside/chairside-79",
-    "chairside/chairside-80",
-    "chairside/chairside-81",
-    "chairside/chairside-82",
-    "chairside/chairside-83"
-   ]
-  },
-  {
    "key": "کیس_بالینی",
    "tag": "#کیس_بالینی",
    "domain": "brand",
@@ -753,7 +754,7 @@
     "#گزارش_کیس"
    ],
    "co_tags": [],
-   "count": 68,
+   "count": 69,
    "content_ids": [
     "chairside/chairside-1",
     "chairside/chairside-2",
@@ -822,7 +823,8 @@
     "chairside/chairside-80",
     "chairside/chairside-81",
     "chairside/chairside-82",
-    "chairside/chairside-83"
+    "chairside/chairside-83",
+    "chairside/chairside-84"
    ]
   },
   {
@@ -2869,6 +2871,47 @@
    ]
   },
   {
+   "key": "کشیدن_دندان",
+   "tag": "#کشیدن_دندان",
+   "domain": null,
+   "words": 2,
+   "definition": "تصمیم به خارج کردن دندان.",
+   "use_when": "مقاله بین حفظ و کشیدن انتخاب کند.",
+   "aliases": [
+    "اکستراکشن",
+    "extraction",
+    "اکسترکشن",
+    "خارج کردن دندان",
+    "tooth extraction",
+    "دندان کشیدن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 20,
+   "content_ids": [
+    "episodes/episode-150-2",
+    "episodes/episode-151",
+    "insight/insight-7",
+    "episodes/episode-152",
+    "episodes/episode-153",
+    "chairside/chairside-4",
+    "chairside/chairside-13",
+    "chairside/chairside-14",
+    "chairside/chairside-16",
+    "chairside/chairside-21",
+    "sharehub/share-12",
+    "chairside/chairside-30",
+    "chairside/chairside-33",
+    "sharehub/share-19",
+    "insight/insight-89",
+    "insight/insight-93",
+    "chairside/chairside-76",
+    "chairside/chairside-77",
+    "chairside/chairside-78",
+    "chairside/chairside-84"
+   ]
+  },
+  {
    "key": "ترمیم_غیرمستقیم",
    "tag": "#ترمیم_غیرمستقیم",
    "domain": "clinical",
@@ -3031,46 +3074,6 @@
    ]
   },
   {
-   "key": "کشیدن_دندان",
-   "tag": "#کشیدن_دندان",
-   "domain": null,
-   "words": 2,
-   "definition": "تصمیم به خارج کردن دندان.",
-   "use_when": "مقاله بین حفظ و کشیدن انتخاب کند.",
-   "aliases": [
-    "اکستراکشن",
-    "extraction",
-    "اکسترکشن",
-    "خارج کردن دندان",
-    "tooth extraction",
-    "دندان کشیدن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 19,
-   "content_ids": [
-    "episodes/episode-150-2",
-    "episodes/episode-151",
-    "insight/insight-7",
-    "episodes/episode-152",
-    "episodes/episode-153",
-    "chairside/chairside-4",
-    "chairside/chairside-13",
-    "chairside/chairside-14",
-    "chairside/chairside-16",
-    "chairside/chairside-21",
-    "sharehub/share-12",
-    "chairside/chairside-30",
-    "chairside/chairside-33",
-    "sharehub/share-19",
-    "insight/insight-89",
-    "insight/insight-93",
-    "chairside/chairside-76",
-    "chairside/chairside-77",
-    "chairside/chairside-78"
-   ]
-  },
-  {
    "key": "بعد_عمودی",
    "tag": "#بعد_عمودی",
    "domain": "clinical",
@@ -3113,6 +3116,44 @@
     "sharehub/share-59",
     "chairside/chairside-73",
     "insight/insight-129"
+   ]
+  },
+  {
+   "key": "حفظ_دندان",
+   "tag": "#حفظ_دندان",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "نگه داشتنِ دندانِ questionable در برابر کشیدن و جایگزینی.",
+   "use_when": "مقاله بین حفظ و کشیدن تصمیم بگیرد.",
+   "aliases": [
+    "tooth preservation",
+    "نگه داشتن دندان",
+    "tooth retention"
+   ],
+   "variants": [
+    "#نگهداری_دندان"
+   ],
+   "co_tags": [],
+   "count": 18,
+   "content_ids": [
+    "episodes/episode-150-2",
+    "episodes/episode-151",
+    "metanotes/meta-6",
+    "episodes/episode-152",
+    "episodes/episode-153",
+    "chairside/chairside-4",
+    "chairside/chairside-13",
+    "chairside/chairside-16",
+    "chairside/chairside-21",
+    "chairside/chairside-30",
+    "insight/insight-76",
+    "insight/insight-93",
+    "chairside/chairside-44",
+    "sharehub/share-43",
+    "sharehub/share-50",
+    "sharehub/share-62",
+    "chairside/chairside-66",
+    "chairside/chairside-84"
    ]
   },
   {
@@ -3226,43 +3267,6 @@
     "chairside/chairside-66",
     "chairside/chairside-69",
     "sharehub/share-74"
-   ]
-  },
-  {
-   "key": "حفظ_دندان",
-   "tag": "#حفظ_دندان",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "نگه داشتنِ دندانِ questionable در برابر کشیدن و جایگزینی.",
-   "use_when": "مقاله بین حفظ و کشیدن تصمیم بگیرد.",
-   "aliases": [
-    "tooth preservation",
-    "نگه داشتن دندان",
-    "tooth retention"
-   ],
-   "variants": [
-    "#نگهداری_دندان"
-   ],
-   "co_tags": [],
-   "count": 17,
-   "content_ids": [
-    "episodes/episode-150-2",
-    "episodes/episode-151",
-    "metanotes/meta-6",
-    "episodes/episode-152",
-    "episodes/episode-153",
-    "chairside/chairside-4",
-    "chairside/chairside-13",
-    "chairside/chairside-16",
-    "chairside/chairside-21",
-    "chairside/chairside-30",
-    "insight/insight-76",
-    "insight/insight-93",
-    "chairside/chairside-44",
-    "sharehub/share-43",
-    "sharehub/share-50",
-    "sharehub/share-62",
-    "chairside/chairside-66"
    ]
   },
   {
@@ -4423,6 +4427,44 @@
    ]
   },
   {
+   "key": "ارتودنسی",
+   "tag": "#ارتودنسی",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "درمان ارتودنتیک به‌عنوان بخشی از طرح درمان.",
+   "use_when": "مقاله تعاملِ ارتو و پروتز را دخیل بداند.",
+   "aliases": [
+    "ارتو",
+    "ortho",
+    "درمان ارتودنتیک",
+    "Orthodontics",
+    "orthodontic treatment",
+    "ارتدنسی",
+    "ارتودونسی"
+   ],
+   "variants": [
+    "#Orthodontics"
+   ],
+   "co_tags": [
+    "#Orthodontics"
+   ],
+   "count": 12,
+   "content_ids": [
+    "insight/insight-19",
+    "sharehub/share-5",
+    "insight/insight-38",
+    "insight/insight-42",
+    "sharehub/share-19",
+    "chairside/chairside-39",
+    "sharehub/share-24",
+    "chairside/chairside-42",
+    "chairside/chairside-43",
+    "sharehub/share-58",
+    "chairside/chairside-64",
+    "chairside/chairside-84"
+   ]
+  },
+  {
    "key": "بازسازی_کامل_دهان",
    "tag": "#بازسازی_کامل_دهان",
    "domain": "clinical",
@@ -4629,43 +4671,6 @@
     "metanotes/meta-14",
     "chairside/chairside-32",
     "sharehub/share-66"
-   ]
-  },
-  {
-   "key": "ارتودنسی",
-   "tag": "#ارتودنسی",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "درمان ارتودنتیک به‌عنوان بخشی از طرح درمان.",
-   "use_when": "مقاله تعاملِ ارتو و پروتز را دخیل بداند.",
-   "aliases": [
-    "ارتو",
-    "ortho",
-    "درمان ارتودنتیک",
-    "Orthodontics",
-    "orthodontic treatment",
-    "ارتدنسی",
-    "ارتودونسی"
-   ],
-   "variants": [
-    "#Orthodontics"
-   ],
-   "co_tags": [
-    "#Orthodontics"
-   ],
-   "count": 11,
-   "content_ids": [
-    "insight/insight-19",
-    "sharehub/share-5",
-    "insight/insight-38",
-    "insight/insight-42",
-    "sharehub/share-19",
-    "chairside/chairside-39",
-    "sharehub/share-24",
-    "chairside/chairside-42",
-    "chairside/chairside-43",
-    "sharehub/share-58",
-    "chairside/chairside-64"
    ]
   },
   {
@@ -12361,6 +12366,36 @@
    ]
   },
   {
+   "key": "دندانپزشکی_کودکان",
+   "tag": "#دندانپزشکی_کودکان",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "دندانپزشکیِ کودکان و ملاحظاتِ آن.",
+   "use_when": "مقاله موضوعِ اطفال/کودکان داشته باشد.",
+   "aliases": [
+    "pediatric dentistry",
+    "دندانپزشکی اطفال",
+    "اطفال",
+    "پدو",
+    "pedodontics",
+    "paediatric dentistry",
+    "پدودنتیکس",
+    "دندانپزشک اطفال"
+   ],
+   "variants": [
+    "#اطفال"
+   ],
+   "co_tags": [
+    "#اطفال"
+   ],
+   "count": 3,
+   "content_ids": [
+    "episodes/episode-111-1",
+    "photocast/episode-3",
+    "chairside/chairside-84"
+   ]
+  },
+  {
    "key": "دیابت",
    "tag": "#دیابت",
    "domain": "clinical",
@@ -15130,6 +15165,30 @@
    ]
   },
   {
+   "key": "دندان_۶",
+   "tag": "#دندان_۶",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "همان #مولر_اول_دائمی، با نام محاوره‌ای.",
+   "use_when": "همیشه همراه #مولر_اول_دائمی. جایگزین #دندان۶ که چون بین «دندان» و «۶» جداکننده نداشت به یک توکنِ «دندان۶» تبدیل می‌شد و با هیچ پرسشی تطبیق نمی‌خورد.",
+   "aliases": [
+    "دندان شش",
+    "دندان شماره شش",
+    "دندان شماره ۶"
+   ],
+   "variants": [
+    "#دندان۶"
+   ],
+   "co_tags": [
+    "#مولر_اول_دائمی"
+   ],
+   "count": 2,
+   "content_ids": [
+    "photocast/episode-3",
+    "chairside/chairside-84"
+   ]
+  },
+  {
    "key": "دندانپزشکی_هوشمند",
    "tag": "#دندانپزشکی_هوشمند",
    "domain": "ai",
@@ -15147,35 +15206,6 @@
    "content_ids": [
     "episodes/episode-109",
     "episodes/episode-149-1"
-   ]
-  },
-  {
-   "key": "دندانپزشکی_کودکان",
-   "tag": "#دندانپزشکی_کودکان",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "دندانپزشکیِ کودکان و ملاحظاتِ آن.",
-   "use_when": "مقاله موضوعِ اطفال/کودکان داشته باشد.",
-   "aliases": [
-    "pediatric dentistry",
-    "دندانپزشکی اطفال",
-    "اطفال",
-    "پدو",
-    "pedodontics",
-    "paediatric dentistry",
-    "پدودنتیکس",
-    "دندانپزشک اطفال"
-   ],
-   "variants": [
-    "#اطفال"
-   ],
-   "co_tags": [
-    "#اطفال"
-   ],
-   "count": 2,
-   "content_ids": [
-    "episodes/episode-111-1",
-    "photocast/episode-3"
    ]
   },
   {
@@ -16162,6 +16192,32 @@
    "content_ids": [
     "chairside/chairside-16",
     "chairside/chairside-67"
+   ]
+  },
+  {
+   "key": "مولر_اول_دائمی",
+   "tag": "#مولر_اول_دائمی",
+   "domain": "clinical",
+   "words": 3,
+   "definition": "اولین مولر دائمی؛ زودترین دندان دائمی که رویش پیدا می‌کند و مرجع اکلوژن و رشد فک است.",
+   "use_when": "مقاله درباره‌ی همین دندان تصمیم بگیرد.",
+   "aliases": [
+    "first permanent molar",
+    "مولر اول دائم",
+    "permanent first molar",
+    "six year molar",
+    "مولر شش سالگی",
+    "دندان شش سالگی",
+    "مولر اول دایمی"
+   ],
+   "variants": [],
+   "co_tags": [
+    "#دندان_۶"
+   ],
+   "count": 2,
+   "content_ids": [
+    "photocast/episode-3",
+    "chairside/chairside-84"
    ]
   },
   {
@@ -20498,29 +20554,6 @@
    ]
   },
   {
-   "key": "دندان_۶",
-   "tag": "#دندان_۶",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "همان #مولر_اول_دائمی، با نام محاوره‌ای.",
-   "use_when": "همیشه همراه #مولر_اول_دائمی. جایگزین #دندان۶ که چون بین «دندان» و «۶» جداکننده نداشت به یک توکنِ «دندان۶» تبدیل می‌شد و با هیچ پرسشی تطبیق نمی‌خورد.",
-   "aliases": [
-    "دندان شش",
-    "دندان شماره شش",
-    "دندان شماره ۶"
-   ],
-   "variants": [
-    "#دندان۶"
-   ],
-   "co_tags": [
-    "#مولر_اول_دائمی"
-   ],
-   "count": 1,
-   "content_ids": [
-    "photocast/episode-3"
-   ]
-  },
-  {
    "key": "دنچر_بدون_فلنج",
    "tag": "#دنچر_بدون_فلنج",
    "domain": "clinical",
@@ -22923,31 +22956,6 @@
    "count": 1,
    "content_ids": [
     "taraz/taraz1-9"
-   ]
-  },
-  {
-   "key": "مولر_اول_دائمی",
-   "tag": "#مولر_اول_دائمی",
-   "domain": "clinical",
-   "words": 3,
-   "definition": "اولین مولر دائمی؛ زودترین دندان دائمی که رویش پیدا می‌کند و مرجع اکلوژن و رشد فک است.",
-   "use_when": "مقاله درباره‌ی همین دندان تصمیم بگیرد.",
-   "aliases": [
-    "first permanent molar",
-    "مولر اول دائم",
-    "permanent first molar",
-    "six year molar",
-    "مولر شش سالگی",
-    "دندان شش سالگی",
-    "مولر اول دایمی"
-   ],
-   "variants": [],
-   "co_tags": [
-    "#دندان_۶"
-   ],
-   "count": 1,
-   "content_ids": [
-    "photocast/episode-3"
    ]
   },
   {

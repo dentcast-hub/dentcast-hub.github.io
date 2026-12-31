@@ -1670,5 +1670,23 @@
       ],
       "dropped": []
     }
+  },
+  "chairside/chairside-84": {
+    "queue_ref": "queue/66-chairside-severe-first-molar-destruction-young-patient",
+    "record_sha256": "ef65865a5755dcb0c46634439e46eedfdbeea8385e2a4068bbab6789b346536c",
+    "installed_at": "2026-12-31",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [],
+      "dropped": []
+    }
   }
 }
