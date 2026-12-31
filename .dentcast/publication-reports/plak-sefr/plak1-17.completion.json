@@ -1,0 +1,1056 @@
+{
+  "schema": "publish-completion-v1",
+  "state": {
+    "publication": {
+      "blocker": null,
+      "category": "plak_sefr",
+      "content_id": "plak-sefr/plak1-17",
+      "context": {
+        "approvals": [
+          {
+            "decision": "\u067e\u0644\u0627\u06a9 \u0635\u0641\u0631 \u2014 \u0633\u0627\u06cc\u062a \u0634\u0645\u0627 \u062f\u0631 \u0646\u062a\u0627\u06cc\u062c \u06af\u0648\u06af\u0644 \u0686\u06af\u0648\u0646\u0647 \u062f\u06cc\u062f\u0647 \u0645\u06cc\u200c\u0634\u0648\u062f\u061f",
+            "evidence": [
+              "founder-supplied, copied verbatim (Hard Rule 16)"
+            ],
+            "scope": "title",
+            "status": "confirmed"
+          },
+          {
+            "decision": "\u0642\u0633\u0645\u062a \u06f1\u06f7: \u0639\u0646\u0648\u0627\u0646 \u0635\u0641\u062d\u0647 \u0648 \u062a\u0648\u0636\u06cc\u062d \u06a9\u0648\u062a\u0627\u0647\u06cc \u0631\u0627 \u06a9\u0647 \u0628\u06cc\u0645\u0627\u0631 \u062f\u0631 \u0646\u062a\u0627\u06cc\u062c \u06af\u0648\u06af\u0644 \u0645\u06cc\u200c\u0628\u06cc\u0646\u062f \u0628\u0634\u0646\u0627\u0633\u06cc\u062f\u061b \u0628\u0631\u0627\u06cc \u0635\u0641\u062d\u0647 \u0627\u0635\u0644\u06cc \u0648 \u0645\u0639\u0631\u0641\u06cc \u0645\u0637\u0628 \u0639\u0646\u0648\u0627\u0646 \u0648 \u062a\u0648\u0636\u06cc\u062d \u0645\u0633\u062a\u0642\u0644 \u062a\u0639\u06cc\u06cc\u0646 \u06a9\u0646\u06cc\u062f\u060c \u062a\u063a\u06cc\u06cc\u0631\u0627\u062a \u0631\u0627 \u0628\u0631\u0631\u0633\u06cc \u06a9\u0646\u06cc\u062f \u0648 \u062f\u0631\u062e\u0648\u0627\u0633\u062a \u0627\u06cc\u0646\u062f\u06a9\u0633 \u0645\u062c\u062f\u062f \u0628\u062f\u0647\u06cc\u062f.",
+            "evidence": [
+              "agent proposal under standing acceptance (Hard Rule 14)"
+            ],
+            "scope": "caption",
+            "status": "confirmed"
+          }
+        ],
+        "decisions": [
+          {
+            "attached_paper": "no",
+            "challenge": "no",
+            "kind": "intake_facts_v1"
+          },
+          {
+            "kind": "ledger_order_v2"
+          },
+          {
+            "kind": "fixed_three_deliveries_v1"
+          },
+          {
+            "kind": "fixed_three_deliveries_v2"
+          },
+          {
+            "from_step": "C.2",
+            "kind": "dependency_invalidation_v1",
+            "reason": "Page clone failed assertion before file creation; previous C.2 completion was premature; reopening and verifying actual page before continuing.",
+            "superseded": {
+              "approvals": [],
+              "delivery": [],
+              "inputs": [],
+              "steps": [
+                {
+                  "evidence": [
+                    "Cloned same category; founder body preserved with static numbered headings, two exact copyable prompt boxes, one verified lossless WebP at selected location; metadata dates/title/caption adapted; presentation lint clean."
+                  ],
+                  "id": "C.2",
+                  "module": "03-litecast-and-page.md",
+                  "reason": null,
+                  "status": "completed"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.0.5",
+                  "module": "03-litecast-and-page.md",
+                  "reason": "LiteCast-only step",
+                  "status": "skipped"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.0.6",
+                  "module": "03-litecast-and-page.md",
+                  "reason": "LiteCast-only step",
+                  "status": "skipped"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.2.4",
+                  "module": "04-taxonomy-and-navigation.md",
+                  "reason": null,
+                  "status": "started"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.2.5",
+                  "module": "04-taxonomy-and-navigation.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.2.6",
+                  "module": "04-taxonomy-and-navigation.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.3",
+                  "module": "04-taxonomy-and-navigation.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4",
+                  "module": "04-taxonomy-and-navigation.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4.5",
+                  "module": "04-taxonomy-and-navigation.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4.5-b",
+                  "module": "04-taxonomy-and-navigation.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4.6",
+                  "module": "04-taxonomy-and-navigation.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4.10.1",
+                  "module": "06-paper-ingestion.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4.10.2",
+                  "module": "06-paper-ingestion.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4.10.3",
+                  "module": "06-paper-ingestion.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4.13",
+                  "module": "08-des-fidelity.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4.7",
+                  "module": "05-semantic-linking.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4.7-b",
+                  "module": "05-semantic-linking.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4.8",
+                  "module": "05-semantic-linking.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4.9",
+                  "module": "05-semantic-linking.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4.11",
+                  "module": "07-flashcards-and-quiz.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4.12",
+                  "module": "07-flashcards-and-quiz.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.4.14",
+                  "module": "09-challenge.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.5.0",
+                  "module": "10-brain-and-pathways.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.5",
+                  "module": "10-brain-and-pathways.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.5.5",
+                  "module": "10-brain-and-pathways.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.5.6",
+                  "module": "10-brain-and-pathways.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.5.6-b",
+                  "module": "10-brain-and-pathways.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.6",
+                  "module": "11-build-and-version.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.8",
+                  "module": "11-build-and-version.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "C.7",
+                  "module": "11-build-and-version.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "D",
+                  "module": "12-english-notify-verify.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "E",
+                  "module": "12-english-notify-verify.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "F",
+                  "module": "12-english-notify-verify.md",
+                  "reason": null,
+                  "status": "pending"
+                },
+                {
+                  "evidence": [],
+                  "id": "G",
+                  "module": "12-english-notify-verify.md",
+                  "reason": null,
+                  "status": "pending"
+                }
+              ],
+              "validation": []
+            }
+          },
+          {
+            "evidence": [
+              "C.4.6 auto-skipped by helper for non-Promptologist, but module 04 requires Plak navigation. New part 17 previous points to 16; previous part 16 next points to 17; exact scoped edit."
+            ],
+            "kind": "series_nav_v1",
+            "status": "confirmed"
+          },
+          {
+            "evidence": [
+              "first paragraph of plak-sefr/plak1-17.html"
+            ],
+            "kind": "first_cut_lead_provenance_v1",
+            "origin": "author_original",
+            "source_ref": "the founder's own first paragraph (intake text)"
+          },
+          {
+            "english": {
+              "evidence": [
+                "no English page (Hard Rule 12)"
+              ],
+              "path": null,
+              "status": "exempt"
+            },
+            "evidence": [
+              "built by `close` from the ledger evidence of the steps through C.5.6-b"
+            ],
+            "kind": "second_cut_editorial_lock_v1",
+            "scopes": [
+              {
+                "evidence": [
+                  "C.4.13: Isolated independent DES v3.7 COMMENTARY native subagent with only canonical knowledge SHA256 709be964... and generated full text Step 0, no DOI or Fidelity owed; 12/E (4+0+3+0 plus five), repair and verify_publish --des-text pass; exact aggregate appended."
+                ],
+                "scope": "scientific",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.4.14 skipped: ordinary post, not a Challenge (Question 4.9)"
+                ],
+                "scope": "challenge",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "C.2.4: Live PILLARS: practice-infrastructure/site-ownership matches SEO metadata of practice website, not AI clinical use; same pillar as predecessor."
+                ],
+                "scope": "taxonomy",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.4.7: Reviewed glossary catalog: no web SEO metadata/search-console term. Dental implant appears solely as hypothetical page topic, not relevant to glossary backlink; zero qualifying terms.",
+                  "C.4.8: Applied first explicit in-body references to construction of page (plak1-12, \u0635\u0641\u062d\u0647 \u0645\u0639\u0631\u0641\u06cc \u0645\u0637\u0628) and Search Console (plak1-15, \u0633\u0631\u0686 \u06a9\u0646\u0633\u0648\u0644); no generic terms or clinical examples linked.",
+                  "C.4.9: Three highest relevant siblings: schema 16, Search Console 15 and creating first page 12; 2 nav capsules+3 content=5/5, no room for looser earlier Google parts."
+                ],
+                "scope": "links",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.0: Four established canonical tags (no mint); questions: patient sees what in Google? #\u062c\u0633\u062a\u062c\u0648\u067e\u0630\u06cc\u0631\u06cc_\u0645\u062d\u062a\u0648\u0627; what metadata for practice website? #\u0633\u0627\u06cc\u062a_\u0645\u0637\u0628; how request reindex? #\u0633\u0631\u0686_\u06a9\u0646\u0633\u0648\u0644; series #\u067e\u0644\u0627\u06a9_\u0635\u0641\u0631. Four tags sufficient, no unsupported extras. Reachability #4/4 Search Console; actual tag checks after brain write."
+                ],
+                "scope": "hashtags",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5: Appended exact same-schema brain entry to global array tail, updated tag counts; canonical hashtag/check and cabinet bridge check pass. Metadata, keywords and chips match."
+                ],
+                "scope": "content_record",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "C.5.6: No strong pathway: technology/website series excluded per explicit series-wide 2026-12-22 decision, part 16 no path/no exam confirmation; candidate clinical matches lexical only. Registered content-specific exclusion; no exam bank write.",
+                  "C.5.6-b: Bundle check: no full pathway memberships, zero candidate bundles; Plak Sefr folder excluded by type gate."
+                ],
+                "scope": "pathways",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "first Pulse line of index.html links /plak-sefr/plak1-17.html"
+                ],
+                "scope": "pulse",
+                "status": "resolved"
+              },
+              {
+                "evidence": [
+                  "no English page (Hard Rule 12)"
+                ],
+                "scope": "english",
+                "status": "not_applicable"
+              },
+              {
+                "evidence": [
+                  "pending_questions empty; founder answers recorded as decisions"
+                ],
+                "scope": "author_approvals",
+                "status": "resolved"
+              }
+            ]
+          }
+        ],
+        "delivery": [
+          {
+            "evidence": [
+              "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/52908363688"
+            ],
+            "scope": "GitHub Actions post-Push-2 mechanical continuation"
+          }
+        ],
+        "inputs": [],
+        "pending_questions": [],
+        "unrelated_changes": [],
+        "validation": [
+          {
+            "content_id": "plak-sefr/plak1-17",
+            "exit_code": 0,
+            "expected_caption": "\u0642\u0633\u0645\u062a \u06f1\u06f7: \u0639\u0646\u0648\u0627\u0646 \u0635\u0641\u062d\u0647 \u0648 \u062a\u0648\u0636\u06cc\u062d \u06a9\u0648\u062a\u0627\u0647\u06cc \u0631\u0627 \u06a9\u0647 \u0628\u06cc\u0645\u0627\u0631 \u062f\u0631 \u0646\u062a\u0627\u06cc\u062c \u06af\u0648\u06af\u0644 \u0645\u06cc\u200c\u0628\u06cc\u0646\u062f \u0628\u0634\u0646\u0627\u0633\u06cc\u062f\u061b \u0628\u0631\u0627\u06cc \u0635\u0641\u062d\u0647 \u0627\u0635\u0644\u06cc \u0648 \u0645\u0639\u0631\u0641\u06cc \u0645\u0637\u0628 \u0639\u0646\u0648\u0627\u0646 \u0648 \u062a\u0648\u0636\u06cc\u062d \u0645\u0633\u062a\u0642\u0644 \u062a\u0639\u06cc\u06cc\u0646 \u06a9\u0646\u06cc\u062f\u060c \u062a\u063a\u06cc\u06cc\u0631\u0627\u062a \u0631\u0627 \u0628\u0631\u0631\u0633\u06cc \u06a9\u0646\u06cc\u062f \u0648 \u062f\u0631\u062e\u0648\u0627\u0633\u062a \u0627\u06cc\u0646\u062f\u06a9\u0633 \u0645\u062c\u062f\u062f \u0628\u062f\u0647\u06cc\u062f.",
+            "expected_title": "\u067e\u0644\u0627\u06a9 \u0635\u0641\u0631 \u2014 \u0633\u0627\u06cc\u062a \u0634\u0645\u0627 \u062f\u0631 \u0646\u062a\u0627\u06cc\u062c \u06af\u0648\u06af\u0644 \u0686\u06af\u0648\u0646\u0647 \u062f\u06cc\u062f\u0647 \u0645\u06cc\u200c\u0634\u0648\u062f\u061f",
+            "kind": "phase_f",
+            "output_sha256": "447434c4ca01c4696b52bef09df373f517cdad34ab048279b354921cee0a9969",
+            "recorded_at": "2026-12-31T05:26:49+00:00",
+            "summary": "88 passed, 1 warned, 0 failed  \u2014 publish is COMPLETE"
+          }
+        ]
+      },
+      "external_actions": [],
+      "status": "in_progress",
+      "steps": [
+        {
+          "evidence": [
+            "Canonical readpack: category plak_sefr, no attached paper, no Challenge, COMMENTARY; source pack read."
+          ],
+          "id": "rules",
+          "module": "01-hard-rules.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Founder supplied full text and one screenshot, not a research paper; ordinary direct publication."
+          ],
+          "id": "0",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Brain parsed; latest part plak1-16; schema/type and live PILLARS verified."
+          ],
+          "id": "A",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Explicit founder selection: \u067e\u0644\u0627\u06a9 \u0635\u0641\u0631, type plak_sefr."
+          ],
+          "id": "B.1",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Explicit part 17; verified latest existing part 16."
+          ],
+          "id": "B.2",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Complete founder-supplied Persian text from message; attached screenshot in named placeholder."
+          ],
+          "id": "B.3",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Natural explanatory Persian, no substantive style rewrite needed; preserve wording."
+          ],
+          "id": "B.3.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Screenshot 1080x519 provided; use WebP image in indicated place."
+          ],
+          "id": "B.4",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "No attached paper (screenshot is illustrative only)."
+          ],
+          "id": "B.4.7",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "COMMENTARY: own educational explanation; no cited research or DOI."
+          ],
+          "id": "B.4.8",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Ordinary instructional text, not challenge."
+          ],
+          "id": "B.4.9",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "No exam questions: founder excluded Plak Sefr from learning pathways 2026-12-22 and approved no-path/no-exam for part 16; this series continues same independent site-building curriculum."
+          ],
+          "id": "B.5",
+          "module": "02-routing-intake.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Not LiteCast; standard Plak Sefr publication route."
+          ],
+          "id": "C.0",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.1",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.2",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.3",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.4",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "Structural template plak-sefr/plak1-16.html from fresh main; git diff --quiet confirmed."
+          ],
+          "id": "C.1",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Actual page built; founder prose preserved, 7 marked numbered headings, two exact copyable prompt boxes, verified lossless WebP at intended location; title metadata and Persian-only marker; presentation lint clean."
+          ],
+          "id": "C.2",
+          "module": "03-litecast-and-page.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.5",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.0.6",
+          "module": "03-litecast-and-page.md",
+          "reason": "LiteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "Live PILLARS: practice-infrastructure/site-ownership matches SEO metadata of practice website, not AI clinical use; same pillar as predecessor."
+          ],
+          "id": "C.2.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "New page has exactly two original navigation capsules /glossary/ and /pillar/practice-infrastructure/; no inherited semantic links."
+          ],
+          "id": "C.2.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Static ordered Plak Sefr index received one part 17 row after 16; existing order unchanged."
+          ],
+          "id": "C.2.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "datePublished/dateModified both 2026-12-31; no other date format; canonical org and fa-IR mirror alternate checked."
+          ],
+          "id": "C.3",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "git diff --quiet confirms part 16 template byte unchanged through clone."
+          ],
+          "id": "C.4",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.5",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "NoteCast-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.5-b",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "NoteCast-only credit step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.6",
+          "module": "04-taxonomy-and-navigation.md",
+          "reason": "Promptologist-only step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.1",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.2",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.10.3",
+          "module": "06-paper-ingestion.md",
+          "reason": "no attached paper (Question 4.7)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "Isolated independent DES v3.7 COMMENTARY native subagent with only canonical knowledge SHA256 709be964... and generated full text Step 0, no DOI or Fidelity owed; 12/E (4+0+3+0 plus five), repair and verify_publish --des-text pass; exact aggregate appended."
+          ],
+          "id": "C.4.13",
+          "module": "08-des-fidelity.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Reviewed glossary catalog: no web SEO metadata/search-console term. Dental implant appears solely as hypothetical page topic, not relevant to glossary backlink; zero qualifying terms."
+          ],
+          "id": "C.4.7",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.7-b",
+          "module": "05-semantic-linking.md",
+          "reason": "glossary-publish-only back-link step",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "Applied first explicit in-body references to construction of page (plak1-12, \u0635\u0641\u062d\u0647 \u0645\u0639\u0631\u0641\u06cc \u0645\u0637\u0628) and Search Console (plak1-15, \u0633\u0631\u0686 \u06a9\u0646\u0633\u0648\u0644); no generic terms or clinical examples linked."
+          ],
+          "id": "C.4.8",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Three highest relevant siblings: schema 16, Search Console 15 and creating first page 12; 2 nav capsules+3 content=5/5, no room for looser earlier Google parts."
+          ],
+          "id": "C.4.9",
+          "module": "05-semantic-linking.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Two authored atomic cards in FAQ corpus: #flashcards-c1 Title, c2 Meta Description; both derive directly from author text, independent from FAQ answers."
+          ],
+          "id": "C.4.11",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Three standalone FAQ, one binary with explicit \u062e\u06cc\u0631 verdict, two open questions; FAQ/card descriptions independent; all grounded in provided body. No pathway exam."
+          ],
+          "id": "C.4.12",
+          "module": "07-flashcards-and-quiz.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [],
+          "id": "C.4.14",
+          "module": "09-challenge.md",
+          "reason": "ordinary post, not a Challenge (Question 4.9)",
+          "status": "skipped"
+        },
+        {
+          "evidence": [
+            "Four established canonical tags (no mint); questions: patient sees what in Google? #\u062c\u0633\u062a\u062c\u0648\u067e\u0630\u06cc\u0631\u06cc_\u0645\u062d\u062a\u0648\u0627; what metadata for practice website? #\u0633\u0627\u06cc\u062a_\u0645\u0637\u0628; how request reindex? #\u0633\u0631\u0686_\u06a9\u0646\u0633\u0648\u0644; series #\u067e\u0644\u0627\u06a9_\u0635\u0641\u0631. Four tags sufficient, no unsupported extras. Reachability #4/4 Search Console; actual tag checks after brain write."
+          ],
+          "id": "C.5.0",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Appended exact same-schema brain entry to global array tail, updated tag counts; canonical hashtag/check and cabinet bridge check pass. Metadata, keywords and chips match."
+          ],
+          "id": "C.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Brain primary practice-infrastructure, subtopic site-ownership, correct existing nav capsule; no new taxonomy."
+          ],
+          "id": "C.5.5",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "No strong pathway: technology/website series excluded per explicit series-wide 2026-12-22 decision, part 16 no path/no exam confirmation; candidate clinical matches lexical only. Registered content-specific exclusion; no exam bank write."
+          ],
+          "id": "C.5.6",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Bundle check: no full pathway memberships, zero candidate bundles; Plak Sefr folder excluded by type gate."
+          ],
+          "id": "C.5.6-b",
+          "module": "10-brain-and-pathways.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "C.6: Pulse line and the ten-scope lock (built by close)"
+          ],
+          "id": "C.6",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "All applicable canonical C.8 builders passed; logs are in the recovery artifact."
+          ],
+          "id": "C.8",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "tools/stamp-version.py passed after C.8"
+          ],
+          "id": "C.7",
+          "module": "11-build-and-version.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Technical hreflang, en-noindex, sitemap, and final version checks passed; logs are in the recovery artifact."
+          ],
+          "id": "D",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "Canonical dc-notify marker present exactly once"
+          ],
+          "id": "E",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "phase_f:447434c4ca01c4696b52bef09df373f517cdad34ab048279b354921cee0a9969"
+          ],
+          "id": "F",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        },
+        {
+          "evidence": [
+            "https://github.com/dentcast-hub/dentcast-hub.github.io/actions/runs/52908363688"
+          ],
+          "id": "G",
+          "module": "12-english-notify-verify.md",
+          "reason": null,
+          "status": "completed"
+        }
+      ],
+      "target_paths": [
+        ".dentcast/pathway-exclusions.json",
+        "dentcast-brain.json",
+        "dentcast-hashtag-reference.json",
+        "index.html",
+        "pillar/index.html",
+        "pillar/practice-infrastructure/index.html",
+        "pillar/practice-infrastructure/structure.json",
+        "pillar/structure.json",
+        "plak-sefr/index.html",
+        "plak-sefr/plak1-16.html",
+        "plak-sefr/plak1-17-google-search.webp",
+        "plak-sefr/plak1-17.html",
+        "player.html",
+        "plus/assistant-tags.json",
+        "plus/content-index.json",
+        "plus/des-scores.json",
+        "plus/des/plak-sefr/plak1-17.json",
+        "plus/faq-corpus.json",
+        "plus/flashcards-index.json",
+        "plus/quiz-index.json",
+        "service-worker.js",
+        "sitemap.xml",
+        "up-board/index.json"
+      ]
+    },
+    "snapshot": {
+      "files": {
+        ".dentcast/pathway-exclusions.json": {
+          "kind": "file",
+          "sha256": "414f0b7c8aabbf90226fdb9cda3e801d696ef916bcc3d95cfb317ec160a438ae",
+          "executable": false
+        },
+        "dentcast-brain.json": {
+          "kind": "file",
+          "sha256": "a7ffadd31bd570267bb63c99c9a829189937c4f1b632a799e0bf55e4b3f02615",
+          "executable": false
+        },
+        "dentcast-hashtag-reference.json": {
+          "kind": "file",
+          "sha256": "83c85fadd8390639e537d52e9e6c415fe0452b2cc96bf10f22b061bb1f32dfcd",
+          "executable": false
+        },
+        "index.html": {
+          "kind": "file",
+          "sha256": "cebcfbd4a78c9d75f853a236ec7baf002f8c58abc2c4adf86fa31ac7d3329fee",
+          "executable": false
+        },
+        "pillar/index.html": {
+          "kind": "file",
+          "sha256": "630f5eb4a47bdbb9571c921b37713772b7e33430b3f2d67ad03b47b66f1c32e9",
+          "executable": false
+        },
+        "pillar/practice-infrastructure/index.html": {
+          "kind": "file",
+          "sha256": "8b01ca586fbb879d6028f9e386f18d42863c437445f7b18451644cb02f309071",
+          "executable": false
+        },
+        "pillar/practice-infrastructure/structure.json": {
+          "kind": "file",
+          "sha256": "39c64ead6e263330e19f4a1e77302b1cf1b5dae26ac391f6a40704539a57fe2f",
+          "executable": false
+        },
+        "pillar/structure.json": {
+          "kind": "file",
+          "sha256": "b61e6a302e9741267a88036e38669c629664cce869fe5f86dcd92fd66a829ba0",
+          "executable": false
+        },
+        "plak-sefr/index.html": {
+          "kind": "file",
+          "sha256": "c81df67035f84012c7a13dc61b2134ec8fb7c089a90f9e7dfdd8f4952a5eaf1b",
+          "executable": false
+        },
+        "plak-sefr/plak1-16.html": {
+          "kind": "file",
+          "sha256": "be341dc2c88e7e5ac45c542381a167a2a362ba5a4aac4325ede6835d915a5406",
+          "executable": false
+        },
+        "plak-sefr/plak1-17-google-search.webp": {
+          "kind": "file",
+          "sha256": "a02f526829ce1ee78658becc489c2b4796082317a9cc303ee3fb67af1a4f5755",
+          "executable": false
+        },
+        "plak-sefr/plak1-17.html": {
+          "kind": "file",
+          "sha256": "eb4120aef6eedfc2b26171e4f56012b9064300baac1016a5f8f3d04df8ca17ec",
+          "executable": false
+        },
+        "player.html": {
+          "kind": "file",
+          "sha256": "f281fd1910009c46d6546626e732b2e19d1e7afb00d77dc72f0d827490849c60",
+          "executable": false
+        },
+        "plus/assistant-tags.json": {
+          "kind": "file",
+          "sha256": "04a5b071c0c8f79bccdcd2e567088545e4505ae1d7f2cc072803378eac3eaa3a",
+          "executable": false
+        },
+        "plus/content-index.json": {
+          "kind": "file",
+          "sha256": "4b86800174afe467a46af56ef69885a65f13304265fe99a1f5ff54c252630b83",
+          "executable": false
+        },
+        "plus/des-scores.json": {
+          "kind": "file",
+          "sha256": "5986a72948203a45b9aab6d2d0f0ef1fddccf2b7f9901404e6c9341baa470324",
+          "executable": false
+        },
+        "plus/des/plak-sefr/plak1-17.json": {
+          "kind": "file",
+          "sha256": "58a9886d7e8ffbbd862c4de42f5d757c8099fe57d18d0e6a387246fb772ea34b",
+          "executable": false
+        },
+        "plus/faq-corpus.json": {
+          "kind": "file",
+          "sha256": "616274b5f2c722c0f69610fa13893a55053a6ffc463b77a5ddad9a573fff0710",
+          "executable": false
+        },
+        "plus/flashcards-index.json": {
+          "kind": "file",
+          "sha256": "a08417f0ad56c163c3b38dc3a7921e47189562ea00785009181a7bfb026db2b8",
+          "executable": false
+        },
+        "plus/quiz-index.json": {
+          "kind": "file",
+          "sha256": "b8952c3c891cda49807a448e747d75cbb4d373451d4155e81dd59b9b76684df2",
+          "executable": false
+        },
+        "service-worker.js": {
+          "kind": "file",
+          "sha256": "e7d2f327b8d129bc479d31bb2421c6f978f585f86df0928b3eee5346b9b395aa",
+          "executable": false
+        },
+        "sitemap.xml": {
+          "kind": "file",
+          "sha256": "87bbe85ec545d37c99fcf15e4b23d965c596fbf86c648f46f618f988d92a58fd",
+          "executable": false
+        },
+        "up-board/index.json": {
+          "kind": "file",
+          "sha256": "1caac8bea87547ae1b1752e84109fdba3db5aa836546731e38f9a2a08b98f9d8",
+          "executable": false
+        }
+      },
+      "workflow": {
+        ".dentcast/workflows/README.md": "e4a9d863a084af936efc46e245393499ad8228a1569f19190287ccb220697d5f",
+        ".dentcast/workflows/agent-parity.md": "a32167db641af20ea7c80b5bded9a1de624ba21c1ef88631c1309fffc33be97c",
+        ".dentcast/workflows/publish-handoff.md": "3a273987d72105de9d1c7e8a3f8584294383f57c35a77c5f70c27df08ae4ac65",
+        ".dentcast/workflows/routing-details.md": "60fce30b6d3e198d4ef4e65e660b8154d90ddd8e9758e12e5da1a373842997c8",
+        ".dentcast/workflows/global/README.md": "aef11a104eb3694f9ca4152bbe5008fd34156ee8d64e6aa91bf6b0a5a8a0f85f",
+        ".dentcast/workflows/global/LOAD-MAP.json": "76296711b39ad734743e778b663f011d111ab1fb4f014368c7ea029f4911baa9",
+        "tools/dentcast_global_rules.py": "519ddf44d30c323474e2176b03df7bd3eb2c21da57a1ea5b8872426022b95265",
+        ".dentcast/workflows/global/repo-conventions.md": "d05a49275176ae185e06621c06c76247344df919dd981f0f0ece1243bdfc8522",
+        ".dentcast/workflows/global/plus-premium.md": "1e1ece501f7c8ce1aec9d34cc43988bc0a51976bc6fcc8b4a28f9c8d84802d84",
+        ".dentcast/workflows/global/site-invariants.md": "bfc64ecc66a33db069c8b338dbc9e9d899c79662351e323b550b407267a65fa6",
+        "tools/dentcast_publish_handoff.py": "32502736bbd288c4c585413d3c06e937294f6fb705e879f01b8472423365e900",
+        "tools/dentcast_publish_lifecycle.py": "b9962a9de361936a76760c620599384f4a41085308550505feaf4987eb67f6a5",
+        "tools/verify_publish.py": "10e7dc68a5672b377a2c2b4c38f29eed482c15b09e5e547e30c0bea12b7ae1b2",
+        "tools/dentcast_text_io.py": "225c0a696e8ebc5e175b5dd9739210d4624938358af96baeb777f8c4a07726d8",
+        "tools/text_io.mjs": "c6f9208e26983c8eade43d8cf3effe865e6479df903d2cee661cd0a928565536",
+        "tools/dentcast_post_cut2_runner.py": "5cbec2063e313a011804e088c385c50f5072bfbbdafbce2360644daaf2045767",
+        ".github/workflows/post-cut2-mechanical.yml": "cf2d5430e5930988c9c3a338f9b52fbdb6b1c3059969f3bd651ef2903be8429c",
+        ".dentcast/workflows/publish-checkpoints.md": "436189bd9012b2b8f564bd1562388630d8f4cc79442900856ca93468fbdce1c1",
+        ".dentcast/workflows/publish-after-push2.md": "a98ce097a8f7ab17a7084cfb739dedd40e74ab20218b2f06cd16079cb97e6d10",
+        ".dentcast/workflows/modules/01-hard-rules.md": "47c07f9d2acd4c2b2d40daebe47d65bf013a56b577c68dbe71e6b8f002c60797",
+        ".dentcast/workflows/modules/02-routing-intake.md": "637b08abcf991860c77aa199baf4c8b04f31c548a907db0ce8de6b9b2d44f67a",
+        ".dentcast/workflows/modules/03-litecast-and-page.md": "37900ac3423bdbf54594ec039a97fe69f2c52f9528a98dd6bc942e3151665758",
+        ".dentcast/workflows/modules/04-taxonomy-and-navigation.md": "77c4f9d7b63b55c589bc554fc8314747db3346cecf0f9a9b6c90b661af14bce2",
+        ".dentcast/workflows/modules/05-semantic-linking.md": "28f6382dbbcdd6d1b26038a5220fd0a0fb9f7592f811b449a2d5e89e24ae004a",
+        ".dentcast/workflows/modules/06-paper-ingestion.md": "b03c934d614f0277705a87e95fe24d949bbcefe203edcb2074b5fccead2ba712",
+        ".dentcast/workflows/modules/07-flashcards-and-quiz.md": "bf510df5f48d11ffb6b3f9dc13ad6a0fa0f66505bffc7e55481bfe5064815850",
+        ".dentcast/workflows/modules/08-des-fidelity.md": "3d09f8b869fbb677031a45d7abbddd4fe545ae589cf938981609fa8afc6a3d30",
+        ".dentcast/workflows/modules/09-challenge.md": "298729a41f656516113c3ae1ab371ea22a3b04fd3a22620fa6305bdea2b60276",
+        ".dentcast/workflows/modules/10-brain-and-pathways.md": "ab2bcb50f86e3c86e2034486a4df830ebee603a42ee5f3c9d8f92524cc4833a3",
+        ".dentcast/workflows/modules/11-build-and-version.md": "f2b9728a5c256d6fb81d90eb6637136c8592c36a4b27ee58a2d1af53f252327f",
+        ".dentcast/workflows/modules/12-english-notify-verify.md": "2de620120bec4982e7be770b82703136769cc27314d5ee48b64620782bbbd6a4"
+      }
+    }
+  },
+  "second_delivery_commit": "49b9f117f347151495e301c71da5165b75243e73",
+  "verification": {
+    "kind": "phase_f",
+    "content_id": "plak-sefr/plak1-17",
+    "expected_title": "\u067e\u0644\u0627\u06a9 \u0635\u0641\u0631 \u2014 \u0633\u0627\u06cc\u062a \u0634\u0645\u0627 \u062f\u0631 \u0646\u062a\u0627\u06cc\u062c \u06af\u0648\u06af\u0644 \u0686\u06af\u0648\u0646\u0647 \u062f\u06cc\u062f\u0647 \u0645\u06cc\u200c\u0634\u0648\u062f\u061f",
+    "expected_caption": "\u0642\u0633\u0645\u062a \u06f1\u06f7: \u0639\u0646\u0648\u0627\u0646 \u0635\u0641\u062d\u0647 \u0648 \u062a\u0648\u0636\u06cc\u062d \u06a9\u0648\u062a\u0627\u0647\u06cc \u0631\u0627 \u06a9\u0647 \u0628\u06cc\u0645\u0627\u0631 \u062f\u0631 \u0646\u062a\u0627\u06cc\u062c \u06af\u0648\u06af\u0644 \u0645\u06cc\u200c\u0628\u06cc\u0646\u062f \u0628\u0634\u0646\u0627\u0633\u06cc\u062f\u061b \u0628\u0631\u0627\u06cc \u0635\u0641\u062d\u0647 \u0627\u0635\u0644\u06cc \u0648 \u0645\u0639\u0631\u0641\u06cc \u0645\u0637\u0628 \u0639\u0646\u0648\u0627\u0646 \u0648 \u062a\u0648\u0636\u06cc\u062d \u0645\u0633\u062a\u0642\u0644 \u062a\u0639\u06cc\u06cc\u0646 \u06a9\u0646\u06cc\u062f\u060c \u062a\u063a\u06cc\u06cc\u0631\u0627\u062a \u0631\u0627 \u0628\u0631\u0631\u0633\u06cc \u06a9\u0646\u06cc\u062f \u0648 \u062f\u0631\u062e\u0648\u0627\u0633\u062a \u0627\u06cc\u0646\u062f\u06a9\u0633 \u0645\u062c\u062f\u062f \u0628\u062f\u0647\u06cc\u062f.",
+    "exit_code": 0,
+    "output_sha256": "447434c4ca01c4696b52bef09df373f517cdad34ab048279b354921cee0a9969",
+    "summary": "88 passed, 1 warned, 0 failed  \u2014 publish is COMPLETE"
+  }
+}
