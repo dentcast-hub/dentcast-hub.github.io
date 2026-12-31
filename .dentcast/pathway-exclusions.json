@@ -98,5 +98,17 @@
         "Founder chat 2026-12-22: «پلاک صفر برای دریت کردن سایته نه هوش مصنوعی موافقی حذفش کنیم»"
       ]
     }
+  },
+  "plak-sefr/plak1-17": {
+    "content_id": "plak-sefr/plak1-17",
+    "reason": "founder_no_pathway",
+    "approval": {
+      "status": "confirmed",
+      "decision": "پلاک صفر دربارهٔ ساختن سایت است، نه هوش مصنوعی؛ از مسیر ai-dentistry حذف شود. طبق تصمیم قسمت ۱۶ بدون مسیر و بدون آزمون.",
+      "evidence": [
+        "Founder chat 2026-12-22: «پلاک صفر برای دریت کردن سایته نه هوش مصنوعی موافقی حذفش کنیم»",
+        "Founder chat for part 16: «خب پس وقتی مسیر نداره سوال برا چیه»; prior part-16 recorded series exclusion."
+      ]
+    }
   }
 }
