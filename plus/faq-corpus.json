@@ -52153,6 +52153,63 @@
           ]
         }
       ]
+    },
+    "plak-sefr/plak1-17": {
+      "faqPages": [
+        {
+          "@type": "FAQPage",
+          "@id": "https://dentcast.org/plak-sefr/plak1-17.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "چه فرقی میان نام سایت و عنوان صفحه وجود دارد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "نام سایت در صفحات مختلف ثابت است، اما عنوان صفحه باید با محتوای همان صفحه متناسب باشد."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "آیا گوگل همیشه عنوان و Meta Description تعیین‌شده را عیناً نمایش می‌دهد؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "خیر؛ گوگل ممکن است متناسب با عبارت جست‌وجو، عنوان یا توضیح دیگری از محتوای صفحه انتخاب کند."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "بعد از اصلاح عنوان و توضیح صفحه، چطور از اعمال تغییرات مطمئن شویم؟",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "از هوش مصنوعی بخواهید عنوان و توضیح را از نسخه منتشرشده استخراج کند؛ سپس در سرچ کنسول درخواست ایندکس مجدد بدهید."
+              }
+            }
+          ]
+        }
+      ],
+      "definedTermSets": [
+        {
+          "@context": "https://schema.org",
+          "@type": "DefinedTermSet",
+          "@id": "https://dentcast.org/plak-sefr/plak1-17.html#flashcards",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/plak-sefr/plak1-17.html#flashcards-c1",
+              "name": "عنوان صفحه (Title)",
+              "description": "مشخصه‌ای در کد صفحه که عنوان متناسب با محتوای همان صفحه را تعیین می‌کند؛ با نام ثابت سایت فرق دارد.",
+              "source": "authored"
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dentcast.org/plak-sefr/plak1-17.html#flashcards-c2",
+              "name": "Meta Description",
+              "description": "توضیح کوتاهِ مخصوص یک صفحه که در کد آن قرار می‌گیرد و به گوگل پیشنهاد می‌شود؛ گوگل الزاماً آن را عیناً نمایش نمی‌دهد.",
+              "source": "authored"
+            }
+          ]
+        }
+      ]
     }
   }
 }
