@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0",
   "source": "local hard drive — E:\\Paper farzad (recursive)",
-  "total_files_scanned": 3313,
-  "unique_papers": 2886,
+  "total_files_scanned": 3314,
+  "unique_papers": 2887,
   "duplicates_collapsed": 435,
   "fields_generated": [
     "topic",
@@ -133548,9 +133548,53 @@
         "Rua S. Babaier",
         "Sumaya O. Basudan"
       ]
+    },
+    {
+      "id": "P3012",
+      "title": "Denture stomatitis—An interdisciplinary clinical review",
+      "file_name": "McReynolds et al 2023 - Denture stomatitis - An interdisciplinary clinical review.pdf",
+      "topic": "complete denture",
+      "topic_path": "complete denture",
+      "type": "narrative review",
+      "local_path": "",
+      "file_size": 1290571,
+      "key_finding": "Long-term management of denture stomatitis depends primarily on sustained denture hygiene, nightly removal and professional maintenance; antifungal medications have limited utility beyond short-term adjunctive use.",
+      "clinical_bottom_line": "Clean dentures mechanically before material-appropriate disinfection, remove them nightly, and correct poor fit or replace irretrievably contaminated prostheses as indicated.",
+      "linked_episodes": [],
+      "drive_link": "https://drive.google.com/file/d/1WyPJMyjvcQ5AeSQWSP-zXMOP4WtXrxzZ/view",
+      "status": "linked",
+      "drive_download": "https://drive.google.com/uc?export=download&id=1WyPJMyjvcQ5AeSQWSP-zXMOP4WtXrxzZ",
+      "drive_view": "https://drive.google.com/file/d/1WyPJMyjvcQ5AeSQWSP-zXMOP4WtXrxzZ/view",
+      "drive_id": "1WyPJMyjvcQ5AeSQWSP-zXMOP4WtXrxzZ",
+      "tags": [
+        "topic:complete-denture",
+        "complete-denture",
+        "denture-stomatitis",
+        "biofilm",
+        "candida-albicans",
+        "denture-hygiene",
+        "disinfection",
+        "denture-stomatitis-an-interdisciplinary-clinical-review"
+      ],
+      "name_bucket": "meaningful",
+      "semantic_tagged": true,
+      "real_title": "Denture stomatitis—An interdisciplinary clinical review",
+      "doi": "10.1111/jopr.13687",
+      "journal": "Journal of Prosthodontics",
+      "crossref_year": 2023,
+      "subjects": [],
+      "abstract": "Purpose: An interdisciplinary clinical review on denture stomatitis formulated by experts from prosthodontics, oral medicine, and oral microbiology is presented. The review outlines the etiopathogenesis, clinical features, and management strategies of denture stomatitis from an interdisciplinary perspective. Materials and methods: English-language articles relating to the definition, incidence, gender distribution, geographical distribution, etiology, pathogenesis, symptoms, signs, treatment, and prognosis of denture stomatitis were retrieved via electronic literature search. Relevant articles were summarized for this manuscript with a view toward providing pragmatic information. Results: Denture stomatitis represents a very common, multifactorial infectious, inflammatory, and hyperplastic condition which is primarily caused by poor oral hygiene, poor denture hygiene, and full-time; mainly night-time denture wear, bringing about the emergence of advanced Candida-containing polymicrobial biofilms in close proximity to the host’s mucosal tissues. Denture stomatitis shares clinically relevant associations with dental caries, periodontitis, median rhomboid glossitis, angular cheilitis, aspirational pneumonia, and associated mortality. Conclusions: Effective, long-term treatment of denture stomatitis relies upon sustained patient-driven behavioral change which should focus on daily prosthesis-level cleaning and disinfection, removal of dentures at night, every night, engagement with professional denture maintenance, and when required, denture replacement. Antifungal medications offer limited benefits outside of short-term use due to the emergence of antifungal resistance. For frail, older, medically compromised, and nursing home populations, treatment of denture stomatitis lowers the risk of aspirational pneumonia and associated mortality.",
+      "display_title": "Denture stomatitis—An interdisciplinary clinical review",
+      "authors": [
+        "David E. McReynolds",
+        "Advan Moorthy",
+        "James O’Connor Moneley",
+        "Mary Ann Jabra-Rizk",
+        "Ahmed S. Sultan"
+      ]
     }
   ],
-  "drive_matched": 2849,
+  "drive_matched": 2850,
   "drive_match_breakdown": {
     "by_full_path": 2844,
     "by_filename": 0
@@ -135727,7 +135771,7 @@
     "note": "682 content-unidentified papers moved to private quarantine file",
     "quarantined_unidentified": 682
   },
-  "total_papers": 2176,
+  "total_papers": 2177,
   "tag_aliases": {
     "additive-manufacturing": "3d-printing",
     "adhesion": "bonding",
