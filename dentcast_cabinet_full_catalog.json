@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0",
   "source": "local hard drive — E:\\Paper farzad (recursive)",
-  "total_files_scanned": 3314,
-  "unique_papers": 2887,
+  "total_files_scanned": 3315,
+  "unique_papers": 2888,
   "duplicates_collapsed": 435,
   "fields_generated": [
     "topic",
@@ -133592,9 +133592,56 @@
         "Mary Ann Jabra-Rizk",
         "Ahmed S. Sultan"
       ]
+    },
+    {
+      "id": "P3013",
+      "title": "Resilient liner modified by antimicrobials for denture stomatitis treatment: A randomized controlled trial",
+      "file_name": "Resilient liner modified by antimicrobials for denture stomatitis treatment: A randomized controlled trial.pdf",
+      "topic": "complete denture",
+      "topic_path": "complete denture",
+      "type": "randomized controlled trial",
+      "local_path": "",
+      "file_size": 10074052,
+      "key_finding": "In a 40-participant randomized trial, a 14-day temporary liner loaded with nystatin or chlorhexidine produced sustained clinical and microbiological improvements through day 60 compared with conventional oral nystatin and the plain liner; relined dentures received a hard liner after day 14.",
+      "clinical_bottom_line": "Drug-modified interim liners are promising for denture stomatitis, but evidence is from a small trial evaluating specific materials, drug concentrations, and a 60-day observation period; it does not establish a general regimen for all liners.",
+      "linked_episodes": [],
+      "drive_link": "https://drive.google.com/file/d/1rU8gi06pQ32oj4VV8FzgqLl5px1Je4Hi/view",
+      "status": "linked",
+      "drive_download": "https://drive.google.com/uc?export=download&id=1rU8gi06pQ32oj4VV8FzgqLl5px1Je4Hi",
+      "drive_view": "https://drive.google.com/file/d/1rU8gi06pQ32oj4VV8FzgqLl5px1Je4Hi/view",
+      "drive_id": "1rU8gi06pQ32oj4VV8FzgqLl5px1Je4Hi",
+      "tags": [
+        "topic:complete-denture",
+        "complete-denture",
+        "denture-stomatitis",
+        "biofilm",
+        "candida-albicans",
+        "chlorhexidine",
+        "antimicrobial",
+        "denture-relining",
+        "resilient-liner-modified-by-antimicrobials-for-denture-stomatitis-treatment-a-randomized-controlled-trial"
+      ],
+      "name_bucket": "meaningful",
+      "semantic_tagged": true,
+      "real_title": "Resilient liner modified by antimicrobials for denture stomatitis treatment: A randomized controlled trial",
+      "doi": "10.1016/j.jdent.2022.104297",
+      "journal": "Journal of Dentistry",
+      "crossref_year": 2022,
+      "subjects": [],
+      "abstract": "In this randomized clinical trial, 40 complete maxillary denture wearers with denture stomatitis received oral nystatin, a plain resilient liner, or the same liner containing nystatin or chlorhexidine diacetate at minimum inhibitory concentrations (10 per group). Treatment lasted 14 days; outcomes included palatal and denture Candida smears, quantitative cultures, and severity of inflammation through day 60. Drug-modified liners provided greater sustained improvements than conventional topical nystatin or the unmodified liner across clinically and microbiologically relevant outcomes. The authors identify interim liners containing antimicrobial agents as a promising treatment option.",
+      "display_title": "Resilient liner modified by antimicrobials for denture stomatitis treatment: A randomized controlled trial",
+      "authors": [
+        "Andréa Lemos Falcão Procópio",
+        "Vanessa Soares Lara",
+        "Vinícius Carvalho Porto",
+        "Simone Soares",
+        "Maria Helena Fernandes",
+        "Vanessa Migliorini Urban",
+        "Karin Hermana Neppelenbroek"
+      ]
     }
   ],
-  "drive_matched": 2850,
+  "drive_matched": 2851,
   "drive_match_breakdown": {
     "by_full_path": 2844,
     "by_filename": 0
@@ -135771,7 +135818,7 @@
     "note": "682 content-unidentified papers moved to private quarantine file",
     "quarantined_unidentified": 682
   },
-  "total_papers": 2177,
+  "total_papers": 2178,
   "tag_aliases": {
     "additive-manufacturing": "3d-printing",
     "adhesion": "bonding",
