@@ -703,6 +703,45 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .archive-sort{ 
 html body:not(:has(main.article-content-wrap)):has(#episodeList) .archive-sort-ico-wrap{ box-shadow:none; }
 html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more{ background:var(--surface2); border-color:transparent; }
 html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{ box-shadow:none; transform:none; }
+/* Compact, task-first episodes hub. Keep featured/Spot anchor adjacent. */
+#page-content .wrap > .nav-back{ margin:0 0 .4rem; }
+#page-content .wrap > .section{ margin-top:1.35rem; }
+#page-content .wrap > .dc-hero{ padding:0; margin-top:.3rem; }
+#page-content .dc-hero h1{ font-size:clamp(1.45rem,5vw,1.9rem); line-height:1.35; margin:0 0 .35rem; }
+#page-content .dc-hero .hero-lede{ font-size:.84rem; line-height:1.65; margin:0; }
+#page-content .hero-stat-chips{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.4rem; margin:.8rem 0; }
+#page-content .hero-stat-chips .stat-chip{ justify-content:center; text-align:center; gap:.2rem; padding:.35rem .15rem; font-size:clamp(.65rem,2.7vw,.78rem); white-space:nowrap; }
+#page-content .stat-chip b{ font-size:.95rem; }
+.episode-quick-actions{ display:grid; grid-template-columns:1fr auto; gap:.5rem; }
+.episode-quick-actions a{ min-height:2.75rem; display:flex; align-items:center; justify-content:center; gap:.45rem; border-radius:.8rem; font-weight:750; font-size:.85rem; padding:.5rem .85rem; }
+.episode-archive-link{ color:#fff; background:#12334d; }
+.episode-player-link{ color:var(--txt); background:var(--surface2); border:1px solid var(--border); }
+.episode-quick-actions svg,.episode-search svg{ width:1.1rem; height:1.1rem; flex:none; }
+.episode-quick-actions a:focus-visible,.episode-search:focus-within{ outline:2px solid var(--ac); outline-offset:2px; }
+#page-content .dc-featured .featured-label{ margin-bottom:.4rem; font-size:.85rem; }
+#page-content .featured-card{ gap:.65rem; padding:.65rem .75rem; border-radius:.9rem; }
+#page-content .featured-cover{ width:3rem; height:3rem; border-radius:.6rem; }
+#page-content .featured-num{ margin-bottom:.15rem; }
+#page-content .featured-title{ display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; font-size:1rem; line-height:1.45; margin:0; }
+#page-content .featured-excerpt{ display:none; }
+#page-content .featured-meta{ border:0; padding:0; margin-top:.3rem; font-size:.7rem; }
+#archiveTitle,#listenTitle{ scroll-margin-top:5rem; }
+#page-content .archive-head{ align-items:center; margin-bottom:.65rem; }
+.episode-search{ display:flex; align-items:center; gap:.55rem; background:var(--surface2); border:1px solid var(--border); padding:0 .75rem; border-radius:.85rem; margin-bottom:.65rem; color:var(--txt2); }
+.episode-search input{ flex:1; min-width:0; font:inherit; font-size:.9rem; min-height:2.8rem; background:transparent; color:var(--txt); border:0; outline:0; }
+.episode-search button{ flex:none; width:2.75rem; min-height:2.75rem; font-size:1.35rem; }
+.episode-search input::-webkit-search-cancel-button{ display:none; }
+.episode-search-empty{ padding:.85rem; color:var(--txt2); text-align:center; }
+#page-content .episode-item{ padding:.85rem .1rem; }
+#page-content .ep-body{ gap:.25rem; }
+#page-content .episode-item .ep-caption{ -webkit-line-clamp:1; line-clamp:1; }
+#page-content .episode-item .ep-tags{ display:none; }
+@media(max-width:480px){
+  #page-content .dc-hero .hero-lede{ font-size:.78rem; }
+  #page-content .featured-meta .featured-date,#page-content .featured-meta .dot{ display:none; }
+  #page-content .episode-item .ep-content{ gap:.5rem; grid-template-columns:2.6rem minmax(0,1fr) auto; }
+  #page-content .episode-item .ep-num{ min-width:0; padding:.2rem .25rem; }
+}
 </style>
 
   <script type="application/ld+json">
@@ -871,16 +910,25 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
          SECTION 1 — HERO
     ============================================================ -->
     <section class="section dc-hero" aria-labelledby="heroTitle">
-      <span class="eyebrow">دنت‌کست | پادکست تخصصی دندانپزشکی</span>
-      <h1 id="heroTitle">خوانش دقیق مقاله‌ها،<br>برای تصمیم‌های بالینی روشن‌تر.</h1>
+      <h1 id="heroTitle">اپیزودهای دنت‌کست</h1>
       <p class="hero-lede">
-        دنت‌کست جایی‌ست برای مرور آرام و مستندِ پروتکل‌های کلینیکی، خواندن مقاله‌های مرجع و گفت‌وگو درباره‌ی مفاهیمی که در کارِ روزانه‌ی پروتز، ایمپلنت، اکلوژن و دندانپزشکی ادهزیو به آن‌ها برمی‌خوریم. بدون شعار، بدون قطعیتِ زودهنگام.
+        پادکست علمی دندانپزشکی؛ مرور مقاله‌های مرجع و تصمیم‌های بالینی.
       </p>
 
       <div class="hero-stat-chips" role="list" aria-label="آمار پادکست">
         <span class="stat-chip" role="listitem"><b>۲۱۵</b> اپیزود</span>
         <span class="stat-chip" role="listitem"><b>۷۴٫۵</b> ساعت محتوا</span>
         <span class="stat-chip" role="listitem"><b>۷٫۵</b> سال فعالیت</span>
+      </div>
+      <div class="episode-quick-actions">
+        <a href="#archiveTitle" class="episode-archive-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+          جست‌وجو در اپیزودها
+        </a>
+        <a href="#listenTitle" class="episode-player-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14a9 9 0 0 1 18 0"/><rect x="3" y="13" width="4" height="7" rx="1"/><rect x="17" y="13" width="4" height="7" rx="1"/></svg>
+          پلیرها
+        </a>
       </div>
     </section>
 
@@ -909,63 +957,13 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
     </section>
 
     <!-- ============================================================
-         SECTION 4 — LISTEN (دو پلیر تاشده، انتخاب کاربر)
-    ============================================================ -->
-    <section class="section dc-listen" aria-labelledby="listenTitle">
-      <div class="section-head">
-        <h2 class="section-title" id="listenTitle">شنیدن اپیزودها</h2>
-        <span class="section-note">— مطابق وضعیت اینترنت‌تان انتخاب کنید</span>
-      </div>
-
-      <div class="player-grid">
-
-        <!-- پلیر داخلی (سرور ایران) — تاشده، با لیزی‌ماونت -->
-        <div class="player-cell">
-          <div class="pc-title">پلیر داخلی دنت‌کست</div>
-          <div class="pc-note">میزبانی روی سرور ایران؛ سریع‌ترین حالت برای شنوندگان داخل کشور.</div>
-          <button id="internalBtn" type="button" class="capsule-btn" aria-expanded="false" aria-controls="internalPlayerWrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-            پخش با پلیر داخلی
-          </button>
-
-          <div id="internalPlayerWrap" class="player-wrap" hidden>
-            <button id="internalClose" class="player-close" type="button">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-              بستن پلیر داخلی
-            </button>
-            <div id="internalFrameHolder" class="player-frame-holder internal"></div>
-          </div>
-        </div>
-
-        <!-- پلیر Acast — تاشده، با همان الگوی لیزی‌ماونت قبلی -->
-        <div class="player-cell">
-          <div class="pc-title">پلیر Acast</div>
-          <div class="pc-note">پلتفرم خارجی؛ گزینه‌ی پشتیبان در زمان محدودیت‌های شبکه‌ی ملی.</div>
-          <button id="acast-btn" type="button" class="capsule-btn" aria-expanded="false" aria-controls="acast-wrap">
-            <svg class="dc-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14a9 9 0 0 1 18 0"/><path d="M5 14h3v7H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"/><path d="M19 14h-3v7h3a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2z"/></svg>
-            پخش با پلیر Acast
-          </button>
-
-          <div id="acast-wrap" class="player-wrap" hidden>
-            <button id="acast-close" class="player-close" type="button">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-              بستن پلیر Acast
-            </button>
-            <div id="acast-frame-holder" class="player-frame-holder acast"></div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ============================================================
          SECTION 5 — ARCHIVE (همهٔ اپیزودها، static)
     ============================================================ -->
     <section class="section dc-archive" aria-labelledby="archiveTitle">
       <div class="archive-head">
         <div class="lhs">
           <h2 class="section-title" id="archiveTitle">آرشیو کامل اپیزودها</h2>
-          <span class="count">۲۱۵ اپیزود</span>
+          <span class="count" id="archiveResultCount" aria-live="polite">۲۱۵ اپیزود</span>
         </div>
         <button id="archiveSortBtn" class="archive-sort" type="button" aria-pressed="false" aria-label="تغییر ترتیب نمایش اپیزودها">
           <span class="archive-sort-ico-wrap" aria-hidden="true">
@@ -975,6 +973,13 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
         </button>
       </div>
 
+      <form class="episode-search" id="episodeSearchForm" role="search">
+        <label for="episodeSearchInput" class="visually-hidden">جست‌وجو در اپیزودها</label>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+        <input id="episodeSearchInput" type="search" placeholder="شماره، عنوان یا موضوع اپیزود…" autocomplete="off">
+        <button id="episodeSearchClear" type="button" aria-label="پاک کردن جست‌وجو" hidden>×</button>
+      </form>
+      <p class="episode-search-empty" id="episodeSearchEmpty" hidden>اپیزودی با این عبارت پیدا نشد.</p>
       <ol class="episode-list" id="episodeList">
         <li>
           <a class="episode-item" href="/episodes/episode-165.html" aria-label="اپیزود ۱۶۵: Food Impaction in Dentistry: Revisited :part3">
@@ -6158,6 +6163,56 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
     </section>
 
     <!-- ============================================================
+         SECTION 4 — LISTEN (دو پلیر تاشده، انتخاب کاربر)
+    ============================================================ -->
+    <section class="section dc-listen" aria-labelledby="listenTitle">
+      <div class="section-head">
+        <h2 class="section-title" id="listenTitle">شنیدن اپیزودها</h2>
+        <span class="section-note">— مطابق وضعیت اینترنت‌تان انتخاب کنید</span>
+      </div>
+
+      <div class="player-grid">
+
+        <!-- پلیر داخلی (سرور ایران) — تاشده، با لیزی‌ماونت -->
+        <div class="player-cell">
+          <div class="pc-title">پلیر داخلی دنت‌کست</div>
+          <div class="pc-note">میزبانی روی سرور ایران؛ سریع‌ترین حالت برای شنوندگان داخل کشور.</div>
+          <button id="internalBtn" type="button" class="capsule-btn" aria-expanded="false" aria-controls="internalPlayerWrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            پخش با پلیر داخلی
+          </button>
+
+          <div id="internalPlayerWrap" class="player-wrap" hidden>
+            <button id="internalClose" class="player-close" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+              بستن پلیر داخلی
+            </button>
+            <div id="internalFrameHolder" class="player-frame-holder internal"></div>
+          </div>
+        </div>
+
+        <!-- پلیر Acast — تاشده، با همان الگوی لیزی‌ماونت قبلی -->
+        <div class="player-cell">
+          <div class="pc-title">پلیر Acast</div>
+          <div class="pc-note">پلتفرم خارجی؛ گزینه‌ی پشتیبان در زمان محدودیت‌های شبکه‌ی ملی.</div>
+          <button id="acast-btn" type="button" class="capsule-btn" aria-expanded="false" aria-controls="acast-wrap">
+            <svg class="dc-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14a9 9 0 0 1 18 0"/><path d="M5 14h3v7H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"/><path d="M19 14h-3v7h3a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2z"/></svg>
+            پخش با پلیر Acast
+          </button>
+
+          <div id="acast-wrap" class="player-wrap" hidden>
+            <button id="acast-close" class="player-close" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+              بستن پلیر Acast
+            </button>
+            <div id="acast-frame-holder" class="player-frame-holder acast"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
          SECTION 6 — SEO HIDDEN BLOCK
          Anchored to live pillar/hashtag taxonomy in brain.json.
          Top-5 pillars expected: bonding, ceramics, esthetic, implantology, occlusion
@@ -6283,7 +6338,7 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
     if (aFrame){ aFrame.remove(); aFrame = null; }
   });
 
-  // ---------- Archive: sort order + 10-at-a-time pagination ----------
+  // ---------- Archive: local search + sort order + 10-at-a-time pagination ----------
   // Single shared "visible-set" controller. State = current sort order
   // (newestFirst) + how many items are shown. Both the sort toggle and the
   // "next 10" button read/write this one source of truth.
@@ -6292,6 +6347,20 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
     var ARCH_BATCH = 10;
     var archItems  = [].slice.call(archiveList.children); // DOM order = newest→oldest
     var archTotal  = archItems.length;
+    var activeItems = archItems;
+    var searchForm = document.getElementById('episodeSearchForm');
+    var searchInput = document.getElementById('episodeSearchInput');
+    var searchClear = document.getElementById('episodeSearchClear');
+    var searchEmpty = document.getElementById('episodeSearchEmpty');
+    var resultCount = document.getElementById('archiveResultCount');
+    function normalizeSearch(value){
+      return String(value || '').toLowerCase()
+        .replace(/[۰-۹]/g, function(d){ return '۰۱۲۳۴۵۶۷۸۹'.indexOf(d); })
+        .replace(/[٠-٩]/g, function(d){ return '٠١٢٣٤٥٦٧٨٩'.indexOf(d); })
+        .replace(/[يى]/g,'ی').replace(/ك/g,'ک')
+        .replace(/[‌_]/g,' ').replace(/\s+/g,' ').trim();
+    }
+    var itemKeywords = archItems.map(function(li){ return normalizeSearch(li.textContent); });
     var sortBtn    = document.getElementById('archiveSortBtn');
     var sortLabel  = document.getElementById('archiveSortLabel');
     var moreBtn    = document.getElementById('archiveMoreBtn');
@@ -6310,7 +6379,7 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
       return String(n).replace(/[0-9]/g, function(d){ return '۰۱۲۳۴۵۶۷۸۹'[+d]; });
     }
     // Active order: reverse the captured DOM nodes when oldest-first.
-    function archOrdered(){ return newestFirst ? archItems : archItems.slice().reverse(); }
+    function archOrdered(){ return newestFirst ? activeItems : activeItems.slice().reverse(); }
 
     // The floating quick-scroll computes stops from page height; nudge it so
     // its stops stay accurate after the list height changes.
@@ -6321,7 +6390,9 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
       var i, li;
       // 1) Reorder the DOM <li> nodes to match the active sort.
       for (i = 0; i < seq.length; i++){ archiveList.appendChild(seq[i]); }
-      // 2) Apply current-page visibility.
+      // 2) Keep nonmatching nodes in the document (no links/data are removed).
+      archItems.forEach(function(item){ item.classList.add('ep-hidden'); item.classList.remove('ep-reveal'); });
+      // Apply current-page visibility.
       for (i = 0; i < seq.length; i++){
         li = seq[i];
         if (i < shown) li.classList.remove('ep-hidden');
@@ -6336,7 +6407,9 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
         });
       }
       // 4) Update the "next 10" button + dynamic remaining count.
-      var remaining = archTotal - shown;
+      var remaining = activeItems.length - shown;
+      resultCount.textContent = archFa(activeItems.length) + ' اپیزود';
+      searchEmpty.hidden = activeItems.length !== 0;
       if (remaining > 0){
         moreWrap.hidden = false;
         moreBtn.disabled = false;
@@ -6364,7 +6437,7 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
     if (sortBtn){
       sortBtn.addEventListener('click', function(){
         newestFirst = !newestFirst;
-        shown = Math.min(ARCH_BATCH, archTotal); // reset pagination to first batch
+        shown = Math.min(ARCH_BATCH, activeItems.length); // reset pagination to first batch
         updateSortUi();
         archRender(0, shown);                    // fade in the new first batch
       });
@@ -6372,11 +6445,27 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
     if (moreBtn){
       moreBtn.addEventListener('click', function(){
         var from = shown;
-        shown = Math.min(shown + ARCH_BATCH, archTotal);
+        shown = Math.min(shown + ARCH_BATCH, activeItems.length);
         archRender(from, shown);
       });
     }
 
+    function applySearch(){
+      var query = normalizeSearch(searchInput.value);
+      var terms = query ? query.split(' ') : [];
+      activeItems = terms.length ? archItems.filter(function(li,i){
+        if (/^[0-9]+(?:\.[0-9]+)?$/.test(query)){
+          return normalizeSearch(li.querySelector('.ep-num').textContent) === query;
+        }
+        return terms.every(function(term){ return itemKeywords[i].indexOf(term) !== -1; });
+      }) : archItems;
+      shown = Math.min(ARCH_BATCH, activeItems.length);
+      searchClear.hidden = !searchInput.value;
+      archRender();
+    }
+    searchForm.addEventListener('submit', function(e){ e.preventDefault(); applySearch(); });
+    searchInput.addEventListener('input', applySearch);
+    searchClear.addEventListener('click', function(){ searchInput.value = ''; applySearch(); searchInput.focus(); });
     updateSortUi();
     archRender(); // initial paint: first batch, newest-first, no animation
   }
@@ -6494,7 +6583,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const btn = document.getElementById("dcJumpBtn");
   if (!btn) return;
 
-  const listenEl = document.querySelector(".dc-listen");
+  const listenEl = document.querySelector(".dc-archive");
   const topbarEl = document.querySelector(".dc-topbar");
   const EDGE = 4;
 
@@ -6504,14 +6593,14 @@ document.addEventListener("DOMContentLoaded", function () {
   function maxScroll() { return Math.max(0, pageHeight() - viewportHeight()); }
   function topbarOffset() { return topbarEl ? topbarEl.getBoundingClientRect().height : 57; }
 
-  // Position so the listen/player box top sits just below the fixed topbar.
+  // Position so the searchable archive sits just below the fixed topbar.
   function playerStop() {
     if (!listenEl) return 0;
     const y = listenEl.getBoundingClientRect().top + scrollY() - topbarOffset();
     return Math.max(0, Math.min(y, maxScroll()));
   }
 
-  // Ascending stops: top, player box, bottom.
+  // Ascending stops: top, archive, bottom.
   function stops() { return [0, playerStop(), maxScroll()]; }
 
   let goingUp = false;
