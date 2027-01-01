@@ -712,10 +712,24 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
 #page-content .hero-stat-chips{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.4rem; margin:.8rem 0; }
 #page-content .hero-stat-chips .stat-chip{ justify-content:center; text-align:center; gap:.2rem; padding:.35rem .15rem; font-size:clamp(.65rem,2.7vw,.78rem); white-space:nowrap; }
 #page-content .stat-chip b{ font-size:.95rem; }
-.episode-quick-actions{ display:grid; grid-template-columns:1fr auto; gap:.5rem; }
+.episode-quick-actions{ display:grid; grid-template-columns:1fr; }
 .episode-quick-actions a{ min-height:2.75rem; display:flex; align-items:center; justify-content:center; gap:.45rem; border-radius:.8rem; font-weight:750; font-size:.85rem; padding:.5rem .85rem; }
 .episode-archive-link{ color:#fff; background:#12334d; }
-.episode-player-link{ color:var(--txt); background:var(--surface2); border:1px solid var(--border); }
+#page-content .wrap > .dc-listen{ margin-top:.5rem; }
+.player-disclosure{ border:1px solid var(--border); border-radius:.85rem; overflow:hidden; background:var(--surface2); }
+.player-disclosure > summary{ min-height:2.8rem; display:flex; align-items:center; gap:.5rem; padding:.65rem .85rem; font-size:.9rem; font-weight:750; color:var(--txt); cursor:pointer; list-style:none; }
+.player-disclosure > summary::-webkit-details-marker{ display:none; }
+.player-disclosure > summary:focus-visible{ outline:2px solid var(--ac); outline-offset:-3px; }
+.player-disclosure > summary svg{ width:1.15rem; height:1.15rem; flex:none; }
+.player-disclosure .player-disclosure-chevron{ margin-inline-start:auto; transition:transform var(--tr); color:var(--txt2); }
+.player-disclosure[open] .player-disclosure-chevron{ transform:rotate(180deg); }
+#page-content .player-disclosure .player-grid{ padding:.15rem .65rem .65rem; gap:.5rem; grid-template-columns:1fr; }
+#page-content .player-disclosure .player-cell{ padding:.5rem; border:0; background:var(--surface); border-radius:.65rem; box-shadow:none; gap:.25rem; }
+#page-content .player-disclosure .pc-title{ display:none; }
+#page-content .player-disclosure .pc-note{ min-height:0; margin:0; font-size:.75rem; line-height:1.55; }
+#page-content .player-disclosure .capsule-btn{ width:100%; justify-content:center; min-height:2.75rem; margin-top:0; }
+#page-content .player-disclosure .player-wrap{ min-width:0; }
+@media(prefers-reduced-motion:reduce){ .player-disclosure .player-disclosure-chevron{ transition:none; } }
 .episode-quick-actions svg,.episode-search svg{ width:1.1rem; height:1.1rem; flex:none; }
 .episode-quick-actions a:focus-visible,.episode-search:focus-within{ outline:2px solid var(--ac); outline-offset:2px; }
 #page-content .dc-featured .featured-label{ margin-bottom:.4rem; font-size:.85rem; }
@@ -925,11 +939,59 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
           جست‌وجو در اپیزودها
         </a>
-        <a href="#listenTitle" class="episode-player-link">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14a9 9 0 0 1 18 0"/><rect x="3" y="13" width="4" height="7" rx="1"/><rect x="17" y="13" width="4" height="7" rx="1"/></svg>
-          پلیرها
-        </a>
       </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4 — LISTEN (دو پلیر تاشده، انتخاب کاربر)
+    ============================================================ -->
+    <section class="section dc-listen" aria-labelledby="listenTitle">
+      <details class="player-disclosure" id="episodePlayerDisclosure">
+        <summary id="listenTitle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14a9 9 0 0 1 18 0"/><rect x="3" y="13" width="4" height="7" rx="1"/><rect x="17" y="13" width="4" height="7" rx="1"/></svg>
+          شنیدن پادکست
+          <svg class="player-disclosure-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+      <div class="player-grid">
+
+        <!-- پلیر داخلی (سرور ایران) — تاشده، با لیزی‌ماونت -->
+        <div class="player-cell">
+          <div class="pc-title">پلیر داخلی دنت‌کست</div>
+          <div class="pc-note">میزبانی روی سرور ایران؛ سریع‌ترین حالت برای شنوندگان داخل کشور.</div>
+          <button id="internalBtn" type="button" class="capsule-btn" aria-expanded="false" aria-controls="internalPlayerWrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            پخش با پلیر داخلی
+          </button>
+
+          <div id="internalPlayerWrap" class="player-wrap" hidden>
+            <button id="internalClose" class="player-close" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+              بستن پلیر داخلی
+            </button>
+            <div id="internalFrameHolder" class="player-frame-holder internal"></div>
+          </div>
+        </div>
+
+        <!-- پلیر Acast — تاشده، با همان الگوی لیزی‌ماونت قبلی -->
+        <div class="player-cell">
+          <div class="pc-title">پلیر Acast</div>
+          <div class="pc-note">پلتفرم خارجی؛ گزینه‌ی پشتیبان در زمان محدودیت‌های شبکه‌ی ملی.</div>
+          <button id="acast-btn" type="button" class="capsule-btn" aria-expanded="false" aria-controls="acast-wrap">
+            <svg class="dc-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14a9 9 0 0 1 18 0"/><path d="M5 14h3v7H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"/><path d="M19 14h-3v7h3a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2z"/></svg>
+            پخش با پلیر Acast
+          </button>
+
+          <div id="acast-wrap" class="player-wrap" hidden>
+            <button id="acast-close" class="player-close" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+              بستن پلیر Acast
+            </button>
+            <div id="acast-frame-holder" class="player-frame-holder acast"></div>
+          </div>
+        </div>
+
+      </div>
+      </details>
     </section>
 
     <!-- ============================================================
@@ -6159,56 +6221,6 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
           <span class="ep-more-text" id="archiveMoreText">نمایش ۱۰ مورد بعدی</span>
           <span class="ep-more-count" id="archiveMoreCount"></span>
         </button>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 4 — LISTEN (دو پلیر تاشده، انتخاب کاربر)
-    ============================================================ -->
-    <section class="section dc-listen" aria-labelledby="listenTitle">
-      <div class="section-head">
-        <h2 class="section-title" id="listenTitle">شنیدن اپیزودها</h2>
-        <span class="section-note">— مطابق وضعیت اینترنت‌تان انتخاب کنید</span>
-      </div>
-
-      <div class="player-grid">
-
-        <!-- پلیر داخلی (سرور ایران) — تاشده، با لیزی‌ماونت -->
-        <div class="player-cell">
-          <div class="pc-title">پلیر داخلی دنت‌کست</div>
-          <div class="pc-note">میزبانی روی سرور ایران؛ سریع‌ترین حالت برای شنوندگان داخل کشور.</div>
-          <button id="internalBtn" type="button" class="capsule-btn" aria-expanded="false" aria-controls="internalPlayerWrap">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-            پخش با پلیر داخلی
-          </button>
-
-          <div id="internalPlayerWrap" class="player-wrap" hidden>
-            <button id="internalClose" class="player-close" type="button">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-              بستن پلیر داخلی
-            </button>
-            <div id="internalFrameHolder" class="player-frame-holder internal"></div>
-          </div>
-        </div>
-
-        <!-- پلیر Acast — تاشده، با همان الگوی لیزی‌ماونت قبلی -->
-        <div class="player-cell">
-          <div class="pc-title">پلیر Acast</div>
-          <div class="pc-note">پلتفرم خارجی؛ گزینه‌ی پشتیبان در زمان محدودیت‌های شبکه‌ی ملی.</div>
-          <button id="acast-btn" type="button" class="capsule-btn" aria-expanded="false" aria-controls="acast-wrap">
-            <svg class="dc-svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14a9 9 0 0 1 18 0"/><path d="M5 14h3v7H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"/><path d="M19 14h-3v7h3a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2z"/></svg>
-            پخش با پلیر Acast
-          </button>
-
-          <div id="acast-wrap" class="player-wrap" hidden>
-            <button id="acast-close" class="player-close" type="button">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-              بستن پلیر Acast
-            </button>
-            <div id="acast-frame-holder" class="player-frame-holder acast"></div>
-          </div>
-        </div>
-
       </div>
     </section>
 
