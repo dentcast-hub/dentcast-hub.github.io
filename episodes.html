@@ -712,26 +712,24 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
 #page-content .hero-stat-chips{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.4rem; margin:.8rem 0; }
 #page-content .hero-stat-chips .stat-chip{ justify-content:center; text-align:center; gap:.2rem; padding:.35rem .15rem; font-size:clamp(.65rem,2.7vw,.78rem); white-space:nowrap; }
 #page-content .stat-chip b{ font-size:.95rem; }
-.episode-quick-actions{ display:grid; grid-template-columns:1fr; }
-.episode-quick-actions a{ min-height:2.75rem; display:flex; align-items:center; justify-content:center; gap:.45rem; border-radius:.8rem; font-weight:750; font-size:.85rem; padding:.5rem .85rem; }
-.episode-archive-link{ color:#fff; background:#12334d; }
 #page-content .wrap > .dc-listen{ margin-top:.5rem; }
-.player-disclosure{ border:1px solid var(--border); border-radius:.85rem; overflow:hidden; background:var(--surface2); }
-.player-disclosure > summary{ min-height:2.8rem; display:flex; align-items:center; gap:.5rem; padding:.65rem .85rem; font-size:.9rem; font-weight:750; color:var(--txt); cursor:pointer; list-style:none; }
+#page-content .player-disclosure{ border:1px solid #12334d; border-radius:.85rem; overflow:hidden; background:var(--surface2); }
+#page-content .player-disclosure > summary{ min-height:2.8rem; display:flex; align-items:center; gap:.6rem; padding:.65rem .85rem; font-size:.92rem; font-weight:750; color:#fff; background:linear-gradient(135deg,#102b43,#183c53); cursor:pointer; list-style:none; }
+[data-theme="dark"] #page-content .player-disclosure{ border-color:#50739b; }
 .player-disclosure > summary::-webkit-details-marker{ display:none; }
-.player-disclosure > summary:focus-visible{ outline:2px solid var(--ac); outline-offset:-3px; }
+.player-disclosure > summary:focus-visible{ outline:2px solid #b7d9ff; outline-offset:-3px; }
 .player-disclosure > summary svg{ width:1.15rem; height:1.15rem; flex:none; }
-.player-disclosure .player-disclosure-chevron{ margin-inline-start:auto; transition:transform var(--tr); color:var(--txt2); }
+.player-disclosure .player-disclosure-chevron{ margin-inline-start:auto; transition:transform var(--tr); color:#fff; }
 .player-disclosure[open] .player-disclosure-chevron{ transform:rotate(180deg); }
-#page-content .player-disclosure .player-grid{ padding:.15rem .65rem .65rem; gap:.5rem; grid-template-columns:1fr; }
+#page-content .player-disclosure .player-grid{ padding:.65rem; gap:.5rem; grid-template-columns:1fr; }
 #page-content .player-disclosure .player-cell{ padding:.5rem; border:0; background:var(--surface); border-radius:.65rem; box-shadow:none; gap:.25rem; }
 #page-content .player-disclosure .pc-title{ display:none; }
 #page-content .player-disclosure .pc-note{ min-height:0; margin:0; font-size:.75rem; line-height:1.55; }
 #page-content .player-disclosure .capsule-btn{ width:100%; justify-content:center; min-height:2.75rem; margin-top:0; }
 #page-content .player-disclosure .player-wrap{ min-width:0; }
 @media(prefers-reduced-motion:reduce){ .player-disclosure .player-disclosure-chevron{ transition:none; } }
-.episode-quick-actions svg,.episode-search svg{ width:1.1rem; height:1.1rem; flex:none; }
-.episode-quick-actions a:focus-visible,.episode-search:focus-within{ outline:2px solid var(--ac); outline-offset:2px; }
+.episode-search svg{ width:1.1rem; height:1.1rem; flex:none; }
+.episode-search:focus-within{ outline:2px solid var(--ac); outline-offset:2px; }
 #page-content .dc-featured .featured-label{ margin-bottom:.4rem; font-size:.85rem; }
 #page-content .featured-card{ gap:.65rem; padding:.65rem .75rem; border-radius:.9rem; }
 #page-content .featured-cover{ width:3rem; height:3rem; border-radius:.6rem; }
@@ -934,12 +932,6 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
         <span class="stat-chip" role="listitem"><b>۷۴٫۵</b> ساعت محتوا</span>
         <span class="stat-chip" role="listitem"><b>۷٫۵</b> سال فعالیت</span>
       </div>
-      <div class="episode-quick-actions">
-        <a href="#archiveTitle" class="episode-archive-link">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
-          جست‌وجو در اپیزودها
-        </a>
-      </div>
     </section>
 
     <!-- ============================================================
@@ -949,7 +941,7 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
       <details class="player-disclosure" id="episodePlayerDisclosure">
         <summary id="listenTitle">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14a9 9 0 0 1 18 0"/><rect x="3" y="13" width="4" height="7" rx="1"/><rect x="17" y="13" width="4" height="7" rx="1"/></svg>
-          شنیدن پادکست
+          پلیرهای داخلی و خارجی
           <svg class="player-disclosure-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
         </summary>
       <div class="player-grid">
