@@ -1,0 +1,640 @@
+{
+  "scored_at": "2027-01-01",
+  "sources": [
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "THERAPY",
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Denture stomatitis—An interdisciplinary clinical review",
+        "authors": "David E. McReynolds, Advan Moorthy, James O’Connor Moneley, Mary Ann Jabra-Rizk, Ahmed S. Sultan",
+        "year": 2023,
+        "journal": "Journal of Prosthodontics",
+        "doi": "10.1111/jopr.13687"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 15,
+        "anchor": "Narrative interdisciplinary clinical review (THERAPY narrative review row)",
+        "evidence_quote": "An interdisciplinary clinical review on denture stomatitis formulated by\nexperts from prosthodontics, oral medicine, and oral microbiology is presented."
+      },
+      "q_method": {
+        "tool": "AMSTAR-2",
+        "domains": [
+          {
+            "domain": "protocol registered before commencement",
+            "rating": "high",
+            "evidence_quote": "",
+            "note": "Methods (PubMed search, citation-mining, hand-searching, title and abstract review) and abstract describe literature retrieval but do not report a prospective protocol or registration; no protocol is reported in declarations or conclusion."
+          },
+          {
+            "domain": "adequacy of the literature search",
+            "rating": "high",
+            "evidence_quote": "English-language articles relating to the definition, inci-\ndence, gender distribution, geographical distribution, etiol-\nogy, pathogenesis, symptoms, signs, treatment, and prognosis\nof denture stomatitis were retrieved via an electronic litera-\nture search of the PubMed database by the authors through\nto March 2023.",
+            "note": "Only one bibliographic database (PubMed) was searched; citation-mining and hand-searching do not count as additional databases. The threshold is at least two databases."
+          },
+          {
+            "domain": "justification for excluding individual studies",
+            "rating": "high",
+            "evidence_quote": "",
+            "note": "Methods (literature search and selection) and abstract describe English-language articles and topic eligibility, but contain no screening counts from records screened through full texts assessed and studies included; no individually identified excluded studies with reasons or PRISMA flow account are reported in Methods or body."
+          },
+          {
+            "domain": "risk of bias assessment of included studies",
+            "rating": "high",
+            "evidence_quote": "",
+            "note": "Methods (search, title/abstract review, retrieval and summary) and the clinical sections (treatment, antifungal treatment, prognosis, conclusion) report no procedure for appraising risk of bias or methodological quality of included studies; discussion of limitations of cited reviews is not an appraisal conducted by these authors."
+          },
+          {
+            "domain": "appropriateness of meta-analytical methods",
+            "rating": "high",
+            "evidence_quote": "",
+            "note": "Methods, treatment, prognosis and conclusion contain no meta-analysis or statistical synthesis method performed by this review. The description of heterogeneity preventing meta-analysis concerns a separately cited Cochrane review."
+          },
+          {
+            "domain": "assessment of publication bias",
+            "rating": "high",
+            "evidence_quote": "",
+            "note": "Methods (search, selection and summary), treatment, prognosis and conclusion contain no assessment of publication bias or procedure to evaluate small-study effects."
+          }
+        ],
+        "multiplier": 0.3
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / commercial manufacturer funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "The authors declare no conflict of interest.",
+          "note": "Conflict of interest declared; SEM work supported by the National Institute of Dental and Craniofacial Research of the NIH and open access funding by IReL, not a manufacturer of a tested product."
+        },
+        {
+          "item": "prospective clinical trial registration",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "Not applicable to a narrative review; no RCT conducted by this article."
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not applicable to a secondary study"
+        },
+        {
+          "item": "follow-up duration",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "resolution of clinical symp-\ntoms of the condition can be sustained for 3 years or\nmore.",
+          "note": "The stated long-term resolution is supported by a reported duration of at least three years; antifungal efficacy is expressly limited to the short term, with no long-term antifungal success claim."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 5,
+      "band": "E",
+      "provisional": false,
+      "fact_fa": "این مرور بالینی درباره درمان استوماتیت دنچر امتیاز ۵ از ۱۰۰ و رتبه E (THERAPY) را دارد.",
+      "interpretation_fa": "این مقاله مروری روایتی با جست‌وجوی محدود و بدون ارزیابی نظام‌مند کیفیت شواهد است. برای شناخت عوامل خطر، تظاهرات بالینی و مرور راهکارهای بهداشت و نگهداری دنچر ارزش آموزشی دارد، اما قدرت استنباط اثربخشی مقایسه‌ای درمان‌ها و میزان قطعیت نتایج بالینی محدود است."
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "ETIOLOGY",
+      "text_basis": "ABSTRACT_ONLY",
+      "citation": {
+        "title": "Palatal Inflammation and the Presence of Candida in Denture-Wearing Patients.",
+        "authors": "Patrayu Taebunpakul, Pimporn Jirawechwongsakul",
+        "year": 2021,
+        "journal": "Journal of International Society of Preventive & Community Dentistry",
+        "doi": "10.4103/jispcd.jispcd_368_20"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 45,
+        "anchor": "Cross-sectional observational study (ETIOLOGY)",
+        "evidence_quote": "Eighty-two denture wearers were evaluated for DS based on Newton's classification. The samples were collected from palatal mucosa and the denture surface for Candida culture."
+      },
+      "q_method": {
+        "tool": "ROBINS-I",
+        "domains": [
+          {
+            "domain": "confounding",
+            "rating": "NR",
+            "evidence_quote": "",
+            "note": "The abstract does not report adjustment, matching, restriction or stratification for potential confounders."
+          },
+          {
+            "domain": "selection of participants",
+            "rating": "NR",
+            "evidence_quote": "",
+            "note": "The abstract gives the number of participants but does not describe the recruitment or eligibility criteria."
+          },
+          {
+            "domain": "classification of interventions/exposures",
+            "rating": "low",
+            "evidence_quote": "The samples were collected from palatal mucosa and the denture surface for Candida culture. The predisposing factors associated with DS were also assessed by questionnaire and by oral and dental prosthesis examination."
+          },
+          {
+            "domain": "missing data",
+            "rating": "NR",
+            "evidence_quote": "",
+            "note": "The abstract does not explicitly report missing data, exclusions or participant flow."
+          },
+          {
+            "domain": "measurement of the outcome",
+            "rating": "some_concerns",
+            "evidence_quote": "Eighty-two denture wearers were evaluated for DS based on Newton's classification.",
+            "note": "The outcome classification is described, but the abstract does not describe assessor calibration or blinding."
+          }
+        ],
+        "multiplier": 0.55
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / commercial manufacturer funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not assessable in abstract"
+        },
+        {
+          "item": "prospective trial registration",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not applicable to an observational study"
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not assessable in abstract"
+        },
+        {
+          "item": "inadequate follow-up duration",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not applicable to the cross-sectional association outcome"
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 25,
+      "band": "D",
+      "provisional": true,
+      "fact_fa": "امتیاز شواهد این مطالعه در زمینه اتیولوژی ۲۵ از ۱۰۰ و در سطح D (شواهد ضعیف) است.",
+      "interpretation_fa": "این مطالعه مقطعی ارتباط میزان Candida و التهاب کام را در استفاده‌کنندگان دنچر بررسی کرده و با نبود رست اکلوزال و ثبات ضعیف دنچر نیز ارتباط یافته است. نبود ارتباط معنی‌دار با میزان Candida به معنای رد نقش آن نیست. طرح مطالعه رابطه علت و معلولی را اثبات نمی‌کند و دسترسی صرف به چکیده ارزیابی روش‌شناسی را محدود می‌کند."
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "NOT_APPRAISABLE",
+      "source_kind": "consensus",
+      "question_type": null,
+      "text_basis": "EXCERPT",
+      "citation": {
+        "title": "Drug Prescribing for Dentistry. Guidance: Denture stomatitis.",
+        "authors": "Scottish Dental Clinical Effectiveness Programme (SDCEP)",
+        "year": null,
+        "journal": "",
+        "doi": ""
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": null,
+      "q_method": null,
+      "penalties": null,
+      "commentary_checklist": null,
+      "des_score": null,
+      "band": null,
+      "provisional": false,
+      "fact_fa": "این راهنمای بالینی با نام برنامه اثربخشی بالینی دندانپزشکی اسکاتلند (SDCEP) درباره تجویز دارو برای درمان استوماتیت دنچر منتشر شده و به عنوان راهنما استناد شده است، نه یک مطالعه قابل امتیازدهی.",
+      "interpretation_fa": null,
+      "issuing_bodies": "Scottish Dental Clinical Effectiveness Programme (SDCEP)",
+      "issuing_quote": "Scottish Dental Clinical Effectiveness Programme (SDCEP) – Drug Prescribing for Dentistry. Guidance: Denture stomatitis.",
+      "evidence_basis": "EXPERT_CONSENSUS",
+      "basis_quote": ""
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "THERAPY",
+      "text_basis": "ABSTRACT_ONLY",
+      "citation": {
+        "title": "Linking evidence to treatment for denture stomatitis: a meta-analysis of randomized controlled trials.",
+        "authors": "Elham Emami, Marla Kabawat, Pierre H Rompre, Jocelyne S Feine",
+        "year": 2014,
+        "journal": "Journal of dentistry",
+        "doi": "10.1016/j.jdent.2013.11.021"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 100,
+        "anchor": "SR/meta-analysis of RCTs",
+        "evidence_quote": "From 233 identified articles, a total of 15 manuscripts on 14 randomized controlled trials were included in systematic review and 8 in the meta-analysis."
+      },
+      "q_method": {
+        "tool": "AMSTAR-2",
+        "domains": [
+          {
+            "domain": "protocol registered before commencement",
+            "rating": "NR",
+            "evidence_quote": "",
+            "note": "Protocol registration is not reported in the abstract."
+          },
+          {
+            "domain": "adequacy of the literature search",
+            "rating": "low",
+            "evidence_quote": "MEDLINE, EMBASE, the Cochrane Central Register of Controlled Trials and the Cochrane Database of Systematic Reviews were searched, complemented by hand searching, until the first week of January 2013."
+          },
+          {
+            "domain": "justification for excluding individual studies",
+            "rating": "NR",
+            "evidence_quote": "",
+            "note": "Aggregate identified and included counts and eligibility criteria are given, but no individually identified excluded full-text studies with reasons are reported in this abstract."
+          },
+          {
+            "domain": "risk of bias assessment of included studies",
+            "rating": "NR",
+            "evidence_quote": "",
+            "note": "No assessment of risk of bias of included trials is described in the abstract."
+          },
+          {
+            "domain": "appropriateness of meta-analytical methods",
+            "rating": "low",
+            "evidence_quote": "Random effects models were used to conduct the statistical analyses."
+          },
+          {
+            "domain": "assessment of publication bias",
+            "rating": "NR",
+            "evidence_quote": "",
+            "note": "Assessment of publication bias is not reported in the abstract."
+          }
+        ],
+        "multiplier": 0.55
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / commercial manufacturer funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not assessable in abstract"
+        },
+        {
+          "item": "clinical trial not prospectively registered",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not applicable to a systematic review"
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not applicable to a secondary study"
+        },
+        {
+          "item": "follow-up shorter than the outcome plausibly requires",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not assessable in abstract; follow-up duration is not reported"
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 55,
+      "band": "C",
+      "provisional": true,
+      "fact_fa": "امتیاز مقدماتی DES این متاآنالیز در حوزه درمان (THERAPY) برابر ۵۵ و در سطح C است.",
+      "interpretation_fa": "این متاآنالیز کارآزمایی‌های تصادفی‌شده برای بررسی گزینه‌های درمان استوماتیت دنچر ارزش بالینی دارد، اما دسترسی فقط به چکیده ارزیابی کیفیت روش‌شناسی را محدود می‌کند. تفاوت معناداری بین داروهای ضدقارچ و روش‌های ضدعفونی در پیامدهای بالینی و میکروبیولوژیک گزارش نشد؛ این نتیجه معادل اثبات برابری درمان‌ها نیست."
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "NOT_APPRAISABLE",
+      "source_kind": "manufacturer",
+      "question_type": null,
+      "text_basis": "EXCERPT",
+      "citation": {
+        "title": "داروسازی کیمیا کالای رازی – نیستاتین",
+        "authors": "داروسازی کیمیا کالای رازی",
+        "year": null,
+        "journal": "",
+        "doi": ""
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": null,
+      "q_method": null,
+      "penalties": null,
+      "commentary_checklist": null,
+      "des_score": null,
+      "band": null,
+      "provisional": false,
+      "fact_fa": "این سند متعلق به شرکت سازنده است و برای اطلاعاتی که سازنده درباره فرآورده خود ارائه کرده است ارجاع داده می‌شود، اما چون مطالعه‌ای با روش و نتایج مستقل گزارش نمی‌کند، امتیاز و رتبه DES ندارد و شواهد برتری این فرآورده نسبت به سایر فرآورده‌ها محسوب نمی‌شود.",
+      "interpretation_fa": "ارزش این منبع در شناخت غلظت و دستور مصرف اعلام‌شده از سوی سازنده برای سوسپانسیون خوراکی نیستاتین است، نه ارزیابی مقایسه‌ای اثربخشی درمان."
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "THERAPY",
+      "text_basis": "ABSTRACT_ONLY",
+      "citation": {
+        "title": "Clinical and microbial evaluation of treatment regimens to reduce denture stomatitis.",
+        "authors": "L G DePaola, G E Minah, S A Elias, G W Eastwood, R A Walters",
+        "year": 1990,
+        "journal": "The International journal of prosthodontics",
+        "doi": ""
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "evidence_quote": "This study evaluated the effect of an antimicrobial mouthrinse, denture soft relines, and a placebo rinse on the clinical findings and microbial flora of 78 patients with denture stomatitis. For 28 days the study and control groups performed oral rinses and denture soaks.",
+        "value": 65,
+        "anchor": "Prospective comparative intervention study with no randomization reported (THERAPY non-randomized trial row)"
+      },
+      "q_method": {
+        "tool": "ROBINS-I",
+        "domains": [
+          {
+            "domain": "confounding",
+            "evidence_quote": "",
+            "rating": "NR",
+            "note": "The abstract does not report adjustment, matching, restriction or stratification for confounders; adjusted percentage counts alone do not identify a confounding safeguard."
+          },
+          {
+            "domain": "selection of participants",
+            "evidence_quote": "",
+            "rating": "NR",
+            "note": "Recruitment and selection safeguards are not reported in the abstract."
+          },
+          {
+            "domain": "classification of interventions/exposures",
+            "evidence_quote": "This study evaluated the effect of an antimicrobial mouthrinse, denture soft relines, and a placebo rinse on the clinical findings and microbial flora of 78 patients with denture stomatitis. For 28 days the study and control groups performed oral rinses and denture soaks. Reline group patients had maxillary denture soft relines that were changed every 7 days.",
+            "rating": "low"
+          },
+          {
+            "domain": "missing data",
+            "evidence_quote": "",
+            "rating": "NR",
+            "note": "No enrolled-versus-analysed counts, losses or missing-data handling are reported in the abstract."
+          },
+          {
+            "domain": "measurement of the outcome",
+            "evidence_quote": "",
+            "rating": "NR",
+            "note": "The abstract names outcomes and reports findings, but does not state outcome measurement safeguards."
+          }
+        ],
+        "multiplier": 0.55
+      },
+      "penalties": [
+        {
+          "item": "conflict-of-interest statement / manufacturer funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not assessable in abstract"
+        },
+        {
+          "item": "prospective trial registration",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not applicable: RCT not established"
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not assessable in abstract"
+        },
+        {
+          "item": "follow-up shorter than the outcome plausibly requires",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "For 28 days the study and control groups performed oral rinses and denture soaks.",
+          "note": "The reported endpoint is short-term reduction in severity and microbial counts, not long-term survival or sustained success."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 36,
+      "band": "D",
+      "provisional": true,
+      "fact_fa": "این مطالعه با امتیاز مقدماتی ۳۶ در سطح D (THERAPY) قرار می‌گیرد.",
+      "interpretation_fa": "این مطالعه مقایسه‌ای بالینی کاهش کوتاه‌مدت شدت استوماتیت دنچری با دهان‌شویه ضدمیکروبی و ریلاین نرم را نسبت به گروه کنترل گزارش کرده است. دسترسی فقط به چکیده و نامشخص بودن جزئیات روش‌شناسی، اطمینان به نتیجه را محدود می‌کند؛ دوام اثر در بلندمدت نیز مشخص نیست."
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "THERAPY",
+      "text_basis": "ABSTRACT_ONLY",
+      "citation": {
+        "title": "The effects of three disinfection protocols on Candida spp., denture stomatitis, and biofilm: A parallel group randomized controlled trial.",
+        "authors": "Mauricio Malheiros Badaró, Frank Lucarini Bueno, Raíssa Macaroff Arnez, Viviane de Cássia Oliveira, Ana Paula Macedo, Raphael Freitas de Souza, Helena de Freitas Oliveira Paranhos, Cláudia Helena Silva-Lovato",
+        "year": 2020,
+        "journal": "The Journal of prosthetic dentistry",
+        "doi": "10.1016/j.prosdent.2019.09.024"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 85,
+        "anchor": "RCT",
+        "evidence_quote": "This randomized, double blind, controlled clinical trial allocated 60 DS-positive participants in parallel groups: RC10%, CT0.5%, negative control, and SH0.25%."
+      },
+      "q_method": {
+        "tool": "RoB2",
+        "domains": [
+          {
+            "domain": "randomization process",
+            "rating": "some_concerns",
+            "evidence_quote": "This randomized, double blind, controlled clinical trial allocated 60 DS-positive participants in parallel groups: RC10%, CT0.5%, negative control, and SH0.25%.",
+            "note": "Randomization is stated; sequence generation and allocation concealment are not detailed."
+          },
+          {
+            "domain": "deviations from intended interventions",
+            "rating": "low",
+            "evidence_quote": "This randomized, double blind, controlled clinical trial allocated 60 DS-positive participants in parallel groups: RC10%, CT0.5%, negative control, and SH0.25%.",
+            "note": "Double blinding is reported."
+          },
+          {
+            "domain": "missing outcome data",
+            "rating": "NR",
+            "evidence_quote": "",
+            "note": "Abstract does not report losses, analysed numbers or handling of missing data."
+          },
+          {
+            "domain": "measurement of the outcome",
+            "rating": "some_concerns",
+            "evidence_quote": "The following outcomes were assessed at baseline and after 7 and 37 days: Candida spp. counts, frequency of species by presumptive identification, DS severity, and photographic quantification of biofilm.",
+            "note": "Standardized time points and measurement approaches are described; assessor-specific masking and measurement procedures are not detailed."
+          },
+          {
+            "domain": "selection of the reported result",
+            "rating": "NR",
+            "evidence_quote": "",
+            "note": "Abstract does not report a registry, protocol or prespecified analysis plan."
+          }
+        ],
+        "multiplier": 0.55
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not assessable in abstract"
+        },
+        {
+          "item": "prospective trial registration",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not assessable in abstract"
+        },
+        {
+          "item": "sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not assessable in abstract"
+        },
+        {
+          "item": "follow-up duration",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "The following outcomes were assessed at baseline and after 7 and 37 days: Candida spp. counts, frequency of species by presumptive identification, DS severity, and photographic quantification of biofilm.",
+          "note": "Follow-up is suitable for the stated short-term microbiological and clinical outcomes; no longevity claim."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 47,
+      "band": "C",
+      "provisional": true,
+      "fact_fa": "این مطالعه در گروه درمانی، امتیاز مقدماتی ۴۷ و رتبه C (شواهد محدود) را دریافت می‌کند.",
+      "interpretation_fa": "در این کارآزمایی، هیپوکلریت سدیم ۰٫۲۵ درصد بیشترین اثر را بر کاهش بیوفیلم و شمار میکروبی دنچر داشت، اما شدت استوماتیت در تمام گروه‌ها کاهش یافت. در دسترس بودن فقط چکیده، امکان ارزیابی کامل اعتبار روش مطالعه را محدود می‌کند و اثرات بلندمدت مشخص نیست."
+    },
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "DIAGNOSTIC",
+      "text_basis": "ABSTRACT_ONLY",
+      "citation": {
+        "title": "Clinical and microbiological diagnosis of oral candidiasis.",
+        "authors": "Laura Coronado-Castellote, Yolanda Jiménez-Soriano",
+        "year": 2013,
+        "journal": "Journal of clinical and experimental dentistry",
+        "doi": "10.4317/jced.51242"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "evidence_quote": "The present study offers a literature review on the diagnosis of oral candidiasis, with the purpose of establishing when complementary microbiological techniques for the diagnosis of oral candidiasis should be used, and which techniques are most commonly employed in routine clinical practice in order to establish a definitive diagnosis.",
+        "value": 15,
+        "anchor": "Narrative literature review on diagnosis; no systematic review design established in the abstract (DIAGNOSTIC narrative review row)"
+      },
+      "q_method": {
+        "tool": "AMSTAR-2",
+        "domains": [
+          {
+            "domain": "protocol registered before commencement",
+            "rating": "NR",
+            "evidence_quote": "",
+            "note": "Registration or a pre-existing protocol is not reported in the abstract."
+          },
+          {
+            "domain": "adequacy of the literature search",
+            "evidence_quote": "A Medline-PubMed, Scopus and Cochrane search was made covering the last 10 years.",
+            "rating": "low"
+          },
+          {
+            "domain": "justification for excluding individual studies",
+            "rating": "NR",
+            "evidence_quote": "",
+            "note": "No account of individual excluded studies is reported in the abstract."
+          },
+          {
+            "domain": "risk of bias assessment of included studies",
+            "rating": "NR",
+            "evidence_quote": "",
+            "note": "Appraisal of the included studies is not reported in the abstract."
+          },
+          {
+            "domain": "appropriateness of meta-analytical methods",
+            "rating": "NR",
+            "evidence_quote": "",
+            "note": "Meta-analytical methods are not reported in the abstract."
+          },
+          {
+            "domain": "assessment of publication bias",
+            "rating": "NR",
+            "evidence_quote": "",
+            "note": "Assessment of publication bias is not reported in the abstract."
+          }
+        ],
+        "multiplier": 0.55
+      },
+      "penalties": [
+        {
+          "item": "Conflict-of-interest statement / manufacturer funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not assessable in abstract"
+        },
+        {
+          "item": "Prospective trial registration",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not applicable to a non-RCT"
+        },
+        {
+          "item": "Sample size justification / power analysis",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "not applicable to a secondary study"
+        },
+        {
+          "item": "Short follow-up",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "",
+          "note": "source text does not address follow-up duration or make a survival/success claim"
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 8,
+      "band": "E",
+      "provisional": true,
+      "fact_fa": "این مقاله بر اساس چکیده، امتیاز مقدماتی ۸ از ۱۰۰ و سطح E در نوع سؤال تشخیصی (DIAGNOSTIC) دارد.",
+      "interpretation_fa": "این مرور روایتی برای شناخت نقش معاینه بالینی و کاربرد روش‌های میکروبیولوژی در تشخیص کاندیدیازیس دهانی ارزش آموزشی دارد. در چکیده روش مرور سیستماتیک یا برآورد دقت آزمون‌ها گزارش نشده است؛ بنابراین نمی‌توان قدرت تشخیصی روش‌ها را به‌صورت کمی مقایسه کرد."
+    }
+  ]
+}

@@ -1,0 +1,814 @@
+[
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u3",
+        "claim_quote": "وقتی دنچر بالای او را خارج می‌کنیم، مخاط کام قرمز و ملتهب است.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Denture stomatitis manifests clinically as an erythematous\ninflammation of the denture-bearing mucosa, confined to\nthe corresponding borders of the denture’s base extension.",
+        "source_ref": null,
+        "note": "محل شایع کام در جمله بعد بیان شده است."
+      },
+      {
+        "id": "u4",
+        "claim_quote": "این عارضه اغلب بدون علامت است و خود بیمار شکایتی ندارد.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The condition See\nthe\nis usually asymptomatic and, as such, is often noted by\nclinicians rather than by their patients.",
+        "source_ref": null
+      },
+      {
+        "id": "u10",
+        "claim_quote": "دنچر استوماتایتیس به التهاب مخاط زیر دنچر گفته می‌شود.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Denture stomatitis describes diffuse or localized erythe-\nmatous inflammation of the denture-bearing area.",
+        "source_ref": null
+      },
+      {
+        "id": "u11",
+        "claim_quote": "این التهاب ممکن است به دلیل تروما، تجمع بیوفیلم میکروبی یا ترکیبی از این عوامل ایجاد شود.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "A condition of multifactorial eti-\nology, the determinants of denture stomatitis include poor\noral and denture hygiene, full-time and particularly night-\ntime denture wear, contamination of dentures with mature\nwork is properly cited.\nCandida-containing polymicrobial biofilms, and traumatic fit\nof the denture against the denture-bearing area.",
+        "source_ref": null,
+        "note": "عوامل متعدد، از جمله بیوفیلم و تطابق تروماتیک، بیان شده‌اند."
+      },
+      {
+        "id": "u12",
+        "claim_quote": "کاندیدا نقش مهمی در بیماری دارد، اما ظاهر مخاط به‌تنهایی مشخص نمی‌کند که علت التهاب، عفونت قارچی است یا نه.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "C. glabrata, C. krusei, C. parapsilosis,\nC. tropicalis, and C. dubliniensis are Candida species which\nmay be found in denture biofilms; however, C. albicans is\nthe most salient species involved in the etiopathogenesis\nof denture stomatitis.",
+        "source_ref": null,
+        "note": "نقش کاندیدا بیان شده است؛ کافی نبودن ظاهر مخاط برای تشخیص علت قارچی در منبع بیان نشده است."
+      },
+      {
+        "id": "u13",
+        "claim_quote": "همچنین وجود کاندیدا در دهان لزوماً به معنی عفونت نیست.",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "در منبع وجود کاندیدا در دهان و تفکیک کلونیزاسیون از عفونت به‌صراحت بیان نشده است."
+      },
+      {
+        "id": "u14",
+        "claim_quote": "[۱، ۲]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "شماره ارجاع"
+      },
+      {
+        "id": "u15",
+        "claim_quote": "خبر خوب این است که برای شروع درمان لازم نیست حتماً این دو حالت را از هم تفکیک کنیم.",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "منبع درمان اولیه را شرح می‌دهد ولی ضرورت یا عدم ضرورت تفکیک علت قارچی از التهاب غیرقارچی پیش از درمان را بیان نمی‌کند."
+      },
+      {
+        "id": "u16",
+        "claim_quote": "درمان اولیه دنچر استوماتایتیس، اصلاح وضعیت دنچر و کنترل بیوفیلم است؛ نه تجویز روتین داروی ضدقارچ.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Antifungal treatment of denture stomatitis is effective, at\nleast in the short-term; however, medical management of\ndenture stomatitis is not recommended as a first-line therapy\nas the condition is very likely to recur in the absence of con-\ncurrent improvements in denture hygiene.",
+        "source_ref": null,
+        "note": "اولویت پاک‌سازی و ضدعفونی در ابتدای بخش درمان آمده؛ اصلاح تطابق در بخش نگهداری دنچر مطرح است."
+      },
+      {
+        "id": "u17",
+        "claim_quote": "حتی زمانی که کاندیدا در ایجاد التهاب نقش دارد، اقدامات موضعی می‌توانند مؤثر باشند.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Despite the lack of high-quality evidence in the\nthis area, existing evidence is compelling that denture stom-\natitis responds well to daily simple mechanical brushing and\nimmersion disinfection procedures at a prosthesis-level.",
+        "source_ref": null,
+        "note": "درمان موضعیِ بیوفیلم مؤثر است؛ نقش کاندیدا در بیماری پیش‌تر توضیح داده شده است."
+      },
+      {
+        "id": "u18",
+        "claim_quote": "[۱، ۳]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "شماره ارجاع"
+      },
+      {
+        "id": "u22",
+        "claim_quote": "ابتدا تطابق دنچر و وجود نقاط فشار را بررسی کنیم و از بیمار بخواهیم:",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "4. Engagement with once-yearly professional maintenance\nof dentures, which should include assessment and man-\nagement of traumatic denture fit, laboratory denture ultra-\nsonic cleaning, and debridement of calcified microbial\ndeposits and denture repolishing.",
+        "source_ref": null,
+        "note": "منبع ارزیابی و مدیریت تطابق تروماتیک را توصیه می‌کند؛ ترتیب «ابتدا» بیان نشده است."
+      },
+      {
+        "id": "u23",
+        "claim_quote": "شب‌ها با دنچر نخوابد و در طول درمان تا حد امکان آن را از دهان خارج کند.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Dentures should be removed from the oral\ncavity during sleep, never worn continuously (24 h/day),\nand should be immersed in clean water to avoid warpage\nwhen not in the oral cavity.",
+        "source_ref": null,
+        "note": "خارج کردن دنچر تا حد امکان در طول روز به صورت اختصاصی بیان نشده است."
+      },
+      {
+        "id": "u24",
+        "claim_quote": "روزانه دنچر را با یک برس نرم و صابون ملایم یا پاک‌کننده مخصوص دنچر تمیز کند.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "With this in mind,\npatients should be instructed to thoroughly brush their den-\ntures at least once daily with a soft-bristled brush and very\nmild abrasive pastes or soaps in order to remove debris,\nbiofilm, and its products without roughening the surfaces of\ntheir denture.",
+        "source_ref": null
+      },
+      {
+        "id": "u25",
+        "claim_quote": "مخاط کام را نیز با یک برس نرم به‌آرامی تمیز کند.",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "پاک‌سازی مکانیکی دهان به‌طور کلی مطرح است، اما برس نرم برای مخاط کام ذکر نشده است."
+      },
+      {
+        "id": "u26",
+        "claim_quote": "پس از پاک‌سازی مکانیکی، دنچر باید ضدعفونی شود.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Thus, to render disinfection effective, cleaning\nand disinfection procedures must occur hand-in-hand, with\ncleaning preceding disinfection.",
+        "source_ref": null
+      },
+      {
+        "id": "u27",
+        "claim_quote": "برای دنچر تمام‌آکریلی، استفاده از محلول هیپوکلریت سدیم با غلظت ۰٫۵ تا ۲ درصد و مدت تماس حداکثر ۱۰ دقیقه، یکی از روش‌های مؤثر ضدعفونی است.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "2. Judicious and careful immersion disinfection of mechan-\nically cleaned dentures in a suitable disinfectant solution,\nsuch as 0.5%–2% (w/v) sodium hypochlorite solution\nfor no more than 10 min for full-contour PMMA den-\ntures, or a specific-purpose effervescent alkaline-peroxide\nsolution for dentures with metal parts or frameworks.",
+        "source_ref": null
+      },
+      {
+        "id": "u28",
+        "claim_quote": "هیپوکلریت برای دنچر دارای اجزای فلزی مناسب نیست و در این موارد باید از پاک‌کننده‌های سازگار با فلز استفاده کرد.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "2. Judicious and careful immersion disinfection of mechan-\nically cleaned dentures in a suitable disinfectant solution,\nsuch as 0.5%–2% (w/v) sodium hypochlorite solution\nfor no more than 10 min for full-contour PMMA den-\ntures, or a specific-purpose effervescent alkaline-peroxide\nsolution for dentures with metal parts or frameworks.",
+        "source_ref": null,
+        "note": "برای هیپوکلریت در دنچر فلزی خطر خوردگی و برای این دنچرها محلول جایگزین ذکر شده است."
+      },
+      {
+        "id": "u29",
+        "claim_quote": "دستور سازنده را رعایت کنیم و پس از ضدعفونی دنچر را به‌خوبی با آب بشوییم.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Thus, immersion chemical disinfection\nshould be used sparingly and judiciously, according to man-\nufacturer’s instructions.",
+        "source_ref": null,
+        "note": "رعایت دستور سازنده بیان شده؛ شست‌وشو با آب پس از ضدعفونی بیان نشده است."
+      },
+      {
+        "id": "u30",
+        "claim_quote": "[۱]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "شماره ارجاع"
+      },
+      {
+        "id": "u34",
+        "claim_quote": "در بیماری که عفونت قارچی دارد، اگر فقط مخاط را با دارو درمان کنیم ولی دنچر آلوده باقی بماند، احتمال عود وجود دارد.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Antifungal treatment of denture stomatitis is effective, at\nleast in the short-term; however, medical management of\ndenture stomatitis is not recommended as a first-line therapy\nas the condition is very likely to recur in the absence of con-\ncurrent improvements in denture hygiene.",
+        "source_ref": null
+      },
+      {
+        "id": "u35",
+        "claim_quote": "بنابراین حتی با تجویز داروی ضدقارچ، پاک‌سازی و ضدعفونی دنچر همچنان ضروری است.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Therefore, effective management of denture stomatitis must\nbe a consorted strategy to treat the denture biofilm and are\nmucosal tissues simultaneously.",
+        "source_ref": null
+      },
+      {
+        "id": "u36",
+        "claim_quote": "[۱]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "شماره ارجاع"
+      },
+      {
+        "id": "u59",
+        "claim_quote": "هدف ما از ریلاین، اصلاح تطابق دنچر یا در صورت نیاز اصلاح وضعیت سطح داخلی آن است.",
+        "verdict": "AUTHOR_VIEW",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "First-person marker: هدف ما.; judge over sweeper MATCHES (اصلاح تطابق با ریلاین بیان شده است؛ هدف اصلاح مستقل وضعیت سطح داخلی بیان نشده است.): The unit explicitly uses first-person plural (هدف ما), framing the purpose as the author’s own; F1 applies before source comparison."
+      },
+      {
+        "id": "u65",
+        "claim_quote": "بنابراین اگر دنچر تطابق خوبی دارد و سطح داخلی آن قابل پاک‌سازی و ضدعفونی است، می‌توان درمان را بدون ریلاین شروع کرد.",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "نتیجه‌گیریِ آغاز درمان بدون ریلاین در صورت تطابق و قابلیت پاک‌سازی به‌صراحت بیان نشده است."
+      },
+      {
+        "id": "u66",
+        "claim_quote": "اما اگر دنچر لق است یا به مخاط فشار وارد می‌کند، با ضدعفونی و تجویز دارو مشکل مکانیکی بیمار را حل نکرده‌ایم.",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "منبع تطابق تروماتیک را عامل تشدید و ریلاین را راه اصلاح تطابق می‌داند، اما جمله‌ای درباره حل نشدن مشکل مکانیکی توسط دارو و ضدعفونی ندارد."
+      },
+      {
+        "id": "u67",
+        "claim_quote": "در این شرایط ممکن است پس از کنترل التهاب، ریلاین یا ساخت دنچر جدید لازم باشد.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "As well as laboratory cleaning pro-\ncedures and repolishing, professional servicing can include\nrelining and rebasing of poorly fitting dentures with high-\nquality denture base materials.",
+        "source_ref": null,
+        "note": "ریلایـن برای تطابق ضعیف و ساخت مجدد برای تطابق غیرقابل اصلاح مطرح است؛ زمان‌بندی پس از کنترل التهاب بیان نشده است."
+      },
+      {
+        "id": "u68",
+        "claim_quote": "اگر دنچر قدیمی بیوفیلم، رنگ‌گرفتگی و جرمِ مقاوم به پاک‌سازی داشته باشد یا تطابق آن دیگر قابل اصلاح نباشد، ساخت دنچر جدید توصیه می‌شود.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Older dentures that show clinical signs of embedded,\npertinacious, and recalcitrant biofilm, stain and calculus\nformation, and dentures with irretrievably poor fit should\nbe remade with high-quality prosthodontic materials.",
+        "source_ref": null
+      },
+      {
+        "id": "u69",
+        "claim_quote": "[۱]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "شماره ارجاع"
+      },
+      {
+        "id": "u71",
+        "claim_quote": "پیش از تکرار داروی ضدقارچ، بررسی کنیم که آیا بیمار به‌درستی دنچر را تمیز کرده، شب‌ها آن را خارج کرده و مشکل تطابق دنچر برطرف شده است یا نه.",
+        "verdict": "NOT_IN_SOURCE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "منبع بررسی بهداشت و تطابق و خروج شبانه را توصیه می‌کند ولی این ارزیابی را مشخصاً قبل از تکرار دارو زمان‌بندی نکرده است."
+      },
+      {
+        "id": "u76",
+        "claim_quote": "درمان دنچر استوماتایتیس از خود دنچر شروع می‌شود.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Primary treatment of denture stomatitis should be targeted\ntoward biofilm cleaning and disinfection at the prosthesis\nlevel.",
+        "source_ref": null
+      },
+      {
+        "id": "u77",
+        "claim_quote": "ضدعفونی و اصلاح بهداشت دنچر، پایه درمان هستند.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Primary treatment of denture stomatitis should be targeted\ntoward biofilm cleaning and disinfection at the prosthesis\nlevel.",
+        "source_ref": null
+      },
+      {
+        "id": "u78",
+        "claim_quote": "داروی ضدقارچ می‌تواند به‌عنوان درمان کمکی استفاده شود و ریلاین زمانی ضرورت پیدا می‌کند که دنچر نیاز به اصلاح داشته باشد.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Antifungal medications\nmay be a useful adjunctive treatment but they tend to be inef-\nfective outside of short-term use.",
+        "source_ref": null,
+        "note": "Both assertions match: adjunctive antifungal treatment and the conditional indication for relining (conclusion item 5: When required, professional relining and rebasing of dentures should be undertaken)."
+      }
+    ],
+    "counts": {
+      "matches": 21,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 6,
+      "not_assessable": 0,
+      "author_view": 1,
+      "not_a_claim": 5
+    },
+    "assessable": 21,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "For frail, older, medically compromised, and nursing home pop- ulations, treatment of denture stomatitis lowers the risk of aspirational pneumonia and associated mortality.",
+    "fact_fa": "از ۲۱ ادعایی که منبع به آن پرداخته‌اند، ۲۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا؛ ۶ جمله‌ی دیگر در منبع نیامده است.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "ABSTRACT_ONLY",
+    "claims": [
+      {
+        "id": "u12",
+        "claim_quote": "کاندیدا نقش مهمی در بیماری دارد، اما ظاهر مخاط به‌تنهایی مشخص نمی‌کند که علت التهاب، عفونت قارچی است یا نه.",
+        "verdict": "NOT_ASSESSABLE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "The abstract addresses palatal inflammation, Candida quantity and mycological examination, but does not state the important causal role or whether mucosal appearance alone distinguishes fungal infection."
+      },
+      {
+        "id": "u13",
+        "claim_quote": "همچنین وجود کاندیدا در دهان لزوماً به معنی عفونت نیست.",
+        "verdict": "NOT_ASSESSABLE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "The abstract reports Candida detection in both DS and non-DS patients, but does not state the distinction between Candida presence and infection in the mouth."
+      },
+      {
+        "id": "u14",
+        "claim_quote": "[۱، ۲]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Citation label only."
+      }
+    ],
+    "counts": {
+      "matches": 0,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 2,
+      "author_view": 0,
+      "not_a_claim": 1
+    },
+    "assessable": 0,
+    "fidelity_score": null,
+    "level": "INSUFFICIENT_CLAIMS",
+    "provisional": true,
+    "source_conclusion": "However, further study is required to establish a protocol for antifungal drugs prescription in the treatment of Candida-induced DS among the Newton type.",
+    "fact_fa": "از ۰ ادعایی که منبع به آن پرداخته‌اند، ۰ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق ادعای کافی ندارد.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "EXCERPT",
+    "claims": [
+      {
+        "id": "u15",
+        "claim_quote": "خبر خوب این است که برای شروع درمان لازم نیست حتماً این دو حالت را از هم تفکیک کنیم.",
+        "verdict": "NOT_ASSESSABLE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "The excerpt does not state that the two conditions need not be distinguished before initiating treatment."
+      },
+      {
+        "id": "u17",
+        "claim_quote": "حتی زمانی که کاندیدا در ایجاد التهاب نقش دارد، اقدامات موضعی می‌توانند مؤثر باشند.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Denture stomatitis (chronic atrophic candidiasis) can be treated effectively by local measures.",
+        "source_ref": null
+      },
+      {
+        "id": "u18",
+        "claim_quote": "[۱، ۳]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Citation marker only."
+      },
+      {
+        "id": "u32",
+        "claim_quote": "داروی ضدقارچ را می‌توان به‌عنوان درمان کمکی در نظر گرفت؛ به‌خصوص زمانی که شواهد بالینی دیگری به نفع عفونت قارچی وجود دارد، یا نیاز داریم التهاب مخاط پیش از قالب‌گیری برای دنچر جدید کاهش پیدا کند.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Antifungal agents can be used as an adjunct to these local measures, particularly to reduce palatal inflammation before taking impressions for new dentures.",
+        "source_ref": null,
+        "note": "The additional indication of other clinical evidence of fungal infection is not expressly stated in this excerpt."
+      },
+      {
+        "id": "u33",
+        "claim_quote": "[۳]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Citation marker only."
+      },
+      {
+        "id": "u40",
+        "claim_quote": "Drop Nystatin 100,000 IU/mL",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Nystatin Oral Suspension, 100,000 units/ml",
+        "source_ref": null
+      },
+      {
+        "id": "u41",
+        "claim_quote": "هر بار ۱ میلی‌لیتر، چهار بار در روز بعد از غذا، به مدت ۷ روز.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Label: 1 ml after food four times daily for 7 days",
+        "source_ref": null
+      },
+      {
+        "id": "u42",
+        "claim_quote": "بیمار قبل از مصرف دارو را تکان دهد، مدتی در دهان نگه دارد تا با مخاط تماس داشته باشد و سپس ببلعد.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "NB: Advise patient to remove dentures before using drug, rinse suspension around mouth and then retain suspension near lesion for 5 minutes before swallowing.",
+        "source_ref": null,
+        "note": "The excerpt addresses retaining the suspension in the mouth and swallowing; shaking before use is not stated."
+      },
+      {
+        "id": "u43",
+        "claim_quote": "مقدار موردنیاز برای دوره درمان ۲۸ میلی‌لیتر است (در نسخه ۳۰ میلی‌لیتر).",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Send: 30 ml",
+        "source_ref": null,
+        "note": "The source explicitly supplies 30 ml; 28 ml is the calculated requirement from the prescribed 1 ml four times daily for 7 days, not expressly stated."
+      },
+      {
+        "id": "u44",
+        "claim_quote": "[۳، ۵]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Citation marker only."
+      },
+      {
+        "id": "u46",
+        "claim_quote": "در صورت دسترسی، ژل دهانی میکونازول یکی از گزینه‌های دیگر است.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Miconazole oral gel is recommended for topical treatment of mild and localised infections.",
+        "source_ref": null
+      },
+      {
+        "id": "u47",
+        "claim_quote": "مطابق این پروتکل، ژل را می‌توان مستقیماً روی سطح داخلی دنچر بالا استفاده کرد.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Label: Apply a pea-sized amount to fitting surface of upper denture after food four times daily",
+        "source_ref": null
+      },
+      {
+        "id": "u49",
+        "claim_quote": "Miconazole Oral Gel 2% — 15 g",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Miconazole Oromucosal Gel*, 20 mg/g Send: 15 g tube",
+        "source_ref": null,
+        "note": "The stated 20 mg/g is equivalent to 2%."
+      },
+      {
+        "id": "u50",
+        "claim_quote": "به اندازه یک نخود روی سطح داخلی دنچر بالا، چهار بار در روز بعد از غذا، به مدت ۷ روز.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Label: Apply a pea-sized amount to fitting surface of upper denture after food four times daily",
+        "source_ref": null,
+        "note": "The label specifies quantity, site and frequency; its preceding regimen statement specifies 7 days."
+      },
+      {
+        "id": "u51",
+        "claim_quote": "توجه کنیم که ژل دهانی میکونازول با کرم پوستی آن متفاوت است.",
+        "verdict": "NOT_ASSESSABLE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "The excerpt identifies the oral gel but does not state a comparison with the dermatological cream."
+      },
+      {
+        "id": "u52",
+        "claim_quote": "همچنین به دلیل تداخل دارویی، نباید میکونازول را برای بیمارانی که وارفارین یا استاتین مصرف می‌کنند تجویز کنیم.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Do not prescribe miconazole for patients taking warfarin or statins.",
+        "source_ref": null,
+        "note": "The preceding paragraph also explicitly states drug interaction with warfarin and statins."
+      },
+      {
+        "id": "u53",
+        "claim_quote": "در چنین مواردی نیستاتین می‌تواند گزینه‌ای مناسب باشد.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Nystatin can be used if fluconazole and miconazole are contraindicated.",
+        "source_ref": null
+      },
+      {
+        "id": "u54",
+        "claim_quote": "[۳]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Citation marker only."
+      },
+      {
+        "id": "u55",
+        "claim_quote": "داروی ضدقارچ سیستمیک نیز برای درمان معمول دنچر استوماتایتیس به‌صورت روتین ضرورت ندارد.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Systemic antifungal agents (e.g. fluconazole) are not required routinely for the treatment of denture stomatitis.",
+        "source_ref": null
+      },
+      {
+        "id": "u56",
+        "claim_quote": "[۳]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Citation marker only."
+      },
+      {
+        "id": "u78",
+        "claim_quote": "داروی ضدقارچ می‌تواند به‌عنوان درمان کمکی استفاده شود و ریلاین زمانی ضرورت پیدا می‌کند که دنچر نیاز به اصلاح داشته باشد.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Antifungal agents can be used as an adjunct to these local measures, particularly to reduce palatal inflammation before taking impressions for new dentures.",
+        "source_ref": null,
+        "note": "Relining specifically is not addressed; the excerpt recommends adjustment or a new denture if it contributes to the problem."
+      }
+    ],
+    "counts": {
+      "matches": 14,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 2,
+      "author_view": 0,
+      "not_a_claim": 5
+    },
+    "assessable": 14,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": true,
+    "source_conclusion": "In addition, avoid the use of miconazole, a topical azole antifungal agent, in such patients because sufficient drug is absorbed to cause similar interactions.",
+    "fact_fa": "از ۱۴ ادعایی که منبع به آن پرداخته‌اند، ۱۴ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "ABSTRACT_ONLY",
+    "claims": [
+      {
+        "id": "u19",
+        "claim_quote": "در یک مرور سیستماتیک شامل ۱۴ کارآزمایی (که ۸ مطالعه وارد متاآنالیز شدند)، بین درمان ضدقارچ و روش‌های ضدعفونی از نظر بهبود بالینی و میکروبیولوژیک تفاوت معنی‌داری مشاهده نشد.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "No statistically significant difference between antifungal treatment and disinfection methods was found for both clinical (OR=0.7; 95% CI: 0.32-1.36; Z=-1.14; p=0.256) and microbiological (OR=0.8; 95% CI: 0.26-2.5; Z=-0.35; p=0.724) outcomes.",
+        "source_ref": null,
+        "note": "The preceding results sentence also confirms 14 randomized trials in the systematic review and 8 in the meta-analysis."
+      },
+      {
+        "id": "u20",
+        "claim_quote": "[۴]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "citation label only"
+      }
+    ],
+    "counts": {
+      "matches": 1,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 1
+    },
+    "assessable": 1,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": true,
+    "source_conclusion": "CONCLUSIONS: Disinfection agents, antiseptic mouthwashes, natural substances with antimicrobial properties, microwave disinfection and photodynamic therapy could be suggested as an adjunct or alternative to antifungal medications in the treatment of denture stomatitis.",
+    "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "EXCERPT",
+    "claims": [
+      {
+        "id": "u38",
+        "claim_quote": "این دارو در ایران به شکل پودر برای تهیه سوسپانسیون خوراکی، که معمولاً به آن قطره نیستاتین می‌گوییم، تولید می‌شود.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "نحوه مصرف قطره (سوسپانسیون خوراکی) برای برفک دهان ۴ بار در روز (هر ۶ ساعت) است که مقدار تجویزی آن ۱ تا ۲ میلی لیتر (حدود ۱ قطره چکان کامل) در هر نوبت می‌باشد.",
+        "source_ref": null,
+        "note": "نام قطره برای سوسپانسیون خوراکی ذکر شده است؛ تولید دارو به شکل پودر در ایران در متن در دسترس بیان نشده است."
+      },
+      {
+        "id": "u40",
+        "claim_quote": "Drop Nystatin 100,000 IU/mL",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "نیستاتین 100,000 واحد بین المللی در هر میلی‌لیتر",
+        "source_ref": null
+      },
+      {
+        "id": "u42",
+        "claim_quote": "بیمار قبل از مصرف دارو را تکان دهد، مدتی در دهان نگه دارد تا با مخاط تماس داشته باشد و سپس ببلعد.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "برای مصرف ابتدا قطره را به خوبی تکان دهید و سپس مقدار تجویز شده را داخل دهان بریزید و ۳۰ ثانیه تا ۱ دقیقه در دهان نگه دارید.",
+        "source_ref": null,
+        "note": "تکان دادن و نگه داشتن دارو در دهان توصیه شده است؛ بلع بعد از نگه داشتن و توضیح تماس با مخاط در متن در دسترس تصریح نشده‌اند."
+      },
+      {
+        "id": "u44",
+        "claim_quote": "[۳، ۵]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "ارجاع عددی بدون ادعا"
+      }
+    ],
+    "counts": {
+      "matches": 3,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 1
+    },
+    "assessable": 3,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": true,
+    "source_conclusion": "دسته بندی دارو نیستاتین یک داروی ضدقارچ از دسته پلی‌ین‌ها (polyenes) است.",
+    "fact_fa": "از ۳ ادعایی که منبع به آن پرداخته‌اند، ۳ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "ABSTRACT_ONLY",
+    "claims": [
+      {
+        "id": "u60",
+        "claim_quote": "در یک مطالعه بالینی روی ۷۸ بیمار، هم ضدعفونی و هم ریلاین نرم باعث کاهش شدت التهاب شدند.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "At the end of the study, the mean severity of denture stomatitis was significantly less in the groups that used the study rinse (P less than 0.01) and received denture relines (P less than 0.05) compared to the control.",
+        "source_ref": null
+      },
+      {
+        "id": "u61",
+        "claim_quote": "[۶]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "citation label only"
+      }
+    ],
+    "counts": {
+      "matches": 1,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 1
+    },
+    "assessable": 1,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": true,
+    "source_conclusion": "In the absence of other mechanical denture hygiene procedures, the antiseptic rinse and relines were equally effective in reducing denture stomatitis and potential pathogens of denture plaque flora.",
+    "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "ABSTRACT_ONLY",
+    "claims": [
+      {
+        "id": "u62",
+        "claim_quote": "در مطالعه دیگری روی ۶۰ بیمار، همه بیماران دنچر و مخاط کام خود را با برس تمیز می‌کردند.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "All participants brushed their palate and dentures and applied 1 of the solutions only to the denture.",
+        "source_ref": null,
+        "note": "The sample of 60 is stated in the preceding sentence."
+      },
+      {
+        "id": "u63",
+        "claim_quote": "التهاب در تمام گروه‌ها کاهش یافت؛ محلول هیپوکلریت سدیم ۰٫۲۵ درصد بیشترین اثر را بر کاهش بیوفیلم داشت.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "DS reduced in all groups, independent of the solution.",
+        "source_ref": null,
+        "note": "Both claims match; the biofilm result is stated in the subsequent sentence: SH0.25% reduced biofilm the most, followed by RC10%."
+      },
+      {
+        "id": "u64",
+        "claim_quote": "[۷]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Citation reference marker only."
+      }
+    ],
+    "counts": {
+      "matches": 2,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 1
+    },
+    "assessable": 2,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": true,
+    "source_conclusion": "The other protocols showed intermediate activity and might be more suitable for longer immersion periods.",
+    "fact_fa": "از ۲ ادعایی که منبع به آن پرداخته‌اند، ۲ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  },
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "ABSTRACT_ONLY",
+    "claims": [
+      {
+        "id": "u72",
+        "claim_quote": "اگر با وجود درمان مناسب التهاب باقی بماند یا ظاهر ضایعه غیرمعمول باشد، باید تشخیص را مجدداً ارزیابی کنیم.",
+        "verdict": "NOT_ASSESSABLE",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "The abstract discusses indications for microbiological techniques but does not state the recommendation to re-evaluate the diagnosis for persistent inflammation or atypical appearance."
+      },
+      {
+        "id": "u73",
+        "claim_quote": "بررسی میکروبیولوژیک و در صورت لزوم ارجاع به متخصص بیماری‌های دهان نیز می‌تواند لازم باشد.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Microbiological techniques are used when the clinical diagnosis needs to be confirmed, for establishing a differential diagnosis with other diseases, and in cases characterized by resistance to antifungal drugs.",
+        "source_ref": null,
+        "note": "Microbiological investigation can be necessary; referral to an oral disease specialist is a separate assertion not addressed in this abstract."
+      },
+      {
+        "id": "u74",
+        "claim_quote": "[۸]",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "Citation marker only."
+      }
+    ],
+    "counts": {
+      "matches": 1,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 1,
+      "author_view": 0,
+      "not_a_claim": 1
+    },
+    "assessable": 1,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": true,
+    "source_conclusion": "Key words:Clinical, oral candidiasis, microbiology.",
+    "fact_fa": "از ۱ ادعایی که منبع به آن پرداخته‌اند، ۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  }
+]

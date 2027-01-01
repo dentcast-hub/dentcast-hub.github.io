@@ -1,0 +1,207 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "sharehub",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "درمان دنچر استوماتیت؛ ضدعفونی، نیستاتین و ریلاین دنچر",
+  "from": "02-عنوان-کپشن.md:2"
+ },
+ "caption_fa": {
+  "value": "راهنمای بالینی درمان دنچر استوماتایتیس (Denture Stomatitis): کنترل بیوفیلم و ضدعفونی دنچر، زمان تجویز ضدقارچ و نسخه‌نویسی نیستاتین و میکونازول، و اندیکاسیون ریلاین.",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [],
+  "from": "03-تصاویر: no image files"
+ },
+ "credit": {
+  "value": {
+   "mode": "references",
+   "items": [
+    {
+     "label_fa": "[1] McReynolds et al. Denture stomatitis – An interdisciplinary clinical review. J Prosthodont, 2023",
+     "label_en": null,
+     "href": "https://doi.org/10.1111/jopr.13687",
+     "from": "04-منبع/منابع.md:16"
+    },
+    {
+     "label_fa": "[2] Palatal Inflammation and the Presence of Candida in Denture-Wearing Patients, 2021",
+     "label_en": null,
+     "href": "https://pubmed.ncbi.nlm.nih.gov/34268189/",
+     "from": "04-منبع/منابع.md:17"
+    },
+    {
+     "label_fa": "[3] SDCEP – Drug Prescribing for Dentistry: Denture stomatitis (Nystatin and Miconazole)",
+     "label_en": null,
+     "href": "https://sdcepdentalprescribing.nhs.scot/guidance/fungal-infections/denture-stomatitis/",
+     "from": "04-منبع/منابع.md:18"
+    },
+    {
+     "label_fa": "[3a] SDCEP – Nystatin",
+     "label_en": null,
+     "href": "https://sdcepdentalprescribing.nhs.scot/guidance/fungal-infections/denture-stomatitis/nystatin/",
+     "from": "04-منبع/منابع.md:19"
+    },
+    {
+     "label_fa": "[3b] SDCEP – Miconazole",
+     "label_en": null,
+     "href": "https://sdcepdentalprescribing.nhs.scot/guidance/fungal-infections/denture-stomatitis/miconazole/",
+     "from": "04-منبع/منابع.md:20"
+    },
+    {
+     "label_fa": "[3c] SDCEP – Fungal infections (drug interactions)",
+     "label_en": null,
+     "href": "https://sdcepdentalprescribing.nhs.scot/guidance/fungal-infections/",
+     "from": "04-منبع/منابع.md:21"
+    },
+    {
+     "label_fa": "[4] Linking evidence to treatment for denture stomatitis: A meta-analysis of randomized controlled trials",
+     "label_en": null,
+     "href": "https://pubmed.ncbi.nlm.nih.gov/24316341/",
+     "from": "04-منبع/منابع.md:22"
+    },
+    {
+     "label_fa": "[5] اطلاعات فرآورده نیستاتین، داروسازی کیمیا کالای رازی",
+     "label_en": null,
+     "href": "https://kimiakalarazi.com/nistatin/",
+     "from": "04-منبع/منابع.md:23"
+    },
+    {
+     "label_fa": "[6] DePaola et al. Clinical and microbial evaluation of treatment regimens to reduce denture stomatitis, 1990",
+     "label_en": null,
+     "href": "https://pubmed.ncbi.nlm.nih.gov/2088373/",
+     "from": "04-منبع/منابع.md:24"
+    },
+    {
+     "label_fa": "[7] Badaró et al. The effects of three disinfection protocols on Candida spp., denture stomatitis, and biofilm, 2020",
+     "label_en": null,
+     "href": "https://pubmed.ncbi.nlm.nih.gov/31955835/",
+     "from": "04-منبع/منابع.md:25"
+    },
+    {
+     "label_fa": "[8] Clinical and microbiological diagnosis of oral candidiasis",
+     "label_en": null,
+     "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3892259/",
+     "from": "04-منبع/منابع.md:26"
+    }
+   ]
+  },
+  "from": "04-منبع/منابع.md:12"
+ },
+ "catalog": {
+  "value": [
+   {
+    "doi": "10.1111/jopr.13687",
+    "link_existing": true
+   }
+  ],
+  "from": "04-منبع/کاتالوگ.json"
+ },
+ "landing_credit": {
+  "value": null,
+  "from": "default: the founder"
+ },
+ "landing_paper": {
+  "value": null,
+  "from": "07-ورودی‌ها.md: no paper-abstract line, an ordinary review row"
+ },
+ "hashtags": {
+  "value": [
+   "#مرور_منابع",
+   "#پروتز_متحرک",
+   "#تداخل_دارویی",
+   "#داروشناسی",
+   "#تصمیم_درمانی",
+   "#درمان_بیش_از_حد"
+  ],
+  "from": "07-ورودی‌ها.md:13"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "removable-pros",
+   "subtopic": "complete-dentures",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:8"
+ },
+ "pulse": {
+  "value": {
+   "text": "مطالب شیرهاب: «درمان دنچر استوماتیت؛ ضدعفونی، نیستاتین و ریلاین دنچر» منتشر شد",
+   "link_phrase": "درمان دنچر استوماتیت؛ ضدعفونی، نیستاتین و ریلاین دنچر"
+  },
+  "from": "07-ورودی‌ها.md:19"
+ },
+ "keywords": {
+  "value": [
+   "درمان دنچر استوماتیت",
+   "دنچر استوماتایتیس",
+   "Denture stomatitis",
+   "التهاب مخاط کام",
+   "کاندیدا",
+   "بیوفیلم دنچر",
+   "ضدعفونی دنچر",
+   "هیپوکلریت سدیم",
+   "نیستاتین",
+   "ژل میکونازول",
+   "نسخه نویسی نیستاتین",
+   "تداخل دارویی میکونازول با وارفارین و استاتین",
+   "ریلاین دنچر",
+   "تطابق دنچر",
+   "عود دنچر استوماتیت"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [],
+  "from": "11-لینک‌های-گلاسری.md:9"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "/sharehub/share-70.html",
+    "label": "مشکلات پس از تحویل دنچر",
+    "from": "11-لینک‌های-گلاسری.md:17"
+   },
+   {
+    "href": "/chairside/chairside-74.html",
+    "label": "علت از جا درآمدن دنچر هنگام غذا خوردن",
+    "from": "11-لینک‌های-گلاسری.md:18"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:15"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}
