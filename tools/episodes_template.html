@@ -193,56 +193,6 @@ body.search-open #page-content{
   .hero-stat .k{ margin-top:0.625rem; font-size:.72rem; }
 }
 
-/* FEATURED */
-.dc-featured .featured-label{
-  margin-bottom:0.75rem;
-}
-.featured-card{
-  display:block; background:var(--card-bg);
-  border:1px solid var(--card-border);
-  border-radius:var(--r-xl);
-  padding:0.25rem 0.375rem;
-  box-shadow:var(--card-sh);
-  transition:transform var(--tr), box-shadow var(--tr2), border-color var(--tr);
-  position:relative; overflow:hidden;
-}
-.featured-card:hover{
-  transform:translateY(-1px);
-  box-shadow:var(--card-sh2);
-  border-color:rgba(var(--pr-rgb),.20);
-}
-.featured-num{
-  display:inline-flex; align-items:baseline; gap:0.25rem;
-  font-size:.78rem; color:var(--ac); font-weight:700;
-  letter-spacing:.2px; margin-bottom:0.75rem;
-}
-.featured-num .hash{ color:var(--txt3); font-weight:500; }
-.featured-title{
-  font-size:1.25rem; font-weight:800; line-height:1.55;
-  color:var(--txt); letter-spacing:-.2px; margin-bottom:0.75rem;
-}
-@media (min-width:720px){ .featured-title{ font-size:1.4rem; line-height:1.5; } }
-.featured-excerpt{
-  font-size:.79rem; color:var(--txt2); line-height:1.7; margin-bottom:1.125rem;
-  display:-webkit-box;
-  -webkit-line-clamp:2;
-  -webkit-box-orient:vertical;
-  overflow:hidden;
-  text-overflow:ellipsis;
-  line-clamp:2;
-}
-.featured-meta{
-  display:flex; flex-wrap:wrap; align-items:center; gap:0.625rem 0.875rem;
-  font-size:.78rem; color:var(--txt3);
-  padding-top:0.875rem; border-top:1px solid var(--border2);
-}
-.featured-meta .dot{ width:0.1875rem; height:0.1875rem; border-radius:50%; background:var(--txt3); opacity:.55; display:inline-block; }
-.featured-meta .more{
-  margin-inline-start:auto; color:var(--ac); font-weight:700; font-size:.82rem;
-  display:inline-flex; align-items:center; gap:0.25rem;
-}
-.featured-meta .more svg{ width:.95em; height:.95em; transform:scaleX(-1); }
-
 /* LISTEN */
 .dc-listen .section-head{ display:flex; align-items:baseline; gap:0.625rem; margin-bottom:0.875rem; flex-wrap:wrap; }
 .section-title{ font-size:1.02rem; font-weight:700; color:var(--txt); letter-spacing:-.1px; }
@@ -629,7 +579,7 @@ body.search-open #page-content{
 /* =====================================================
    EPISODES REDESIGN — 2026-06-11
    Same minimal-white language as the homepage: compact
-   stat chips, home-style featured card, signature
+   stat chips, signature
    section labels, quiet ad row, calm logo-less archive
    rows with 2-line clamped captions (full text stays in
    the DOM for SEO — the clamp is purely visual).
@@ -652,26 +602,7 @@ body.search-open #page-content{
   border-right:4px solid var(--ac);
   padding-right:0.625rem;
   font-size:.95rem; font-weight:800; color:var(--txt);
-}
-.featured-label{
-  border-right:4px solid var(--ac); padding-right:0.625rem;
-  font-size:.95rem; font-weight:800; color:var(--txt);
-}
-
-/* featured — home-hero look */
-.featured-card{
-  display:flex; align-items:center; gap:0.875rem;
-  background:var(--card-bg); border:1px solid var(--card-border);
-  border-radius:1.375rem; box-shadow:var(--card-sh); padding:1.125rem;
-}
-.featured-cover{
-  width:4.5rem; height:4.5rem; border-radius:0.875rem; flex-shrink:0;
-  object-fit:cover; object-position:left center;
-  border:1px solid var(--border2);
-}
-.featured-body{ flex:1; min-width:0; }
-
-/* archive rows — logo-less, calm, number as a chip */
+}/* archive rows — logo-less, calm, number as a chip */
 .episode-item{ gap:0.75rem; }
 .episode-item .ep-num{
   display:inline-flex; align-items:center; justify-content:center;
@@ -689,21 +620,14 @@ body.search-open #page-content{
 .archive-sort, .ep-more{
   border-radius:62.4375rem;
 }
-/* CLEAN SKIN (2026-11-12, the home page's language): appearance only. The
-   featured episode is one flat tile like the home page's latest episode;
-   stat chips, the sort pill, the secondary player button and «more» are
-   flat tiles without outlines; no shadows on them. The players stay the
-   hairline rows dc-theme.css already makes them. */
-html body:not(:has(main.article-content-wrap)):has(#episodeList) .featured-card,
-html body:not(:has(main.article-content-wrap)):has(#episodeList) .featured-card:hover{ background:var(--surface2); border-color:transparent; box-shadow:none; transform:none; }
-html body:not(:has(main.article-content-wrap)):has(#episodeList) .featured-cover{ border-color:transparent; }
+/* CLEAN SKIN: stat chips, sort, secondary player and «more» stay flat. */
 html body:not(:has(main.article-content-wrap)):has(#episodeList) .stat-chip{ background:var(--surface2); border-color:transparent; }
 html body:not(:has(main.article-content-wrap)):has(#episodeList) #acast-btn.capsule-btn{ background:var(--surface2); border-color:transparent; }
 html body:not(:has(main.article-content-wrap)):has(#episodeList) .archive-sort{ background:var(--surface2); border-color:transparent; }
 html body:not(:has(main.article-content-wrap)):has(#episodeList) .archive-sort-ico-wrap{ box-shadow:none; }
 html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more{ background:var(--surface2); border-color:transparent; }
 html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{ box-shadow:none; transform:none; }
-/* Compact, task-first episodes hub. Keep featured/Spot anchor adjacent. */
+/* Compact, task-first episodes hub. Spot uses its existing before-archive anchor. */
 #page-content .wrap > .nav-back{ margin:0 0 .4rem; }
 #page-content .wrap > .section{ margin-top:1.35rem; }
 #page-content .wrap > .dc-hero{ padding:0; margin-top:.3rem; }
@@ -730,13 +654,6 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
 @media(prefers-reduced-motion:reduce){ .player-disclosure .player-disclosure-chevron{ transition:none; } }
 .episode-search svg{ width:1.1rem; height:1.1rem; flex:none; }
 .episode-search:focus-within{ outline:2px solid var(--ac); outline-offset:2px; }
-#page-content .dc-featured .featured-label{ margin-bottom:.4rem; font-size:.85rem; }
-#page-content .featured-card{ gap:.65rem; padding:.65rem .75rem; border-radius:.9rem; }
-#page-content .featured-cover{ width:3rem; height:3rem; border-radius:.6rem; }
-#page-content .featured-num{ margin-bottom:.15rem; }
-#page-content .featured-title{ display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; font-size:1rem; line-height:1.45; margin:0; }
-#page-content .featured-excerpt{ display:none; }
-#page-content .featured-meta{ border:0; padding:0; margin-top:.3rem; font-size:.7rem; }
 #archiveTitle,#listenTitle{ scroll-margin-top:5rem; }
 #page-content .archive-head{ align-items:center; margin-bottom:.65rem; }
 .episode-search{ display:flex; align-items:center; gap:.55rem; background:var(--surface2); border:1px solid var(--border); padding:0 .75rem; border-radius:.85rem; margin-bottom:.65rem; color:var(--txt2); }
@@ -750,7 +667,6 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
 #page-content .episode-item .ep-tags{ display:none; }
 @media(max-width:480px){
   #page-content .dc-hero .hero-lede{ font-size:.78rem; }
-  #page-content .featured-meta .featured-date,#page-content .featured-meta .dot{ display:none; }
   #page-content .episode-item .ep-content{ gap:.5rem; grid-template-columns:2.6rem minmax(0,1fr) auto; }
   #page-content .episode-item .ep-num{ min-width:0; padding:.2rem .25rem; }
 }
@@ -984,30 +900,6 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
 
       </div>
       </details>
-    </section>
-
-    <!-- ============================================================
-         SECTION 3 — FEATURED / RECOMMENDED EPISODE
-         Skeleton only; populated client-side (see FEATURED_RANDOM_JS).
-    ============================================================ -->
-    <section class="section dc-featured" aria-labelledby="featuredLabel">
-      <div class="featured-label" id="featuredLabel">اپیزود پیشنهادی</div>
-      <a class="featured-card" id="featured-episode" href="#" data-state="loading" aria-busy="true" aria-label="اپیزود پیشنهادی">
-        <img class="featured-cover" src="/dentcast-cover.webp" alt="" width="72" height="72" loading="lazy" decoding="async">
-        <div class="featured-body">
-        <div class="featured-num"><span class="hash">اپیزود</span> <span class="featured-num-val">—</span></div>
-        <div class="featured-title">در حال بارگذاری اپیزود پیشنهادی...</div>
-        <p class="featured-excerpt"></p>
-        <div class="featured-meta">
-          <span class="featured-duration"></span>
-          <span class="dot"></span>
-          <span class="featured-date"></span>
-          <span class="more">ادامه
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
-          </span>
-        </div>
-        </div>
-      </a>
     </section>
 
     <!-- ============================================================
@@ -1335,73 +1227,6 @@ html body:not(:has(main.article-content-wrap)):has(#episodeList) .ep-more:hover{
     io.observe(statWrap);
   }
 
-})();
-</script>
-
-<!-- Recommended episode — weighted-random client-side pick -->
-<script>
-(function(){
-  var card = document.getElementById('featured-episode');
-  if (!card) return;
-
-  fetch('/dentcast.json', { cache: 'no-store' })
-    .then(function(r){ return r.json(); })
-    .then(function(eps){
-      if (!Array.isArray(eps) || eps.length === 0) return;
-
-      var integers = [];
-      var decimals = [];
-      eps.forEach(function(ep){
-        var n = String(ep.episode || '').trim();
-        if (n.indexOf('.') === -1) integers.push(ep);
-        else decimals.push(ep);
-      });
-
-      var pool;
-      var roll = Math.random();
-      if (roll < 0.8 && integers.length > 0) pool = integers;
-      else if (decimals.length > 0) pool = decimals;
-      else pool = integers.length > 0 ? integers : eps;
-
-      var pick = pool[Math.floor(Math.random() * pool.length)];
-      if (!pick) return;
-
-      var tmp = document.createElement('div');
-      tmp.innerHTML = pick.description || '';
-      var text = (tmp.textContent || '').trim();
-      var excerpt = text.length > 170 ? text.slice(0, 170).trim() + '\u2026' : text;
-
-      var title = (pick.title || '').replace(/^\s*[\d.]+\s*[-\u2013]\s*/, '');
-
-      var faDigits = ['\u06f0','\u06f1','\u06f2','\u06f3','\u06f4','\u06f5','\u06f6','\u06f7','\u06f8','\u06f9'];
-      var epNumFa = String(pick.episode).replace(/\d/g, function(d){ return faDigits[+d]; });
-
-      var dateStr = '';
-      if (pick.published) {
-        try {
-          var d = new Date(pick.published);
-          if (!isNaN(d.getTime())) {
-            dateStr = new Intl.DateTimeFormat('fa-IR-u-ca-persian',
-              { year:'numeric', month:'long', day:'numeric' }).format(d);
-          }
-        } catch (e) {}
-      }
-
-      card.href = pick.page_url || '#';
-      var setText = function(sel, val){
-        var el = card.querySelector(sel);
-        if (el != null) el.textContent = val;
-      };
-      setText('.featured-num-val', epNumFa);
-      setText('.featured-title', title);
-      setText('.featured-excerpt', excerpt);
-      setText('.featured-duration', pick.duration || '');
-      setText('.featured-date', dateStr);
-
-      card.setAttribute('data-state', 'ready');
-      card.removeAttribute('aria-busy');
-    })
-    .catch(function(){});
 })();
 </script>
 
