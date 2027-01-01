@@ -1909,7 +1909,7 @@
   },
   {
     "episode": "163",
-    "title": "163- Food Impaction in Dentistry: Revisited",
+    "title": "163- Food Impaction in Dentistry: Revisited :part1",
     "description": "<p>چرا حتی وقتی کانتکت بسته اس،food impaction داریم؟</p><p>در این قسمت دنت‌کست سراغ یک مقاله مروری از سال ۲۰۲۳ رفتیم که با بررسی ۷۲ مطالعه، علت‌های مختلف فود ایمپکشن و روش‌های درمان اون رو مرور کرده.</p><p>از باز شدن کانتکت و حرکت دندان‌ها گرفته تا نقش اکلوژن، مورفولوژی ترمیم‌ها و وضعیت پاپیلا.</p><p>نکته اصلی اینه که فود ایمپکشن همیشه به معنی باز بودن کانتکت نیست و برای درمان درست، اول باید علت واقعی اون رو پیدا کنیم.</p><hr><p style=\"color:grey; font-size:0.75em;\"> Hosted on Acast. See <a style=\"color:grey;\" target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://acast.com/privacy\">acast.com/privacy</a> for more information.</p>",
     "duration": "25:11",
     "audio_url": "https://episodes.s3.ir-central1.arvanstorage.ir/dentcast163%20.mp3?versionId=",
@@ -1924,5 +1924,14 @@
     "audio_url": "https://episodes.s3.ir-central1.arvanstorage.ir/dentcast164%20.mp3?versionId=",
     "page_url": "/episodes/episode-164.html",
     "published": "Fri, 27 Nov 2026 10:00:00 GMT"
+  },
+  {
+    "episode": "165",
+    "title": "165- Food Impaction in Dentistry: Revisited :part3",
+    "description": "<p>گیر غذایی در دندانپزشکی | قسمت سوم</p><p>در سومین و آخرین قسمت از بررسی مقاله Food Impaction in Dentistry، سراغ روش‌های درمان گیر غذایی می‌ریم؛ مشکلی که تشخیص علت و انتخاب درمان مناسب برای اون، همیشه به سادگی چیزی که به نظر می‌رسه نیست.</p><p>در این قسمت، ضمن مرور توصیه‌های مقاله، بعضی از اون‌ها رو از دیدگاه کلینیکی هم بررسی و نقد می‌کنیم.</p><hr><p style=\"color:grey; font-size:0.75em;\"> Hosted on Acast. See <a style=\"color:grey;\" target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://acast.com/privacy\">acast.com/privacy</a> for more information.</p>",
+    "duration": "27:03",
+    "audio_url": "https://episodes.s3.ir-central1.arvanstorage.ir/dentcast165%20.mp3?versionId=",
+    "page_url": "/episodes/episode-165.html",
+    "published": "Fri, 01 Jan 2027 10:00:00 GMT"
   }
 ]

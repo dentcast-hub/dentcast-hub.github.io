@@ -18453,7 +18453,7 @@
   {
     "type": "dentcast",
     "episode": "163",
-    "title": "Food Impaction in Dentistry: Revisited",
+    "title": "Food Impaction in Dentistry: Revisited :part1",
     "caption": "چرا حتی وقتی کانتکت بسته اس،food impaction داریم؟\n\nدر این قسمت دنت‌کست سراغ یک مقاله مروری از سال ۲۰۲۳ رفتیم که با بررسی ۷۲ مطالعه، علت‌های مختلف فود ایمپکشن و روش‌های درمان اون رو مرور کرده.\n\nاز باز شدن کانتکت و حرکت دندان‌ها گرفته تا نقش اکلوژن، مورفولوژی ترمیم‌ها و وضعیت پاپیلا.\n\nنکته اصلی اینه که فود ایمپکشن همیشه به معنی باز بودن کانتکت نیست و برای درمان درست، اول باید علت واقعی اون رو پیدا کنیم.",
     "hashtags": [
       "#دنتکست",
@@ -22026,6 +22026,36 @@
       "primary": "fixed-pros",
       "secondary": [],
       "subtopic": "post-and-core"
+    }
+  },
+  {
+    "type": "dentcast",
+    "episode": "165",
+    "title": "Food Impaction in Dentistry: Revisited :part3",
+    "caption": "گیر غذایی در دندانپزشکی | قسمت سوم\n\nدر سومین و آخرین قسمت از بررسی مقاله Food Impaction in Dentistry، سراغ روش‌های درمان گیر غذایی می‌ریم؛ مشکلی که تشخیص علت و انتخاب درمان مناسب برای اون، همیشه به سادگی چیزی که به نظر می‌رسه نیست.\n\nدر این قسمت، ضمن مرور توصیه‌های مقاله، بعضی از اون‌ها رو از دیدگاه کلینیکی هم بررسی و نقد می‌کنیم.",
+    "hashtags": [
+      "#دنتکست",
+      "#گیر_غذایی",
+      "#تشخیص_افتراقی",
+      "#بستن_کانتکت",
+      "#کانتکت_پروگزیمال",
+      "#کانتور_ترمیم",
+      "#پاپیلا",
+      "#تنظیم_اکلوژن"
+    ],
+    "keywords": [
+      "Food Impaction Treatment",
+      "Occlusal Adjustment",
+      "Interproximal Contact",
+      "Interdental Papilla Reconstruction",
+      "Restoration Contour"
+    ],
+    "audio_url": "https://episodes.s3.ir-central1.arvanstorage.ir/dentcast165%20.mp3?versionId=",
+    "page_url": "/episodes/episode-165.html",
+    "pillar": {
+      "primary": "treatment-planning",
+      "secondary": [],
+      "subtopic": "comprehensive-diagnosis"
     }
   }
 ]
