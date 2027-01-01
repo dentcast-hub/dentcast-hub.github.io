@@ -1688,5 +1688,33 @@
       "unassigned": [],
       "dropped": []
     }
+  },
+  "sharehub/share-89": {
+    "queue_ref": "queue/85-sharehub-rubber-dam-post-space",
+    "record_sha256": "61af7a03fa56bac27fee3f6e6e96018f5178abb33d3c20c0e397f12daab600da",
+    "installed_at": "2027-01-01",
+    "approval": {
+      "status": "confirmed",
+      "decision": "DES و Fidelity مطلب «آماده»ی صف همان‌طور که بنیان‌گذار تأیید کرده ثبت می‌شود و مانع انتشار نیست (queue-maintainer.md «DES و Fidelity صف»)",
+      "evidence": [
+        "queue-maintainer.md «DES و Fidelity صف»"
+      ]
+    },
+    "sync": {
+      "text_synced": [],
+      "added": [],
+      "unassigned": [
+        "u1",
+        "u5",
+        "u6",
+        "u9",
+        "u10",
+        "u18",
+        "u19",
+        "u26",
+        "u30"
+      ],
+      "dropped": []
+    }
   }
 }

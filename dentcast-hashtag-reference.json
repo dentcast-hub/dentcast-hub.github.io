@@ -540,6 +540,107 @@
    ]
   },
   {
+   "key": "مرور_منابع",
+   "tag": "#مرور_منابع",
+   "domain": "brand",
+   "words": 2,
+   "definition": "نام بخش مرور منابع (پیش‌تر Share Hub / شیرهاب) — خوانش دنت‌کست از یک یا چند مقاله، همیشه با ذکر منبع.",
+   "use_when": "روی هر مدخل مرور منابع (پوشهٔ sharehub/)، و هیچ‌جای دیگر.",
+   "aliases": [
+    "share hub",
+    "share_hub",
+    "شیرهاب",
+    "شر هاب"
+   ],
+   "variants": [
+    "#Share_Hub"
+   ],
+   "co_tags": [],
+   "count": 80,
+   "content_ids": [
+    "sharehub/share-1",
+    "sharehub/share-2",
+    "sharehub/share-3",
+    "sharehub/share-4",
+    "sharehub/share-5",
+    "sharehub/share-6",
+    "sharehub/share-7",
+    "sharehub/share-8",
+    "sharehub/share-9",
+    "sharehub/share-10",
+    "sharehub/share-11",
+    "sharehub/share-12",
+    "sharehub/share-13",
+    "sharehub/share-14",
+    "sharehub/share-15",
+    "sharehub/share-16",
+    "sharehub/share-17",
+    "sharehub/share-18",
+    "sharehub/share-19",
+    "sharehub/share-20",
+    "sharehub/share-21",
+    "sharehub/share-22",
+    "sharehub/share-23",
+    "sharehub/share-24",
+    "sharehub/share-25",
+    "sharehub/share-26",
+    "sharehub/share-27",
+    "sharehub/share-28",
+    "sharehub/share-29",
+    "sharehub/share-30",
+    "sharehub/share-31",
+    "sharehub/share-32",
+    "sharehub/share-33",
+    "sharehub/share-34",
+    "sharehub/share-35",
+    "sharehub/share-36",
+    "sharehub/share-38",
+    "sharehub/share-39",
+    "sharehub/share-40",
+    "sharehub/share-41",
+    "sharehub/share-42",
+    "sharehub/share-43",
+    "sharehub/share-44",
+    "sharehub/share-45",
+    "sharehub/share-46",
+    "sharehub/share-47",
+    "sharehub/share-51",
+    "sharehub/share-52",
+    "sharehub/share-55",
+    "sharehub/share-58",
+    "sharehub/share-59",
+    "sharehub/share-60",
+    "sharehub/share-62",
+    "sharehub/share-63",
+    "sharehub/share-64",
+    "sharehub/share-65",
+    "sharehub/share-66",
+    "sharehub/share-67",
+    "sharehub/share-68",
+    "sharehub/share-69",
+    "sharehub/share-70",
+    "sharehub/share-71",
+    "sharehub/share-72",
+    "sharehub/share-73",
+    "sharehub/share-74",
+    "sharehub/share-75",
+    "sharehub/share-76",
+    "sharehub/share-77",
+    "sharehub/share-78",
+    "sharehub/share-79",
+    "sharehub/share-80",
+    "sharehub/share-81",
+    "sharehub/share-82",
+    "sharehub/share-83",
+    "sharehub/share-84",
+    "sharehub/share-85",
+    "sharehub/share-86",
+    "sharehub/share-87",
+    "sharehub/share-88",
+    "sharehub/share-89"
+   ]
+  },
+  {
    "key": "ویزیت",
    "tag": "#ویزیت",
    "domain": "brand",
@@ -633,106 +734,6 @@
     "chairside/chairside-82",
     "chairside/chairside-83",
     "chairside/chairside-84"
-   ]
-  },
-  {
-   "key": "مرور_منابع",
-   "tag": "#مرور_منابع",
-   "domain": "brand",
-   "words": 2,
-   "definition": "نام بخش مرور منابع (پیش‌تر Share Hub / شیرهاب) — خوانش دنت‌کست از یک یا چند مقاله، همیشه با ذکر منبع.",
-   "use_when": "روی هر مدخل مرور منابع (پوشهٔ sharehub/)، و هیچ‌جای دیگر.",
-   "aliases": [
-    "share hub",
-    "share_hub",
-    "شیرهاب",
-    "شر هاب"
-   ],
-   "variants": [
-    "#Share_Hub"
-   ],
-   "co_tags": [],
-   "count": 79,
-   "content_ids": [
-    "sharehub/share-1",
-    "sharehub/share-2",
-    "sharehub/share-3",
-    "sharehub/share-4",
-    "sharehub/share-5",
-    "sharehub/share-6",
-    "sharehub/share-7",
-    "sharehub/share-8",
-    "sharehub/share-9",
-    "sharehub/share-10",
-    "sharehub/share-11",
-    "sharehub/share-12",
-    "sharehub/share-13",
-    "sharehub/share-14",
-    "sharehub/share-15",
-    "sharehub/share-16",
-    "sharehub/share-17",
-    "sharehub/share-18",
-    "sharehub/share-19",
-    "sharehub/share-20",
-    "sharehub/share-21",
-    "sharehub/share-22",
-    "sharehub/share-23",
-    "sharehub/share-24",
-    "sharehub/share-25",
-    "sharehub/share-26",
-    "sharehub/share-27",
-    "sharehub/share-28",
-    "sharehub/share-29",
-    "sharehub/share-30",
-    "sharehub/share-31",
-    "sharehub/share-32",
-    "sharehub/share-33",
-    "sharehub/share-34",
-    "sharehub/share-35",
-    "sharehub/share-36",
-    "sharehub/share-38",
-    "sharehub/share-39",
-    "sharehub/share-40",
-    "sharehub/share-41",
-    "sharehub/share-42",
-    "sharehub/share-43",
-    "sharehub/share-44",
-    "sharehub/share-45",
-    "sharehub/share-46",
-    "sharehub/share-47",
-    "sharehub/share-51",
-    "sharehub/share-52",
-    "sharehub/share-55",
-    "sharehub/share-58",
-    "sharehub/share-59",
-    "sharehub/share-60",
-    "sharehub/share-62",
-    "sharehub/share-63",
-    "sharehub/share-64",
-    "sharehub/share-65",
-    "sharehub/share-66",
-    "sharehub/share-67",
-    "sharehub/share-68",
-    "sharehub/share-69",
-    "sharehub/share-70",
-    "sharehub/share-71",
-    "sharehub/share-72",
-    "sharehub/share-73",
-    "sharehub/share-74",
-    "sharehub/share-75",
-    "sharehub/share-76",
-    "sharehub/share-77",
-    "sharehub/share-78",
-    "sharehub/share-79",
-    "sharehub/share-80",
-    "sharehub/share-81",
-    "sharehub/share-82",
-    "sharehub/share-83",
-    "sharehub/share-84",
-    "sharehub/share-85",
-    "sharehub/share-86",
-    "sharehub/share-87",
-    "sharehub/share-88"
    ]
   },
   {
@@ -1173,7 +1174,7 @@
     "#پست_و_روکش"
    ],
    "co_tags": [],
-   "count": 52,
+   "count": 53,
    "content_ids": [
     "episodes/episode-36",
     "episodes/episode-42",
@@ -1226,7 +1227,8 @@
     "notecast/episode-47",
     "sharehub/share-83",
     "insight/insight-130",
-    "sharehub/share-88"
+    "sharehub/share-88",
+    "sharehub/share-89"
    ]
   },
   {
@@ -4746,6 +4748,35 @@
    ]
   },
   {
+   "key": "ایزولاسیون",
+   "tag": "#ایزولاسیون",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "خشک و ایزوله نگه داشتنِ میدانِ کار برای باندِ قابل‌اعتماد.",
+   "use_when": "مقاله ایزولاسیون را شرط یا مانع درمان بداند.",
+   "aliases": [
+    "isolation",
+    "ایزوله کردن",
+    "ایزولیشن"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 11,
+   "content_ids": [
+    "episodes/episode-7",
+    "notecast/episode-7",
+    "insight/insight-36",
+    "insight/insight-54",
+    "chairside/chairside-32",
+    "insight/insight-74",
+    "sharehub/share-22",
+    "sharehub/share-23",
+    "metanotes/meta-21",
+    "dentcast-plus/video-15",
+    "sharehub/share-89"
+   ]
+  },
+  {
    "key": "تراز_شواهد",
    "tag": "#تراز_شواهد",
    "domain": "brand",
@@ -5195,34 +5226,6 @@
     "sharehub/share-18",
     "chairside/chairside-68",
     "sharehub/share-88"
-   ]
-  },
-  {
-   "key": "ایزولاسیون",
-   "tag": "#ایزولاسیون",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "خشک و ایزوله نگه داشتنِ میدانِ کار برای باندِ قابل‌اعتماد.",
-   "use_when": "مقاله ایزولاسیون را شرط یا مانع درمان بداند.",
-   "aliases": [
-    "isolation",
-    "ایزوله کردن",
-    "ایزولیشن"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 10,
-   "content_ids": [
-    "episodes/episode-7",
-    "notecast/episode-7",
-    "insight/insight-36",
-    "insight/insight-54",
-    "chairside/chairside-32",
-    "insight/insight-74",
-    "sharehub/share-22",
-    "sharehub/share-23",
-    "metanotes/meta-21",
-    "dentcast-plus/video-15"
    ]
   },
   {
@@ -9009,6 +9012,31 @@
    ]
   },
   {
+   "key": "رابردم",
+   "tag": "#رابردم",
+   "domain": "clinical",
+   "words": 1,
+   "definition": "ایزولاسیون با رابردم.",
+   "use_when": "مقاله رابردم را ابزارِ حلِ مسئله بداند.",
+   "aliases": [
+    "rubber dam",
+    "رابر دم",
+    "رابردام",
+    "رابر دام",
+    "dental dam"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 5,
+   "content_ids": [
+    "sharehub/share-4",
+    "sharehub/share-22",
+    "metanotes/meta-21",
+    "dentcast-plus/video-15",
+    "sharehub/share-89"
+   ]
+  },
+  {
    "key": "روکش_دندان",
    "tag": "#روکش_دندان",
    "domain": "clinical",
@@ -10420,30 +10448,6 @@
     "plak-sefr/plak1-13",
     "plak-sefr/plak1-14",
     "plak-sefr/plak1-15"
-   ]
-  },
-  {
-   "key": "رابردم",
-   "tag": "#رابردم",
-   "domain": "clinical",
-   "words": 1,
-   "definition": "ایزولاسیون با رابردم.",
-   "use_when": "مقاله رابردم را ابزارِ حلِ مسئله بداند.",
-   "aliases": [
-    "rubber dam",
-    "رابر دم",
-    "رابردام",
-    "رابر دام",
-    "dental dam"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 4,
-   "content_ids": [
-    "sharehub/share-4",
-    "sharehub/share-22",
-    "metanotes/meta-21",
-    "dentcast-plus/video-15"
    ]
   },
   {
@@ -12637,6 +12641,31 @@
     "episodes/episode-43",
     "notecast/episode-3",
     "notecast/episode-43"
+   ]
+  },
+  {
+   "key": "سیل_کرونال",
+   "tag": "#سیل_کرونال",
+   "domain": "clinical",
+   "words": 2,
+   "definition": "بسته بودنِ دندانِ درمان‌ریشه‌شده از سمتِ تاج در برابرِ ورودِ بزاق و باکتری به سیستمِ کانال؛ با رستوریشنِ نهایی (پست و کور، روکش، ترمیمِ باندشونده) تأمین می‌شود و شکستش نشتِ کرونال و آلودگیِ دوباره‌ی کانال را ممکن می‌کند.",
+   "use_when": "مقاله نقشِ رستوریشنِ نهایی در بستنِ سیستمِ کانال از سمتِ تاج، نشتِ کرونال یا آلودگیِ فضای پست را موضوع داشته باشد.",
+   "aliases": [
+    "coronal seal",
+    "coronal leakage",
+    "نشت کرونال",
+    "سیل تاجی",
+    "کرونال سیل",
+    "کرونال لیکیج",
+    "سیل کرونالی"
+   ],
+   "variants": [],
+   "co_tags": [],
+   "count": 3,
+   "content_ids": [
+    "metanotes/meta-21",
+    "chairside/chairside-54",
+    "sharehub/share-89"
    ]
   },
   {
@@ -15544,30 +15573,6 @@
    "content_ids": [
     "insight/insight-55",
     "metanotes/meta-18"
-   ]
-  },
-  {
-   "key": "سیل_کرونال",
-   "tag": "#سیل_کرونال",
-   "domain": "clinical",
-   "words": 2,
-   "definition": "بسته بودنِ دندانِ درمان‌ریشه‌شده از سمتِ تاج در برابرِ ورودِ بزاق و باکتری به سیستمِ کانال؛ با رستوریشنِ نهایی (پست و کور، روکش، ترمیمِ باندشونده) تأمین می‌شود و شکستش نشتِ کرونال و آلودگیِ دوباره‌ی کانال را ممکن می‌کند.",
-   "use_when": "مقاله نقشِ رستوریشنِ نهایی در بستنِ سیستمِ کانال از سمتِ تاج، نشتِ کرونال یا آلودگیِ فضای پست را موضوع داشته باشد.",
-   "aliases": [
-    "coronal seal",
-    "coronal leakage",
-    "نشت کرونال",
-    "سیل تاجی",
-    "کرونال سیل",
-    "کرونال لیکیج",
-    "سیل کرونالی"
-   ],
-   "variants": [],
-   "co_tags": [],
-   "count": 2,
-   "content_ids": [
-    "metanotes/meta-21",
-    "chairside/chairside-54"
    ]
   },
   {
