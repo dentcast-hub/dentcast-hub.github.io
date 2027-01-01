@@ -1,0 +1,98 @@
+{
+  "scored_at": "2027-01-01",
+  "sources": [
+    {
+      "des_version": "3.7",
+      "content_type": "RESEARCH",
+      "question_type": "THERAPY",
+      "text_basis": "FULL_TEXT",
+      "citation": {
+        "title": "Resilient liner modified by antimicrobials for denture stomatitis treatment: A randomized controlled trial",
+        "authors": "Andréa Lemos Falcão Procópio, Vanessa Soares Lara, Vinícius Carvalho Porto, Simone Soares, Maria Helena Fernandes, Vanessa Migliorini Urban, Karin Hermana Neppelenbroek",
+        "year": 2022,
+        "journal": "Journal of Dentistry",
+        "doi": "10.1016/j.jdent.2022.104297"
+      },
+      "journal_quartile": {
+        "value": "NR",
+        "source": "NR"
+      },
+      "s_design": {
+        "value": 85,
+        "anchor": "Randomized controlled trial (THERAPY RCT row)",
+        "evidence_quote": "This study was a blind, parallel-arm RCT (Registration number at the\nBrazilian Clinical Trials Registry - RBR-9yjjxvq; March 21, 2022)"
+      },
+      "q_method": {
+        "tool": "RoB2",
+        "domains": [
+          {
+            "domain": "randomization process",
+            "rating": "some_concerns",
+            "evidence_quote": "To create similar groups of participants\nwith baseline characteristics that could influence prognosis other than\nthose tested, namely, risk factors, a stratified randomization according\nto a list of computer-generated random numbers (Excel 2010; Microsoft\nCorp.) was used.",
+            "note": "Stratified computer-generated randomization is reported, but allocation concealment is not described; there is no affirmative statement of nonconcealment."
+          },
+          {
+            "domain": "deviations from intended interventions",
+            "rating": "some_concerns",
+            "evidence_quote": "Due to the nature of intervention, participants were aware of\nwhether the treatment would be conventional (topical antifungal) or\nMCD relining, but they were unaware of whether or not the resilient\nmaterial would be drug-modified.",
+            "note": "Participant masking was partial, visits were separated to prevent contamination, and operator masking was impossible."
+          },
+          {
+            "domain": "missing outcome data",
+            "rating": "low",
+            "evidence_quote": "Fig. 2 shows the flow diagram of the participants, with reasons for\nexclusions and withdrawals."
+          },
+          {
+            "domain": "measurement of the outcome",
+            "rating": "some_concerns",
+            "evidence_quote": "Analyzes of the smears from both surfaces (pala­\nte/MCD) were performed in a double-blind study involving two exam­\niners previously trained and calibrated by an oral pathologist (VSL).\nExaminers were blind to risk factors, treatment group, and evaluation\nperiod.",
+            "note": "Smear and clinical photo examiners were trained, calibrated and blinded, but blinding of the single operator performing quantitative cultures was not reported."
+          },
+          {
+            "domain": "selection of the reported result",
+            "rating": "some_concerns",
+            "evidence_quote": "This study was a blind, parallel-arm RCT (Registration number at the\nBrazilian Clinical Trials Registry - RBR-9yjjxvq; March 21, 2022),\napproved by the institutional Ethics Committee (Permit number\n–\n48753215.3.0000.5417). Individuals requesting treatment at the Pros­\nthodontics clinics of the local University Dental School were recruited\nbetween September 2015 and March 2019.",
+            "note": "Trial registration was March 21, 2022, after recruitment from September 2015 to March 2019; no prospective analysis plan is reported."
+          }
+        ],
+        "multiplier": 0.55
+      },
+      "penalties": [
+        {
+          "item": "conflict of interest / commercial manufacturer funding",
+          "base_points": 8,
+          "points": 0,
+          "evidence_quote": "The authors declare that they have no known competing financial\ninterests or personal relationships that could have appeared to influence\nthe work reported in this paper.",
+          "note": "Conflicts declared; funding disclosed from São Paulo Research Foundation (FAPESP) and CAPES scholarship, not product manufacturer funding."
+        },
+        {
+          "item": "clinical trial not prospectively registered",
+          "base_points": 5,
+          "points": 0,
+          "evidence_quote": "This study was a blind, parallel-arm RCT (Registration number at the\nBrazilian Clinical Trials Registry - RBR-9yjjxvq; March 21, 2022),\napproved by the institutional Ethics Committee (Permit number\n–\n48753215.3.0000.5417). Individuals requesting treatment at the Pros­\nthodontics clinics of the local University Dental School were recruited\nbetween September 2015 and March 2019.",
+          "note": "covered in Q_method"
+        },
+        {
+          "item": "no sample size justification / power analysis",
+          "base_points": 5,
+          "points": 4,
+          "evidence_quote": "",
+          "note": "No sample size calculation, statistical power analysis or justification for the chosen group sizes in Materials and methods (recruitment, allocation, interventions, clinical and microbiological measurements, analyses) or Results/Discussion."
+        },
+        {
+          "item": "follow-up shorter than the outcome plausibly requires",
+          "base_points": 3,
+          "points": 0,
+          "evidence_quote": "The severity of infection on the palatal mucosa was clas­\nsified according to a modified Newton classification for DS [25],\nmeasured before treatment (baseline), at the end of the treatment (day\n14), and at follow-ups (days 30, 45, and 60).",
+          "note": "Outcomes concern short-term clinical and microbiological resolution of denture stomatitis and recurrence within the trial follow-up; no long-term durability or survival claim is made."
+        }
+      ],
+      "commentary_checklist": null,
+      "des_score": 43,
+      "band": "C",
+      "provisional": false,
+      "fact_fa": "این مطالعه با سؤال درمانی (THERAPY)، امتیاز DES برابر ۴۳ و سطح شواهد C دارد.",
+      "interpretation_fa": "این کارآزمایی تصادفی شواهد بالینی محدودی دربارهٔ اثربخشی ریلاین نرم موقت حاوی نیستاتین یا کلرهگزیدین در درمان استوماتیت دنچر فراهم می‌کند. تعداد کم بیماران و محدودیت‌های روش‌شناختی، اطمینان به نتیجه را کاهش می‌دهند و پیگیری ۶۰روزه امکان ارزیابی عود در کوتاه‌مدت را فراهم می‌کند."
+    }
+  ]
+}

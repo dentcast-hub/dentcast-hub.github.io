@@ -1,0 +1,134 @@
+{
+ "schema": "dentcast-queue-manifest/1",
+ "category": {
+  "value": "sharehub",
+  "from": "folder name"
+ },
+ "title_fa": {
+  "value": "درمان دنچر استوماتیت با ریلاین حاوی دارو",
+  "from": "02-عنوان-کپشن.md:2"
+ },
+ "caption_fa": {
+  "value": "بررسی کاربرد بالینی ریلاین نرم حاوی نیستاتین یا کلرهگزیدین در درمان دنچر استوماتیت مرتبط با کاندیدا.",
+  "from": "02-عنوان-کپشن.md:5"
+ },
+ "title_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "caption_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "body_en": {
+  "value": null,
+  "from": "06-انگلیسی.md missing"
+ },
+ "images": {
+  "value": [],
+  "from": "03-تصاویر: no image files"
+ },
+ "credit": {
+  "value": {
+   "mode": "references",
+   "items": [
+    {
+     "label_fa": "Procópio و همکاران — Journal of Dentistry، ۲۰۲۲",
+     "label_en": null,
+     "href": "https://doi.org/10.1016/j.jdent.2022.104297",
+     "from": "04-منبع/منابع.md:9"
+    }
+   ]
+  },
+  "from": "04-منبع/منابع.md:5"
+ },
+ "catalog": {
+  "value": [
+   {
+    "doi": "10.1016/j.jdent.2022.104297",
+    "link_existing": true
+   }
+  ],
+  "from": "04-منبع/کاتالوگ.json"
+ },
+ "landing_credit": {
+  "value": null,
+  "from": "default: the founder"
+ },
+ "landing_paper": {
+  "value": null,
+  "from": "07-ورودی‌ها.md: no paper-abstract line, an ordinary review row"
+ },
+ "hashtags": {
+  "value": [
+   "#مرور_منابع",
+   "#پروتز_متحرک",
+   "#داروشناسی",
+   "#تصمیم_درمانی",
+   "#فیت_پروتز"
+  ],
+  "from": "07-ورودی‌ها.md:11"
+ },
+ "mint": {
+  "value": [],
+  "from": "07-ورودی‌ها.md (legacy items mint nothing unless a supplement orders it)"
+ },
+ "pillar": {
+  "value": {
+   "primary": "removable-pros",
+   "subtopic": "complete-dentures",
+   "secondary": []
+  },
+  "from": "07-ورودی‌ها.md:8"
+ },
+ "pulse": {
+  "value": {
+   "text": "مطالب شیرهاب: «درمان دنچر استوماتیت با ریلاین حاوی دارو» منتشر شد",
+   "link_phrase": "درمان دنچر استوماتیت با ریلاین حاوی دارو"
+  },
+  "from": "07-ورودی‌ها.md:19"
+ },
+ "keywords": {
+  "value": [
+   "درمان دنچر استوماتیت",
+   "ریلاین نرم حاوی دارو",
+   "ریلاین سخت",
+   "پودر نیستاتین",
+   "کلرهگزیدین دی‌استات",
+   "دنچر کامل",
+   "کاندیدا",
+   "التهاب مخاط"
+  ],
+  "from": "09-کلیدواژه‌ها.md"
+ },
+ "links_48": {
+  "value": [],
+  "from": "11-لینک‌های-گلاسری.md:9"
+ },
+ "backlinks_47": {
+  "value": [],
+  "from": "default: 11-لینک‌های-گلاسری.md 4.7 has no frozen back-link with its link text — none is added"
+ },
+ "explore_49": {
+  "value": [
+   {
+    "href": "queue:94",
+    "label": "درمان دنچر استوماتیت؛ ضدعفونی، نیستاتین و ریلاین دنچر",
+    "from": "11-لینک‌های-گلاسری.md:16"
+   }
+  ],
+  "from": "11-لینک‌های-گلاسری.md:14"
+ },
+ "pathway": {
+  "value": null,
+  "from": "default: mechanical pathway rule"
+ },
+ "author": {
+  "value": null,
+  "from": "not in the legacy contract"
+ },
+ "legacy_review": {
+  "value": null,
+  "from": "11-لینک‌های-گلاسری.md and 00-وضعیت.md hold prose decisions"
+ }
+}

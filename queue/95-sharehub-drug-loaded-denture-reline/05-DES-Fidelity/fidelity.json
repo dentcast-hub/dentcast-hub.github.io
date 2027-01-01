@@ -1,0 +1,156 @@
+[
+  {
+    "des_version": "3.7",
+    "mode": "FIDELITY",
+    "scope": "SOURCE",
+    "text_basis": "FULL_TEXT",
+    "claims": [
+      {
+        "id": "u1",
+        "claim_quote": "درمان دنچر استوماتیت با ریلاین حاوی دارو",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "عنوان"
+      },
+      {
+        "id": "u2",
+        "claim_quote": "وقتی بیمار مبتلا به دنچر استوماتیت است و دنچر او نیاز به ریلاین دارد، آیا می‌توان داروی ضدقارچ را به ماده ریلاین اضافه کرد؟",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "پرسش بدون پاسخ"
+      },
+      {
+        "id": "u3",
+        "claim_quote": "برای پاسخ به این سؤال، محققان ۴۰ بیمار دارای دنچر کامل فک بالا و مبتلا به دنچر استوماتیت مرتبط با کاندیدا را به چهار گروه تقسیم کردند.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Forty participants with DS and maxillary complete denture (MCD) wearers were randomly assigned to\none of the treatments for 14 days (n=10): nystatin oral suspension (Control-100,000IU/mL; 4 /day), MCD\n×\nrelined with Trusoft either without (Tru) or with nystatin (Ny) or chlorhexidine diacetate (Chx) at MICs.",
+        "source_ref": null,
+        "note": "در بخش روش‌ها تأیید کاندیدا با اسمیر نیز آمده است."
+      },
+      {
+        "id": "u4",
+        "claim_quote": "به گروه اول (شاهد) قطره نیستاتین دادند و دنچر آنها را ریلاین نکردند.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Forty participants with DS and maxillary complete denture (MCD) wearers were randomly assigned to\none of the treatments for 14 days (n=10): nystatin oral suspension (Control-100,000IU/mL; 4 /day), MCD\n×\nrelined with Trusoft either without (Tru) or with nystatin (Ny) or chlorhexidine diacetate (Chx) at MICs.",
+        "source_ref": null,
+        "note": "گروه شاهد درمان موضعی دریافت کرد و ریلاین در سه گروه دیگر انجام شد."
+      },
+      {
+        "id": "u5",
+        "claim_quote": "دنچر بیماران سه گروه دیگر را با ماده ریلاین نرم ریلاین کردند؛ با این تفاوت که برای یک گروه از ماده بدون دارو، برای گروه دوم از ماده حاوی نیستاتین و برای گروه سوم از ماده حاوی کلرهگزیدین استفاده کردند.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Forty participants with DS and maxillary complete denture (MCD) wearers were randomly assigned to\none of the treatments for 14 days (n=10): nystatin oral suspension (Control-100,000IU/mL; 4 /day), MCD\n×\nrelined with Trusoft either without (Tru) or with nystatin (Ny) or chlorhexidine diacetate (Chx) at MICs.",
+        "source_ref": null
+      },
+      {
+        "id": "u6",
+        "claim_quote": "درمان دو هفته طول کشید.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Forty participants with DS and maxillary complete denture (MCD) wearers were randomly assigned to\none of the treatments for 14 days (n=10): nystatin oral suspension (Control-100,000IU/mL; 4 /day), MCD\n×\nrelined with Trusoft either without (Tru) or with nystatin (Ny) or chlorhexidine diacetate (Chx) at MICs.",
+        "source_ref": null
+      },
+      {
+        "id": "u7",
+        "claim_quote": "پس از آن، در بیمارانی که ریلاین نرم شده بودند، ماده نرم برداشته شد و ریلاین سخت انجام گرفت.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "At the end of 14 days, Trusoft was replaced by a long-term,\nhard chairside reline resin (Kooliner, GC America Inc.), which remained\nin clinical use until the end of the trial (day 60).",
+        "source_ref": null
+      },
+      {
+        "id": "u8",
+        "claim_quote": "نتیجه چه بود؟",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "پرسش بدون پاسخ"
+      },
+      {
+        "id": "u9",
+        "claim_quote": "در گروه شاهد، میانگین شدت التهاب پس از دو هفته کمتر شد، اما این کاهش از نظر آماری معنی‌دار نبود و تا روز شصتم تقریباً به وضعیت اولیه برگشت.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Although not statistically sig­\nnificant (P>0.05), at the end of treatment, the control and Tru groups\nshowed a reduction in the severity of palatal inflammation scores, with\nvery large (1.47) and medium (0.57) effect sizes, respectively.",
+        "source_ref": null,
+        "note": "جدول ۵ بازگشت تقریبی میانگین گروه شاهد از ۱۴٫۳ به ۱۹٫۲ در روز ۶۰، در برابر ۲۰٫۱ پایه، و نبود اختلاف معنادار را نیز نشان می‌دهد."
+      },
+      {
+        "id": "u10",
+        "claim_quote": "در گروه ریلاین بدون دارو نیز شدت التهاب به‌تدریج کاهش یافت؛ این کاهش در روز ۴۵ معنی‌دار بود.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "For the Tru group, a\nreduction was found in clinical scores at the end of treatment and in the\nfollow-ups, but this difference was only significant at day 45 compared\nwith baseline (P<0.05; Table 5).",
+        "source_ref": null
+      },
+      {
+        "id": "u11",
+        "claim_quote": "در مقابل، در بیمارانی که ماده ریلاین آنها حاوی نیستاتین یا کلرهگزیدین بود، التهاب مخاط پس از دو هفته به‌طور معنی‌داری کاهش یافت.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The experimental groups in which the MCDs\nwere relined with soft material modified by drugs (Ny and Chx) pre­\nsented significant reduction in the mean scores of inflammation severity\nat the end of treatment (P<0.05; Fig. 3J and Fig. 3N, respectively), with\na very large size effect (3.52 and 1.99, respectively).",
+        "source_ref": null
+      },
+      {
+        "id": "u12",
+        "claim_quote": "در روز شصتم نیز وضعیت مخاط هر دو گروه بهتر از گروه شاهد بود.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "Significant improvement in tissue health was observed in Ny and Chx\ngroups, which also showed low clinical scores at follow-up, with very\nlarge effect size at 14 and 60 days.",
+        "source_ref": null,
+        "note": "جدول ۵ نیز در روز ۶۰ میانگین شدت التهاب شاهد ۱۹٫۲، نیستاتین ۶٫۶ و کلرهگزیدین ۸٫۷ را با حروف متفاوت برای مقایسه بین گروه‌ها گزارش کرده است."
+      },
+      {
+        "id": "u13",
+        "claim_quote": "نکته کاربردی",
+        "verdict": "NOT_A_CLAIM",
+        "change_kind": null,
+        "source_quote": "",
+        "source_ref": null,
+        "note": "برچسب بخش"
+      },
+      {
+        "id": "u14",
+        "claim_quote": "در بیماری که علاوه بر دنچر استوماتیت مرتبط با کاندیدا، به ریلاین هم نیاز دارد، به‌نظر می‌رسد اضافه کردن دارو به ماده ریلاین نرم بتواند به کنترل التهاب کمک کند.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "The present microbiological and clinical findings at the end of the\ntreatment and at follow-ups suggest the incorporation of MICs of\nchlorhexidine diacetate and, in particular, nystatin, in an interim resil­\nient denture liner as a therapy for DS.",
+        "source_ref": null,
+        "note": "کاربرد در بیماری نیازمند ریلاین، تعمیم محتاطانه نتیجه درمانی است."
+      },
+      {
+        "id": "u15",
+        "claim_quote": "البته محققان از پودر نیستاتین و کلرهگزیدین دی‌استات با فرمولاسیون مشخص استفاده کرده‌اند، نه از قطره نیستاتین یا دهان‌شویه کلرهگزیدین موجود در داروخانه.",
+        "verdict": "MATCHES",
+        "change_kind": null,
+        "source_quote": "In the experimental\ngroups, the drug powders at their MICs for C. albicans biofilm (0.032 g\nfor Ny and 0.064 g for Chx per g of resilient material powder) [14] were\nadded to the resilient liner powder, and the liquid was then added to the\npowder mixture.",
+        "source_ref": null,
+        "note": "در روش تخصیص، داروی گروه Chx کلرهگزیدین دی‌استات ۹۸٪ معرفی شده و سوسپانسیون نیستاتین متعلق به گروه شاهد است."
+      }
+    ],
+    "counts": {
+      "matches": 11,
+      "altered": 0,
+      "reversed": 0,
+      "not_in_source": 0,
+      "not_assessable": 0,
+      "author_view": 0,
+      "not_a_claim": 4
+    },
+    "assessable": 11,
+    "fidelity_score": 100,
+    "level": "HIGH",
+    "provisional": false,
+    "source_conclusion": "The therapy prevented the recurrence of fungal invasive forms on the surfaces evaluated within 60 days of follow-up, leading to better results than conventional treatment with topical nystatin.",
+    "fact_fa": "از ۱۱ ادعایی که منبع به آن پرداخته‌اند، ۱۱ مورد مطابق است، ۰ مورد تغییر یافته و ۰ مورد برعکس؛ سطح انطباق بالا.",
+    "interpretation_fa": "هر ادعای قابل‌بررسی با منبع مطابق است."
+  }
+]
