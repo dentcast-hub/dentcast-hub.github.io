@@ -14,12 +14,12 @@ svg text{font-family:V;font-weight:900}
 <svg id="v" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
 <script src="toon-engine.js"></script>
 <script>
-const CAST=[['DR',DR_ASGHAR,'دکتر اصغر','دندانپزشک'],['PA',MAHMOUD,'آقا محمود','بیمار'],['SE',SOGHRA,'صغرا','منشی'],['AB',ABBAS,'عباس آقا','برادر آقا محمود'],['SO',SOLTAN,'سلطان','نادندانپزشک'],['AR',ARSHAM,'آرشام','سرمایه‌گذار سلطان'],['SM',SAMI,'سامی بلاگر','بلاگر'],['MZ',MOZHI,'مژی','زیباجو'],['CP',CAPTAIN,'کاپیتان دنت‌کست','قهرمان']];
+const CAST=[['DR',DR_ASGHAR,'دکتر اصغر','دندانپزشک'],['PA',MAHMOUD,'آقا محمود','بیمار'],['SE',SOGHRA,'صغرا','منشی'],['AB',ABBAS,'عباس آقا','برادر آقا محمود'],['SO',SOLTAN,'سلطان','نادندانپزشک'],['AR',ARSHAM,'آرشام','سرمایه‌گذار سلطان'],['SM',SAMI,'سامی بلاگر','بلاگر'],['MZ',MOZHI,'مژی','زیباجو'],['CP',CAPTAIN,'کاپیتان دنت‌کست','قهرمان'],['PF',PROTOCOL_FATHER,'پدر تشریفات ایران','شخصیت طنز']];
 let S=SET.plain();
 S+=`<text x="540" y="200" font-size="84" fill="#f2d27a" stroke="${OL}" stroke-width="10" paint-order="stroke" text-anchor="middle">کاراکترهای ثابت</text>`;
-CAST.forEach(([id,o,name,role],i)=>{const r1=i<5, x=r1?108+i*216:150+(i-5)*260, w=r1?520:1030, k=r1?.56:.62;
+CAST.forEach(([id,o,name,role],i)=>{const r1=i<5, x=108+(i%5)*216, w=r1?520:1030, k=.56;
  S+=`<g transform="translate(${x} ${w}) scale(${id==='AR'?k*1.15:k})">${person(id,o)}</g>
- ${id==='SM'?`<g transform="translate(${x+k*95} ${w-k*150}) rotate(18) scale(${k})">${selfieStick('ss')}</g>`:''}<text x="${x}" y="${w+170}" font-size="34" fill="#fff" stroke="${OL}" stroke-width="8" paint-order="stroke" text-anchor="middle">${name}</text>
+ ${id==='SM'?`<g transform="translate(${x+k*95} ${w-k*150}) rotate(18) scale(${k})">${selfieStick('ss')}</g>`:''}<text x="${x}" y="${w+170}" font-size="${id==='PF'?23:id==='CP'?25:34}" fill="#fff" stroke="${OL}" stroke-width="8" paint-order="stroke" text-anchor="middle">${name}</text>
  <text x="${x}" y="${w+212}" font-size="26" fill="#cfe3e8" text-anchor="middle" style="font-weight:500">${role}</text>`;});
 // expression strip of the dentist
 S+=`<text x="540" y="1330" font-size="46" fill="#fff" text-anchor="middle">حالت‌های چهره</text>`;

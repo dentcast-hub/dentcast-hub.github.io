@@ -30,8 +30,9 @@ function setStk(id, pts) { const s = pts.map(p => p[0].toFixed(1) + ',' + p[1].t
 
 // ---------- body ----------
 const HY = -265, HR = 100, SHY = -150;
-const SHX = {};
+const SHX = {}, PERSON_FACE = {};
 function person(id, o) {
+  PERSON_FACE[id] = o.face || null;
   let s = `<g id="${id}">` + (o.cape || '');   // cape: drawn behind the legs
   if (o.legs !== false) {
     s += stk(id + '_lgL', [[-24, -4], [-28, 170]], o.pants, 24) + stk(id + '_lgR', [[24, -4], [28, 170]], o.pants, 24);
@@ -44,7 +45,7 @@ function person(id, o) {
   s += o.behind || '';
   s += `<path d="${o.body || 'M-48 -168 Q0 -178 48 -168 Q70 -160 76 -126 L58 -116 L62 0 L-62 0 L-58 -116 L-76 -126 Q-70 -160 -48 -168Z'}" fill="${o.shirt}" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/>`;
   s += o.torso || '';
-  s += `<g id="${id}_head"><g>${o.headBack || ''}</g><circle cx="0" cy="${HY}" r="${HR}" fill="${SK}" stroke="${OL}" stroke-width="8"/><g>${o.headSkin || ''}</g><g id="${id}_f"></g><g>${o.headX || ''}</g></g>`;
+  s += `<g id="${id}_head"><g>${o.headBack || ''}</g>${o.headShape || `<circle cx="0" cy="${HY}" r="${HR}" fill="${SK}" stroke="${OL}" stroke-width="8"/>`}<g>${o.headSkin || ''}</g><g id="${id}_f"></g><g>${o.headX || ''}</g></g>`;
   for (const sd of ['L', 'R']) {
     SHX[id] = o.shoulder || 56; const x = sd == 'L' ? -SHX[id] : SHX[id];   // o.shoulder: wider frame (default 56)
     s += `<g id="${id}_arm${sd}">` + stk(id + '_a' + sd, [[x, SHY], [x, -60], [x, -20]], o.arm || SK, 12) +
@@ -76,6 +77,7 @@ function legs(id, len = 170, swing = 0, lift = 0) {
 // lx, ly in -1..1 move the pupils (gaze); extra is SVG appended to the face (e.g. sweat()).
 const EXPRESSIONS = ['neutral', 'think', 'shock', 'yawn', 'sleepy', 'happy', 'relief', 'worried', 'panic', 'sus', 'pain', 'confused', 'bite', 'proud'];
 function face(id, e, lx = 0, ly = 0, extra = '') {
+  if (PERSON_FACE[id]) { const f = $(id + '_f'); if (f) f.innerHTML = PERSON_FACE[id](e, lx, ly, extra); return; }
   const Y = HY, ey = Y - 12;
   const eye = (x, r = 21) => `<circle cx="${x}" cy="${ey}" r="${r}" fill="#fff" stroke="${OL}" stroke-width="6"/><circle cx="${x + lx * 9}" cy="${ey + ly * 9}" r="${r * .43}" fill="${OL}"/>`;
   const hap = x => `<path d="M${x - 18} ${ey + 4} Q${x} ${ey - 18} ${x + 18} ${ey + 4}" fill="none" stroke="${OL}" stroke-width="8" stroke-linecap="round"/>`;
@@ -251,6 +253,46 @@ const CAPTAIN = {
 // entrance effects for the captain: speed lines (rotate the group to the flight direction) and a landing flash
 const speedLines = id => `<g id="${id}" opacity="0" stroke="#f4f4f2" stroke-width="10" stroke-linecap="round">${[-90, -40, 10, 60, 110].map((y, i) => `<line x1="${-60 - i * 14}" y1="${y}" x2="${-60 - i * 14}" y2="${y - 260 - i * 30}"/>`).join('')}</g>`;
 const heroFlash = id => `<g id="${id}" opacity="0"><circle r="170" fill="#f2d27a" opacity=".35"/>${[...Array(12)].map((_, i) => { const a = i / 12 * Math.PI * 2; return `<line x1="${Math.cos(a) * 120}" y1="${Math.sin(a) * 120}" x2="${Math.cos(a) * 220}" y2="${Math.sin(a) * 220}" stroke="#f2d27a" stroke-width="12" stroke-linecap="round"/>`; }).join('')}</g>`;
+
+// پدر تشریفات ایران — fixed recurring caricature, approved portrait reference:
+// protocol-father-reference.webp. No borrowed voice or real photo is needed for animation.
+// Opt-in face renderer; all pre-existing characters retain the original round head and face().
+const PROTOCOL_SK = '#f9c9a6', PROTOCOL_HAIR = '#b7a99a';
+function protocolFatherFace(e, lx = 0, ly = 0, extra = '') {
+  const shut = ['happy','relief','yawn','pain'].includes(e);
+  const wide = ['shock','panic','confused','worried'].includes(e);
+  const rx = wide ? 22 : 20, ry = wide ? 15 : 10;
+  const eye = x => shut
+    ? `<path d="M${x-19} -13 Q${x} -25 ${x+19} -13" fill="none" stroke="${OL}" stroke-width="6" stroke-linecap="round"/>`
+    : `<ellipse cx="${x}" cy="-13" rx="${rx}" ry="${ry}" fill="#f4f4f2" stroke="${OL}" stroke-width="5"/><circle cx="${x+lx*6}" cy="${-13+ly*4}" r="7" fill="${OL}"/>${wide?'':`<path d="M${x-20} -17 Q${x} -27 ${x+20} -17 L${x+19} -15 L${x-19} -15Z" fill="${PROTOCOL_SK}" stroke="${OL}" stroke-width="3"/>`}`;
+  const browTilt = ['think','sus'].includes(e) ? -5 : wide ? -8 : 0;
+  let mouth = `<path d="M-25 46 Q0 57 25 46" fill="none" stroke="${OL}" stroke-width="5" stroke-linecap="round"/><path d="M-10 63 Q0 66 10 63" fill="none" stroke="${OL}" stroke-width="2.8" stroke-linecap="round"/>`;
+  if (['shock','yawn','panic'].includes(e)) mouth = `<ellipse cx="0" cy="51" rx="${e==='yawn'?17:10}" ry="${e==='yawn'?24:15}" fill="${OL}"/>`;
+  else if (['pain','worried','confused'].includes(e)) mouth = '<path d="M-24 52 Q0 40 24 52" fill="none" stroke="#1d1b22" stroke-width="5" stroke-linecap="round"/>';
+  else if (['bite','sleepy'].includes(e)) mouth = '<path d="M-22 49 L22 49" stroke="#1d1b22" stroke-width="5" stroke-linecap="round"/>';
+  return `<g transform="translate(0 ${HY})">
+    <g fill="#877763" stroke="${OL}" stroke-width="3" stroke-linejoin="round"><path transform="translate(0 ${browTilt})" d="M-67 -39 Q-43 -53 -17 -42 L-16 -32 Q-44 -40 -65 -33Z"/><path transform="translate(0 ${wide?browTilt:0})" d="M17 -42 Q43 -53 67 -39 L65 -33 Q42 -40 16 -32Z"/></g>
+    ${eye(-40)}${eye(40)}
+    <g stroke="${OL}" stroke-width="2.9" fill="none" stroke-linecap="round"><path d="M-57 7 Q-39 16 -23 7 M23 7 Q39 16 57 7 M-63 -15 l-13 -2 M-62 -7 l-11 3 M63 -15 l13 -2 M62 -7 l11 3"/></g>
+    <path d="M-7 -16 C-9 5 -19 13 -20 20 Q-18 31 0 32 Q19 31 20 20 C19 13 9 5 7 -16" fill="${PROTOCOL_SK}" stroke="${OL}" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-28 25 Q-43 38 -39 53 M28 25 Q43 38 39 53" fill="none" stroke="${OL}" stroke-width="3.1" stroke-linecap="round"/>
+    ${mouth}</g>` + extra.replaceAll('fill="'+SK+'"', 'fill="'+PROTOCOL_SK+'"');
+}
+const PROTOCOL_FATHER = {
+  shirt: '#37363f', pants: '#383740', arm: '#37363f', hand: PROTOCOL_SK, shoe: '#27262d', shoulder: 62,
+  body: 'M-48 -170 Q0 -179 48 -170 Q68 -161 75 -127 L62 -114 L62 0 L-62 0 L-62 -114 L-75 -127 Q-68 -161 -48 -170Z',
+  headShape: `<g transform="translate(0 ${HY})"><ellipse cx="-91" cy="-2" rx="12" ry="25" fill="${PROTOCOL_SK}" stroke="${OL}" stroke-width="6"/><ellipse cx="91" cy="-2" rx="12" ry="25" fill="${PROTOCOL_SK}" stroke="${OL}" stroke-width="6"/><path d="M-83 -73 Q-39 -101 0 -99 Q59 -99 83 -70 L88 -18 Q100 20 91 45 Q81 67 52 80 Q29 94 0 94 Q-29 94 -52 80 Q-81 67 -91 45 Q-100 20 -88 -18Z" fill="${PROTOCOL_SK}" stroke="${OL}" stroke-width="8" stroke-linejoin="round"/></g>`,
+  headX: `<g transform="translate(0 ${HY})"><path d="M-88 -11 Q-106 -39 -95 -79 Q-76 -118 -14 -118 Q45 -120 75 -98 Q105 -99 99 -51 L88 -11 Q80 -26 81 -60 Q68 -76 59 -86 Q30 -66 -24 -75 Q-66 -80 -76 -44 L-84 -12Z" fill="${PROTOCOL_HAIR}" stroke="${OL}" stroke-width="7" stroke-linejoin="round"/><g stroke="#76695d" stroke-width="4" fill="none" stroke-linecap="round"><path d="M-91 -70 Q-42 -117 32 -105 Q56 -102 70 -91"/><path d="M-91 -54 Q-37 -96 54 -94"/><path d="M-86 -34 Q-40 -83 61 -87"/><path d="M77 -84 Q95 -65 95 -42"/><path d="M82 -71 Q90 -50 88 -25"/></g></g>`,
+  face: protocolFatherFace,
+  torso: `<g stroke="#77737e" stroke-width="2.7" opacity=".8"><path d="M-49 -154L-49 -3 M-37 -160L-37 -3 M-24 -164L-24 -3 M24 -164L24 -3 M37 -160L37 -3 M49 -154L49 -3"/></g>
+    <path d="M-36 -167 L0 -118 L36 -167 L29 -18 L-29 -18Z" fill="#a5a4a9" stroke="${OL}" stroke-width="5"/>
+    <path d="M-37 -167 L-51 -128 L-28 -118 L-43 -98 L-16 -47 L-29 -155Z M37 -167 L51 -128 L28 -118 L43 -98 L16 -47 L29 -155Z" fill="#2e2f37" stroke="${OL}" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-18 -169 Q0 -156 18 -169 L20 -136 L0 -117 L-20 -136Z" fill="#242630" stroke="${OL}" stroke-width="5"/><g fill="none" stroke="#96939b" stroke-width="2.5" stroke-linecap="round"><path d="M-8 -156 Q-20 -142 -3 -139 Q7 -145 -3 -151 M9 -151 Q22 -137 4 -133 Q-4 -139 7 -142"/></g>
+    <g fill="#f4f4f2"><circle cx="0" cy="-102" r="4.3"/><circle cx="0" cy="-80" r="4.3"/><circle cx="0" cy="-58" r="4.3"/></g>
+    <path d="M31 -100 L39 -114 L44 -106 L49 -114 L55 -100Z" fill="#8f344b" stroke="${OL}" stroke-width="3"/><path d="M28 -99 L56 -99" stroke="${OL}" stroke-width="5"/>
+  `
+};
+
 // extras for one-off roles (never a recurring character): recolour with {...EXTRA, shirt:'#...'}
 const EXTRA_HOODIE = {
   shirt: '#d9823b', pants: '#3a4f6a',

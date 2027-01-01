@@ -43,11 +43,12 @@ A request as short as "I want to make a Dr Asghar clip" («می‌خوام کل�
 - A character is built with `person(id, CHARACTER)`: torso 124 px wide, arms are 12 px strokes with a 14 px wider
   outline and round hands (radius 20), legs 24 px strokes, standing height about 550 px. Standing: root at y 1190;
   seated on a set chair: y 1095 with short legs.
+- Approved fixed-cast exception: «پدر تشریفات ایران» (`PROTOCOL_FATHER`) uses a distinct cheek/jaw silhouette, warm skin, swept ash-grey hair and an opt-in face renderer using the same expression names and lip-sync interface. The approved visual reference is `protocol-father-reference.webp`; do not redesign him between clips.
 - Faces come only from the fixed expression set: neutral think shock yawn sleepy happy relief worried panic sus pain
   confused bite proud. Lip sync swaps the mouth with an ellipse driven by voice loudness.
 - Fixed cast (never redesigned between clips): Dr Asghar `DR_ASGHAR`, Mahmoud `MAHMOUD`, Soghra `SOGHRA`,
   Abbas Agha `ABBAS`, Soltan `SOLTAN` (always 2 or 3 flies around him while he works), Arsham `ARSHAM`, Soltan's investor who pushes him into needless treatment for profit and never deals with Dr Asghar (drawn at scale
-  1.15), blogger «سامی بلاگر» (Sami the Blogger) `SAMI` (usually with `selfieStick()`), «مژی» (Mozhi) `MOZHI`, a beauty seeker (big filler lips that hide the face mouth; lip sync with `lipsAt(id, voiceLevel(t, iv))`), Captain DentCast `CAPTAIN` (as a small floating narrator: `narrator()`; the usual way he appears beside someone to
+  1.15), blogger «سامی بلاگر» (Sami the Blogger) `SAMI` (usually with `selfieStick()`), «مژی» (Mozhi) `MOZHI`, a beauty seeker (big filler lips that hide the face mouth; lip sync with `lipsAt(id, voiceLevel(t, iv))`), «پدر تشریفات ایران» `PROTOCOL_FATHER` (approved fixed caricature; standard motion and lip-sync), Captain DentCast `CAPTAIN` (as a small floating narrator: `narrator()`; the usual way he appears beside someone to
   guide them, in a soft yellow glow with a hero flash, twinkling sparkles and his name tag: `captainBubble()` + `bubbleNarrator()`). Fixed sets: `SET.operatory`, `reception`, `waiting`, `home`, `plain`, `street`,
   `cafe`, `basement`, `soltanOutside`.
 
