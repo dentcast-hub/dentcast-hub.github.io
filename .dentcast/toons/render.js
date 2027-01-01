@@ -5,6 +5,11 @@ const {chromium}=require('playwright');const {spawn}=require('child_process');co
 const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
 p.on('pageerror',e=>console.log('ERR',e.message));
 await p.goto('file://'+page);await p.evaluate(()=>document.fonts.ready);
+// Only the archived concert may use its example-local legacy card. New clips have no outro.
+const archivedConcert=page===path.resolve(__dirname,'examples/concert/clip.html');
+if(!archivedConcert && await p.evaluate(()=>typeof dentwoodCard==='function'||typeof dentwoodAt==='function')){
+ await b.close();throw new Error('Standalone Dentiwood outro is retired for new clips.');
+}
 const a=process.argv.slice(2);
 if(a[0]==='--still'){for(const t of a.slice(1)){await p.evaluate(t=>render(+t),t);await p.screenshot({path:`still_${t}.png`});}await b.close();return;}
 const END=await p.evaluate(()=>END),FPS=30,S0=Math.round((+process.env.START||0)*FPS),N=Math.round((process.env.STOP?+process.env.STOP:END)*FPS); // START/STOP (s): render only one segment, README «رندر تکه‌ای»

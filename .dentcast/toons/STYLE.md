@@ -12,8 +12,8 @@ A request as short as "I want to make a Dr Asghar clip" («می‌خوام کل�
    the call-to-action sentence and style, with one ready proposal.
 2. The founder sends one voice file per character. Cut each file at its silences, join the lines with short gaps,
    level them to the same loudness, and build lip sync from the loudness per frame.
-3. Build the scenes from the fixed cast, sets and props only, link `toon-style.css`, add the CTA banner, end with the
-   Dentiwood card, render, mux the audio and deliver the mp4.
+3. Build the scenes from the fixed cast, sets and props only, link `toon-style.css`, add the CTA banner, end on the
+   final meaningful story beat (no separate logo card), render, mux the audio and deliver the mp4.
 
 ## Canvas and rendering
 - Vertical 1080 x 1920 px, 30 fps, H.264 (yuv420p), AAC audio 192 kbps.
@@ -74,13 +74,15 @@ A request as short as "I want to make a Dr Asghar clip" («می‌خوام کل�
 - Banner under the caption: x 70..1010, y 1356..1496, radius 40, fill `#fff6e0`, 8 px outline. Paper-plane icon in a
   yellow circle on the right. Line 1 dark 54 px, line 2 red 50 px; a long line shrinks to fit.
 - Always the same timing (`ctaStay()`): slides up from below (0.35 s) once, at the end of the clip's first spoken
-  line (about 3-5 s; never from the first frame, which is the hook and the reel cover), then stays fixed in place and slides down just before
-  the Dentiwood card.
+  line (about 3-5 s; never from the first frame, which is the hook and the reel cover), then stays fixed in place and slides down as the
+  final scene ends. Pass `END` to `ctaStay()`; never extend the clip for the CTA.
 - The sentence is different for every clip and names a specific person, e.g. «اینو بفرست برای اون دوستت / که دنبال تخفیفه».
 
-## End card
-- Every clip ends with the Dentiwood card (about 3.5 s): dusk sky, a molar rising like the sun, white DENTIWOOD
-  letters on posts along a green hill, «دنتی‌وود» in yellow 160 px, and «ساخته شده در استودیوی دنتی‌وود» in white 58 px.
+## Ending (no standalone outro)
+- The clip ends at the final meaningful spoken line or story action. `END` is that point; do not extend it for
+  a logo, studio credit, end card, extra pause or fade-to-logo. The last story scene is the last frame.
+- The standalone Dentiwood card is not part of the shared engine or new-clip template. Only the archived concert
+  example retains its original card through an example-local script, and that script must not be copied into new clips.
 
 ## Motion and editing
 - Easing: ease-out cubic for arrivals, a slight overshoot ("back") for pops, ease-in-out for camera moves.
