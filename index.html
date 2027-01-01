@@ -5875,6 +5875,16 @@ body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{pa
 #mobile-shell #mobile-body #panel-sharehub .arc-hero .dc-exa-search{margin:0!important;background:#fff!important;padding:7px 10px!important;min-height:44px!important;color:#16394e}
 #mobile-shell #mobile-body #panel-sharehub .arc-hero .dc-exa-search-ph{color:#52687a!important;font-size:.79rem}
 #mobile-shell #mobile-body #panel-sharehub .arc-hero .dc-exa-search-go{background:#17394e!important;color:#fff!important;border-radius:8px;font-size:.76rem}
+/* The podcast is a primary archive entrance, not a muted list row.
+   Keep the sponsor anchor's .dc-list-card-title and reserve its original row height.
+   Amber is reserved for paid Premium; use the brand's bright blue instead. */
+#mobile-shell #mobile-body #panel-sharehub .arc-podcast-card{min-height:76px!important;display:flex;align-items:center;gap:12px;padding:12px 14px!important;background:linear-gradient(145deg,#102b43,#183c53)!important;border-color:#1c425d!important;color:#fff;text-decoration:none}
+#mobile-shell #mobile-body #panel-sharehub .arc-podcast-card .dc-list-card-title{color:#fff!important;font-weight:850;font-size:1.04rem!important;line-height:1.5!important}
+#mobile-shell #mobile-body #panel-sharehub .arc-podcast-card .dc-list-card-sub{color:#d7e7f6!important;font-size:.8rem!important;line-height:1.55;margin-top:3px}
+#mobile-shell #mobile-body #panel-sharehub .arc-podcast-icon{display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;border-radius:12px;color:#c5e1ff;background:#ffffff1a}
+#mobile-shell #mobile-body #panel-sharehub .arc-podcast-icon .dc-svg-icon{width:24px;height:24px;stroke:currentColor}
+#mobile-shell #mobile-body #panel-sharehub .arc-podcast-arrow{flex:0 0 22px;width:22px;height:22px;color:#d7e7f6;stroke:currentColor}
+#mobile-shell #mobile-body #panel-sharehub .arc-podcast-card:focus-visible{outline:2px solid #65adff;outline-offset:3px}
 #mobile-shell #mobile-body #panel-sharehub .arc-upboard{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:12px}
 #mobile-shell #mobile-body #panel-sharehub .arc-upboard .dc-home-sec-upboard{margin:0 0 6px!important;gap:2px!important}
 #mobile-shell #mobile-body #panel-sharehub .arc-upboard .dc-home-sec-label{font-size:1.04rem!important;font-weight:850!important}
@@ -6746,11 +6756,14 @@ body:not(.dc-desktop-ui) #mobile-shell #mobile-body #panel-studio .dc-exa-cat{pa
 
       <div class="dc-home-sec"><h2 class="dc-home-sec-label">پادکست</h2></div>
 
-      <div class="dc-list-card" onclick="window.location.href='episodes.html?v=1'">
+      <a class="dc-list-card arc-podcast-card" href="episodes.html?v=1">
+        <span class="arc-podcast-icon" aria-hidden="true"><svg class="dc-svg-icon" viewBox="0 0 24 24"><path d="M3 14a9 9 0 0 1 18 0"/><path d="M5 14h3v7H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"/><path d="M19 14h-3v7h3a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2z"/></svg></span>
         <div class="dc-list-card-main">
-          <div class="dc-list-card-title">اپیزودهای پادکست <svg class="dc-svg-icon" viewBox="0 0 24 24" aria-hidden="true" style="width:1em;height:1em;vertical-align:-.15em;display:inline-block"><path d="M3 14a9 9 0 0 1 18 0"/><path d="M5 14h3v7H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"/><path d="M19 14h-3v7h3a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2z"/></svg></div>
+          <div class="dc-list-card-title">اپیزودهای پادکست</div>
+          <div class="dc-list-card-sub">همه قسمت‌ها را بشنوید</div>
         </div>
-      </div>
+        <svg class="dc-svg-icon arc-podcast-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+      </a>
 
       <div class="arc-upboard">
 <!-- باکس مطالب — منتقل‌شده از تب ابزارها، با فاصله بیشتر.
